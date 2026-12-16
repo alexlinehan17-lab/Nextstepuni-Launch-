@@ -16112,5 +16112,3157 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q1-i-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2019 CL Q1(i)–(ii)",
+  "topicId": "jc-business-studies-0-1",
+  "conceptId": "jc-business-studies-graph-below-shows-joan-murphys-monthly",
+  "questionText": "The graph below shows Joan Murphy’s monthly budget:\n(i) Calculate the difference between Joan’s income and expenditure. State if it is a surplus/deficit.\n(ii) What advice would you give Joan based on your answer?",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 1: Joan Murphy’s monthly budget, July 2019",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.198,
+      0.215,
+      0.803,
+      0.441
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "500-deficit",
+    "kind": "point",
+    "verbatim": "€500 deficit",
+    "marks": null
+   },
+   {
+    "id": "decrease-expenditure-joan-could",
+    "kind": "point",
+    "verbatim": "Decrease expenditure: Joan could cut her discretionary expenditure e.g. holidays",
+    "marks": null
+   },
+   {
+    "id": "increase-income-joan-could",
+    "kind": "point",
+    "verbatim": "Increase income: Joan could do some overtime to manage her income better",
+    "marks": null
+   },
+   {
+    "id": "shop-around-best-deal",
+    "kind": "point",
+    "verbatim": "Shop around for the best deal e.g. switch.ie.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q10-i-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2019 CL Q10(i)–(ii)",
+  "topicId": "jc-business-studies-2-0",
+  "conceptId": "jc-business-studies-i-fill-missing-factors-production-below",
+  "questionText": "(i) Fill in the missing factors of production below:\n(ii) Enterprise is essential to the Irish economy.\nIdentify one skill of an entrepreneur.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Diagram",
+   "title": "Question 10(i): the factors of production to complete",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.086,
+      0.564,
+      0.86,
+      0.729
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "1-land",
+    "kind": "point",
+    "verbatim": "1. Land",
+    "marks": null
+   },
+   {
+    "id": "2-labour",
+    "kind": "point",
+    "verbatim": "2. Labour",
+    "marks": null
+   },
+   {
+    "id": "3-capital",
+    "kind": "point",
+    "verbatim": "3. Capital",
+    "marks": null
+   },
+   {
+    "id": "human-relations-entrepreneurs-good",
+    "kind": "point",
+    "verbatim": "Human Relations: Entrepreneurs are good with people.",
+    "marks": null
+   },
+   {
+    "id": "time-management-entrepreneurs-their",
+    "kind": "point",
+    "verbatim": "Time Management: Entrepreneurs use their time carefully to achieve their goals",
+    "marks": null
+   },
+   {
+    "id": "strategic-thinking-entrepreneurs-apply",
+    "kind": "point",
+    "verbatim": "Strategic Thinking: Entrepreneurs apply this process to arrive at key decisions.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-1-1"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q11",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2019 CL Q11",
+  "topicId": "jc-business-studies-1-9",
+  "conceptId": "jc-business-studies-reasons-business-should-prepare-business-plan",
+  "questionText": "State two reasons why a business should prepare a business plan.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "when-applying-loan-grant",
+    "kind": "point",
+    "verbatim": "When applying for a loan/grant.",
+    "marks": null
+   },
+   {
+    "id": "goals-strengths-business",
+    "kind": "point",
+    "verbatim": "Identify the goals and strengths of the business.",
+    "marks": null
+   },
+   {
+    "id": "provide-data-about-business",
+    "kind": "point",
+    "verbatim": "To provide data about the business to other interested parties.",
+    "marks": null
+   },
+   {
+    "id": "measure-well-business-achieving",
+    "kind": "point",
+    "verbatim": "To measure how well the business is achieving its objectives.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q12",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2019 CL Q12",
+  "topicId": "jc-business-studies-0-0",
+  "conceptId": "jc-business-studies-source-income-associated-each-people",
+  "questionText": "Name a source of income associated with each of the following people:",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 12: the table of people to complete",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.087,
+      0.398,
+      0.863,
+      0.504
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "retired-person",
+    "kind": "point",
+    "verbatim": "Retired person — Pension",
+    "marks": null
+   },
+   {
+    "id": "employed-person",
+    "kind": "point",
+    "verbatim": "Employed person — Wages/Salary",
+    "marks": null
+   },
+   {
+    "id": "unemployed-person",
+    "kind": "point",
+    "verbatim": "Unemployed person — Job seekers allowance/dole",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q13",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2019 CL Q13",
+  "topicId": "jc-business-studies-2-3",
+  "conceptId": "jc-business-studies-government-will-spend-60-million-department",
+  "questionText": "The Government will spend €60 million in the Department of Justice and Equality to recruit additional Gardaí in 2019. State one example of expenditure in the Government Departments below:",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "News extract",
+   "title": "Question 13: the extract from The Journal, October 2018",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.115,
+      0.563,
+      0.514,
+      0.642
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Question 13: the table of government departments to complete",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.112,
+       0.738,
+       0.888,
+       0.875
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "health",
+    "kind": "point",
+    "verbatim": "Health — Building of hospitals",
+    "marks": null
+   },
+   {
+    "id": "education-skills",
+    "kind": "point",
+    "verbatim": "Education and Skills — Teacher’s salaries",
+    "marks": null
+   },
+   {
+    "id": "transport-tourism-sport",
+    "kind": "point",
+    "verbatim": "Transport, Tourism and Sport — Promote Ireland abroad",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q14",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2019 CL Q14",
+  "topicId": "jc-business-studies-1-13",
+  "conceptId": "jc-business-studies-complete-trading-account-blake-ltd-year",
+  "questionText": "Complete the trading account of Blake Ltd for the year ended 31/12/2018:",
+  "practiceNotes": [
+   "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Trading account",
+   "title": "Question 14: the trading account to complete",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.087,
+      0.11,
+      0.855,
+      0.438
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 14: the marking scheme's completed trading account",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.087,
+       0.522,
+       0.807,
+       0.855
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2019 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "purchases-450-000-525",
+    "kind": "criterion",
+    "verbatim": "Purchases 450,000 525,000",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "cost-sales-410-000",
+    "kind": "criterion",
+    "verbatim": "Cost of sales 410,000 O.F",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "gross-profit-440-000",
+    "kind": "criterion",
+    "verbatim": "Gross profit 440,000 O.F",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q15",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2019 CL Q15",
+  "topicId": "jc-business-studies-0-0",
+  "conceptId": "jc-business-studies-classify-each-item-expenditure-as-need",
+  "questionText": "Food\nNeed\nWant\nHolidays\nNeed\nWant\nClothing and Footwear\nNeed\nWant",
+  "stem": "The following items were identified as the main areas of expenditure for Irish consumers in 2018.\nClassify each item of expenditure as a need or a want.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Need",
+     "Want"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Need",
+     "Want"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Need",
+     "Want"
+    ]
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "food",
+    "kind": "point",
+    "verbatim": "Food — Need",
+    "marks": null
+   },
+   {
+    "id": "holidays",
+    "kind": "point",
+    "verbatim": "Holidays — Want",
+    "marks": null
+   },
+   {
+    "id": "clothing-footwear",
+    "kind": "point",
+    "verbatim": "Clothing and Footwear — Need",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-a-i",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(a)(i)",
+  "topicId": "jc-business-studies-2-2",
+  "conceptId": "jc-business-studies-new-chapter-award-winning-traditional-bookshop",
+  "questionText": "(a) New Chapter is an award winning traditional bookshop located in Tinahely, Co Wicklow.\nThe demand and supply curves for one of its books ‘The Great Irish Weather Book’ are shown in the diagram below.\nUse the above diagram to answer each of the following questions.\nWrite your answers in the spaces provided.\n(i) Indicate the quantity supplied of ‘The Great Irish Weather Book’ at €20.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 16(a): the demand and supply curves for ‘The Great Irish Weather Book’",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.086,
+      0.289,
+      0.781,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "80",
+    "kind": "point",
+    "verbatim": "80",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-a-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(a)(ii)",
+  "topicId": "jc-business-studies-2-2",
+  "conceptId": "jc-business-studies-new-chapter-award-winning-traditional-bookshop",
+  "questionText": "(a) New Chapter is an award winning traditional bookshop located in Tinahely, Co Wicklow.\nThe demand and supply curves for one of its books ‘The Great Irish Weather Book’ are shown in the diagram below.\nUse the above diagram to answer each of the following questions.\nWrite your answers in the spaces provided.\n(ii) Indicate the quantity demanded of ‘The Great Irish Weather Book’ at €8.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 16(a): the demand and supply curves for ‘The Great Irish Weather Book’",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.086,
+      0.289,
+      0.781,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "100",
+    "kind": "point",
+    "verbatim": "100",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-a-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(a)(iii)",
+  "topicId": "jc-business-studies-2-2",
+  "conceptId": "jc-business-studies-new-chapter-award-winning-traditional-bookshop",
+  "questionText": "(a) New Chapter is an award winning traditional bookshop located in Tinahely, Co Wicklow.\nThe demand and supply curves for one of its books ‘The Great Irish Weather Book’ are shown in the diagram below.\nUse the above diagram to answer each of the following questions.\nWrite your answers in the spaces provided.\n(iii) Indicate the equilibrium price of ‘The Great Irish Weather Book’.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 16(a): the demand and supply curves for ‘The Great Irish Weather Book’",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.086,
+      0.289,
+      0.781,
+      0.59
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "16",
+    "kind": "point",
+    "verbatim": "€16",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-a-iv",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(a)(iv)",
+  "topicId": "jc-business-studies-2-2",
+  "conceptId": "jc-business-studies-iv-impact-would-have-demand-books",
+  "questionText": "A reduction in the price of books\nIncreased demand for books in New Chapter\nDecreased demand for books in New Chapter\nAn increase in taxes (VAT)\nIncreased demand for books in New Chapter\nDecreased demand for books in New Chapter\nRoll out of broadband to all areas in Wicklow\nIncreased demand for books in New Chapter\nDecreased demand for books in New Chapter\nAn Eason’s store opening in the town\nIncreased demand for books in New Chapter\nDecreased demand for books in New Chapter",
+  "stem": "(a) New Chapter is an award winning traditional bookshop located in Tinahely, Co Wicklow.\n(iv) What impact would the following have on the demand for books in New Chapter?\nPlace a tick (✓) in the correct box.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Increased demand for books in New Chapter",
+     "Decreased demand for books in New Chapter"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Increased demand for books in New Chapter",
+     "Decreased demand for books in New Chapter"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Increased demand for books in New Chapter",
+     "Decreased demand for books in New Chapter"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "Increased demand for books in New Chapter",
+     "Decreased demand for books in New Chapter"
+    ]
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "reduction-price-books",
+    "kind": "point",
+    "verbatim": "A reduction in the price of books — Increased demand for books in New Chapter",
+    "marks": null
+   },
+   {
+    "id": "increase-taxes-vat",
+    "kind": "point",
+    "verbatim": "An increase in taxes (VAT) — Decreased demand for books in New Chapter",
+    "marks": null
+   },
+   {
+    "id": "roll-out-broadband-all",
+    "kind": "point",
+    "verbatim": "Roll out of broadband to all areas in Wicklow — Decreased demand for books in New Chapter",
+    "marks": null
+   },
+   {
+    "id": "easons-store-opening-town",
+    "kind": "point",
+    "verbatim": "An Eason’s store opening in the town — Decreased demand for books in New Chapter",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-a-v",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(a)(v)",
+  "topicId": "jc-business-studies-1-6",
+  "conceptId": "jc-business-studies-new-chapter-award-winning-traditional-bookshop",
+  "questionText": "(a) New Chapter is an award winning traditional bookshop located in Tinahely, Co Wicklow.\n(v) Investing in Information and Communication Technology (ICT) can bring many benefits to a local business like New Chapter.\nIllustrate how the business could use technology to its advantage.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "e-mail-speed-communication",
+    "kind": "anyN",
+    "verbatim": "E‐mail: Speed of communication to consumers / Website: Creation of New Chapter’s website to support sales online. / Social media: To help advertising. / EPOS/EFTPOS: To help with payment options. / EDI: To help with invoicing and ordering. / E‐readers: To show customers different methods of reading.",
+    "marks": 6,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "E‐mail: Speed of communication to consumers",
+      "Website: Creation of New Chapter’s website to support sales online.",
+      "Social media: To help advertising.",
+      "EPOS/EFTPOS: To help with payment options.",
+      "EDI: To help with invoicing and ordering.",
+      "E‐readers: To show customers different methods of reading."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-a-vi",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(a)(vi)",
+  "topicId": "jc-business-studies-1-6",
+  "conceptId": "jc-business-studies-new-chapter-award-winning-traditional-bookshop",
+  "questionText": "(a) New Chapter is an award winning traditional bookshop located in Tinahely, Co Wicklow.\n(vi) Outline two possible costs for New Chapter associated with investing in ICT.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "physical-hardware-costs-buying",
+    "kind": "anyN",
+    "verbatim": "Physical Hardware costs: Buying new computers. / Training: Cost of training staff in ICT procedures. / Maintenance: Running costs. / Software costs: Licenses and computer programs.",
+    "marks": 6,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Physical Hardware costs: Buying new computers.",
+      "Training: Cost of training staff in ICT procedures.",
+      "Maintenance: Running costs.",
+      "Software costs: Licenses and computer programs."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-b-i",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(b)(i)",
+  "topicId": "jc-business-studies-0-7",
+  "conceptId": "jc-business-studies-b-number-consumers-shopping-online-increasing",
+  "questionText": "(b) The number of consumers shopping online is increasing but it appears that many are still not confident about their consumer rights online. A recent survey indicated the following results:\n(i) Explain three things a good consumer should do when buying goods online.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Survey results",
+   "title": "Question 16(b): the survey of consumers shopping online",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.167,
+      0.124,
+      0.844,
+      0.39
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "security-consumers-should-look",
+    "kind": "anyN",
+    "verbatim": "Security: Consumers should look for the lock/padlock icon in the URL/password protection/encryption policies. / Payment options: Consumers should look out for secure payment options like PayPal and Verisign. / Cost options: Shop around, consumers should be informed and carry out research by checking comparison websites / the consumer should be fully aware of all extra costs associated with the company on this particular site e.g. delivery costs. / Product: Reviews/merchantable quality/safety/returns. / Legal: Consumers should be fully aware of the websites legal obligation regarding your personal data (GDPR).",
+    "marks": 9,
+    "group": {
+     "claimMax": 3,
+     "perOption": 3,
+     "options": [
+      "Security: Consumers should look for the lock/padlock icon in the URL/password protection/encryption policies.",
+      "Payment options: Consumers should look out for secure payment options like PayPal and Verisign.",
+      "Cost options: Shop around, consumers should be informed and carry out research by checking comparison websites / the consumer should be fully aware of all extra costs associated with the company on this particular site e.g. delivery costs.",
+      "Product: Reviews/merchantable quality/safety/returns.",
+      "Legal: Consumers should be fully aware of the websites legal obligation regarding your personal data (GDPR)."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-10"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-b-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(b)(ii)",
+  "topicId": "jc-business-studies-0-8",
+  "conceptId": "jc-business-studies-ii-friend-deirdre-deirdre22-has-ordered",
+  "questionText": "(ii) Your friend Deirdre (@deirdre22) has ordered a book online from a business in the European Union. Forty days have passed and the book has not arrived. Write a tweet to @deirdre22 to let her know what agency she should go to for help:",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Tweet",
+   "title": "Question 16(b)(ii): the tweet to write",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.178,
+      0.139,
+      0.849,
+      0.379
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "hi-deirdre-go-website",
+    "kind": "anyN",
+    "verbatim": "Hi Deirdre, go to the website of",
+    "marks": 3,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "European Consumer Centre Ireland (ECCI)",
+      "The Consumer Association of Ireland (CAI)",
+      "Competition and Consumer Protection Commission (CCPC)"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-c-i",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(c)(i)",
+  "topicId": "jc-business-studies-2-4",
+  "conceptId": "jc-business-studies-c-new-chapter-has-decided-diversify",
+  "questionText": "(c) New Chapter has decided to diversify and start selling take away coffee which is very much in demand by their customers and would also entice passers-by into the bookstore. They are concerned about a new proposal outlined below which appeared in a newspaper.\n(i) Outline two benefits of the proposed ‘latte levy’.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "News extract",
+   "title": "Question 16(c): the extract from The Irish Times, March 2018",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.134,
+      0.438,
+      0.867,
+      0.567
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "revenue-increase-government-tax",
+    "kind": "anyN",
+    "verbatim": "Revenue: Increase in government tax revenue. / Environment: The increased cost may encourage consumers to use re‐usable cups.",
+    "marks": 6,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "Revenue: Increase in government tax revenue.",
+      "Environment: The increased cost may encourage consumers to use re‐usable cups."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-c-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(c)(ii)",
+  "topicId": "jc-business-studies-0-9",
+  "conceptId": "jc-business-studies-ii-consumers-can-act-ethically-purchasing",
+  "questionText": "(ii) Consumers can act ethically by purchasing a reusable coffee cup. Explain one other step a consumer could take to be more ethical in their purchasing decisions.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "fairtrade-e-g-consumers",
+    "kind": "anyN",
+    "verbatim": "Fairtrade e.g. consumers should buy products from companies that pay producers a fair price. / Cheap alternatives e.g. avoid purchasing from shops that get their products from ‘sweatshops’. / Recyclable products e.g. when purchasing a product, check that it can be recycled. / Environmentally friendly alternatives e.g. electric instead of petrol/diesel cars. / Factory farmed animals e.g. refuse to purchase products produced in this manner.",
+    "marks": 3,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Fairtrade e.g. consumers should buy products from companies that pay producers a fair price.",
+      "Cheap alternatives e.g. avoid purchasing from shops that get their products from ‘sweatshops’.",
+      "Recyclable products e.g. when purchasing a product, check that it can be recycled.",
+      "Environmentally friendly alternatives e.g. electric instead of petrol/diesel cars.",
+      "Factory farmed animals e.g. refuse to purchase products produced in this manner."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q16-c-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2019 CL Q16(c)(iii)",
+  "topicId": "jc-business-studies-0-10",
+  "conceptId": "jc-business-studies-iii-there-has-been-large-increase",
+  "questionText": "(iii) There has been a large increase in consumers using contactless transactions to pay for goods and services. Outline one advantage and one disadvantage to the consumer of using contactless payments.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "News extract",
+   "title": "Question 16(c)(iii): the extract from The Irish Times, November 2018",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.182,
+      0.324,
+      0.778,
+      0.426
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage",
+    "kind": "anyN",
+    "verbatim": "Advantage:",
+    "marks": 3,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "It is safer as it eliminates the need to carry cash.",
+      "Quicker/more convenient than going to an ATM or using cash.",
+      "Easier, just tap your card against the reader to pay in seconds."
+     ]
+    }
+   },
+   {
+    "id": "disadvantage",
+    "kind": "anyN",
+    "verbatim": "Disadvantage:",
+    "marks": 3,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "There is a risk if the card is stolen as it can be used without a PIN.",
+      "Only a €30 spending limit.",
+      "Cost of each transaction."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-8"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q17-a-i-a-ii-a-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2019 CL Q17(a)(i)–(iii)",
+  "topicId": "jc-business-studies-1-12",
+  "conceptId": "jc-business-studies-food2go-ltd-fast-food-retailer-operates",
+  "questionText": "(a) Food2Go Ltd is a fast food retailer which operates in 10 locations in Dublin. Complete the Analysed Cash Book of Food2Go Ltd for the month of May from the information provided below and balance the account.\n(ii) How much money is in the Food2Go Ltd bank account at the end of the month?\n(iii) Post all totals and balances from the analysed cash book of Food2Go Ltd to the relevant ledger accounts below.",
+  "practiceNotes": [
+   "(a)(i) to (iii): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Transactions",
+   "title": "Question 17(a): the transactions of Food2Go Ltd for May",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.145,
+      0.176,
+      0.855,
+      0.408
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The table this question works on, exactly as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Analysed Cash Book",
+    "title": "Question 17(a)(i): the analysed cash book to complete",
+    "pages": [
+     15
+    ],
+    "regions": [
+     {
+      "p": 15,
+      "r": [
+       0.091,
+       0.061,
+       0.716,
+       0.886
+      ],
+      "rotate": 90
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+   },
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 17(a)(i)-(ii): the marking scheme's completed analysed cash book",
+    "pages": [
+     13
+    ],
+    "regions": [
+     {
+      "p": 13,
+      "r": [
+       0.062,
+       0.158,
+       0.891,
+       0.769
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2019 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   },
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Ledger",
+    "title": "Question 17(a)(iii): the ledger accounts to complete (first page)",
+    "pages": [
+     16
+    ],
+    "regions": [
+     {
+      "p": 16,
+      "r": [
+       0.147,
+       0.118,
+       0.853,
+       0.833
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+   },
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Ledger",
+    "title": "Question 17(a)(iii): the ledger accounts to complete (second page)",
+    "pages": [
+     17
+    ],
+    "regions": [
+     {
+      "p": 17,
+      "r": [
+       0.147,
+       0.071,
+       0.853,
+       0.786
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+   },
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 17(a)(iii): the marking scheme's ledger accounts (first page)",
+    "pages": [
+     14
+    ],
+    "regions": [
+     {
+      "p": 14,
+      "r": [
+       0.124,
+       0.123,
+       0.876,
+       0.636
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2019 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   },
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 17(a)(iii): the marking scheme's ledger accounts (second page)",
+    "pages": [
+     15
+    ],
+    "regions": [
+     {
+      "p": 15,
+      "r": [
+       0.157,
+       0.064,
+       0.876,
+       0.476
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2019 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 40,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "date",
+    "kind": "point",
+    "verbatim": "Date",
+    "marks": 1,
+    "contextNote": "16 figures @ 1m (no marks for totals of columns) + 1m for date + 1m for details"
+   },
+   {
+    "id": "details",
+    "kind": "point",
+    "verbatim": "Details",
+    "marks": 1
+   },
+   {
+    "id": "dr",
+    "kind": "criterion",
+    "verbatim": "Dr",
+    "parts": [
+     {
+      "id": "01-05-capital-21",
+      "verbatim": "01/05 Capital 21,500 21,500",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "04-05-sales-13",
+      "verbatim": "04/05 Sales 13,620 O.F 12,000 1,620",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "01-06-balance-b",
+      "verbatim": "01/06 Balance b/d 22,244 O.F",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "contextNote": "Date Details Bank Sales VAT Capital"
+   },
+   {
+    "id": "cr",
+    "kind": "criterion",
+    "verbatim": "Cr",
+    "parts": [
+     {
+      "id": "06-05-wages-3",
+      "verbatim": "06/05 Wages 3,000 3,000",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "15-05-purchases-6",
+      "verbatim": "15/05 Purchases 6,356 O.F 5,600 756",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3
+      ]
+     },
+     {
+      "id": "23-05-electricity-670",
+      "verbatim": "23/05 Electricity 670 670",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "27-05-wages-2",
+      "verbatim": "27/05 Wages 2,850 2,850",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "31-05-balance-c",
+      "verbatim": "31/05 Balance c/d 22,244 O.F",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "marks": 10,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "contextNote": "Date Details Bank Purchases VAT Wages Electricity"
+   },
+   {
+    "id": "22-244-o-f",
+    "kind": "point",
+    "verbatim": "€22,244 O.F",
+    "marks": 3
+   },
+   {
+    "id": "dates",
+    "kind": "point",
+    "verbatim": "Dates",
+    "marks": 1,
+    "contextNote": "Allow 1m for Dates"
+   },
+   {
+    "id": "vat-c",
+    "kind": "criterion",
+    "verbatim": "VAT a/c",
+    "parts": [
+     {
+      "id": "vat-c",
+      "verbatim": "VAT a/c",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "purchases-756-o-f",
+      "verbatim": "Purchases 756 O.F",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "sales-1-620-o",
+      "verbatim": "Sales 1,620 O.F",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "balance-c-d-864",
+      "verbatim": "Balance c/d 864 O.F",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "balance-b-d-864",
+      "verbatim": "Balance b/d 864 O.F",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "capital-c",
+    "kind": "criterion",
+    "verbatim": "Capital a/c",
+    "parts": [
+     {
+      "id": "capital-c",
+      "verbatim": "Capital a/c",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "bank-cash-21-500",
+      "verbatim": "Bank/Cash 21,500",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "purchases-c",
+    "kind": "criterion",
+    "verbatim": "Purchases a/c",
+    "parts": [
+     {
+      "id": "purchases-c",
+      "verbatim": "Purchases a/c",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "bank-cash-5-600",
+      "verbatim": "Bank/Cash 5,600",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "electricity-c",
+    "kind": "criterion",
+    "verbatim": "Electricity a/c",
+    "parts": [
+     {
+      "id": "electricity-c",
+      "verbatim": "Electricity a/c",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "bank-cash-670",
+      "verbatim": "Bank/Cash 670",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "wages-c",
+    "kind": "criterion",
+    "verbatim": "Wages a/c",
+    "parts": [
+     {
+      "id": "wages-c",
+      "verbatim": "Wages a/c",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "bank-cash-5-850",
+      "verbatim": "Bank/Cash 5,850",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ]
+     }
+    ],
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "sales-c",
+    "kind": "criterion",
+    "verbatim": "Sales a/c",
+    "parts": [
+     {
+      "id": "sales-c",
+      "verbatim": "Sales a/c",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "bank-cash-12-000",
+      "verbatim": "Bank/Cash 12,000",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ],
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   13,
+   14,
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q17-b-i",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2019 CL Q17(b)(i)",
+  "topicId": "jc-business-studies-1-5",
+  "conceptId": "jc-business-studies-b-i-food2go-ltd-has-impact",
+  "questionText": "(b)(i) Food2Go Ltd has an impact on the local area in which it operates.\nOutline two contributions Food2Go Ltd makes to the area.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "provides-employment-jobs-their",
+    "kind": "anyN",
+    "verbatim": "Provides employment/jobs in their local area. / Likelihood of increased sales in neighbouring businesses. / Pays local rent and rates which are then used in their locality. / Gives sponsorship to local teams e.g. local GAA teams. / Can sponsor certain local amenities/events e.g. local playground/ tidy towns.",
+    "marks": 4,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Provides employment/jobs in their local area.",
+      "Likelihood of increased sales in neighbouring businesses.",
+      "Pays local rent and rates which are then used in their locality.",
+      "Gives sponsorship to local teams e.g. local GAA teams.",
+      "Can sponsor certain local amenities/events e.g. local playground/ tidy towns."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q17-b-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2019 CL Q17(b)(ii)",
+  "topicId": "jc-business-studies-2-4",
+  "conceptId": "jc-business-studies-ii-food2go-ltd-pays-vat-at",
+  "questionText": "(ii) Food2Go Ltd pays VAT at the new rate of 13.5% following the increase in VAT rates announced in Budget 2019 for the hospitality sector. Complete the blanks below:\nVAT stands for V _____________ A_____________ T_____________\nVAT is charged on _____________ and _____________\nVAT is a source of income for _____________",
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "vat-stands-value-added",
+    "kind": "point",
+    "verbatim": "VAT stands for Value Added Tax",
+    "marks": 3
+   },
+   {
+    "id": "vat-charged-goods-services",
+    "kind": "criterion",
+    "verbatim": "VAT is charged on goods and services",
+    "parts": [
+     {
+      "id": "goods",
+      "verbatim": "goods",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "services",
+      "verbatim": "services",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ],
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "vat-source-income-government",
+    "kind": "point",
+    "verbatim": "VAT is a source of income for government",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q17-b-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2019 CL Q17(b)(iii)",
+  "topicId": "jc-business-studies-2-4",
+  "conceptId": "jc-business-studies-iii-food2go-ltd-also-pays-corporation",
+  "questionText": "(iii) Food2Go Ltd also pays corporation tax (a tax on company profits). Ireland has a low rate of corporation tax at 12.5%.\nExplain one benefit to Ireland of having a low corporation tax rate.",
+  "kind": "question",
+  "totalMarks": 7,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "it-attracts-foreign-transnationals",
+    "kind": "point",
+    "verbatim": "It attracts foreign transnationals (FDI) to set up in Ireland. These companies provide employment opportunities for Irish workers/this will increase tax revenue for the Irish Government.",
+    "marks": 7
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-2-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q18-a-i",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2019 CL Q18(a)(i)",
+  "topicId": "jc-business-studies-1-3",
+  "conceptId": "jc-business-studies-i-differentiate-between-volunteering-employment-answering",
+  "questionText": "An employee is entitled to a fair days pay.\nTrue\nFalse\nA volunteer gets paid.\nTrue\nFalse\nAn employee has legal rights.\nTrue\nFalse\nA volunteer must have a third level qualification.\nTrue\nFalse",
+  "stem": "(a) Mary and her husband John live in Lanesboro, Co. Longford. Mary is a pilot with Ryanair. Her husband John is currently unemployed, but volunteers in the local community.\n(i) Differentiate between volunteering and employment by answering true or false to each of the following statements. Place a tick (✓) in the correct box.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Notice",
+   "title": "Question 18(a): the Volunteer Ireland notice",
+   "pages": [
+    19
+   ],
+   "regions": [
+    {
+     "p": 19,
+     "r": [
+      0.14,
+      0.16,
+      0.878,
+      0.327
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "employee-entitled-fair-days",
+    "kind": "point",
+    "verbatim": "An employee is entitled to a fair days pay. — True",
+    "marks": null
+   },
+   {
+    "id": "volunteer-gets-paid",
+    "kind": "point",
+    "verbatim": "A volunteer gets paid. — False",
+    "marks": null
+   },
+   {
+    "id": "employee-has-legal-rights",
+    "kind": "point",
+    "verbatim": "An employee has legal rights. — True",
+    "marks": null
+   },
+   {
+    "id": "volunteer-must-have-third",
+    "kind": "point",
+    "verbatim": "A volunteer must have a third level qualification. — False",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q18-a-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2019 CL Q18(a)(ii)",
+  "topicId": "jc-business-studies-1-3",
+  "conceptId": "jc-business-studies-ii-john-volunteers-local-community-outline",
+  "questionText": "(ii) John volunteers in the local community. Outline the benefits of volunteering for John.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "it-will-boost-johns",
+    "kind": "anyN",
+    "verbatim": "It will boost John’s personal satisfaction/ morale/ wellbeing. / John could create a better C.V. which could improve his job prospects in the future. / John can gain valuable experience and learn new skills. / John can develop new friendships from this experience. / By working with people from different cultures and backgrounds / It could help John become more respectful and tolerant of other beliefs.",
+    "marks": 6,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "It will boost John’s personal satisfaction/ morale/ wellbeing.",
+      "John could create a better C.V. which could improve his job prospects in the future.",
+      "John can gain valuable experience and learn new skills.",
+      "John can develop new friendships from this experience.",
+      "By working with people from different cultures and backgrounds",
+      "It could help John become more respectful and tolerant of other beliefs."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q18-a-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2019 CL Q18(a)(iii)",
+  "topicId": "jc-business-studies-1-4",
+  "conceptId": "jc-business-studies-iii-mary-enjoys-her-job-ryanair",
+  "questionText": "(iii) Mary enjoys her job with Ryanair but is concerned about industrial relations issues.\nOutline two rights and two responsibilities Ryanair has as an employer.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "News extract",
+   "title": "Question 18(a)(iii): the extract from The Irish Times, August 2018",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.209,
+      0.093,
+      0.789,
+      0.205
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rights-as-employer",
+    "kind": "anyN",
+    "verbatim": "Rights as an employer:",
+    "marks": 6,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "To run a business as they see fit within employment legislation.",
+      "To hire the most suitable and qualified people to fill the vacancies that may arise.",
+      "To dismiss or take other appropriate action against employees due to their conduct or standard of work.",
+      "To expect employees to behave in an environmentally friendly way.",
+      "To expect that their employees will be loyal.",
+      "To expect that their employees will respect the property of the employer."
+     ]
+    }
+   },
+   {
+    "id": "responsibilities-as-employer",
+    "kind": "anyN",
+    "verbatim": "Responsibilities as an employer:",
+    "marks": 6,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "To pay a fair day’s pay for a fair day’s work.",
+      "To treat all employees equally and not to discriminate in any way.",
+      "To operate a healthy and safe working environment.",
+      "To give all their employees a written contract of employment.",
+      "To promote policies for sustainable developments.",
+      "To pay a fair price for materials and to pay suppliers on time."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q18-b",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2019 CL Q18(b)",
+  "topicId": "jc-business-studies-0-6",
+  "conceptId": "jc-business-studies-b-marys-position-ryanair-earns-her",
+  "questionText": "(b) Mary’s position with Ryanair earns her a monthly wage of €7,000 and she earned overtime of €600 in May. She pays PAYE at the rate of 40% and has a monthly tax credit of €275. She pays PRSI at 4% and USC at 5.5%.\nUsing the details above, complete Mary’s payslip for 31/05/2019.",
+  "practiceNotes": [
+   "(b): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Payslip",
+   "title": "Question 18(b): the payslip and workings boxes to complete",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.134,
+      0.161,
+      0.915,
+      0.795
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 18(b): the marking scheme's completed payslip and workings",
+    "pages": [
+     19
+    ],
+    "regions": [
+     {
+      "p": 19,
+      "r": [
+       0.134,
+       0.093,
+       0.915,
+       0.527
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2019 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "date-31-05-2019",
+    "kind": "criterion",
+    "verbatim": "Date: 31/05/2019",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "basic-wage-7-000",
+    "kind": "point",
+    "verbatim": "Basic Wage €7,000",
+    "marks": 1
+   },
+   {
+    "id": "overtime-600",
+    "kind": "point",
+    "verbatim": "Overtime €600",
+    "marks": 1
+   },
+   {
+    "id": "gross-pay-7-600",
+    "kind": "criterion",
+    "verbatim": "Gross Pay €7,600",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "paye-2-765-o",
+    "kind": "criterion",
+    "verbatim": "PAYE €2,765 O.F",
+    "marks": 4,
+    "contextNote": "PAYE workings box:\n7,600 × 40% [1m] = 3,040 [1m] – 275 [1m] tax credit",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "id": "prsi-304-o-f",
+    "kind": "criterion",
+    "verbatim": "PRSI €304 O.F",
+    "marks": 2,
+    "contextNote": "PRSI workings box:\n€7,600 × 4% [1m]",
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "usc-418-o-f",
+    "kind": "criterion",
+    "verbatim": "USC €418 O.F",
+    "marks": 2,
+    "contextNote": "USC workings box:\n€7,600 × 5.5% [1m]",
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "total-deductions-3-487",
+    "kind": "criterion",
+    "verbatim": "Total Deductions €3,487 O.F",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "net-pay-4-113",
+    "kind": "criterion",
+    "verbatim": "Net Pay €4,113 O.F",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q18-c-i",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2019 CL Q18(c)(i)",
+  "topicId": "jc-business-studies-2-8",
+  "conceptId": "jc-business-studies-i-indicate-each-case-whether-change",
+  "questionText": "Unemployment\nGood Trend\nBad Trend\nEconomic growth\nGood Trend\nBad Trend",
+  "stem": "(c) Given that Mary’s husband John is unemployed, she is interested in finding out how the economy is doing. On the graph below, the economic indicators for unemployment and economic growth are shown for Ireland for 2017 and 2018.\n(i) Indicate in each case whether the change in the indicators is a good or bad trend for the Irish Economy. Tick (✓) the correct box below.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Good Trend",
+     "Bad Trend"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Good Trend",
+     "Bad Trend"
+    ]
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 18(c): the economic indicators for Ireland, 2017 and 2018",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.189,
+      0.127,
+      0.812,
+      0.396
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "unemployment",
+    "kind": "point",
+    "verbatim": "Unemployment — Good Trend",
+    "marks": null
+   },
+   {
+    "id": "economic-growth",
+    "kind": "point",
+    "verbatim": "Economic growth — Bad Trend",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   20
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q18-c-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2019 CL Q18(c)(ii)",
+  "topicId": "jc-business-studies-2-8",
+  "conceptId": "jc-business-studies-c-given-marys-husband-john-unemployed",
+  "questionText": "(c) Given that Mary’s husband John is unemployed, she is interested in finding out how the economy is doing. On the graph below, the economic indicators for unemployment and economic growth are shown for Ireland for 2017 and 2018.\n(ii) Explain the impact of the above trend in unemployment on individuals like John and on the economy.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Graph",
+   "title": "Question 18(c): the economic indicators for Ireland, 2017 and 2018",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.189,
+      0.127,
+      0.812,
+      0.396
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "impact-individuals",
+    "kind": "anyN",
+    "verbatim": "Impact on individuals:",
+    "marks": 2,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Earning a regular income will help individuals like John to pay bills.",
+      "There will be more disposable income helping individuals like John to buy luxury goods.",
+      "It will be easier for individuals like John to find a job which will improve their standard of living."
+     ]
+    }
+   },
+   {
+    "id": "impact-economy",
+    "kind": "anyN",
+    "verbatim": "Impact on the economy:",
+    "marks": 2,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "There will be an Increase in tax revenue for the government",
+      "The Irish Government will need to spend less on social welfare payments for the unemployed.",
+      "It could provide more funds for an increase in capital spending by the government."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   20
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-2-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q2-i-ii-iii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2019 CL Q2(i)–(iii)",
+  "topicId": "jc-business-studies-2-6",
+  "conceptId": "jc-business-studies-answer-true-false-each-statements-about",
+  "questionText": "(i) Companies have access to bigger markets.\nTrue\nFalse\n(ii) Consumers have less choice.\nTrue\nFalse\n(iii) Increased trade leads to increased pollution.\nTrue\nFalse",
+  "stem": "Answer true or false to each of the following statements about globalisation by placing a tick (✓) in the correct box.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "i-companies-have-access",
+    "kind": "point",
+    "verbatim": "(i) Companies have access to bigger markets. — True",
+    "marks": null
+   },
+   {
+    "id": "ii-consumers-have-less",
+    "kind": "point",
+    "verbatim": "(ii) Consumers have less choice. — False",
+    "marks": null
+   },
+   {
+    "id": "iii-increased-trade-leads",
+    "kind": "point",
+    "verbatim": "(iii) Increased trade leads to increased pollution. — True",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-10"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q3",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2019 CL Q3",
+  "topicId": "jc-business-studies-1-11",
+  "conceptId": "jc-business-studies-suggest-suitable-source-finance-make-consumer",
+  "questionText": "Suggest a suitable source of finance to make the following consumer purchases.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Question 3: the table of purchases to complete",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.087,
+      0.112,
+      0.863,
+      0.248
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "house",
+    "kind": "point",
+    "verbatim": "House — Mortgage/Long term loan",
+    "marks": null
+   },
+   {
+    "id": "car",
+    "kind": "point",
+    "verbatim": "Car — Hire Purchase/Medium term loan",
+    "marks": null
+   },
+   {
+    "id": "groceries",
+    "kind": "point",
+    "verbatim": "Groceries — Credit card/Bank overdraft",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-business-studies-0-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q4",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2019 CL Q4",
+  "topicId": "jc-business-studies-0-4",
+  "conceptId": "jc-business-studies-gerard-21-years-age-has-recently",
+  "questionText": "Gerard is 21 years of age and has recently passed his driving test. He has now purchased an old car and needs to insure it.\nOutline two factors that the insurance company will take into account when calculating the cost of Gerard’s car insurance.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "gerard-young-gerard-21",
+    "kind": "point",
+    "verbatim": "Gerard is young/Gerard is 21 years of age.",
+    "marks": null
+   },
+   {
+    "id": "previous-claims-has-gerard",
+    "kind": "point",
+    "verbatim": "Previous claims: Has Gerard had any accidents before?",
+    "marks": null
+   },
+   {
+    "id": "penalty-points-has-gerard",
+    "kind": "point",
+    "verbatim": "Penalty points: Has Gerard received any penalty points so far?",
+    "marks": null
+   },
+   {
+    "id": "gerards-car-old",
+    "kind": "point",
+    "verbatim": "Gerard’s car is old.",
+    "marks": null
+   },
+   {
+    "id": "type-insurance-cover-third",
+    "kind": "point",
+    "verbatim": "Type of insurance cover: third party/third party fire and theft/comprehensive.",
+    "marks": null
+   },
+   {
+    "id": "make-model-gerards-car",
+    "kind": "point",
+    "verbatim": "What make and model is Gerard’s car?",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q5",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2019 CL Q5",
+  "topicId": "jc-business-studies-1-10",
+  "conceptId": "jc-business-studies-using-information-given-invoice-extract-below",
+  "questionText": "Using the information given on the invoice extract below, complete the blank boxes.",
+  "practiceNotes": [
+   "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Invoice extract",
+   "title": "Question 5: the invoice extract to complete",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.229,
+      0.63,
+      0.724,
+      0.829
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The blank form this question asks you to complete, exactly as the examination printed it."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "marking-scheme",
+    "documentKind": "scheme",
+    "displayInline": true,
+    "label": "ORIGINAL MARKING GUIDANCE",
+    "title": "Question 5: the marking scheme's completed invoice extract",
+    "pages": [
+     5
+    ],
+    "regions": [
+     {
+      "p": 5,
+      "r": [
+       0.229,
+       0.086,
+       0.747,
+       0.282
+      ]
+     }
+    ],
+    "sourceFileid": "JC042CLP000EV",
+    "attribution": "SEC Junior Cycle Business Studies 2019 Common Level marking scheme — © State Examinations Commission.",
+    "presentationNote": "The marking scheme's completed form for this part, with its marks, as printed."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "trade-discount-12-3",
+    "kind": "criterion",
+    "verbatim": "Trade discount (12%) (3,000)",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "subtotal-22-000-o",
+    "kind": "point",
+    "verbatim": "Subtotal 22,000 O.F",
+    "marks": 1
+   },
+   {
+    "id": "vat-23-5-060",
+    "kind": "criterion",
+    "verbatim": "VAT (23%) 5,060 O.F",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "total-including-vat-27",
+    "kind": "point",
+    "verbatim": "Total (including VAT) 27,060 O.F",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q6",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2019 CL Q6",
+  "topicId": "jc-business-studies-1-8",
+  "conceptId": "jc-business-studies-factors-business-should-consider-when-deciding",
+  "questionText": "Explain two factors that a business should consider when deciding on the selling price for a product.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "production-costs-cost-making",
+    "kind": "point",
+    "verbatim": "Production costs/ the cost of making the product/the cost of labour/cost of raw materials/cost of selling/advertising the product.",
+    "marks": null
+   },
+   {
+    "id": "price-competing-products-it",
+    "kind": "point",
+    "verbatim": "Price of competing products/it is important to look at and compare competitor’s prices.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q7",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2019 CL Q7",
+  "topicId": "jc-business-studies-1-0",
+  "conceptId": "jc-business-studies-indicate-whether-organisations-listed-below-financial",
+  "questionText": "Intel Ireland\nFinancial\nSocial\nFocus Ireland\nFinancial\nSocial\nBank of Ireland\nFinancial\nSocial",
+  "stem": "Indicate whether the organisations listed below are a financial enterprise or a social enterprise by placing a tick (✓) in the correct box:",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Financial",
+     "Social"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Financial",
+     "Social"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Financial",
+     "Social"
+    ]
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "intel-ireland",
+    "kind": "point",
+    "verbatim": "Intel Ireland — Financial",
+    "marks": null
+   },
+   {
+    "id": "focus-ireland",
+    "kind": "point",
+    "verbatim": "Focus Ireland — Social",
+    "marks": null
+   },
+   {
+    "id": "bank-ireland",
+    "kind": "point",
+    "verbatim": "Bank of Ireland — Financial",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q8",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2019 CL Q8",
+  "topicId": "jc-business-studies-2-7",
+  "conceptId": "jc-business-studies-benefits-membership-european-union-ireland",
+  "questionText": "Identify two benefits of membership of the European Union for Ireland.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "access-grants-e-g",
+    "kind": "point",
+    "verbatim": "Access to grants e.g. the EU gives grants to Ireland to improve infrastructure/helps the farming and fisheries industries.",
+    "marks": null
+   },
+   {
+    "id": "free-movement-labour-capital",
+    "kind": "point",
+    "verbatim": "Free movement of labour/capital/services within EU countries e.g. EU workers can fill labour shortages in Ireland and Irish workers can work within the EU without restrictions.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-business-studies-2019-cl-q9-i-ii",
+  "subjectId": "jc-business-studies",
+  "year": 2019,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2019 CL Q9(i)–(ii)",
+  "topicId": "jc-business-studies-2-6",
+  "conceptId": "jc-business-studies-figures-irelands-exports-imports-goods-shown",
+  "questionText": "The figures for Ireland’s exports and imports of goods are shown below.\n(i) Using the above information calculate Ireland’s balance of trade.\n(ii) Give one reason why international trade is important for Ireland.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Exports and imports",
+   "title": "Question 9: Ireland’s exports and imports of goods",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.285,
+      0.111,
+      0.715,
+      0.188
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Business Studies 2019 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The diagram this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "questionTotal"
+  },
+  "rows": [
+   {
+    "id": "44-billion",
+    "kind": "point",
+    "verbatim": "€ 44 billion",
+    "marks": null,
+    "contextNote": "€123b ‐ €79b"
+   },
+   {
+    "id": "access-larger-markets-increases",
+    "kind": "point",
+    "verbatim": "Access to larger markets which increases Ireland’s exports to other countries.",
+    "marks": null
+   },
+   {
+    "id": "international-trade-increases-tax",
+    "kind": "point",
+    "verbatim": "International trade increases tax revenue for the Irish Government.",
+    "marks": null
+   },
+   {
+    "id": "employment-ireland-increases-reduces",
+    "kind": "point",
+    "verbatim": "Employment in Ireland increases which reduces social welfare expenditure by the Irish Government.",
+    "marks": null
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]

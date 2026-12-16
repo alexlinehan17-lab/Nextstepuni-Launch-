@@ -45,6 +45,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2024: { cards: 35, questions: SECTIONS },
   2023: { cards: 36, questions: SECTIONS },
   2022: { cards: 39, questions: SECTIONS },
+  2019: { cards: 36, questions: SECTIONS },
 };
 // The papers are not in the repository (.gitignore): the census is read only where they are on disk.
 const hasPyMuPDF = (() => { try { execFileSync('python3', ['-c', 'import fitz'], { stdio: 'ignore' }); return true; } catch { return false; } })();
@@ -115,6 +116,9 @@ describe('Junior Cycle Business Studies deck', () => {
     expect(tables.map(card => card.id).filter(id => id.includes('-2022-')).sort()).toEqual(['jc-business-studies-2022-cl-q10',
       'jc-business-studies-2022-cl-q14', 'jc-business-studies-2022-cl-q16-a-ii', 'jc-business-studies-2022-cl-q16-c-iii',
       'jc-business-studies-2022-cl-q16-c-iv', 'jc-business-studies-2022-cl-q18-a-i', 'jc-business-studies-2022-cl-q18-b-i']);
+    expect(tables.map(card => card.id).filter(id => id.includes('-2019-')).sort()).toEqual(['jc-business-studies-2019-cl-q15',
+      'jc-business-studies-2019-cl-q16-a-iv', 'jc-business-studies-2019-cl-q18-a-i', 'jc-business-studies-2019-cl-q18-c-i',
+      'jc-business-studies-2019-cl-q2-i-ii-iii', 'jc-business-studies-2019-cl-q7']);
     // A heading printed one word over the other ("Visible" over "Export") is still one of the row's columns.
     const trade = authored.find(c => c.id === 'jc-business-studies-2025-cl-q18-b-i')!;
     expect(trade.rows.map(row => String(row.verbatim).split(' — ')[1])).toEqual(['Visible Export', 'Invisible Import', 'Visible Import']);
@@ -265,6 +269,24 @@ print(json.dumps(sorted(k[2] for k in parts if k[0] == 6)))
     // Q17(a)-(b): every line of both completed forms claimed by itself, 17 + 24 marks.
     const accounts = authored.find(c => c.id === 'jc-business-studies-2022-cl-q17-a-b')!;
     expect(accounts.rows.flatMap(row => row.parts ?? []).reduce((sum, part) => sum + part.marks, 0)).toBe(41);
+  });
+
+  // 2019 (batch 6): two more ways the scheme prints an answer that jc_business_cards.py now reads, each Business-only.
+  it('2019: answers printed as a bare numbered list, and two-line column heads printed as two blocks', async () => {
+    const built = await loadCards('jc-business-studies', 'common');
+    const answers = (id: string) => built.find(c => c.id === id)!.rows.map(row => String(row.verbatim).split(' — ')[1]);
+    // Q15: the scheme prints only "(i) Need (ii) Want (iii) Need"; numbered_answers pairs them with the paper's rows
+    // in printed order, and paper_order checks the card keeps that order.
+    expect(answers('jc-business-studies-2019-cl-q15')).toEqual(['Need', 'Want', 'Need']);
+    // Q16(a)(iv): "Decreased demand for" over "books in New Chapter" is printed as two blocks; read as one head.
+    expect(answers('jc-business-studies-2019-cl-q16-a-iv')).toEqual(['Increased demand for books in New Chapter',
+      'Decreased demand for books in New Chapter', 'Decreased demand for books in New Chapter',
+      'Decreased demand for books in New Chapter']);
+    // Q17(a)(i)-(iii): one card, since (ii) reads the balance (i) works out and (iii) posts (i)'s totals; the cash
+    // book's 16 figures and the ledgers' names and figures each claimed by itself, 34 marks of the card's 40.
+    const accounts = authored.find(c => c.id === 'jc-business-studies-2019-cl-q17-a-i-a-ii-a-iii')!;
+    expect(accounts.rows.flatMap(row => row.parts ?? []).reduce((sum, part) => sum + part.marks, 0)).toBe(34);
+    expect(accounts.totalMarks).toBe(40);
   });
 
   it('a card whose answer is the scheme\'s own print carries it, with a note marked as ours', async () => {

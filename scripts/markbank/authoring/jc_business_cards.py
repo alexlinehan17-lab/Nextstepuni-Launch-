@@ -304,6 +304,15 @@ def heading_places(words, columns):
                     and abs(min(w[0] for w in ws1) - min(w[0] for w in ws2)) < 20:
                 cands[col].append(((min(w[0] for w in ws1 + ws2) + max(w[2] for w in ws1 + ws2)) / 2,
                                    min(w[1] for w in ws1)))
+        # the same, where the two lines are printed as two blocks ("Decreased demand for" over "books in New
+        # Chapter", 2019 Q16(a)(iv)): the second line lies directly under the first, at the same left edge
+        for k1, ws1 in lines.items():
+            for k2, ws2 in lines.items():
+                if ' ' in col and k1[0] != k2[0] and texts[k1] + texts[k2] == norm(col) \
+                        and 0 < min(w[1] for w in ws2) - min(w[1] for w in ws1) < 20 \
+                        and abs(min(w[0] for w in ws1) - min(w[0] for w in ws2)) < 20:
+                    cands[col].append(((min(w[0] for w in ws1 + ws2) + max(w[2] for w in ws1 + ws2)) / 2,
+                                       min(w[1] for w in ws1)))
         # a two-word heading printed one word over the other ("Current" over "Revenue"): a pair stacked on a
         # shared centre
         if len(col.split()) == 2:
@@ -388,6 +397,27 @@ def under_answer(year, spec, heading):
         return None
     mine = [lt for lt in below(heads[heading]) if min(heads, key=lambda c: abs(heads[c][0] - lt[0])) == heading]
     return mine[0][2] if len(mine) == 1 else None
+
+
+def numbered_answers(year, spec):
+    """The answers the scheme prints as a numbered list with nothing else ("(i) Need (ii) Want (iii) Need", 2019
+    Q15), in printed order: each numeral on its own line, its answer on the next."""
+    with fitz.open(scheme_pdf(year)) as doc:
+        lines = [l.strip() for l in doc[spec['page'] - 1].get_text().split('\n') if l.strip()]
+    return [lines[i + 1] for i, l in enumerate(lines[:-1]) if re.fullmatch(r'\(([ivx]+)\)', l)]
+
+
+def paper_order(year, spec, statements):
+    """Whether the statements are printed on the paper's page in the card's order, top to bottom (the scheme's
+    numbered list pairs its answers with the paper's rows by order alone)."""
+    with fitz.open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/papers/{year}-cl-paper.pdf')) as doc:
+        page = doc[spec['paper'] - 1]
+        tops = []
+        for st in statements:
+            hits = [l['bbox'][1] for b in page.get_text('dict')['blocks'] for l in b.get('lines', [])
+                    if norm(''.join(sp['text'] for sp in l['spans'])) == norm(st)]
+            tops.append(hits[0] if len(hits) == 1 else None)
+    return None not in tops and tops == sorted(tops)
 
 
 def blank_answer(year, spec, statement):
@@ -586,13 +616,25 @@ def build(year):
             claims = [r['verbatim']] if r['kind'] != 'anyN' else list(r['group']['options'])
             matched = [c for c in claims if SEP in c]
             claims = [c for c in claims if SEP not in c]
+            if spec.get('numbered') and matched:
+                # the scheme's numbered list pairs with the paper's rows by order: the card keeps the paper's order
+                numbered = numbered_answers(year, spec['numbered'])
+                if not paper_order(year, spec['numbered'], [c.rsplit(SEP, 1)[0] for c in matched]):
+                    refusals.append(f'{cid}: the statements are not the paper\'s rows in printed order')
             for c in matched:
                 # A matching row: the statement is the paper's and its answer the scheme's, read either from the
                 # scheme's own line ("Small intestine E") or from the column its tick sits in.
                 statement, answer = c.rsplit(SEP, 1)
                 if not found(re.sub(r'^\((?:[a-z]|[ivx]+)\)\s*', '', statement), pforms):
                     refusals.append(f'{cid}: statement not in the paper: {statement[:80]}')
-                if spec.get('blanks'):
+                if spec.get('numbered'):
+                    k = sum(1 for r2 in spec['rows'][:spec['rows'].index(r)] for c2 in
+                            ([r2['verbatim']] if r2['kind'] != 'anyN' else r2['group']['options']) if SEP in c2) \
+                        + matched.index(c)
+                    word = numbered[k] if k < len(numbered) else None
+                    if word is None or norm(word) != norm(answer):
+                        refusals.append(f'{cid}: the scheme numbers {word!r} for this row, the card says {answer!r}: {statement[:60]}')
+                elif spec.get('blanks'):
                     word = blank_answer(year, spec['blanks'], statement)
                     if word is None or norm(word) != norm(answer):
                         refusals.append(f'{cid}: the scheme writes {word!r} on this blank, the card says {answer!r}: {statement[:60]}')
