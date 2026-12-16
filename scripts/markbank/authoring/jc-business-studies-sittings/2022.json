@@ -1,0 +1,2276 @@
+{
+ "year": 2022,
+ "questions": {
+  "1": {
+   "schemeTotal": 6,
+   "sources": {
+    "c": {
+     "kind": "source-illustration",
+     "label": "Pie chart",
+     "title": "Question 1: the Cotter family household expenditure chart",
+     "p": 3,
+     "box": [
+      51.7,
+      187.8,
+      539.7,
+      417.0
+     ]
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 6,
+   "sources": {
+    "d": {
+     "kind": "source-illustration",
+     "label": "Diagram",
+     "title": "Question 2: the SWOT diagram to complete",
+     "p": 4,
+     "box": [
+      51.2,
+      104.9,
+      524.4,
+      244.0
+     ],
+     "note": "form"
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 6,
+   "sources": {
+    "f": {
+     "kind": "source-text",
+     "label": "Invoice extract",
+     "title": "Question 3: the invoice extract to complete",
+     "p": 4,
+     "box": [
+      157.9,
+      307.7,
+      438.0,
+      475.1
+     ],
+     "note": "form"
+    },
+    "s": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 3: the marking scheme's completed invoice extract",
+     "p": 4,
+     "box": [
+      157.9,
+      243.9,
+      438.0,
+      411.3
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 6
+  },
+  "5": {
+   "schemeTotal": 6
+  },
+  "6": {
+   "schemeTotal": 6,
+   "sources": {
+    "f": {
+     "kind": "source-text",
+     "label": "Bank account",
+     "title": "Question 6: the bank account to balance",
+     "p": 5,
+     "box": [
+      47.0,
+      475.4,
+      548.4,
+      690.4
+     ],
+     "note": "form"
+    },
+    "s": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 6: the marking scheme's balanced bank account",
+     "p": 5,
+     "box": [
+      47.0,
+      386.1,
+      548.4,
+      619.6
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  },
+  "7": {
+   "schemeTotal": 6
+  },
+  "8": {
+   "schemeTotal": 6
+  },
+  "9": {
+   "schemeTotal": 6,
+   "sources": {
+    "f": {
+     "kind": "source-text",
+     "label": "Ledger accounts",
+     "title": "Question 9: the two ledger accounts to post to",
+     "p": 7,
+     "box": [
+      56.4,
+      132.8,
+      539.4,
+      368.3
+     ],
+     "note": "form"
+    },
+    "s": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 9: the marking scheme's posted ledger accounts",
+     "p": 7,
+     "box": [
+      55.7,
+      132.8,
+      539.7,
+      319.9
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  },
+  "10": {
+   "schemeTotal": 6,
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "Complaints",
+     "title": "Question 10: the three consumer complaints",
+     "p": 7,
+     "box": [
+      154.4,
+      431.5,
+      441.0,
+      609.2
+     ],
+     "note": "table"
+    }
+   }
+  },
+  "11": {
+   "schemeTotal": 6
+  },
+  "12": {
+   "schemeTotal": 6,
+   "sources": {
+    "d": {
+     "kind": "source-illustration",
+     "label": "Diagram",
+     "title": "Question 12: the order of business documents to complete",
+     "p": 8,
+     "box": [
+      154.2,
+      537.3,
+      441.1,
+      733.8
+     ],
+     "note": "form"
+    }
+   }
+  },
+  "13": {
+   "schemeTotal": 6,
+   "sources": {
+    "f": {
+     "kind": "source-text",
+     "label": "Household budget",
+     "title": "Question 13: the Dolan household budget extract to complete",
+     "p": 9,
+     "box": [
+      51.5,
+      100.5,
+      537.3,
+      295.3
+     ],
+     "note": "form"
+    },
+    "s": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 13: the marking scheme's completed budget extract",
+     "p": 9,
+     "box": [
+      51.5,
+      100.5,
+      537.3,
+      285.0
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  },
+  "14": {
+   "schemeTotal": 6,
+   "sources": {
+    "g": {
+     "kind": "source-illustration",
+     "label": "Graph",
+     "title": "Question 14: the rate of unemployment graph, 2018 to 2021",
+     "p": 9,
+     "box": [
+      51.3,
+      315.3,
+      537.6,
+      579.7
+     ]
+    }
+   }
+  },
+  "15": {
+   "schemeTotal": 6,
+   "sources": {
+    "n": {
+     "kind": "source-illustration",
+     "label": "News extract",
+     "title": "Question 15: the extract adapted from the Irish Times",
+     "p": 10,
+     "box": [
+      86.9,
+      81.0,
+      543.6,
+      248.2
+     ]
+    }
+   }
+  },
+  "16": {
+   "schemeTotal": 60,
+   "sources": {
+    "sch": {
+     "kind": "source-text",
+     "label": "Schedule",
+     "title": "Question 16(c)(i): the demand and supply schedule for the PS5",
+     "p": 14,
+     "box": [
+      157.6,
+      166.9,
+      437.7,
+      358.5
+     ],
+     "note": "table"
+    },
+    "grid": {
+     "kind": "source-illustration",
+     "label": "Graph",
+     "title": "Question 16(c)(i): the grid to draw the curves on",
+     "p": 14,
+     "box": [
+      66.8,
+      385.4,
+      544.0,
+      715.6
+     ],
+     "note": "form"
+    },
+    "eq": {
+     "kind": "source-text",
+     "label": "Answer table",
+     "title": "Question 16(c)(ii): the table to write your answers in",
+     "p": 15,
+     "box": [
+      79.6,
+      99.0,
+      530.2,
+      162.4
+     ],
+     "note": "form"
+    }
+   }
+  },
+  "17": {
+   "schemeTotal": 60,
+   "sources": {
+    "tb": {
+     "kind": "source-text",
+     "label": "Trial balance",
+     "title": "Question 17: the trial balance of Cadden Ltd",
+     "p": 16,
+     "box": [
+      51.7,
+      113.2,
+      530.2,
+      650.3
+     ],
+     "note": "table"
+    },
+    "is": {
+     "kind": "source-text",
+     "label": "Income Statement",
+     "title": "Question 17(a): the Income Statement to complete",
+     "p": 17,
+     "box": [
+      51.7,
+      78.3,
+      524.7,
+      757.3
+     ],
+     "note": "form"
+    },
+    "sfp": {
+     "kind": "source-text",
+     "label": "Statement of Financial Position",
+     "title": "Question 17(b): the Statement of Financial Position to complete",
+     "p": 18,
+     "box": [
+      51.5,
+      72.3,
+      523.2,
+      751.3
+     ],
+     "note": "form"
+    },
+    "w": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 17: the marking scheme's depreciation working",
+     "p": 16,
+     "box": [
+      315.4,
+      669.3,
+      517.2,
+      702.6
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    },
+    "s17": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 17(a): the marking scheme's Income Statement",
+     "p": 17,
+     "box": [
+      51.7,
+      93.0,
+      524.7,
+      693.5
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    },
+    "s18": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 17(b): the marking scheme's Statement of Financial Position",
+     "p": 18,
+     "box": [
+      51.5,
+      72.3,
+      523.2,
+      702.6
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  },
+  "18": {
+   "schemeTotal": 60,
+   "sources": {
+    "def": {
+     "kind": "source-text",
+     "label": "Definitions",
+     "title": "Question 18(a)(i): the definitions of the principles of insurance",
+     "p": 20,
+     "box": [
+      55.6,
+      140.3,
+      342.3,
+      303.3
+     ],
+     "note": "table"
+    },
+    "tick": {
+     "kind": "source-text",
+     "label": "Answer table",
+     "title": "Question 18(a)(iii): the boxes to tick and the space for your reason",
+     "p": 20,
+     "box": [
+      79.6,
+      641.2,
+      537.0,
+      756.2
+     ],
+     "note": "form"
+    },
+    "box": {
+     "kind": "source-text",
+     "label": "Workings box",
+     "title": "Question 18(a)(v): the box for your workings and answer",
+     "p": 21,
+     "box": [
+      79.6,
+      290.0,
+      530.0,
+      404.4
+     ],
+     "note": "form"
+    },
+    "info": {
+     "kind": "source-illustration",
+     "label": "Savings options",
+     "title": "Question 18(c)(iii): the two places to save",
+     "p": 23,
+     "box": [
+      106.7,
+      319.2,
+      543.9,
+      512.0
+     ]
+    },
+    "ans": {
+     "kind": "source-text",
+     "label": "Answer boxes",
+     "title": "Question 18(c)(iii): the boxes for your workings and answers",
+     "p": 23,
+     "box": [
+      72.8,
+      516.9,
+      542.5,
+      735.9
+     ],
+     "note": "form"
+    },
+    "sans": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 18(c)(iii): the marking scheme's workings and answers",
+     "p": 23,
+     "box": [
+      72.8,
+      589.4,
+      542.5,
+      733.2
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "i",
+    "ii"
+   ],
+   "schemePages": [
+    3
+   ],
+   "topic": "jc-business-studies-0-1",
+   "text": [
+    "The graph below shows the Cotter family household expenditure.",
+    "(i) Which type of expenditure had the highest percentage of total expenditure in the Cotter household?",
+    "(ii) Give one example of each type of expenditure below.",
+    "Fixed expenditure:",
+    "Irregular expenditure:",
+    "Discretionary expenditure:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Fixed Expenditure"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Fixed expenditure: Mortgage/loan repayments, rent, property tax, car tax, TV licence, insurance [premiums], standing order payments."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Irregular expenditure: Groceries, clothing, motor fuel, light and heat/electricity bill, telephone bill, repairs, education costs, car servicing."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Discretionary expenditure: Entertainment, holidays, gifts, TV subscriptions, restaurant bills, upgrades to expensive household electronics, takeaway meals, movie channels."
+    }
+   ],
+   "sources": [
+    "c"
+   ],
+   "total": 6,
+   "also": [
+    "jc-business-studies-0-0"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-business-studies-1-9",
+   "text": [
+    "Fill in the missing words below."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "1. Strengths"
+    },
+    {
+     "kind": "point",
+     "verbatim": "2. Weaknesses"
+    },
+    {
+     "kind": "point",
+     "verbatim": "3. Opportunities"
+    }
+   ],
+   "sources": [
+    "d"
+   ],
+   "total": 6
+  },
+  {
+   "q": 3,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-business-studies-1-10",
+   "text": [
+    "Using the information given on the invoice extract below, complete the three blank spaces."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Subtotal 27,000",
+     "marks": 2,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "VAT (23%) 6,210 OF",
+     "marks": 2,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Total (including VAT) 33,210 OF",
+     "marks": 2,
+     "each": true
+    }
+   ],
+   "sources": [
+    "f",
+    "s"
+   ],
+   "practiceNotes": [
+    "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-business-studies-2-7",
+   "text": [
+    "Identify two benefits of membership of the European Union for Ireland."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "The creation of the single European market (SEM) allows for free movement of goods & services, /capital and / citizens."
+    },
+    {
+     "kind": "point",
+     "verbatim": "The removal of customs barriers has reduced costs for importers and exporters."
+    },
+    {
+     "kind": "point",
+     "verbatim": "The EU provides a larger market for exporters which allows Irish businesses to trade freely with a much bigger market than our domestic market."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Ireland shares a common currency with many of the EU member states- this eliminates exchange rates risk when Irish businesses export to these countries."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Ireland receives huge amounts of EU funding which has helped to develop our infrastructure and our economy."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Lower interest rates have made it cheaper for Irish businesses to expand."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Ireland has become an attractive location for foreign direct investment. Many foreign businesses have chosen to locate their European headquarters in Ireland so that they can access the SEM."
+    },
+    {
+     "kind": "point",
+     "verbatim": "The common agricultural policy (CAP) is a major source of funding for the Irish agricultural sector."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Public procurement: Irish businesses can bid for government contracts in other member states."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 5,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-business-studies-1-0",
+   "text": [
+    "Meals on Wheels is an example of a social enterprise.",
+    "Discuss two roles that a social enterprise plays in society."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Social enterprises raise/tackle awareness of social issues- homelessness etc."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Social enterprises offer a platform for people to volunteer and develop new skills."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Social enterprises put people and the community ahead of private gain e.g., meals on wheels."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Social enterprises often offer services that are not provided by the government or private sector e.g., FoodCloud."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Social enterprises provide employment, particularly in local communities."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 6,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-business-studies-1-12",
+   "text": [
+    "Balance the following bank account and bring down the balance at the end of the month."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Oct 31 Balance c/d 390 OF",
+     "marks": 2,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "890 890",
+     "marks": 2,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Nov 1 Balance b/d 390 OF",
+     "marks": 2,
+     "each": true
+    }
+   ],
+   "sources": [
+    "f",
+    "s"
+   ],
+   "practiceNotes": [
+    "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "i",
+    "ii"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-business-studies-0-3",
+   "text": [
+    "When interest rates are high, it encourages saving and when interest rates are low, it encourages borrowing.",
+    "(i) What is interest?",
+    "(ii) Outline one reason why low interest rates encourage borrowing."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Saving: Interest is the reward given by a financial institution for saving money with them."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Borrowing: Interest is the [financial] cost (fee) of borrowing money."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Interest is generally expressed as a percentage, such as an annual percentage rate (APR)."
+    },
+    {
+     "kind": "point",
+     "verbatim": "When interest rates are low it means the cost of borrowing is low. Individuals and businesses will be more likely to borrow money because they will not have to pay back as much money when interest rates are low i.e., lower repayments."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 8,
+   "parts": [
+    "i",
+    "ii"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-business-studies-0-9",
+   "text": [
+    "(i) Identify two benefits of shopping locally for the local economy.",
+    "(ii) Give one reason why a consumer may choose not to shop locally."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Employment: Local businesses provide employment for local people."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Increased standard of living: Employees hired by the business will have more disposable income which will increase their standard of living and they could spend it locally."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Multiplier effect: Extra income leads to increased spending in the local community. The impact of the initial payment is multiplied as it passes around the local community."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Less choice / availability- shopping in a local community can often mean less choice for the consumer as there may not be as many shops in that community."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Goods and services may be more costly- local businesses are often small shops and these businesses do not mass produce products and therefore they cannot afford to compete with larger international businesses."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 9,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-business-studies-1-12",
+   "text": [
+    "On 31 March 2022, Marian Nowak, owner of Party Cosmetics Ltd, lodged cash sales of €5,200.",
+    "There was no VAT on these sales. Post these transactions to the relevant ledger accounts below:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Dr Sales a/c Cr",
+     "parts": [
+      {
+       "verbatim": "31/03/22",
+       "marks": 1
+      },
+      {
+       "verbatim": "Bank/Cash 5,200",
+       "marks": 2
+      }
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Dr Bank/Cash a/c Cr",
+     "parts": [
+      {
+       "verbatim": "31/03/22",
+       "marks": 1
+      },
+      {
+       "verbatim": "Cash Sales 5,200",
+       "marks": 2
+      }
+     ]
+    }
+   ],
+   "sources": [
+    "f",
+    "s"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-business-studies-0-8",
+   "text": [
+    "Financial Services Ombudsman",
+    "A",
+    "B",
+    "C",
+    "Commission for Communication Regulation",
+    "A",
+    "B",
+    "C",
+    "Commission for Energy Regulation",
+    "A",
+    "B",
+    "C"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Financial Services Ombudsman — A"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Commission for Communication Regulation — C"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Commission for Energy Regulation — B"
+    }
+   ],
+   "sources": [
+    "t"
+   ],
+   "under": {
+    "page": 7,
+    "columns": [
+     "Financial Services Ombudsman",
+     "Commission for Communication Regulation",
+     "Commission for Energy Regulation"
+    ],
+    "letters": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "total": 6,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "stem": [
+    "Read the following consumer complaints and then follow the instructions below:",
+    "Match the complaints above with the organisation that the consumer should be referred to by placing A, B and C in the correct box below."
+   ],
+   "concept": "jc-business-studies-match-complaints-above-organisation-consumer-should"
+  },
+  {
+   "q": 11,
+   "parts": [
+    "i",
+    "ii"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-business-studies-2-4",
+   "text": [
+    "Carbon Tax has increased from €33.50 to €41.00 per tonne. The government expect this increase to raise an additional €108 million in revenue for 2022.",
+    "(i) What is the social benefit to Irish people of an increase in carbon tax?",
+    "(ii) Identify who will be negatively affected by this increase in carbon tax."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A carbon tax is a penalty on all fuel that emits Co2 when burned. Increasing the carbon tax will force people to use alternative more sustainable energy sources e.g. electric cars. This will mean less pollutants in the air and improve the air quality for the Irish people."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Revenue collected by government can be used to improve social benefit of Irish people i.e., create recreational facilities."
+    },
+    {
+     "kind": "point",
+     "verbatim": "People are more likely to walk or cycle which will improve their health and wellbeing."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Anyone who uses fuels that emit Co2 when burned. e.g., using oil, gas, coal or peat to heat your house or business."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Using diesel to drive your car. Farmers in Ireland will also be negatively impacted by this."
+    }
+   ],
+   "total": 6,
+   "also": [
+    "jc-business-studies-2-5"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-business-studies-1-10",
+   "text": [
+    "Place the following business documents in the correct order: (Two are completed for you.)",
+    "Order, Payment, Letter of Enquiry, Invoice"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "2. Order"
+    },
+    {
+     "kind": "point",
+     "verbatim": "3. Invoice"
+    }
+   ],
+   "sources": [
+    "d"
+   ],
+   "total": 6
+  },
+  {
+   "q": 13,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-business-studies-0-1",
+   "text": [
+    "Complete the following extract from the Dolan household budget for three months."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Dolan household budget",
+     "parts": [
+      {
+       "verbatim": "Opening cash 210 360 60",
+       "marks": 1
+      },
+      {
+       "verbatim": "Closing cash 360 60 (90) (90)",
+       "marks": 5
+      }
+     ],
+     "contextNote": [
+      "Months July August September Total"
+     ]
+    }
+   ],
+   "sources": [
+    "f",
+    "s"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-business-studies-2-8",
+   "text": [
+    "The unemployment rate was closest to full employment in 2019.",
+    "True",
+    "False",
+    "The unemployment rate decreased in 2020 from the previous year.",
+    "True",
+    "False",
+    "There was a positive trend in the unemployment rate for 2021 when compared with the previous year.",
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "The unemployment rate was closest to full employment in 2019. — True"
+    },
+    {
+     "kind": "point",
+     "verbatim": "The unemployment rate decreased in 2020 from the previous year. — False"
+    },
+    {
+     "kind": "point",
+     "verbatim": "There was a positive trend in the unemployment rate for 2021 when compared with the previous year. — True"
+    }
+   ],
+   "sources": [
+    "g"
+   ],
+   "ticks": {
+    "page": 9,
+    "columns": [
+     "True",
+     "False"
+    ]
+   },
+   "total": 6,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "stem": [
+    "Based on the graph above indicate whether the following statements are true or false.",
+    "Tick (✓) the correct box."
+   ],
+   "concept": "jc-business-studies-based-graph-above-indicate-whether-statements"
+  },
+  {
+   "q": 15,
+   "parts": [
+    "i",
+    "ii"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-business-studies-2-3",
+   "text": [
+    "(i) Name a government department that will be affected by an older Irish population.",
+    "(ii) Explain two ways this change in age profile will increase government expenditure."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Department of Health/Department of Social Protection/ Department of Finance/Department of Transport/Department of Education/Department of Public Expenditure & Reform/Department of Environment, Climate and Communications."
+    },
+    {
+     "kind": "point",
+     "verbatim": "The Government will have to invest more in hospitals and medical equipment due to the greater demand on services."
+    },
+    {
+     "kind": "point",
+     "verbatim": "There will be a greater demand for pensions on the Government as people retire there will be an entitled to a state pension either contributory or non-contributory."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Everyone over the age of 66 is entitled to the Free travel scheme. This will mean the Government will have to invest more in Bus Éireann / Irish Rail to cope with extra passengers."
+    },
+    {
+     "kind": "point",
+     "verbatim": "A GP visit card is available to everyone over the age of 70, this will mean the Government will have to increase funding for GPs to meet the demand of an aging population."
+    }
+   ],
+   "sources": [
+    "n"
+   ],
+   "total": 6
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a-i"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-business-studies-1-4",
+   "text": [
+    "(a) Lohan Ltd, a large fashion retailer, recently closed its stores and moved all its business to online only, leaving employees without jobs or redundancy packages.",
+    "This has led to a bitter industrial relations dispute between the business and its former employees.",
+    "(i) Explain the term industrial relations."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Industrial relations refer to the relationship that exists between employers and their employees in the workplace."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Good Industrial Relations leads to high morale/ poor Industrial Relations leads to less productivity."
+    }
+   ],
+   "total": 3
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a-ii"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-business-studies-1-4",
+   "text": [
+    "An organisation that represents workers and protects their rights",
+    "Shop Steward",
+    "Labour Court",
+    "Trade Union",
+    "An employee selected by workers to represent them in dealing with the employer",
+    "Shop Steward",
+    "Labour Court",
+    "Trade Union",
+    "It investigates disputes and recommends a solution in a process known as arbitration",
+    "Shop Steward",
+    "Labour Court",
+    "Trade Union"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "An organisation that represents workers and protects their rights — Trade Union"
+    },
+    {
+     "kind": "point",
+     "verbatim": "An employee selected by workers to represent them in dealing with the employer — Shop Steward"
+    },
+    {
+     "kind": "point",
+     "verbatim": "It investigates disputes and recommends a solution in a process known as arbitration — Labour Court"
+    }
+   ],
+   "ticks": {
+    "page": 11,
+    "columns": [
+     "Shop Steward",
+     "Labour Court",
+     "Trade Union"
+    ]
+   },
+   "total": 9,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "Shop Steward",
+      "Labour Court",
+      "Trade Union"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "Shop Steward",
+      "Labour Court",
+      "Trade Union"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "Shop Steward",
+      "Labour Court",
+      "Trade Union"
+     ]
+    }
+   ],
+   "stem": [
+    "(ii) Use your knowledge of industrial relations to match the following sentences to the correct terms by placing a tick (✓) in the box."
+   ],
+   "concept": "jc-business-studies-ii-knowledge-industrial-relations-match-sentences"
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a-iii"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-business-studies-1-4",
+   "text": [
+    "(iii) If employer/employee relations breakdown, industrial action may be taken by employees.",
+    "Explain two types of industrial action that employees may take."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "An official strike- employees refuse to work for their employer. The trade union must hold a secret ballot/ give at least one weeks’ notice of strike action/ to make it an official strike.",
+       "Unofficial strike- these strikes are not supported by the Trade Union- no notice is given to the employer. Workers will not receive strike pay from the union in the event of an unofficial strike.",
+       "Wildcat/ Lightening strike- This is an unofficial strike where workers suddenly call a strike and walk out of work usually a reaction to an unexpected event.",
+       "Work to rule- Workers only do exactly what is in their job description and refuse to anything outside of this.",
+       "Go-slow- Workers still do their job but at a much slower pace.",
+       "Overtime bans- Workers refuse to do overtime.",
+       "Token stoppage- Workers stop working for a short period of time e.g., 4 hours. This will disrupt the flow of work on the day it happens.",
+       "Sympathetic strike- A strike in support of other striking workers. For example, doctors may go on strike in support of nurses."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b-i"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-business-studies-1-6",
+   "text": [
+    "(b) While Lohan Ltd have closed all their stores, they continue to sell goods online.",
+    "(i) Discuss two costs that have been reduced because of Lohan Ltd moving their business to online only."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Reduced fixed costs: will no longer have to pay rent/rates/insurance/salaries to store managers/owners.",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Reduced variable costs: decreased wage bill/decrease light and heat etc.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b-ii"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-business-studies-0-7",
+   "text": [
+    "(ii) An increase in online shopping could reduce impulse buying.",
+    "Explain the term impulse buying."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Impulse buying occurs when consumers buy goods in an unplanned way or ‘on the spur of the moment’. It creates a risk of buying items that are not needed and may turn out to be wasteful or poor value for money.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b-iii"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-business-studies-0-7",
+   "text": [
+    "(iii) Outline two methods businesses use to encourage their customers to impulse buy when shopping in‐store."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "Offers- e.g., 3 for 2 offers encourage customers to buy more products than they need.",
+       "Discounts and sales- consumers often buy an item because it is discounted regardless of whether they need the item.",
+       "Loyalty card and rewards schemes- supermarkets give vouchers for money off when a specified amount of money is spent- to use these vouchers consumers often spend more money than initially planned.",
+       "Placing sweet treats/magazine and other small items at the checkout- while queuing up to pay, customers are looking around thus placing products close to the checkout will increase impulse buying."
+      ]
+     }
+    }
+   ],
+   "also": [
+    "jc-business-studies-1-8"
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "schemePages": [
+    14,
+    15
+   ],
+   "topic": "jc-business-studies-2-2",
+   "text": [
+    "(c) Sam, a former Lohan Ltd employee secured a job as a buyer of electrical goods for resale for an electrical retailer. As a buyer of stock for resale, they need to project demand for various products to ensure that the store has the correct quantity to meet consumer demand.",
+    "(i) Use the information in the table below to draw the demand and supply curves for the Playstation 5 (PS5).",
+    "(ii) Use your diagram to identify the equilibrium price and equilibrium quantity.",
+    "Write your answers in the table below."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Use the information in the table below to draw the demand and supply curves for the Playstation 5 (PS5).",
+     "ask": true,
+     "marks": 12,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Equilibrium Price of the PS5 €400\nEquilibrium Quantity of the PS5 600,000 units",
+     "marks": 5,
+     "each": true
+    }
+   ],
+   "sources": [
+    "sch",
+    "grid",
+    "eq"
+   ],
+   "solution": {
+    "p": 14,
+    "part": "c-i",
+    "box": [
+     51.3,
+     395.9,
+     528.1,
+     644.3
+    ],
+    "alt": "The marking scheme's own print of its answer to 2022 CL Q16(c)(i), as the State Examinations Commission set it: the graph of demand and supply curves for the PlayStation 5 (PS5), price / cost from €200 to €550 against units (000's) from 200 to 1,000, with one straight line falling from €500 at 200 to €300 at 1,000 and one rising from €300 at 200 to €500 at 1,000, the two crossing at €400 and 600."
+   },
+   "practiceNotes": [
+    "(c)(i): the scheme's answer is the graph shown under the question."
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "c-iii"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-business-studies-2-2",
+   "text": [
+    "Xbox",
+    "Substitute",
+    "Complimentary",
+    "PS5 Controller",
+    "Substitute",
+    "Complimentary",
+    "Headset",
+    "Substitute",
+    "Complimentary",
+    "Gaming chair",
+    "Substitute",
+    "Complimentary"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Xbox — Substitute"
+    },
+    {
+     "kind": "point",
+     "verbatim": "PS5 Controller — Complimentary"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Headset — Complimentary"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Gaming chair — Complimentary"
+    }
+   ],
+   "ticks": {
+    "page": 15,
+    "columns": [
+     "Substitute",
+     "Complimentary"
+    ]
+   },
+   "total": 8,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "Substitute",
+      "Complimentary"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "Substitute",
+      "Complimentary"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "Substitute",
+      "Complimentary"
+     ]
+    },
+    {
+     "part": "4",
+     "options": [
+      "Substitute",
+      "Complimentary"
+     ]
+    }
+   ],
+   "stem": [
+    "(iii) The price of substitute goods and complementary goods are factors that affect the level of demand for a product.",
+    "Indicate whether the following items are substitutes for or complimentary to a PS5 by placing a tick (✓) in the correct box."
+   ],
+   "concept": "jc-business-studies-indicate-whether-items-substitutes-complimentary-ps5"
+  },
+  {
+   "q": 16,
+   "parts": [
+    "c-iv"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-business-studies-2-2",
+   "text": [
+    "Participation in the black market is illegal",
+    "True",
+    "False",
+    "The black market is beneficial for businesses in Ireland",
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Participation in the black market is illegal — True"
+    },
+    {
+     "kind": "point",
+     "verbatim": "The black market is beneficial for businesses in Ireland — False"
+    }
+   ],
+   "ticks": {
+    "page": 15,
+    "columns": [
+     "True",
+     "False"
+    ]
+   },
+   "total": 2,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "stem": [
+    "(iv) When demand for a product remains high despite limited supply, consumers often turn to the black market, also known as the shadow economy.",
+    "Indicate which of the following statements are true or false by placing a tick (✓) in the correct box."
+   ],
+   "concept": "jc-business-studies-indicate-statements-true-false-placing-correct",
+   "also": [
+    "jc-business-studies-2-4"
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "schemePages": [
+    16,
+    17,
+    18
+   ],
+   "topic": "jc-business-studies-1-13",
+   "text": [
+    "The following trial balance was taken from the books of Cadden Ltd on 31/12/2021, the end of its financial year. The authorised share capital is 400,000 €1 ordinary shares.",
+    "The following additional information is provided on 31/12/2021:",
+    "Stock 31/12/2021, €5,000",
+    "Equipment to be depreciated by 20%",
+    "(a) Complete the Income Statement for Cadden Ltd for the year ended 31/12/2021.",
+    "(b) Complete the Statement of Financial Position of Cadden Ltd as at 31/12/2021."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Income Statement for Cadden Ltd for the year ended 31/12/2021",
+     "parts": [
+      {
+       "verbatim": "Less Expenses:",
+       "marks": 1
+      },
+      {
+       "verbatim": "Telephone & Broadband 2,500",
+       "marks": 1
+      },
+      {
+       "verbatim": "Light & Heat 11,500",
+       "marks": 1
+      },
+      {
+       "verbatim": "Rent 16,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Wages 43,500",
+       "marks": 1
+      },
+      {
+       "verbatim": "Marketing expenses 8,800",
+       "marks": 1
+      },
+      {
+       "verbatim": "Depreciation on equipment 8,000 OF 90,300",
+       "marks": 3
+      },
+      {
+       "verbatim": "Net Profit 12,700 OF",
+       "marks": 3
+      },
+      {
+       "verbatim": "Less Dividends paid 10,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Add opening P&L balance 01/01/21 / Opening reserves 17,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "P&L balance 31/12/21 / Closing reserves/retained profit/earnings 19,700 OF",
+       "marks": 3
+      }
+     ],
+     "contextNote": [
+      "Dep: €40,000 x 20% = €8,000"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Statement of Financial Position of Cadden Ltd as at 31/12/2021",
+     "parts": [
+      {
+       "verbatim": "Fixed Assets",
+       "marks": 1
+      },
+      {
+       "verbatim": "Buildings 220,000 - 220,000",
+       "marks": 2
+      },
+      {
+       "verbatim": "Equipment 40,000 8,000 OF 32,000 OF",
+       "marks": 3
+      },
+      {
+       "verbatim": "Current Assets",
+       "marks": 1
+      },
+      {
+       "verbatim": "Closing Stock/Stock 31/12/21 5,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Cash in hand 5,700",
+       "marks": 1
+      },
+      {
+       "verbatim": "Debtors 12,000 22,700",
+       "marks": 1
+      },
+      {
+       "verbatim": "Current Liabilities/Creditors amounts falling due within 1 year",
+       "marks": 1
+      },
+      {
+       "verbatim": "Creditors 9,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Bank Overdraft 5,000 14,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Working Capital 8,700 OF",
+       "marks": 2
+      },
+      {
+       "verbatim": "Total Net Assets 260,700 OF",
+       "marks": 2
+      },
+      {
+       "verbatim": "Financed by:",
+       "marks": 1
+      },
+      {
+       "verbatim": "Share Capital: €1 Ordinary shares 400,000 160,000",
+       "marks": 2
+      },
+      {
+       "verbatim": "Profit & Loss Balance 31/12/21 / Closing reserves / Retained profit 19,700 OF",
+       "marks": 1
+      },
+      {
+       "verbatim": "Nine-year loan 81,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Capital Employed 260,700 OF",
+       "marks": 2
+      }
+     ],
+     "contextNote": [
+      "Cost Depreciation N.B.V.",
+      "Authorised Issued"
+     ]
+    }
+   ],
+   "sources": [
+    "tb",
+    "is",
+    "sfp",
+    "w",
+    "s17",
+    "s18"
+   ],
+   "practiceNotes": [
+    "(a): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "c-i"
+   ],
+   "schemePages": [
+    19
+   ],
+   "topic": "jc-business-studies-2-5",
+   "text": [
+    "(c) Cadden Ltd are planning to install Solar Panels.",
+    "(i) Outline the environmental benefit of Cadden Ltd using Solar Panels to generate electricity for their business."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "By generating their own electricity, it will reduce carbon emissions."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Reduced air pollution. Electricity from fossil fuels can generate harmful carbon dioxide and methane gases which results in poor air quality."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Reduced reliance on fossil fuels / renewable energy which results in a more stable future/ doesn’t damage the environment."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Helps to slow climate change. Solar energy does not contribute to climate change."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 17,
+   "parts": [
+    "c-ii"
+   ],
+   "schemePages": [
+    19
+   ],
+   "topic": "jc-business-studies-1-11",
+   "text": [
+    "(c) Cadden Ltd are planning to install Solar Panels.",
+    "(ii) Cadden Ltd are applying for a grant from the Sustainable Energy Authority of Ireland (SEAI) to help fund the Solar Panels.",
+    "Explain the term grant."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A grant is a sum of money given to an individual or business that does not have to be repaid as long as it is used for its intended purpose."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Grants are generally given by the Government, through Enterprise Ireland, Local Enterprise Offices, SEAI or the European Union."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 17,
+   "parts": [
+    "c-iii"
+   ],
+   "schemePages": [
+    19
+   ],
+   "topic": "jc-business-studies-2-6",
+   "text": [
+    "(iii) Cadden Ltd are planning to export their products to the United Kingdom (UK) and the European Union (EU).",
+    "Outline two benefits of International Trade for Irish businesses."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Increased sales/profits: The Irish market is quite small by exporting Irish businesses can increase sales"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Spread risk: A business can spread its risk by not relying on the Irish market only."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Raw materials: Irish businesses need to import some raw materials as we do not produce them in Ireland e.g., oil"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Lower costs: Irish businesses have to increase production to satisfy demand from abroad. The more products that are made the cheaper it becomes to make each one. This is known as economies of scale."
+    }
+   ],
+   "total": 7
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a-i"
+   ],
+   "schemePages": [
+    20
+   ],
+   "topic": "jc-business-studies-0-4",
+   "text": [
+    "Utmost Good Faith",
+    "A",
+    "B",
+    "C",
+    "Indemnity",
+    "A",
+    "B",
+    "C",
+    "Contribution",
+    "A",
+    "B",
+    "C"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Utmost Good Faith — C"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Indemnity — A"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Contribution — B"
+    }
+   ],
+   "sources": [
+    "def"
+   ],
+   "under": {
+    "page": 20,
+    "columns": [
+     "Utmost Good Faith",
+     "Indemnity",
+     "Contribution"
+    ],
+    "letters": [
+     "A",
+     "B",
+     "C"
+    ]
+   },
+   "total": 9,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "stem": [
+    "(a) Kevin lives with his parents in Emo, Co Laois. He recently passed his driving test and bought a car. He is now considering his motor insurance options.",
+    "(i) Read the following definitions of some of the principles of insurance.",
+    "Match the definitions above with the correct principle of insurance by placing A, B and C in the correct box below."
+   ],
+   "concept": "jc-business-studies-match-definitions-above-correct-principle-insurance"
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a-ii",
+    "a-iii"
+   ],
+   "schemePages": [
+    20
+   ],
+   "topic": "jc-business-studies-1-7",
+   "text": [
+    "Kevin is researching different car insurance policies.",
+    "(ii) Outline one method of research Kevin could use to find the best quote for his insurance policy.",
+    "(iii) Based on your answer above, indicate with a tick (✓) whether this method is primary or secondary research, give a reason for your answer."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "group": {
+      "claimMax": 1,
+      "perOption": 3,
+      "options": [
+       "Price comparison websites: Online brokers compare the prices of different policies available and offer advice on the best policy for the customer.",
+       "Insurance broker: An insurance broker sells insurance for a number of companies. They can offer advice about which insurance company is best suited to a person’s needs.",
+       "Contact different companies for quotes: Kevin could contact a number of different insurance companies for quotes, compare the quotes to find the best policy for him.",
+       "Ask family and friends for advice: Kevin could ask family and friends what insurance companies and policies they have chosen."
+      ]
+     }
+    },
+    {
+     "kind": "anyN",
+     "group": {
+      "claimMax": 1,
+      "perOption": 6,
+      "options": [
+       "Primary research involves gathering information through self-conducted research methods/Involves getting firsthand information from individuals/up-to-date, new information.",
+       "Secondary research involves using information gathered from previously conducted studies/Involves examining existing information."
+      ]
+     },
+     "verbatim": "Primary research or Secondary research accepted based on answer above."
+    }
+   ],
+   "sources": [
+    "tick"
+   ],
+   "also": [
+    "jc-business-studies-0-4"
+   ],
+   "practiceNotes": [
+    "(a)(iii): the scheme takes primary or secondary research, whichever fits the method you gave in (a)(ii), with a reason that fits it."
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a-iv"
+   ],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-business-studies-0-7",
+   "text": [
+    "(iv) Outline one responsibility Kevin has as a consumer, while shopping for insurance."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Kevin should read all small print, terms and conditions contained in insurance policy."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Kevin should support business that treat their employees fairly and give back to society."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Kevin should know his legal rights when shopping for insurance."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Kevin should shop around to get the best value for money."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Kevin should find out as much information as he can about the policy before he purchases it."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Utmost good faith. Kevin should always tell the truth when filling out proposal form."
+    }
+   ],
+   "total": 3,
+   "also": [
+    "jc-business-studies-0-4"
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a-v"
+   ],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-business-studies-0-4",
+   "text": [
+    "(v) Kevin purchased comprehensive insurance, with a policy excess of €500.",
+    "Unfortunately, Kevin had an accident, which led to damage of €2,500 to his car.",
+    "Use the box below to calculate how much compensation Kevin will receive from his insurance company. Show your workings."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "€2,000",
+     "contextNote": [
+      "2,500 - 500 =2,000"
+     ],
+     "marks": 3
+    }
+   ],
+   "sources": [
+    "box"
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a-vi"
+   ],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-business-studies-0-4",
+   "text": [
+    "Kevin purchased comprehensive insurance, with a policy excess of €500.",
+    "Unfortunately, Kevin had an accident, which led to damage of €2,500 to his car.",
+    "(vi) Describe the impact this claim will have on Kevin’s insurance premium next year."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Kevin will have to pay more for his car insurance next year which will result in higher/increased premium."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Kevin will lose his no claims discount/bonus."
+    }
+   ],
+   "total": 3
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b-i"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-business-studies-0-6",
+   "text": [
+    "A salary is a fixed amount of money received by an employee",
+    "True",
+    "False",
+    "The more hours an employee works, the more wages they receive",
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A salary is a fixed amount of money received by an employee — True"
+    },
+    {
+     "kind": "point",
+     "verbatim": "The more hours an employee works, the more wages they receive — True"
+    }
+   ],
+   "ticks": {
+    "page": 22,
+    "columns": [
+     "True",
+     "False"
+    ]
+   },
+   "total": 6,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "stem": [
+    "(b) Kevin started a new job as a trainee accountant. His salary is €32,000 per annum. He gets paid via Paypath, once a month directly into his current bank account.",
+    "(i) Indicate which of the following statements are true or false by placing a tick (✓) in the correct box."
+   ],
+   "concept": "jc-business-studies-indicate-statements-true-false-placing-correct"
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b-ii"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-business-studies-0-8",
+   "text": [
+    "(b) Kevin started a new job as a trainee accountant. His salary is €32,000 per annum. He gets paid via Paypath, once a month directly into his current bank account.",
+    "(ii) Outline two advantages of Paypath for Kevin."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "It is safer than cash or cheque as the money is guaranteed to go straight into Kevin’s account with no risk of losing the cash or cheque.",
+       "Convenient- Kevin can look online or at an ATM to get his banking information, he doesn’t have to go to the bank to lodge his earnings.",
+       "It is dependable/fast- Kevin’s pay will come into his account at a specified date and time- he will be able to set up payments out of his account without worrying that his salary has not gone into his account to cover these payments.",
+       "Environmentally friendly- there is no paper involved in Paypath payments which reduces his carbon footprint."
+      ]
+     }
+    }
+   ],
+   "also": [
+    "jc-business-studies-0-6"
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b-iii"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-business-studies-1-4",
+   "text": [
+    "(iii) Kevin works from home, identify two responsibilities he has to his employer."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "Kevin must carry out his duties as stated in his contract of employment.",
+       "Kevin must show respect to coworkers and customers/ not discriminate against or bully other employees.",
+       "Kevin must obey health and safety laws/ follow workplace rules.",
+       "Kevin must follow GDPR regulations / not disclose confidential business/customer information",
+       "Kevin must begin work on time/ complete the number of hours required daily in his contract.",
+       "Kevin must attend training provided by the business.",
+       "Kevin must do a fair day’s work for a fair day’s pay."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c-i"
+   ],
+   "schemePages": [
+    23
+   ],
+   "topic": "jc-business-studies-0-3",
+   "text": [
+    "(c) Now that Kevin has a steady income, he has decided to start saving.",
+    "(i) List three reasons for saving."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "For future planned expenditure or example."
+    },
+    {
+     "kind": "point",
+     "verbatim": "For emergencies/unplanned events or example."
+    },
+    {
+     "kind": "point",
+     "verbatim": "For major family events or example."
+    },
+    {
+     "kind": "point",
+     "verbatim": "For retirement."
+    },
+    {
+     "kind": "point",
+     "verbatim": "To improve your credit rating."
+    },
+    {
+     "kind": "point",
+     "verbatim": "To earn interest."
+    }
+   ],
+   "total": 3
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c-ii"
+   ],
+   "schemePages": [
+    23
+   ],
+   "topic": "jc-business-studies-0-5",
+   "text": [
+    "(ii) Interest earned from savings is subject to DIRT. What does DIRT stand for?",
+    "D_____________ I___________ R____________ T_______"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Deposit Interest Retention Tax",
+     "marks": 4,
+     "each": true
+    }
+   ],
+   "also": [
+    "jc-business-studies-0-3"
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c-iii"
+   ],
+   "schemePages": [
+    23
+   ],
+   "topic": "jc-business-studies-0-3",
+   "text": [
+    "(iii) Kevin plans to save €8,000 this year. He researches two different options of places to save and found the following information.",
+    "Using the information above, calculate; the interest he will receive for each option and calculate the total value of Kevin’s savings after one year."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "An Post\nInterest received: €240\nTotal savings: €8,240",
+     "contextNote": [
+      "€8,000 x 3% x 1 year = €240 interest",
+      "Total €8,000 + €240 = €8,240 OF"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Bank\nInterest Received: €214.40\nTotal savings: €8,214.40",
+     "contextNote": [
+      "€8,000 x 4% x 1 year = €320 interest",
+      "DIRT 33% x €320 = €105.60 OF",
+      "Interest – DIRT = €320- €105.60 = €214.40 OF",
+      "Total = €8,000 + €214.4 = €8,214.40 OF"
+     ]
+    }
+   ],
+   "sources": [
+    "info",
+    "ans",
+    "sans"
+   ],
+   "total": 8,
+   "practiceNotes": [
+    "(c)(iii): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ],
+   "also": [
+    "jc-business-studies-0-5"
+   ]
+  }
+ ]
+}

@@ -535,6 +535,13 @@ JUNIOR_SUBJECTS = {
     # 11-13 with lettered parts and romans; its own reader
     # (jc_home_economics_paper.py) keys each printed ask (n, letter, roman).
     'jc-home-economics': {'mode': 'merged', 'walker': 'jhe'},
+    # One Common Level paper, Questions 1 onwards numbered straight through
+    # (Section A Questions 1-10, Section B the rest).
+    'jc-science': {'mode': 'merged'},
+    # One Common Level paper: Section A Questions 1-15 (some with (i)/(ii)),
+    # Section B Questions 16-18 with (a)-(c) and (i)-(iv), numbered straight
+    # through; the merged walker reads every part (2026: 42 printed parts).
+    'jc-business-studies': {'mode': 'merged'},
 }
 
 
@@ -1688,6 +1695,16 @@ def census_merged(subject, year, level, component=None, *, files=None):
         parts.remove(old)
         parts.add(new)
         texts[new] = texts.pop(old)
+    if (subject, year, level) == ('jc-business-studies', 2024, 'cl') and files is None:
+        # Paper p5 (rendered and looked at, 16 Dec 2026): Question 6 asks for "the three unshaded areas, numbered (i)
+        # to (iii)" of a Statement of Financial Position, and prints each number in its blank cell: "Buildings 550,000
+        # 11,000 (i)", "Equipment 92,000 (ii) 82,800", "(iii) 20,200 621,800". The reader takes (ii) and (iii) but not
+        # (i), which ends its line after a figure. Wording assertions, so a changed source cannot pass.
+        key = (6, None, 'i')
+        assert key not in parts and texts[(6, None, 'ii')] == '82,800' and texts[(6, None, 'iii')].startswith('20,200')
+        assert 'numbered (i) to (iii)' in P.stem(6) and '11,000 (i)' in P.stem(6)
+        parts.add(key)
+        texts[key] = ''
     return parts, texts, P.files
 
 

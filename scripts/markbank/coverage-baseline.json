@@ -497,6 +497,21 @@
     },
     "refsHash": "999ffad1ef9e4b50"
   },
+  "jc-business-studies": {
+    "cards": 221,
+    "contentHash": "5ad4a34520abae52",
+    "coveragePct": 100.0,
+    "covered": 261,
+    "excluded": 0,
+    "leaves": 261,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 6,
+      "hash": "8c19ccfca082ccd8"
+    },
+    "refsHash": "4ffd36c271d2ab8c"
+  },
   "jc-english": {
     "cards": 277,
     "contentHash": "17e1b2262c29e1cc",
@@ -571,6 +586,21 @@
       "hash": "0d58d5dae80bb1fb"
     },
     "refsHash": "4eb3afd95de2f819"
+  },
+  "jc-science": {
+    "cards": 369,
+    "contentHash": "31919749c3268bdd",
+    "coveragePct": 100.0,
+    "covered": 440,
+    "excluded": 0,
+    "leaves": 440,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 6,
+      "hash": "586d147fc8277b39"
+    },
+    "refsHash": "30dd8250bd57560c"
   },
   "latin": {
     "cards": 231,

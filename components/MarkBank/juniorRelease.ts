@@ -14,10 +14,11 @@
  * Cycle subject is shown to students, and counted on the landing page, only
  * once it is here, and it goes here only when every paper it has is carded and
  * the desk has reviewed it. Mathematics (2022 to 2026), English (2017 to 2026),
- * History (2022 to 2026), Irish (2022 to 2026, its listening still to come) and
- * Home Economics (2022 to 2026).
+ * History (2022 to 2026), Irish (2022 to 2026, its listening still to come),
+ * Home Economics (2022 to 2026), Science (2019 to 2026) and Business Studies
+ * (2019 to 2026).
  */
-export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics'];
+export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies'];
 
 /**
  * Released subjects whose listening questions are still to come, with how many
