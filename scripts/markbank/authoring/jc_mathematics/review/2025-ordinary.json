@@ -444,7 +444,7 @@
     [
      6,
      447.1,
-     547.7
+     664.4
     ]
    ],
    "topicId": "jc-mathematics-2-1",
@@ -678,22 +678,12 @@
     [
      9,
      95.0,
-     156.9
-    ],
-    [
-     9,
-     186.6,
-     222.9
+     227.3
     ],
     [
      9,
      234.1,
-     312.8
-    ],
-    [
-     9,
-     368.4,
-     404.7
+     410.5
     ]
    ],
    "topicId": "jc-mathematics-3-3",
@@ -747,12 +737,7 @@
     [
      9,
      524.1,
-     556.6
-    ],
-    [
-     9,
-     669.5,
-     703.4
+     708.3
     ]
    ],
    "topicId": "jc-mathematics-3-3",
@@ -1144,12 +1129,7 @@
     [
      13,
      598.0,
-     620.7
-    ],
-    [
-     13,
-     628.5,
-     656.3
+     708.2
     ]
    ],
    "topicId": "jc-mathematics-3-3",
@@ -1206,12 +1186,7 @@
     [
      14,
      422.7,
-     460.0
-    ],
-    [
-     14,
-     518.6,
-     542.7
+     549.6
     ],
     [
      14,
@@ -1323,7 +1298,7 @@
     [
      15,
      221.7,
-     346.5
+     342.5
     ]
    ],
    "topicId": "jc-mathematics-2-1",
@@ -1804,8 +1779,8 @@
    "topicId": "jc-mathematics-2-5",
    "additionalTopicIds": [],
    "reason": "Length of a vertical segment; plots a point; slope as a fraction.",
-   "notesQuoted": 10,
-   "notesInCropOnly": 1
+   "notesQuoted": 11,
+   "notesInCropOnly": 0
   },
   {
    "id": "jc-mathematics-2025-ol-q14-b",

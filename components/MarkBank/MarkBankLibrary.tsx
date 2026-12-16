@@ -42,7 +42,7 @@ import { useBackStep } from '../../contexts/NavigationContext';
 import { useToolBar } from '../launchpad/toolBar';
 import { getSubjectStarCrew } from '../../data/subjectStarCrew';
 import { markBankCurriculumMenu, menuTopicIds } from './curriculumMenu';
-import { SUBJECTS, LEVEL_LABEL, levelsFor, type Level, type MarkBankSubject } from './deck';
+import { JUNIOR_SUBJECTS, SUBJECTS, LEVEL_LABEL, levelsFor, type Level, type MarkBankSubject } from './deck';
 import { completeListeningExercises, resolveSessionQueue, sessionExerciseCount } from './sessionPlanning';
 import { planSession } from './scheduler';
 import type { DeckState } from './store';
@@ -309,7 +309,10 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
       </p>}
     </section>
   );
-  const syllabusNote = <p className="t-meta mb-note">{menu.current ? `Your syllabus: ${menu.spec?.title}.` : 'Your cohort map is being verified.'}{menu.model ? ' Topics are the Topic Atlas headings, so a question sits under the same topic in both.' : ''} Questions retain their original paper year. Archived topics are labelled in the index.</p>;
+  // A Junior Cycle deck has one specification and no archived topics: it names its own, not a Leaving Cert cohort's.
+  const junior = JUNIOR_SUBJECTS.some(item => item.id === subjectId);
+  const syllabus = junior ? `Your syllabus: ${base.spec}.` : menu.current ? `Your syllabus: ${menu.spec?.title}.` : 'Your cohort map is being verified.';
+  const syllabusNote = <p className="t-meta mb-note">{syllabus}{menu.model ? ' Topics are the Topic Atlas headings, so a question sits under the same topic in both.' : ''} Questions retain their original paper year.{junior ? '' : ' Archived topics are labelled in the index.'}</p>;
   const copyrightNote = <p className="t-meta mb-note">Question counts include distinct answer routes. Examination material © State Examinations Commission.</p>;
   const offlineNote = !online ? <p className="t-meta mb-note">You’re offline. Reviews save on this device and sync when your connection returns.</p> : null;
 

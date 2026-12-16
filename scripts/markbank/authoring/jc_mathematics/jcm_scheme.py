@@ -43,8 +43,12 @@ SCALE = re.compile(r'^(?:Scale\s*)?(\d+)\s*([A-E])\s*\(([\d,\s]+)\)\s*$')
 HEADER = re.compile(r'^Q(\d+)\b')
 MODEL_HEAD = re.compile(r'Model Solution\s*[–-]\s*(\d+)\s*marks', re.I)
 TOKEN = re.compile(r'\(([a-h]|i{1,3}|iv|vi{0,3})\)')
-BAND = re.compile(r'^(Low Partial Credit|Mid Partial Credit|High Partial Credit|Partial Credit|No Credit|Zero Credit)\s*:?\s*$')
-DEDUCT = re.compile(r'^Full Credit\s*\(?\s*[-–−]\s*1\s*\)?\s*:?\s*$')
+# A band header matches whatever its capitals (2023 OL p17 prints "Low Partial credit:"); its words are kept as printed.
+BAND = re.compile(r'^(Low Partial Credit|Mid Partial Credit|High Partial Credit|Partial Credit|No Credit|Zero Credit)\s*:?\s*$', re.I)
+# "Full Credit(-1} ;" (2024 OL p21) is the same deduction heading with a brace and a semicolon.
+DEDUCT = re.compile(r'^Full Credit\s*[({]?\s*[-–−]\s*1\s*[)}]?\s*[:;]?\s*$', re.I)
+# "Misreading ( -1)", "Misreading (-1) :" (2024 OL pp9, 20): the scheme's own deduction heading, kept as printed.
+MISREAD = re.compile(r'^Misreading\s*\(\s*[-–−]\s*1\s*\)\s*[:;]?\s*$', re.I)
 STEP = re.compile(r'^Step\s+(\d+)\.\s*(.*)$')
 BULLET = '•'
 
@@ -61,10 +65,27 @@ class Unit:
     notes: list = field(default_factory=list)          # [(band, text)] marking notes in order
     scale_line: str = ''
     model_marks: int | None = None   # the "Model Solution – N marks" header of its table
+    solution: list = field(default_factory=list)       # [text] the row's model-solution cell, read in order
 
     @property
     def marks(self):
         return int(self.code[:-1]) if self.code else 0
+
+
+def _vrules(page):
+    """The vertical rules with their extents: (x, y0, y1)."""
+    out = []
+    for d in page.get_drawings():
+        for it in d['items']:
+            if it[0] == 'l':
+                a, b = it[1], it[2]
+                if abs(a.x - b.x) < 0.6 and abs(a.y - b.y) > 15:
+                    out.append((round((a.x + b.x) / 2), min(a.y, b.y), max(a.y, b.y)))
+            elif it[0] == 're':
+                r = it[1]
+                if r.width < 2 and r.height > 15:
+                    out.append((round(r.x0), r.y0, r.y1))
+    return out
 
 
 def _rules(page):
@@ -151,6 +172,9 @@ def _notes(lines, bars=()):
         if DEDUCT.match(t):
             band, cur = 'Full Credit −1', None
             continue
+        if MISREAD.match(t):
+            band, cur = 'Misreading (−1)', None
+            continue
         if t.startswith(BULLET):
             body = t[1:].strip()
             cur = [band, body, crossed]
@@ -187,6 +211,39 @@ def _bars(page):
     return out
 
 
+def _plain_roots(page, bars):
+    """The drawn bars that are the overbar of a square root of a plain number ("√119", "5√3", "√100").
+
+    Such a bar starts at the right edge of its √ sign, level with the sign's top, and covers only
+    digits; the text layer reads that root exactly, so the bar does not make its row crop-only the
+    way a stacked fraction's bar does. A root with an index (2024 HL p17 prints the cube root of 216
+    with a 7-point "3" over the sign, which the text layer moves to the line above) or with anything
+    but digits under its bar ("−7 ± √73 over 4", 2022 HL p12) is not plain and keeps its row in the crop."""
+    chars = []
+    for tr in page.get_texttrace():
+        for uc, gid, _, bb, *rest in tr['chars']:
+            if gid < 0:
+                continue
+            c = chr(uc) if uc != 0xFFFD else _GLYPHS.get(gid, '\ufffd')
+            chars.append((c, fitz.Rect(bb), tr['size']))
+    out = []
+    for c, r, size in chars:
+        if c != '√':
+            continue
+        bar = [b for b in bars if abs(b[0] - r.x1) < 1.5 and r.y0 - 4 < b[2] < r.y0 + 3]
+        if len(bar) != 1:
+            continue
+        bx0, bx1, by = bar[0]
+        index = [k for k, rr, sz in chars if sz < 0.8 * size and rr.x0 < r.x0 + r.width / 2 and rr.x1 > r.x0 - 1
+                 and rr.y1 < r.y0 + r.height / 2 + 2 and rr.y1 > r.y0 - 6]
+        under = ''.join(k for k, rr, sz in sorted(chars, key=lambda t: t[1].x0)
+                        if sz >= 0.8 * size and rr.x0 >= bx0 - 0.5 and rr.x1 <= bx1 + 0.5
+                        and rr.y0 < r.y1 and rr.y1 > r.y0 and k.strip())
+        if not index and re.fullmatch(r'\d+', under):
+            out.append(bar[0])
+    return out
+
+
 class Scheme:
     def __init__(self, year, lv, first_page=None, lang='EV'):
         self.year, self.lv = year, lv
@@ -199,6 +256,11 @@ class Scheme:
                                if 'Model Solutions & Marking Notes' in p.get_text()), 7)
         self.units = []
         self.problems = []
+        # A part cell that names fewer parts than its row prices (2024 OL p22 prints "(a)" over (a), (b), (c)):
+        # sittings.py 'scheme_labels' [(page, q, printed, read as, why)], each also recorded as a misprint.
+        from sittings import SITTINGS
+        self.labels = {(p, q, printed): read for p, q, printed, read, _ in
+                       SITTINGS.get((year, lv), {}).get('scheme_labels', [])}
         self._read(first_page)
 
     def _read(self, first_page):
@@ -206,41 +268,88 @@ class Scheme:
         for i in range(first_page - 1, len(self.doc)):
             page, pn = self.doc[i], i + 1
             hs, vs = _rules(page)
-            lines = _lines(page, [x for x in vs if 40 < x < 570])
+            lines = _lines(page, [x for x in vs if 40 < x < 585])
             bars_all = _bars(page)
+            roots = _plain_roots(page, bars_all)
+            bars_all = [b for b in bars_all if b not in roots]
             fix, _ = cambria.fix_table(page, _GLYPHS)
-            notes_x = max((x for x in vs if 40 < x < 570), default=300)
+            notes_x = max((x for x in vs if 40 < x < 585), default=300)
             fracs = []
             if any(b[0] > 300 for b in bars_all):
                 heads = [bb for bb, t in lines if t == 'Marking Notes']
                 cut = heads[0][0] - 3 if heads else 300
-                fracs = [f for f in M.fractions(page, cut=cut, fix=fix) if f[0] >= cut - 2]
+                fracs = [f for f in M.fractions(page, cut=cut, fix=fix, radicals=True) if f[0] >= cut - 2]
             bars_ok = []
-            head = next(((bb, t) for bb, t in lines if HEADER.match(t) and bb[0] < 80), None)
-            if head is None:
+            # One table per question header. A page can hold two (2024 OL p11: Q5 and Q6), and a page with
+            # none continues the question above (2024 OL pp7, 10, 15, 19 print no header row).
+            qheads = sorted(((bb, t) for bb, t in lines if HEADER.match(t) and bb[0] < 80), key=lambda h: h[0][1])
+            if not qheads and (q is None or len(hs) < 2):
                 continue
-            q = int(HEADER.match(head[1]).group(1))
-            mm = next((MODEL_HEAD.search(t) for bb, t in lines if MODEL_HEAD.search(t)), None)
-            model_marks = int(mm.group(1)) if mm else model_marks
             # the table: x from its left rule to its right rule; columns at the interior rules
-            xs = [x for x in vs if 40 < x < 570]
+            xs = [x for x in vs if 40 < x < 585]
             left, right = min(xs), max(xs)
             # the column rules run the full height of a row; a grid drawn in a solution does not
-            heads = [bb for bb, t in lines if t.startswith('Model Solution') or t == 'Marking Notes']
             inner = sorted(x for x in xs if left + 5 < x < right - 5)
             c1 = inner[0]                         # end of the part cell
             notes_head = next((bb for bb, t in lines if t == 'Marking Notes'), None)
             c2 = max(x for x in inner if notes_head is None or x <= notes_head[0] + 1)
-            rows = [y for y in hs if y > head[0][1] - 4]
-            # first interval is the header row
-            for r0, r1 in zip(rows[1:], rows[2:]):
+            if fracs and notes_head is None:
+                fracs = [f for f in M.fractions(page, cut=c2 + 2, fix=fix, radicals=True) if f[0] >= c2]
+            # segments: (question, rules); a header's table starts at the last rule at or above its text (the
+            # header row is 21pt tall in 2024 OL, its top rule 6pt above the text), and its first interval is
+            # the header row. Rules above the first header continue the question before.
+            segments = []
+            if qheads:
+                tops = [max((y for y in hs if y <= h[0][1] + 1), default=h[0][1] - 4) for h in qheads]
+                before = [y for y in hs if y <= tops[0] - 1]
+                if q is not None and len(before) >= 2:
+                    segments.append((q, model_marks, before))
+                for k, h in enumerate(qheads):
+                    hq = int(HEADER.match(h[1]).group(1))
+                    lo, hi = tops[k], tops[k + 1] if k + 1 < len(qheads) else 1e9
+                    mm = next((MODEL_HEAD.search(t) for bb, t in lines
+                               if MODEL_HEAD.search(t) and lo - 1 <= bb[1] < hi), None)
+                    segments.append((hq, int(mm.group(1)) if mm else model_marks,
+                                     [y for y in hs if lo - 0.5 <= y < hi - 0.5][1:]))
+            else:
+                segments.append((q, model_marks, hs))
+            # Each table keeps its own columns: two tables on one page can draw them at different x
+            # (2022 OL p13: Q10's notes column at 339, Q11's at 327; p15: Q12 at 346, Q13 at 326).
+            vr = _vrules(page)
+            heads_all = [bb for bb, t in lines if t == 'Marking Notes']
+            for q, model_marks, rows in segments:
+                l_, r_, a_, b_ = left, right, c1, c2
+                if len(rows) >= 2:
+                    sx = sorted({x for x, y0, y1 in vr if 40 < x < 585 and y0 < rows[-1] - 1 and y1 > rows[0] + 1})
+                    nh = [bb for bb in heads_all if rows[0] - 40 <= bb[1] < rows[-1]]
+                    sin = [x for x in sx if sx[0] + 5 < x < sx[-1] - 5] if sx else []
+                    if sin and nh:
+                        l_, r_ = sx[0], sx[-1]
+                        a_ = sin[0]
+                        b_ = max((x for x in sin if x <= nh[0][0] + 1), default=c2)
+                self._rows(page, pn, q, model_marks, rows, lines, l_, r_, a_, b_, fracs, bars_all, bars_ok)
+
+    def _rows(self, page, pn, q, model_marks, rows, lines, left, right, c1, c2, fracs, bars_all, bars_ok):
+        if True:
+            for r0, r1 in zip(rows, rows[1:]):
                 cell = lambda x_lo, x_hi: [(bb, t) for bb, t in lines
                                            if x_lo - 1 <= bb[0] < x_hi - 1 and r0 - 1 <= bb[1] < r1 - 1]
                 # The label is read character by character inside the part cell: a run like
                 # "(c)(d) (c)" is ONE span crossing the rule (HL 2026 p25).
+                if not cell(left, right + 2):
+                    continue                      # an empty band (2024 OL p8: the header row's second rule)
                 raw = page.get_text('text', clip=fitz.Rect(left, r0, c1, r1))
+                # "&" joins labels: "(b) (i)(ii) &(iii)", "(a) (i)(ii) & (b)" (2024 OL pp8, 9)
                 label = ' '.join(m.group(1).strip() for m in
-                                 (re.match(r'^\s*((?:\([a-z]+\)\s*[,\-–]?\s*)+)', ln) for ln in raw.split('\n')) if m)
+                                 (re.match(r'^\s*&?\s*((?:\([a-z]+\)\s*[,\-–&]?\s*)+)', ln) for ln in raw.split('\n')) if m)
+                label = label.replace('&', ' ').strip()
+                if not label and any(u.q == q for u in self.units):
+                    # a continuation page with an empty part cell prints the label at the head of the solution
+                    # ("(c)", 2024 OL p7)
+                    sol = cell(c1, c2)
+                    m = re.match(r'^\s*((?:\([a-z]+\)\s*)+)', sol[0][1]) if sol else None
+                    label = m.group(1).strip() if m else ''
+                label = self.labels.get((pn, q, label), label)
                 notes = cell(c2, right)
                 # A stacked fraction in the notes ("lets 1/2 bh equal 4h", HL 2026 p22) is read back into its
                 # row by mathtext.fractions; the row replaces the flattened lines and is quoted like any other.
@@ -280,24 +389,38 @@ class Scheme:
                          ladder=[int(v) for v in re.findall(r'\d+', m.group(3))],
                          pages=[pn], regions=[region], scale_line=notes[scale_at][1],
                          model_marks=model_marks)
+                u.solution = [t for bb, t in sorted(cell(c1, c2), key=lambda bt: (round(bt[0][1]), bt[0][0]))]
                 u.notes = _notes(notes[:scale_at] + notes[scale_at + 1:], [b for b in bars_all if not any(t - 1 <= b[2] <= bt + 1 for t, bt in bars_ok)])
                 self.units.append(u)
 
     def scale_table(self, page=None):
-        """The scale table as printed (2026 p6, 2025 p3): {'5C': [0, 2, 3, 5], ...}."""
-        text = self.doc[(page or self.table_page) - 1].get_text()
-        i = text.find('Scale label')
-        seg = text[i:text.find('general descriptor', i)]
-        cells = [c.strip() for c in seg.split('\n')]
-        labels = [c for c in cells[1:6] if re.fullmatch(r'[A-E]', c)]
+        """The scale table as printed (2026 p6, 2025 p3): {'5C': [0, 2, 3, 5], ...}.
+
+        Each cell is placed by the column it sits under, not by its order on the line: 2022 leaves the
+        A cell of the 10-mark row empty (and A, B of the 15-mark row), which read in order moved every
+        value one column left."""
+        pg = self.doc[(page or self.table_page) - 1]
+        words = pg.get_text('words')
+        head = next((w for w in words if w[4] == 'Scale' and any(
+            v[4] == 'label' and abs(v[1] - w[1]) < 2 for v in words)), None)
+        if head is None:
+            return {}
+        cols = sorted(((w[0] + w[2]) / 2, w[4]) for w in words
+                      if abs(w[1] - head[1]) < 2 and re.fullmatch(r'[A-E]', w[4]) and w[0] > head[2])
+        if not cols:
+            return {}
+        gaps = [b[0] - a[0] for a, b in zip(cols, cols[1:])] or [80]
+        half = min(gaps) / 2
         out = {}
         for size in (5, 10, 15, 20):
-            k = next((j for j, c in enumerate(cells) if c == f'{size}-mark scale'), None)
-            if k is None:
+            row = next((w for w in words if w[4] == f'{size}-mark' and w[1] > head[1]), None)
+            if row is None:
                 continue
-            vals = cells[k + 1:k + 1 + len(labels)]
-            for lab, v in zip(labels, vals):
-                nums = [int(n) for n in re.findall(r'\d+', v)]
+            line = [w for w in words if abs(w[1] - row[1]) < 2 and w[0] > row[2] + 20]
+            for x, lab in cols:
+                cell = [w for w in line if abs((w[0] + w[2]) / 2 - x) < half * 1.6]
+                cell = [w for w in cell if min(cols, key=lambda c: abs(c[0] - (w[0] + w[2]) / 2))[1] == lab]
+                nums = [int(n) for w in sorted(cell) for n in re.findall(r'\d+', w[4])]
                 if nums:
                     out[f'{size}{lab}'] = nums
         return out

@@ -247,6 +247,128 @@ describe('Paper Trail answer flag ↔ sidecar consistency', () => {
  */
 const JC_CHIP_EXCEPTIONS: Record<string, string> = {};
 
+/**
+ * Scheme pages that answer no question: a blank page, the "Appendix 1 /
+ * Aguisín 1" page of reasonable accommodations that covers every question, the
+ * "Marcanna Breise as ucht freagairt trí Ghaeilge" page of bonus marks for
+ * answering in Irish, the scheme for the classroom Assessment Task, Wood
+ * Technology's "Coursework Marking scheme" page for the design folio, or the
+ * Classics appendix of translation errors that serves the Latin and the Greek
+ * translation alike. Many were inside a chip until the eye check of 15 Dec 2026
+ * (answers lane, batch 3) took them out; every bonus and appendix page of every map is listed, shown or not.
+ * No chip may show one, and the scheme between two chips counts them as covered.
+ * Found from the scheme's text (the corpus is not in CI), so the list only grows.
+ */
+const JC_NO_ANSWER_PAGES: Record<string, Record<number, string>> = {
+  '2018/JC002ALP000EV.pdf.json': { 22: 'Appendix 1' },
+  '2018/JC002GLP000EV.pdf.json': { 25: 'Appendix 1' },
+  '2019/JC057CLP000EV.pdf.json': { 17: 'Assessment Task scheme', 18: 'blank' },
+  '2019/JC057CLP000IV.pdf.json': { 17: 'Tasc Measúnachta scheme' },
+  '2022/JC001ALP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2022/JC001GLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2022/JC002ALP000EV.pdf.json': { 19: 'Appendix 1' },
+  '2022/JC002GLP000EV.pdf.json': { 23: 'Appendix 1' },
+  '2022/JC003ALP000IV.pdf.json': { 21: 'Marcanna Breise' },
+  '2022/JC003GLP000IV.pdf.json': { 17: 'Marcanna Breise' },
+  '2022/JC005CLP000EV.pdf.json': { 14: 'Marcanna Breise' },
+  '2022/JC005CLP000IV.pdf.json': { 14: 'Marcanna Breise' },
+  '2022/JC012CLP000EV.pdf.json': { 17: 'Marcanna Breise' },
+  '2022/JC012CLP000IV.pdf.json': { 17: 'Marcanna Breise' },
+  '2022/JC042CLP000IV.pdf.json': { 24: 'Marcanna Breise' },
+  '2022/JC057CLP000EV.pdf.json': { 14: 'BLANK PAGE', 15: 'BLANK PAGE', 16: 'blank' },
+  '2022/JC057CLP000IV.pdf.json': { 14: 'LEATHANACH BÁN' },
+  '2022/JC083ALP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2022/JC083GLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2022/JC106CLP000EV.pdf.json': { 26: 'Appendix A' },
+  '2022/JC126CLP000EV.pdf.json': { 11: 'Coursework scheme' },
+  '2022/JC126CLP000IV.pdf.json': { 11: 'Coursework scheme' },
+  '2022/JC223CLP000EV.pdf.json': { 27: 'Marcanna Breise' },
+  '2022/JC223CLP000IV.pdf.json': { 27: 'Marcanna Breise' },
+  '2023/JC001ALP000IV.pdf.json': { 20: 'Aguisín 1' },
+  '2023/JC001GLP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2023/JC002ALP000EV.pdf.json': { 20: 'Appendix 1' },
+  '2023/JC002GLP000EV.pdf.json': { 22: 'Appendix 1' },
+  '2023/JC004CLP000EV.pdf.json': { 19: 'Marcanna Breise' },
+  '2023/JC004CLP000IV.pdf.json': { 20: 'Marcanna Breise' },
+  '2023/JC005CLP000EV.pdf.json': { 14: 'Marcanna Breise' },
+  '2023/JC005CLP000IV.pdf.json': { 14: 'Marcanna Breise' },
+  '2023/JC010CLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2023/JC012CLP000EV.pdf.json': { 16: 'Marcanna Breise' },
+  '2023/JC012CLP000IV.pdf.json': { 16: 'Marcanna Breise' },
+  '2023/JC013CLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2023/JC042CLP000IV.pdf.json': { 24: 'Marcanna Breise' },
+  '2023/JC052CLP000IV.pdf.json': { 15: 'Marcanna Breise' },
+  '2023/JC083ALP000IV.pdf.json': { 20: 'Aguisín 1' },
+  '2023/JC083GLP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2023/JC106CLP000EV.pdf.json': { 19: 'Appendix', 20: 'blank' },
+  '2023/JC106CLP000IV.pdf.json': { 20: 'Aguisín A' },
+  '2023/JC126CLP000EV.pdf.json': { 13: 'Coursework scheme' },
+  '2023/JC126CLP000IV.pdf.json': { 13: 'Coursework scheme' },
+  '2023/JC223CLP000EV.pdf.json': { 32: 'Marcanna Breise' },
+  '2023/JC223CLP000IV.pdf.json': { 32: 'Marcanna Breise' },
+  '2024/JC001ALP000IV.pdf.json': { 20: 'Aguisín 1' },
+  '2024/JC001GLP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2024/JC002ALP000EV.pdf.json': { 19: 'Appendix 1' },
+  '2024/JC002GLP000EV.pdf.json': { 19: 'Appendix 1' },
+  '2024/JC003GLP000EV.pdf.json': { 12: 'blank', 17: 'blank' },
+  '2024/JC004CLP000EV.pdf.json': { 17: 'Marcanna Breise' },
+  '2024/JC004CLP000IV.pdf.json': { 17: 'Marcanna Breise' },
+  '2024/JC005CLP000EV.pdf.json': { 15: 'Marcanna Breise' },
+  '2024/JC005CLP000IV.pdf.json': { 15: 'Marcanna Breise' },
+  '2024/JC010CLP000IV.pdf.json': { 17: 'Aguisín 1' },
+  '2024/JC011CLP000IV.pdf.json': { 20: 'Marcanna Breise' },
+  '2024/JC012CLP000EV.pdf.json': { 13: 'Marcanna Breise' },
+  '2024/JC012CLP000IV.pdf.json': { 13: 'Marcanna Breise' },
+  '2024/JC013CLP000IV.pdf.json': { 17: 'Aguisín 1' },
+  '2024/JC083ALP000IV.pdf.json': { 20: 'Aguisín 1' },
+  '2024/JC083GLP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2024/JC106CLP000EV.pdf.json': { 18: 'Appendix' },
+  '2024/JC106CLP000IV.pdf.json': { 18: 'Aguisín' },
+  '2024/JC126CLP000EV.pdf.json': { 13: 'Coursework scheme' },
+  '2024/JC126CLP000IV.pdf.json': { 13: 'Coursework scheme' },
+  '2024/JC223CLP000EV.pdf.json': { 26: 'Marcanna Breise' },
+  '2024/JC223CLP000IV.pdf.json': { 27: 'Marcanna Breise' },
+  '2025/JC001ALP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2025/JC001GLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2025/JC002ALP000EV.pdf.json': { 19: 'Appendix 1' },
+  '2025/JC002GLP000EV.pdf.json': { 20: 'Appendix 1' },
+  '2025/JC004CLP000EV.pdf.json': { 19: 'Marcanna Breise' },
+  '2025/JC004CLP000IV.pdf.json': { 19: 'Marcanna Breise' },
+  '2025/JC010CLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2025/JC013CLP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2025/JC052CLP000IV.pdf.json': { 13: 'Marcanna Breise' },
+  '2025/JC083ALP000IV.pdf.json': { 19: 'Aguisín 1' },
+  '2025/JC083GLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2025/JC106CLP000EV.pdf.json': { 16: 'Appendix' },
+  '2025/JC106CLP000IV.pdf.json': { 16: 'Aguisín' },
+  '2025/JC126CLP000EV.pdf.json': { 14: 'Coursework scheme' },
+  '2025/JC126CLP000IV.pdf.json': { 14: 'Coursework scheme' },
+  '2025/JC223CLP000EV.pdf.json': { 38: 'Marcanna Breise' },
+  '2025/JC223CLP000IV.pdf.json': { 38: 'Marcanna Breise' },
+  '2026/JC001ALP000IV.pdf.json': { 20: 'Aguisín 1' },
+  '2026/JC001GLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2026/JC002ALP000EV.pdf.json': { 22: 'Appendix 1' },
+  '2026/JC002GLP000EV.pdf.json': { 22: 'Appendix 1' },
+  '2026/JC004CLP000EV.pdf.json': { 17: 'Marcanna Breise' },
+  '2026/JC004CLP000IV.pdf.json': { 17: 'Marcanna Breise' },
+  '2026/JC005CLP000IV.pdf.json': { 14: 'Marcanna Breise' },
+  '2026/JC010CLP000IV.pdf.json': { 17: 'Aguisín 1' },
+  '2026/JC011CLP000IV.pdf.json': { 20: 'Marcanna Breise' },
+  '2026/JC012CLP000EV.pdf.json': { 17: 'Marcanna Breise' },
+  '2026/JC012CLP000IV.pdf.json': { 17: 'Marcanna Breise' },
+  '2026/JC013CLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2026/JC042CLP000IV.pdf.json': { 25: 'Marcanna Breise' },
+  '2026/JC052CLP000IV.pdf.json': { 14: 'Marcanna Breise' },
+  '2026/JC083ALP000IV.pdf.json': { 20: 'Aguisín 1' },
+  '2026/JC083GLP000IV.pdf.json': { 18: 'Aguisín 1' },
+  '2026/JC106CLP000EV.pdf.json': { 16: 'Appendix' },
+  '2026/JC106CLP000IV.pdf.json': { 16: 'Aguisín' },
+  '2026/JC126CLP000EV.pdf.json': { 13: 'Coursework scheme' },
+  '2026/JC126CLP000IV.pdf.json': { 13: 'Coursework scheme' },
+  '2026/JC223CLP000EV.pdf.json': { 35: 'Marcanna Breise' },
+  '2026/JC223CLP000IV.pdf.json': { 35: 'Marcanna Breise' },
+};
+
 function printedNumber(q: PaperAnswerMap['q'][number]): number {
   const labelled = /\bQ\s*(\d+)$/.exec(q.label ?? '');
   return Number(labelled ? labelled[1] : q.n);
@@ -279,10 +401,12 @@ describe('Paper Trail Junior Cycle answer chips — crops of questions 1..N', ()
     it(`${source}/${key}: no chip repeats a page, runs into the next question or leaves scheme uncovered`, () => {
       if (JC_CHIP_EXCEPTIONS[key]) return;
       const faults: string[] = [];
+      const noAnswer = JC_NO_ANSWER_PAGES[key] ?? {};
       const inOrder = [...map.q].sort((a, b) => printedNumber(a) - printedNumber(b));
       inOrder.forEach((q, i) => {
         const pages = q.region.map(seg => seg.p);
         if (pages.some((p, k) => k > 0 && p <= pages[k - 1])) faults.push(`${q.n} shows pages ${pages}`);
+        for (const p of pages) if (noAnswer[p]) faults.push(`${q.n} shows page ${p} (${noAnswer[p]})`);
         const next = inOrder[i + 1]?.region[0];
         if (!next?.r) return;
         if (q.region.some(seg => seg.p > next.p || (seg.p === next.p && (seg.r?.[3] ?? 1) > next.r![1] + 0.04))) {
@@ -290,7 +414,8 @@ describe('Paper Trail Junior Cycle answer chips — crops of questions 1..N', ()
         }
         // A quarter page of scheme between two chips is an answer nobody can open.
         const last = q.region[pages.length - 1];
-        if (next.p - last.p + next.r[1] - (last.r?.[3] ?? 1) > 0.25) {
+        const skipped = Object.keys(noAnswer).map(Number).filter(p => p > last.p && p < next.p).length;
+        if (next.p - last.p - skipped + next.r[1] - (last.r?.[3] ?? 1) > 0.25) {
           faults.push(`scheme between ${q.n} and ${inOrder[i + 1].n} is on no chip`);
         }
       });

@@ -29,8 +29,9 @@ different header and must be checked before they are read with this):
 
 Wingdings: the paper prints its tick as Wingdings 0xFC ("putting a tick (✓)").
 The text layer carries it as U+F0FC; it is read as U+2713, which is what the
-rendered page shows. Any OTHER Wingdings glyph stops the reader, so a later
-paper cannot slip a symbol through unread.
+rendered page shows. 2019's Ordinary scheme sets each tick with a Wingdings
+space after it (U+F020), read as a space. Any OTHER Wingdings glyph stops the
+reader, so a later paper cannot slip a symbol through unread.
 """
 import json
 import os
@@ -44,7 +45,7 @@ CORPUS = os.path.expanduser('~/Documents/Nextstepuni-Launch-/paper-trail-corpus'
 LEVEL_CODE = {'higher': 'A', 'ordinary': 'G'}
 LEVEL_TOKEN = {'higher': 'hl', 'ordinary': 'ol'}
 
-WINGDINGS = {0xF0FC: '✓'}
+WINGDINGS = {0xF0FC: '✓', 0xF020: ' '}
 
 QUESTION = re.compile(r'^Question\s+(\d+)(?:\s+\((\d+)\s*[Mm]arks?\))?$')  # 2025 HL Q5: "Question 5 (25 marks)" in one run
 MARKS = re.compile(r'^\((\d+)\s*[Mm]arks?\)$')  # 2025 HL Q8 prints "(15 Marks)"
@@ -54,7 +55,11 @@ FURNITURE = re.compile(
     r'^(Junior Cycle Final Examination \d{4}|English\s+[–-]\s+(Higher|Ordinary) [Ll]evel|\d{1,2}|'
     r'Additional writing space\..*|Optional Rough Work|Suggested time for Section [A-H]: \d+ minutes|'
     r'Answering space for this question continues on page \d+\.|Do not write on this page|'
-    r'This question continues on the next page\.?)$')
+    r'This question continues on the next page\.?|Answer space for part \([a-h]\)\.?)$'  # 2023 HL Q5's box label; 2019 HL Q8 ends it "."
+    r'|^\*\d{4}J\d{3}[AG]\d[A-Z]{2}\d*\*$')  # 2019 prints the booklet's barcode text at each page foot: "*2019J002G1EL2228*"
+# 2023 HL Q8: "Starting with Step 1 below" and its first answer box opens "Step 1: It was an ordinary day for Alex
+# until…": the opening line the answer starts from. The empty "Step 2:" and "Step 3:" are box labels.
+STEP_PROMPT = re.compile(r'^Step \d+: \S.*$')
 
 
 def paper_path(year, level, kind='exampapers'):
@@ -66,13 +71,14 @@ def fileid(year, level):
 
 
 ANSWER_SPACE = re.compile(r'\s*Answering space for this question continues on page \d+\.')
-CAPTION = re.compile(r'^(Poster|Image|Picture|Photograph|Photo|Cartoon) [A-Z0-9]$')
+CAPTION = re.compile(r'^(Poster|Image|Picture|Photograph|Photo|Cartoon)(?: [A-Z0-9]|: [A-Z].*)$')  # 2024 OL Q5 "Poster: What to wear in Antarctica: Then and Now"
 
 
 def clean(text):
     """Booklet furniture printed inside a question's own line is not the ask
     ("Answering space for this question continues on page 12." in 2026 OL Q5)."""
-    return re.sub(r'\s+', ' ', ANSWER_SPACE.sub('', text)).strip()
+    # 2024 schemes set each bullet as the Symbol font's private-use glyph U+F0B7: read as "•"
+    return re.sub(r'\s+', ' ', ANSWER_SPACE.sub('', text.replace('\uf0b7', '•'))).strip()
 
 
 def span_text(span):
@@ -139,7 +145,8 @@ def page_lines(page, pno):
     merged = []
     for l in out:
         prev = merged[-1] if merged else None
-        if prev is not None and prev.text == '•' and abs(prev.y0 - l.y0) < 3 and 0 < l.x0 - prev.x1 < 40:
+        # 2024 schemes print the bullet 3 pt above its words' line top (Q2's grid: y 552 against 555).
+        if prev is not None and prev.text == '•' and abs(prev.y0 - l.y0) < 4 and 0 < l.x0 - prev.x1 < 40:
             merged[-1] = Line(pno, (prev.x0, min(prev.y0, l.y0), l.x1, max(prev.y1, l.y1)), '• ' + l.text, l.bold, prev.lead_bold)
             continue
         merged.append(l)
@@ -165,8 +172,8 @@ def page_shapes(page):
     images, strips = [], []
     for info in page.get_image_info():
         r = fitz.Rect(info['bbox'])
-        if r.width > 400 and r.height < 25:
-            strips.append(r)   # a printed answer-label field ("Name of film:")
+        if r.width > 400 and r.height < 25 or r.width > 100 and r.height < 20:
+            strips.append(r)   # a printed answer-label field ("Name of film:"; 2024 OL Q6 "Chosen picture:" is 132 wide)
         elif r.width > 20 and r.height > 20:
             images.append(r)
     return {'squares': squares, 'boxes': boxes, 'rules': rules, 'banners': banners, 'images': images, 'strips': strips}
@@ -207,16 +214,25 @@ def read(year, level):
         shapes = page_shapes(page)
         lines = []
         for line in page_lines(page, pno):
-            if FURNITURE.match(line.text) and (line.y0 > 740 or line.text.startswith(('Additional', 'Optional', 'Suggested', 'Answering', 'Do not', 'This question'))):
+            if FURNITURE.match(line.text) and (line.y0 > 740 or line.text.startswith(('Additional', 'Optional', 'Suggested', 'Answering', 'Do not', 'This question', 'Answer space'))):
                 continue
             if inside(line, shapes['boxes']) or inside(line, shapes['strips']):
-                if is_label(line) or any(is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:]) and line.bold:
-                    # 2025 OL Q12(c) prints "(c)   Book Review" at the top of its own answer box.
+                if STEP_PROMPT.match(line.text):
+                    lines.append(line)
+                elif is_label(line) or any(is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:]):
+                    # 2025 OL Q12(c) prints "(c)   Book Review" at the top of its own answer box; 2022 HL Q3 prints
+                    # each sentence to be corrected beside its letter there ("(a)   I cannot except that ...").
                     lines.append(line)
                 continue
-            if (len(line.text.split()) <= 4 and not line.text.endswith(('.', '?', '!')) and not line.text.startswith('•')
+            # (2019 HL Q7 centres "Citation for the award‐winning novel" over (a)'s answer box: a centred heading of
+            # any length just above a box is the box's label)
+            if ((len(line.text.split()) <= 4 or line.x0 > 150) and not line.text.endswith(('.', '?', '!'))
+                    and not line.text.startswith('•')
                     and any(0 <= b.y0 - line.y1 < 16 and b.x0 - 5 <= line.x0 <= b.x1 for b in shapes['boxes'])
-                    and not LABEL.match(line.text) and not QUESTION.match(line.text) and not MARKS.match(line.text)):
+                    and not LABEL.match(line.text) and not QUESTION.match(line.text) and not MARKS.match(line.text)
+                    and not any(LABEL.fullmatch(k.text) and is_label(k) and abs(k.y0 - line.y0) < 3 for k in lines[-1:])):
+                # (2023 OL Q13 prints "(a)   Headline for report" over its box: beside a part's letter, the words are
+                # the part's ask)
                 continue  # an answer area's printed label just above it ("Scene 1", "Title of film:")
             lines.append(line)
         pages.append({'no': pno, 'w': page.rect.width, 'h': page.rect.height, 'lines': lines, **shapes})
@@ -310,6 +326,9 @@ def census(year, level):
         # A plain line.
         if CAPTION.match(line.text):
             continue  # a picture's printed label; the crop carries it
+        if re.fullmatch(r'[A-E]', line.text) and any(
+                r.y0 - 4 <= line.y0 <= r.y1 and r.x0 - 12 <= line.x1 and line.x0 <= r.x1 + 12 for r in pg['images']):
+            continue  # 2023 OL Q8 letters its three pictures "A", "B", "C" beside each one: the crop carries them
         if owner is None:
             if current_source is None:
                 continue  # cover page, instructions page
@@ -319,16 +338,32 @@ def census(year, level):
             # Stem of the question (lines before its first letter), or the
             # whole ask when it has no letters. Its words are on its header's
             # page; a line on a later page before the next header is not it.
-            if pg['no'] != owner['page']:
+            if pg['no'] != owner['page'] and not STEP_PROMPT.match(line.text):
                 owner.setdefault('overflow', []).append(line)
-                continue
+                continue  # (2023 HL Q8's "Step 1: ..." opens its answer box on the next page: the ask's own line)
             if line.text.startswith('•'):
                 owner['bullets'].append(line.text)
+            squares = has_square_right(line, pg['squares'])
+            if squares and owner['stem']:
+                # 2019 OL Q6 is a tick-box question with no lettered parts: "Which one of the following statements
+                # is false?" over three statements, each with its box to the right
+                owner.setdefault('options', []).append({'text': line.text, 'page': pg['no'], 'y0': line.y0, 'y1': line.y1,
+                                                        'boxes': [[round(b.x0, 1), round(b.y0, 1), round(b.x1, 1), round(b.y1, 1)]
+                                                                  for b in squares]})
+                continue
             owner['stem'].append(line)
             continue
         part = owner
         squares = has_square_right(line, pg['squares'])
         if squares and line.x0 > 95:
+            first = part.get('_plain')
+            if (first is not None and first.page == pg['no'] and abs(first.x0 - line.x0) < 2
+                    and 0 <= line.y0 - first.y1 < 6 and part['text'] and part['text'][-1] == first.text):
+                # 2024 HL Q1(c)-(e) print an option over two lines with its box beside the second ("The Old
+                # Athenian asks Timon to lend him some money to pay / for his daughter's wedding."): the plain
+                # line at the option's indent just above is its first line.
+                part['text'].pop()
+                line = Line(first.page, (first.x0, first.y0, max(first.x1, line.x1), line.y1), first.text + ' ' + line.text, line.bold)
             part['options'].append({'text': line.text, 'page': pg['no'], 'y0': line.y0, 'y1': line.y1,
                                     'boxes': [[round(s.x0, 1), round(s.y0, 1), round(s.x1, 1), round(s.y1, 1)] for s in squares]})
             part['y1'] = max(part['y1'], line.y1, *[s.y1 for s in squares])
@@ -338,6 +373,7 @@ def census(year, level):
         elif part['page'] == pg['no'] or not part['text']:
             part['text'].append(line.text)
             part['y1'] = max(part['y1'], line.y1)
+            part['_plain'] = line
         else:
             # A line on a later page than its part: source text the next
             # question reads (a poem printed above Question 7).
@@ -349,7 +385,7 @@ def census(year, level):
     for q in questions:
         q['stemLines'] = [l for l in q['stem']]
         q['stem'] = [l.text for l in q['stem']]
-        q['y1'] = max([l.y1 for l in q['stemLines']] or [q['y']])
+        q['y1'] = max([l.y1 for l in q['stemLines']] + [o['y1'] for o in q.get('options', [])] or [q['y']])  # 2019 OL Q6's three statements
 
     # Pictures printed inside an ask: Higher 2026 Q9's two posters, the
     # production stills under each Q5 quotation. A picture inside an answer
@@ -429,7 +465,8 @@ def summary(year, level):
                                'figures': p.get('figures', [])})
         else:
             leaves.append({'q': q['n'], 'label': None, 'section': q['section'], 'page': q['page'],
-                           'text': ' '.join(q['stem']), 'options': [], 'bullets': q['bullets'],
+                           'text': ' '.join(q['stem']), 'options': [o['text'] for o in q.get('options', [])],
+                           'bullets': q['bullets'],
                            'figures': q.get('figures', [])})
     return {
         'year': year, 'level': level, 'fileid': fileid(year, level), 'pages': doc.page_count,

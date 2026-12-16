@@ -1,0 +1,2013 @@
+{
+ "schemaVersion": 1,
+ "subjectId": "jc-mathematics",
+ "year": 2022,
+ "level": "ordinary",
+ "lang": "ev",
+ "paperFileid": "JC003GLP000EV.pdf",
+ "schemeFileid": "JC003GLP000EV.pdf",
+ "paperSha256": "d1bf42db9f97943feb7d272b99e26d353f07c4277644b3d361f5bd88a76e2d61",
+ "schemeSha256": "70be233967ebc3bd779f4e24174e02fc577fb6fecddef55aeed73768b52dd676",
+ "census": {
+  "asks": 56,
+  "perQuestion": {
+   "1": 6,
+   "2": 5,
+   "3": 4,
+   "4": 4,
+   "5": 4,
+   "6": 6,
+   "7": 4,
+   "8": 6,
+   "9": 4,
+   "10": 2,
+   "11": 4,
+   "12": 4,
+   "13": 3
+  },
+  "method": "Markers read from the text layer (jcm_paper.py) and checked by eye against every printed page."
+ },
+ "scaleTable": {
+  "5A": [
+   0,
+   5
+  ],
+  "5B": [
+   0,
+   2,
+   5
+  ],
+  "5C": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "5D": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "10B": [
+   0,
+   5,
+   10
+  ],
+  "10C": [
+   0,
+   4,
+   7,
+   10
+  ],
+  "10D": [
+   0,
+   3,
+   5,
+   8,
+   10
+  ],
+  "15C": [
+   0,
+   5,
+   10,
+   15
+  ],
+  "15D": [
+   0,
+   6,
+   10,
+   12,
+   15
+  ]
+ },
+ "units": [
+  {
+   "id": "jc-mathematics-2022-ol-q1-a",
+   "printedParts": [
+    "Q1(a)(i)",
+    "Q1(a)(ii)",
+    "Q1(a)(iii)",
+    "Q1(a)(iv)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    6,
+    10,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    6,
+    10,
+    12,
+    15
+   ],
+   "schemePages": [
+    5
+   ],
+   "sourcePages": [
+    3
+   ],
+   "bands": [
+    [
+     3,
+     78.4,
+     96.4
+    ],
+    [
+     3,
+     99.0,
+     117.0
+    ],
+    [
+     3,
+     175.2,
+     193.2
+    ],
+    [
+     3,
+     248.5,
+     269.4
+    ],
+    [
+     3,
+     352.6,
+     374.1
+    ]
+   ],
+   "topicId": "jc-mathematics-1-0",
+   "additionalTopicIds": [
+    "jc-mathematics-1-1"
+   ],
+   "reason": "Addition, decimal multiplication, brackets and a power.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q1-b-c",
+   "printedParts": [
+    "Q1(b)",
+    "Q1(c)"
+   ],
+   "schemeLabel": "(b), (c)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    5
+   ],
+   "sourcePages": [
+    3
+   ],
+   "bands": [
+    [
+     3,
+     460.7,
+     478.7
+    ],
+    [
+     3,
+     565.4,
+     583.4
+    ]
+   ],
+   "topicId": "jc-mathematics-1-3",
+   "additionalTopicIds": [
+    "jc-mathematics-1-0"
+   ],
+   "reason": "Nearest whole number to a decimal; the number halfway between two.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q2-a",
+   "printedParts": [
+    "Q2(a)(i)",
+    "Q2(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "15C",
+   "marks": 15,
+   "ladder": [
+    0,
+    5,
+    10,
+    15
+   ],
+   "tableLadder": [
+    0,
+    5,
+    10,
+    15
+   ],
+   "schemePages": [
+    6
+   ],
+   "sourcePages": [
+    4
+   ],
+   "bands": [
+    [
+     4,
+     73.3,
+     258.0
+    ],
+    [
+     4,
+     281.2,
+     299.2
+    ],
+    [
+     4,
+     414.3,
+     432.3
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Price of a meal from a menu and change from 50 euro.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q2-b",
+   "printedParts": [
+    "Q2(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    6
+   ],
+   "sourcePages": [
+    4
+   ],
+   "bands": [
+    [
+     4,
+     73.3,
+     258.0
+    ],
+    [
+     4,
+     547.5,
+     594.8
+    ]
+   ],
+   "topicId": "jc-mathematics-4-0",
+   "additionalTopicIds": [],
+   "reason": "Counts the ways to pick one main course and one dessert.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q2-c",
+   "printedParts": [
+    "Q2(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    6
+   ],
+   "sourcePages": [
+    4,
+    5
+   ],
+   "bands": [
+    [
+     4,
+     73.3,
+     258.0
+    ],
+    [
+     5,
+     57.8,
+     111.0
+    ]
+   ],
+   "topicId": "jc-mathematics-1-4",
+   "additionalTopicIds": [
+    "jc-mathematics-1-3"
+   ],
+   "reason": "A 15% tip on 72 euro, rounded to the nearest euro.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q2-d",
+   "printedParts": [
+    "Q2(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "schemePages": [
+    6
+   ],
+   "sourcePages": [
+    4,
+    5
+   ],
+   "bands": [
+    [
+     4,
+     73.3,
+     258.0
+    ],
+    [
+     5,
+     226.2,
+     308.8
+    ]
+   ],
+   "topicId": "jc-mathematics-1-5",
+   "additionalTopicIds": [],
+   "reason": "Total tips from the kitchen staff's equal share.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q3-a",
+   "printedParts": [
+    "Q3(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    6
+   ],
+   "bands": [
+    [
+     6,
+     75.7,
+     110.4
+    ],
+    [
+     6,
+     120.7,
+     278.9
+    ],
+    [
+     6,
+     299.3,
+     317.3
+    ]
+   ],
+   "topicId": "jc-mathematics-2-2",
+   "additionalTopicIds": [],
+   "reason": "Shows the volume of a rectangular solid is 288 000 cm cubed.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q3-b",
+   "printedParts": [
+    "Q3(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    6
+   ],
+   "bands": [
+    [
+     6,
+     75.7,
+     110.4
+    ],
+    [
+     6,
+     120.7,
+     278.9
+    ],
+    [
+     6,
+     432.4,
+     479.7
+    ]
+   ],
+   "topicId": "jc-mathematics-2-0",
+   "additionalTopicIds": [
+    "jc-mathematics-2-2"
+   ],
+   "reason": "Fill time from volume and pump rate, converted to minutes.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q3-c",
+   "printedParts": [
+    "Q3(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "10B",
+   "marks": 10,
+   "ladder": [
+    0,
+    5,
+    10
+   ],
+   "tableLadder": [
+    0,
+    5,
+    10
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    6,
+    7
+   ],
+   "bands": [
+    [
+     6,
+     75.7,
+     110.4
+    ],
+    [
+     6,
+     120.7,
+     278.9
+    ],
+    [
+     7,
+     57.8,
+     111.0
+    ]
+   ],
+   "topicId": "jc-mathematics-2-0",
+   "additionalTopicIds": [],
+   "reason": "Adds 45 minutes to a time to find bedtime.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q3-d",
+   "printedParts": [
+    "Q3(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    6,
+    7
+   ],
+   "bands": [
+    [
+     6,
+     75.7,
+     110.4
+    ],
+    [
+     6,
+     120.7,
+     278.9
+    ],
+    [
+     7,
+     241.2,
+     288.5
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Converts a price from sterling to euro, to the nearest cent.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q4-a",
+   "printedParts": [
+    "Q4(a)(i)",
+    "Q4(a)(ii)",
+    "Q4(a)(iii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    8
+   ],
+   "bands": [
+    [
+     8,
+     75.7,
+     110.4
+    ],
+    [
+     8,
+     118.4,
+     335.7
+    ],
+    [
+     8,
+     350.0,
+     368.0
+    ],
+    [
+     8,
+     370.7,
+     435.1
+    ],
+    [
+     8,
+     449.5,
+     513.9
+    ],
+    [
+     8,
+     528.3,
+     592.7
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Reads the highest week, a value and a fall from a graph.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q4-b",
+   "printedParts": [
+    "Q4(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    8
+   ],
+   "bands": [
+    [
+     8,
+     75.7,
+     110.4
+    ],
+    [
+     8,
+     118.4,
+     335.7
+    ],
+    [
+     8,
+     607.1,
+     660.4
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Draws a second line graph 2 GB above the first.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q5-a",
+   "printedParts": [
+    "Q5(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5A",
+   "marks": 5,
+   "ladder": [
+    0,
+    5
+   ],
+   "tableLadder": [
+    0,
+    5
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    9
+   ],
+   "bands": [
+    [
+     9,
+     74.0,
+     294.8
+    ],
+    [
+     9,
+     310.2,
+     368.6
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [],
+   "reason": "Names a student in set R from the Venn diagram.",
+   "notesQuoted": 0,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q5-b-c",
+   "printedParts": [
+    "Q5(b)",
+    "Q5(c)"
+   ],
+   "schemeLabel": "(b), (c)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    9
+   ],
+   "bands": [
+    [
+     9,
+     74.0,
+     294.8
+    ],
+    [
+     9,
+     391.7,
+     430.3
+    ],
+    [
+     9,
+     522.4,
+     580.8
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [],
+   "reason": "Explains #C = 3; names a student in R intersect C.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q5-d",
+   "printedParts": [
+    "Q5(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    9
+   ],
+   "bands": [
+    [
+     9,
+     74.0,
+     294.8
+    ],
+    [
+     9,
+     597.8,
+     630.5
+    ],
+    [
+     9,
+     640.7,
+     702.3
+    ]
+   ],
+   "topicId": "jc-mathematics-4-1",
+   "additionalTopicIds": [
+    "jc-mathematics-1-7"
+   ],
+   "reason": "Probability a student picked at random ran, from the Venn diagram.",
+   "notesQuoted": 1,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q6-a-b",
+   "printedParts": [
+    "Q6(a)",
+    "Q6(b)"
+   ],
+   "schemeLabel": "(a), (b)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    10
+   ],
+   "bands": [
+    [
+     10,
+     75.7,
+     189.5
+    ],
+    [
+     10,
+     197.9,
+     259.3
+    ],
+    [
+     10,
+     351.7,
+     369.7
+    ],
+    [
+     10,
+     382.0,
+     424.2
+    ]
+   ],
+   "topicId": "jc-mathematics-4-4",
+   "additionalTopicIds": [
+    "jc-mathematics-4-3"
+   ],
+   "reason": "Total from a frequency table; ticks the modal group.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q6-c",
+   "printedParts": [
+    "Q6(c)(i)",
+    "Q6(c)(ii)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    10
+   ],
+   "bands": [
+    [
+     10,
+     75.7,
+     189.5
+    ],
+    [
+     10,
+     442.4,
+     460.4
+    ],
+    [
+     10,
+     463.1,
+     524.5
+    ],
+    [
+     10,
+     603.4,
+     664.8
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Least and greatest number above 415 cm from grouped data.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q6-d",
+   "printedParts": [
+    "Q6(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    10,
+    11
+   ],
+   "bands": [
+    [
+     10,
+     75.7,
+     189.5
+    ],
+    [
+     11,
+     57.8,
+     90.4
+    ],
+    [
+     11,
+     104.0,
+     382.0
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Draws a histogram from a grouped frequency table.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q6-e",
+   "printedParts": [
+    "Q6(e)"
+   ],
+   "schemeLabel": "(e)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    10,
+    11
+   ],
+   "bands": [
+    [
+     10,
+     75.7,
+     189.5
+    ],
+    [
+     11,
+     405.9,
+     459.2
+    ]
+   ],
+   "topicId": "jc-mathematics-4-4",
+   "additionalTopicIds": [],
+   "reason": "Explains what a median distance means in context.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q7-a",
+   "printedParts": [
+    "Q7(a)(i)",
+    "Q7(a)(ii)",
+    "Q7(a)(iii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    6,
+    10,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    6,
+    10,
+    12,
+    15
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    12
+   ],
+   "bands": [
+    [
+     12,
+     77.7,
+     95.7
+    ],
+    [
+     12,
+     105.7,
+     227.6
+    ],
+    [
+     12,
+     249.9,
+     267.9
+    ],
+    [
+     12,
+     280.5,
+     317.3
+    ],
+    [
+     12,
+     336.8,
+     354.8
+    ],
+    [
+     12,
+     441.5,
+     592.4
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [],
+   "reason": "Classifies a triangle; finds its third angle and a parallelogram angle.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q7-b",
+   "printedParts": [
+    "Q7(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    13
+   ],
+   "bands": [
+    [
+     13,
+     57.8,
+     90.4
+    ],
+    [
+     13,
+     104.3,
+     187.9
+    ],
+    [
+     13,
+     200.0,
+     742.9
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [],
+   "reason": "Decides which of four triangles are definitely congruent to T.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q8-a",
+   "printedParts": [
+    "Q8(a)(i)",
+    "Q8(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    14
+   ],
+   "bands": [
+    [
+     14,
+     73.3,
+     110.4
+    ],
+    [
+     14,
+     124.4,
+     473.7
+    ],
+    [
+     14,
+     503.7,
+     533.4
+    ],
+    [
+     14,
+     534.4,
+     571.3
+    ],
+    [
+     14,
+     589.9,
+     597.4
+    ],
+    [
+     14,
+     598.4,
+     635.3
+    ]
+   ],
+   "topicId": "jc-mathematics-3-6",
+   "additionalTopicIds": [],
+   "reason": "Converts between Celsius and Fahrenheit using a linear graph.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q8-b",
+   "printedParts": [
+    "Q8(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    14
+   ],
+   "bands": [
+    [
+     14,
+     73.3,
+     110.4
+    ],
+    [
+     14,
+     124.4,
+     473.7
+    ],
+    [
+     14,
+     664.3,
+     730.2
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [
+    "jc-mathematics-3-6"
+   ],
+   "reason": "Estimates the co-ordinates of a point on the graph.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q8-c",
+   "printedParts": [
+    "Q8(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    14,
+    15
+   ],
+   "bands": [
+    [
+     14,
+     73.3,
+     110.4
+    ],
+    [
+     14,
+     124.4,
+     473.7
+    ],
+    [
+     15,
+     57.8,
+     90.4
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [],
+   "reason": "Slope of a line from two points on it.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 1
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q8-d-e",
+   "printedParts": [
+    "Q8(d)",
+    "Q8(e)"
+   ],
+   "schemeLabel": "(d), (e)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    14,
+    15
+   ],
+   "bands": [
+    [
+     14,
+     73.3,
+     110.4
+    ],
+    [
+     14,
+     124.4,
+     473.7
+    ],
+    [
+     15,
+     220.5,
+     408.4
+    ],
+    [
+     15,
+     446.1,
+     464.1
+    ],
+    [
+     15,
+     503.7,
+     557.6
+    ]
+   ],
+   "topicId": "jc-mathematics-3-4",
+   "additionalTopicIds": [],
+   "reason": "Writes and describes inequalities in T; graphs one on the number line.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q9-a-b-c",
+   "printedParts": [
+    "Q9(a)",
+    "Q9(b)",
+    "Q9(c)"
+   ],
+   "schemeLabel": "(a), (b), (c)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    16
+   ],
+   "bands": [
+    [
+     16,
+     75.7,
+     95.7
+    ],
+    [
+     16,
+     98.4,
+     131.0
+    ],
+    [
+     16,
+     217.7,
+     250.4
+    ],
+    [
+     16,
+     337.0,
+     384.3
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [
+    "jc-mathematics-3-1"
+   ],
+   "reason": "Profit and selling price; profit on a stool in terms of n.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q9-d",
+   "printedParts": [
+    "Q9(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    16
+   ],
+   "bands": [
+    [
+     16,
+     75.7,
+     95.7
+    ],
+    [
+     16,
+     470.9,
+     503.6
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [
+    "jc-mathematics-1-4"
+   ],
+   "reason": "Profit as a percentage of cost.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q10-a",
+   "printedParts": [
+    "Q10(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    17
+   ],
+   "bands": [
+    [
+     17,
+     78.4,
+     138.6
+    ]
+   ],
+   "topicId": "jc-mathematics-1-4",
+   "additionalTopicIds": [],
+   "reason": "Adds two fractions as a single fraction in simplest form.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q10-b",
+   "printedParts": [
+    "Q10(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    17
+   ],
+   "bands": [
+    [
+     17,
+     271.9,
+     310.5
+    ]
+   ],
+   "topicId": "jc-mathematics-3-3",
+   "additionalTopicIds": [],
+   "reason": "Solves a linear equation in k.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q11-a-i",
+   "printedParts": [
+    "Q11(a)(i)"
+   ],
+   "schemeLabel": "(a)(i)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    18
+   ],
+   "bands": [
+    [
+     18,
+     75.7,
+     112.0
+    ],
+    [
+     18,
+     113.0,
+     287.2
+    ],
+    [
+     18,
+     299.2,
+     528.8
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [
+    "jc-mathematics-1-5"
+   ],
+   "reason": "Constructs a scale diagram at 1:50 from a 1:100 design.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q11-a-ii",
+   "printedParts": [
+    "Q11(a)(ii)"
+   ],
+   "schemeLabel": "(a)(ii)",
+   "scale": "5A",
+   "marks": 5,
+   "ladder": [
+    0,
+    5
+   ],
+   "tableLadder": [
+    0,
+    5
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    18
+   ],
+   "bands": [
+    [
+     18,
+     75.7,
+     112.0
+    ],
+    [
+     18,
+     113.0,
+     287.2
+    ],
+    [
+     18,
+     538.1,
+     556.1
+    ],
+    [
+     18,
+     566.4,
+     606.5
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [],
+   "reason": "Measures an angle in a diagram with a protractor.",
+   "notesQuoted": 1,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q11-b",
+   "printedParts": [
+    "Q11(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    18,
+    19
+   ],
+   "bands": [
+    [
+     18,
+     75.7,
+     112.0
+    ],
+    [
+     18,
+     112.0,
+     266.6,
+     [
+      360.9,
+      544.4
+     ]
+    ],
+    [
+     19,
+     57.8,
+     105.0
+    ],
+    [
+     19,
+     116.8,
+     249.0
+    ],
+    [
+     19,
+     267.1,
+     299.7
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [],
+   "reason": "Uses the theorem of Pythagoras to find a side in cm.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 1
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q11-c",
+   "printedParts": [
+    "Q11(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    18,
+    19
+   ],
+   "bands": [
+    [
+     18,
+     75.7,
+     112.0
+    ],
+    [
+     18,
+     112.0,
+     266.6,
+     [
+      360.9,
+      544.4
+     ]
+    ],
+    [
+     19,
+     57.8,
+     105.0
+    ],
+    [
+     19,
+     116.8,
+     249.0
+    ],
+    [
+     19,
+     485.4,
+     537.2
+    ],
+    [
+     19,
+     556.0,
+     576.0
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [],
+   "reason": "Uses tan to find an angle to the nearest degree.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 1
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q12-a",
+   "printedParts": [
+    "Q12(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    20
+   ],
+   "bands": [
+    [
+     20,
+     73.3,
+     251.0
+    ],
+    [
+     20,
+     265.4,
+     298.1
+    ],
+    [
+     20,
+     308.3,
+     350.4
+    ]
+   ],
+   "topicId": "jc-mathematics-2-0",
+   "additionalTopicIds": [],
+   "reason": "Chooses km or km squared for area and distance.",
+   "notesQuoted": 1,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q12-b-c",
+   "printedParts": [
+    "Q12(b)",
+    "Q12(c)"
+   ],
+   "schemeLabel": "(b), (c)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    7,
+    10
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    20
+   ],
+   "bands": [
+    [
+     20,
+     73.3,
+     251.0
+    ],
+    [
+     20,
+     373.5,
+     554.6
+    ],
+    [
+     20,
+     563.3,
+     596.0
+    ]
+   ],
+   "topicId": "jc-mathematics-2-1",
+   "additionalTopicIds": [],
+   "reason": "Circumference and area of a circle of radius 5 km.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q12-d",
+   "printedParts": [
+    "Q12(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    20,
+    21
+   ],
+   "bands": [
+    [
+     20,
+     73.3,
+     251.0
+    ],
+    [
+     21,
+     57.8,
+     245.6
+    ],
+    [
+     21,
+     259.8,
+     295.5
+    ],
+    [
+     21,
+     310.2,
+     353.0
+    ]
+   ],
+   "topicId": "jc-mathematics-3-0",
+   "additionalTopicIds": [],
+   "reason": "Picks the linear sequence of two, giving a reason.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2022-ol-q13-a-b-c",
+   "printedParts": [
+    "Q13(a)",
+    "Q13(b)",
+    "Q13(c)"
+   ],
+   "schemeLabel": "(a)(b) (c)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    22
+   ],
+   "bands": [
+    [
+     22,
+     77.7,
+     95.7
+    ],
+    [
+     22,
+     205.2,
+     217.5
+    ],
+    [
+     22,
+     218.5,
+     262.1
+    ],
+    [
+     22,
+     413.8,
+     418.3
+    ],
+    [
+     22,
+     419.3,
+     583.8
+    ]
+   ],
+   "topicId": "jc-mathematics-3-2",
+   "additionalTopicIds": [
+    "jc-mathematics-3-1"
+   ],
+   "reason": "Simplifies, evaluates and factorises algebraic expressions.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  }
+ ],
+ "misprints": [],
+ "totals": {
+  "cards": 37,
+  "marks": 270
+ }
+}

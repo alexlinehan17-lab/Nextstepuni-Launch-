@@ -90,6 +90,31 @@ def _grey(color):
     return color is not None and len(color) == 3 and min(color) > 0.55 and max(color) - min(color) < 0.08
 
 
+def _rule(d):
+    """A grey working-grid line: a stroke (2025, 2026) or a thin grey filled rectangle (2024)."""
+    if _grey(d.get('color')) and (d.get('width') or 0) <= 0.75:
+        return True
+    r = d['rect']
+    return (d.get('color') is None and _grey(d.get('fill')) and len(d['items']) == 1 and d['items'][0][0] == 're'
+            and min(r.width, r.height) <= 1.2)
+
+
+def _frame(d):
+    """A black-ruled answer frame: one stroked rectangle (2025, 2026), or a black-filled outline, an
+    outer rectangle with its inner edge cut out (2024)."""
+    r = d['rect']
+    if r.width < 150 or r.height < 25:
+        return False
+    if len(d['items']) == 1 and d['items'][0][0] == 're' and d.get('color') is not None and max(d['color']) < 0.2:
+        return True
+    if (d.get('color') is None and d.get('fill') is not None and max(d['fill']) < 0.2
+            and d['items'][0][0] == 're' and len(d['items']) > 1):
+        pts = [p for it in d['items'][1:] for p in it[1:] if isinstance(p, fitz.Point)]
+        return bool(pts) and all(min(abs(p.x - r.x0), abs(p.x - r.x1)) < 2.5 or min(abs(p.y - r.y0), abs(p.y - r.y1)) < 2.5
+                                 for p in pts)
+    return False
+
+
 class Paper:
     def __init__(self, year, lv, lang='EV'):
         self.year, self.lv = year, lv
@@ -134,13 +159,8 @@ class Paper:
 
     def _boxes(self, page, pn):
         drawings = page.get_drawings()
-        grey = [d['rect'] for d in drawings if _grey(d.get('color')) and (d.get('width') or 0) <= 0.75]
-        cand = []
-        for d in drawings:
-            r = d['rect']
-            if (len(d['items']) == 1 and d['items'][0][0] == 're' and d.get('color') is not None
-                    and max(d['color']) < 0.2 and r.width >= 150 and r.height >= 25):
-                cand.append(r)
+        grey = [d['rect'] for d in drawings if _rule(d)]
+        cand = [d['rect'] for d in drawings if _frame(d)]
         boxes = []
         for r in cand:
             inner = fitz.Rect(r.x0 + 1, r.y0 + 1, r.x1 - 1, r.y1 - 1)
@@ -152,7 +172,7 @@ class Paper:
                 dr = d['rect']
                 if dr == r or not inner.intersects(dr) or not inner.contains(fitz.Rect(dr.x0, dr.y0, dr.x0, dr.y0)):
                     continue
-                if _grey(d.get('color')) and (d.get('width') or 0) <= 0.75:
+                if _rule(d):
                     continue
                 if d.get('fill') and min(d['fill']) > 0.98 and d.get('color') is None:
                     continue        # white masks behind printed scaffolds
@@ -172,7 +192,7 @@ class Paper:
         figs = []
         for d in drawings:
             dr = d['rect']
-            if _grey(d.get('color')) and (d.get('width') or 0) <= 0.75:
+            if _rule(d):
                 continue
             if any(b.rect.contains(dr) or b.rect == dr for b in boxes):
                 continue

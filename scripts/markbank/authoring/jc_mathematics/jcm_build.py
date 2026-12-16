@@ -32,7 +32,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 import fitz  # noqa: E402
 from jcm_paper import Paper, LEVEL_WORD  # noqa: E402
 from jcm_scheme import Scheme  # noqa: E402
-from jcm_layout import Layout, render, CLIP_X  # noqa: E402
+from jcm_layout import Layout, render, settle, CLIP_X  # noqa: E402
 from sittings import SITTINGS  # noqa: E402
 
 SUBJECT = 'jc-mathematics'
@@ -76,6 +76,19 @@ def joined_suffix(sfxs):
     return out
 
 
+def group_suffix(group, paper):
+    """A joined card's suffix. Letters joined whole are named by their letters ('q9-a-b' for (a), (b)(i) and (b)(ii),
+    where joining 'q9-a-b' and 'q9-b-ii' by name would read 'q9-a-b-ii' and hide (b)(i)); else joined_suffix."""
+    names = [suffix(ps, paper) for _, ps in group]
+    if len(group) == 1:
+        return names[0]
+    parts = [pt for _, ps in group for pt in ps]
+    q, letters = parts[0][0], sorted({a for _, a, _ in parts if a})
+    whole = len(letters) > 1 and all(sorted(r for _, aa, r in parts if aa == a and r) == sorted(paper.romans_of(q, a))
+                                     for a in letters)
+    return suffix(parts, paper) if whole else joined_suffix(names)
+
+
 def unit_label(sfx):
     """'q8-b' -> 'Q8(b)', 'q7-a-ii' -> 'Q7(a)(ii)'."""
     q, *rest = sfx.split('-')
@@ -117,7 +130,8 @@ def build(year, lv, out_dir=FIG_DIR):
     level = LEVEL_WORD[lv]
     P, S = Paper(year, lv), Scheme(year, lv)
     L = Layout(P, keep_boxes=decl.get('keep_boxes', ()), drop_lines=decl.get('drop_lines', ()),
-               contexts=decl.get('contexts', ()))
+               contexts=decl.get('contexts', ()), carry_figures=decl.get('carry_figures', ()),
+               keep_areas=decl.get('keep_areas', ()))
     asks = P.asks()
     problems = list(S.problems)
     covered = []
@@ -130,7 +144,7 @@ def build(year, lv, out_dir=FIG_DIR):
     units = [(u, S.parts_of(u, P)) for u in S.units]
     by_sfx = {suffix(parts, P): (u, parts) for u, parts in units}
     joins = [j['units'] for j in decl.get('joins', [])]
-    join_why = {joined_suffix(j['units']): j['why'] for j in decl.get('joins', [])}
+    join_why = {tuple(j['units']): j['why'] for j in decl.get('joins', [])}
     joined_of = {s: j for j in joins for s in j}
     for j in joins:
         if any(s not in by_sfx for s in j):
@@ -146,7 +160,7 @@ def build(year, lv, out_dir=FIG_DIR):
     for group in groups:
         u = group[0][0]
         parts = [pt for _, ps in group for pt in ps]
-        sfx = joined_suffix([suffix(ps, P) for _, ps in group])
+        sfx = group_suffix(group, P)
         cid = f'{SUBJECT}-{year}-{lv}-{sfx}'
         topic = decl['topics'].get(sfx)
         if topic is None:
@@ -172,7 +186,7 @@ def build(year, lv, out_dir=FIG_DIR):
         qkey = f'{SUBJECT}-{year}-{LV}-ask-{sfx}'
         skey = f'{SUBJECT}-{year}-{LV}-scheme-{sfx}'
         qpng, spng = f'{out_dir}/{qkey}.png', f'{out_dir}/{skey}.png'
-        render(P.doc, bands, qpng)
+        render(P.doc, bands, qpng, wide=decl.get('wide_pages', ()))
         regions = [r for gu, _ in group for r in gu.regions]
         _render_rows(scheme_doc, regions, spng)
         ref = f'{year} {LV} ' + ', '.join(printed(parts))
@@ -195,6 +209,14 @@ def build(year, lv, out_dir=FIG_DIR):
             for b, t in c:
                 verbatim = t if b in ('Note', 'Step') else f'{b} — {t}'
                 rows.append(dict(id=f'{cid}-scheme-{len(rows) + 1}', kind='point', verbatim=verbatim, marks=None, contextNote=ctx))
+        if not rows and len(group) == 1:
+            # A unit whose scheme prints no marking notes, only its model solution and a right-or-wrong
+            # scale (HL 2023 Q6(a): "x + 3", Scale 5A (0, 5)): the printed answer is the one point to claim.
+            sol = ' '.join(t.strip() for t in group[0][0].solution if t.strip())
+            if not sol:
+                raise SystemExit(f'REFUSED\n{cid}: no marking notes and no model solution to quote')
+            rows.append(dict(id=f'{cid}-scheme-1', kind='point', verbatim=f'Model Solution — {sol}', marks=None,
+                             contextNote=CTX))
         primary, extra, reason = topic
         ladder = u.ladder
         scheme_pages = list(dict.fromkeys(pg for gu, _ in group for pg in gu.pages))
@@ -239,7 +261,7 @@ def build(year, lv, out_dir=FIG_DIR):
                               bands=[[p, round(a, 1), round(b, 1)] + ([[round(x, 1) for x in xr]] if xr else []) for p, a, b, xr in bands],
                               topicId=card['topicId'], additionalTopicIds=card.get('additionalTopicIds', []),
                               reason=reason, notesQuoted=len(clean), notesInCropOnly=sum(len(gu.notes) for gu, _ in group) - len(clean),
-                              **({'joined': [suffix(ps, P) for _, ps in group], 'joinedBecause': join_why[sfx]} if len(group) > 1 else {})))
+                              **({'joined': [suffix(ps, P) for _, ps in group], 'joinedBecause': join_why[tuple(suffix(ps, P) for _, ps in group)]} if len(group) > 1 else {})))
     missing = [a for a in asks if a not in covered]
     twice = sorted({c for c in covered if covered.count(c) > 1})
     if missing or twice:
@@ -247,6 +269,16 @@ def build(year, lv, out_dir=FIG_DIR):
     unused = set(decl['topics']) - {c['conceptId'] for c in cards}
     if unused:
         problems.append(f'topics declared for units the scheme does not print: {sorted(unused)}')
+    # A character the text layer cannot name (U+FFFD) and the derived glyph table cannot either is refused,
+    # unless the sitting pins the card in 'unnamed_glyphs' with the reason (the font carries no name for it).
+    pinned = set(decl.get('unnamed_glyphs', {}))
+    for c in cards:
+        sfx = c['id'][len(f'{SUBJECT}-{year}-{lv}-'):]
+        has = '\ufffd' in json.dumps(c, ensure_ascii=False)
+        if has and sfx not in pinned:
+            problems.append(f'{sfx}: an unnamed glyph (U+FFFD) in the card text; pin it in unnamed_glyphs or derive it')
+        if sfx in pinned and not has:
+            problems.append(f'{sfx}: pinned in unnamed_glyphs but its text is clean; unpin it')
     if problems:
         raise SystemExit('REFUSED\n' + '\n'.join(problems))
     per_q = {}
@@ -264,10 +296,41 @@ def build(year, lv, out_dir=FIG_DIR):
     return cards, figures, review, scheme_markdown(year, lv, S)
 
 
+def _margin(page, r):
+    """The 1pt kept round a row takes its ruled border whole, unless the row above prints a line
+    whose foot reaches into that point (2022 HL scheme p16: Q9(b)'s last bullet sits on the rule
+    over Q9(c)); then the crop starts at the rule, so no sliver of the neighbour shows."""
+    top = bottom = 1
+    for x0, y0, x1, y1, *_ in page.get_text('words'):
+        if x1 <= r.x0 or x0 >= r.x1:
+            continue
+        mid = (y0 + y1) / 2     # a word is the neighbour's when most of it lies past the rule (Cambria Math's
+        if mid < r.y0 and y1 > r.y0 - 1:            # tall boxes reach over a row's own rules)
+            top = 0
+        if mid > r.y1 and y0 < r.y1 + 1:
+            bottom = 0
+    return top, bottom
+
+
+def _column_rules(page):
+    """The page x-ranges of the table's vertical rules, stroke width included."""
+    out = []
+    for d in page.get_drawings():
+        half = (d.get('width') or 0) / 2
+        for it in d['items']:
+            if it[0] == 'l' and abs(it[1].x - it[2].x) < 0.6 and abs(it[1].y - it[2].y) > 15:
+                out.append((min(it[1].x, it[2].x) - half, max(it[1].x, it[2].x) + half))
+            elif it[0] == 're' and it[1].width < 2 and it[1].height > 15:
+                out.append((it[1].x0 - half, it[1].x1 + half))
+    return out
+
+
 def _render_rows(doc, regions, out_png, zoom=2.0):
     pix = []
     for p, r in regions:
-        clip = fitz.Rect(r.x0 - 1, r.y0 - 1, r.x1 + 1, r.y1 + 1)
+        top, bottom = _margin(doc[p - 1], r)
+        clip = fitz.Rect(r.x0 - 1, r.y0 - top, r.x1 + 1, r.y1 + bottom)
+        clip = settle(doc[p - 1], clip, zoom, stubs=_column_rules(doc[p - 1]))     # its rules whole
         pix.append(doc[p - 1].get_pixmap(matrix=fitz.Matrix(zoom, zoom), clip=clip, alpha=False))
     width = max(px.width for px in pix)
     height = sum(px.height for px in pix)

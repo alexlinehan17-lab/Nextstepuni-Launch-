@@ -2,8 +2,9 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  *
- * Until a Junior Cycle subject is released, Mark Bank, Topic Atlas and Listening Studio are shut to a junior
- * student: behind them are the Leaving Cert's decks, matched by subject name ("Mathematics" opened LC Maths).
+ * Mark Bank and Topic Atlas open to a junior student once a Junior Cycle subject is released (Mathematics was the
+ * first); Listening Studio stays shut until a released one has listening cards, and the Leaving Cert's own tools
+ * always. Behind a shut door are Leaving Cert decks, matched by subject name ("Mathematics" opened LC Maths).
  * No door shows them (the laptop sidebar, the command palette, the site guide, My Progress's practise hand-off),
  * and any other way in (an old address, a remembered tool, a link) lands on the Launchpad's front page and takes
  * over its history entry. A senior student sees no change (jc/groundwork, 15 Dec 2026).
@@ -36,11 +37,17 @@ vi.mock('@capacitor/core', () => ({ Capacitor: { isNativePlatform: () => false }
 vi.mock('@/components/NotificationBell', () => ({ default: () => null }));
 vi.mock('@/components/ShortcutsOverlay', () => ({ openShortcutsOverlay: vi.fn() }));
 vi.mock('@/hooks/useTopicMastery', () => ({ useTopicMastery: () => ({ mastery: {} }) }));
+// The two tools a junior student can open, as plain stand-ins: this file is about the doors, not what is behind them.
+vi.mock('@/components/MarkBank/MarkBank', () => ({ default: () => <p>Mark Bank is open</p> }));
+vi.mock('@/components/PaperTrail', () => ({ default: () => <p>Topic Atlas is open</p> }));
+vi.mock('@/contexts/InnovationDataContext', async importOriginal => ({
+  ...await importOriginal<object>(), InnovationDataProvider: ({ children }: { children: React.ReactNode }) => <>{children}</>,
+}));
 vi.mock('@/components/gc/gcNotifications', () => ({ getNotifications: () => Promise.resolve([]) }));
 
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import { SENIOR_ONLY_TOOL_IDS, toolClosedForCycle } from '@/components/MarkBank/juniorRelease';
+import { juniorToolOpen, SENIOR_ONLY_TOOL_IDS, toolClosedForCycle } from '@/components/MarkBank/juniorRelease';
 import { bandMarksLabel } from '@/components/MarkBank/bandMarks';
 import InnovationZone from '@/components/InnovationZone';
 import { ToolJumpCard } from '@/components/ModuleShared';
@@ -50,6 +57,9 @@ import { createDevStudentProfile, createDevStudentSession } from '@/data/devStud
 import { NavigationProvider, useNavigation } from '@/contexts/NavigationContext';
 
 const GATED = ['mark-bank', 'topic-atlas', 'listening-studio'] as const;
+/** As the app ships: what a junior student's doors open and shut today. */
+const OPEN_TO_JUNIORS = ['mark-bank', 'topic-atlas'] as const;
+const SHUT_TO_JUNIORS = ['listening-studio', ...SENIOR_ONLY_TOOL_IDS];
 
 beforeEach(() => {
   nav.state = { viewState: 'innovation-zone', activeTool: null };
@@ -107,11 +117,17 @@ const sidebarProps = (curriculumLevel?: 'junior' | 'senior'): React.ComponentPro
 const sidebarRows = () => within(screen.getByRole('navigation', { name: 'Main navigation' }))
   .getAllByRole('button').map(button => button.getAttribute('aria-label'));
 
+describe('what is released today', () => {
+  it('opens Mark Bank and Topic Atlas to a junior student, and not Listening Studio', () => {
+    expect(GATED.filter(tool => juniorToolOpen(tool))).toEqual([...OPEN_TO_JUNIORS]);
+  });
+});
+
 describe('the laptop sidebar', () => {
-  it('has no Mark Bank or Topic Atlas row for a junior student', () => {
+  it('has the Mark Bank and Topic Atlas rows for a junior student', () => {
     nav.state = { viewState: 'tree', activeTool: null };
     render(<NextStepUniSidebar {...sidebarProps('junior')} />);
-    expect(sidebarRows()).toEqual(['Home', 'Modules', 'Study session', 'My Progress', 'My Island', 'Launchpad', 'Planner', 'Paper Trail']);
+    expect(sidebarRows()).toEqual(['Home', 'Modules', 'Study session', 'My Progress', 'My Island', 'Launchpad', 'Mark Bank', 'Planner', 'Topic Atlas', 'Paper Trail']);
   });
   it('is unchanged for a senior student', () => {
     nav.state = { viewState: 'tree', activeTool: null };
@@ -127,12 +143,20 @@ const zone = (curriculumLevel: 'junior' | 'senior') => render(
 );
 
 describe('any other way in', () => {
-  it.each([...GATED, ...SENIOR_ONLY_TOOL_IDS])('an address or remembered tool %s lands a junior student on the Launchpad, in place of the entry', tool => {
+  it.each(SHUT_TO_JUNIORS)('an address or remembered tool %s lands a junior student on the Launchpad, in place of the entry', tool => {
     nav.state = { viewState: 'innovation-zone', activeTool: tool };
     zone('junior');
     expect(screen.getByRole('searchbox', { name: 'Find a tool or task' })).toBeInTheDocument();
     expect(nav.setActiveTool).toHaveBeenCalledWith(null, { replace: true });
-    expect(screen.queryByRole('button', { name: /^Open (Mark Bank|Topic Atlas|Listening Studio)$/ })).toBeNull();
+    expect(screen.queryByRole('button', { name: 'Open Listening Studio' })).toBeNull();
+    for (const name of ['Open Mark Bank', 'Open Topic Atlas']) expect(screen.getByRole('button', { name })).toBeInTheDocument();
+  });
+  it.each([['mark-bank', 'Mark Bank is open'], ['topic-atlas', 'Topic Atlas is open']])('an address or remembered tool %s opens for a junior student', async (tool, screenText) => {
+    nav.state = { viewState: 'innovation-zone', activeTool: tool };
+    zone('junior');
+    expect(await screen.findByText(screenText)).toBeInTheDocument();
+    expect(nav.setActiveTool).not.toHaveBeenCalledWith(null, { replace: true });
+    expect(screen.queryByRole('searchbox', { name: 'Find a tool or task' })).toBeNull();
   });
   it('leaves a senior student on the Launchpad they asked for, with every tool listed', () => {
     zone('senior');
@@ -169,8 +193,8 @@ describe('the site guide', () => {
     cleanup();
     return Number(/of (\d+)/.exec(count)?.[1]);
   };
-  it('leaves out the Mark Bank and Points Passport pages for a junior student, and only those', () => {
-    expect(pages('junior')).toBe(pages('senior') - 2);
+  it('leaves out the Points Passport page for a junior student, and only that', () => {
+    expect(pages('junior')).toBe(pages('senior') - 1);
     expect(pages(undefined)).toBe(pages('senior'));
   });
 });

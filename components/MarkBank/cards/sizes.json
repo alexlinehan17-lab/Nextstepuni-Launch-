@@ -213,11 +213,18 @@
   "ordinary": 144
  },
  "jc-english": {
-  "higher": 27,
-  "ordinary": 55
+  "higher": 81,
+  "ordinary": 139
  },
  "jc-mathematics": {
-  "higher": 64,
-  "ordinary": 69
+  "higher": 145,
+  "ordinary": 163
+ },
+ "jc-irish": {
+  "higher": 92,
+  "ordinary": 124
+ },
+ "jc-history": {
+  "common": 156
  }
 }

@@ -32,6 +32,7 @@ import { fileURLToPath } from 'node:url';
 
 import { resolvePaperFileid, resolveIndexedPaperFileid, resolveCompanionFileid, corpusSubjectFor, paperEntry, deferredPaperEntry } from './paperIndex.mjs';
 import { normalise, comparableScheme, comparableSchemeWithCells, comparableSchemeWithoutRangeLines, claimMatches, rangeLabelFault } from './schemeText.mjs';
+import { bandsCoverFault } from './gridBands.mjs';
 import { optionCapFor, MAX_LONG_OPTION_ROWS } from './optionCap.mjs';
 import { isContentFreeRow } from './contentFree.mjs';
 import { questionStandsAlone } from './questionText.mjs';
@@ -184,6 +185,20 @@ const SUBJECTS = {
     specVersion: 'jc-english-specification',
     specNote: 'Cards are tagged to the strands of the Junior Cycle English specification.\n * Higher and Ordinary each sit one paper.',
     figureDir: 'public/exam-figures/jc-english',
+    blocked: new Set(),
+  },
+  'jc-irish': {
+    title: 'Junior Cycle Irish',
+    specVersion: 'jc-irish-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Irish specification.\n * Higher and Ordinary each sit one paper (T2); the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-irish',
+    blocked: new Set(),
+  },
+  'jc-history': {
+    title: 'Junior Cycle History',
+    specVersion: 'jc-history-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle History specification.\n * One Common Level paper a sitting.',
+    figureDir: 'public/exam-figures/jc-history',
     blocked: new Set(),
   },
   chemistry: {
@@ -870,7 +885,7 @@ function historyEssayFault(c, scheme) {
 // Junior Cycle English joins for the parts its scheme marks by level of
 // answering (bands of marks against printed descriptors); its tick-box and
 // point marks are ordinary point rows. Groundwork lane, 15 Dec 2026.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english']);
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -891,7 +906,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese or Junior Cycle English marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English or Junior Cycle Irish marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
@@ -939,8 +954,9 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
     }
     if (allowed.length !== k.maxMarks + 1 || allowed.some((m, i) => m !== i)) return `${k.label} is not placed on every mark from 0 to ${k.maxMarks}`;
     if (k.bands) {
-      const marks = k.bands.flatMap(b => b.marks).sort((a, b) => a - b);
-      if (marks.length !== allowed.length || marks.some((m, i) => m !== i)) return `${k.label}'s bands do not cover 0 to ${k.maxMarks} once`;
+      // 0 to the maximum once; Junior Cycle Irish from its lowest printed band (gridBands.mjs).
+      const uncovered = bandsCoverFault(SUBJECT_ID, k.bands, k.maxMarks);
+      if (uncovered) return `${k.label}'s ${uncovered}`;
       // A band named only by its printed range carries exactly that range.
       const misnamed = k.bands.map(rangeLabelFault).find(Boolean);
       if (misnamed) return `${k.label}: ${misnamed}`;
@@ -1204,6 +1220,26 @@ function repairText(text) {
 /** Decks whose language is written in Cyrillic: a Cyrillic letter in them is real. */
 const CYRILLIC_DECKS = new Set(['bulgarian', 'ukrainian', 'russian']);
 
+/** Tick-box parts that share one mark keep their own options (`partChoices`): every lettered part of the question
+ *  is named once, in order, and its options are exactly the last lines of that part. Junior Cycle decks only. */
+function partChoicesFault(card) {
+  if (!card.partChoices) return null;
+  if (!isJuniorDeck(SUBJECT_ID)) return 'partChoices belongs to Junior Cycle decks';
+  if (card.questionChoices) return 'a card has questionChoices or partChoices, never both';
+  const lines = card.questionText.split('\n');
+  const starts = lines.map((line, at) => ({ part: /^\(([a-z])\) /.exec(line)?.[1], at })).filter(x => x.part);
+  if (!starts.length || starts[0].at !== 0 || starts.map(x => x.part).join() !== card.partChoices.map(x => x.part).join()) {
+    return 'partChoices does not name every lettered part of the question, in order';
+  }
+  for (const [i, { part, options }] of card.partChoices.entries()) {
+    const own = lines.slice(starts[i].at, starts[i + 1]?.at ?? lines.length);
+    if (!(options?.length >= 2) || own.length <= options.length || own.slice(-options.length).some((line, k) => line !== options[k])) {
+      return `part (${part})'s options are not the last lines of that part`;
+    }
+  }
+  return null;
+}
+
 /* Every string on the card, not a list of the fields that were mangled the
  * last time someone looked. Naming them missed contextNote, which is where the
  * business deck kept its "the word set as GiOen is often" asides -- text that
@@ -1280,7 +1316,12 @@ function brokenGlyphs(text) {
   // A Music scheme prints the forte dynamic as "ƒ" (U+0192), and its text
   // layer carries it so ("sudden ƒ", 2022 OL Q3(c)): a sign of the subject,
   // not a broken glyph. Music only; every other deck is checked as before.
-  const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ'));
+  // The 2022 Higher Junior Cycle Irish paper closes 'Amhrán Tí' (p7, Q4(b))
+  // with U+055A, which Calibri draws as its own glyph 6722 (rendered: a right
+  // single quote): the SEC's document holds the character itself, as Croatian's
+  // U+01C3 does. Junior Cycle Irish only; every other deck is checked as before.
+  const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ')
+    && !(SUBJECT_ID === 'jc-irish' && ch === '\u055A'));
   if (!hits.length) return null;
   const uniq = [...new Set(hits)];
   return `${hits.length} unreadable glyph(s) from a broken font subset, e.g. `
@@ -2015,6 +2056,8 @@ for (const c of cards) {
     const fault = spanishGridFault(c, scheme, schemeFor(SUBJECT_ID, c, { cells: true }),
       schemeFor(SUBJECT_ID, c, { ranges: true }));
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
+    const badParts = partChoicesFault(c);
+    if (badParts) { dropped.push(`${c.id}: ${badParts}`); continue; }
     const source = c.sourceMaterial;
     if (source?.sourceLabel) {
       const sourceFileid = deferredCard(SUBJECT_ID, c)
@@ -2076,7 +2119,7 @@ for (const c of cards) {
     schemeCitation: ${q(`Marking grid quoted from the SEC marking scheme, ${SUBJECT.title} ${c.year} ${LEVEL_WORD[c.level] ?? 'Higher'} Level${deferredCard(SUBJECT_ID, c) ? ', deferred examination' : ''}, ${pages} — © State Examinations Commission.`)},
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${isJuniorDeck(SUBJECT_ID) && c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},
+    questionText: ${q(c.questionText)},${c.partChoices ? `\n    partChoices: ${JSON.stringify(c.partChoices)},` : ''}
     totalMarks: ${c.totalMarks},
     rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\[\s*(\d+(?:,\s*\d+)*)\s*\]/g, (_m, list) => `[${list.split(/,\s*/).join(',')}]`).replace(/\n/g, '\n    ')},${source ? `\n    sourceMaterial: ${JSON.stringify(source, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridQuestionFigure ? `\n    questionFigure: ${JSON.stringify(gridQuestionFigure, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridFigure ? `\n    figure: ${JSON.stringify(gridFigure)},` : ''}
   } as SecCard,` });
@@ -2366,8 +2409,14 @@ for (const c of cards) {
       // layer. It traces when each half does; a whole option still traces as
       // it always did.
       const halves = r.kind === 'anyN' ? String(claim).split(/\s—\s/) : [];
+      // Junior Cycle Irish's 2022 Higher scheme prints a tick answer's mark
+      // note at the end of the first of its two lines ("... do scoláirí = 6
+      // mharc √ / mar nach raibh ...", Q4(a)), so the answer is never
+      // contiguous. For jc-irish only, a point also traces in the scheme with
+      // its printed mark notes ("6 mharc") lifted out.
       if (!claimMatches(scheme, claim)
-        && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))) {
+        && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
+        && !(SUBJECT_ID === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
         untraceable.push(claim);
       }
     }

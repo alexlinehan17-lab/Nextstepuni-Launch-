@@ -1,0 +1,90 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Junior Cycle History in Mark Bank (jc/terminals/history.md, 15 Dec 2026).
+ *
+ * One Common Level paper a sitting, 360 marks in eight questions. The cards are
+ * written by scripts/markbank/authoring/jc_history_cards.py, which refuses any
+ * card whose words are not the paper's or whose rows are not the scheme's; this
+ * pins what it wrote, so a sitting that loses a part or a mark fails here.
+ */
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
+import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+
+const ROOT = resolve(__dirname, '..');
+type AuthoredRow = { marks: number; route?: string; alone?: boolean };
+type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; sourceMaterial?: { regions?: { p: number; r: number[] }[] } };
+const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-history.json'), 'utf8'));
+const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-history.json'), 'utf8'));
+
+// The scheme's total for each question, as it prints them.
+const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2025: { cards: 37, questions: [33, 48, 51, 45, 36, 57, 54, 36] },
+  2026: { cards: 37, questions: [51, 45, 39, 36, 42, 63, 42, 42] },
+  2024: { cards: 40, questions: [57, 36, 48, 33, 45, 63, 42, 36] },
+  2023: { cards: 42, questions: [57, 27, 54, 44, 52, 42, 27, 57] },
+};
+
+describe('Junior Cycle History deck', () => {
+  it('is a Junior Cycle subject with one Common Level deck', () => {
+    expect(JUNIOR_SUBJECTS.some(subject => subject.id === 'jc-history')).toBe(true);
+    expect(Object.keys(JUNIOR_DECKS['jc-history'] ?? {})).toEqual(['common']);
+  });
+
+  for (const [year, sitting] of Object.entries(SITTINGS)) {
+    it(`${year}: every question carries the scheme's marks, 360 in all`, () => {
+      const cards = authored.filter(card => card.year === Number(year));
+      expect(cards).toHaveLength(sitting.cards);
+      const perQuestion = sitting.questions.map((_, i) => cards
+        .filter(card => card.section === `Q${i + 1}`)
+        .reduce((sum, card) => sum + card.totalMarks, 0));
+      expect(perQuestion).toEqual(sitting.questions);
+      expect(perQuestion.reduce((a, b) => a + b, 0)).toBe(360);
+    });
+  }
+
+  // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026): the
+  // sentence that points at it is left out, and the other printed sentences are kept as printed.
+  const SOURCE = '(?:account|cartoon|sources?|extracts?|photographs?|posters?|maps?|documents?|pictures?|images?|illustrations?|timeline|letters?|speech|diary|table|text|diagram|drawings?|paintings?|graphs?|comics?|charts?)';
+  const POINTS_AT = new RegExp(`\\bfollowing (?:(?:two|three|four|\\d+) )?${SOURCE}\\b|\\b${SOURCE} (?:below|above|on the (?:previous|next|opposite) page)\\b`, 'i');
+  it('a card with no source attached has no sentence in its introduction that points at one', () => {
+    expect(POINTS_AT.test('Read the following account and answer the questions which follow.')).toBe(true);
+    expect(POINTS_AT.test('Look at the sources below and answer the questions.')).toBe(true);
+    expect(POINTS_AT.test('The drawing below contrasts life in France with life in England.')).toBe(true);
+    expect(POINTS_AT.test('The following two sources relate to the Easter Rising.')).toBe(true);
+    const pointing = authored
+      .filter(card => !card.sourceMaterial && card.stem)
+      .filter(card => card.stem!.split(/(?<=[.?!])\s+|\n/).some(sentence => POINTS_AT.test(sentence)))
+      .map(card => card.id);
+    expect(pointing).toEqual([]);
+  });
+
+  // No source picture is cut through its own print (desk, 16 Dec 2026): a table, panel or drawing ends on white paper
+  // with its last line whole. jc_history_edges.py cuts every region out of the paper page and records what lies in
+  // its outermost pixels; a region with print on an edge passes only as a photograph that fills its crop, looked at.
+  it('no source picture is cut through its own print', () => {
+    const edges: Record<string, { edges: Record<string, number>; fills: boolean }> = JSON.parse(
+      readFileSync(resolve(ROOT, 'scripts/markbank/authoring/jc-history-sittings/edges.json'), 'utf8'));
+    const shown = new Set(authored.flatMap(card => (card.sourceMaterial?.regions ?? [])
+      .map(region => `${card.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
+    expect(shown.size).toBeGreaterThan(0);
+    for (const key of shown) {
+      expect(edges[key], `${key}: run scripts/markbank/authoring/jc_history_edges.py`).toBeDefined();
+      expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
+    }
+  });
+
+  it('every built card is the authored card, filed under History topics in the Topic Atlas', async () => {
+    const built = await loadCards('jc-history', 'common');
+    expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
+    for (const card of authored) {
+      const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
+      expect(topics.every(topic => /^jc-history-\d+-\d+$/.test(topic)), card.id).toBe(true);
+      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+    }
+  });
+});
