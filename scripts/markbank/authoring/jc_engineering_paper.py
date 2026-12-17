@@ -8,7 +8,8 @@ The reader keys each printed ask as (n, letter, roman): (2, 'b', None) for a let
 lines are the introduction ("stem") of the parts beneath it.
 
 Printed layout (2026, 595 x 842 pt A4 pages): heads "Question N" bold at the left margin (x 58-60), part letters "(a)"
-bold at x 58-60, romans "(i)" bold at x 86-89 (once at x 60: 2026 Q2(e)(iii)). A letter and its first roman can share
+bold at x 58-60, romans "(i)" bold at x 86-89 (once at x 60: 2026 Q2(e)(iii)); 2022-2024 set the romans plain, at x
+76-89, so a plain roman counts only as the next one under its letter. A letter and its first roman can share
 one printed line ("(e) (i)", "(b) (i) Many ATVs have ..."), and a marker can carry its ask's first words ("(ii) State
 one other example ..."). The ask's words wrap round the pictures, so they start anywhere from x 60 to x 131: the
 reader does not trust a column. It takes every plain (not bold) line left of x 135 under a marker, except an answer
@@ -40,6 +41,7 @@ ROMAN = re.compile(r'^\((i|ii|iii|iv|v|vi)\)\s*(.*)$')
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 LEFT = 70                  # heads and part letters sit at x 57-60
 ROMAN_X = (55, 95)         # romans at x 86-89, and once at x 60 (2026 Q2(e)(iii))
+NEXT_ROMAN = {None: 'i', 'i': 'ii', 'ii': 'iii', 'iii': 'iv', 'iv': 'v', 'v': 'vi', 'vi': None}
 RIGHT_ROMAN_X = (360, 380) # a roman printed in a right-hand column beside its neighbour (2026 Q3(d)(ii) at x 372)
 TEXT_X = 135               # the ask's words wrap between x 60 and x 131; captions and letters sit further right
 FOOTER_Y = 770
@@ -203,7 +205,9 @@ def summary(year, level=LEVEL):
             right[1] = right[1] or x
             nodes[right[0]]['text'].append(text)
             continue
-        if bold and m and ROMAN_X[0] <= x <= ROMAN_X[1] and letter:
+        # 2022-2024 set the romans in plain Calibri ("(i)" at x 76-89); a plain line is a marker only when it is the
+        # next roman under its letter, so an ask's words that open "(i) ..." are never taken for one.
+        if m and ROMAN_X[0] <= x <= ROMAN_X[1] and letter and (bold or m.group(1) == NEXT_ROMAN[roman]):
             roman, right = m.group(1), None
             node((q, letter, roman), pno)
             if m.group(2):

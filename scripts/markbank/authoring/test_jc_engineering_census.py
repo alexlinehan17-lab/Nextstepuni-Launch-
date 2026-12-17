@@ -127,6 +127,18 @@ class JcEngineeringCensusTest(unittest.TestCase):
         self.assertTrue(all(texts[k].strip() for k in keys))
         self.assertTrue(papers[0].endswith('2025-cl-paper.pdf'))
 
+    # 2022-2024 set the romans in plain type, not bold: before the reader knew, it read 2024 as 34 parts.
+    def test_2024_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_engineering('jc-engineering', 2024, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 52)
+        self.assertEqual([sum(1 for k in keys if k[0] == q) for q in (1, 2, 3, 4)], [13, 14, 13, 12])
+        for q, letter in ((1, 'e'), (2, 'c'), (3, 'a'), (3, 'b'), (4, 'c')):
+            self.assertEqual(sorted(r for k, l, r in keys if (k, l) == (q, letter)), ['i', 'ii', 'iii', 'iv'])
+        self.assertEqual([r for k, l, r in keys if (k, l) == (2, 'a')], [None])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2024-cl-paper.pdf'))
+
     def test_2025_build_matches_the_authored_deck(self):
         _, cards, refusals = C.build(2025)
         self.assertEqual(refusals, [])
