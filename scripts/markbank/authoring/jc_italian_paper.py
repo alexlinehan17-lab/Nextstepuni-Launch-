@@ -90,13 +90,14 @@ def fileid(year, level=LEVEL):
 
 
 class Line:
-    __slots__ = ('page', 'x0', 'y0', 'x1', 'y1', 'text', 'bold')
+    __slots__ = ('page', 'x0', 'y0', 'x1', 'y1', 'text', 'bold', 'written')
 
-    def __init__(self, page, bbox, text, bold):
+    def __init__(self, page, bbox, text, bold, written=()):
         self.page = page
         self.x0, self.y0, self.x1, self.y1 = bbox
         self.text = text
         self.bold = bold
+        self.written = written   # bold words printed inside a gap of underscores: the paper's own answer
 
     def __repr__(self):
         return f'<p{self.page} y{round(self.y0)} x{round(self.x0)} {self.text[:40]!r}>'
@@ -146,7 +147,12 @@ def page_lines(doc, pno):
             text = re.sub(r'\s+', ' ', ''.join(span_text(s) for s in shown)).strip()
             if text:
                 bold = all(s['flags'] & 16 or 'Bold' in s['font'] for s in spans)
-                out.append(Line(pno, line['bbox'], text, bold))
+                # A gap the paper fills in itself, its answer in bold between the underscores (2022 Q18(a):
+                # "Oggi è martedì, Valerio va _____" "a scuola" "________."): that part is the printed example.
+                written = tuple(span_text(m).strip() for a, m, b in zip(spans, spans[1:], spans[2:])
+                                if (m['flags'] & 16 or 'Bold' in m['font']) and '_' not in span_text(m)
+                                and span_text(a).rstrip().endswith('_') and span_text(b).lstrip().startswith('_'))
+                out.append(Line(pno, line['bbox'], text, bold, written))
     out.sort(key=lambda l: (round(l.y0), l.x0))
     return out
 
@@ -210,6 +216,12 @@ def census(year, level=LEVEL):
             # A row of bare letters is an answer grid laid out across the page, wherever it starts (2025 Q12's
             # grid opens at x 82, under the parts it answers; Q9's at x 119).
             across = GRID_LABEL.match(line.text) and sum(1 for l in same_row if GRID_LABEL.match(l.text)) >= 2
+            # A lettered part set beside a picture, its question on its own line, is a part wherever it sits
+            # (2022 Q12: "(a) What is wrong with Isabella?" at x 346, right of the messages). A grid label is bare.
+            m = LABEL.match(line.text)
+            if m and not across and line.x0 >= LABEL_MARGIN and len(m.group(2).split()) >= 3:
+                add_part(q, m.group(1), pno, line.y0, m.group(2), year)
+                continue
             if line.x0 >= LABEL_MARGIN or across:
                 # An answer grid's own label with a printed answer in its box: that part is the paper's example.
                 # The box is beside the label in a grid set down the page (2026 Q11: "8" beside "(f)", under "One
@@ -237,6 +249,10 @@ def census(year, level=LEVEL):
             m = LABEL.match(line.text)
             if m:
                 words = m.group(2) or ' '.join(l.text for l in beside if not ROMAN.match(l.text))
+                # Its one gap filled in on the paper (2022 Q18(a)). A row that fills one cell of several is still an
+                # ask (2026 Q3(a): "Da ___7___ anni" beside "Roberta" and the boxes it still asks to tick).
+                if (m.group(2) and line.written) or (not m.group(2) and beside and all(l.written for l in beside)):
+                    q['examples'].append(m.group(1))
                 if not words:
                     # A letter alone on its row heads a block of the page under it: its first line is the ask's
                     # first words (2025 Q18: "(a)" over the form's fields "Nome", "Cognome" ...).

@@ -2707,7 +2707,11 @@ export function tariffReconciles(card: SecCard): boolean {
           // Bands cover every permitted mark once; for a subject in BANDS_FROM_LOWEST_SUBJECTS, every permitted mark
           // from the lowest printed band up (the marks below stay placeable, with no band made up for them).
           const from = BANDS_FROM_LOWEST_SUBJECTS.has(card.subjectId) && marks.length ? Math.min(...marks) : 0;
-          return marks.length === allowed.filter(mark => mark >= from).length && new Set(marks).size === marks.length
+          // Junior Cycle Italian 2022 prints some single-mark grids with no 0 (Q17 "3 marks Nome: Roberto"; "4 Very
+          // Good | 2 Good | 1 Poor"): 0 stays placeable with no band made up for it, as build-deck.mjs places it.
+          const unprintedZero = card.subjectId === 'jc-italian' && criterion.bands.every(band => band.marks.length === 1)
+            && !marks.includes(0) && allowed.includes(0) ? 1 : 0;
+          return marks.length + unprintedZero === allowed.filter(mark => mark >= from).length && new Set(marks).size === marks.length
             && marks.every(mark => allowed.includes(mark));
         });
     }

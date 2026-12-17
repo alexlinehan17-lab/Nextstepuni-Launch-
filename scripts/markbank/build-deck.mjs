@@ -983,8 +983,11 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
     // included, one band per mark. Junior Cycle English only (jc/groundwork/REQUESTS.md, 15 Dec 2026).
     // Junior Cycle Italian too: its 2025 scheme prints a writing point's grid as 4 | 2 | 1 | 0 (Q16, p. 12) and
     // as 4 | 3 | 0 and 3 | 1 | 0 (Q17, pp. 15-16), with no 3, or 2 and 1, to give.
+    // Its 2022 scheme prints some grids with no 0 at all (Q17: a field "3 marks Nome: Roberto"; expression
+    // "4 Very Good | 2 Good | 1 Poor", p. 12): an answer that earns none of them earns 0, placed unprinted.
     if ((SUBJECT_ID === 'jc-english' || SUBJECT_ID === 'jc-italian') && k.bands?.length && k.bands.every(b => b.marks?.length === 1)) {
       const printed = k.bands.map(b => b.marks[0]).sort((a, b) => a - b);
+      if (SUBJECT_ID === 'jc-italian' && printed[0] > 0) printed.unshift(0);
       const placed = [...allowed].sort((a, b) => a - b);
       if (new Set(printed).size !== printed.length || printed[0] !== 0 || printed[printed.length - 1] !== k.maxMarks
         || placed.length !== printed.length || placed.some((m, i) => m !== printed[i])) {
@@ -1031,6 +1034,8 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
     const allowed = lower.permittedMarks ?? [];
     if (allowed.length !== lower.maxMarks + 1 || allowed.some((m, i) => m !== i)) return `${k.label}'s lower scale is not placed on every mark from 0 to ${lower.maxMarks}`;
     const marks = (lower.bands ?? []).flatMap(b => b.marks).sort((a, b) => a - b);
+    // Junior Cycle Italian 2022 Q17 prints its lower scale "Good – 2 | Poor – 1" (p. 10): 0 unprinted, as above.
+    if (SUBJECT_ID === 'jc-italian' && marks[0] > 0 && lower.bands.every(b => b.marks?.length === 1)) marks.unshift(0);
     if ((lower.bands ?? []).length && (marks.length !== allowed.length || marks.some((m, i) => m !== i))) return `${k.label}'s lower bands do not cover 0 to ${lower.maxMarks} once`;
     // At least one trigger: content criteria it counts (each another,
     // un-lowered criterion of the card), a word count the student switches,

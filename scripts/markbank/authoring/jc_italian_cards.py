@@ -145,7 +145,9 @@ def build(year):
                 refusals.append(f'{label}: mangled glyph in {t!r}')
             if squash(t) not in texts[where]:
                 refusals.append(f'{label}: not found on the {where}: {t[:90]!r}')
-        return ' '.join(flat(t) for t in pieces)
+        # A blank the paper draws as a long run of underscores (2022 Q18(b): forty-one) is one unbroken word that runs
+        # off a phone: checked as printed above, it is shown as the deck's own blank, as every other gap is.
+        return re.sub(r'_{14,}', GAP, ' '.join(flat(t) for t in pieces))
 
     def source_material(key, label):
         s = spec['sources'][key]
@@ -302,7 +304,9 @@ def build(year):
                 # in order, must be that line.
                 key = c.get('matching') or ''
                 lifted(key, 'scheme', f'{cid} matching key')
-                if key.split() != answers:
+                # A key printed as a column in the paper's row order, the example answered in place (2022 Q9
+                # "E D F A C (ESEMPIO) B"): the example's letter and its "(ESEMPIO)" are no row's answer.
+                if re.sub(r'\S+ \(ESEMPIO\)', '', key).split() != answers:
                     refusals.append(f'{cid}: answers {answers} are not the scheme\'s key {key!r}')
             total = sum((sum(r['group'].get('perOptionSteps') or [r['group']['perOption']] * r['group']['claimMax'])
                          if r['kind'] == 'anyN' else r['marks']) for r in rows)
@@ -393,18 +397,21 @@ def bands_of(spec_bands, top, cid, which, lifted, refusals):
     spans = sorted(m for b in bands for m in b['marks'])
     # A grid the scheme prints as single marks may skip some ("4 | 2 | 1 | 0", 2025 Q16 p. 12; "4 | 3 | 0",
     # Q17 p. 15): it is placed on exactly those marks, 0 and the top printed, each once (build-deck.mjs).
-    gapped = all(len(b['marks']) == 1 for b in bands) and len(set(spans)) == len(spans) and spans[:1] == [0] \
-        and spans[-1:] == [top]
+    # Junior Cycle Italian 2022 prints some grids with no 0 at all (Q17 "3 marks Nome: Roberto"; "4 Very Good |
+    # 2 Good | 1 Poor", p. 10): an answer that earns none of the printed marks earns 0, so 0 is placed unprinted.
+    gapped = all(len(b['marks']) == 1 for b in bands) and len(set(spans)) == len(spans) and spans[-1:] == [top]
     if spans != list(range(0, top + 1)) and not gapped:
         refusals.append(f'{cid}: {which} bands cover {spans}, not 0 to {top} once')
     return sorted(bands, key=lambda b: -b['marks'][0])
 
 
 def placed_on(bands, top):
-    """The marks a criterion is placed on: every mark 0 to the top, or a gapped grid's printed marks."""
+    """The marks a criterion is placed on: every mark 0 to the top, or a gapped grid's printed marks and 0."""
     spans = sorted(m for b in bands for m in b['marks'])
-    return spans if bands and all(len(b['marks']) == 1 for b in bands) and spans != list(range(0, top + 1)) \
-        else list(range(0, top + 1))
+    single = bands and all(len(b['marks']) == 1 for b in bands)
+    if single and spans[:1] != [0]:
+        spans = [0] + spans   # 0 unprinted (2022 Q17): placed all the same
+    return spans if single and spans != list(range(0, top + 1)) else list(range(0, top + 1))
 
 
 def write_crops(year, cards, out_dir):

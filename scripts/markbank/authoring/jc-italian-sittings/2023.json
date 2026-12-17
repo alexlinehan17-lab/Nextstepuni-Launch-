@@ -818,7 +818,7 @@
       null,
       null,
       0,
-      1
+      null
      ],
      "schemeNote": [
       "(2+2)"
@@ -934,28 +934,12 @@
       "Her name is Carolina",
       "Carolina is older than Sofia / Sofia is younger than her sister",
       "She studied Italian at university",
-      "She organised / planned / arranged / coordinated everything / the trip",
-      "She studied Italian / At university",
-      "She’s organised"
-     ],
-     "optionMarks": [
-      2,
-      2,
-      2,
-      6,
-      1,
-      1
-     ],
-     "optionOf": [
-      null,
-      null,
-      null,
-      null,
-      2,
-      3
+      "She organised / planned / arranged / coordinated everything / the trip"
      ],
      "schemeNote": [
-      "(2+2+2+6)"
+      "(2+2+2+6)",
+      "- She studied Italian / At university = 1 mark",
+      "- She’s organised = 1 mark"
      ]
     }
    ]

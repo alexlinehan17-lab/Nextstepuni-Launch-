@@ -5230,7 +5230,7 @@ export const CARDS: SecCard[] = [
     questionText: "What does Aoife say about the Italian language?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "q14-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "(2+2)", group: {"claimMax":2,"perOption":2,"options":["She studies Italian in school / She has studied Italian for two years","It is her favourite (subject)","She studies Italian","Because she loves languages"],"optionMarks":[2,2,1,1],"optionOf":[null,null,0,1]} },
+    { id: "q14-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "(2+2)", group: {"claimMax":2,"perOption":2,"options":["She studies Italian in school / She has studied Italian for two years","It is her favourite (subject)","She studies Italian","Because she loves languages"],"optionMarks":[2,2,1,1],"optionOf":[null,null,0,null]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5338,7 +5338,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) What does Sofia say about her sister? Give full details.\n(Page 1)",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
-    { id: "q15-b-1", kind: "anyN", verbatim: "All of:", marks: null, contextNote: "(2+2+2+6)", group: {"claimMax":4,"perOption":2,"options":["Her name is Carolina","Carolina is older than Sofia / Sofia is younger than her sister","She studied Italian at university","She organised / planned / arranged / coordinated everything / the trip","She studied Italian / At university","She’s organised"],"perOptionSteps":[2,2,2,6],"optionMarks":[2,2,2,6,1,1],"optionOf":[null,null,null,null,2,3]} },
+    { id: "q15-b-1", kind: "anyN", verbatim: "All of:", marks: null, contextNote: "(2+2+2+6); - She studied Italian / At university = 1 mark; - She’s organised = 1 mark", group: {"claimMax":4,"perOption":2,"options":["Her name is Carolina","Carolina is older than Sofia / Sofia is younger than her sister","She studied Italian at university","She organised / planned / arranged / coordinated everything / the trip"],"perOptionSteps":[2,2,2,6]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -6212,6 +6212,1608 @@ export const CARDS: SecCard[] = [
           "practiceNotes": [
                 "Our practice note: one card for the whole blog. Give each of the eight headings its content mark first: the first six out of 3, on 3, 2, 1 or 0; the last two out of 5, on the 5, 2, 1 or 0 the scheme prints. Then place the whole blog in one expression band. If your content marks add to 14 or less, the scheme places expression on its smaller scale, out of 10."
           ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q9", topicId: "jc-italian-0-6", conceptId: "jc-italian-match-each-sentence-person-might-say",
+    section: "B", questionRef: "2022 CL Q9",
+    questionText: "Match each sentence with the person that might say it. One example is given.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "q9-1", kind: "point", verbatim: "Ecco il suo caffè. — E", marks: 4 },
+    { id: "q9-2", kind: "point", verbatim: "Il treno per Roma parte alle 11.45. — D", marks: 4 },
+    { id: "q9-3", kind: "point", verbatim: "Non si attraversa con il semaforo rosso! — F", marks: 4 },
+    { id: "q9-4", kind: "point", verbatim: "I compiti di matematica di oggi sono a pagina 48. — A", marks: 4 },
+    { id: "q9-5", kind: "point", verbatim: "Ahi, che mal di denti! — B", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 9: the six sentences, the six pictures and the grid",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.091,
+                            0.164,
+                            0.926,
+                            0.828
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q10-a", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-cibo-italia-importante-paragrafo",
+    section: "B", questionRef: "2022 CL Q10(a)",
+    stem: "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+    questionText: "Il cibo in Italia è importante.\n(paragrafo 1)",
+    questionChoices: ["Vero","Falso"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-a-1", kind: "point", verbatim: "Vero", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Fish & Chips d’Irlanda: una storia incredibilmente italiana",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.089,
+                            0.133,
+                            0.929,
+                            0.536
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.differentmagazine.it/fish-chips-dirlanda-storia-incredibilmente-italiana-fritto-immigrazione/. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q10-b", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-giuseppe-allinizio-voleva-andare-nord-america",
+    section: "B", questionRef: "2022 CL Q10(b)",
+    stem: "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+    questionText: "Giuseppe all’inizio voleva andare in Nord America.\n(paragrafo 2)",
+    questionChoices: ["Vero","Falso"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-b-1", kind: "point", verbatim: "Vero", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Fish & Chips d’Irlanda: una storia incredibilmente italiana",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.089,
+                            0.133,
+                            0.929,
+                            0.536
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.differentmagazine.it/fish-chips-dirlanda-storia-incredibilmente-italiana-fritto-immigrazione/. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q10-c", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-giuseppe-parlava-molto-bene-linglese-paragrafo",
+    section: "B", questionRef: "2022 CL Q10(c)",
+    stem: "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+    questionText: "Giuseppe parlava molto bene l’inglese.\n(paragrafo 3)",
+    questionChoices: ["Vero","Falso"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-c-1", kind: "point", verbatim: "Falso", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Fish & Chips d’Irlanda: una storia incredibilmente italiana",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.089,
+                            0.133,
+                            0.929,
+                            0.536
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.differentmagazine.it/fish-chips-dirlanda-storia-incredibilmente-italiana-fritto-immigrazione/. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q10-d", topicId: "jc-italian-0-5", conceptId: "jc-italian-quale-citta-apre-primo-negozio-fish",
+    section: "B", questionRef: "2022 CL Q10(d)",
+    stem: "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+    questionText: "In quale città apre il primo negozio di Fish & Chips?\n(paragrafo 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q10-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "- Brunswick street/Pearse Street = 2 marks", group: {"claimMax":1,"perOption":4,"options":["Dublino","Brunswick street/Pearse Street"],"optionMarks":[4,2],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Fish & Chips d’Irlanda: una storia incredibilmente italiana",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.089,
+                            0.133,
+                            0.929,
+                            0.536
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.differentmagazine.it/fish-chips-dirlanda-storia-incredibilmente-italiana-fritto-immigrazione/. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q11", topicId: "jc-italian-0-6", conceptId: "jc-italian-signs-can-seen-city-centre-match",
+    section: "B", questionRef: "2022 CL Q11",
+    questionText: "The following signs can be seen in the city centre. Match each picture with the right sign in the table below as in the example (3-D)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "q11-1", kind: "point", verbatim: "STAZIONE — F", marks: 3 },
+    { id: "q11-2", kind: "point", verbatim: "Ufficio Postale — E", marks: 3 },
+    { id: "q11-3", kind: "point", verbatim: "POLIZIA — B", marks: 3 },
+    { id: "q11-4", kind: "point", verbatim: "Fermata dell’autobus — H", marks: 3 },
+    { id: "q11-5", kind: "point", verbatim: "Informazioni Turistiche — A", marks: 3 },
+    { id: "q11-6", kind: "point", verbatim: "SUPERMERCATO — C", marks: 3 },
+    { id: "q11-7", kind: "point", verbatim: "AREA PEDONALE — G", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the eight signs, the eight pictures and the grid",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.091,
+                            0.147,
+                            0.88,
+                            0.846
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q12-a", topicId: "jc-italian-0-4", conceptId: "jc-italian-wrong-isabella",
+    section: "B", questionRef: "2022 CL Q12(a)",
+    stem: "Read the following messages exchanged between Carla and her friend Isabella and answer the questions in ENGLISH.",
+    questionText: "What is wrong with Isabella?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q12-a-1", kind: "anyN", verbatim: "Any three of:", marks: null, contextNote: "(3+3+3)", group: {"claimMax":3,"perOption":3,"options":["small/slight/pain/ache in stomach (1+2 marks)","fever","sore/hurt/right knee (1+2 marks)","she doesn’t feel well"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the messages between Carla and Isabella",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.121,
+                            0.145,
+                            0.576,
+                            0.862
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q12-b", topicId: "jc-italian-0-4", conceptId: "jc-italian-happened-isabella",
+    section: "B", questionRef: "2022 CL Q12(b)",
+    stem: "Read the following messages exchanged between Carla and her friend Isabella and answer the questions in ENGLISH.",
+    questionText: "What happened to Isabella?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q12-b-1", kind: "point", verbatim: "Running to catch/get", marks: 1 },
+    { id: "q12-b-2", kind: "point", verbatim: "the bus", marks: 1 },
+    { id: "q12-b-3", kind: "point", verbatim: "fell/tripped", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the messages between Carla and Isabella",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.121,
+                            0.145,
+                            0.576,
+                            0.862
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q12-c", topicId: "jc-italian-0-4", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-isabella-embarassed",
+    section: "B", questionRef: "2022 CL Q12(c)",
+    stem: "Read the following messages exchanged between Carla and her friend Isabella and answer the questions in ENGLISH.",
+    questionText: "Isabella was embarassed.",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q12-c-1", kind: "point", verbatim: "True", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the messages between Carla and Isabella",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.121,
+                            0.145,
+                            0.576,
+                            0.862
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q12-d", topicId: "jc-italian-0-4", conceptId: "jc-italian-who-helped-isabella",
+    section: "B", questionRef: "2022 CL Q12(d)",
+    stem: "Read the following messages exchanged between Carla and her friend Isabella and answer the questions in ENGLISH.",
+    questionText: "Who helped Isabella?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q12-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "- Less than full answer = 1 marks", group: {"claimMax":1,"perOption":2,"options":["Marco Rinaldi from 4th class/Quarta B","Marco Rinaldi from 4th class/Quarta B — Less than full answer"],"optionMarks":[2,1],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the messages between Carla and Isabella",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.121,
+                            0.145,
+                            0.576,
+                            0.862
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q13-a", topicId: "jc-italian-0-4", conceptId: "jc-italian-ideal-length-time-visit-san-marino",
+    section: "B", questionRef: "2022 CL Q13(a)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "What is the ideal length of time to visit San Marino?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-a-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "(2+2)", group: {"claimMax":2,"perOption":2,"options":["One weekend","A day trip"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "San Marino, una piccola Italia in Italia",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.157,
+                            0.936,
+                            0.759
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.skyscanner.it/notizie/san-marino-cosa-vedere. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q13-b", topicId: "jc-italian-0-4", conceptId: "jc-italian-article-say-about-shopping-san-marino",
+    section: "B", questionRef: "2022 CL Q13(b)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "What does the article say about shopping in San Marino?\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "- Many things in San Marino cost less/cheaper = 1 mark", group: {"claimMax":1,"perOption":3,"options":["Many things in San Marino cost less/cheaper than in Italy","Many things in San Marino cost less/cheaper"],"optionMarks":[3,1],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "San Marino, una piccola Italia in Italia",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.157,
+                            0.936,
+                            0.759
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.skyscanner.it/notizie/san-marino-cosa-vedere. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q13-c", topicId: "jc-italian-0-4", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-san-marino-third-largest-state-europe",
+    section: "B", questionRef: "2022 CL Q13(c)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "San Marino is the third largest State in Europe.\n(paragraph 3)",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q13-c-1", kind: "point", verbatim: "False", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "San Marino, una piccola Italia in Italia",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.157,
+                            0.936,
+                            0.759
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.skyscanner.it/notizie/san-marino-cosa-vedere. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q13-d", topicId: "jc-italian-0-4", conceptId: "jc-italian-give-four-details-about-san-marino",
+    section: "B", questionRef: "2022 CL Q13(d)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "Give four details about San Marino mentioned in paragraph 4.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q13-d-1", kind: "anyN", verbatim: "Any four of:", marks: null, contextNote: "(2+2+2+2); 2 marks for each full correct point.; - Missing element = 1 mark", group: {"claimMax":4,"perOption":2,"options":["one can speak Italian","a lot/typical/Italian culture","Independent state","own television","own football championship","own national football team","own euros money","own stamps","one can speak Italian — Missing element","a lot/typical/Italian culture — Missing element","Independent state — Missing element","own television — Missing element","own football championship — Missing element","own national football team — Missing element","own euros money — Missing element","own stamps — Missing element"],"optionMarks":[2,2,2,2,2,2,2,2,1,1,1,1,1,1,1,1],"optionOf":[null,null,null,null,null,null,null,null,0,1,2,3,4,5,6,7]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "San Marino, una piccola Italia in Italia",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.157,
+                            0.936,
+                            0.759
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.skyscanner.it/notizie/san-marino-cosa-vedere. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q13-ei", topicId: "jc-italian-1-0", additionalTopicIds: ["jc-italian-0-4","jc-italian-0-7"], conceptId: "jc-italian-words-chosen-article-feminine-noun",
+    section: "B", questionRef: "2022 CL Q13(e)(i)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "Which of the following words, chosen from the article, is a feminine noun?",
+    questionChoices: ["la","storia","mondo","piccola"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q13-ei-1", kind: "point", verbatim: "Storia", marks: 6 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "San Marino, una piccola Italia in Italia",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.157,
+                            0.936,
+                            0.759
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.skyscanner.it/notizie/san-marino-cosa-vedere. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q13-eii", topicId: "jc-italian-1-0", additionalTopicIds: ["jc-italian-0-4"], conceptId: "jc-italian-name-one-feminine-noun",
+    section: "B", questionRef: "2022 CL Q13(e)(ii)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+    questionText: "Name one feminine noun in paragraph 4.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q13-eii-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "- if any additional material is added to the answer = 4 marks", group: {"claimMax":1,"perOption":8,"options":["Lingua/cultura/televisione/nazionale/versione","Lingua/cultura/televisione/nazionale/versione — if any additional material is added to the answer"],"optionMarks":[8,4],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "San Marino, una piccola Italia in Italia",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.157,
+                            0.936,
+                            0.759
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.skyscanner.it/notizie/san-marino-cosa-vedere. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q14-a", topicId: "jc-italian-0-4", conceptId: "jc-italian-know-about-rita-levi-montalcinis-sister",
+    section: "B", questionRef: "2022 CL Q14(a)",
+    stem: "Read the following descriptions and answer the questions in ENGLISH.",
+    questionText: "What do we know about Rita Levi Montalcini’s sister?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q14-a-1", kind: "point", verbatim: "Twin sister", marks: 2 },
+    { id: "q14-a-2", kind: "point", verbatim: "her name is Paola", marks: 2 },
+    { id: "q14-a-3", kind: "point", verbatim: "very creative", marks: 2 },
+    { id: "q14-a-4", kind: "point", verbatim: "artist", marks: 2 },
+    { id: "q14-a-5", kind: "point", verbatim: "painter", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the two descriptions",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.15,
+                            0.946,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "Adattato da:https://www.studenti.it/rita-levi-montalcini-biografia-e-scoperte.html. Adattato da: https://www.esa.int/Space_in_Member_States/Italy/Luca_Parmitano. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q14-b", topicId: "jc-italian-0-4", conceptId: "jc-italian-where-rita-emigrate",
+    section: "B", questionRef: "2022 CL Q14(b)",
+    stem: "Read the following descriptions and answer the questions in ENGLISH.",
+    questionText: "Where did Rita emigrate to in 1938?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-b-1", kind: "point", verbatim: "Belgium", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the two descriptions",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.15,
+                            0.946,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "Adattato da:https://www.studenti.it/rita-levi-montalcini-biografia-e-scoperte.html. Adattato da: https://www.esa.int/Space_in_Member_States/Italy/Luca_Parmitano. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q14-c", topicId: "jc-italian-0-4", conceptId: "jc-italian-rita-win-nobel-prize",
+    section: "B", questionRef: "2022 CL Q14(c)",
+    stem: "Read the following descriptions and answer the questions in ENGLISH.",
+    questionText: "What did Rita win the Nobel Prize for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-c-1", kind: "point", verbatim: "Medicine", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the two descriptions",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.15,
+                            0.946,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "Adattato da:https://www.studenti.it/rita-levi-montalcini-biografia-e-scoperte.html. Adattato da: https://www.esa.int/Space_in_Member_States/Italy/Luca_Parmitano. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q14-d", topicId: "jc-italian-0-4", conceptId: "jc-italian-when-luca-parmitano-born",
+    section: "B", questionRef: "2022 CL Q14(d)",
+    stem: "Read the following descriptions and answer the questions in ENGLISH.",
+    questionText: "When was Luca Parmitano born?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q14-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "27 September 1976; (1+1+1)", group: {"claimMax":3,"perOption":1,"options":["27","September","1976"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the two descriptions",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.15,
+                            0.946,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "Adattato da:https://www.studenti.it/rita-levi-montalcini-biografia-e-scoperte.html. Adattato da: https://www.esa.int/Space_in_Member_States/Italy/Luca_Parmitano. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q14-e", topicId: "jc-italian-0-4", conceptId: "jc-italian-where-university",
+    section: "B", questionRef: "2022 CL Q14(e)",
+    stem: "Read the following descriptions and answer the questions in ENGLISH.",
+    questionText: "Where did he go to university?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-e-1", kind: "point", verbatim: "Naples", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the two descriptions",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.15,
+                            0.946,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "Adattato da:https://www.studenti.it/rita-levi-montalcini-biografia-e-scoperte.html. Adattato da: https://www.esa.int/Space_in_Member_States/Italy/Luca_Parmitano. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q14-fifii", topicId: "jc-italian-0-4", additionalTopicIds: ["jc-italian-2-0"], conceptId: "jc-italian-name-another-well-known-person-have",
+    section: "B", questionRef: "2022 CL Q14(f)(i), (f)(ii)",
+    stem: "Read the following descriptions and answer the questions in ENGLISH.",
+    questionText: "Name another well-known Italian person that you have heard of.\nExplain why this person is well-known.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-fifii-1", kind: "point", verbatim: "i) Name of person or group of Italian nationality only", marks: 2 },
+    { id: "q14-fifii-2", kind: "point", verbatim: "ii) Explanation of what that person or group is well known for", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14: the two descriptions",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.15,
+                            0.946,
+                            0.791
+                      ]
+                }
+          ],
+          "attribution": "Adattato da:https://www.studenti.it/rita-levi-montalcini-biografia-e-scoperte.html. Adattato da: https://www.esa.int/Space_in_Member_States/Italy/Luca_Parmitano. As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q15", topicId: "jc-italian-0-4", additionalTopicIds: ["jc-italian-0-6"], conceptId: "jc-italian-tweets-where-young-pupils-talk-about",
+    section: "B", questionRef: "2022 CL Q15",
+    questionText: "Read the following tweets where young pupils talk about their idols. Write the correct name of the person in the space provided. One example is given.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q15-1", kind: "point", verbatim: "Who goes swimming six times per week? — Samir", marks: 2 },
+    { id: "q15-2", kind: "point", verbatim: "Who received a red helmet for his birthday? — Agnese", marks: 2 },
+    { id: "q15-3", kind: "point", verbatim: "Who is passionate about tennis? — Maya", marks: 2 },
+    { id: "q15-4", kind: "point", verbatim: "Who loves dancing? — Tiziano", marks: 2 },
+    { id: "q15-5", kind: "point", verbatim: "Who does not like playing sport? — Teresa", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 15: the six tweets",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.092,
+                            0.152,
+                            0.894,
+                            0.855
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level, p.10 — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q16-abcdefgh", topicId: "jc-italian-0-10", conceptId: "jc-italian-write-pen-pal-about-planned-class",
+    section: "C", questionRef: "2022 CL Q16(a)–(h)",
+    questionText: "Write to your pen pal about the planned class trip to Italy. Answer the following questions in ITALIAN.\n(Write a total of approximately 200 words)\nScrivi i tuoi dettagli personali (nome, età, personalità, famiglia ecc.).\nDescrivi la tua scuola.\nQuale città visiterai in Italia insieme alla tua classe? Perché questa città?\nPer quanto tempo starai in Italia con la tua classe? (una settimana, ecc.)\nPreferisci stare con una famiglia o in un albergo? Perché?\nQual è il tuo cibo italiano preferito? (pasta, ecc.)\nHai mai visitato l’Italia o un altro Paese?\nTi piace studiare l’italiano? Perché?",
+    totalMarks: 46,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "Scrivi i tuoi dettagli personali (nome, età, personalità, famiglia ecc.).",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Extremely Good to Excellent: extremely good to excellent communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good to Very Good: good to very good communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Limited: some content conveyed",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Basic: very little content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p2",
+                      "label": "Descrivi la tua scuola.",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Extremely Good to Excellent: extremely good to excellent communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good to Very Good: good to very good communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Limited: some content conveyed",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Basic: very little content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p3",
+                      "label": "Quale città visiterai in Italia insieme alla tua classe? Perché questa città?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Extremely Good to Excellent: extremely good to excellent communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good to Very Good: good to very good communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Limited: some content conveyed",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Basic: very little content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p4",
+                      "label": "Per quanto tempo starai in Italia con la tua classe? (una settimana, ecc.)",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Extremely Good to Excellent: extremely good to excellent communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good to Very Good: good to very good communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Limited: some content conveyed",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Basic: very little content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p5",
+                      "label": "Preferisci stare con una famiglia o in un albergo? Perché?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Extremely Good to Excellent: extremely good to excellent communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good to Very Good: good to very good communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Limited: some content conveyed",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Basic: very little content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p6",
+                      "label": "Qual è il tuo cibo italiano preferito? (pasta, ecc.)",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Extremely Good to Excellent: extremely good to excellent communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good to Very Good: good to very good communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Limited: some content conveyed",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Basic: very little content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p7",
+                      "label": "Hai mai visitato l’Italia o un altro Paese?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Extremely Good to Excellent: extremely good to excellent communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good to Very Good: good to very good communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Limited: some content conveyed",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Basic: very little content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p8",
+                      "label": "Ti piace studiare l’italiano? Perché?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Extremely Good to Excellent: extremely good to excellent communication and development of point",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good to Very Good: good to very good communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Limited: some content conveyed",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Basic: very little content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 14,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Extremely Good - Excellent",
+                                  "marks": [10,11,12,13,14],
+                                  "guidance": [
+                                        "Extremely good to excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+                                        "Few/very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                        "Few/very few grammatical errors/spelling mistakes",
+                                        "Basic grammatical rules must be respected throughout",
+                                        "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation",
+                                        "Produces more than lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Good to Very Good",
+                                  "marks": [7,8,9],
+                                  "guidance": [
+                                        "Good to very good vocabulary",
+                                        "Good development of point",
+                                        "Verbs and tenses sometimes wrong",
+                                        "Some grammatical/spelling mistakes",
+                                        "Can produce some lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "Limited vocabulary",
+                                        "Limited development of point",
+                                        "Verbs and tenses often incorrect",
+                                        "Many grammatical/spelling mistakes",
+                                        "Produces lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Poor",
+                                  "marks": [1,2,3],
+                                  "guidance": [
+                                        "Poor vocabulary",
+                                        "Possible to extract some meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "Incomprehensible, nothing communicated",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Content mark ≤ 16",
+                            "maxMarks": 7,
+                            "permittedMarks": [0,1,2,3,4,5,6,7],
+                            "bands": [
+                                  {
+                                        "label": "Extremely Good - Excellent",
+                                        "marks": [6,7],
+                                        "guidance": [
+                                              "Extremely good to excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+                                              "Few/very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                              "Few/very few grammatical errors/spelling mistakes",
+                                              "Basic grammatical rules must be respected throughout",
+                                              "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation",
+                                              "Produces more than lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Good to Very Good",
+                                        "marks": [4,5],
+                                        "guidance": [
+                                              "Good to very good vocabulary",
+                                              "Good development of point",
+                                              "Verbs and tenses sometimes wrong",
+                                              "Some grammatical/spelling mistakes",
+                                              "Can produce some lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Fair",
+                                        "marks": [2,3],
+                                        "guidance": [
+                                              "Limited vocabulary",
+                                              "Limited development of point",
+                                              "Verbs and tenses often incorrect",
+                                              "Many grammatical/spelling mistakes",
+                                              "Produces lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Poor",
+                                        "marks": [1],
+                                        "guidance": [
+                                              "Poor vocabulary",
+                                              "Possible to extract some meaning"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Incomprehensible, nothing communicated",
+                                        "marks": [0],
+                                        "guidance": []
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "p1",
+                                  "p2",
+                                  "p3",
+                                  "p4",
+                                  "p5",
+                                  "p6",
+                                  "p7",
+                                  "p8"
+                            ],
+                            "contentAtMost": 16,
+                            "rule": "Content mark ≤ 16"
+                      }
+                }
+          ],
+          "markingGuideNote": "Maximum marks available for Content: (8 x 4 marks) = 32 marks\nMaximum marks available for Expression: 14 marks\nContent: award marks for the communication of the point to be made.\nEach individual point needs to be fully expressed to get full marks.\nRepetition of phrases may impact marks for content\nProducing lists of vocabulary may impact marks for content\nPoints must be fully developed to be awarded full marks\nWhere a candidate uses relevant sentence / phrase without manipulation from Reading or Writing section, this will impact the mark for content.\nExpression: Award marks for the overall expression the candidate demonstrates across all 8 points.",
+          "practiceNotes": [
+                "Our practice note: one card for the whole letter. Give each of the eight questions its content mark first, 0 to 4. Then place the whole letter in one expression band. If your content marks add to 16 or less, the scheme places expression on its smaller scale, out of 7."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level, p.12 — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q17", topicId: "jc-italian-0-11", conceptId: "jc-italian-email-application-sent-agency-who-organises",
+    section: "C", questionRef: "2022 CL Q17",
+    questionText: "Read the following email application sent to an Italian agency who organises students’ summer exchange holidays in Ireland and fill in the candidate registration form in ITALIAN.",
+    totalMarks: 19,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "Nome",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Nome: Roberto",
+                                  "marks": [3],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p2",
+                      "label": "Cognome",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Cognome: Bianchi",
+                                  "marks": [3],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p3",
+                      "label": "Luogo di nascita",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Luogo di nascita: Imola/Italia",
+                                  "marks": [1],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p4",
+                      "label": "Data di nascita",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Data di nascita: 10/09/04",
+                                  "marks": [1],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p5",
+                      "label": "Città di residenza",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Città di residenza: Genova",
+                                  "marks": [1],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p6",
+                      "label": "Nome della madre",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Nome della madre: Giovanna",
+                                  "marks": [1],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p7",
+                      "label": "Numero di fratelli",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Numero di fratelli: 2",
+                                  "marks": [1],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p8",
+                      "label": "Perché vuole partecipare a questa esperienza",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "In the following point, full explanation of point needed for full 2 marks."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Adorare / Amare / Piacere +",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "l’Irlanda",
+                                        "le tradizioni",
+                                        "la musica",
+                                        "la letteratura"
+                                  ]
+                            },
+                            {
+                                  "label": "Missing element / verb",
+                                  "marks": [1],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p9",
+                      "label": "Professione futura",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Fare l’attore",
+                                  "marks": [2],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,4],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Very Good",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor",
+                                  "marks": [1],
+                                  "guidance": []
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Content mark ≤ 2",
+                            "maxMarks": 2,
+                            "permittedMarks": [0,1,2],
+                            "bands": [
+                                  {
+                                        "label": "Good",
+                                        "marks": [2],
+                                        "guidance": []
+                                  },
+                                  {
+                                        "label": "Poor",
+                                        "marks": [1],
+                                        "guidance": []
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "p8",
+                                  "p9"
+                            ],
+                            "contentAtMost": 2,
+                            "rule": "Content mark ≤ 2"
+                      }
+                }
+          ],
+          "markingGuideNote": "Maximum marks available for Content: 15 marks\nMaximum marks available for Expression: 4 marks\nAward marks for the overall expression the candidate demonstrates across final 2 points.",
+          "practiceNotes": [
+                "Our practice note: one card for the whole form. Give each field the marks the scheme prints for its answer, or 0. The reason for taking part earns 2 for a full explanation, 1 if an element or the verb is missing. Then place the last two fields, the reason and the future job, in one expression band. If those two fields earn 2 or less, the scheme places expression on its smaller scale, out of 2."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 17: the email and the registration form",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.128,
+                            0.143,
+                            0.914,
+                            0.855
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q18-b", topicId: "jc-italian-1-0", additionalTopicIds: ["jc-italian-0-9"], conceptId: "jc-italian-domani-carolina",
+    section: "C", questionRef: "2022 CL Q18(b)",
+    stem: "Look at the pictures and complete the sentences. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given. (The same answer cannot be written twice).",
+    questionText: "Domani Carolina va_____________.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q18-b-1", kind: "point", verbatim: "Al supermercato", marks: 6, contextNote: "equivalent correct answer will be accepted.; Note: the same answer cannot be given twice." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 18 (b): the picture",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.353,
+                            0.323,
+                            0.638,
+                            0.437
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q18-c", topicId: "jc-italian-1-0", additionalTopicIds: ["jc-italian-0-9"], conceptId: "jc-italian-eric-andato-mese-scorso",
+    section: "C", questionRef: "2022 CL Q18(c)",
+    stem: "Look at the pictures and complete the sentences. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given. (The same answer cannot be written twice).",
+    questionText: "Eric è andato _____________ il mese scorso.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q18-c-1", kind: "point", verbatim: "a Roma", marks: 6, contextNote: "equivalent correct answer will be accepted.; Note: the same answer cannot be given twice." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 18 (c): the pictures",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.328,
+                            0.466,
+                            0.679,
+                            0.59
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2022 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2022-cl-q18-d", topicId: "jc-italian-1-0", additionalTopicIds: ["jc-italian-0-9","jc-italian-0-7"], conceptId: "jc-italian-classe-andra-lanno-prossimo",
+    section: "C", questionRef: "2022 CL Q18(d)",
+    stem: "Look at the pictures and complete the sentences. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given. (The same answer cannot be written twice).",
+    questionText: "La classe andrà _____________ l’anno prossimo.",
+    questionChoices: ["a Italia","in Italia","su Italia"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q18-d-1", kind: "point", verbatim: "in Italia", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 18 (d): the map",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.38,
+                            0.641,
+                            0.618,
+                            0.732
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
     },
   } as SecCard,
 ];

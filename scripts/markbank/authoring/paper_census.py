@@ -1156,6 +1156,13 @@ PRINTED_EXAMPLES = {
         'Mi può dare il giornale di oggi',
         'paper p10: the grid prints 5 in the box under (g) ("One example is given"); scheme p5 prints "(g) ESEMPIO 5" '
         'and pays "18 marks", "3 marks each" to the other six.'),
+    # Junior Cycle Italian 2022 (Italian lane, 17 Dec 2026): Q18 "One example is given." and (a) prints its gap
+    # filled in, "_____a scuola____". The scheme's own letters run one behind the paper's: its "a) Al supermercato",
+    # "b) a Roma", "c) in Italia" are the paper's (b), (c) and (d), "15 Marks" in all, so (a) earns nothing.
+    ('jc-italian', 2022, 'cl', 'Q18(a)'): (
+        'Oggi è martedì, Valerio va _____a scuola________________________.',
+        'paper p23: (a) prints "a scuola" written in its gap ("One example is given"); scheme p11 prices only the '
+        'three gaps after it, 6 + 6 + 3 = 15 marks.'),
 }
 
 

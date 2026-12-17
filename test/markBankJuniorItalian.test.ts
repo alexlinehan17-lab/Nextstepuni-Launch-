@@ -14,7 +14,7 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
-import { ladderGroupMarks, optionGroupMarks } from '../types/markBank';
+import { ladderGroupMarks, optionGroupMarks, tariffReconciles, type SecCard } from '../types/markBank';
 
 const ROOT = resolve(__dirname, '..');
 type Region = { p: number; r: number[] };
@@ -26,7 +26,8 @@ type Authored = {
   rows?: { kind: string; verbatim: string; marks: number | null; contextNote?: string; group?: Group }[];
   rubric?: { criteria: { id: string; label: string; maxMarks: number; permittedMarks?: number[];
     bands?: { label: string; marks: number[] }[];
-    lowerScale?: { maxMarks: number; contentAtMost: number; contentCriteria: string[]; bands: { marks: number[] }[] } }[] };
+    lowerScale?: { maxMarks: number; contentAtMost: number; contentCriteria: string[]; bands: { marks: number[] }[];
+      permittedMarks?: number[] } }[] };
   sourceMaterial?: { regions?: Region[]; displayInline?: boolean }; additionalSourceMaterials?: { regions?: Region[] }[];
 };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-italian.json'), 'utf8'));
@@ -51,6 +52,10 @@ const SITTINGS: Record<number, { cards: number; B: number; C: number; questions:
   2023: {
     cards: 28, B: 140, C: 80,
     questions: { Q9: 21, Q10: 20, Q11: 12, Q12: 4, Q13: 19, Q14: 36, Q15: 28, Q16: 10, Q17: 22, Q18: 48 },
+  },
+  2022: {
+    cards: 28, B: 140, C: 80,
+    questions: { Q9: 20, Q10: 16, Q11: 21, Q12: 17, Q13: 31, Q14: 25, Q15: 10, Q16: 46, Q17: 19, Q18: 15 },
   },
 };
 
@@ -79,12 +84,14 @@ describe('Junior Cycle Italian deck', () => {
 
   // The census (paper_census.py, walker 'jit') reads 78 printed asks off the 2026 paper (28 Listening, 37 Reading,
   // 13 Writing), 73 off the 2025 paper (32 Listening, 41 Reading and Writing), 72 off the 2024 paper (32 Listening,
-  // 40 Reading and Writing) and 63 off the 2023 paper (31 Listening, 32 Reading and Writing: its two matchings, Q9
-  // and Q11, print no lettered parts, so each is one ask). A grid row the paper answers ("One example is given":
-  // 2026 Q11(f), 2025 Q9(e), Q11(f), Q12(a), 2024 Q10(g)) is no ask.
-  it('the census counts 286 asks over 2023 to 2026; every Reading and Writing ask is on a card; 123 Listening asks wait', () => {
+  // 40 Reading and Writing), 63 off the 2023 paper (31 Listening, 32 Reading and Writing: its two matchings, Q9
+  // and Q11, print no lettered parts, so each is one ask) and 68 off the 2022 paper (32 Listening, 36 Reading and
+  // Writing). A grid row the paper answers ("One example is given": 2026 Q11(f), 2025 Q9(e), Q11(f), Q12(a),
+  // 2024 Q10(g)) is no ask, nor is a gap the paper fills in bold (2022 Q18(a), "va _____a scuola_____").
+  it('the census counts 354 asks over 2022 to 2026; every Reading and Writing ask is on a card; 155 Listening asks wait', () => {
     const baseline = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/coverage-baseline.json'), 'utf8'))['jc-italian'];
-    expect([baseline.leaves, baseline.covered, baseline.open, baseline.orphans]).toEqual([286, 163, 123, 0]);
+    expect([baseline.leaves, baseline.covered, baseline.open, baseline.orphans]).toEqual([354, 199, 155, 0]);
+    expect(authored.some(c => /^2022 .*Q18\(a\)/.test(c.questionRef))).toBe(false);
     expect(card('2024-cl-q10-abcdef').questionRef).toBe('2024 CL Q10(a)–(f)');
     expect(authored.some(c => /^2024 .*Q10\(g\)/.test(c.questionRef))).toBe(false);
     expect(card('2026-cl-q11-abcdegh').questionRef).toBe('2026 CL Q11(a), (b), (c), (d), (e), (g), (h)');
@@ -142,7 +149,7 @@ describe('Junior Cycle Italian deck', () => {
     expect(group('2026-cl-q15-a')).toMatchObject({ claimMax: 2, optionMarks: [3, 3, 3, 1, 1], optionOf: [null, null, null, 2, 2] });
     expect(group('2026-cl-q15-cii')).toMatchObject({ claimMax: 3, optionMarks: [4, 4, 4, 4, 4, 2, 2, 2],
       optionOf: [null, null, null, null, null, 1, 2, 4] });
-    // A stepped group (2023 Q15(b) "(2+2+2+6)") pays at most its highest step; a partial never more than its answer.
+    // A stepped group pays at most its highest step; a partial never more than its answer.
     for (const c of authored) {
       for (const row of c.rows ?? []) {
         const g = row.group;
@@ -351,7 +358,8 @@ describe('Junior Cycle Italian deck', () => {
     expect(group('2023-cl-q14-bibii', 1)).toMatchObject({ options: ['A month and a half', 'a month'], optionMarks: [3, 1] });
     // Q14(d): the scheme's marks cell "4 marks" sits inside its first answer's wrapped line; the answer reads whole.
     expect(group('2023-cl-q14-d').options[0]).toBe('She studies Italian in school / She has studied Italian for two years');
-    expect(group('2023-cl-q14-d')).toMatchObject({ claimMax: 2, perOption: 2, optionMarks: [2, 2, 1, 1], optionOf: [null, null, 0, 1] });
+    // "Because she loves languages" is an answer of its own at 1, not a lesser form of the second (desk, 17 Dec 2026).
+    expect(group('2023-cl-q14-d')).toMatchObject({ claimMax: 2, perOption: 2, optionMarks: [2, 2, 1, 1], optionOf: [null, null, 0, null] });
   });
 
   it('2023: a printed count keeps its own steps, a step that pays nothing included', () => {
@@ -359,10 +367,13 @@ describe('Junior Cycle Italian deck', () => {
     const dish = group('2023-cl-q14-cicii', 1) as Group & { perOptionSteps: number[] };
     expect(dish).toMatchObject({ claimMax: 7, perOptionSteps: [4, 0, 0, 0, 1, 1, 4] });
     expect([1, 4, 5, 6, 7].map(n => ladderGroupMarks(dish, [...Array(n).keys()]))).toEqual([4, 4, 5, 6, 10]);
-    // Q15(b) "(2+2+2+6)": the 6 goes to the one answer the scheme prices at 6, whichever order it is claimed in.
+    // Q15(b) "(2+2+2+6)" pays by count: four full answers, 2, 2, 2 then 6; the two "= 1 mark" lines are the row's
+    // note, as printed (desk, 17 Dec 2026).
     const sister = group('2023-cl-q15-b') as Group & { perOptionSteps: number[] };
-    expect(sister).toMatchObject({ claimMax: 4, perOptionSteps: [2, 2, 2, 6], optionMarks: [2, 2, 2, 6, 1, 1] });
-    expect([[0, 1, 2, 3], [3], [0], [4, 5], [3, 0]].map(c => ladderGroupMarks(sister, c))).toEqual([12, 6, 2, 2, 8]);
+    expect(sister).toMatchObject({ claimMax: 4, perOptionSteps: [2, 2, 2, 6] });
+    expect([sister.options.length, sister.optionMarks, sister.optionOf]).toEqual([4, undefined, undefined]);
+    expect(card('2023-cl-q15-b').rows![0].contextNote).toBe('(2+2+2+6); - She studied Italian / At university = 1 mark; - She’s organised = 1 mark');
+    expect([[0, 1, 2, 3], [3], [0], [3, 0], [0, 1, 2]].map(c => ladderGroupMarks(sister, c))).toEqual([12, 2, 2, 4, 6]);
   });
 
   it('2023: a part that asks only through a pronoun joins the part it leans on; one with its own pointer stands', () => {
@@ -406,6 +417,53 @@ describe('Junior Cycle Italian deck', () => {
     expect(pointing).toEqual([]);
   });
 
+  // 2022: the three matchings print their key as a column with the example in its place.
+  it('2022: each matching pays every row of the printed key, the example row left out', () => {
+    const rows = (id: string) => card(id).rows!.map(r => [r.verbatim, r.marks]);
+    expect(rows('2022-cl-q9')).toEqual([['Ecco il suo caffè. — E', 4], ['Il treno per Roma parte alle 11.45. — D', 4],
+      ['Non si attraversa con il semaforo rosso! — F', 4], ['I compiti di matematica di oggi sono a pagina 48. — A', 4],
+      ['Ahi, che mal di denti! — B', 4]]);
+    expect(rows('2022-cl-q11').map(r => r[0])).toEqual(['STAZIONE — F', 'Ufficio Postale — E', 'POLIZIA — B',
+      'Fermata dell’autobus — H', 'Informazioni Turistiche — A', 'SUPERMERCATO — C', 'AREA PEDONALE — G']);
+    expect(rows('2022-cl-q15').map(r => String(r[0]).split(' — ')[1])).toEqual(['Samir', 'Agnese', 'Maya', 'Tiziano', 'Teresa']);
+    expect(['2022-cl-q10-a', '2022-cl-q10-b', '2022-cl-q10-c'].map(id => card(id).questionChoices)).toEqual(
+      [['Vero', 'Falso'], ['Vero', 'Falso'], ['Vero', 'Falso']]);
+    expect(card('2022-cl-q18-d').questionChoices).toEqual(['a Italia', 'in Italia', 'su Italia']);
+  });
+
+  it('2022: a part printed beside its picture is an ask; a missing element is a partial of its own answer', () => {
+    // Q12(a) sits to the right of the sick note; "(1+2 marks)" stays on the answers the scheme splits.
+    expect(card('2022-cl-q12-a').questionRef).toBe('2022 CL Q12(a)');
+    expect(group('2022-cl-q12-a')).toMatchObject({ claimMax: 3, perOption: 3 });
+    expect(group('2022-cl-q12-a').options[0]).toBe('small/slight/pain/ache in stomach (1+2 marks)');
+    // Q13(d) "Any four of", 2 a point; "Missing element = 1 mark" under each of the eight.
+    const d = group('2022-cl-q13-d');
+    expect([d.claimMax, d.options.length, d.optionMarks, d.optionOf]).toEqual([4, 16,
+      [2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1], [null, null, null, null, null, null, null, null, 0, 1, 2, 3, 4, 5, 6, 7]]);
+    expect(optionGroupMarks(d as Required<Group>, [0, 8])).toBe(2);
+    expect(optionGroupMarks(d as Required<Group>, [8, 9, 2, 3])).toBe(6);
+    expect(group('2022-cl-q13-eii')).toMatchObject({ claimMax: 1, optionMarks: [8, 4], optionOf: [null, 0] });
+  });
+
+  it('2022: the letter is one card of eight points; the form pays an unprinted 0 on its own scales', async () => {
+    const k16 = card('2022-cl-q16-abcdefgh').rubric!.criteria;
+    expect(card('2022-cl-q16-abcdefgh').questionRef).toBe('2022 CL Q16(a)–(h)');
+    expect(k16.map(k => k.maxMarks)).toEqual([4, 4, 4, 4, 4, 4, 4, 4, 14]);
+    expect([k16[8].lowerScale!.maxMarks, k16[8].lowerScale!.contentAtMost, k16[8].lowerScale!.contentCriteria.length]).toEqual([7, 16, 8]);
+    // Q17: the scheme prints no 0 band; a field left blank still scores 0. Expression reads the last two points only.
+    const k17 = card('2022-cl-q17').rubric!.criteria;
+    expect(k17.map(k => [k.maxMarks, k.permittedMarks])).toEqual([[3, [0, 3]], [3, [0, 3]], [1, [0, 1]], [1, [0, 1]],
+      [1, [0, 1]], [1, [0, 1]], [1, [0, 1]], [2, [0, 1, 2]], [2, [0, 2]], [4, [0, 1, 2, 4]]]);
+    expect(k17[9].lowerScale).toMatchObject({ maxMarks: 2, contentAtMost: 2, contentCriteria: ['p8', 'p9'], permittedMarks: [0, 1, 2] });
+    // The app's tariff check (types/markBank.ts) takes the unprinted 0 as the build does; a printed 0 is still one band.
+    const built = await loadCards('jc-italian', 'common');
+    const q17 = built.find(c => c.id === 'jc-italian-2022-cl-q17') as SecCard;
+    expect(tariffReconciles(q17)).toBe(true);
+    const doubled = JSON.parse(JSON.stringify(q17)) as SecCard & { rubric: { criteria: { bands?: { marks: number[] }[] }[] } };
+    doubled.rubric.criteria[0].bands!.push({ ...doubled.rubric.criteria[0].bands![0], marks: [3] });
+    expect(tariffReconciles(doubled)).toBe(false);
+  });
+
   // No source picture is cut through its own print (desk, 16 Dec 2026): jc_italian_edges.py cuts every region out of
   // the paper page and records what lies in its outermost pixels; a region with print on an edge passes only as a
   // photograph that fills its crop, looked at.
@@ -415,7 +473,7 @@ describe('Junior Cycle Italian deck', () => {
     const shown = new Set(authored.flatMap(c => [c.sourceMaterial, ...(c.additionalSourceMaterials ?? [])]
       .flatMap(source => source?.regions ?? [])
       .map(region => `${c.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
-    expect(shown.size).toBe(34);
+    expect(shown.size).toBe(45);
     for (const key of shown) {
       expect(edges[key], `${key}: run scripts/markbank/authoring/jc_italian_edges.py`).toBeDefined();
       expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
