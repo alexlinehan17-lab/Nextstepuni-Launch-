@@ -74,9 +74,20 @@ def squash(text):
     return re.sub(r'[\s•·]+', '', unicodedata.normalize('NFC', text)).lower()
 
 
+def letters_first(lines):
+    """A bare part letter set a little below its sentence (2023 p17: "(a)" at y 432.3 beside a sentence at 430.6)
+    sorts after it; put it back in front of the line it labels, so "(a) Lo que más ..." reads as printed."""
+    out = list(lines)
+    for letter in [l for l in lines if re.fullmatch(r'\([a-z]\)', l.text)]:
+        out.remove(letter)
+        beside = [l for l in out if l.x0 > letter.x0 and abs(l.y0 - letter.y0) < 2.5]
+        out.insert(out.index(min(beside, key=lambda l: l.x0)) if beside else lines.index(letter), letter)
+    return out
+
+
 def doc_text(path):
     doc = P.open_pdf(path)
-    return flat(' '.join(l.text for i in range(doc.page_count) for l in P.page_lines(doc, i + 1)))
+    return flat(' '.join(l.text for i in range(doc.page_count) for l in letters_first(P.page_lines(doc, i + 1))))
 
 
 def concept(text, address):
@@ -441,6 +452,11 @@ def update_tags(year, question_tags):
     else:
         later = [i for i, t in enumerate(tags) if t['lang'] == 'ev' and t['year'] < year]
         tags.insert(later[0] if later else len(tags), entry)
+    # The Irish-version paper of the same sitting asks the same questions: its entry takes the English one's tags
+    # (desk, 17 Dec 2026), so it no longer keeps the old automatic tags, listening questions included.
+    for t in tags:
+        if t['year'] == year and t['lang'] == 'iv':
+            t['q'] = json.loads(json.dumps(entry['q']))
     return tags
 
 

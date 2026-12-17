@@ -43,6 +43,10 @@ const SITTINGS: Record<number, { cards: number; B: number; C: number; questions:
     cards: 34, B: 140, C: 80,
     questions: { Q9: 8, Q10: 12, Q11: 25, Q12: 27, Q13: 23, Q14: 17, Q15: 28, Q16: 10, Q17: 30, Q18: 40 },
   },
+  2023: {
+    cards: 30, B: 140, C: 80,
+    questions: { Q9: 8, Q10: 12, Q11: 21, Q12: 19, Q13: 25, Q14: 38, Q15: 17, Q16: 10, Q17: 30, Q18: 40 },
+  },
 };
 
 describe('Junior Cycle Spanish deck', () => {
@@ -70,7 +74,7 @@ describe('Junior Cycle Spanish deck', () => {
 
   // The language to answer in is part of the question (spanish.md): Q11 prints SPANISH, Q12-Q15 ENGLISH, each above
   // its text, so every part carries its own instruction (2024 prints it in small letters, "in Spanish.").
-  for (const [year, spanish, english] of [[2026, 4, 21], [2025, 4, 24], [2024, 5, 24]]) {
+  for (const [year, spanish, english] of [[2026, 4, 21], [2025, 4, 24], [2024, 5, 24], [2023, 4, 21]]) {
     it(`${year}: every reading part keeps the printed language to answer in`, () => {
       const parts = (q: string) => authored.filter(c => c.year === year && c.questionRef.startsWith(`${year} CL ${q}`));
       expect(parts('Q11')).toHaveLength(spanish);
@@ -161,7 +165,7 @@ describe('Junior Cycle Spanish deck', () => {
 
   // Content is marked point by point (0, 1 or 2) and expression once for the whole piece, on the scheme's Table B;
   // the scheme's Table A (the most an expression mark may be when points are missing) is printed in the marking note.
-  for (const year of [2026, 2025]) {
+  for (const year of [2026, 2025, 2023]) {
     it(`${year}: each writing question is one card, content point by point and one expression mark`, () => {
       const grid = (id: string) => card(id).rubric!.criteria.map(c => [c.id, c.maxMarks, (c.bands ?? []).length]);
       expect(grid(`${year}-cl-q17-abcde`)).toEqual([
@@ -222,6 +226,44 @@ describe('Junior Cycle Spanish deck', () => {
     expect(card('2024-cl-q18').rubric!.markingGuideNote).toContain('Points answered 1 2 3 4 5 6 7\nMaximum marks awarded: 4m 6m 9m 10m 12m 14m 17m');
   });
 
+  // 2023: Q9 prints no example, so all eight letters have a row; Q10's phrases carry no letters, so the card is the whole
+  // question.
+  it('2023: each matching question is one card, a row per printed word or phrase with the scheme\'s number', () => {
+    expect(card('2023-cl-q9').rows!.map(row => row.verbatim)).toEqual([
+      'Policía — 5', 'Camarero — 4', 'Dependiente — 6', 'Actor — 3', 'Guía — 8', 'Médico — 1', 'Profesor — 2', 'Secretaria — 7']);
+    expect(card('2023-cl-q10').rows!.map(row => [row.verbatim, row.marks])).toEqual([
+      ['Pedir la cuenta — 4', 2], ['Ver una película — 2', 2], ['Pasar la aspiradora — 1', 2], ['Cortar el césped — 6', 2],
+      ['Escribir una carta — 3', 2], ['Ir de compras — 5', 2]]);
+  });
+
+  it('2023: "N of" answers are one row at the scheme\'s tariff; "First correct answer" is the uneven scale', () => {
+    const groups = (id: string) => card(id).rows!.filter(row => row.kind === 'anyN')
+      .map(row => [row.group!.claimMax, row.group!.perOption, row.group!.perOptionSteps ?? null]);
+    expect(groups('2023-cl-q11-d')).toEqual([[2, 5, null]]);
+    expect(groups('2023-cl-q12-b')).toEqual([[3, 7, [7, 1, 1]]]);
+    expect(groups('2023-cl-q14-b')).toEqual([[1, 3, null]]);
+    expect(groups('2023-cl-q14-e')).toEqual([[3, 7, [7, 1, 1]]]);
+    expect(groups('2023-cl-q14-g')).toEqual([[3, 7, [7, 1, 1]]]);
+  });
+
+  it('2023: a partial mark the scheme prints is a step with the scheme\'s own note; a wrong answer it names is a note', () => {
+    expect(card('2023-cl-q11-c').rows!.map(row => [row.permittedMarks, row.contextNote]))
+      .toEqual([[[0, 1, 2, 3], '[doce (del) mediodía = 2m]; [doce = 1m]']]);
+    expect(card('2023-cl-q13-b').rows!.map(row => [row.verbatim, row.marks, row.contextNote])).toEqual([
+      ['Big', 2, '[numerous = 0m]'], ['four older brothers/siblings', 2, '[sisters = 0m]']]);
+  });
+
+  // 2023 Q16 prints a box of five phrases for five sentences, two marks each; on the paper each part letter sits a
+  // little below its sentence, and the card still reads "(a) Lo que más ...".
+  it('2023: the missing-phrase question is one card, five two-mark rows with the printed letter in front', () => {
+    const c = card('2023-cl-q16-abcde');
+    expect(c.rows!.map(row => [row.verbatim, row.marks])).toEqual(
+      ['chatear con mis amigos', 'cenar pescado', 'sacar buenas notas', 'limpiar mi dormitorio', 'coger el autobús']
+        .map((phrase, i) => [`(${'abcde'[i]}) — ${phrase}`, 2]));
+    expect(c.questionText).toContain('\n(a) Lo que más me gusta es');
+    expect(c.questionText).toContain('\n(b) Esta noche voy a');
+  });
+
   // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).
   const SOURCE = '(?:article|account|sources?|extracts?|photographs?|posters?|documents?|pictures?|images?|illustrations?|diary(?: entry)?|letters?|email|blog|table|text|box|advertisements?|listings?|comments)';
   const POINTS_AT = new RegExp(`\\bfollowing (?:(?:two|three|four|\\d+) )?${SOURCE}\\b|\\b${SOURCE} (?:below|above|on the (?:previous|next|opposite) page)\\b`, 'i');
@@ -259,6 +301,22 @@ describe('Junior Cycle Spanish deck', () => {
         expect(topics, c.id).not.toContain(listeningOrSpoken);
       }
       expect(filings.asks[c.id]?.[0], c.id).toEqual(topics);
+    }
+  });
+});
+
+describe('JC Spanish topic tags: the Irish-version paper', () => {
+  // The Irish-version paper of a sitting asks the same questions as the English one, so its Topic Atlas tags are
+  // the English entry's (desk, 17 Dec 2026), never the old automatic tags that filed the listening questions.
+  type TagEntry = { lang: string; year: number; q: unknown[] };
+  const tags: TagEntry[] = JSON.parse(
+    readFileSync(resolve(ROOT, 'scripts/paper-trail/topic-tags/tags/jc-spanish.json'), 'utf8'));
+  it('has the same tags as the English-version paper of the same carded year', () => {
+    const carded = new Set(authored.map(c => c.year));
+    const twins = tags.filter(t => t.lang === 'iv' && carded.has(t.year));
+    expect(twins.map(t => t.year).sort()).toEqual([2023, 2024, 2025]);
+    for (const iv of twins) {
+      expect(iv.q, String(iv.year)).toEqual(tags.find(t => t.lang === 'ev' && t.year === iv.year)?.q);
     }
   });
 });
