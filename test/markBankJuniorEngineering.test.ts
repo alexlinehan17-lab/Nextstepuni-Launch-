@@ -38,6 +38,7 @@ const byId = (id: string) => authored.find(card => card.id === `${SUBJECT}-${id}
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 57, questions: [26, 32, 31, 31] },
   2025: { cards: 51, questions: [29, 29, 35, 27] },
+  2024: { cards: 49, questions: [29, 32, 31, 28] },
 };
 
 describe('Junior Cycle Engineering deck', () => {
@@ -62,7 +63,11 @@ describe('Junior Cycle Engineering deck', () => {
   // 2026 Q1(b)(ii) asks a property "of the selected wristband material", the one circled in Q1(b)(i), and 2026
   // Q3(d)(ii) draws the symbol for "the named logic gate", the one named in Q3(d)(i). 2025 Q1(a)(ii) gives a reason
   // for "your chosen material", named in Q1(a)(i), and 2025 Q2(e)(ii) explains "the material you selected in (e)(i)".
+  // 2024 Q1(e)(ii) bends Part X, whose material Q1(e)(i) chooses, and 2024 Q2(e)(ii)–(iii) give the material and
+  // finish of "this storage unit", the one designed in Q2(e)(i).
   const JOINED: Record<string, string> = {
+    'jc-engineering-2024-cl-q1-e-i-ii': '2024 CL Q1(e)(i)–(ii)',
+    'jc-engineering-2024-cl-q2-e-i-ii-iii': '2024 CL Q2(e)(i)–(iii)',
     'jc-engineering-2025-cl-q1-a-i-ii': '2025 CL Q1(a)(i)–(ii)',
     'jc-engineering-2025-cl-q2-e-i-ii': '2025 CL Q2(e)(i)–(ii)',
     'jc-engineering-2026-cl-q1-b-i-ii': '2026 CL Q1(b)(i)–(ii)',
@@ -99,11 +104,15 @@ describe('Junior Cycle Engineering deck', () => {
   // 2025 Q2(e)(i) ticks one of three printed polymers and is joined to (ii).
   it('a table the scheme fills in a picture is answered by that picture', () => {
     const said: Record<string, RegExp> = {
+      '2024-cl-q2-a': /Hawk-Eye camera: Input\. Viewing screen: Output\. Triangulation metric software: Process\.$/,
+      '2024-cl-q4-a-i': /Kinetic Energy to Electrical Energy: 1\) Wind Turbines\..*Light Energy to Electrical Energy: 3\) Solar Panels\..*Chemical Energy to Electrical Energy: 2\) Battery operated devices\.$/,
       '2025-cl-q3-a': /pass through: Transparency\..*wear: Hardness\..*compressed: Elasticity\..*impact: Toughness\.$/,
       '2026-cl-q3-a': /environment: Sensor\..*digital data: SD Card\..*through it: LED\..*visual form: Visual Display Unit\.$/,
       '2026-cl-q4-b-iii': /headlight: Output\. Push-button ignition: Input\. Anti-theft alarm: Output\.$/,
     };
     const heads: Record<string, string[]> = {
+      '2024-cl-q2-a': ['Input', 'Process', 'Output'],
+      '2024-cl-q4-a-i': ['1) Wind Turbines', '2) Battery operated devices', '3) Solar Panels'],
       '2025-cl-q3-a': ['Hardness', 'Toughness', 'Transparency', 'Elasticity'],
       '2026-cl-q3-a': ['LED', 'Sensor', 'Visual Display Unit', 'SD Card'],
       '2026-cl-q4-b-iii': ['Input', 'Output'],
@@ -138,6 +147,8 @@ describe('Junior Cycle Engineering deck', () => {
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
     expect(keyed.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2024-cl-q1-e-iv', '2024-cl-q2-a', '2024-cl-q2-d-ii', '2024-cl-q2-e-i-ii-iii', '2024-cl-q3-c-i', '2024-cl-q3-d-ii',
+      '2024-cl-q4-a-i',
       '2025-cl-q1-d-ii', '2025-cl-q2-f-ii', '2025-cl-q3-a', '2025-cl-q3-g-ii', '2025-cl-q3-g-iii',
       '2025-cl-q4-a-ii', '2025-cl-q4-b-i',
       '2026-cl-q2-c-iii', '2026-cl-q2-e-v', '2026-cl-q3-a', '2026-cl-q3-d-i-ii', '2026-cl-q3-f',
@@ -158,6 +169,7 @@ describe('Junior Cycle Engineering deck', () => {
     expect(figures[byId('2025-cl-q4-b-i').figureKey!].alt).toMatch(/Resistor: 2\. Transistor: 5\. DC Generator: 1\. Light Emitting Diode: 3\.$/);
     expect(figures[byId('2025-cl-q3-g-ii').figureKey!].alt).toMatch(/Input 1 1 and Input 2 1: Output 1\.$/);
     expect(figures[byId('2025-cl-q3-g-iii').figureKey!].alt).toMatch(/Input 0: Output 1\. Input 1: Output 0\.$/);
+    expect(figures[byId('2024-cl-q3-d-ii').figureKey!].alt).toMatch(/Input A 1, Input B 0, Input C 1: Output 1\..*Input A 1, Input B 1, Input C 1: Output 1\.$/);
   });
 
   // A drawing the scheme marks with one sum of three or more is judged as a whole, so any whole mark up to that sum
@@ -174,8 +186,13 @@ describe('Junior Cycle Engineering deck', () => {
     expect(steps('2025-cl-q3-g-iii')).toEqual([[0, 1, 2]]);            // "Complete table @ 2 marks", two rows
     expect(steps('2025-cl-q4-a-ii')).toEqual([[0, 1, 2, 3, 4, 5]]);    // "Design and rendered sketch", 5 marks
     expect(steps('2025-cl-q4-b-i')).toEqual([[0, 1, 2, 3, 4]]);        // "Match four @ 1 mark each"
+    expect(steps('2024-cl-q1-e-iv')).toEqual([[0, 1, 2, 3]]);          // "Draw Elevation @ 3 marks"
+    expect(steps('2024-cl-q2-e-i-ii-iii')[0]).toEqual([0, 1, 2, 3]);   // "Design and Sketch @ 3 marks"
+    expect(steps('2024-cl-q3-c-i')).toEqual([[0, 1, 2, 3]]);           // "Rendered sketch @ 3 marks"
+    expect(steps('2024-cl-q3-d-ii')).toEqual([[0, 1, 2, 3, 4]]);       // "Complete truth table @ 4 marks", four rows
     const stepped = authored.flatMap(card => (card.rows ?? []).filter(row => row.permittedMarks).map(() => card.id));
     expect(stepped.sort()).toEqual([
+      '2024-cl-q1-e-iv', '2024-cl-q2-e-i-ii-iii', '2024-cl-q3-c-i', '2024-cl-q3-d-ii',
       '2025-cl-q1-d-ii', '2025-cl-q2-f-ii', '2025-cl-q3-g-ii', '2025-cl-q3-g-iii', '2025-cl-q4-a-ii', '2025-cl-q4-b-i',
       '2026-cl-q2-e-v', '2026-cl-q3-f', '2026-cl-q4-a-ii', '2026-cl-q4-e-i',
     ].map(id => `${SUBJECT}-${id}`));

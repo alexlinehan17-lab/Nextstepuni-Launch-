@@ -7493,5 +7493,3466 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-a-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(a)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-alloy-meaning",
+  "questionText": "Explain the term alloy.",
+  "stem": "Bronze is an alloy commonly used to make trophies.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "All-Star Award Trophy",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.6687,
+      0.0831,
+      0.8971,
+      0.3753
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "term-alloy",
+    "kind": "anyN",
+    "verbatim": "The term alloy",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "An alloy is a metal made by combining two or more metallic elements to create a new metal with new properties."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-a-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(a)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-metals-in-bronze",
+  "questionText": "Name two metals present in the alloy bronze.",
+  "stem": "Bronze is an alloy commonly used to make trophies.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "All-Star Award Trophy",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.6687,
+      0.0831,
+      0.8971,
+      0.3753
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "copper",
+    "kind": "criterion",
+    "verbatim": "Copper",
+    "marks": 1
+   },
+   {
+    "id": "tin",
+    "kind": "criterion",
+    "verbatim": "Tin",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-a-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(a)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-bronze-application",
+  "questionText": "State one other application of bronze.",
+  "stem": "Bronze is an alloy commonly used to make trophies.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "All-Star Award Trophy",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.6687,
+      0.0831,
+      0.8971,
+      0.3753
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-application-bronze",
+    "kind": "anyN",
+    "verbatim": "Other application of bronze",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Money coins"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-b-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(b)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-thermochromic-baby-spoons",
+  "questionText": "State one reason why thermochromic materials are suitable for the manufacture of baby feeding spoons.",
+  "stem": "The baby feeding spoons shown are made from a thermochromic smart material, which changes colour when hot.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Baby feeding spoon",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.6099,
+      0.5463,
+      0.9123,
+      0.8456
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason-why-thermochromic-materials",
+    "kind": "anyN",
+    "verbatim": "Reason why thermochromic materials are suitable for the manufacture of baby feeding spoons",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "The use of a thermochromic material ensures that excessively hot food will not be fed to a baby or young child."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-b-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(b)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-thermochromic-applications",
+  "questionText": "Suggest one other application for thermochromic smart materials.",
+  "stem": "The baby feeding spoons shown are made from a thermochromic smart material, which changes colour when hot.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Baby feeding spoon",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.6099,
+      0.5463,
+      0.9123,
+      0.8456
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-application-thermochromic-smart",
+    "kind": "anyN",
+    "verbatim": "Other application for thermochromic smart materials",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Drinking cups",
+      "Clothing dye",
+      "Smart glass used in windows"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-smart-watch-advantages",
+  "questionText": "The Fitbit Smart Watch has changed the way we think about fitness.\nOutline two advantages for its use.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Fitbit Smart Watch and Silicone Infinity Band",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.6519,
+      0.114,
+      0.8854,
+      0.3302
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantages-use",
+    "kind": "anyN",
+    "verbatim": "Advantages for its use",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Portability, the smart watch is worn by the user and can track the movements and actions of the user.",
+      "A smart watch can store large amounts of data so a user can identify trends and patterns over a long period of time."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-silicone-watch-strap",
+  "questionText": "The Fitbit strap, called an Infinity Band, is made from a plastic called silicone.\nState one reason why silicone is a suitable material for the infinity band.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Fitbit Smart Watch and Silicone Infinity Band",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.6519,
+      0.114,
+      0.8854,
+      0.3302
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason-why-silicone-suitable",
+    "kind": "anyN",
+    "verbatim": "Reason why silicone is a suitable material for the infinity band",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Silicone is a strong material which makes it suitable for use as a Fitbit strap",
+      "Light material",
+      "Water and heat resistant material"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-d-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(d)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-autonomous-meaning",
+  "questionText": "Self-Driving cars depend on autonomous technology.\nExplain the meaning of the word autonomous.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The Cruise Autonomous Car",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.5662,
+      0.5154,
+      0.9039,
+      0.6603
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "meaning-word-autonomous",
+    "kind": "anyN",
+    "verbatim": "The meaning of the word autonomous",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Autonomous means that a combination of sensors, cameras, radar and AI are used to replace the human operator."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-d-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(d)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-autonomous-vehicle-disadvantages",
+  "questionText": "Identify two possible disadvantages associated with autonomous vehicles.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The Cruise Autonomous Car",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.5662,
+      0.5154,
+      0.9039,
+      0.6603
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "possible-disadvantages-associated-autonomous",
+    "kind": "anyN",
+    "verbatim": "Possible disadvantages associated with autonomous vehicles",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Potential for machine error leading to the possibility of a traffic accident causing serious injury or loss of life.",
+      "Potential for security issues due to the possibility of hacking of the software used in autonomous vehicles."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-e-i-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(e)(i)–(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-phone-holder-material-and-bending",
+  "questionText": "(i) An adjustable mobile phone holder is shown. Name a suitable material to make Part X and give a reason for your choice.\n(ii) Describe how you would bend Part X to shape.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Adjustable mobile phone holder, Part X and Part Y",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.5746,
+      0.1063,
+      0.8904,
+      0.3314
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "suitable-material-make-part",
+    "kind": "anyN",
+    "verbatim": "Suitable material to make Part X",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Acrylic"
+     ]
+    }
+   },
+   {
+    "id": "reason-your-choice",
+    "kind": "anyN",
+    "verbatim": "Reason for your choice",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Acrylic is a light material",
+      "Attractive",
+      "Cheap",
+      "Easy to cut and bend to shape",
+      "Comes in a variety of different colours"
+     ]
+    }
+   },
+   {
+    "id": "you-would-bend-part",
+    "kind": "anyN",
+    "verbatim": "How you would bend Part X to shape",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "The material is bent to shape using a hot wire strip heater. The material is placed over the wire where it is to be bent. The hot wire softens the acrylic which is then bent to the required shape and checked using an engineers protractor."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-e-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(e)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-centre-lathe-steps",
+  "questionText": "List three steps involved in machining Part Y on a centre lathe.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Part Y",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6939,
+      0.519,
+      0.9055,
+      0.6413
+     ],
+     "h": [
+      [
+       0.6939,
+       0.519,
+       0.7081,
+       0.5321
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "steps-involved-machining-part",
+    "kind": "anyN",
+    "verbatim": "Steps involved in machining Part Y on a centre lathe",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 1,
+     "options": [
+      "Face the end of the material.",
+      "Marking out (50mm using a callipers).",
+      "Parallel Turn (50mm length to diameter 20mm)."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q1-e-iv",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2024 CL Q1(e)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-elevation-on-grid",
+  "questionText": "In the grid provided draw an elevation of Part Y when viewed from arrow ‘A’.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Part Y, arrow A and the grid",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.1109,
+      0.6948,
+      0.882,
+      0.8824
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "grid-provided-draw-elevation",
+    "kind": "criterion",
+    "verbatim": "In the grid provided draw an elevation of Part Y when viewed from arrow ‘A’.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "figureKey": "jc-engineering-2024-CL-scheme-q1-e-iv",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-a",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(a)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-input-process-output",
+  "questionText": "Hawk-Eye camera\nInput\nProcess\nOutput\nViewing screen\nInput\nProcess\nOutput\nTriangulation metric software\nInput\nProcess\nOutput",
+  "stem": "Engineering has been instrumental in progressing the standards achieved within sports and plays a crucial role in assisting in the fairest outcome of sporting results.\n\nHawk-Eye was introduced in tennis to track the trajectory of a tennis ball by using cameras to triangulate the ball position.\nThe system is made up of three main components listed in the table below.\nIdentify the components as either input, process or output.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Input",
+     "Process",
+     "Output"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Input",
+     "Process",
+     "Output"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Input",
+     "Process",
+     "Output"
+    ]
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Tennis",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.1344,
+      0.0962,
+      0.3881,
+      0.2126
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The Hawk-Eye components",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.1378,
+       0.2957,
+       0.7039,
+       0.5214
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "hawk-eye-camera",
+    "kind": "criterion",
+    "verbatim": "Hawk-Eye camera — Input",
+    "marks": 1
+   },
+   {
+    "id": "viewing-screen",
+    "kind": "criterion",
+    "verbatim": "Viewing screen — Output",
+    "marks": 1
+   },
+   {
+    "id": "triangulation-metric-software",
+    "kind": "criterion",
+    "verbatim": "Triangulation metric software — Process",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "figureKey": "jc-engineering-2024-CL-scheme-q2-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-b-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(b)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-worm-and-wormwheel",
+  "questionText": "Name the mechanism shown opposite used to tension the tennis net.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Tennis Net and Mechanism",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.672,
+      0.5404,
+      0.8837,
+      0.8789
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "worm-wormwheel",
+    "kind": "criterion",
+    "verbatim": "Worm and wormwheel",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-b-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(b)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-tennis-net-tensioner",
+  "questionText": "Explain how this mechanism is used to tension a tennis net.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Tennis Net and Mechanism",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.672,
+      0.5404,
+      0.8837,
+      0.8789
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "mechanism-used-tension-tennis",
+    "kind": "anyN",
+    "verbatim": "How this mechanism is used to tension a tennis net",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "The operator turns the handle which is connected to the worm. The worm engages the wormwheel Which pulls the net from the opposite post, placing it in tension."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-b-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(b)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-worm-wheel-applications",
+  "questionText": "Identify one other application of this mechanism.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Tennis Net and Mechanism",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.672,
+      0.5404,
+      0.8837,
+      0.8789
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-application-mechanism",
+    "kind": "anyN",
+    "verbatim": "Other application of this mechanism",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Lifts",
+      "Elevators",
+      "Presses and rolling mills",
+      "Clothes lines",
+      "Fencing wire"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-force-on-racket-strings",
+  "questionText": "Tennis racket strings are made from nylon.\nIdentify the force acting on the string at X.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Tennis racket strings at X",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.6149,
+      0.0736,
+      0.9022,
+      0.2209
+     ],
+     "h": [
+      [
+       0.6149,
+       0.1229,
+       0.6687,
+       0.1853
+      ],
+      [
+       0.6149,
+       0.2132,
+       0.6611,
+       0.2209
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "tension",
+    "kind": "criterion",
+    "verbatim": "Tension",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-thermoplastic-meaning",
+  "questionText": "Nylon is a thermoplastic.\nExplain the term thermoplastic.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Wilson Pro Staff Precision Tennis Racket",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.6695,
+      0.266,
+      0.8753,
+      0.6093
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "term-thermoplastic",
+    "kind": "anyN",
+    "verbatim": "The term thermoplastic",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Thermoplastic polymers can be softened by heating before being processed or shaped after which they are then left to cool and harden to their final shape."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-c-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(c)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-nylon-applications",
+  "questionText": "Identify two other applications of Nylon.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Wilson Pro Staff Precision Tennis Racket",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.6695,
+      0.266,
+      0.8753,
+      0.6093
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-applications-nylon",
+    "kind": "anyN",
+    "verbatim": "Other applications of Nylon",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Guitar strings.",
+      "Clothing such as Nylon socks."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-c-iv",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(c)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-thermoplastic-over-thermoset",
+  "questionText": "Explain one reason for using a thermoplastic over a thermosetting plastic.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason-using-thermoplastic-over",
+    "kind": "anyN",
+    "verbatim": "Reason for using a thermoplastic over a thermosetting plastic",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Thermoplastic materials are more suitable for use in situations where it is desirable to be able to recycle or reuse the material."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-d-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(d)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-led-polarity",
+  "questionText": "LED’s, often used to indicate serve speeds, have polarity (positive and negative leg).\nIdentify two suitable methods used to determine the polarity of an LED.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "LED Serve Speed Board",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.6199,
+      0.0784,
+      0.882,
+      0.2078
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "suitable-methods-used-determine",
+    "kind": "anyN",
+    "verbatim": "Suitable methods used to determine the polarity of an LED",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "The shorter leg of an LED is the cathode or negative (-) leg.",
+      "The flat edge on the bottom rim of the LED is closest to the the cathode or negative (-) leg."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-d-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(d)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-led-symbol",
+  "questionText": "Sketch the electronic symbol used to represent an LED.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "LED",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.7241,
+      0.4264,
+      0.84,
+      0.7126
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sketch-electronic-symbol-used",
+    "kind": "criterion",
+    "verbatim": "Sketch the electronic symbol used to represent an LED.",
+    "marks": 2,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "figureKey": "jc-engineering-2024-CL-scheme-q2-d-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-d-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(d)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-led-applications",
+  "questionText": "Outline two other applications of an LED.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-applications-led",
+    "kind": "anyN",
+    "verbatim": "Other applications of an LED",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Television screens as in a ULED Television or a QLED Television.",
+      "Car headlights."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q2-e-i-ii-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(e)(i)–(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-rendered-sketch-racket-storage",
+  "questionText": "(i) Using rendered sketching, design a storage unit which will:\n• hold a single tennis racket\n• have a place to store a water bottle\n• hold three tennis balls.\n(ii) Identify the material(s) used to make this storage unit.\n(iii) Indicate your choice of finish for the materials used in your design.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Tennis racket, water bottle and tennis balls",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.6569,
+      0.0701,
+      0.8871,
+      0.2067
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 7,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "using-rendered-sketching-design",
+    "kind": "criterion",
+    "verbatim": "Using rendered sketching, design a storage unit",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   },
+   {
+    "id": "material-s-used-make",
+    "kind": "anyN",
+    "verbatim": "Material(s) used to make this storage unit",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Aluminium is a suitable material for the manufacture of the storage unit."
+     ]
+    }
+   },
+   {
+    "id": "choice-finish-materials-used",
+    "kind": "anyN",
+    "verbatim": "Choice of finish for the materials used in your design",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Painting is a suitable finish to apply to aluminium."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "figureKey": "jc-engineering-2024-CL-scheme-q2-e-i-e-ii-e-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-a-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(a)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-car-design-then-and-now",
+  "questionText": "Identify two differences between the design features of the Lotus Evija compared to the Ford Model T.",
+  "stem": "With the help of Engineering over the past century, cars have been transformed in terms of appearance, materials and drive systems.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Ford Model T",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.6418,
+      0.2553,
+      0.9039,
+      0.4228
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Lotus Evija electric hypercar",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.6435,
+       0.5368,
+       0.9039,
+       0.6639
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "differences-between-design-features",
+    "kind": "anyN",
+    "verbatim": "Differences between the design features of the Lotus Evija compared to the Ford Model T",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Spoke wheels with solid tyres on the Model T while alloy wheels and pneumatic tyres on the Lotus.",
+      "Model T is open to the elements while the lotus is enclosed."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-a-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(a)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-car-safety-features",
+  "questionText": "Identify two safety features in modern cars.",
+  "stem": "With the help of Engineering over the past century, cars have been transformed in terms of appearance, materials and drive systems.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Cars",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.1361,
+      0.0974,
+      0.3881,
+      0.2197
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "safety-features-modern-cars",
+    "kind": "anyN",
+    "verbatim": "Safety features in modern cars",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Seatbelts",
+      "Airbag"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-a-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(a)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-hypercar-material",
+  "questionText": "Select one material which is suitable for use in the manufacture of the Lotus Evija and give a reason for your choice.",
+  "stem": "With the help of Engineering over the past century, cars have been transformed in terms of appearance, materials and drive systems.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Lotus Evija electric hypercar",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.6435,
+      0.5368,
+      0.9039,
+      0.6639
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "material-which-suitable-use",
+    "kind": "anyN",
+    "verbatim": "Material which is suitable for use in the manufacture of the Lotus Evija",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Carbon fibre"
+     ]
+    }
+   },
+   {
+    "id": "reason-your-choice",
+    "kind": "anyN",
+    "verbatim": "Reason for your choice",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Carbon fibre is a strong material",
+      "Can be easily shaped",
+      "Lightweight",
+      "Attractive finish"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-a-iv",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(a)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-cars-environmental-impact",
+  "questionText": "Describe the environmental impact of each of the cars shown above.",
+  "stem": "With the help of Engineering over the past century, cars have been transformed in terms of appearance, materials and drive systems.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Ford Model T",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.6418,
+      0.2553,
+      0.9039,
+      0.4228
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Lotus Evija electric hypercar",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.6435,
+       0.5368,
+       0.9039,
+       0.6639
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ford-model-t",
+    "kind": "anyN",
+    "verbatim": "Ford Model T",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Uses an internal combustion engine which produces exhaust fumes from the burning of fossil fuel and causing environmental pollution."
+     ]
+    }
+   },
+   {
+    "id": "lotus-evija",
+    "kind": "anyN",
+    "verbatim": "Lotus Evija",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Electric vehicles are considered good for the environment as they use renewable energy instead of fossil fuels."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-b-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(b)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-four-stroke-applications",
+  "questionText": "Give one application of a four stroke engine.",
+  "stem": "Prior to the introduction of electric vehicles, society depended on the internal combustion engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Four stroke engine and Mechanism A",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.6233,
+      0.0724,
+      0.8921,
+      0.614
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "application-four-stroke-engine",
+    "kind": "anyN",
+    "verbatim": "Application of a four stroke engine",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Automobiles",
+      "Trucks",
+      "Trains",
+      "Light aircraft",
+      "Motorcycles"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-b-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(b)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-exhaust-stroke",
+  "questionText": "Name the engine stroke shown opposite.",
+  "stem": "Prior to the introduction of electric vehicles, society depended on the internal combustion engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Four stroke engine and Mechanism A",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.6233,
+      0.0724,
+      0.8921,
+      0.614
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "exhaust-stroke",
+    "kind": "criterion",
+    "verbatim": "Exhaust stroke",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-b-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(b)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-engine-lubrication",
+  "questionText": "Explain how a four stroke engine is lubricated.",
+  "stem": "Prior to the introduction of electric vehicles, society depended on the internal combustion engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Four stroke engine and Mechanism A",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.6233,
+      0.0724,
+      0.8921,
+      0.614
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "four-stroke-engine-lubricated",
+    "kind": "anyN",
+    "verbatim": "How a four stroke engine is lubricated",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Four-stroke engines are lubricated by oil which is held in an oil sump. The oil is distributed around the engine when it is operating."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-b-iv",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(b)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-camshaft-and-valve",
+  "questionText": "Describe the operation of mechanism A, shown above, in the engine.",
+  "stem": "Prior to the introduction of electric vehicles, society depended on the internal combustion engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Four stroke engine and Mechanism A",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.6233,
+      0.0724,
+      0.8921,
+      0.614
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "operation-mechanism-shown-above",
+    "kind": "anyN",
+    "verbatim": "The operation of mechanism A, shown above, in the engine",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Mechanism A is the camshaft and inlet valve. As the camshaft rotates it presses against and pushes the valve open. As the camshaft continues to rotate the spring ensures that the valve will return to close the inlet valve."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-rendered-sketch-dash-cam",
+  "questionText": "Complete a rendered sketch of the HD dash cam shown.",
+  "stem": "A dash cam may be placed in a car to monitor car journeys.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "HD dash cam",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.1058,
+      0.2078,
+      0.4032,
+      0.3931
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "complete-rendered-sketch-hd",
+    "kind": "criterion",
+    "verbatim": "Complete a rendered sketch of the HD dash cam shown.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "figureKey": "jc-engineering-2024-CL-scheme-q3-c-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-hd-meaning",
+  "questionText": "Explain the term HD.",
+  "stem": "A dash cam may be placed in a car to monitor car journeys.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "term-hd",
+    "kind": "anyN",
+    "verbatim": "The term HD",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "HD stands for High-definition. This means that this type of video is of a higher resolution and quality than a standard-definition video."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-c-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(c)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-dash-cam-mounting",
+  "questionText": "Describe a method of securing a dash cam in a car.",
+  "stem": "A dash cam may be placed in a car to monitor car journeys.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "HD dash cam",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.1058,
+      0.2078,
+      0.4032,
+      0.3931
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "method-securing-dash-cam",
+    "kind": "anyN",
+    "verbatim": "A method of securing a dash cam in a car",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "A dash cam can be attached in a car using a mounting having a connection that fits the camera housing at one end with a suction cup at the other end. The suction cup is capable of providing a firm attachment of the camera to the car windscreen."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-d-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(d)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-or-and-gates",
+  "questionText": "Identify the logic gates at X and Y below:",
+  "stem": "A car windscreen wiper system shown opposite, has three inputs:\n• Input A - Car Ignition\n• Input B - Wiper Switch\n• Input C - Rain Sensor.\nOnce the Car Ignition is turned on, either of the other two inputs can activate the wiper system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Car Ignition, Windscreen wiper switch and Rain Sensor",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.1344,
+      0.0784,
+      0.4771,
+      0.3337
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Logic gates X and Y and the Wiper Motor",
+    "pages": [
+     13
+    ],
+    "regions": [
+     {
+      "p": 13,
+      "r": [
+       0.1361,
+       0.481,
+       0.709,
+       0.6354
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "logic-gate-at-x",
+    "kind": "criterion",
+    "verbatim": "Logic Gate at X: Or gate.",
+    "marks": 1
+   },
+   {
+    "id": "logic-gate-at-y",
+    "kind": "criterion",
+    "verbatim": "Logic Gate at Y: And gate.",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q3-d-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(d)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-wiper-truth-table",
+  "questionText": "Complete the truth table below for the logic gates shown at X and Y.",
+  "stem": "A car windscreen wiper system shown opposite, has three inputs:\n• Input A - Car Ignition\n• Input B - Wiper Switch\n• Input C - Rain Sensor.\nOnce the Car Ignition is turned on, either of the other two inputs can activate the wiper system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Logic gates X and Y and the Wiper Motor",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.1361,
+      0.481,
+      0.709,
+      0.6354
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The truth table",
+    "pages": [
+     13
+    ],
+    "regions": [
+     {
+      "p": 13,
+      "r": [
+       0.1344,
+       0.6568,
+       0.8585,
+       0.8848
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "complete-truth-table-below",
+    "kind": "criterion",
+    "verbatim": "Complete the truth table below for the logic gates shown at X and Y.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "figureKey": "jc-engineering-2024-CL-scheme-q3-d-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-a-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(a)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-renewable-energy-conversions",
+  "questionText": "Kinetic Energy to Electrical Energy\n1) Wind Turbines\n2) Battery operated devices\n3) Solar Panels\nLight Energy to Electrical Energy\n1) Wind Turbines\n2) Battery operated devices\n3) Solar Panels\nChemical Energy to Electrical Energy\n1) Wind Turbines\n2) Battery operated devices\n3) Solar Panels",
+  "stem": "Engineers can help to tackle climate change, manage the environment and create a more sustainable way of living.\n\nMany types of renewable energies and technologies have been promoted in Ireland in recent years.\n\nMatch the following renewable technologies with the corresponding energy conversion:\n1) Wind Turbines\n2) Battery operated devices\n3) Solar Panels.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "1) Wind Turbines",
+     "2) Battery operated devices",
+     "3) Solar Panels"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "1) Wind Turbines",
+     "2) Battery operated devices",
+     "3) Solar Panels"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "1) Wind Turbines",
+     "2) Battery operated devices",
+     "3) Solar Panels"
+    ]
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "kinetic-energy-electrical-energy",
+    "kind": "criterion",
+    "verbatim": "Kinetic Energy to Electrical Energy — 1) Wind Turbines",
+    "marks": 1
+   },
+   {
+    "id": "light-energy-electrical-energy",
+    "kind": "criterion",
+    "verbatim": "Light Energy to Electrical Energy — 3) Solar Panels",
+    "marks": 1
+   },
+   {
+    "id": "chemical-energy-electrical-energy",
+    "kind": "criterion",
+    "verbatim": "Chemical Energy to Electrical Energy — 2) Battery operated devices",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "figureKey": "jc-engineering-2024-CL-scheme-q4-a-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-a-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(a)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-renewable-energy-pros-cons",
+  "questionText": "List one advantage and one disadvantage of renewable energy.",
+  "stem": "Engineers can help to tackle climate change, manage the environment and create a more sustainable way of living.\n\nMany types of renewable energies and technologies have been promoted in Ireland in recent years.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Renewable energy",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.5527,
+      0.0808,
+      0.8719,
+      0.2221
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage-renewable-energy",
+    "kind": "anyN",
+    "verbatim": "Advantage of renewable energy",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Using renewable energy helps to reduce greenhouse gas emissions",
+      "Helps to reduce some types of air pollution"
+     ]
+    }
+   },
+   {
+    "id": "disadvantage-renewable-energy",
+    "kind": "anyN",
+    "verbatim": "Disadvantage of renewable energy",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Renewable energy systems can be very expensive to install and may not always be a commercially viable option."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-a-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(a)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-other-renewable-energy",
+  "questionText": "Name one other type of renewal energy and give an example of its use.",
+  "stem": "Engineers can help to tackle climate change, manage the environment and create a more sustainable way of living.\n\nMany types of renewable energies and technologies have been promoted in Ireland in recent years.",
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-type-renewal-energy",
+    "kind": "anyN",
+    "verbatim": "Other type of renewal energy",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Biomass energy"
+     ]
+    }
+   },
+   {
+    "id": "example-use",
+    "kind": "anyN",
+    "verbatim": "Example of its use",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Burning organic fuels such as plant material can be used to produce electrical energy."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-b-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(b)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-battery-equipment-pros-cons",
+  "questionText": "State one advantage and one disadvantage of using battery operated equipment.",
+  "stem": "Battery operated equipment is frequently used by engineers and construction workers.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Husqvarna k535i battery powered disc cutter",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.5763,
+      0.1615,
+      0.8971,
+      0.3219
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage-using-battery-operated",
+    "kind": "anyN",
+    "verbatim": "Advantage of using battery operated equipment",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Battery operated equipment is very portable so can be used in places without an electrical supply."
+     ]
+    }
+   },
+   {
+    "id": "disadvantage-using-battery-operated",
+    "kind": "anyN",
+    "verbatim": "Disadvantage of using battery operated equipment",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Batteries can run out quickly",
+      "Can take a while to be recharged"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-b-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(b)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-ohms-law-resistance",
+  "questionText": "The Husqvarna disc cutter uses a 36V Lithium-ion battery.\nThe battery has 9A capacity.\nUsing the formula for Ohms law, calculate the resistance in this battery.",
+  "stem": "Battery operated equipment is frequently used by engineers and construction workers.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Husqvarna k535i battery powered disc cutter",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.5763,
+      0.1615,
+      0.8971,
+      0.3219
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Ohm's law triangle",
+    "pages": [
+     15
+    ],
+    "regions": [
+     {
+      "p": 15,
+      "r": [
+       0.2419,
+       0.4489,
+       0.7342,
+       0.7031
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "resistance-4-ohms",
+    "kind": "criterion",
+    "verbatim": "Resistance is 4 Ohms",
+    "marks": 2,
+    "contextNote": "Voltage (V) = 36V\nCurrent (I) = 9A\nV / I = R\n36 / 9 = 4"
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-hardening-steel",
+  "questionText": "Explain how the heat treatment process of hardening is carried out.",
+  "stem": "The cutting disc shown is made from hardened steel with diamond particles bonded to the cutting surface.\nHeat treatment plays an important role in the manufacture of the cutting disc.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Cutting Disc",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.6804,
+      0.0677,
+      0.8719,
+      0.2114
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "heat-treatment-process-hardening",
+    "kind": "anyN",
+    "verbatim": "How the heat treatment process of hardening is carried out",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Hardening is a heat treatment process that involves heating the steel to a high temperature (cherry red). The heated steel is then quenched in oil or water making the steel hard but also brittle."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-tempering",
+  "questionText": "Hardened steel can be very brittle.\nIdentify and explain one process that could be used to reduce some of the brittleness caused by the hardening process.",
+  "stem": "The cutting disc shown is made from hardened steel with diamond particles bonded to the cutting surface.\nHeat treatment plays an important role in the manufacture of the cutting disc.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Cutting Disc",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.6804,
+      0.0677,
+      0.8719,
+      0.2114
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "tempering",
+    "kind": "criterion",
+    "verbatim": "Tempering",
+    "marks": 1
+   },
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "The hardened steel is gradually heated until a desired temper colour is achieved to strike the correct balance between hardness and toughness. The steel is then re-quenched at the desired tempered colour / temperature."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-c-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(c)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-heat-treatment-processes",
+  "questionText": "Name two other heat treatment processes.",
+  "stem": "The cutting disc shown is made from hardened steel with diamond particles bonded to the cutting surface.\nHeat treatment plays an important role in the manufacture of the cutting disc.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Cutting Disc",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.6804,
+      0.0677,
+      0.8719,
+      0.2114
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-heat-treatment-processes",
+    "kind": "anyN",
+    "verbatim": "Other heat treatment processes",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Annealing.",
+      "Stress relieving."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-c-iv",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(c)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-diamond-cutting-disc",
+  "questionText": "State one reason why the cutting surface has diamond particles bonded to it.",
+  "stem": "The cutting disc shown is made from hardened steel with diamond particles bonded to the cutting surface.\nHeat treatment plays an important role in the manufacture of the cutting disc.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Cutting Disc",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.6804,
+      0.0677,
+      0.8719,
+      0.2114
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason-why-cutting-surface",
+    "kind": "anyN",
+    "verbatim": "Reason why the cutting surface has diamond particles bonded to it",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Diamond particles are very hard and they ensure that the cutting disc will maintain an ability to cut for a long period of time."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-d-i",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(d)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-upcycling-washing-machine-drum",
+  "questionText": "Explain how the washing machine drum shown, may be upcycled for a different purpose.",
+  "stem": "Upcycling is a process by which old products are modified and get a second life as a new product.\nOld electrical appliances and unwanted domestic items can be upcycled for use in our gardens and outdoor living spaces.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Washing Machine Drum",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.0941,
+      0.1888,
+      0.3074,
+      0.5297
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "washing-machine-drum-shown",
+    "kind": "anyN",
+    "verbatim": "How the washing machine drum shown, may be upcycled for a different purpose",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "In order for the washing machine drum to be upcycled it will firstly have to be removed from the washing machine. The drum Will then need to be modified to turn it into a new usable product. Washing machine drums may may be engineered for a new use (upcycled) such as a light shade (seating, tables, bins etc.)"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-d-ii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(d)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-vee-belt-advantage",
+  "questionText": "The drum of a washing machine is rotated using a vee belt and pulley mechanism.\nDescribe one advantage of using a vee belt.",
+  "stem": "Upcycling is a process by which old products are modified and get a second life as a new product.\nOld electrical appliances and unwanted domestic items can be upcycled for use in our gardens and outdoor living spaces.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Vee belt and pulley",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.6351,
+      0.5962,
+      0.9089,
+      0.753
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage-using-vee-belt",
+    "kind": "anyN",
+    "verbatim": "Advantage of using a vee belt",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "The vee belt makes greater surface area contact with the pulley meaning it is less lightly to slip."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2024-cl-q4-d-iii",
+  "subjectId": "jc-engineering",
+  "year": 2024,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2024 CL Q4(d)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-pulley-drilled-holes",
+  "questionText": "Give one reason for the drilled holes in the pulleys shown.",
+  "stem": "Upcycling is a process by which old products are modified and get a second life as a new product.\nOld electrical appliances and unwanted domestic items can be upcycled for use in our gardens and outdoor living spaces.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Vee belt and pulley",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.6351,
+      0.5962,
+      0.9089,
+      0.753
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason-drilled-holes-pulleys",
+    "kind": "anyN",
+    "verbatim": "Reason for the drilled holes in the pulleys shown",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "The drilled holes are used to mount the pulley wheel",
+      "Ensure the movement of air through the pulley wheel ensuring that the pulley does not overheat"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]

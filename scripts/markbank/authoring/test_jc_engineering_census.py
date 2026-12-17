@@ -173,6 +173,29 @@ class JcEngineeringCensusTest(unittest.TestCase):
             del sit['columnX']
         self.assertTrue(any('not in the paper' in r for r in build_tampered(2025, no_column)))
 
+    def test_2024_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2024)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 49)
+        self.assertEqual([sum(c['totalMarks'] for c in cards if c['section'] == f'Q{q}') for q in (1, 2, 3, 4)],
+                         [29, 32, 31, 28])
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-engineering.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2024], sorted(cards, key=lambda c: c['id']))
+        hawk = next(c for c in cards if c['id'].endswith('2024-cl-q2-a'))
+        self.assertEqual([r['verbatim'].split(' — ')[1] for r in hawk['rows']], ['Input', 'Output', 'Process'])
+        energy = next(c for c in cards if c['id'].endswith('2024-cl-q4-a-i'))
+        self.assertEqual([r['verbatim'].split(' — ')[1] for r in energy['rows']],
+                         ['1) Wind Turbines', '3) Solar Panels', '2) Battery operated devices'])
+
+    # 2024 Q2(a) and Q4(a)(i): the answer each row names is the word the scheme writes in its cell; a swapped one is refused.
+    def test_2024_a_word_the_scheme_does_not_write_is_refused(self):
+        def hawk(sit):
+            card(sit, 2, ['a'])['tick']['says'] = ['Input', 'Process', 'Output']
+        def energy(sit):
+            card(sit, 4, ['a-i'])['tick']['says'] = ['1) Wind Turbines', '2) Battery operated devices', '3) Solar Panels']
+        for tamper in (hawk, energy):
+            self.assertTrue(build_tampered(2024, tamper), tamper.__name__)
+
 
 if __name__ == '__main__':
     unittest.main()
