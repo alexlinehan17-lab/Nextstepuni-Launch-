@@ -127,7 +127,11 @@ def build(year):
     spec = json.load(open(os.path.join(SITTINGS, f'{year}.json')))
     cards, refusals, qtags, joins = [], [], {}, []
     md = open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.md')).read()
-    texts = {'paper': squash(doc_text(P.paper_path(year))), 'scheme': squash(md)}
+    # The scheme's right-hand marks column lands at the end of a wrapped answer's first line (2023 Q14(d): "She has
+    # studied Italian 4 marks / for two years (2+2)"), so the answer also lifts from a second reading with those
+    # line-end cells taken out, as build-deck's own trace reads it. Every word of the answer must still be printed.
+    cells_out = re.sub(r'[ \t]+(?:\d+\s*marks?|\(\d+(?:\+\d+)+\))[ \t]*$', '', md, flags=re.M | re.I)
+    texts = {'paper': squash(doc_text(P.paper_path(year))), 'scheme': squash(md) + '|' + squash(cells_out)}
     census = P.summary(year)
     page = P.open_pdf(P.paper_path(year))[0]
     pw, ph = page.rect.width, page.rect.height

@@ -4637,4 +4637,1581 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q9", topicId: "jc-italian-0-6", conceptId: "jc-italian-match-each-sentence-right-sign-one",
+    section: "B", questionRef: "2023 CL Q9",
+    questionText: "Match each sentence with the right sign. One example is given.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 21,
+    rows: [
+    { id: "q9-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "21 marks; 3 marks each", group: {"claimMax":7,"perOption":3,"options":["A — 5","B — 6","C — 7","D — 1","E — 4","G — 8","H — 3"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 9: the eight sentences, the eight signs and the grid",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.091,
+                            0.166,
+                            0.926,
+                            0.812
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q10-a", topicId: "jc-italian-0-5", conceptId: "jc-italian-luogo-levento",
+    section: "B", questionRef: "2023 CL Q10(a)",
+    stem: "Read the following poster and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+    questionText: "Dove ha luogo l’evento?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q10-a-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Casa del cinema a Roma; (4+4)", group: {"claimMax":2,"perOption":4,"options":["Casa del cinema","Roma","Casa / Cinema"],"optionMarks":[4,4,3],"optionOf":[null,null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "IRISH FILM FESTA",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.091,
+                            0.147,
+                            0.911,
+                            0.569
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.irishfilmfesta.org/en/il-festival-2/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q10-b", topicId: "jc-italian-0-5", conceptId: "jc-italian-quando-levento",
+    section: "B", questionRef: "2023 CL Q10(b)",
+    stem: "Read the following poster and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+    questionText: "Quando è l’evento?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q10-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "Dal 20 al 24 luglio; (4+4)", group: {"claimMax":2,"perOption":4,"options":["Dal 20 al 24","luglio","20 / 24"],"optionMarks":[4,4,3],"optionOf":[null,null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "IRISH FILM FESTA",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.091,
+                            0.147,
+                            0.911,
+                            0.569
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.irishfilmfesta.org/en/il-festival-2/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q10-c", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-nuovi-film-irlandesi",
+    section: "B", questionRef: "2023 CL Q10(c)",
+    stem: "Read the following poster and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+    questionText: "Ci sono nuovi film irlandesi.",
+    questionChoices: ["Vero","Falso"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q10-c-1", kind: "point", verbatim: "Vero", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "IRISH FILM FESTA",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.091,
+                            0.147,
+                            0.911,
+                            0.569
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.irishfilmfesta.org/en/il-festival-2/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q10-d", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-deve-pagare-lentrata",
+    section: "B", questionRef: "2023 CL Q10(d)",
+    stem: "Read the following poster and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+    questionText: "Si deve pagare l’entrata.",
+    questionChoices: ["Vero","Falso"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q10-d-1", kind: "point", verbatim: "Falso", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "IRISH FILM FESTA",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.091,
+                            0.147,
+                            0.911,
+                            0.569
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://www.irishfilmfesta.org/en/il-festival-2/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q11", topicId: "jc-italian-0-6", conceptId: "jc-italian-sentences-below-split-parts-match-parts",
+    section: "B", questionRef: "2023 CL Q11",
+    questionText: "The sentences below are split in two parts. Match the correct parts. An example is given.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q11-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "12 marks; 2 marks each", group: {"claimMax":6,"perOption":2,"options":["A — 4","B — 6","C — 7","D — 3","F — 5","G — 1"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the sentence halves and the grid",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.091,
+                            0.152,
+                            0.911,
+                            0.531
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q12-a", topicId: "jc-italian-2-0", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-look-picture-match-festivity",
+    section: "B", questionRef: "2023 CL Q12(a)",
+    questionText: "Look at the following picture and match it to the correct Italian festivity. Tick (✓) the correct box.",
+    questionChoices: ["Carnevale","Ferragosto","Natale","Pasqua"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q12-a-1", kind: "point", verbatim: "Pasqua (option 4)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12 (a): the picture",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.215,
+                            0.162,
+                            0.776,
+                            0.378
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q12-b", topicId: "jc-italian-2-0", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-who-piece-about",
+    section: "B", questionRef: "2023 CL Q12(b)",
+    questionText: "Who is the following piece about? Tick (✓) the correct box.",
+    questionChoices: ["Babbo Natale","Befana","Pinocchio"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q12-b-1", kind: "point", verbatim: "Befana (option 2)", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12 (b): the piece",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.16,
+                            0.569,
+                            0.911,
+                            0.658
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q13-a", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-puo-imparare-lingua-usando-app-sezione",
+    section: "B", questionRef: "2023 CL Q13(a)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+    questionText: "Si può imparare una lingua usando le app.\n(sezione 1)",
+    questionChoices: ["Vero","Falso"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q13-a-1", kind: "point", verbatim: "Vero", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Impara dove vuoi e quando vuoi con le app!",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.145,
+                            0.902,
+                            0.719
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.superprof.it/blog/imparare-italiano-con-le-app/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q13-b", topicId: "jc-italian-0-5", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-app-difficili-usare-sezione",
+    section: "B", questionRef: "2023 CL Q13(b)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+    questionText: "Le app sono difficili da usare.\n(sezione 2)",
+    questionChoices: ["Vero","Falso"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q13-b-1", kind: "point", verbatim: "Falso", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Impara dove vuoi e quando vuoi con le app!",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.145,
+                            0.902,
+                            0.719
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.superprof.it/blog/imparare-italiano-con-le-app/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q13-ci", topicId: "jc-italian-0-5", conceptId: "jc-italian-chi-adatta-lapp-sezione",
+    section: "B", questionRef: "2023 CL Q13(c)(i)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+    questionText: "Per chi è adatta l’app?\n(sezione 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-ci-1", kind: "anyN", verbatim: "All of:", marks: null, contextNote: "Bambini e adulti; (2+2)", group: {"claimMax":2,"perOption":2,"options":["Bambini","adulti"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Impara dove vuoi e quando vuoi con le app!",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.145,
+                            0.902,
+                            0.719
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.superprof.it/blog/imparare-italiano-con-le-app/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q13-cii", topicId: "jc-italian-0-5", conceptId: "jc-italian-quante-lezioni-offre-sezione",
+    section: "B", questionRef: "2023 CL Q13(c)(ii)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+    questionText: "Quante lezioni offre?\n(sezione 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q13-cii-1", kind: "point", verbatim: "36", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Impara dove vuoi e quando vuoi con le app!",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.145,
+                            0.902,
+                            0.719
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.superprof.it/blog/imparare-italiano-con-le-app/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q13-d", topicId: "jc-italian-0-5", conceptId: "jc-italian-scrivete-tre-argomenti-imparano-sezione",
+    section: "B", questionRef: "2023 CL Q13(d)",
+    stem: "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+    questionText: "Scrivete tre argomenti che si imparano.\n(sezione 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q13-d-1", kind: "anyN", verbatim: "Three of:", marks: null, contextNote: "(3+3+3)", group: {"claimMax":3,"perOption":3,"options":["l’alfabeto","i numeri","i colori","i verbi principali","i giorni della settimana","gli animali","gli abiti","le parti del corpo","allo sport","alla casa","alla musica"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Impara dove vuoi e quando vuoi con le app!",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.145,
+                            0.902,
+                            0.719
+                      ]
+                }
+          ],
+          "attribution": "Adattato da: https://www.superprof.it/blog/imparare-italiano-con-le-app/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q14-aiaii", topicId: "jc-italian-0-4", conceptId: "jc-italian-country-patricia-her-favourite-thing-give",
+    section: "B", questionRef: "2023 CL Q14(a)(i), (a)(ii)",
+    stem: "5 students write about a cookery course that they are attending. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "(a) (i) Which country is Patricia from?\n(ii) What is her favourite thing to do? Give full details.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q14-aiaii-1", kind: "point", verbatim: "(i) Portugal", marks: 3 },
+    { id: "q14-aiaii-2", kind: "anyN", verbatim: "(ii)", marks: null, contextNote: "Cooking for friends and family; (2+2+2)", group: {"claimMax":3,"perOption":2,"options":["Cooking","friends","family"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "UN OTTIMO CORSO DI CUCINA A MILANO",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.152,
+                            0.909,
+                            0.904
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://scuola.lacucinaitaliana.it/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q14-bibii", topicId: "jc-italian-0-4", conceptId: "jc-italian-who-omar-visiting-long-plan-stay",
+    section: "B", questionRef: "2023 CL Q14(b)(i), (b)(ii)",
+    stem: "5 students write about a cookery course that they are attending. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "(b) (i) Who is Omar visiting?\n(ii) For how long does he plan to stay in Milan?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "q14-bibii-1", kind: "anyN", verbatim: "(i) Two of:", marks: null, contextNote: "(2+2)", group: {"claimMax":2,"perOption":2,"options":["Sam","His favourite cousin","who is best friend","friend from childhood","favourite","cousin","best","friend","childhood"],"optionMarks":[2,2,2,2,1,1,1,1,1],"optionOf":[null,null,null,null,1,1,2,2,3]} },
+    { id: "q14-bibii-2", kind: "anyN", verbatim: "(ii)", marks: null, group: {"claimMax":1,"perOption":3,"options":["A month and a half","a month"],"optionMarks":[3,1],"optionOf":[null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "UN OTTIMO CORSO DI CUCINA A MILANO",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.152,
+                            0.909,
+                            0.904
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://scuola.lacucinaitaliana.it/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q14-cicii", topicId: "jc-italian-0-4", additionalTopicIds: ["jc-italian-0-7"], conceptId: "jc-italian-carlos-says-good-cook-true-false",
+    section: "B", questionRef: "2023 CL Q14(c)(i), (c)(ii)",
+    stem: "5 students write about a cookery course that they are attending. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "(c) (i) Carlos says he is a good cook.\nTrue\nFalse\n(ii) What is his favourite dish? Give full details.",
+    partChoices: [{"part":"c-i","options":["True","False"]},{"part":"c-ii","options":[]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q14-cicii-1", kind: "point", verbatim: "(i) False", marks: 2 },
+    { id: "q14-cicii-2", kind: "anyN", verbatim: "(ii)", marks: null, contextNote: "Pasta with fresh tomato sauce, basil and a lot of grated parmesan/cheese; 7 elements total; One missing or incorrect element = 6 marks; Two missing or incorrect elements = 5 marks; Three or more missing or incorrect elements = 4 marks", group: {"claimMax":7,"perOption":1,"options":["Pasta","fresh","tomato","basil","a lot of","grated","parmesan/cheese"],"perOptionSteps":[4,0,0,0,1,1,4]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "UN OTTIMO CORSO DI CUCINA A MILANO",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.152,
+                            0.909,
+                            0.904
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://scuola.lacucinaitaliana.it/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q14-d", topicId: "jc-italian-0-4", conceptId: "jc-italian-aoife-say-about-language",
+    section: "B", questionRef: "2023 CL Q14(d)",
+    stem: "5 students write about a cookery course that they are attending. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "What does Aoife say about the Italian language?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-d-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "(2+2)", group: {"claimMax":2,"perOption":2,"options":["She studies Italian in school / She has studied Italian for two years","It is her favourite (subject)","She studies Italian","Because she loves languages"],"optionMarks":[2,2,1,1],"optionOf":[null,null,0,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "UN OTTIMO CORSO DI CUCINA A MILANO",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.152,
+                            0.909,
+                            0.904
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://scuola.lacucinaitaliana.it/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q14-e", topicId: "jc-italian-0-4", conceptId: "jc-italian-farid-want-cookery-course",
+    section: "B", questionRef: "2023 CL Q14(e)",
+    stem: "5 students write about a cookery course that they are attending. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "Why does Farid want to do this cookery course?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-e-1", kind: "anyN", verbatim: "Two of:", marks: null, contextNote: "(2+2)", group: {"claimMax":2,"perOption":2,"options":["the school is excellent","he (already) knows how to speak Italian","It will be easier for him","he would like to become a chef / its his dream"],"optionMarks":[2,2,2,1],"optionOf":[null,null,null,null]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "UN OTTIMO CORSO DI CUCINA A MILANO",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.092,
+                            0.152,
+                            0.909,
+                            0.904
+                      ]
+                }
+          ],
+          "attribution": "Adattato da https://scuola.lacucinaitaliana.it/. As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q15-a", topicId: "jc-italian-0-4", conceptId: "jc-italian-where-sofia-moment-page",
+    section: "B", questionRef: "2023 CL Q15(a)",
+    stem: "Read the following 2 pages from Sofia’s diary about her first two days in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "(a) Where is Sofia at the moment?\n(Page 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q15-a-1", kind: "anyN", verbatim: "Two of:", marks: null, contextNote: "(2+2)", group: {"claimMax":2,"perOption":2,"options":["Italy","Ravenna","Emilia-Romagna","Airport"],"optionMarks":[2,2,2,1],"optionOf":[null,null,null,null]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 15: the two pages from Sofia’s diary",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.884,
+                            0.866
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q15-b", topicId: "jc-italian-0-4", conceptId: "jc-italian-sofia-say-about-her-sister-give",
+    section: "B", questionRef: "2023 CL Q15(b)",
+    stem: "Read the following 2 pages from Sofia’s diary about her first two days in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "(b) What does Sofia say about her sister? Give full details.\n(Page 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q15-b-1", kind: "anyN", verbatim: "All of:", marks: null, contextNote: "(2+2+2+6)", group: {"claimMax":4,"perOption":2,"options":["Her name is Carolina","Carolina is older than Sofia / Sofia is younger than her sister","She studied Italian at university","She organised / planned / arranged / coordinated everything / the trip","She studied Italian / At university","She’s organised"],"perOptionSteps":[2,2,2,6],"optionMarks":[2,2,2,6,1,1],"optionOf":[null,null,null,null,2,3]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 15: the two pages from Sofia’s diary",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.884,
+                            0.866
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q15-c", topicId: "jc-italian-0-4", conceptId: "jc-italian-sofia-nervous-page",
+    section: "B", questionRef: "2023 CL Q15(c)",
+    stem: "Read the following 2 pages from Sofia’s diary about her first two days in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "Why is Sofia nervous?\n(Page 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q15-c-1", kind: "point", verbatim: "She doesn’t know anyone", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 15: the two pages from Sofia’s diary",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.884,
+                            0.866
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q15-d", topicId: "jc-italian-0-4", conceptId: "jc-italian-she-say-about-her-teacher-page",
+    section: "B", questionRef: "2023 CL Q15(d)",
+    stem: "Read the following 2 pages from Sofia’s diary about her first two days in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "(d) What does she say about her teacher?\n(Page 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q15-d-1", kind: "anyN", verbatim: "Two of:", marks: null, contextNote: "(1+1)", group: {"claimMax":2,"perOption":1,"options":["he is fantastic","very patient (with everyone)","very kind / nice (with everyone)","he is from Florence","lives in Ravenna"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 15: the two pages from Sofia’s diary",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.884,
+                            0.866
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q15-e", topicId: "jc-italian-0-4", conceptId: "jc-italian-many-students-class-page",
+    section: "B", questionRef: "2023 CL Q15(e)",
+    stem: "Read the following 2 pages from Sofia’s diary about her first two days in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "(e) How many students are in the class?\n(Page 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q15-e-1", kind: "point", verbatim: "10", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 15: the two pages from Sofia’s diary",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.884,
+                            0.866
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q15-f", topicId: "jc-italian-0-4", conceptId: "jc-italian-teacher-tell-students-instead-homework-page",
+    section: "B", questionRef: "2023 CL Q15(f)",
+    stem: "Read the following 2 pages from Sofia’s diary about her first two days in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "What did the teacher tell the students to do instead of homework?\n(Page 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q15-f-1", kind: "anyN", verbatim: "Two of:", marks: null, contextNote: "(2+2); Any stand-alone alternative linked answer = 2 marks", group: {"claimMax":2,"perOption":2,"options":["go out with friends","get an ice cream","speak /practice Italian"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 15: the two pages from Sofia’s diary",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.884,
+                            0.866
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q15-gigii", topicId: "jc-italian-0-4", conceptId: "jc-italian-would-like-course-italy-yes-yes",
+    section: "B", questionRef: "2023 CL Q15(g)(i), (g)(ii)",
+    stem: "Read the following 2 pages from Sofia’s diary about her first two days in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+    questionText: "(g) (i) Would you like to do an Italian course in Italy?\nYes\nNo\n(ii) If yes, why would you like to study Italian in Italy?\nOr\nIf no, why would you not like to study Italian in Italy?",
+    partChoices: [{"part":"g-i","options":["Yes","No"]},{"part":"g-ii","options":[]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q15-gigii-1", kind: "point", verbatim: "(i) Yes or No", marks: 1 },
+    { id: "q15-gigii-2", kind: "point", verbatim: "(ii) Any well clarified explanation acceptable.", marks: 1, contextNote: "Italian or English acceptable on this question only; If only an explanation is given = 2 marks" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 15: the two pages from Sofia’s diary",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.884,
+                            0.866
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q16", topicId: "jc-italian-0-11", conceptId: "jc-italian-fill-application-work-summer-camp",
+    section: "C", questionRef: "2023 CL Q16",
+    questionText: "Fill in the following application to work in a summer camp in ITALIAN.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q16-1", kind: "criterion", verbatim: "Question 16", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"p1","verbatim":"Nome","marks":1,"permittedMarks":[0,1]},{"id":"p2","verbatim":"Cognome","marks":1,"permittedMarks":[0,1]},{"id":"p3","verbatim":"Numero di telefono","marks":1,"permittedMarks":[0,1]},{"id":"p4","verbatim":"Data di nascita","marks":1,"permittedMarks":[0,1]},{"id":"p5","verbatim":"Email","marks":1,"permittedMarks":[0,1]},{"id":"p6","verbatim":"Nazionalità","marks":1,"permittedMarks":[0,1]},{"id":"p7","verbatim":"Lingue parlate","marks":2,"permittedMarks":[0,1,2]},{"id":"p8","verbatim":"Personalità","marks":1,"permittedMarks":[0,1]},{"id":"p9","verbatim":"Perché vuoi lavorare in un campo estivo","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Modulo da compilare",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.089,
+                            0.188,
+                            0.899,
+                            0.672
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Italian 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level, p.13 — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q17", topicId: "jc-italian-0-10", conceptId: "jc-italian-would-like-attend-match-friend-write",
+    section: "C", questionRef: "2023 CL Q17",
+    questionText: "You would like to attend a match with your friend. Write him/her the text message you would send in ITALIAN, mentioning the following points.\n• Quale sport\n• Chi gioca\n• La data e l’ora della partita (per esempio: il 2 agosto)\n• Il costo del biglietto (per esempio: €60)\n• Dove vi incontrate prima della partita",
+    totalMarks: 22,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "Quale sport",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p2",
+                      "label": "Chi gioca",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p3",
+                      "label": "La data della partita",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p4",
+                      "label": "L’ora della partita",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p5",
+                      "label": "Il costo del biglietto",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p6",
+                      "label": "Dove vi incontrate prima della partita",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "Few/very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                        "Few/very few grammatical errors/spelling mistakes",
+                                        "Basic grammatical rules must be respected throughout",
+                                        "Excellent use of other elements e.g. adjectives, adverbs, prepositions, negation",
+                                        "Produces more than lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Very good vocabulary",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "Verbs and tenses sometimes wrong",
+                                        "Some grammatical/spelling mistakes",
+                                        "Can produce some lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Reasonably good vocabulary",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "Verbs and tenses often incorrect",
+                                        "Many grammatical/spelling mistakes",
+                                        "Produces lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Poor vocabulary",
+                                  "marks": [1,2,3,4],
+                                  "guidance": [
+                                        "Possible to extract some meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "Incomprehensible, nothing communicated",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Content mark ≤ 6",
+                            "maxMarks": 5,
+                            "permittedMarks": [0,1,2,3,4,5],
+                            "bands": [
+                                  {
+                                        "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+                                        "marks": [5],
+                                        "guidance": [
+                                              "Few/very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                              "Few/very few grammatical errors/spelling mistakes",
+                                              "Basic grammatical rules must be respected throughout",
+                                              "Excellent use of other elements e.g. adjectives, adverbs, prepositions, negation",
+                                              "Produces more than lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Very good vocabulary",
+                                        "marks": [4],
+                                        "guidance": [
+                                              "Verbs and tenses sometimes wrong",
+                                              "Some grammatical/spelling mistakes",
+                                              "Can produce some lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Reasonably good vocabulary",
+                                        "marks": [3],
+                                        "guidance": [
+                                              "Verbs and tenses often incorrect",
+                                              "Many grammatical/spelling mistakes",
+                                              "Produces lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Poor vocabulary",
+                                        "marks": [1,2],
+                                        "guidance": [
+                                              "Possible to extract some meaning"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Incomprehensible, nothing communicated",
+                                        "marks": [0],
+                                        "guidance": []
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "p1",
+                                  "p2",
+                                  "p3",
+                                  "p4",
+                                  "p5",
+                                  "p6"
+                            ],
+                            "contentAtMost": 6,
+                            "rule": "Content mark ≤ 6"
+                      }
+                }
+          ],
+          "markingGuideNote": "Maximum marks available for Content: (6 x 2 marks) = 12 marks\nMaximum marks available for Expression: 10 marks\nEach individual point needs to be fully expressed to get full marks.\nRepetition of phrases may impact marks for content\nProducing lists of vocabulary may impact marks for content\nPoints must be fully developed to be awarded full marks\nWhere a candidate uses relevant sentence / phrase without manipulation from Reading or Writing section, this will impact the mark for content.",
+          "practiceNotes": [
+                "Our practice note: one card for the whole message. The scheme marks six points: the paper’s third bullet counts twice, once for the date and once for the time. Give each point its content mark out of 2 first (2, 1 or 0), then place the whole message in one expression band. If your content marks add to 6 or less, the scheme places expression on its smaller scale, out of 5."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC013CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Italian 2023 Common Level, p.15 — © State Examinations Commission.",
+    id: "jc-italian-2023-cl-q18", topicId: "jc-italian-0-10", conceptId: "jc-italian-wish-create-own-blog-introduce-blog",
+    section: "C", questionRef: "2023 CL Q18",
+    questionText: "You wish to create your own blog.\nIntroduce your blog by giving details about yourself in ITALIAN.\n(Write a total of approximately 200 words)\nChi sono? Ciao, mi chiamo…\nLa mia famiglia\nI miei amici\nDove abito\nLa mia scuola\nI miei passatempi\nL’ultima vacanza che ho fatto\nI miei progetti futuri",
+    totalMarks: 48,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "Chi sono, mi chiamo",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p2",
+                      "label": "La mia famiglia",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p3",
+                      "label": "I miei amici",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p4",
+                      "label": "Dove abito",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p5",
+                      "label": "La mia scuola",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p6",
+                      "label": "I miei passatempi",
+                      "maxMarks": 3,
+                      "permittedMarks": [0,1,2,3],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p7",
+                      "label": "L’ultima vacanza che ho fatto",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,5],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "p8",
+                      "label": "I miei progetti futuri",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,5],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Complete and accurate communication and development of point",
+                                  "marks": [5],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Satisfactory communication and development of point",
+                                  "marks": [2],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor to fair communication and development of point, some content conveyed",
+                                  "marks": [1],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "No message communicated/inadequate/incomprehensible to Italian monoglot",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+                                  "marks": [16,17,18,19,20],
+                                  "guidance": [
+                                        "Few/very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                        "Few/very few grammatical errors/spelling mistakes",
+                                        "Basic grammatical rules must be respected throughout",
+                                        "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation",
+                                        "Produces more than lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Very good vocabulary",
+                                  "marks": [10,11,12,13,14,15],
+                                  "guidance": [
+                                        "Verbs and tenses sometimes wrong",
+                                        "Some grammatical/spelling mistakes",
+                                        "Can produce some lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Reasonably good vocabulary",
+                                  "marks": [5,6,7,8,9],
+                                  "guidance": [
+                                        "Verbs and tenses often incorrect",
+                                        "Many grammatical/spelling mistakes",
+                                        "Produces lists of vocabulary"
+                                  ]
+                            },
+                            {
+                                  "label": "Poor to limited vocabulary",
+                                  "marks": [1,2,3,4],
+                                  "guidance": [
+                                        "Possible to extract some meaning"
+                                  ]
+                            },
+                            {
+                                  "label": "Incomprehensible, nothing communicated",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Content mark ≤ 14",
+                            "maxMarks": 10,
+                            "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                            "bands": [
+                                  {
+                                        "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+                                        "marks": [9,10],
+                                        "guidance": [
+                                              "Few/very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+                                              "Few/very few grammatical errors/spelling mistakes",
+                                              "Basic grammatical rules must be respected throughout",
+                                              "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation",
+                                              "Produces more than lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Very good vocabulary",
+                                        "marks": [7,8],
+                                        "guidance": [
+                                              "Verbs and tenses sometimes wrong",
+                                              "Some grammatical/spelling mistakes",
+                                              "Can produce some lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Reasonably good vocabulary",
+                                        "marks": [5,6],
+                                        "guidance": [
+                                              "Verbs and tenses often incorrect",
+                                              "Many grammatical/spelling mistakes",
+                                              "Produces lists of vocabulary"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Poor to limited vocabulary",
+                                        "marks": [1,2,3,4],
+                                        "guidance": [
+                                              "Possible to extract some meaning"
+                                        ]
+                                  },
+                                  {
+                                        "label": "Incomprehensible, nothing communicated",
+                                        "marks": [0],
+                                        "guidance": []
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "p1",
+                                  "p2",
+                                  "p3",
+                                  "p4",
+                                  "p5",
+                                  "p6",
+                                  "p7",
+                                  "p8"
+                            ],
+                            "contentAtMost": 14,
+                            "rule": "Content mark ≤ 14"
+                      }
+                }
+          ],
+          "markingGuideNote": "Maximum marks available for Content: (6x3 marks) + (2x5 marks) = 28 marks\nMaximum marks available for Expression: 20 marks\nEach individual point needs to be fully expressed to get full marks.\nNote the final 2 points: are marked out of max 5 marks. Correct tenses required to fully communicate these points.\nRepetition of phrases may impact marks for content\nProducing lists of vocabulary may impact marks for content\nPoints must be fully developed to be awarded full marks\nWhere a candidate uses relevant sentence / phrase without manipulation from Reading or Writing section, this will impact the mark for content.",
+          "practiceNotes": [
+                "Our practice note: one card for the whole blog. Give each of the eight headings its content mark first: the first six out of 3, on 3, 2, 1 or 0; the last two out of 5, on the 5, 2, 1 or 0 the scheme prints. Then place the whole blog in one expression band. If your content marks add to 14 or less, the scheme places expression on its smaller scale, out of 10."
+          ]
+    },
+  } as SecCard,
 ];

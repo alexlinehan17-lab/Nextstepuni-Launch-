@@ -27,6 +27,181 @@
   }
  ],
  "asks": {
+  "jc-italian-2023-cl-q10-a": [
+   [
+    "jc-italian-0-5"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q10-b": [
+   [
+    "jc-italian-0-5"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q10-c": [
+   [
+    "jc-italian-0-5",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q10-d": [
+   [
+    "jc-italian-0-5",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q11": [
+   [
+    "jc-italian-0-6"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q12-a": [
+   [
+    "jc-italian-2-0",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q12-b": [
+   [
+    "jc-italian-2-0",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q13-a": [
+   [
+    "jc-italian-0-5",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q13-b": [
+   [
+    "jc-italian-0-5",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q13-ci": [
+   [
+    "jc-italian-0-5"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q13-cii": [
+   [
+    "jc-italian-0-5"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q13-d": [
+   [
+    "jc-italian-0-5"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q14-aiaii": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q14-bibii": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q14-cicii": [
+   [
+    "jc-italian-0-4",
+    "jc-italian-0-7"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q14-d": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q14-e": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q15-a": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q15-b": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q15-c": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q15-d": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q15-e": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q15-f": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q15-gigii": [
+   [
+    "jc-italian-0-4"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q16": [
+   [
+    "jc-italian-0-11"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q17": [
+   [
+    "jc-italian-0-10"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q18": [
+   [
+    "jc-italian-0-10"
+   ],
+   "r1"
+  ],
+  "jc-italian-2023-cl-q9": [
+   [
+    "jc-italian-0-6"
+   ],
+   "r1"
+  ],
   "jc-italian-2024-cl-q10-abcdef": [
    [
     "jc-italian-0-6"
