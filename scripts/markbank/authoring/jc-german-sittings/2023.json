@@ -40,17 +40,38 @@
     224
    ]
   },
-  "q12": {
+  "q12v": {
    "kind": "source-text",
    "label": "Section B",
-   "title": "Question 12: the texts by Viktoria and Joshua",
+   "title": "Question 12: the text by Viktoria",
    "ownTitle": true,
    "p": 13,
    "box": [
     52,
     112,
+    305.1,
+    305.6
+   ],
+   "split": "right",
+   "ack": [
+    "pngfuel.com"
+   ]
+  },
+  "q12j": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 12: the text by Joshua",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    304.5,
+    112,
     544,
-    316
+    305.6
+   ],
+   "split": "left",
+   "ack": [
+    "pngfuel.com"
    ]
   },
   "q13": {
@@ -419,6 +440,7 @@
   {
    "q": 12,
    "parts": [],
+   "name": "Viktoria",
    "kind": "question",
    "question": [
     "Two students, Viktoria and Joshua, have prepared pieces about their part-time jobs for German class. Read the texts and answer the questions in English.",
@@ -426,16 +448,11 @@
     "Where does Viktoria work?",
     "When does she work?",
     "What does she do there?",
-    "Why does she like her job?",
-    "Joshua",
-    "Where does Joshua work?",
-    "When does he work?",
-    "What does he do there?",
-    "How does he feel after work?"
+    "Why does she like her job?"
    ],
-   "source": "q12",
+   "source": "q12v",
    "topic": "0-4",
-   "marks": 28,
+   "marks": 14,
    "schemePage": 9,
    "rows": [
     {
@@ -492,34 +509,52 @@
       "her colleagues are nice/friendly",
       "it’s fun"
      ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [],
+   "name": "Joshua",
+   "kind": "question",
+   "question": [
+    "Two students, Viktoria and Joshua, have prepared pieces about their part-time jobs for German class. Read the texts and answer the questions in English.",
+    "Joshua",
+    "Where does Joshua work?",
+    "When does he work?",
+    "What does he do there?",
+    "How does he feel after work?"
+   ],
+   "source": "q12j",
+   "topic": "0-4",
+   "marks": 14,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "head": "Where does Joshua work?",
+     "v": "Kids’ club",
+     "m": 2
     },
     {
-     "t": "parts",
-     "v": "Joshua",
+     "t": "point",
+     "head": "Where does Joshua work?",
+     "v": "in hotel",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "When does he work?",
+     "v": "every Saturday/Saturdays",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "When does he work?",
+     "v": "every Sunday/Sundays",
+     "m": 2,
      "schemeNote": [
       "(Allow: at weekends = 4)"
-     ],
-     "parts": [
-      {
-       "v": "Where does Joshua work? Kids’ club",
-       "m": 2
-      },
-      {
-       "v": "in hotel",
-       "m": 2
-      },
-      {
-       "v": "When does he work? every Saturday/Saturdays",
-       "m": 2
-      },
-      {
-       "v": "every Sunday/Sundays",
-       "m": 2
-      },
-      {
-       "v": "How does he feel after work? (always/very) tired",
-       "m": 2
-      }
      ]
     },
     {
@@ -534,6 +569,12 @@
       "bakes /baking cakes",
       "dances at kids’ disco"
      ]
+    },
+    {
+     "t": "point",
+     "head": "How does he feel after work?",
+     "v": "(always/very) tired",
+     "m": 2
     }
    ]
   },

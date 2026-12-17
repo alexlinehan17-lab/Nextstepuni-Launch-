@@ -4635,23 +4635,61 @@ export const CARDS: SecCard[] = [
     year: 2023, level: "common",
     paperFileid: "JC011CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
-    id: "jc-german-2023-cl-q12", topicId: "jc-german-0-4", conceptId: "jc-german-students-viktoria-joshua-have-prepared-pieces",
-    section: "B", questionRef: "2023 CL Q12",
-    questionText: "Two students, Viktoria and Joshua, have prepared pieces about their part-time jobs for German class. Read the texts and answer the questions in English.\nViktoria\nWhere does Viktoria work?\nWhen does she work?\nWhat does she do there?\nWhy does she like her job?\nJoshua\nWhere does Joshua work?\nWhen does he work?\nWhat does he do there?\nHow does he feel after work?",
-    tariffModel: {"kind":"fixed"}, totalMarks: 28,
+    id: "jc-german-2023-cl-q12-joshua", topicId: "jc-german-0-4", conceptId: "jc-german-students-viktoria-joshua-have-prepared-pieces-2023-cl-q12-joshua",
+    section: "B", questionRef: "2023 CL Q12 (Joshua)",
+    questionText: "Two students, Viktoria and Joshua, have prepared pieces about their part-time jobs for German class. Read the texts and answer the questions in English.\nJoshua\nWhere does Joshua work?\nWhen does he work?\nWhat does he do there?\nHow does he feel after work?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
-    { id: "q12-1", kind: "point", verbatim: "Where does Viktoria work? — ice cream parlour/café", marks: 2 },
-    { id: "q12-2", kind: "anyN", verbatim: "When does she work?", marks: null, group: {"claimMax":1,"perOption":4,"options":["Wednesday (2) afternoons (2)","school holidays","Wednesday","afternoons"],"optionMarks":[4,4,2,2],"optionOf":[null,null,0,0]} },
-    { id: "q12-3", kind: "anyN", verbatim: "What does she do there?", marks: null, group: {"claimMax":1,"perOption":4,"options":["serves ice cream/drinks","clears the tables"]} },
-    { id: "q12-4", kind: "anyN", verbatim: "Why does she like her job?", marks: null, group: {"claimMax":2,"perOption":2,"options":["pay/money is good/earns good (money)","(lots of) tips","her colleagues are nice/friendly","it’s fun"]} },
-    { id: "q12-5", kind: "criterion", verbatim: "Joshua", marks: 10, contextNote: "(Allow: at weekends = 4)", permittedMarks: [0,2,4,6,8,10], parts: [{"id":"p1","verbatim":"Where does Joshua work? Kids’ club","marks":2,"permittedMarks":[0,2]},{"id":"p2","verbatim":"in hotel","marks":2,"permittedMarks":[0,2]},{"id":"p3","verbatim":"When does he work? every Saturday/Saturdays","marks":2,"permittedMarks":[0,2]},{"id":"p4","verbatim":"every Sunday/Sundays","marks":2,"permittedMarks":[0,2]},{"id":"p5","verbatim":"How does he feel after work? (always/very) tired","marks":2,"permittedMarks":[0,2]}] },
-    { id: "q12-6", kind: "anyN", verbatim: "What does he do there?", marks: null, group: {"claimMax":1,"perOption":4,"options":["plays with the children","shows films//works in the kids’ cinema","bakes /baking cakes","dances at kids’ disco"]} },
+    { id: "q12-joshua-1", kind: "point", verbatim: "Where does Joshua work? — Kids’ club", marks: 2 },
+    { id: "q12-joshua-2", kind: "point", verbatim: "Where does Joshua work? — in hotel", marks: 2 },
+    { id: "q12-joshua-3", kind: "point", verbatim: "When does he work? — every Saturday/Saturdays", marks: 2 },
+    { id: "q12-joshua-4", kind: "point", verbatim: "When does he work? — every Sunday/Sundays", marks: 2, contextNote: "(Allow: at weekends = 4)" },
+    { id: "q12-joshua-5", kind: "anyN", verbatim: "What does he do there?", marks: null, group: {"claimMax":1,"perOption":4,"options":["plays with the children","shows films//works in the kids’ cinema","bakes /baking cakes","dances at kids’ disco"]} },
+    { id: "q12-joshua-6", kind: "point", verbatim: "How does he feel after work? — (always/very) tired", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-text",
           "displayInline": true,
           "label": "Section B",
-          "title": "Question 12: the texts by Viktoria and Joshua",
+          "title": "Question 12: the text by Joshua",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.512,
+                            0.133,
+                            0.914,
+                            0.363
+                      ]
+                }
+          ],
+          "attribution": "pngfuel.com. As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2023 Common Level — © State Examinations Commission.",
+    id: "jc-german-2023-cl-q12-viktoria", topicId: "jc-german-0-4", conceptId: "jc-german-students-viktoria-joshua-have-prepared-pieces",
+    section: "B", questionRef: "2023 CL Q12 (Viktoria)",
+    questionText: "Two students, Viktoria and Joshua, have prepared pieces about their part-time jobs for German class. Read the texts and answer the questions in English.\nViktoria\nWhere does Viktoria work?\nWhen does she work?\nWhat does she do there?\nWhy does she like her job?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "q12-viktoria-1", kind: "point", verbatim: "Where does Viktoria work? — ice cream parlour/café", marks: 2 },
+    { id: "q12-viktoria-2", kind: "anyN", verbatim: "When does she work?", marks: null, group: {"claimMax":1,"perOption":4,"options":["Wednesday (2) afternoons (2)","school holidays","Wednesday","afternoons"],"optionMarks":[4,4,2,2],"optionOf":[null,null,0,0]} },
+    { id: "q12-viktoria-3", kind: "anyN", verbatim: "What does she do there?", marks: null, group: {"claimMax":1,"perOption":4,"options":["serves ice cream/drinks","clears the tables"]} },
+    { id: "q12-viktoria-4", kind: "anyN", verbatim: "Why does she like her job?", marks: null, group: {"claimMax":2,"perOption":2,"options":["pay/money is good/earns good (money)","(lots of) tips","her colleagues are nice/friendly","it’s fun"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the text by Viktoria",
           "pages": [
                 13
           ],
@@ -4661,12 +4699,12 @@ export const CARDS: SecCard[] = [
                       "r": [
                             0.087,
                             0.133,
-                            0.914,
-                            0.375
+                            0.513,
+                            0.363
                       ]
                 }
           ],
-          "attribution": "As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
+          "attribution": "pngfuel.com. As printed in the SEC Junior Cycle German 2023 Common Level paper — © State Examinations Commission.",
           "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
     },
   } as SecCard,
@@ -5669,6 +5707,1172 @@ export const CARDS: SecCard[] = [
           "markingGuideNote": "Content: 30 marks\nExpression: 20 marks\nAward content marks first.\nMake a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
           "practiceNotes": [
                 "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (b), (e), (g), (h) and (i) have two points of 2 marks), then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
+                "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q11", topicId: "jc-german-0-6", conceptId: "jc-german-match-words-pictures-filling-grid",
+    section: "B", questionRef: "2022 CL Q11",
+    questionText: "Match the following words and pictures by filling in the grid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "q11-1", kind: "point", verbatim: "A — 5", marks: 4, contextNote: "Handschuhe; *If the same number appears twice: deduct 4 marks where wrongly filled" },
+    { id: "q11-2", kind: "point", verbatim: "B — 4", marks: 4, contextNote: "Pullover; *If the same number appears twice: deduct 4 marks where wrongly filled" },
+    { id: "q11-3", kind: "point", verbatim: "C — 6", marks: 4, contextNote: "Shorts; *If the same number appears twice: deduct 4 marks where wrongly filled" },
+    { id: "q11-4", kind: "point", verbatim: "E — 3", marks: 4, contextNote: "Mütze; *If the same number appears twice: deduct 4 marks where wrongly filled" },
+    { id: "q11-5", kind: "point", verbatim: "F — 1", marks: 4, contextNote: "Schal; *If the same number appears twice: deduct 4 marks where wrongly filled" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 11: the words, the pictures and the grid",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.074,
+                            0.166,
+                            0.927,
+                            0.85
+                      ]
+                }
+          ],
+          "attribution": "www.brigitte.de; www.dogo‐shoes.com; cdn.loesdau.de; i.otto.de; www.fashn.de/s7d9.scene7.com. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q12", topicId: "jc-german-0-6", conceptId: "jc-german-pictures-below-tell-story-look-them",
+    section: "B", questionRef: "2022 CL Q12",
+    questionText: "The pictures below tell a story. Look at them and match each picture to the correct sentence. Write the numbers 2 – 6 in the spaces below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q12-1", kind: "point", verbatim: "Er trägt die Einkaufstaschen für die alte Dame. — 5", marks: 3, contextNote: "*If the same number appears twice: deduct 3 marks where wrongly filled" },
+    { id: "q12-2", kind: "point", verbatim: "Im Bus holt er seine Kopfhörer aus der Schultasche heraus. — 2", marks: 3, contextNote: "*If the same number appears twice: deduct 3 marks where wrongly filled" },
+    { id: "q12-3", kind: "point", verbatim: "Nach 20 Minuten steigt er aus dem Bus aus. — 3", marks: 3, contextNote: "*If the same number appears twice: deduct 3 marks where wrongly filled" },
+    { id: "q12-4", kind: "point", verbatim: "Die alte Dame bedankt sich bei Jakob. — 6", marks: 3, contextNote: "*If the same number appears twice: deduct 3 marks where wrongly filled" },
+    { id: "q12-5", kind: "point", verbatim: "Er läuft mit einer alten Dame über den Zebrastreifen. — 4", marks: 3, contextNote: "*If the same number appears twice: deduct 3 marks where wrongly filled" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the pictures and the example",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.166,
+                            0.917,
+                            0.54
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.577,
+                            0.917,
+                            0.79
+                      ]
+                }
+          ],
+          "attribution": "State Examinations Commission. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q13-a", topicId: "jc-german-0-4", conceptId: "jc-german-where-zoo-meer-situated",
+    section: "B", questionRef: "2022 CL Q13(a)",
+    stem: "Answer the following questions in English.",
+    questionText: "Where is the Zoo am Meer situated?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-a-1", kind: "point", verbatim: "(directly) by the sea", marks: 2 },
+    { id: "q13-a-2", kind: "point", verbatim: "in Bremerhaven", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.914,
+                            0.445
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: www.zoo‐am‐meer‐bremerhaven.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q13-b", topicId: "jc-german-0-4", conceptId: "jc-german-when-open",
+    section: "B", questionRef: "2022 CL Q13(b)",
+    stem: "Answer the following questions in English.",
+    questionText: "When is it open?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-b-1", kind: "point", verbatim: "every day", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.914,
+                            0.445
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: www.zoo‐am‐meer‐bremerhaven.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q13-c", topicId: "jc-german-0-4", conceptId: "jc-german-many-animals-live-there",
+    section: "B", questionRef: "2022 CL Q13(c)",
+    stem: "Answer the following questions in English.",
+    questionText: "How many animals live there?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q13-c-1", kind: "point", verbatim: "280", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.914,
+                            0.445
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: www.zoo‐am‐meer‐bremerhaven.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q13-d", topicId: "jc-german-0-4", conceptId: "jc-german-much-yearold-student-pay-day-zoo",
+    section: "B", questionRef: "2022 CL Q13(d)",
+    stem: "Answer the following questions in English.",
+    questionText: "How much does a 17‐year‐old student pay for a day in the zoo?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-d-1", kind: "point", verbatim: "€6.50", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.088,
+                            0.914,
+                            0.445
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: www.zoo‐am‐meer‐bremerhaven.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q14-a", topicId: "jc-german-0-4", conceptId: "jc-german-pupils-excited",
+    section: "B", questionRef: "2022 CL Q14(a)",
+    stem: "Answer the following questions in English.",
+    questionText: "Why are the pupils so excited? Give details.\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q14-a-1", kind: "point", verbatim: "P.E./Sports class on sports ground/sports field/pitch", marks: 2 },
+    { id: "q14-a-2", kind: "point", verbatim: "sport outside/in the fresh air is more fun than being inside/in the sports hall", marks: 2 },
+    { id: "q14-a-3", kind: "point", verbatim: "sun shining", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sport macht Spaß",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.057,
+                            0.914,
+                            0.473
+                      ]
+                }
+          ],
+          "attribution": "Adapatiert von: www.grundschule‐arbeitsblaetter.de/arbeitsblaetter/kurzgeschichte‐die‐verrueckte‐sport‐stunde.php. www.igs‐sued.eu/index.php/item/215‐europa‐auf‐dem‐sportplatz. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q14-b", topicId: "jc-german-0-4", conceptId: "jc-german-herr-warnecke-say-his-pupils",
+    section: "B", questionRef: "2022 CL Q14(b)",
+    stem: "Answer the following questions in English.",
+    questionText: "What does Herr Warnecke say to his pupils?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-b-1", kind: "point", verbatim: "double period/class", marks: 2 },
+    { id: "q14-b-2", kind: "point", verbatim: "(time to) train for sports day (Allow: sports festival) /next month", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sport macht Spaß",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.057,
+                            0.914,
+                            0.473
+                      ]
+                }
+          ],
+          "attribution": "Adapatiert von: www.grundschule‐arbeitsblaetter.de/arbeitsblaetter/kurzgeschichte‐die‐verrueckte‐sport‐stunde.php. www.igs‐sued.eu/index.php/item/215‐europa‐auf‐dem‐sportplatz. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q14-c", topicId: "jc-german-0-4", conceptId: "jc-german-pupils-first-part-herr-warneckes-class",
+    section: "B", questionRef: "2022 CL Q14(c)",
+    stem: "Answer the following questions in English.",
+    questionText: "What do pupils do for the first part of Herr Warnecke’s class? Give details.\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-c-1", kind: "point", verbatim: "warm-up (exercises)", marks: 2, contextNote: "Three details: 2,1,1" },
+    { id: "q14-c-2", kind: "point", verbatim: "long jump/ they jump as far as they can", marks: 1, contextNote: "Three details: 2,1,1" },
+    { id: "q14-c-3", kind: "point", verbatim: "ball-throwing", marks: 1, contextNote: "Three details: 2,1,1" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sport macht Spaß",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.057,
+                            0.914,
+                            0.473
+                      ]
+                }
+          ],
+          "attribution": "Adapatiert von: www.grundschule‐arbeitsblaetter.de/arbeitsblaetter/kurzgeschichte‐die‐verrueckte‐sport‐stunde.php. www.igs‐sued.eu/index.php/item/215‐europa‐auf‐dem‐sportplatz. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q14-d", topicId: "jc-german-0-4", conceptId: "jc-german-who-comes-onto-sports-ground-surprise",
+    section: "B", questionRef: "2022 CL Q14(d)",
+    stem: "Answer the following questions in English.",
+    questionText: "(i) Who comes onto the sports ground by surprise? Give details.\n(paragraph 3)\n(ii) What happens next?\n(paragraph 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 17,
+    rows: [
+    { id: "q14-d-1", kind: "anyN", verbatim: "(i) Any three", marks: null, group: {"claimMax":3,"perOption":3,"options":["dog","big (dog)","black (dog)","Mira’s neighbour’s new dog","called Zambo"]} },
+    { id: "q14-d-2", kind: "point", verbatim: "(ii) — neighbour calls dog/Zambo home", marks: 3, contextNote: "Four details: 3,1,1,3" },
+    { id: "q14-d-3", kind: "point", verbatim: "(ii) — (dog) stays/doesn’t want to go home/back", marks: 1, contextNote: "Four details: 3,1,1,3" },
+    { id: "q14-d-4", kind: "point", verbatim: "(ii) — plays with ball(s)", marks: 1, contextNote: "Four details: 3,1,1,3" },
+    { id: "q14-d-5", kind: "point", verbatim: "(ii) — runs in 1000m race/with the students", marks: 3, contextNote: "Four details: 3,1,1,3" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sport macht Spaß",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.057,
+                            0.914,
+                            0.473
+                      ]
+                }
+          ],
+          "attribution": "Adapatiert von: www.grundschule‐arbeitsblaetter.de/arbeitsblaetter/kurzgeschichte‐die‐verrueckte‐sport‐stunde.php. www.igs‐sued.eu/index.php/item/215‐europa‐auf‐dem‐sportplatz. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q14-e", topicId: "jc-german-1-0", additionalTopicIds: ["jc-german-0-5"], conceptId: "jc-german-choose-correct-prepositions-box-insert-them",
+    section: "B", questionRef: "2022 CL Q14(e)",
+    questionText: "Choose the correct prepositions from the box and insert them into the text below. Beware of the extra preposition!\nEs gibt einen großen Sportplatz (1) __________ der Nähe der Schule.\nSport macht (2) __________ diesem Sportplatz total viel Spaß.\nHerr Warnecke trainiert dort (3) __________ seinen Schülern.\nDie Schüler trainieren (4) __________ das Sportfest nächsten Monat.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q14-e-1", kind: "point", verbatim: "(1) — in", marks: 2 },
+    { id: "q14-e-2", kind: "point", verbatim: "(2) — auf", marks: 2 },
+    { id: "q14-e-3", kind: "point", verbatim: "(3) — mit", marks: 2 },
+    { id: "q14-e-4", kind: "point", verbatim: "(4) — für", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 14(e): the box",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.299,
+                            0.57,
+                            0.699,
+                            0.641
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q15", topicId: "jc-german-0-6", conceptId: "jc-german-match-pictures-phrases-write-correct-number",
+    section: "B", questionRef: "2022 CL Q15",
+    questionText: "Match the pictures with the phrases. Write the correct number in the boxes below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q15-1", kind: "point", verbatim: "Oh! Es tut mir Leid! — 3", marks: 3 },
+    { id: "q15-2", kind: "point", verbatim: "Keine Angst! Das sind nur zwei kleine Kinder. — 1", marks: 3 },
+    { id: "q15-3", kind: "point", verbatim: "Ich esse kein Fleisch. — 4", marks: 3 },
+    { id: "q15-4", kind: "point", verbatim: "Hier sind zwei freie Plätze. — 2", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 15: the pictures",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.14,
+                            0.914,
+                            0.582
+                      ]
+                }
+          ],
+          "attribution": "State Examinations Commission. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q16-a", topicId: "jc-german-0-4", conceptId: "jc-german-fish-called-papageifisch",
+    section: "B", questionRef: "2022 CL Q16(a)",
+    questionText: "Why is this fish called a Papageifisch? Answer in English.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q16-a-1", kind: "point", verbatim: "multi-coloured/lots of colours like a parrot//teeth look like a parrot’s beak", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Steckbrief: Papageifisch",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.087,
+                            0.095,
+                            0.914,
+                            0.46
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: DB MOBIL‐Magazin 02/2016; www.formentera‐island.de; thumbs.dreamstime.com; www.aqua‐liber.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q16-b", topicId: "jc-german-0-4", additionalTopicIds: ["jc-german-0-7"], conceptId: "jc-german-text-statements-true-false-tick-correct",
+    section: "B", questionRef: "2022 CL Q16(b)",
+    stem: "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    questionText: "This fish lives in the Atlantic Ocean.\nTrue\nFalse\nIt can sometimes grow up to a metre in length.\nTrue\nFalse\nIt weighs more than a six‐year‐old child.\nTrue\nFalse\nIt feeds on small fish.\nTrue\nFalse\nEach night it sleeps in a sleeping bag made of slime.\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]},{"part":"5","options":["True","False"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q16-b-1", kind: "point", verbatim: "This fish lives in the Atlantic Ocean. — False", marks: 2 },
+    { id: "q16-b-2", kind: "point", verbatim: "It can sometimes grow up to a metre in length. — True", marks: 2 },
+    { id: "q16-b-3", kind: "point", verbatim: "It weighs more than a six‐year‐old child. — False", marks: 2 },
+    { id: "q16-b-4", kind: "point", verbatim: "It feeds on small fish. — False", marks: 2 },
+    { id: "q16-b-5", kind: "point", verbatim: "Each night it sleeps in a sleeping bag made of slime. — True", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Steckbrief: Papageifisch",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.087,
+                            0.095,
+                            0.914,
+                            0.46
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: DB MOBIL‐Magazin 02/2016; www.formentera‐island.de; thumbs.dreamstime.com; www.aqua‐liber.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q17-a", topicId: "jc-german-0-4", conceptId: "jc-german-nidderstars",
+    section: "B", questionRef: "2022 CL Q17(a)",
+    stem: "Answer the following questions in English.",
+    questionText: "What is Die Nidderstars? Give details.\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q17-a-1", kind: "anyN", verbatim: "Any three", marks: null, group: {"claimMax":3,"perOption":2,"options":["theatre","for children and young people/teenagers","located in Nidderau/near Frankfurt","new/ opened in January 2019"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Die Nidderstars",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.095,
+                            0.914,
+                            0.676
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: www.nidder‐buehne.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q17-b", topicId: "jc-german-0-4", conceptId: "jc-german-nidderau-town-support-nidderstars",
+    section: "B", questionRef: "2022 CL Q17(b)",
+    stem: "Answer the following questions in English.",
+    questionText: "How does Nidderau town support Die Nidderstars?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q17-b-1", kind: "point", verbatim: "donated/gave money/€10.000", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Die Nidderstars",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.095,
+                            0.914,
+                            0.676
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: www.nidder‐buehne.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q17-c", topicId: "jc-german-0-4", conceptId: "jc-german-when-theatre-rehearsals-take-place-who",
+    section: "B", questionRef: "2022 CL Q17(c)",
+    stem: "Answer the following questions in English.",
+    questionText: "(i) When do theatre rehearsals take place?\n(paragraph 2)\n(ii) Who takes part in these rehearsals?\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q17-c-1", kind: "point", verbatim: "(i) — Fridays", marks: 3 },
+    { id: "q17-c-2", kind: "point", verbatim: "(i) — 17.30 – 18.30 hrs/5:30 – 6:30", marks: 3 },
+    { id: "q17-c-3", kind: "point", verbatim: "(ii) — teenagers/young people/kids", marks: 3 },
+    { id: "q17-c-4", kind: "point", verbatim: "(ii) — aged 14 to 16 years", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Die Nidderstars",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.095,
+                            0.914,
+                            0.676
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: www.nidder‐buehne.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q17-d", topicId: "jc-german-0-4", conceptId: "jc-german-floriane-caspar-like-about-acting-floriane",
+    section: "B", questionRef: "2022 CL Q17(d)",
+    stem: "Answer the following questions in English.",
+    questionText: "What do Floriane and Caspar like about acting?\n(paragraph 3)\nFloriane:\nCaspar:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q17-d-1", kind: "anyN", verbatim: "Floriane:", marks: null, group: {"claimMax":2,"perOption":2,"options":["much more than a hobby","acting parts/ playing roles","being someone other than herself"]} },
+    { id: "q17-d-2", kind: "point", verbatim: "Caspar — working in a team", marks: 2 },
+    { id: "q17-d-3", kind: "point", verbatim: "Caspar — people laugh", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Die Nidderstars",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.087,
+                            0.095,
+                            0.914,
+                            0.676
+                      ]
+                }
+          ],
+          "attribution": "Adaptiert von: www.nidder‐buehne.de. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q18-a", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-sein-vater-aus-deutschland-seine-mutter",
+    section: "C", questionRef: "2022 CL Q18(a)",
+    stem: "You want to give a brief oral presentation in German class on the German/Polish singer and songwriter Mark Forster. Complete the following sentences in German based on this fact file:",
+    questionText: "Sein Vater _________________________ aus Deutschland und seine Mutter aus Polen.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q18-a-1", kind: "point", verbatim: "kommt/ist", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Mark Forster – ein beliebter Sänger in den deutschen Charts",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.216,
+                            0.927,
+                            0.653
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.67,
+                            0.927,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "www.markforster.de; www.sz‐magazin.sueddeutsche.de; www.klatsch‐tratsch.de; www.plattenladentipps.de/2018/11/11/mark‐forster‐liebe. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q18-b", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-mark-als-sanger-songwriter-pianist-bekannt",
+    section: "C", questionRef: "2022 CL Q18(b)",
+    stem: "You want to give a brief oral presentation in German class on the German/Polish singer and songwriter Mark Forster. Complete the following sentences in German based on this fact file:",
+    questionText: "_________________________ 2007 ist Mark als Sänger, Songwriter und Pianist bekannt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q18-b-1", kind: "point", verbatim: "seit", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Mark Forster – ein beliebter Sänger in den deutschen Charts",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.216,
+                            0.927,
+                            0.653
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.67,
+                            0.927,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "www.markforster.de; www.sz‐magazin.sueddeutsche.de; www.klatsch‐tratsch.de; www.plattenladentipps.de/2018/11/11/mark‐forster‐liebe. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q18-c", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-mark-besondere-kleidung-dreitagebart",
+    section: "C", questionRef: "2022 CL Q18(c)",
+    stem: "You want to give a brief oral presentation in German class on the German/Polish singer and songwriter Mark Forster. Complete the following sentences in German based on this fact file:",
+    questionText: "Mark _________________________ besondere Kleidung und einen drei‐Tage‐Bart.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q18-c-1", kind: "point", verbatim: "hat/trägt", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Mark Forster – ein beliebter Sänger in den deutschen Charts",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.216,
+                            0.927,
+                            0.653
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.67,
+                            0.927,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "www.markforster.de; www.sz‐magazin.sueddeutsche.de; www.klatsch‐tratsch.de; www.plattenladentipps.de/2018/11/11/mark‐forster‐liebe. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q18-d", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-sein-hit-offizielle-fuballemsong-wir-sind",
+    section: "C", questionRef: "2022 CL Q18(d)",
+    stem: "You want to give a brief oral presentation in German class on the German/Polish singer and songwriter Mark Forster. Complete the following sentences in German based on this fact file:",
+    questionText: "Sein _________________________ Hit ist der offizielle Fußball‐EM‐Song „Wir sind groß“.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q18-d-1", kind: "point", verbatim: "großer", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Mark Forster – ein beliebter Sänger in den deutschen Charts",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.216,
+                            0.927,
+                            0.653
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.67,
+                            0.927,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "www.markforster.de; www.sz‐magazin.sueddeutsche.de; www.klatsch‐tratsch.de; www.plattenladentipps.de/2018/11/11/mark‐forster‐liebe. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q18-e", topicId: "jc-german-0-9", additionalTopicIds: ["jc-german-1-0"], conceptId: "jc-german-mark-auch-coach-voice-germany",
+    section: "C", questionRef: "2022 CL Q18(e)",
+    stem: "You want to give a brief oral presentation in German class on the German/Polish singer and songwriter Mark Forster. Complete the following sentences in German based on this fact file:",
+    questionText: "Mark ist auch Coach in der _________________________ The Voice of Germany.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q18-e-1", kind: "point", verbatim: "Fernsehsendung", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Mark Forster – ein beliebter Sänger in den deutschen Charts",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.216,
+                            0.927,
+                            0.653
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.074,
+                            0.67,
+                            0.927,
+                            0.696
+                      ]
+                }
+          ],
+          "attribution": "www.markforster.de; www.sz‐magazin.sueddeutsche.de; www.klatsch‐tratsch.de; www.plattenladentipps.de/2018/11/11/mark‐forster‐liebe. As printed in the SEC Junior Cycle German 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level, p.11 — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q19-abcde", topicId: "jc-german-0-8", conceptId: "jc-german-exchange-partner-coming-visit-september-she",
+    section: "C", questionRef: "2022 CL Q19(a)–(e)",
+    questionText: "Your German exchange partner is coming to visit you in September. He/She has sent you the questions below. Answer in German.\n(a) Wo treffen wir uns, wenn ich ankomme?\n(b) Was für ein Geschenk kann ich deinen Eltern mitbringen?\n(c) Was muss ich für meine Irlandreise einpacken?\n(d) Wann ist mein erster Schultag an der Schule?\n(e) Was kann man an deinem Wohnort alles machen?",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a",
+                      "label": "Wo treffen wir uns, wenn ich ankomme?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "b",
+                      "label": "Was für ein Geschenk kann ich deinen Eltern mitbringen?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "c",
+                      "label": "Was muss ich für meine Irlandreise einpacken?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "d",
+                      "label": "Wann ist mein erster Schultag an der Schule?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "e",
+                      "label": "Was kann man an deinem Wohnort alles machen?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Vocabulary: very appropriate. Word order mistakes, if any, are minor.",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "Spelling good. Grammar correct on the whole. Competent use of structures."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary: limited to adequate range – may still contain some English.",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Word order mistakes.",
+                                        "Spelling inadequate to quite good, frequent to less frequent minor grammar mistakes/ some serious grammar mistakes. Limited to adequate range of structures used."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary very inadequate, word order very poor.",
+                                  "marks": [0,1,2,3],
+                                  "guidance": [
+                                        "Spelling very poor, serious grammar mistakes. Sentence structure very basic."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Content (C): 10 marks\nExpression (E): 10 marks\nAward content marks first.\nFurther elaboration on each answered question not required for full marks\nTo arrive at an expression mark: make a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
+          "practiceNotes": [
+                "One card for the whole reply: give each of the five questions its content mark first (2 marks each), then place the whole reply in one expression category, out of 10."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC011CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle German 2022 Common Level, p.13 — © State Examinations Commission.",
+    id: "jc-german-2022-cl-q20-abcdefghi", topicId: "jc-german-0-10", conceptId: "jc-german-want-write-blog-about-yourself-student",
+    section: "C", questionRef: "2022 CL Q20(a)–(h) and Q20(i)",
+    questionText: "You want to write a blog about yourself for your Student Language Portfolio.\nWrite this blog in German, giving detailed answers to the following:\n(a) Hast du Geschwister?\n(b) Wie feierst du in deiner Familie Geburtstag?\n(c) Schreibe über deinen besten Freund/deine beste Freundin.\n(d) Wer ist dein/deine Lieblingssänger/in und warum?\n(e) Was sind deine Hobbys und warum?\n(f) Was ist dein Lieblingsessen?\n(g) Was findest du an deiner Schule interessant?\n(h) Beschreibe deine Schuluniform.\n(i) Was hast du alles in den Weihnachtsferien gemacht?\n(Write approximately 200 words)",
+    totalMarks: 50,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a",
+                      "label": "Hast du Geschwister?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "b",
+                      "label": "Wie feierst du in deiner Familie Geburtstag?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "c",
+                      "label": "Schreibe über deinen besten Freund/deine beste Freundin.",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "d",
+                      "label": "Wer ist dein/deine Lieblingssänger/in und warum?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "e",
+                      "label": "Was sind deine Hobbys und warum?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "f",
+                      "label": "Was ist dein Lieblingsessen?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "g",
+                      "label": "Was findest du an deiner Schule interessant?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "h",
+                      "label": "Beschreibe deine Schuluniform.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "i",
+                      "label": "Was hast du alles in den Weihnachtsferien gemacht?",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "elaboration",
+                      "label": "Discretionary marks for elaboration",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Few if any word order mistakes.",
+                                        "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary use quite good – generally adequate and appropriate.",
+                                  "marks": [9,10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Occasional word order mistakes.",
+                                        "Not too many spelling mistakes. Few serious or frequent minor",
+                                        "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+                                  ]
+                            },
+                            {
+                                  "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+                                  ]
+                            }
+                      ],
+                      "lowerScale": {
+                            "label": "Lower E",
+                            "maxMarks": 15,
+                            "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                            "bands": [
+                                  {
+                                        "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+                                        "marks": [13,14,15],
+                                        "guidance": [
+                                              "Few if any word order mistakes.",
+                                              "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+                                        ]
+                                  },
+                                  {
+                                        "label": "Vocabulary use quite good – generally adequate and appropriate.",
+                                        "marks": [7,8,9,10,11,12],
+                                        "guidance": [
+                                              "Occasional word order mistakes.",
+                                              "Not too many spelling mistakes. Few serious or frequent minor",
+                                              "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+                                        ]
+                                  },
+                                  {
+                                        "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+                                        "marks": [0,1,2,3,4,5,6],
+                                        "guidance": [
+                                              "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+                                        ]
+                                  }
+                            ],
+                            "contentCriteria": [
+                                  "a",
+                                  "b",
+                                  "c",
+                                  "d",
+                                  "e",
+                                  "f",
+                                  "g",
+                                  "h",
+                                  "i",
+                                  "elaboration"
+                            ],
+                            "contentAtMost": 15,
+                            "rule": "Where Content ≤ 15 use Lower E in scale below."
+                      }
+                }
+          ],
+          "markingGuideNote": "Content (C): 30 marks\nExpression (E): 20 marks\nAward content marks first.\nMake a global judgement of use of language, placing and refining it in the appropriate category as outlined below.",
+          "practiceNotes": [
+                "One card for the whole blog: give each of the nine questions its content mark first (2 marks each; (c), (d), (e) and (i) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
                 "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
           ]
     },

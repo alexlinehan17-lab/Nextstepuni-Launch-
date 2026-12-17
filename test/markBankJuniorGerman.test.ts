@@ -32,8 +32,12 @@ const card = (id: string) => authored.find(c => c.id === `jc-german-${id}`)!;
 
 // The marks the scheme prints for each question, and the cards each sitting makes. Listening (Section A, 140) has no card.
 const SITTINGS: Record<number, { cards: number; B: number; C: number; questions: Record<string, number> }> = {
+  2022: {
+    cards: 25, B: 140, C: 80,
+    questions: { Q11: 20, Q12: 15, Q13: 14, Q14: 39, Q15: 12, Q16: 12, Q17: 28, Q18: 10, Q19: 20, Q20: 50 },
+  },
   2023: {
-    cards: 34, B: 140, C: 80,
+    cards: 35, B: 140, C: 80,
     questions: { Q9: 15, Q10: 12, Q11: 5, Q12: 28, Q13: 24, Q14: 26, Q15: 30, Q16: 10, Q17: 20, Q18: 50 },
   },
   2024: {
@@ -199,7 +203,7 @@ describe('Junior Cycle German deck', () => {
   // the instruction above (the desk, 16 Dec 2026; release 5's partChoices). The answers stay a row per statement.
   const TABLES: Record<string, number> = {
     '2026-cl-q14-a': 4, '2026-cl-q15-a': 4, '2025-cl-q17-a': 4, '2025-cl-q18-b': 3, '2024-cl-q15-a': 4, '2024-cl-q19-a': 3,
-    '2023-cl-q13-a': 4 };
+    '2023-cl-q13-a': 4, '2022-cl-q16-b': 5 };
   it('every true-or-false table offers True and False under each statement', () => {
     for (const [id, n] of Object.entries(TABLES)) {
       const c = card(id);
@@ -215,6 +219,23 @@ describe('Junior Cycle German deck', () => {
     expect(card('2024-cl-q17-a').questionText).toMatch(/^\(a\) \(i\) [\s\S]*\nTrue\nFalse\n\(ii\) /);
     expect(authored.filter(c => c.partChoices).map(c => c.id.replace('jc-german-', '')).sort())
       .toEqual([...Object.keys(TABLES), '2024-cl-q17-a'].sort());
+  });
+
+  // 2023 Q12 prints two people side by side, Viktoria and Joshua, each a table of seven statements: a card each,
+  // named as the paper names them, its own half of the table (the desk, 16 Dec 2026).
+  it('2023 Q12 is a card for Viktoria and a card for Joshua, each its own half of the table', () => {
+    const q12 = authored.filter(c => c.year === 2023 && / Q12\b/.test(c.questionRef));
+    expect(q12.map(c => [c.id.replace('jc-german-', ''), c.questionRef, c.totalMarks]).sort()).toEqual([
+      ['2023-cl-q12-joshua', '2023 CL Q12 (Joshua)', 14], ['2023-cl-q12-viktoria', '2023 CL Q12 (Viktoria)', 14]]);
+    const [joshua, viktoria] = q12.sort((a, b) => a.id.localeCompare(b.id)).map(c => c.sourceMaterial!.regions!);
+    expect(viktoria.length).toBe(1);
+    expect(joshua.length).toBe(1);
+    expect(viktoria[0].r[2]).toBeLessThanOrEqual(joshua[0].r[0] + 0.02);
+  });
+
+  // A run of parts that ends on (i) is cited with its last letter on its own: "Q20(a)–(i)" reads as (a) part (i).
+  it('2022 Q20 cites all nine of its points, (a) to (i)', () => {
+    expect(card('2022-cl-q20-abcdefghi').questionRef).toBe('2022 CL Q20(a)–(h) and Q20(i)');
   });
 
   // On a card that joins (i) and (ii), the part letter goes in front of its answers (the desk, 16 Dec 2026).

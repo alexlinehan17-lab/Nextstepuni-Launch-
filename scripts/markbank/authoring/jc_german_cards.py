@@ -160,8 +160,20 @@ def build(year):
     for c in spec['cards']:
         n, parts = c['q'], c['parts']
         address = f'q{n}' + (f"-{''.join(parts)}" if parts else '')
+        # A printed question the scheme marks as separate pieces that share nothing (2023 Q12: Viktoria 14 and
+        # Joshua 14, two texts and two tables; the desk, 16 Dec 2026) is one card per piece, each named by the
+        # paper's own name: "2023 CL Q12 (Viktoria)", id ...-q12-viktoria. The reconcile reads the name as Q12 whole.
+        if c.get('name'):
+            address += '-' + re.sub(r'[^a-z]+', '-', c['name'].lower()).strip('-')
         cid = f'{SUBJECT}-{year}-cl-{address}'
         label_ref = '' if not parts else (f'({parts[0]})' if len(parts) == 1 else f'({parts[0]})–({parts[-1]})')
+        if len(parts) > 2 and parts[-1] in ('i', 'v', 'x'):
+            # A run of letters that ends on (i), (v) or (x) (2022 Q20's blog, (a) to (i)): the reconcile reads a lone
+            # "(i)" after a letter as that letter's roman, so "(a)–(i)" would cover (a) alone. The last letter is cited
+            # on its own with the question repeated, as other subjects cite "Q1(a), Q1(b) and Q1(c)".
+            label_ref = f'({parts[0]})–({parts[-2]}) and Q{n}({parts[-1]})'
+        if c.get('name'):
+            label_ref += f" ({lifted(c['name'], 'paper', f'{cid} name')})"
         q = next((x for x in census['questions'] if x['n'] == n), None)
         if not q:
             refusals.append(f'{cid}: no question {n} in the census')
@@ -375,6 +387,9 @@ def build(year):
             waiting.append((leaf['q'], leaf['label']))
             continue
         got = covered.pop((leaf['q'], leaf['label']), [])
+        named = [x for x in spec['cards'] if x['q'] == leaf['q'] and x.get('name') and (x['parts'] or [None]) == [leaf['label']]]
+        if named and len(got) == len(named) > 1:
+            continue
         if len(got) != 1:
             refusals.append(f"Q{leaf['q']}({leaf['label']}): on {len(got)} cards")
     for k, v in covered.items():

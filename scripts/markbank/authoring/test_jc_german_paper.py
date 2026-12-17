@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import jc_german_paper as P  # noqa: E402
 
 # Asks per section, read off the printed papers (A Listening, B Reading, C Writing).
-ASKS = {2023: {'A': 31, 'B': 20, 'C': 23}, 2024: {'A': 41, 'B': 21, 'C': 16}, 2025: {'A': 31, 'B': 25, 'C': 23}, 2026: {'A': 32, 'B': 27, 'C': 22}}
+ASKS = {2022: {'A': 30, 'B': 18, 'C': 19}, 2023: {'A': 31, 'B': 20, 'C': 23}, 2024: {'A': 41, 'B': 21, 'C': 16}, 2025: {'A': 31, 'B': 25, 'C': 23}, 2026: {'A': 32, 'B': 27, 'C': 22}}
 
 
 class JuniorGermanPaper(unittest.TestCase):
