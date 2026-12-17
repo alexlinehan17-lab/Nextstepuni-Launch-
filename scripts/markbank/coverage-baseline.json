@@ -512,6 +512,21 @@
     },
     "refsHash": "4ffd36c271d2ab8c"
   },
+  "jc-engineering": {
+    "cards": 57,
+    "contentHash": "ed6552c69066ab2d",
+    "coveragePct": 34.5,
+    "covered": 59,
+    "excluded": 0,
+    "leaves": 171,
+    "open": 112,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "d58cdd8914091300"
+    },
+    "refsHash": "7ab46efa2553ee72"
+  },
   "jc-english": {
     "cards": 277,
     "contentHash": "17e1b2262c29e1cc",
