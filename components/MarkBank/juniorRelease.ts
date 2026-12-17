@@ -15,27 +15,29 @@
  * once it is here, and it goes here only when every paper it has is carded and
  * the desk has reviewed it. Mathematics (2022 to 2026), English (2017 to 2026),
  * History (2022 to 2026), Irish (2022 to 2026, its listening still to come),
- * Home Economics (2022 to 2026), Science (2019 to 2026) and Business Studies
- * (2019 to 2026).
+ * Home Economics (2022 to 2026), Science (2019 to 2026), Business Studies (2019
+ * to 2026), French and German (2022 to 2026, listening still to come in both).
  */
-export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies'];
+export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german'];
 
 /**
  * Released subjects whose listening questions are still to come, with how many
  * printed parts that is. They wait for their recordings; the subject opens
  * without them and its Mark Bank page says so (Alex, 16 Dec 2026). `parts` is
  * the subject's whole open count in scripts/markbank/coverage-baseline.json
- * (test/markBankJuniorDecks.test.ts), so nothing else can be missing. `topicId`
- * is its listening topic in Topic Atlas, which says "Still to come" in place of
+ * (test/markBankJuniorDecks.test.ts), so nothing else can be missing. `topicIds`
+ * are its listening topics in Topic Atlas, which say "Still to come" in place of
  * "0 of 5 years". Take a subject out when its listening cards are in.
  */
-export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, { parts: number; topicId: string }>> = {
-  'jc-irish': { parts: 122, topicId: 'jc-irish-0-0' },
+export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, { parts: number; topicIds: readonly string[] }>> = {
+  'jc-irish': { parts: 122, topicIds: ['jc-irish-0-0'] },
+  'jc-french': { parts: 140, topicIds: ['jc-french-0-0', 'jc-french-0-1', 'jc-french-0-2', 'jc-french-0-3'] },
+  'jc-german': { parts: 165, topicIds: ['jc-german-0-0', 'jc-german-0-1', 'jc-german-0-2', 'jc-german-0-3'] },
 };
 
-/** Whether a Topic Atlas topic is a released subject's listening topic, still to come. */
+/** Whether a Topic Atlas topic is one of a released subject's listening topics, still to come. */
 export const isTopicToCome = (topicId: string): boolean =>
-  Object.values(JUNIOR_LISTENING_TO_COME).some(item => item.topicId === topicId);
+  Object.values(JUNIOR_LISTENING_TO_COME).some(item => item.topicIds.includes(topicId));
 
 /**
  * Junior Cycle subjects whose decks carry listening cards (cards with

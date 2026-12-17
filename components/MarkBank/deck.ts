@@ -1824,6 +1824,7 @@ export const JUNIOR_SUBJECTS = [
   { id: 'jc-mathematics', title: 'Mathematics', strands: legacyCatalogueStrands('jc-mathematics'), spec: 'Junior Cycle Mathematics specification' },
   { id: 'jc-english', title: 'English', strands: legacyCatalogueStrands('jc-english'), spec: 'Junior Cycle English specification' },
   { id: 'jc-irish', title: 'Irish', strands: legacyCatalogueStrands('jc-irish'), spec: 'Junior Cycle Irish specification' },
+  { id: 'jc-german', title: 'German', strands: legacyCatalogueStrands('jc-german'), spec: 'Junior Cycle German specification' },
   { id: 'jc-history', title: 'History', strands: legacyCatalogueStrands('jc-history'), spec: 'Junior Cycle History specification' },
   { id: 'jc-french', title: 'French', strands: legacyCatalogueStrands('jc-french'), spec: 'Junior Cycle French specification' },
   { id: 'jc-home-economics', title: 'Home Economics', strands: legacyCatalogueStrands('jc-home-economics'), spec: 'Junior Cycle Home Economics specification' },

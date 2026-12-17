@@ -84,11 +84,27 @@ describe('Junior Cycle decks', () => {
       expect([ledger[id].open, ledger[id].orphans, ledger[id].excluded ?? 0], id)
         .toEqual([JUNIOR_LISTENING_TO_COME[id]?.parts ?? 0, 0, 0]);
     }
-    for (const [id, { topicId }] of Object.entries(JUNIOR_LISTENING_TO_COME)) {
-      expect(topicId.startsWith(`${id}-`), topicId).toBe(true);
-      expect(topicsForSubject(id).find(topic => topic.subtopicId === topicId)?.count, `${topicId} has no questions yet`).toBe(0);
+    for (const [id, { topicIds }] of Object.entries(JUNIOR_LISTENING_TO_COME)) {
+      expect(topicIds.length, `${id} names its listening topics`).toBeGreaterThan(0);
+      for (const topicId of topicIds) {
+        expect(topicId.startsWith(`${id}-`), topicId).toBe(true);
+        expect(topicsForSubject(id).find(topic => topic.subtopicId === topicId)?.count, `${topicId} has no questions yet`).toBe(0);
+      }
       expect(JUNIOR_RELEASED_SUBJECT_IDS.includes(id), `${id} is released`).toBe(true);
       expect(JUNIOR_LISTENING_SUBJECT_IDS.includes(id), `${id} has no listening cards yet`).toBe(false);
+    }
+  });
+
+  it('the Irish edition of a released subject is filed as its English one, question for question', () => {
+    type TaggedPaper = { year: number; level: string; lang: string; paperKey: string; q: unknown[] };
+    for (const id of JUNIOR_RELEASED_SUBJECT_IDS) {
+      const papers = JSON.parse(readFileSync(`scripts/paper-trail/topic-tags/tags/${id}.json`, 'utf8')) as TaggedPaper[];
+      const sitting = (paper: TaggedPaper) => `${id} ${paper.year} ${paper.level} ${paper.paperKey}`;
+      const english = new Map(papers.filter(paper => paper.lang === 'ev').map(paper => [sitting(paper), paper.q]));
+      for (const paper of papers.filter(item => item.lang === 'iv' && english.has(sitting(item)))) {
+        // scripts/paper-trail/topic-tags/mirror-irish-edition.mjs puts this right.
+        expect(paper.q, sitting(paper)).toEqual(english.get(sitting(paper)));
+      }
     }
   });
 

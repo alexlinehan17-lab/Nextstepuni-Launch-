@@ -1,0 +1,1104 @@
+{
+ "v": 1,
+ "subject": "jc-german",
+ "headingSource": "curriculum.ts jc-german outline (Junior Cycle German: strands of the specification)",
+ "groups": [
+  {
+   "id": "jc-german-common",
+   "level": "common",
+   "label": "Common Level",
+   "topics": [
+    "jc-german-0-0",
+    "jc-german-0-1",
+    "jc-german-0-2",
+    "jc-german-0-3",
+    "jc-german-0-4",
+    "jc-german-0-5",
+    "jc-german-0-6",
+    "jc-german-0-7",
+    "jc-german-0-8",
+    "jc-german-0-9",
+    "jc-german-0-10",
+    "jc-german-0-11",
+    "jc-german-0-12",
+    "jc-german-1-0",
+    "jc-german-2-0"
+   ]
+  }
+ ],
+ "asks": {
+  "jc-german-2022-cl-q11": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q12": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q13-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q13-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q13-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q13-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q14-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q14-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q14-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q14-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q14-e": [
+   [
+    "jc-german-1-0",
+    "jc-german-0-5"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q15": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q16-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q16-b": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q17-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q17-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q17-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q17-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q18-a": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q18-b": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q18-c": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q18-d": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q18-e": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q19-abcde": [
+   [
+    "jc-german-0-8"
+   ],
+   "r1"
+  ],
+  "jc-german-2022-cl-q20-abcdefghi": [
+   [
+    "jc-german-0-10"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q10-a": [
+   [
+    "jc-german-1-0",
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q10-b": [
+   [
+    "jc-german-1-0",
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q10-c": [
+   [
+    "jc-german-1-0",
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q11-a": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q11-b": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q11-c": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q11-d": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q11-e": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q12-joshua": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q12-viktoria": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q13-a": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q13-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q14-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q14-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q14-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q15-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q15-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q15-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q15-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q15-e": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q16-a": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q16-b": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q16-c": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q16-d": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q16-e": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q17-a": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q17-b": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q17-c": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q17-d": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q17-e": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q17-f": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q17-g": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q17-h": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q18-abcdefghij": [
+   [
+    "jc-german-0-10"
+   ],
+   "r1"
+  ],
+  "jc-german-2023-cl-q9": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q12": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q13": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q14-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q14-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q14-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q15-a": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q15-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q16-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q16-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q16-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q16-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q16-e": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q17-a": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q17-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q17-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q17-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q17-e": [
+   [
+    "jc-german-1-0",
+    "jc-german-0-5"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q18": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q19-a": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q19-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q19-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q20-a": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q20-b": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q20-c": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q20-d": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q20-e": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q21": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2024-cl-q22-abcdefghij": [
+   [
+    "jc-german-0-10"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q11": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q12": [
+   [
+    "jc-german-0-5",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q13-a": [
+   [
+    "jc-german-1-0",
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q13-b": [
+   [
+    "jc-german-1-0",
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q13-c": [
+   [
+    "jc-german-1-0",
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q14-a": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q14-b": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q14-c": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q14-d": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q14-e": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q15-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q15-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q15-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q15-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q15-e": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q15-f": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q16-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q16-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q16-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q16-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q17-a": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q17-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q18-a": [
+   [
+    "jc-german-0-4",
+    "jc-german-2-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q18-b": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7",
+    "jc-german-2-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q18-c": [
+   [
+    "jc-german-0-4",
+    "jc-german-2-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q19-a": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q19-b": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q19-c": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q19-d": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q19-e": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q20-a": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q20-b": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q20-c": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q20-d": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q20-e": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q20-f": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q20-g": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q20-h": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2025-cl-q21-abcdefghij": [
+   [
+    "jc-german-0-10"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q10": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q11": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q12": [
+   [
+    "jc-german-0-6"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q13-a": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q13-b": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q13-c": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q13-d": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q13-e": [
+   [
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q14-a": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q14-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q14-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q15-a": [
+   [
+    "jc-german-0-4",
+    "jc-german-0-7"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q15-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q15-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q15-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q15-e": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q16-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q16-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q16-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q16-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q16-e": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q17-a": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q17-b": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q17-c": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q17-d": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q17-e": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q17-f": [
+   [
+    "jc-german-0-4"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q18-a": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q18-b": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q18-c": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q18-d": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q18-e": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q19-a": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q19-b": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q19-c": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q19-d": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q19-e": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q19-f": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q19-g": [
+   [
+    "jc-german-0-9",
+    "jc-german-1-0"
+   ],
+   "r1"
+  ],
+  "jc-german-2026-cl-q20-abcdefghij": [
+   [
+    "jc-german-0-10"
+   ],
+   "r1"
+  ]
+ }
+}

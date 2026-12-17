@@ -273,34 +273,6 @@
   "paperKey": "single",
   "q": [
    {
-    "n": "1",
-    "primary": "jc-french-0-0"
-   },
-   {
-    "n": "2",
-    "primary": "jc-french-0-2"
-   },
-   {
-    "n": "3",
-    "primary": "jc-french-0-1"
-   },
-   {
-    "n": "4",
-    "primary": "jc-french-0-1"
-   },
-   {
-    "n": "5",
-    "primary": "jc-french-0-3"
-   },
-   {
-    "n": "6",
-    "primary": "jc-french-0-3"
-   },
-   {
-    "n": "7",
-    "primary": "jc-french-0-3"
-   },
-   {
     "n": "8",
     "primary": "jc-french-0-6"
    },
@@ -311,7 +283,7 @@
    {
     "n": "10",
     "primary": "jc-french-0-5",
-    "secondary": "jc-french-2-0"
+    "secondary": "jc-french-0-7"
    },
    {
     "n": "11",
@@ -331,7 +303,8 @@
    },
    {
     "n": "15",
-    "primary": "jc-french-0-9"
+    "primary": "jc-french-1-0",
+    "secondary": "jc-french-0-9"
    },
    {
     "n": "16",
@@ -352,40 +325,13 @@
   "paperKey": "single",
   "q": [
    {
-    "n": "1",
-    "primary": "jc-french-0-0"
-   },
-   {
-    "n": "2",
-    "primary": "jc-french-0-3"
-   },
-   {
-    "n": "3",
-    "primary": "jc-french-0-2"
-   },
-   {
-    "n": "4",
-    "primary": "jc-french-0-1"
-   },
-   {
-    "n": "5",
-    "primary": "jc-french-0-2"
-   },
-   {
-    "n": "6",
-    "primary": "jc-french-0-1"
-   },
-   {
-    "n": "7",
-    "primary": "jc-french-0-3"
-   },
-   {
     "n": "8",
     "primary": "jc-french-0-6"
    },
    {
     "n": "9",
-    "primary": "jc-french-0-5"
+    "primary": "jc-french-0-5",
+    "secondary": "jc-french-0-7"
    },
    {
     "n": "10",
@@ -398,7 +344,8 @@
    },
    {
     "n": "12",
-    "primary": "jc-french-0-4"
+    "primary": "jc-french-0-4",
+    "secondary": "jc-french-2-0"
    },
    {
     "n": "13",
@@ -410,8 +357,8 @@
    },
    {
     "n": "15",
-    "primary": "jc-french-0-9",
-    "secondary": "jc-french-1-0"
+    "primary": "jc-french-1-0",
+    "secondary": "jc-french-0-9"
    },
    {
     "n": "16",
@@ -432,34 +379,6 @@
   "paperKey": "single",
   "q": [
    {
-    "n": "1",
-    "primary": "jc-french-0-0"
-   },
-   {
-    "n": "2",
-    "primary": "jc-french-0-2"
-   },
-   {
-    "n": "3",
-    "primary": "jc-french-0-1"
-   },
-   {
-    "n": "4",
-    "primary": "jc-french-0-3"
-   },
-   {
-    "n": "5",
-    "primary": "jc-french-0-3"
-   },
-   {
-    "n": "6",
-    "primary": "jc-french-0-1"
-   },
-   {
-    "n": "7",
-    "primary": "jc-french-0-2"
-   },
-   {
     "n": "8",
     "primary": "jc-french-0-6"
    },
@@ -469,7 +388,8 @@
    },
    {
     "n": "10",
-    "primary": "jc-french-0-5"
+    "primary": "jc-french-0-5",
+    "secondary": "jc-french-2-0"
    },
    {
     "n": "11",
@@ -477,7 +397,8 @@
    },
    {
     "n": "12",
-    "primary": "jc-french-0-4"
+    "primary": "jc-french-0-4",
+    "secondary": "jc-french-0-7"
    },
    {
     "n": "13",
