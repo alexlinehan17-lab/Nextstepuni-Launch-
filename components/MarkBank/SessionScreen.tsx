@@ -2123,6 +2123,9 @@ const PartLabel: React.FC<{ children: React.ReactNode; nested?: boolean }> = ({ 
     minWidth: 0,
     font: `500 ${nested ? 14.5 : 15}px/1.95 ${MONO}`,
     color: MUTED,
+    // "(iii)" is a little wider than its column: it stays whole, whatever the question text does.
+    whiteSpace: 'nowrap',
+    overflowWrap: 'normal',
   }}>
     {children}
   </span>
