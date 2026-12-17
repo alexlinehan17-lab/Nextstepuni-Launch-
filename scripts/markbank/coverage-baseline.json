@@ -527,6 +527,21 @@
     },
     "refsHash": "ae3370b050edad68"
   },
+  "jc-french": {
+    "cards": 125,
+    "contentHash": "e8284e14cccc3396",
+    "coveragePct": 59.3,
+    "covered": 204,
+    "excluded": 0,
+    "leaves": 344,
+    "open": 140,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "691bb4312b196700"
+    },
+    "refsHash": "74a2d723d9a2f239"
+  },
   "jc-history": {
     "cards": 194,
     "contentHash": "713d1cc25a0fca90",

@@ -531,6 +531,12 @@ JUNIOR_SUBJECTS = {
     # reader (jc_history_paper.py) because the merged walker misses a head set
     # with a non-breaking space ("Question\u00a02", 2026 page 7).
     'jc-history': {'mode': 'merged', 'walker': 'jch'},
+    # One Common Level paper in Sections A (Listening), B (Reading) and C
+    # (Writing), Questions 1-17 numbered straight through; its own reader
+    # (jc_french_paper.py) because a question may print no lettered part (a
+    # form, a matching grid, a gap-fill) and a part letter may sit in a table
+    # row (x 62) or beside a writing task's points (x 75). French lane only.
+    'jc-french': {'mode': 'merged', 'walker': 'jfr'},
     # One Common Level paper: Section A Questions 1-10, Section B Questions
     # 11-13 with lettered parts and romans; its own reader
     # (jc_home_economics_paper.py) keys each printed ask (n, letter, roman).
@@ -993,6 +999,26 @@ SHORT_ASKS = {
     ('physics', 2026, 'ol', 'Q6(d)(ii)'): ('force.', 'p6: the parent prompt asks for an instrument to measure '
                                                   '(i) energy transferred and (ii) force; one Q6(d) card '
                                                   'contains both priced answers, joulemeter and newton balance.'),
+    # Junior Cycle French 2026 Q16(a): the survey prints the field "Nom :" beside an answer box, under Q16's
+    # lead-in "Answer the following questions on the survey in French." (p19); the field is the whole of the ask.
+    ('jc-french', 2026, 'cl', 'Q16(a)'): ('Nom :', 'p19: the survey field "Nom :" under Q16\'s lead-in "Answer the '
+                                                  'following questions on the survey in French."'),
+    # Junior Cycle French 2025: Q16(a) is the form's field "Âge :" beside an answer box, under "Fill in the
+    # following form in French." (p19). Listening Q2(a)-(d) are the names in the first column of a tick table
+    # ("Tick the correct box to identify their favourite pastime", p4); Q7(d) prints its (i) and (ii) inside the
+    # one lettered part (p9). Each is the whole of its ask.
+    ('jc-french', 2025, 'cl', 'Q16(a)'): ('Âge :', 'p19: the form field "Âge :" under Q16\'s lead-in "Fill in the '
+                                                  'following form in French."'),
+    ('jc-french', 2025, 'cl', 'Q2(a)'): ('Lucie', 'p4: a row of the pastime tick table'),
+    ('jc-french', 2025, 'cl', 'Q2(b)'): ('Abdel', 'p4: a row of the pastime tick table'),
+    ('jc-french', 2025, 'cl', 'Q2(c)'): ('Chloé', 'p4: a row of the pastime tick table'),
+    ('jc-french', 2025, 'cl', 'Q2(d)'): ('Rémy', 'p4: a row of the pastime tick table'),
+    ('jc-french', 2025, 'cl', 'Q7(d)'): ('(i)', 'p9: "(d) (i) To what country are the students travelling on their '
+                                                'school tour?" and "(ii) On what day will the group depart?"'),
+    # Junior Cycle French 2024 Q16(a): the form prints the field "Nom :" beside an answer box, under Q16's lead-in
+    # "Answer the following questions on the form in French." (p20); the field is the whole of the ask.
+    ('jc-french', 2024, 'cl', 'Q16(a)'): ('Nom :', 'p20: the form field "Nom :" under Q16\'s lead-in "Answer the '
+                                                  'following questions on the form in French."'),
 }
 
 
@@ -4336,6 +4362,23 @@ def census_jc_irish(subject, year, level):
     return set(texts), texts, [paper_path(year, full)], total
 
 
+def census_jc_french(subject, year, level):
+    """Junior Cycle French: the French lane's reader, jc_french_paper.py.
+
+    One Common Level paper a sitting. The reader keys each printed ask by its
+    question and part letter, (n, letter, None), or (n, None, None) for a
+    question that prints no lettered part -- 2026: 17 questions, 68 asks,
+    checked by eye against the paper -- and the checksum is the total the
+    paper prints on its own cover (360). Section A's asks are answered from a
+    recording and stay open until recordings are hosted.
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_french_paper import paper_path, summary              # noqa: E402
+    s = summary(year)
+    texts = {(leaf['q'], leaf['label'], None): leaf['text'] for leaf in s['leaves']}
+    return set(texts), texts, [paper_path(year)], s['total']
+
+
 def census_jc_history(subject, year, level):
     """Junior Cycle History: the History lane's reader, jc_history_paper.py.
 
@@ -4993,6 +5036,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'jch':
                     parts, texts, files, jce_total = census_jc_history(
                         subject, year, level)
+                elif cfg.get('walker') == 'jfr':
+                    parts, texts, files, jce_total = census_jc_french(
+                        subject, year, level)
                 elif cfg.get('walker') == 'jhe':
                     parts, texts, files, jce_total = census_jc_home_economics(
                         subject, year, level)
@@ -5195,7 +5241,7 @@ def _census_subject(subject):
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
                 marks = {(None, 0): total} if total else {}
-            elif cfg.get('walker') in ('jce', 'jci', 'jch', 'jhe'):
+            elif cfg.get('walker') in ('jce', 'jci', 'jch', 'jfr', 'jhe'):
                 marks = {(None, 0): jce_total}
             elif subject == 'physics' and year == 2022:
                 # Both official 2022 papers print Section B as 224 marks and

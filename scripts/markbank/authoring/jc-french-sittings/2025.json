@@ -1,0 +1,1238 @@
+{
+ "year": 2025,
+ "sources": {
+  "q8": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 8: the pictures and the places",
+   "ownTitle": true,
+   "p": 10,
+   "box": [
+    96,
+    166,
+    500,
+    598
+   ]
+  },
+  "q9": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 9: the pictures, numbered 1 to 6",
+   "ownTitle": true,
+   "p": 11,
+   "box": [
+    91,
+    119,
+    504,
+    466
+   ]
+  },
+  "q10": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Lausanne",
+   "p": 12,
+   "box": [
+    66,
+    118,
+    528,
+    407
+   ]
+  },
+  "q11": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Les réseaux sociaux",
+   "p": 13,
+   "box": [
+    53,
+    116,
+    548,
+    454
+   ]
+  },
+  "q12": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Chilla",
+   "p": 14,
+   "box": [
+    55,
+    106,
+    549,
+    423
+   ],
+   "ack": [
+    "Adapted from www.20minutes.fr"
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Dimanche",
+   "p": 15,
+   "box": [
+    53,
+    114,
+    548,
+    410
+   ],
+   "ack": [
+    "Le livre dont je ne suis pas le héros… Jean-Philippe Arrou-Vignod"
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Alban, jeune voyageur !",
+   "p": 16,
+   "box": [
+    53,
+    118,
+    527,
+    692
+   ],
+   "ack": [
+    "Adapted from GÉO ADO"
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Vianney Bureau",
+   "p": 18,
+   "box": [
+    54,
+    168,
+    541,
+    474
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 8,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the following images and places. In all cases indicate your answers by inserting the letters which correspond to the numbers in the boxes below."
+   ],
+   "source": "q8",
+   "topic": "0-6",
+   "marks": 20,
+   "schemePage": 10,
+   "matching": "C D B E A",
+   "rows": [
+    {
+     "t": "match",
+     "s": "1",
+     "v": "C",
+     "m": 4,
+     "note": "Terrain de foot"
+    },
+    {
+     "t": "match",
+     "s": "2",
+     "v": "D",
+     "m": 4,
+     "note": "Station-service"
+    },
+    {
+     "t": "match",
+     "s": "3",
+     "v": "B",
+     "m": 4,
+     "note": "Bureau de poste"
+    },
+    {
+     "t": "match",
+     "s": "4",
+     "v": "E",
+     "m": 4,
+     "note": "Gare"
+    },
+    {
+     "t": "match",
+     "s": "5",
+     "v": "A",
+     "m": 4,
+     "note": "Église"
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Look at the images below and match the correct number with the French phrase.",
+    "Laver la voiture",
+    "Faire les devoirs",
+    "Jouer de la guitare",
+    "Écouter de la musique",
+    "Aller au cinéma",
+    "Faire la cuisine"
+   ],
+   "source": "q9",
+   "topic": "0-6",
+   "marks": 24,
+   "schemePage": 10,
+   "pairs": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "Laver la voiture",
+     "v": "5",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Faire les devoirs",
+     "v": "1",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Jouer de la guitare",
+     "v": "6",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Écouter de la musique",
+     "v": "3",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Aller au cinéma",
+     "v": "4",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Faire la cuisine",
+     "v": "2",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions in French.",
+   "question": [
+    "Quelles sont les facilités pour les touristes à Lausanne ? (Deux détails)"
+   ],
+   "source": "q10",
+   "topic": "0-5",
+   "marks": 8,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two of",
+     "options": [
+      "une patinoire",
+      "une piscine",
+      "un grand parc"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions in French.",
+   "question": [
+    "À l’école tous les élèves apprennent"
+   ],
+   "choices": [
+    "l’espagnol",
+    "le polonais",
+    "l’anglais",
+    "le grec"
+   ],
+   "source": "q10",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "l’anglais",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions in French.",
+   "question": [
+    "Quel est le plat national de la Suisse ?"
+   ],
+   "source": "q10",
+   "topic": "0-5",
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "la fondue au fromage",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following blog and answer the questions in English.",
+   "question": [
+    "How often does Eric look at his social media accounts?"
+   ],
+   "source": "q11",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(At least) ten times a day",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following blog and answer the questions in English.",
+   "question": [
+    "Why does Eric like to use his phone to check his social media accounts?"
+   ],
+   "source": "q11",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of",
+     "options": [
+      "(It is) easier / easy",
+      "(it is) quicker / quick"
+     ],
+     "claim": 1,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following blog and answer the questions in English.",
+   "question": [
+    "Why does Eric like Instagram?"
+   ],
+   "source": "q11",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "He likes to post photos (of his life)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following blog and answer the questions in English.",
+   "question": [
+    "What happened to Eric last weekend?"
+   ],
+   "source": "q11",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "He got sunburnt",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the interview about the rapper Chilla and answer the questions in English.",
+   "question": [
+    "Name two things that Chilla raps about."
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 8,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two of",
+     "options": [
+      "(Her) emotions",
+      "(Her) dreams",
+      "(Her daily) life"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the interview about the rapper Chilla and answer the questions in English.",
+   "question": [
+    "What does Chilla say about people who like her photos online?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "v": "They (only) like her clothes",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the interview about the rapper Chilla and answer the questions in English.",
+   "question": [
+    "Describe what Chilla wears on stage."
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "Trousers",
+      "t-shirt",
+      "leather jacket",
+      "runners"
+     ],
+     "claim": 4,
+     "per": 1,
+     "schemeNote": [
+      "Three items 3 marks",
+      "Two items 2 marks",
+      "One item 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the interview about the rapper Chilla and answer the questions in English.",
+   "question": [
+    "Why does Chilla like it when her mother travels with her?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Her mother helps her to pack",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+   "question": [
+    "Why does Félicien not like it when his parents stay in bed late?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "v": "He and his sister / they cannot make noise (in the house)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+   "question": [
+    "What does Félicien’s father like to do after breakfast?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Go for a walk (in the forest)",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+   "question": [
+    "What does Félicien do to help his mother? (Two details)"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 8,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two of",
+     "options": [
+      "Helps in the kitchen",
+      "Does the dishes",
+      "Empties the bin"
+     ],
+     "claim": 2,
+     "per": 4
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+   "question": [
+    "Why does the family argue after dinner?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "v": "His mother (always) chooses boring films",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the following extract from a French novel where Félicien talks about a typical Sunday and answer the questions in English.",
+   "question": [
+    "Why does Félicien like Mondays?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "v": "He has P.E.",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Alban and answer the questions in English.",
+   "question": [
+    "Write about Alban and his life in English under each of the following headings:",
+    "Family",
+    "Section 1"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Four details required for full marks",
+     "options": [
+      "He is the eldest",
+      "He has one sister",
+      "His sister’s name is Clémence",
+      "His sister is twelve",
+      "He has one brother",
+      "His brother’s name is Baptiste",
+      "His brother is eight",
+      "His mother is a nurse",
+      "His father is a teacher"
+     ],
+     "claim": 4,
+     "per": 1
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Alban and answer the questions in English.",
+   "question": [
+    "Write about Alban and his life in English under each of the following headings:",
+    "School life",
+    "Section 2"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Four details required for full marks",
+     "options": [
+      "His school is located in his village",
+      "Classes start at eight o’clock",
+      "He hates getting up early",
+      "His favourite subject is English",
+      "He is hopeless at biology",
+      "The biology teacher is very nice",
+      "He does not understand anything in biology class",
+      "He plays basketball",
+      "He is on the school basketball team",
+      "He trains twice a week",
+      "He loves being on the basketball team",
+      "He loves his training"
+     ],
+     "claim": 4,
+     "per": 1
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Alban and answer the questions in English.",
+   "question": [
+    "Write about Alban and his life in English under each of the following headings:",
+    "Trip he went on",
+    "Section 3"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Four details required for full marks",
+     "options": [
+      "He went travelling last year",
+      "He went travelling with his family",
+      "He spent six months travelling",
+      "They visited South America",
+      "They travelled by bus",
+      "They rented a campervan",
+      "It was a good way of discovering interesting places",
+      "They were never in a hurry"
+     ],
+     "claim": 4,
+     "per": 1
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Alban and answer the questions in English.",
+   "question": [
+    "Write about Alban and his life in English under each of the following headings:",
+    "Difficulties he encountered",
+    "Section 4"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Four details required for full marks",
+     "options": [
+      "His shyness",
+      "He had to make an effort to chat with young people who he did not know",
+      "He missed his friends",
+      "There were long periods where they did not have access to the internet"
+     ],
+     "claim": 4,
+     "per": 1
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the following profile about Alban and answer the questions in English.",
+   "question": [
+    "Write about Alban and his life in English under each of the following headings:",
+    "Future plans",
+    "Section 5"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Four details required for full marks",
+     "options": [
+      "Next year he is going to sit the bac",
+      "Study geography at university",
+      "Travel",
+      "See the world",
+      "He would especially like to visit Asia"
+     ],
+     "claim": 4,
+     "per": 1
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "kind": "question",
+   "question": [
+    "You have been asked to give a brief presentation in French class on the famous singer Vianney Bureau. Complete the sentences (a) to (g) below in French based on this fact file.",
+    "(a) Vianney Bureau est né le 3 _____________ 1991.",
+    "(b) Il a les _____________ bruns, courts.",
+    "(c) Il a les yeux _____________ .",
+    "(d) Sa _____________ est pilote d’avion.",
+    "(e) Vianney a un animal domestique qui _____________ Prosper.",
+    "(f) Il n’aime pas les _____________ nautiques.",
+    "(g) Son _____________ préféré est le steak-frites."
+   ],
+   "source": "q15",
+   "topic": "1-0",
+   "extra": [
+    "0-9"
+   ],
+   "marks": 14,
+   "schemePage": 15,
+   "joinReason": "One task on one fact file: the sentences (a) to (g) are completed from the same fact file, as 2026’s Q15 is one card.",
+   "rows": [
+    {
+     "t": "parts",
+     "v": "Q15",
+     "parts": [
+      {
+       "v": "(a) février",
+       "m": 2
+      },
+      {
+       "v": "(b) cheveux",
+       "m": 2
+      },
+      {
+       "v": "(c) verts",
+       "m": 2
+      },
+      {
+       "v": "(d) mère",
+       "m": 2
+      },
+      {
+       "v": "(e) s’appelle",
+       "m": 2
+      },
+      {
+       "v": "(f) sports",
+       "m": 2
+      },
+      {
+       "v": "(g) plat",
+       "m": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "kind": "rubric",
+   "question": [
+    "You want to register your details with a French babysitting website. Fill in the following form in French.",
+    "(a) Âge :",
+    "(b) Date de naissance :",
+    "(c) Décris ta personnalité.",
+    "(d) As-tu des frères et des sœurs ?",
+    "(e) Quelles sont tes activités préférées ? Pourquoi ?"
+   ],
+   "topic": "0-11",
+   "marks": 30,
+   "schemePage": 16,
+   "joinReason": "One form, marked as one: the scheme gives a content mark for each line and one expression mark for the whole form.",
+   "notes": [
+    "Content mark = 16",
+    "Expression mark = 14"
+   ],
+   "practice": [
+    "One card for the whole form: mark each line on its own (your age and date of birth 2 marks each, each full-sentence answer up to 4), then place the whole form in one expression category."
+   ],
+   "criteria": [
+    {
+     "id": "age",
+     "label": "Âge",
+     "max": 2,
+     "guidance": [
+      "[Minus 1 mark if the word “ans” is omitted]"
+     ]
+    },
+    {
+     "id": "naissance",
+     "label": "Date de naissance",
+     "max": 2,
+     "guidance": [
+      "[Minus 1 mark if not fully correct]"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "Décris ta personnalité.",
+     "max": 4,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "3 - 4"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1 - 2"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "d",
+     "label": "As-tu des frères et des sœurs ?",
+     "max": 4,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "3 - 4"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1 - 2"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "e",
+     "label": "Quelles sont tes activités préférées ? Pourquoi ?",
+     "max": 4,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "3 - 4"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1 - 2"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 14,
+     "bands": [
+      {
+       "label": "Top category",
+       "range": "11 to 14 marks",
+       "guidance": [
+        "Use of good to rich vocabulary possibly including idiomatic French",
+        "Few mistakes in verbs – tenses, agreements, etc.",
+        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+        "Few mistakes in spelling"
+       ]
+      },
+      {
+       "label": "Middle category",
+       "range": "5 to 10 marks",
+       "guidance": [
+        "Barely adequate to adequate vocabulary",
+        "Verbs generally or sometimes incorrect",
+        "Barely adequate to adequate use of the other grammatical elements as listed above",
+        "Spellings generally or sometimes incorrect"
+       ]
+      },
+      {
+       "label": "Bottom category",
+       "range": "0 to 4 marks",
+       "guidance": [
+        "Very poor to poor use of vocabulary",
+        "All or most verbs incorrect",
+        "No or little correct use of other grammatical elements as listed above",
+        "All or most spellings incorrect"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "kind": "rubric",
+   "question": [
+    "Your school has been twinned with a school in France. Write an email in French introducing yourself to a student in the French school.",
+    "In your email, write about each of the following:",
+    "(a) Décris ta maison.",
+    "(b) Décris ton meilleur ami/ta meilleure amie.",
+    "(c) Qu’est-ce que tu aimes manger ?",
+    "(d) Quelle est ta matière préférée ? Pourquoi ?",
+    "(e) Qu’est-ce que tu as fait le week-end dernier ?",
+    "(f) Quels sont tes projets pour l’été prochain ?",
+    "(Write approximately 200 words)"
+   ],
+   "topic": "0-10",
+   "marks": 36,
+   "schemePage": 17,
+   "joinReason": "One email, marked as one: a content mark for each of the six points and one expression mark for the whole.",
+   "notes": [
+    "Content mark = 18 (6 x 3)",
+    "Award content marks for each individual point first.",
+    "Expression mark = 18"
+   ],
+   "practice": [
+    "One card for the whole email: give each of the six points its content mark (0 to 2) first, then one extra mark for each point you develop with more relevant content, elaboration, reaction or comment (up to 6), then place the whole piece in one expression category. If your content marks add to 10 or less, the scheme places expression on its smaller scale, out of 10."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "P1 Décris ta maison.",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "P2 Décris ton meilleur ami/ta meilleure amie.",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "P3 Qu’est-ce que tu aimes manger ?",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "P4 Quelle est ta matière préférée ? Pourquoi ?",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "P5 Qu’est-ce que tu as fait le week-end dernier ?",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "label": "P6 Quels sont tes projets pour l’été prochain ?",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Point very clear",
+       "range": "2"
+      },
+      {
+       "label": "Point more or less comprehensible",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to French monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "extra",
+     "label": "Award an extra one mark for additional relevant content, elaboration, reaction or comment for each point.",
+     "max": 6
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 18,
+     "bands": [
+      {
+       "label": "Top category",
+       "range": "13 to 18 marks",
+       "guidance": [
+        "Use of good to rich vocabulary possibly including idiomatic French",
+        "Few mistakes in verbs – tenses, agreements, etc.",
+        "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+        "Spellings generally correct"
+       ]
+      },
+      {
+       "label": "Middle category",
+       "range": "7 to 12 marks",
+       "guidance": [
+        "Barely adequate to adequate vocabulary",
+        "Verbs generally or sometimes incorrect",
+        "Barely adequate to adequate use of the other grammatical elements as listed above",
+        "Spellings generally or sometimes incorrect"
+       ]
+      },
+      {
+       "label": "Bottom category",
+       "range": "0 to 6 marks",
+       "guidance": [
+        "Very poor to poor use of vocabulary",
+        "All or most verbs incorrect",
+        "No or little correct use of other grammatical elements as listed above",
+        "All or most spellings incorrect"
+       ]
+      }
+     ],
+     "lower": {
+      "label": "Content mark ≤ 10",
+      "rule": "Content mark ≤ 10",
+      "max": 10,
+      "bands": [
+       {
+        "label": "Top category",
+        "range": "8 to 10 marks",
+        "guidance": [
+         "Use of good to rich vocabulary possibly including idiomatic French",
+         "Few mistakes in verbs – tenses, agreements, etc.",
+         "Good to excellent use of other elements, e.g. adjectives, adverbs, prepositions, pronouns, negation",
+         "Spellings generally correct"
+        ]
+       },
+       {
+        "label": "Middle category",
+        "range": "4 to 7 marks",
+        "guidance": [
+         "Barely adequate to adequate vocabulary",
+         "Verbs generally or sometimes incorrect",
+         "Barely adequate to adequate use of the other grammatical elements as listed above",
+         "Spellings generally or sometimes incorrect"
+        ]
+       },
+       {
+        "label": "Bottom category",
+        "range": "0 to 3 marks",
+        "guidance": [
+         "Very poor to poor use of vocabulary",
+         "All or most verbs incorrect",
+         "No or little correct use of other grammatical elements as listed above",
+         "All or most spellings incorrect"
+        ]
+       }
+      ],
+      "contentCriteria": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "extra"
+      ],
+      "contentAtMost": 10
+     }
+    }
+   ]
+  }
+ ]
+}
