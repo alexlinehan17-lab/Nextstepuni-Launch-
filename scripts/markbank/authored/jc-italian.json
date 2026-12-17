@@ -5525,5 +5525,2783 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
   }
+ },
+ {
+  "id": "jc-italian-2024-cl-q9-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q9(a)",
+  "topicId": "jc-italian-0-5",
+  "additionalTopicIds": [
+   "jc-italian-2-0"
+  ],
+  "conceptId": "jc-italian-luogo-levento",
+  "questionText": "Dove ha luogo l’evento?",
+  "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Festa degli Agrumi",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.092,
+      0.196,
+      0.907,
+      0.534
+     ]
+    }
+   ],
+   "attribution": "Adattato da https://www.vivasicilia.com/festa-degli-agrumi-sinagra/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-a-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 4,
+     "perOption": 2,
+     "options": [
+      "Centro",
+      "città",
+      "Sinagra",
+      "Sicilia"
+     ]
+    },
+    "contextNote": "(Per le vie del) Centro città di Sinagra in Sicilia; (2+2+2+2)"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q9-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q9(b)",
+  "topicId": "jc-italian-0-5",
+  "conceptId": "jc-italian-quando-luogo-levento",
+  "questionText": "Quando ha luogo l’evento?",
+  "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Festa degli Agrumi",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.092,
+      0.196,
+      0.907,
+      0.534
+     ]
+    }
+   ],
+   "attribution": "Adattato da https://www.vivasicilia.com/festa-degli-agrumi-sinagra/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-b-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 3,
+     "options": [
+      "10 agosto",
+      "20.30"
+     ]
+    },
+    "contextNote": "Il 10 agosto alle 20.30; (3+3)"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q9-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q9(c)",
+  "topicId": "jc-italian-0-5",
+  "additionalTopicIds": [
+   "jc-italian-0-7"
+  ],
+  "conceptId": "jc-italian-deve-pagare-lentrata",
+  "questionText": "Si deve pagare l’entrata.",
+  "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Festa degli Agrumi",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.092,
+      0.196,
+      0.907,
+      0.534
+     ]
+    }
+   ],
+   "attribution": "Adattato da https://www.vivasicilia.com/festa-degli-agrumi-sinagra/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Vero",
+   "Falso"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-c-1",
+    "kind": "point",
+    "verbatim": "Falso",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q9-d",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q9(d)",
+  "topicId": "jc-italian-0-5",
+  "conceptId": "jc-italian-sara-possibile-fare-durante-serata",
+  "questionText": "Cosa sarà possibile fare durante la serata?",
+  "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Festa degli Agrumi",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.092,
+      0.196,
+      0.907,
+      0.534
+     ]
+    }
+   ],
+   "attribution": "Adattato da https://www.vivasicilia.com/festa-degli-agrumi-sinagra/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q9-d-1",
+    "kind": "point",
+    "verbatim": "(Durante la serata sarà possibile) assaggiare tanti buoni prodotti locali",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q10-abcdef",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q10(a)–(f)",
+  "topicId": "jc-italian-0-6",
+  "conceptId": "jc-italian-match-each-sentence-person-who-might",
+  "questionText": "Match each sentence with the person who might say it. One example is given.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 10: the seven sentences, the seven pictures and the grid",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.091,
+      0.145,
+      0.912,
+      0.802
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q10-abcdef-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 6,
+     "perOption": 3,
+     "options": [
+      "(a) 4",
+      "(b) 7 / 5",
+      "(c) 6",
+      "(d) 1",
+      "(e) 3",
+      "(f) 2"
+     ]
+    },
+    "contextNote": "18 marks; 3 marks each"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q11-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q11(a)",
+  "topicId": "jc-italian-0-5",
+  "additionalTopicIds": [
+   "jc-italian-0-7"
+  ],
+  "conceptId": "jc-italian-fare-uno-spettacolo-bisogna-superare-paura",
+  "questionText": "Per fare uno spettacolo bisogna superare la paura.\n(paragrafo 1)",
+  "stem": "Read the text about dancing. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Perché ballare cambia la vita",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.092,
+      0.133,
+      0.877,
+      0.487
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://www.cosmopolitan.com/it/lifecoach/news/a118722/ballare-motivi-per-cui-fa-bene/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Vero",
+   "Falso"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-a-1",
+    "kind": "point",
+    "verbatim": "Vero",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q11-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q11(b)",
+  "topicId": "jc-italian-0-5",
+  "additionalTopicIds": [
+   "jc-italian-0-7"
+  ],
+  "conceptId": "jc-italian-indossano-costumi-bellissimi-paragrafo",
+  "questionText": "Si indossano costumi bellissimi.\n(paragrafo 2)",
+  "stem": "Read the text about dancing. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Perché ballare cambia la vita",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.092,
+      0.133,
+      0.877,
+      0.487
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://www.cosmopolitan.com/it/lifecoach/news/a118722/ballare-motivi-per-cui-fa-bene/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Vero",
+   "Falso"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-b-1",
+    "kind": "point",
+    "verbatim": "Vero",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q11-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q11(c)",
+  "topicId": "jc-italian-0-5",
+  "additionalTopicIds": [
+   "jc-italian-0-7"
+  ],
+  "conceptId": "jc-italian-danza-sempre-soli-paragrafo",
+  "questionText": "La danza si fa sempre da soli.\n(paragrafo 3)",
+  "stem": "Read the text about dancing. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Perché ballare cambia la vita",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.092,
+      0.133,
+      0.877,
+      0.487
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://www.cosmopolitan.com/it/lifecoach/news/a118722/ballare-motivi-per-cui-fa-bene/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Vero",
+   "Falso"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-c-1",
+    "kind": "point",
+    "verbatim": "Falso",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q11-d",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q11(d)",
+  "topicId": "jc-italian-0-5",
+  "conceptId": "jc-italian-quali-due-lati-positivi-ballo-paragrafo",
+  "questionText": "Quali sono due lati positivi del ballo?\n(paragrafo 4)",
+  "stem": "Read the text about dancing. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Perché ballare cambia la vita",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.092,
+      0.133,
+      0.877,
+      0.487
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://www.cosmopolitan.com/it/lifecoach/news/a118722/ballare-motivi-per-cui-fa-bene/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q11-d-1",
+    "kind": "anyN",
+    "verbatim": "Any two of:",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "La danza aiuta a tenersi in forma",
+      "La danza trasforma il corpo / allena tanti e diversi muscoli",
+      "È economico / è un’attività che costa poco",
+      "(In ogni città e paese) è facile trovare gruppi e associazioni di danza / Si possono trovare gruppi di danza di ogni tipo"
+     ]
+    },
+    "contextNote": "(2+2)"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q12-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q12(a)",
+  "topicId": "jc-italian-0-4",
+  "additionalTopicIds": [
+   "jc-italian-2-0"
+  ],
+  "conceptId": "jc-italian-first-body-parts-mentioned",
+  "questionText": "In the first paragraph, which body parts are mentioned?",
+  "stem": "Read the article about Italian gestures and answer the questions about some of the most known gestures. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Italiani, l'arte del linguaggio dei gesti.",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.092,
+      0.178,
+      0.912,
+      0.738
+     ]
+    }
+   ],
+   "attribution": "Adattato da: www.repubblica.it/cultura/2013/07/01/news/italiani_eccellenza_nel_linguaggio_dei_gesti_il_nyt_parlate_con_le_mani_come_con_la_voce-62213239. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-a-1",
+    "kind": "anyN",
+    "verbatim": "The answers the scheme accepts in full",
+    "marks": null,
+    "group": {
+     "claimMax": 5,
+     "perOption": 4,
+     "options": [
+      "Fingers",
+      "Arms",
+      "Hands",
+      "Shoulders",
+      "Mouth",
+      "cheek",
+      "thumb",
+      "back (of hand)",
+      "side / hip"
+     ],
+     "perOptionSteps": [
+      4,
+      2,
+      2,
+      2,
+      5
+     ]
+    },
+    "contextNote": "Also allow: cheek, thumb, back (of hand), side / hip; 1 element = 4; 2 elements = 6; 3 elements = 8; 4 elements = 10; 5 elements = 15"
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q12-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q12(b)",
+  "topicId": "jc-italian-0-4",
+  "additionalTopicIds": [
+   "jc-italian-2-0",
+   "jc-italian-0-7"
+  ],
+  "conceptId": "jc-italian-gesture-used-say-doesnt-taste-good",
+  "questionText": "Gesture no. 1 is used to say “It doesn’t taste good”\n(picture 1)",
+  "stem": "Read the article about Italian gestures and answer the questions about some of the most known gestures. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Italiani, l'arte del linguaggio dei gesti.",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.092,
+      0.178,
+      0.912,
+      0.738
+     ]
+    }
+   ],
+   "attribution": "Adattato da: www.repubblica.it/cultura/2013/07/01/news/italiani_eccellenza_nel_linguaggio_dei_gesti_il_nyt_parlate_con_le_mani_come_con_la_voce-62213239. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-b-1",
+    "kind": "point",
+    "verbatim": "False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q12-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q12(c)",
+  "topicId": "jc-italian-0-4",
+  "additionalTopicIds": [
+   "jc-italian-2-0"
+  ],
+  "conceptId": "jc-italian-when-gesture-used-picture",
+  "questionText": "When is gesture no. 2 used?\n(picture 2)",
+  "stem": "Read the article about Italian gestures and answer the questions about some of the most known gestures. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Italiani, l'arte del linguaggio dei gesti.",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.092,
+      0.178,
+      0.912,
+      0.738
+     ]
+    }
+   ],
+   "attribution": "Adattato da: www.repubblica.it/cultura/2013/07/01/news/italiani_eccellenza_nel_linguaggio_dei_gesti_il_nyt_parlate_con_le_mani_come_con_la_voce-62213239. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-c-1",
+    "kind": "point",
+    "verbatim": "(When one is) hungry",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q12-d",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q12(d)",
+  "topicId": "jc-italian-0-4",
+  "additionalTopicIds": [
+   "jc-italian-2-0"
+  ],
+  "conceptId": "jc-italian-gesture-mean-picture",
+  "questionText": "What does gesture no. 3 mean?\n(picture 3)",
+  "stem": "Read the article about Italian gestures and answer the questions about some of the most known gestures. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Italiani, l'arte del linguaggio dei gesti.",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.092,
+      0.178,
+      0.912,
+      0.738
+     ]
+    }
+   ],
+   "attribution": "Adattato da: www.repubblica.it/cultura/2013/07/01/news/italiani_eccellenza_nel_linguaggio_dei_gesti_il_nyt_parlate_con_le_mani_come_con_la_voce-62213239. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q12-d-1",
+    "kind": "point",
+    "verbatim": "(Not just good but it’s) perfect",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q13-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q13(a)",
+  "topicId": "jc-italian-0-4",
+  "conceptId": "jc-italian-name-qualities-required-babysitter-article",
+  "questionText": "Name two qualities required to be a babysitter, according to the article.\n(paragraph 1)",
+  "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Lavori per minorenni: idee per iniziare a lavorare da giovani",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.092,
+      0.152,
+      0.909,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://intraprendere.net/18193/lavori-per-minorenni/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-a-1",
+    "kind": "anyN",
+    "verbatim": "Any two of:",
+    "marks": null,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Love children",
+      "(Be) kind / kindness / nice / gentle",
+      "Know how to take care of children / babies",
+      "(Be) creative / creativity",
+      "(Be) patient / patience"
+     ]
+    },
+    "contextNote": "(2+2)"
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q13-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q13(b)",
+  "topicId": "jc-italian-0-4",
+  "conceptId": "jc-italian-must-have-order-have-job-online",
+  "questionText": "What must you have in order to have a job online, according to the article? (paragraph 2)",
+  "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Lavori per minorenni: idee per iniziare a lavorare da giovani",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.092,
+      0.152,
+      0.909,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://intraprendere.net/18193/lavori-per-minorenni/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 16,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-b-1",
+    "kind": "anyN",
+    "verbatim": "All of:",
+    "marks": null,
+    "group": {
+     "claimMax": 6,
+     "perOption": 2,
+     "options": [
+      "Parents",
+      "Permission",
+      "Computer",
+      "Correct",
+      "software / programme",
+      "Internet"
+     ],
+     "perOptionSteps": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+     ]
+    },
+    "contextNote": "(2+2+2+2+2+6)"
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q13-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q13(c)",
+  "topicId": "jc-italian-0-4",
+  "conceptId": "jc-italian-where-best-place-sell-handmade-crafts",
+  "questionText": "Where is the best place to sell your handmade crafts according to the article? (paragraph 3)",
+  "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Lavori per minorenni: idee per iniziare a lavorare da giovani",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.092,
+      0.152,
+      0.909,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://intraprendere.net/18193/lavori-per-minorenni/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-c-1",
+    "kind": "anyN",
+    "verbatim": "All of:",
+    "marks": null,
+    "group": {
+     "claimMax": 5,
+     "perOption": 2,
+     "options": [
+      "Small",
+      "markets",
+      "squares / plaza",
+      "Italian",
+      "towns / (small) city / (small) cities"
+     ],
+     "perOptionSteps": [
+      2,
+      2,
+      2,
+      2,
+      6
+     ]
+    },
+    "contextNote": "(2+2+2+2+6)"
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q13-d",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q13(d)",
+  "topicId": "jc-italian-0-4",
+  "conceptId": "jc-italian-kind-activities-can-work-after-school",
+  "questionText": "What kind of activities can you do if you work in after school care? Give full details.\n(paragraph 4)",
+  "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Lavori per minorenni: idee per iniziare a lavorare da giovani",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.092,
+      0.152,
+      0.909,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://intraprendere.net/18193/lavori-per-minorenni/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-d-1",
+    "kind": "anyN",
+    "verbatim": "All of:",
+    "marks": null,
+    "group": {
+     "claimMax": 8,
+     "perOption": 1,
+     "options": [
+      "Help",
+      "homework / homework club",
+      "Teach",
+      "languages",
+      "young / small",
+      "children / babies",
+      "If you play",
+      "a musical instrument",
+      "you can teach",
+      "music"
+     ],
+     "perOptionSteps": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      4
+     ]
+    },
+    "contextNote": "(1+1+1+1+1+1+2+4)"
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q13-e",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q13(e)",
+  "topicId": "jc-italian-1-0",
+  "additionalTopicIds": [
+   "jc-italian-0-4"
+  ],
+  "conceptId": "jc-italian-full-article-name-any-four-verbs",
+  "questionText": "From the full article, name any four verbs in the infinitive.",
+  "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Lavori per minorenni: idee per iniziare a lavorare da giovani",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.092,
+      0.152,
+      0.909,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://intraprendere.net/18193/lavori-per-minorenni/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q13-e-1",
+    "kind": "anyN",
+    "verbatim": "Any four of:",
+    "marks": null,
+    "group": {
+     "claimMax": 4,
+     "perOption": 1,
+     "options": [
+      "Iniziare",
+      "Amare",
+      "Essere",
+      "Sapere",
+      "Prendersi",
+      "Avere",
+      "Diventare",
+      "Fare",
+      "Trovare",
+      "Studiare",
+      "Lavorare",
+      "Progettare",
+      "Gestire",
+      "Cominciare",
+      "Creare",
+      "Vendere",
+      "Aiutare",
+      "Insegnare",
+      "Dimenticare",
+      "Scrivere",
+      "Fotografare",
+      "Aprire"
+     ]
+    },
+    "contextNote": "Accept accurate English translations in this question only."
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q14-a",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q14(a)",
+  "topicId": "jc-italian-0-4",
+  "additionalTopicIds": [
+   "jc-italian-0-7"
+  ],
+  "conceptId": "jc-italian-article-some-advantages-studying-abroad-one",
+  "questionText": "According to the article, what are some advantages of studying abroad for one year?\nTick (✓) both correct answers. (paragraph 1)\nGetting a diploma\nImproving your cooking skills\nMore independence\nMeeting new friends",
+  "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "IMMERGITI IN UNA NUOVA CULTURA",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.092,
+      0.14,
+      0.921,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://www.ef-italia.it/highschool/exchange-with-ef/how-it-works/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-a-1",
+    "kind": "point",
+    "verbatim": "More independence (option 3)",
+    "marks": 3,
+    "contextNote": "(3+3); If three options ticked, max = 3 marks"
+   },
+   {
+    "id": "q14-a-2",
+    "kind": "point",
+    "verbatim": "New friends (option 4)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q14-b",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q14(b)",
+  "topicId": "jc-italian-0-4",
+  "additionalTopicIds": [
+   "jc-italian-0-7"
+  ],
+  "conceptId": "jc-italian-while-living-house-will-have-help",
+  "questionText": "While living in the house you will have to help with the housework.\n(paragraph 2)",
+  "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "IMMERGITI IN UNA NUOVA CULTURA",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.092,
+      0.14,
+      0.921,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://www.ef-italia.it/highschool/exchange-with-ef/how-it-works/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-b-1",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q14-c",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q14(c)",
+  "topicId": "jc-italian-0-4",
+  "conceptId": "jc-italian-name-one-personal-skill-will-developed",
+  "questionText": "Name one personal skill which will be developed during this experience.\n(paragraph 3)",
+  "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "IMMERGITI IN UNA NUOVA CULTURA",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.092,
+      0.14,
+      0.921,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://www.ef-italia.it/highschool/exchange-with-ef/how-it-works/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-c-1",
+    "kind": "anyN",
+    "verbatim": "Any one of:",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Independence",
+      "Motivation",
+      "Cultural awareness / understanding / knowledge",
+      "Linguistic knowledge"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q14-d",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q14(d)",
+  "topicId": "jc-italian-1-0",
+  "additionalTopicIds": [
+   "jc-italian-0-4",
+   "jc-italian-0-7"
+  ],
+  "conceptId": "jc-italian-school-reports",
+  "questionText": "The Italian for School Reports is:\n(paragraph 4)",
+  "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "IMMERGITI IN UNA NUOVA CULTURA",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.092,
+      0.14,
+      0.921,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://www.ef-italia.it/highschool/exchange-with-ef/how-it-works/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Curriculum vitae",
+   "Lettera di presentazione",
+   "Pagelle scolastiche"
+  ],
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-d-1",
+    "kind": "point",
+    "verbatim": "Pagelle scolastiche (option 3)",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q14-eieii",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q14(e)(i), (e)(ii)",
+  "topicId": "jc-italian-0-4",
+  "additionalTopicIds": [
+   "jc-italian-2-0"
+  ],
+  "conceptId": "jc-italian-think-going-school-ireland-different-going",
+  "questionText": "(e) (i) Do you think that going to school in Ireland is different to going to school in Italy?\nYes\nNo\n(ii) If yes, what differences do you know of?\nOr\nIf no, what is similar between going to school in Ireland and going to school in Italy?",
+  "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "IMMERGITI IN UNA NUOVA CULTURA",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.092,
+      0.14,
+      0.921,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "Adattato da: https://www.ef-italia.it/highschool/exchange-with-ef/how-it-works/. As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "partChoices": [
+   {
+    "part": "e-i",
+    "options": [
+     "Yes",
+     "No"
+    ]
+   },
+   {
+    "part": "e-ii",
+    "options": []
+   }
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q14-eieii-1",
+    "kind": "point",
+    "verbatim": "i) Yes or No",
+    "marks": 1
+   },
+   {
+    "id": "q14-eieii-2",
+    "kind": "point",
+    "verbatim": "ii) Any reasonable explanation of similarities or differences acceptable.",
+    "marks": 1,
+    "contextNote": "Accept answers in Italian or English on this question only; If only explanation is given = 2 marks"
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q15",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "B",
+  "questionRef": "2024 CL Q15",
+  "topicId": "jc-italian-2-0",
+  "additionalTopicIds": [
+   "jc-italian-0-4",
+   "jc-italian-0-7"
+  ],
+  "conceptId": "jc-italian-explain-famous-saying-ticking",
+  "questionText": "Explain the following famous Italian saying by ticking the correct box.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section B",
+   "title": "Question 15: the saying",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.277,
+      0.12,
+      0.722,
+      0.385
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "questionChoices": [
+   "Spend Christmas with your class and Easter with your family",
+   "Spend Christmas with your family and Easter with whoever you want",
+   "Spend Easter with your neighbours"
+  ],
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q15-1",
+    "kind": "point",
+    "verbatim": "Spend Christmas with your family and Easter with who you want (option 2)",
+    "marks": 2,
+    "contextNote": "If two options ticked = 0 marks"
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "tick-read-from-page"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-italian-2024-cl-q16",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2024 CL Q16",
+  "topicId": "jc-italian-0-10",
+  "conceptId": "jc-italian-would-like-cinema-evening-friends-write",
+  "questionText": "You would like to go the cinema this evening with your friends. Write the message you would send them in ITALIAN.\n• Invitare al cinema\n• Luogo di incontro\n• Ora dell’incontro (per esempio: 19:00)\n• Quale film scegliere\n• Andare a mangiare (per esempio: pizza)",
+  "kind": "rubric",
+  "totalMarks": 18,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "Point 1: Invitare al cinema",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "Point 2: Luogo di incontro",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "Point 3: Ora dell’incontro",
+     "maxMarks": 1,
+     "permittedMarks": [
+      0,
+      1
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "Point 4: Quale film scegliere",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "Point 5: Andare a mangiare",
+     "maxMarks": 2,
+     "permittedMarks": [
+      0,
+      1,
+      2
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+        "Few / very few grammatical errors / spelling mistakes",
+        "Basic grammatical rules must be respected throughout",
+        "Excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+       ]
+      },
+      {
+       "label": "Very good vocabulary",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "Verbs and tenses sometimes wrong",
+        "Some grammatical / spelling mistakes",
+        "Produces more than lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Reasonably good vocabulary",
+       "marks": [
+        3,
+        4
+       ],
+       "guidance": [
+        "Verbs and tenses often incorrect",
+        "Many grammatical / spelling mistakes",
+        "Produces lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Poor vocabulary",
+       "marks": [
+        1,
+        2
+       ],
+       "guidance": [
+        "Possible to extract some meaning"
+       ]
+      },
+      {
+       "label": "Incomprehensible, nothing communicated",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ],
+     "lowerScale": {
+      "label": "Content mark ≤ 5",
+      "maxMarks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4
+      ],
+      "bands": [
+       {
+        "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+        "marks": [
+         4
+        ],
+        "guidance": [
+         "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+         "Few / very few grammatical errors / spelling mistakes",
+         "Basic grammatical rules must be respected throughout",
+         "Excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+        ]
+       },
+       {
+        "label": "Very good vocabulary",
+        "marks": [
+         3
+        ],
+        "guidance": [
+         "Verbs and tenses sometimes wrong",
+         "Some grammatical / spelling mistakes",
+         "Produces more than lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Reasonably good vocabulary",
+        "marks": [
+         2
+        ],
+        "guidance": [
+         "Verbs and tenses often incorrect",
+         "Many grammatical / spelling mistakes",
+         "Produces lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Poor vocabulary",
+        "marks": [
+         1
+        ],
+        "guidance": [
+         "Possible to extract some meaning"
+        ]
+       },
+       {
+        "label": "Incomprehensible, nothing communicated",
+        "marks": [
+         0
+        ],
+        "guidance": []
+       }
+      ],
+      "contentCriteria": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5"
+      ],
+      "contentAtMost": 5,
+      "rule": "Content mark ≤ 5"
+     }
+    }
+   ],
+   "markingGuideNote": "Maximum marks available for Content: 10 marks\nMaximum marks available for Expression: 8 marks\nEach individual point needs to be fully expressed to get full marks.",
+   "practiceNotes": [
+    "Our practice note: one card for the whole message. Give each of the five points its content mark on its own scale first (the invitation out of 3, the time out of 1, the other three out of 2, on the marks the scheme prints), then place the whole message in one expression band. If your content marks add to 5 or less, the scheme places expression on its smaller scale, out of 4."
+   ]
+  },
+  "schemePages": [
+   11
+  ]
+ },
+ {
+  "id": "jc-italian-2024-cl-q17-aiaiiaiiiaivavaviaviib",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2024 CL Q17(a)(i), (a)(ii), (a)(iii), (a)(iv), (a)(v), (a)(vi), (a)(vii), (b)",
+  "topicId": "jc-italian-0-10",
+  "conceptId": "jc-italian-working-class-project-giving-details-about",
+  "questionText": "You are working on a class project. You are giving details about yourself and how you spend your time at the weekend.\nIn part (a), write the answer to the questions.\nIn part (b), write the answer to the question with the help of the picture.\nWrite your answers in ITALIAN. Write a total of approximately 200 words.\n(a) (i) Quali sono i tuoi dettagli personali? (per esempio: nome, età, famiglia ecc.).\n(ii) Dove abiti? (per esempio: Dublino ecc.)\n(iii) Qual è la tua città italiana preferita? Perché?\n(iv) Ti piace la lingua italiana? Perché?\n(v) Ti piace il fine settimana? Perché? (per esempio: no scuola, ecc.)\n(vi) Cosa hai fatto in particolare domenica scorsa? (andare al cinema, ecc.)\n(vii) Che cosa farai il prossimo fine settimana?\n(b) Che cosa ti piace fare con i tuoi amici durante il fine settimana?",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "Question 17: the picture for part (b)",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.094,
+      0.58,
+      0.334,
+      0.765
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 50,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "(a) (i) Quali sono i tuoi dettagli personali?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "(ii) Dove abiti?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "(iii) Qual è la tua città italiana preferita? Perché?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "(iv) Ti piace la lingua italiana? Perché?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "(v) Ti piace il fine settimana? Perché?",
+     "maxMarks": 3,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        3
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "label": "(vi) Cosa hai fatto in particolare domenica scorsa?",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p7",
+     "label": "(vii) Che cosa farai il prossimo fine settimana?",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "p8",
+     "label": "(b) Che cosa ti piace fare con i tuoi amici durante il fine settimana?",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "marks": [
+        5
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "marks": [
+        2
+       ],
+       "guidance": []
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "marks": [
+        1
+       ],
+       "guidance": []
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "maxMarks": 20,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression",
+       "marks": [
+        16,
+        17,
+        18,
+        19,
+        20
+       ],
+       "guidance": [
+        "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+        "Few / very few grammatical errors / spelling mistakes",
+        "Basic grammatical rules must be respected throughout",
+        "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+       ]
+      },
+      {
+       "label": "Very good vocabulary",
+       "marks": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "guidance": [
+        "Verbs and tenses sometimes wrong",
+        "Some grammatical / spelling mistakes",
+        "Produces more than lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Reasonably good vocabulary",
+       "marks": [
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "Verbs and tenses often incorrect",
+        "Many grammatical / spelling mistakes",
+        "Produces some lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Poor to limited vocabulary",
+       "marks": [
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "Possible to extract some meaning"
+       ]
+      },
+      {
+       "label": "Incomprehensible, nothing communicated",
+       "marks": [
+        0
+       ],
+       "guidance": []
+      }
+     ],
+     "lowerScale": {
+      "label": "Content mark ≤ 15",
+      "maxMarks": 10,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "bands": [
+       {
+        "label": "Excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression",
+        "marks": [
+         9,
+         10
+        ],
+        "guidance": [
+         "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+         "Few / very few grammatical errors / spelling mistakes",
+         "Basic grammatical rules must be respected throughout",
+         "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+        ]
+       },
+       {
+        "label": "Very good vocabulary",
+        "marks": [
+         7,
+         8
+        ],
+        "guidance": [
+         "Verbs and tenses sometimes wrong",
+         "Some grammatical / spelling mistakes",
+         "Produces more than lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Reasonably good vocabulary",
+        "marks": [
+         5,
+         6
+        ],
+        "guidance": [
+         "Verbs and tenses often incorrect",
+         "Many grammatical / spelling mistakes",
+         "Produces some lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Poor to limited vocabulary",
+        "marks": [
+         1,
+         2,
+         3,
+         4
+        ],
+        "guidance": [
+         "Possible to extract some meaning"
+        ]
+       },
+       {
+        "label": "Incomprehensible, nothing communicated",
+        "marks": [
+         0
+        ],
+        "guidance": []
+       }
+      ],
+      "contentCriteria": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8"
+      ],
+      "contentAtMost": 15,
+      "rule": "Content mark ≤ 15"
+     }
+    }
+   ],
+   "markingGuideNote": "Maximum marks available for Content: (5 x 3 marks) + (3 x 5 marks) = 30 marks\nMaximum marks available for Expression: 20 marks\nEach individual point needs to be fully expressed to get full marks.\nNote points (a) (vi), (a) (vii), and (b), these final 3 points: are marked out of max 5 marks. Correct tenses required to fully communicate points (a) (vi) and (a) (vii). Point (b): accurate reference to question and picture required to fully complete communicative task in point (b).\nRepetition of phrases may impact marks for content\nProducing lists of vocabulary may impact marks for content\nPoints must be fully developed to be awarded full marks\nWhere a candidate uses relevant sentence / phrase without manipulation from Reading or Writing section, this will impact the mark for content.",
+   "practiceNotes": [
+    "Our practice note: one card for the whole project. Give each of the eight points its content mark first: (a) (i) to (v) out of 3, on 3, 2, 1 or 0; (a) (vi), (a) (vii) and (b) out of 5, on the 5, 2, 1 or 0 the scheme prints. Then place the whole text in one expression band. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 10."
+   ]
+  },
+  "schemePages": [
+   14
+  ]
+ },
+ {
+  "id": "jc-italian-2024-cl-q18",
+  "subjectId": "jc-italian",
+  "year": 2024,
+  "level": "common",
+  "section": "C",
+  "questionRef": "2024 CL Q18",
+  "topicId": "jc-italian-0-11",
+  "conceptId": "jc-italian-fill-form-annual-subscription-magazine",
+  "questionText": "Fill in the following form for an annual subscription to an Italian magazine in ITALIAN.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Section C",
+   "title": "MODULO DI ISCRIZIONE ALL’ABBONAMENTO ANNUALE",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.089,
+      0.141,
+      0.926,
+      0.761
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Italian 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q18-1",
+    "kind": "criterion",
+    "verbatim": "Question 18",
+    "marks": 12,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "parts": [
+     {
+      "id": "p1",
+      "verbatim": "Nome",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p2",
+      "verbatim": "Cognome",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p3",
+      "verbatim": "Numero di telefono",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p4",
+      "verbatim": "Data di nascita",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p5",
+      "verbatim": "Email",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p6",
+      "verbatim": "Nazionalità",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "p7",
+      "verbatim": "Materie Preferite",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "p8",
+      "verbatim": "Personalità",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     },
+     {
+      "id": "p9",
+      "verbatim": "Tempo Libero",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       1,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
  }
 ]

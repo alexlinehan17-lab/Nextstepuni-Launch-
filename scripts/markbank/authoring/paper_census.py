@@ -1150,6 +1150,12 @@ PRINTED_EXAMPLES = {
         'Ciao! Sono Maria.',
         'paper p13: the grid prints 6 in the box under (a); scheme p8 prints "(a) ESEMPIO 6" and pays "12 marks 2 '
         'marks each" to the other six.'),
+    # Junior Cycle Italian 2024 (Italian lane, 16 Dec 2026): the answer grid prints 5 under (g) ("One example is
+    # given."); scheme p5 prints "(g) ESEMPIO 5" and pays "3 marks each" to the other six.
+    ('jc-italian', 2024, 'cl', 'Q10(g)'): (
+        'Mi può dare il giornale di oggi',
+        'paper p10: the grid prints 5 in the box under (g) ("One example is given"); scheme p5 prints "(g) ESEMPIO 5" '
+        'and pays "18 marks", "3 marks each" to the other six.'),
 }
 
 

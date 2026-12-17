@@ -1,0 +1,1634 @@
+{
+ "year": 2024,
+ "sources": {
+  "q9": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Festa degli Agrumi",
+   "p": 9,
+   "box": [
+    55,
+    165,
+    540,
+    450
+   ],
+   "ack": [
+    "Adattato da https://www.vivasicilia.com/festa-degli-agrumi-sinagra/"
+   ]
+  },
+  "q10": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 10: the seven sentences, the seven pictures and the grid",
+   "ownTitle": true,
+   "p": 10,
+   "box": [
+    54,
+    122,
+    543,
+    675
+   ]
+  },
+  "q11": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Perché ballare cambia la vita",
+   "p": 11,
+   "box": [
+    55,
+    112,
+    522,
+    410
+   ],
+   "ack": [
+    "Adattato da: https://www.cosmopolitan.com/it/lifecoach/news/a118722/ballare-motivi-per-cui-fa-bene/"
+   ]
+  },
+  "q12": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Italiani, l'arte del linguaggio dei gesti.",
+   "p": 12,
+   "box": [
+    55,
+    150,
+    543,
+    621
+   ],
+   "ack": [
+    "Adattato da: www.repubblica.it/cultura/2013/07/01/news/italiani_eccellenza_nel_linguaggio_dei_gesti_il_nyt_parlate_con_le_mani_come_con_la_voce-62213239"
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Lavori per minorenni: idee per iniziare a lavorare da giovani",
+   "p": 14,
+   "box": [
+    55,
+    128,
+    541,
+    730
+   ],
+   "ack": [
+    "Adattato da: https://intraprendere.net/18193/lavori-per-minorenni/"
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "IMMERGITI IN UNA NUOVA CULTURA",
+   "p": 16,
+   "box": [
+    55,
+    118,
+    548,
+    730
+   ],
+   "ack": [
+    "Adattato da: https://www.ef-italia.it/highschool/exchange-with-ef/how-it-works/"
+   ]
+  },
+  "q15": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 15: the saying",
+   "ownTitle": true,
+   "p": 18,
+   "box": [
+    165,
+    101,
+    430,
+    324
+   ]
+  },
+  "q17": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Question 17: the picture for part (b)",
+   "ownTitle": true,
+   "p": 21,
+   "box": [
+    56,
+    488,
+    199,
+    644
+   ],
+   "fills": true
+  },
+  "q18": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "MODULO DI ISCRIZIONE ALL’ABBONAMENTO ANNUALE",
+   "p": 22,
+   "box": [
+    53,
+    119,
+    551,
+    641
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+   "question": [
+    "Dove ha luogo l’evento?"
+   ],
+   "source": "q9",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 4,
+     "per": 2,
+     "options": [
+      "Centro",
+      "città",
+      "Sinagra",
+      "Sicilia"
+     ],
+     "schemeNote": [
+      "(Per le vie del) Centro città di Sinagra in Sicilia",
+      "(2+2+2+2)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+   "question": [
+    "Quando ha luogo l’evento?"
+   ],
+   "source": "q9",
+   "topic": "0-5",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "10 agosto",
+      "20.30"
+     ],
+     "schemeNote": [
+      "Il 10 agosto alle 20.30",
+      "(3+3)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+   "question": [
+    "Si deve pagare l’entrata."
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "source": "q9",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Falso",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ITALIAN.",
+   "question": [
+    "Cosa sarà possibile fare durante la serata?"
+   ],
+   "source": "q9",
+   "topic": "0-5",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Durante la serata sarà possibile) assaggiare tanti buoni prodotti locali",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "kind": "question",
+   "question": [
+    "Match each sentence with the person who might say it. One example is given."
+   ],
+   "source": "q10",
+   "topic": "0-6",
+   "marks": 18,
+   "schemePage": 7,
+   "joinReason": "One matching grid marked as one: the seven sentences share the seven pictures, so each answer narrows the others; (g) is answered on the paper.",
+   "rows": [
+    {
+     "t": "anyN",
+     "options": [
+      "(a) 4",
+      "(b) 7 / 5",
+      "(c) 6",
+      "(d) 1",
+      "(e) 3",
+      "(f) 2"
+     ],
+     "claim": 6,
+     "per": 3,
+     "schemeNote": [
+      "18 marks",
+      "3 marks each"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text about dancing. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+   "question": [
+    "Per fare uno spettacolo bisogna superare la paura.",
+    "(paragrafo 1)"
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Vero",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text about dancing. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+   "question": [
+    "Si indossano costumi bellissimi.",
+    "(paragrafo 2)"
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Vero",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text about dancing. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+   "question": [
+    "La danza si fa sempre da soli.",
+    "(paragrafo 3)"
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Falso",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text about dancing. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+   "question": [
+    "Quali sono due lati positivi del ballo?",
+    "(paragrafo 4)"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two of:",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "La danza aiuta a tenersi in forma",
+      "La danza trasforma il corpo / allena tanti e diversi muscoli",
+      "È economico / è un’attività che costa poco",
+      "(In ogni città e paese) è facile trovare gruppi e associazioni di danza / Si possono trovare gruppi di danza di ogni tipo"
+     ],
+     "schemeNote": [
+      "(2+2)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the article about Italian gestures and answer the questions about some of the most known gestures. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "In the first paragraph, which body parts are mentioned?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 15,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 5,
+     "per": 4,
+     "steps": [
+      4,
+      2,
+      2,
+      2,
+      5
+     ],
+     "options": [
+      "Fingers",
+      "Arms",
+      "Hands",
+      "Shoulders",
+      "Mouth",
+      "cheek",
+      "thumb",
+      "back (of hand)",
+      "side / hip"
+     ],
+     "schemeNote": [
+      "Also allow: cheek, thumb, back (of hand), side / hip",
+      "1 element = 4",
+      "2 elements = 6",
+      "3 elements = 8",
+      "4 elements = 10",
+      "5 elements = 15"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the article about Italian gestures and answer the questions about some of the most known gestures. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "Gesture no. 1 is used to say “It doesn’t taste good”",
+    "(picture 1)"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "extra": [
+    "2-0",
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "False",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the article about Italian gestures and answer the questions about some of the most known gestures. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "When is gesture no. 2 used?",
+    "(picture 2)"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(When one is) hungry",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the article about Italian gestures and answer the questions about some of the most known gestures. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "What does gesture no. 3 mean?",
+    "(picture 3)"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Not just good but it’s) perfect",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "Name two qualities required to be a babysitter, according to the article.",
+    "(paragraph 1)"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two of:",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "Love children",
+      "(Be) kind / kindness / nice / gentle",
+      "Know how to take care of children / babies",
+      "(Be) creative / creativity",
+      "(Be) patient / patience"
+     ],
+     "schemeNote": [
+      "(2+2)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "What must you have in order to have a job online, according to the article? (paragraph 2)"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 16,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "All of:",
+     "claim": 6,
+     "per": 2,
+     "steps": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      6
+     ],
+     "options": [
+      "Parents",
+      "Permission",
+      "Computer",
+      "Correct",
+      "software / programme",
+      "Internet"
+     ],
+     "schemeNote": [
+      "(2+2+2+2+2+6)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "Where is the best place to sell your handmade crafts according to the article? (paragraph 3)"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 14,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "All of:",
+     "claim": 5,
+     "per": 2,
+     "steps": [
+      2,
+      2,
+      2,
+      2,
+      6
+     ],
+     "options": [
+      "Small",
+      "markets",
+      "squares / plaza",
+      "Italian",
+      "towns / (small) city / (small) cities"
+     ],
+     "schemeNote": [
+      "(2+2+2+2+6)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "What kind of activities can you do if you work in after school care? Give full details.",
+    "(paragraph 4)"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 12,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "All of:",
+     "claim": 8,
+     "per": 1,
+     "steps": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      4
+     ],
+     "options": [
+      "Help",
+      "homework / homework club",
+      "Teach",
+      "languages",
+      "young / small",
+      "children / babies",
+      "If you play",
+      "a musical instrument",
+      "you can teach",
+      "music"
+     ],
+     "schemeNote": [
+      "(1+1+1+1+1+1+2+4)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the article about working as a teenager in Italy. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "From the full article, name any four verbs in the infinitive."
+   ],
+   "source": "q13",
+   "topic": "1-0",
+   "extra": [
+    "0-4"
+   ],
+   "marks": 4,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any four of:",
+     "claim": 4,
+     "per": 1,
+     "options": [
+      "Iniziare",
+      "Amare",
+      "Essere",
+      "Sapere",
+      "Prendersi",
+      "Avere",
+      "Diventare",
+      "Fare",
+      "Trovare",
+      "Studiare",
+      "Lavorare",
+      "Progettare",
+      "Gestire",
+      "Cominciare",
+      "Creare",
+      "Vendere",
+      "Aiutare",
+      "Insegnare",
+      "Dimenticare",
+      "Scrivere",
+      "Fotografare",
+      "Aprire"
+     ],
+     "schemeNote": [
+      "Accept accurate English translations in this question only."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "According to the article, what are some advantages of studying abroad for one year?",
+    [
+     "Tick (✓) both correct answers.",
+     "(paragraph 1)"
+    ],
+    "Getting a diploma",
+    "Improving your cooking skills",
+    "More independence",
+    "Meeting new friends"
+   ],
+   "ticks": true,
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 6,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "More independence (option 3)",
+     "m": 3,
+     "schemeNote": [
+      "(3+3)",
+      "If three options ticked, max = 3 marks"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "New friends (option 4)",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "While living in the house you will have to help with the housework.",
+    "(paragraph 2)"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "Name one personal skill which will be developed during this experience.",
+    "(paragraph 3)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one of:",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "Independence",
+      "Motivation",
+      "Cultural awareness / understanding / knowledge",
+      "Linguistic knowledge"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "The Italian for School Reports is:",
+    "(paragraph 4)"
+   ],
+   "choices": [
+    "Curriculum vitae",
+    "Lettera di presentazione",
+    "Pagelle scolastiche"
+   ],
+   "source": "q14",
+   "topic": "1-0",
+   "extra": [
+    "0-4",
+    "0-7"
+   ],
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Pagelle scolastiche (option 3)",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "e(i)",
+    "e(ii)"
+   ],
+   "kind": "question",
+   "stem": "Read the following article talking about being an Italian exchange student in a foreign country. Tick (✓) the correct box where boxes are given, otherwise write the answer in ENGLISH.",
+   "question": [
+    "(e) (i) Do you think that going to school in Ireland is different to going to school in Italy?",
+    "Yes",
+    "No",
+    "(ii) If yes, what differences do you know of?",
+    "Or",
+    "If no, what is similar between going to school in Ireland and going to school in Italy?"
+   ],
+   "partChoices": [
+    {
+     "part": "e-i",
+     "options": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "part": "e-ii",
+     "options": []
+    }
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 2,
+   "schemePage": 10,
+   "joinReason": "(ii) asks about the answer ticked in (i) (\"If yes\" / \"If no\"), so it cannot be read on its own; the scheme’s marks for each part stay apart.",
+   "rows": [
+    {
+     "t": "point",
+     "v": "i) Yes or No",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "ii) Any reasonable explanation of similarities or differences acceptable.",
+     "m": 1,
+     "schemeNote": [
+      "Accept answers in Italian or English on this question only",
+      "If only explanation is given = 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Explain the following famous Italian saying by ticking the correct box."
+   ],
+   "choices": [
+    "Spend Christmas with your class and Easter with your family",
+    "Spend Christmas with your family and Easter with whoever you want",
+    "Spend Easter with your neighbours"
+   ],
+   "source": "q15",
+   "topic": "2-0",
+   "extra": [
+    "0-4",
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Spend Christmas with your family and Easter with who you want (option 2)",
+     "m": 2,
+     "schemeNote": [
+      "If two options ticked = 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [],
+   "kind": "rubric",
+   "question": [
+    "You would like to go the cinema this evening with your friends. Write the message you would send them in ITALIAN.",
+    "• Invitare al cinema",
+    "• Luogo di incontro",
+    "• Ora dell’incontro (per esempio: 19:00)",
+    "• Quale film scegliere",
+    "• Andare a mangiare (per esempio: pizza)"
+   ],
+   "topic": "0-10",
+   "marks": 18,
+   "schemePage": 11,
+   "notes": [
+    "Maximum marks available for Content: 10 marks",
+    "Maximum marks available for Expression: 8 marks",
+    "Each individual point needs to be fully expressed to get full marks."
+   ],
+   "practice": [
+    "Our practice note: one card for the whole message. Give each of the five points its content mark on its own scale first (the invitation out of 3, the time out of 1, the other three out of 2, on the marks the scheme prints), then place the whole message in one expression band. If your content marks add to 5 or less, the scheme places expression on its smaller scale, out of 4."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "Point 1: Invitare al cinema",
+     "max": 3,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "3"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "Point 2: Luogo di incontro",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "Point 3: Ora dell’incontro",
+     "max": 1,
+     "bands": [
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "Point 4: Quale film scegliere",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "Point 5: Andare a mangiare",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "1"
+      },
+      {
+       "label": "Point inadequate or incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 8,
+     "bands": [
+      {
+       "label": [
+        "Excellent level of vocabulary, possibly",
+        "including idiomatic Italian, demonstrates a variety and range of vocabulary in expression."
+       ],
+       "range": "7-8",
+       "guidance": [
+        "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+        "Few / very few grammatical errors / spelling mistakes",
+        "Basic grammatical rules must be respected throughout",
+        "Excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+       ]
+      },
+      {
+       "label": "Very good vocabulary",
+       "range": "5-6",
+       "guidance": [
+        "Verbs and tenses sometimes wrong",
+        "Some grammatical / spelling mistakes",
+        "Produces more than lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Reasonably good vocabulary",
+       "range": "3-4",
+       "guidance": [
+        "Verbs and tenses often incorrect",
+        "Many grammatical / spelling mistakes",
+        "Produces lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Poor vocabulary",
+       "range": "1-2",
+       "guidance": [
+        "Possible to extract some meaning"
+       ]
+      },
+      {
+       "label": "Incomprehensible, nothing communicated",
+       "range": "0",
+       "guidance": []
+      }
+     ],
+     "lower": {
+      "label": "Content mark ≤ 5",
+      "rule": "Content mark ≤ 5",
+      "max": 4,
+      "bands": [
+       {
+        "label": [
+         "Excellent level of vocabulary, possibly",
+         "including idiomatic Italian, demonstrates a variety and range of vocabulary in expression."
+        ],
+        "range": "4",
+        "guidance": [
+         "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+         "Few / very few grammatical errors / spelling mistakes",
+         "Basic grammatical rules must be respected throughout",
+         "Excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+        ]
+       },
+       {
+        "label": "Very good vocabulary",
+        "range": "3",
+        "guidance": [
+         "Verbs and tenses sometimes wrong",
+         "Some grammatical / spelling mistakes",
+         "Produces more than lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Reasonably good vocabulary",
+        "range": "2",
+        "guidance": [
+         "Verbs and tenses often incorrect",
+         "Many grammatical / spelling mistakes",
+         "Produces lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Poor vocabulary",
+        "range": "1",
+        "guidance": [
+         "Possible to extract some meaning"
+        ]
+       },
+       {
+        "label": "Incomprehensible, nothing communicated",
+        "range": "0",
+        "guidance": []
+       }
+      ],
+      "contentCriteria": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5"
+      ],
+      "contentAtMost": 5
+     }
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a(i)",
+    "a(ii)",
+    "a(iii)",
+    "a(iv)",
+    "a(v)",
+    "a(vi)",
+    "a(vii)",
+    "b"
+   ],
+   "kind": "rubric",
+   "source": "q17",
+   "question": [
+    "You are working on a class project. You are giving details about yourself and how you spend your time at the weekend.",
+    "In part (a), write the answer to the questions.",
+    "In part (b), write the answer to the question with the help of the picture.",
+    [
+     "Write your answers in ITALIAN.",
+     "Write a total of approximately 200 words."
+    ],
+    "(a) (i) Quali sono i tuoi dettagli personali? (per esempio: nome, età, famiglia ecc.).",
+    "(ii) Dove abiti? (per esempio: Dublino ecc.)",
+    "(iii) Qual è la tua città italiana preferita? Perché?",
+    "(iv) Ti piace la lingua italiana? Perché?",
+    "(v) Ti piace il fine settimana? Perché? (per esempio: no scuola, ecc.)",
+    "(vi) Cosa hai fatto in particolare domenica scorsa? (andare al cinema, ecc.)",
+    "(vii) Che cosa farai il prossimo fine settimana?",
+    "(b) Che cosa ti piace fare con i tuoi amici durante il fine settimana?"
+   ],
+   "topic": "0-10",
+   "marks": 50,
+   "schemePage": 14,
+   "joinReason": "One project marked as one: a content mark for each of the eight points and one expression mark for the whole text, which the scheme places on its smaller scale when content adds to 15 or less.",
+   "notes": [
+    "Maximum marks available for Content: (5 x 3 marks) + (3 x 5 marks) = 30 marks",
+    "Maximum marks available for Expression: 20 marks",
+    "Each individual point needs to be fully expressed to get full marks.",
+    "Note points (a) (vi), (a) (vii), and (b), these final 3 points: are marked out of max 5 marks. Correct tenses required to fully communicate points (a) (vi) and (a) (vii). Point (b): accurate reference to question and picture required to fully complete communicative task in point (b).",
+    "Repetition of phrases may impact marks for content",
+    "Producing lists of vocabulary may impact marks for content",
+    "Points must be fully developed to be awarded full marks",
+    "Where a candidate uses relevant sentence / phrase without manipulation from Reading or Writing section, this will impact the mark for content."
+   ],
+   "practice": [
+    "Our practice note: one card for the whole project. Give each of the eight points its content mark first: (a) (i) to (v) out of 3, on 3, 2, 1 or 0; (a) (vi), (a) (vii) and (b) out of 5, on the 5, 2, 1 or 0 the scheme prints. Then place the whole text in one expression band. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 10."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "(a) (i) Quali sono i tuoi dettagli personali?",
+     "labelFrom": "paper",
+     "max": 3,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "3"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "range": "1"
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "(ii) Dove abiti?",
+     "labelFrom": "paper",
+     "max": 3,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "3"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "range": "1"
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "(iii) Qual è la tua città italiana preferita? Perché?",
+     "labelFrom": "paper",
+     "max": 3,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "3"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "range": "1"
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "(iv) Ti piace la lingua italiana? Perché?",
+     "labelFrom": "paper",
+     "max": 3,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "3"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "range": "1"
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "(v) Ti piace il fine settimana? Perché?",
+     "labelFrom": "paper",
+     "max": 3,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "3"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "range": "1"
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "label": "(vi) Cosa hai fatto in particolare domenica scorsa?",
+     "labelFrom": "paper",
+     "max": 5,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "5"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "range": "1"
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p7",
+     "label": "(vii) Che cosa farai il prossimo fine settimana?",
+     "labelFrom": "paper",
+     "max": 5,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "5"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "range": "1"
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p8",
+     "label": "(b) Che cosa ti piace fare con i tuoi amici durante il fine settimana?",
+     "labelFrom": "paper",
+     "max": 5,
+     "bands": [
+      {
+       "label": "Complete and accurate communication and development of point",
+       "range": "5"
+      },
+      {
+       "label": "Satisfactory communication and development of point",
+       "range": "2"
+      },
+      {
+       "label": "Poor to fair communication and development of point, some content conveyed",
+       "range": "1"
+      },
+      {
+       "label": "No message communicated / inadequate / incomprehensible to Italian monoglot",
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 20,
+     "bands": [
+      {
+       "label": [
+        "Excellent level of vocabulary, possibly including",
+        "idiomatic Italian, demonstrates a variety and range of vocabulary in expression"
+       ],
+       "range": "16-20",
+       "guidance": [
+        "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+        "Few / very few grammatical errors / spelling mistakes",
+        "Basic grammatical rules must be respected throughout",
+        "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+       ]
+      },
+      {
+       "label": "Very good vocabulary",
+       "range": "10-15",
+       "guidance": [
+        "Verbs and tenses sometimes wrong",
+        "Some grammatical / spelling mistakes",
+        "Produces more than lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Reasonably good vocabulary",
+       "range": "5-9",
+       "guidance": [
+        "Verbs and tenses often incorrect",
+        "Many grammatical / spelling mistakes",
+        "Produces some lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Poor to limited vocabulary",
+       "range": "1-4",
+       "guidance": [
+        "Possible to extract some meaning"
+       ]
+      },
+      {
+       "label": "Incomprehensible, nothing communicated",
+       "range": "0",
+       "guidance": []
+      }
+     ],
+     "lower": {
+      "label": "Content mark ≤ 15",
+      "rule": "Content mark ≤ 15",
+      "max": 10,
+      "bands": [
+       {
+        "label": [
+         "Excellent level of vocabulary, possibly including",
+         "idiomatic Italian, demonstrates a variety and range of vocabulary in expression"
+        ],
+        "range": "9-10",
+        "guidance": [
+         "Few / very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+         "Few / very few grammatical errors / spelling mistakes",
+         "Basic grammatical rules must be respected throughout",
+         "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation"
+        ]
+       },
+       {
+        "label": "Very good vocabulary",
+        "range": "7-8",
+        "guidance": [
+         "Verbs and tenses sometimes wrong",
+         "Some grammatical / spelling mistakes",
+         "Produces more than lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Reasonably good vocabulary",
+        "range": "5-6",
+        "guidance": [
+         "Verbs and tenses often incorrect",
+         "Many grammatical / spelling mistakes",
+         "Produces some lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Poor to limited vocabulary",
+        "range": "1-4",
+        "guidance": [
+         "Possible to extract some meaning"
+        ]
+       },
+       {
+        "label": "Incomprehensible, nothing communicated",
+        "range": "0",
+        "guidance": []
+       }
+      ],
+      "contentCriteria": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8"
+      ],
+      "contentAtMost": 15
+     }
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Fill in the following form for an annual subscription to an Italian magazine in ITALIAN."
+   ],
+   "source": "q18",
+   "topic": "0-11",
+   "marks": 12,
+   "schemePage": 16,
+   "rows": [
+    {
+     "t": "parts",
+     "v": "Question 18",
+     "parts": [
+      {
+       "v": "Nome",
+       "m": 1
+      },
+      {
+       "v": "Cognome",
+       "m": 1
+      },
+      {
+       "v": "Numero di telefono",
+       "m": 1
+      },
+      {
+       "v": "Data di nascita",
+       "m": 1
+      },
+      {
+       "v": "Email",
+       "m": 1
+      },
+      {
+       "v": "Nazionalità",
+       "m": 1
+      },
+      {
+       "v": "Materie Preferite",
+       "m": 2,
+       "steps": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "v": "Personalità",
+       "m": 2,
+       "steps": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "v": "Tempo Libero",
+       "m": 2,
+       "steps": [
+        0,
+        1,
+        2
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -588,19 +588,19 @@
     "refsHash": "96863bec29f12acf"
   },
   "jc-italian": {
-    "cards": 54,
-    "contentHash": "202b6da09cf6e1fd",
-    "coveragePct": 60.3,
-    "covered": 91,
+    "cards": 81,
+    "contentHash": "63f5956309d0d56e",
+    "coveragePct": 58.7,
+    "covered": 131,
     "excluded": 0,
-    "leaves": 151,
-    "open": 60,
+    "leaves": 223,
+    "open": 92,
     "orphans": 0,
     "papers": {
-      "count": 2,
-      "hash": "7701e874dcfe22c4"
+      "count": 3,
+      "hash": "badeda5f88f9f579"
     },
-    "refsHash": "025e6c5efff4fd0e"
+    "refsHash": "8a71aa2e5a61cea3"
   },
   "jc-mathematics": {
     "cards": 308,

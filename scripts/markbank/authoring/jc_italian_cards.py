@@ -60,7 +60,7 @@ STOP = {'the', 'a', 'an', 'of', 'to', 'in', 'and', 'or', 'by', 'for', 'what', 'w
         'come', 'qual', 'dove', 'tua', 'tuo', 'hai', 'sono'}
 
 
-PART = re.compile(r'([a-h])(?:\((i|ii|iii|iv)\))?')
+PART = re.compile(r'([a-h])(?:\((i|ii|iii|iv|v|vi|vii)\))?')   # 2024 Q17(a) runs to (vii)
 
 
 def part_key(p):
@@ -278,15 +278,17 @@ def build(year):
                         row['contextNote'] = '; '.join(lifted(x, 'scheme', f'{cid} scheme note') for x in r['schemeNote'])
                     rows.append(row)
                 elif r['t'] == 'parts':
-                    # More marked lines than a card's six fixed rows (2026 Q15's seven blanks, 2 marks each): one
-                    # criterion row under the scheme's own heading, each line a part on 0 or its marks, in the
-                    # order the paper prints the blanks. The row's steps are every sum the parts can make.
+                    # More marked lines than a card's six fixed rows (2024 Q18's nine form fields): one criterion
+                    # row under the scheme's own heading, each line a part on 0 or its marks, in the order the paper
+                    # prints them. The row's steps are every sum the parts can make.
                     head = lifted(r['v'], 'scheme', f'{cid} criterion')
+                    # A field the scheme pays "2 marks ... (1 each)" (2024 Q18's two favourite subjects) is a part on
+                    # 0, 1 or 2: its printed steps, given as 'steps'.
                     lines = [{'id': f'p{j}', 'verbatim': lifted(p['v'], 'scheme', f'{cid} part'), 'marks': p['m'],
-                              'permittedMarks': [0, p['m']]} for j, p in enumerate(r['parts'], 1)]
+                              'permittedMarks': p.get('steps', [0, p['m']])} for j, p in enumerate(r['parts'], 1)]
                     sums = {0}
                     for p in lines:
-                        sums |= {s + p['marks'] for s in sums}
+                        sums = {s + k for s in sums for k in p['permittedMarks']}
                     rows.append({'id': rid, 'kind': 'criterion', 'verbatim': head, 'marks': sum(p['marks'] for p in lines),
                                  'permittedMarks': sorted(sums), 'parts': lines})
                 else:

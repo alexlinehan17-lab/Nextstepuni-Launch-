@@ -38,7 +38,10 @@ counts them like every other printed ask; they wait, open, for recordings.
 
 Wingdings: the paper prints its tick as Wingdings 0xFC ("Tick (\u2713) the correct
 box"). The text layer carries it as U+F0FC; it is read as U+2713, which is what
-the page shows. Any OTHER Wingdings glyph stops the reader. The emoji in a
+the page shows. The 2024 paper sets the same tick in Wingdings 2 at 0x50 ("P"),
+carried as U+F050 in a Wingdings2 font (looked at: p3 and p17, "Tick (\u2713)"); it
+is read as U+2713 too, and only in that font. Any OTHER Wingdings glyph stops
+the reader. The emoji in a
 text conversation (2026 Q13, Q14: U+2639, U+1F60A, set in Segoe UI Emoji) are
 real characters in the text layer and are read as they are.
 
@@ -57,14 +60,16 @@ SUBJECT = 'jc-italian'
 LEVEL = 'common'
 LEVEL_TOKEN = {'common': 'cl'}
 WINGDINGS = {0xF0FC: '✓'}
+WINGDINGS2 = {0xF050: '✓'}
 WHITE = 0xFFFFFF
 
 SECTION = re.compile(r'^Section ([ABC])$')
 SECTION_MARKS = re.compile(r'^(\d+) marks$')
+SECTION_ONE_LINE = re.compile(r'^Section ([ABC]) (.+?) (\d+) marks$')   # 2024 p9: the banner on one line
 QUESTION = re.compile(r'^Question (\d{1,2})$')
 LABEL = re.compile(r'^\(([a-h])\)\s*(.*)$')
-ROMAN = re.compile(r'^\((i|ii|iii|iv)\)\s*(.*)$')
-LETTER_ROMAN = re.compile(r'^\(([a-h])\)\s*\((i|ii|iii|iv)\)\s*(.*)$')   # 2026 Q6 "(a) (i) Why can't Angela ..."
+ROMAN = re.compile(r'^\((i|ii|iii|iv|v|vi|vii)\)\s*(.*)$')   # 2024 Q17(a) runs to (vii)
+LETTER_ROMAN = re.compile(r'^\(([a-h])\)\s*\((i|ii|iii|iv|v|vi|vii)\)\s*(.*)$')   # 2026 Q6 "(a) (i) Why can't Angela ..."
 GRID_LABEL = re.compile(r'^\([a-h]\)$')   # a bare letter: an answer grid's label
 GIVEN = re.compile(r'^(\d{1,2}|[A-H])$')   # a printed answer in an answer grid's box
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
@@ -101,7 +106,11 @@ def span_text(span):
     out = []
     for ch in span['chars']:
         code = ord(ch['c'])
-        if 'Wingdings' in span['font']:
+        if 'Wingdings2' in span['font'].replace(' ', ''):
+            if code not in WINGDINGS2:
+                raise SystemExit(f'unread Wingdings 2 glyph U+{code:04X} at {[round(v) for v in ch["bbox"]]}')
+            out.append(WINGDINGS2[code])
+        elif 'Wingdings' in span['font']:
             if code not in WINGDINGS:
                 raise SystemExit(f'unread Wingdings glyph U+{code:04X} at {[round(v) for v in ch["bbox"]]}')
             out.append(WINGDINGS[code])
@@ -174,6 +183,11 @@ def census(year, level=LEVEL):
         lines = page_lines(doc, pno)
         for i, line in enumerate(lines):
             same_row = [l for l in lines if l is not line and abs(l.y0 - line.y0) < 4]
+            m = SECTION_ONE_LINE.match(line.text)
+            if m and line.bold and line.x0 < MARGIN:
+                section = m.group(1)
+                sections[section] = {'marks': int(m.group(3)), 'page': pno, 'name': m.group(2)}
+                continue
             m = SECTION.match(line.text)
             if m and line.bold and line.x0 < MARGIN:
                 section = m.group(1)
