@@ -176,7 +176,7 @@ class JcEngineeringCensusTest(unittest.TestCase):
     def test_2024_build_matches_the_authored_deck(self):
         _, cards, refusals = C.build(2024)
         self.assertEqual(refusals, [])
-        self.assertEqual(len(cards), 49)
+        self.assertEqual(len(cards), 48)
         self.assertEqual([sum(c['totalMarks'] for c in cards if c['section'] == f'Q{q}') for q in (1, 2, 3, 4)],
                          [29, 32, 31, 28])
         deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-engineering.json')))
@@ -196,6 +196,46 @@ class JcEngineeringCensusTest(unittest.TestCase):
         for tamper in (hawk, energy):
             self.assertTrue(build_tampered(2024, tamper), tamper.__name__)
 
+
+    # 2023 sets Q3(c)'s romans on the same line as the ask beside them, (iii) and (iv) after (i) and (ii): before the
+    # reader split those lines it read 2023 as 50 parts. The same rule finds 2022 Q3(e)(ii) and (iii).
+    def test_2023_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_engineering('jc-engineering', 2023, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 55)
+        self.assertEqual([sum(1 for k in keys if k[0] == q) for q in (1, 2, 3, 4)], [12, 15, 10, 18])
+        self.assertEqual(sorted(r for k, l, r in keys if (k, l) == (3, 'c')), ['i', 'ii', 'iii', 'iv', 'v', 'vi'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2023-cl-paper.pdf'))
+        keys, _, _, total = census_jc_engineering('jc-engineering', 2022, 'common')
+        self.assertEqual((len(keys), total), (46, 120))
+        self.assertEqual(sorted(r for k, l, r in keys if (k, l) == (3, 'e')), ['i', 'ii', 'iii'])
+
+    def test_2023_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2023)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 51)
+        self.assertEqual([sum(c['totalMarks'] for c in cards if c['section'] == f'Q{q}') for q in (1, 2, 3, 4)],
+                         [30, 35, 25, 30])
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-engineering.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2023], sorted(cards, key=lambda c: c['id']))
+        terms = next(c for c in cards if c['id'].endswith('2023-cl-q3-a'))
+        self.assertEqual([r['verbatim'].split(' — ')[1] for r in terms['rows']],
+                         ['Hybrid vehicle', 'Cargo', 'Carbon footprint', 'Solar power'])
+
+    # 2023's scheme ticks in blue (0, 102, 255), not black: the reader takes a pixel dark in any channel, so a moved
+    # tick, a moved ring or a swapped word is refused there as on the black-ticked years.
+    def test_2023_an_answer_the_scheme_does_not_mark_is_refused(self):
+        def tick(sit):
+            card(sit, 1, ['e-i'])['tick']['says'] = ['tick', None, None]
+        def joined(sit):
+            card(sit, 4, ['e-iii', 'e-iv'])['tick']['says'] = [None, 'tick', None]
+        def ring(sit):
+            card(sit, 4, ['d-iii'])['tick']['says'] = ['Copper and tin']
+        def words(sit):
+            card(sit, 3, ['a'])['tick']['says'] = ['Cargo', 'Hybrid vehicle', 'Carbon footprint', 'Solar power']
+        for tamper in (tick, joined, ring, words):
+            self.assertTrue(build_tampered(2023, tamper), tamper.__name__)
 
 if __name__ == '__main__':
     unittest.main()

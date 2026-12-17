@@ -11,6 +11,12 @@
     "q2": [
       "Engineering has been instrumental in progressing the standards achieved within sports and plays a crucial role in assisting in the fairest outcome of sporting results."
     ],
+    "q2c": [
+      "Tennis racket strings are made from nylon."
+    ],
+    "q2d": [
+      "LED’s, often used to indicate serve speeds, have polarity (positive and negative leg)."
+    ],
     "q3": [
       "With the help of Engineering over the past century, cars have been transformed in terms of appearance, materials and drive systems."
     ],
@@ -32,6 +38,11 @@
     ],
     "q4a": [
       "Many types of renewable energies and technologies have been promoted in Ireland in recent years."
+    ],
+    "q4a-technologies": [
+      "1) Wind Turbines",
+      "2) Battery operated devices",
+      "3) Solar Panels."
     ],
     "q4b": [
       "Battery operated equipment is frequently used by engineers and construction workers."
@@ -1123,7 +1134,9 @@
       "topic": "jc-engineering-0-0",
       "concept": "nylon-applications",
       "about": "Other uses of nylon.",
-      "stem": [],
+      "stem": [
+        "q2c"
+      ],
       "text": [
         "Identify two other applications of Nylon."
       ],
@@ -1260,7 +1273,9 @@
       "topic": "jc-engineering-0-0",
       "concept": "led-applications",
       "about": "Other uses of LEDs.",
-      "stem": [],
+      "stem": [
+        "q2d"
+      ],
       "text": [
         "Outline two other applications of an LED."
       ],
@@ -1977,7 +1992,8 @@
       "about": "Another renewable energy and a use of it.",
       "stem": [
         "q4",
-        "q4a"
+        "q4a",
+        "q4a-technologies"
       ],
       "text": [
         "Name one other type of renewal energy and give an example of its use."
@@ -2136,17 +2152,19 @@
     {
       "q": 4,
       "parts": [
-        "c-ii"
+        "c-ii",
+        "c-iii"
       ],
       "topic": "jc-engineering-0-0",
-      "concept": "tempering",
-      "about": "Reducing the brittleness of hardened steel.",
+      "concept": "tempering-and-heat-treatments",
+      "about": "Reducing the brittleness of hardened steel, and other heat treatment processes.",
       "stem": [
         "q4c"
       ],
       "text": [
-        "Hardened steel can be very brittle.",
-        "Identify and explain one process that could be used to reduce some of the brittleness caused by the hardening process."
+        "(ii) Hardened steel can be very brittle.",
+        "Identify and explain one process that could be used to reduce some of the brittleness caused by the hardening process.",
+        "(iii) Name two other heat treatment processes."
       ],
       "sources": [
         "4c"
@@ -2168,30 +2186,7 @@
             ]
           },
           "openList": true
-        }
-      ],
-      "schemePages": [
-        18
-      ]
-    },
-    {
-      "q": 4,
-      "parts": [
-        "c-iii"
-      ],
-      "topic": "jc-engineering-0-0",
-      "concept": "heat-treatment-processes",
-      "about": "Other heat treatment processes.",
-      "stem": [
-        "q4c"
-      ],
-      "text": [
-        "Name two other heat treatment processes."
-      ],
-      "sources": [
-        "4c"
-      ],
-      "rows": [
+        },
         {
           "kind": "anyN",
           "verbatim": "Other heat treatment processes",

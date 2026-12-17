@@ -38,7 +38,8 @@ const byId = (id: string) => authored.find(card => card.id === `${SUBJECT}-${id}
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 57, questions: [26, 32, 31, 31] },
   2025: { cards: 51, questions: [29, 29, 35, 27] },
-  2024: { cards: 49, questions: [29, 32, 31, 28] },
+  2024: { cards: 48, questions: [29, 32, 31, 28] },
+  2023: { cards: 51, questions: [30, 35, 25, 30] },
 };
 
 describe('Junior Cycle Engineering deck', () => {
@@ -64,10 +65,18 @@ describe('Junior Cycle Engineering deck', () => {
   // Q3(d)(ii) draws the symbol for "the named logic gate", the one named in Q3(d)(i). 2025 Q1(a)(ii) gives a reason
   // for "your chosen material", named in Q1(a)(i), and 2025 Q2(e)(ii) explains "the material you selected in (e)(i)".
   // 2024 Q1(e)(ii) bends Part X, whose material Q1(e)(i) chooses, and 2024 Q2(e)(ii)–(iii) give the material and
-  // finish of "this storage unit", the one designed in Q2(e)(i).
+  // finish of "this storage unit", the one designed in Q2(e)(i); 2024 Q4(c)(iii) names "two other heat treatment
+  // processes", other than the one (c)(ii) gives (desk, 17 Dec 2026). 2023 Q2(d)(ii) names the material of "the base"
+  // (d)(i) designs, Q4(a)(iv) gives an application of "the mechanism selected" in (a)(iii), Q4(b)(iii) draws "this
+  // logic gate", named in (b)(ii), and Q4(e)(iv) works out a speed with "the correct gear ratio" ticked in (e)(iii).
   const JOINED: Record<string, string> = {
+    'jc-engineering-2023-cl-q2-d-i-ii': '2023 CL Q2(d)(i)–(ii)',
+    'jc-engineering-2023-cl-q4-a-iii-iv': '2023 CL Q4(a)(iii)–(iv)',
+    'jc-engineering-2023-cl-q4-b-ii-iii': '2023 CL Q4(b)(ii)–(iii)',
+    'jc-engineering-2023-cl-q4-e-iii-iv': '2023 CL Q4(e)(iii)–(iv)',
     'jc-engineering-2024-cl-q1-e-i-ii': '2024 CL Q1(e)(i)–(ii)',
     'jc-engineering-2024-cl-q2-e-i-ii-iii': '2024 CL Q2(e)(i)–(iii)',
+    'jc-engineering-2024-cl-q4-c-ii-iii': '2024 CL Q4(c)(ii)–(iii)',
     'jc-engineering-2025-cl-q1-a-i-ii': '2025 CL Q1(a)(i)–(ii)',
     'jc-engineering-2025-cl-q2-e-i-ii': '2025 CL Q2(e)(i)–(ii)',
     'jc-engineering-2026-cl-q1-b-i-ii': '2026 CL Q1(b)(i)–(ii)',
@@ -88,6 +97,11 @@ describe('Junior Cycle Engineering deck', () => {
   it('a printed choice is offered as printed', () => {
     const choices = Object.fromEntries(authored.filter(card => card.questionChoices).map(card => [card.id, card.questionChoices]));
     expect(choices).toEqual({
+      'jc-engineering-2023-cl-q1-e-i': ['Load', 'Fulcrum', 'Effort'],
+      'jc-engineering-2023-cl-q2-c-iii': ['Iron and carbon', 'Copper and zinc', 'Iron and chromium'],
+      'jc-engineering-2023-cl-q2-e-ii': ['Ferrous metal', 'Non-ferrous metal'],
+      'jc-engineering-2023-cl-q4-b-i': ['Input device', 'Output device', 'Process device'],
+      'jc-engineering-2023-cl-q4-d-iii': ['Copper and tin', 'Lead and tin', 'Copper and zinc', 'Iron and carbon'],
       'jc-engineering-2025-cl-q1-c-iii': ['Compression Force', 'Tension Force', 'Shear Force'],
       'jc-engineering-2025-cl-q3-c-i': ['Acrylic', 'Copper', 'Alloy Steel', 'Lead'],
       'jc-engineering-2025-cl-q4-c-iii': ['Electrical energy to chemical energy', 'Mechanical energy to electrical energy', 'Kinetic energy to mechanical energy'],
@@ -104,6 +118,7 @@ describe('Junior Cycle Engineering deck', () => {
   // 2025 Q2(e)(i) ticks one of three printed polymers and is joined to (ii).
   it('a table the scheme fills in a picture is answered by that picture', () => {
     const said: Record<string, RegExp> = {
+      '2023-cl-q3-a': /power: Hybrid vehicle\..*vehicle: Cargo\..*period: Carbon footprint\..*electrical power: Solar power\.$/,
       '2024-cl-q2-a': /Hawk-Eye camera: Input\. Viewing screen: Output\. Triangulation metric software: Process\.$/,
       '2024-cl-q4-a-i': /Kinetic Energy to Electrical Energy: 1\) Wind Turbines\..*Light Energy to Electrical Energy: 3\) Solar Panels\..*Chemical Energy to Electrical Energy: 2\) Battery operated devices\.$/,
       '2025-cl-q3-a': /pass through: Transparency\..*wear: Hardness\..*compressed: Elasticity\..*impact: Toughness\.$/,
@@ -111,6 +126,7 @@ describe('Junior Cycle Engineering deck', () => {
       '2026-cl-q4-b-iii': /headlight: Output\. Push-button ignition: Input\. Anti-theft alarm: Output\.$/,
     };
     const heads: Record<string, string[]> = {
+      '2023-cl-q3-a': ['Solar power', 'Cargo', 'Hybrid vehicle', 'Carbon footprint'],
       '2024-cl-q2-a': ['Input', 'Process', 'Output'],
       '2024-cl-q4-a-i': ['1) Wind Turbines', '2) Battery operated devices', '3) Solar Panels'],
       '2025-cl-q3-a': ['Hardness', 'Toughness', 'Transparency', 'Elasticity'],
@@ -132,8 +148,17 @@ describe('Junior Cycle Engineering deck', () => {
     expect(byId('2025-cl-q2-e-i-ii').partChoices).toEqual([
       { part: 'e-i', options: ['Acrylic', 'Polyethylene', 'Bakelite'] }, { part: 'e-ii', options: [] },
     ]);
+    // 2023 Q4(a)(iii) rings one of four printed mechanisms and Q4(e)(iii) ticks one of three gear ratios.
+    expect(byId('2023-cl-q4-a-iii-iv').partChoices).toEqual([
+      { part: 'a-iii', options: ['Pulley and belt', 'Crank and slider', 'Ratchet and pawl', 'Rack and pinion'] },
+      { part: 'a-iv', options: [] },
+    ]);
+    expect(byId('2023-cl-q4-e-iii-iv').partChoices).toEqual([
+      { part: 'e-iii', options: ['1:2', '2:1', '1:4'] }, { part: 'e-iv', options: [] },
+    ]);
     expect(authored.filter(card => card.partChoices).map(card => card.id.replace(`${SUBJECT}-`, '')).sort())
-      .toEqual(['2025-cl-q2-e-i-ii', '2026-cl-q1-b-i-ii', ...Object.keys(heads)].sort());
+      .toEqual(['2023-cl-q4-a-iii-iv', '2023-cl-q4-e-iii-iv', '2025-cl-q2-e-i-ii', '2026-cl-q1-b-i-ii',
+        ...Object.keys(heads)].sort());
     expect(authored.filter(card => card.practiceNotes)).toEqual([]);  // 2026 and 2025 ask for no notes and sketches
   });
 
@@ -147,6 +172,8 @@ describe('Junior Cycle Engineering deck', () => {
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
     expect(keyed.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2023-cl-q2-c-iv', '2023-cl-q2-d-i-ii', '2023-cl-q2-e-iv', '2023-cl-q3-a', '2023-cl-q3-c-ii', '2023-cl-q3-e',
+      '2023-cl-q4-b-ii-iii', '2023-cl-q4-c-i',
       '2024-cl-q1-e-iv', '2024-cl-q2-a', '2024-cl-q2-d-ii', '2024-cl-q2-e-i-ii-iii', '2024-cl-q3-c-i', '2024-cl-q3-d-ii',
       '2024-cl-q4-a-i',
       '2025-cl-q1-d-ii', '2025-cl-q2-f-ii', '2025-cl-q3-a', '2025-cl-q3-g-ii', '2025-cl-q3-g-iii',
@@ -169,6 +196,8 @@ describe('Junior Cycle Engineering deck', () => {
     expect(figures[byId('2025-cl-q4-b-i').figureKey!].alt).toMatch(/Resistor: 2\. Transistor: 5\. DC Generator: 1\. Light Emitting Diode: 3\.$/);
     expect(figures[byId('2025-cl-q3-g-ii').figureKey!].alt).toMatch(/Input 1 1 and Input 2 1: Output 1\.$/);
     expect(figures[byId('2025-cl-q3-g-iii').figureKey!].alt).toMatch(/Input 0: Output 1\. Input 1: Output 0\.$/);
+    expect(figures[byId('2023-cl-q3-e').figureKey!].alt).toMatch(/Wind energy: 4,.*Geothermal energy: 3,.*Hydro energy: 2,.*Biomass energy: 1,/);
+    expect(figures[byId('2023-cl-q4-b-ii-iii').figureKey!].alt).toMatch(/Input 1 0 and Input 2 1: Output 0\. Input 1 1 and Input 2 1: Output 1\.$/);
     expect(figures[byId('2024-cl-q3-d-ii').figureKey!].alt).toMatch(/Input A 1, Input B 0, Input C 1: Output 1\..*Input A 1, Input B 1, Input C 1: Output 1\.$/);
   });
 
@@ -187,11 +216,20 @@ describe('Junior Cycle Engineering deck', () => {
     expect(steps('2025-cl-q4-a-ii')).toEqual([[0, 1, 2, 3, 4, 5]]);    // "Design and rendered sketch", 5 marks
     expect(steps('2025-cl-q4-b-i')).toEqual([[0, 1, 2, 3, 4]]);        // "Match four @ 1 mark each"
     expect(steps('2024-cl-q1-e-iv')).toEqual([[0, 1, 2, 3]]);          // "Draw Elevation @ 3 marks"
+    expect(steps('2023-cl-q2-c-iv')).toEqual([[0, 1, 2, 3]]);          // "Match @ 1 mark each", three signs
+    expect(steps('2023-cl-q2-d-i-ii')[0]).toEqual([0, 1, 2, 3, 4]);    // "Design & sketch @ 4 marks"
+    expect(steps('2023-cl-q2-e-iv')).toEqual([[0, 1, 2, 3]]);          // "Correct colour @ 1 mark each", three terminals
+    expect(steps('2023-cl-q3-c-ii')).toEqual([[0, 1, 2]]);             // "Two labels @ 1 mark each"
+    expect(steps('2023-cl-q3-e')).toEqual([[0, 2, 4, 6]]);             // "Match three sources @ 6 marks", 2 a match
+    expect(steps('2023-cl-q4-b-ii-iii').filter(Boolean)).toEqual([[0, 1, 2, 3]]);  // "Complete table @ 3 marks", three rows
+    expect(steps('2023-cl-q4-c-i')).toEqual([[0, 1, 2, 3]]);           // "Design & sketch @ 3 marks"
     expect(steps('2024-cl-q2-e-i-ii-iii')[0]).toEqual([0, 1, 2, 3]);   // "Design and Sketch @ 3 marks"
     expect(steps('2024-cl-q3-c-i')).toEqual([[0, 1, 2, 3]]);           // "Rendered sketch @ 3 marks"
     expect(steps('2024-cl-q3-d-ii')).toEqual([[0, 1, 2, 3, 4]]);       // "Complete truth table @ 4 marks", four rows
     const stepped = authored.flatMap(card => (card.rows ?? []).filter(row => row.permittedMarks).map(() => card.id));
     expect(stepped.sort()).toEqual([
+      '2023-cl-q2-c-iv', '2023-cl-q2-d-i-ii', '2023-cl-q2-e-iv', '2023-cl-q3-c-ii', '2023-cl-q3-e',
+      '2023-cl-q4-b-ii-iii', '2023-cl-q4-c-i',
       '2024-cl-q1-e-iv', '2024-cl-q2-e-i-ii-iii', '2024-cl-q3-c-i', '2024-cl-q3-d-ii',
       '2025-cl-q1-d-ii', '2025-cl-q2-f-ii', '2025-cl-q3-g-ii', '2025-cl-q3-g-iii', '2025-cl-q4-a-ii', '2025-cl-q4-b-i',
       '2026-cl-q2-e-v', '2026-cl-q3-f', '2026-cl-q4-a-ii', '2026-cl-q4-e-i',

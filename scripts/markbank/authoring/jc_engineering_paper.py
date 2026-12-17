@@ -21,6 +21,12 @@ after the last question ("Additional writing space") and the acknowledgements ("
 Twice-column parts: 2026 Q3(d) prints (i) at the left and (ii) at x 372 on the same row, each with its words under it
 (x 104 and x 400). A roman in RIGHT_ROMAN_X opens a right-hand part; plain lines in its own column (its first words'
 x, give or take 3 points) are its words, and the left part keeps the lines at the left.
+2023 Q3(c) sets the same row with spaces, in one text line: "Explain the meaning of the term LED.          (ii)     Label
+the positive leg ..." (plain, the roman at x 323, its words at x 341 and "of the LED shown." under them). The reader
+cuts such a line at the roman (MIDLINE: words, four or more spaces, a roman) into the left words, the roman and its
+words, each at its own printed x. A plain roman right of TEXT_X opens a right-hand part only when it is the next one
+under its letter; its words are the plain lines at its words' x (within BESIDE_X). 2022 Q3(e) prints (ii) at x 344 on
+its own beside (i), and reads the same way.
 
 The SEC's font sets its ligatures on code points of their own (Ɵ ti, Ʃ tt, ƫ tti, ƞ tf, Ō ft, and the Latin ligatures
 ﬀ ﬁ ﬂ ﬃ): they are read back as letters. Every line is folded: the SEC sets non-breaking spaces between words.
@@ -48,6 +54,8 @@ FOOTER_Y = 770
 COLUMN_X = 365             # the right-hand column of a two-column page (paper and scheme) starts here
 SCHEME_COLUMNS = ('<!-- jc-engineering columns -->', '<!-- /jc-engineering columns -->')
 ROW_Y = 3                  # lines this close vertically are one printed row
+BESIDE_X = 10              # a line under a beside-roman's words; a line's x counts its leading spaces (2023: 341 vs 349)
+MIDLINE = re.compile(r'^(.*[A-Za-z]{2}.*?\S)(\s{4,})(\((?:i|ii|iii|iv|v|vi)\))(\s+)(\S.*)$')  # 2023 Q3(c)(i) | (ii)
 END = ('Additional writing space', 'Question 1 images', 'Acknowledgements')
 LABEL = re.compile(r"^[A-Z][A-Za-z/’' -]{0,30}( \d)?:$")
 LIGATURES = {'Ɵ': 'ti', 'Ʃ': 'tt', 'ƫ': 'tti', 'ƞ': 'tf', 'Ō': 'ft', 'ﬀ': 'ff', 'ﬁ': 'fi', 'ﬂ': 'fl', 'ﬃ': 'ffi',
@@ -119,10 +127,20 @@ def lines(year, level=LEVEL):
                     x, y = line['bbox'][0], line['bbox'][1]
                     if y > FOOTER_Y:
                         continue
-                    text = fold(''.join(s['text'] for s in line['spans']))
+                    raw = ''.join(s['text'] for s in line['spans'])
+                    text = fold(raw)
                     # A part marker set on one line with its ask ("(ii) State one other example ...") is bold and its
                     # ask is not: the line's first span decides.
                     bold = bool(spans[0]['flags'] & 16 or 'Bold' in spans[0]['font'])
+                    m = MIDLINE.match(raw)
+                    if m:
+                        # Two parts on one printed row, set apart with spaces: each piece at its own x.
+                        xs = char_xs(page, line)
+                        at_roman = len(m.group(1)) + len(m.group(2))
+                        at_words = at_roman + len(m.group(3)) + len(m.group(4))
+                        for piece, px in ((m.group(1), x), (m.group(3), xs[at_roman]), (m.group(5), xs[at_words])):
+                            out.append((pno, round(px), round(y), bold, fold(piece)))
+                        continue
                     out.append((pno, round(x), round(y), bold, text))
     out.sort(key=lambda t: (t[0], t[2], t[1]))
     # One printed row, left to right: a marker and its ask's first words can sit a point or two apart in y.
@@ -135,6 +153,19 @@ def lines(year, level=LEVEL):
     if row:
         rows.append(sorted(row, key=lambda u: u[1]))
     return [t for r in rows for t in r]
+
+
+def char_xs(page, line):
+    """The left x of every character of a 'dict' line, in the order of its text (read from the same line's 'rawdict'
+    characters, so an index into the line's text is an index here)."""
+    y = line['bbox'][1]
+    for block in page.get_text('rawdict', clip=fitz.Rect(line['bbox']))['blocks']:
+        for ln in block.get('lines', []):
+            if abs(ln['bbox'][1] - y) < 0.5:
+                xs = [c['bbox'][0] for s in ln['spans'] for c in s['chars']]
+                if len(xs) == len(''.join(s['text'] for s in line['spans'])):
+                    return xs
+    raise AssertionError(f'page {page.number + 1}: no characters for the line at y {y:.1f}')
 
 
 def cover_total(year, level=LEVEL):
@@ -200,14 +231,27 @@ def summary(year, level=LEVEL):
             if m.group(2):
                 nodes[right[0]]['text'].append(m.group(2))
             continue
+        if m and not bold and not m.group(2) and x > TEXT_X and letter and roman and not right and \
+                m.group(1) == NEXT_ROMAN[roman]:
+            # A plain roman beside the left part on its row (2022 Q3(e)(ii); 2023 Q3(c)(ii), cut by MIDLINE): its
+            # words are the plain lines at its words' x; the left part keeps the lines at the left.
+            right = [(q, letter, m.group(1)), None, 'beside']
+            node(right[0], pno)
+            continue
         if right and not bold and not LABEL.match(text) and x > RIGHT_ROMAN_X[1] and \
                 (right[1] is None or abs(x - right[1]) <= 3):
             right[1] = right[1] or x
             nodes[right[0]]['text'].append(text)
             continue
+        if right and len(right) > 2 and not bold and not LABEL.match(text) and x > TEXT_X and \
+                (right[1] is None or abs(x - right[1]) <= BESIDE_X):
+            right[1] = right[1] or x
+            nodes[right[0]]['text'].append(text)
+            continue
         # 2022-2024 set the romans in plain Calibri ("(i)" at x 76-89); a plain line is a marker only when it is the
         # next roman under its letter, so an ask's words that open "(i) ..." are never taken for one.
-        if m and ROMAN_X[0] <= x <= ROMAN_X[1] and letter and (bold or m.group(1) == NEXT_ROMAN[roman]):
+        last = right[0][2] if right and len(right) > 2 else roman
+        if m and ROMAN_X[0] <= x <= ROMAN_X[1] and letter and (bold or m.group(1) == NEXT_ROMAN[last]):
             roman, right = m.group(1), None
             node((q, letter, roman), pno)
             if m.group(2):

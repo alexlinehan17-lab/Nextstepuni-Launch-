@@ -8784,6 +8784,7 @@
   "topicId": "jc-engineering-0-0",
   "conceptId": "jc-engineering-nylon-applications",
   "questionText": "Identify two other applications of Nylon.",
+  "stem": "Tennis racket strings are made from nylon.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -9019,6 +9020,7 @@
   "topicId": "jc-engineering-0-0",
   "conceptId": "jc-engineering-led-applications",
   "questionText": "Outline two other applications of an LED.",
+  "stem": "LED’s, often used to indicate serve speeds, have polarity (positive and negative leg).",
   "kind": "question",
   "totalMarks": 4,
   "tariffModel": {
@@ -10273,7 +10275,7 @@
   "topicId": "jc-engineering-0-0",
   "conceptId": "jc-engineering-other-renewable-energy",
   "questionText": "Name one other type of renewal energy and give an example of its use.",
-  "stem": "Engineers can help to tackle climate change, manage the environment and create a more sustainable way of living.\n\nMany types of renewable energies and technologies have been promoted in Ireland in recent years.",
+  "stem": "Engineers can help to tackle climate change, manage the environment and create a more sustainable way of living.\n\nMany types of renewable energies and technologies have been promoted in Ireland in recent years.\n\n1) Wind Turbines\n2) Battery operated devices\n3) Solar Panels.",
   "kind": "question",
   "totalMarks": 3,
   "tariffModel": {
@@ -10552,15 +10554,15 @@
   }
  },
  {
-  "id": "jc-engineering-2024-cl-q4-c-ii",
+  "id": "jc-engineering-2024-cl-q4-c-ii-iii",
   "subjectId": "jc-engineering",
   "year": 2024,
   "level": "common",
   "section": "Q4",
-  "questionRef": "2024 CL Q4(c)(ii)",
+  "questionRef": "2024 CL Q4(c)(ii)–(iii)",
   "topicId": "jc-engineering-0-0",
-  "conceptId": "jc-engineering-tempering",
-  "questionText": "Hardened steel can be very brittle.\nIdentify and explain one process that could be used to reduce some of the brittleness caused by the hardening process.",
+  "conceptId": "jc-engineering-tempering-and-heat-treatments",
+  "questionText": "(ii) Hardened steel can be very brittle.\nIdentify and explain one process that could be used to reduce some of the brittleness caused by the hardening process.\n(iii) Name two other heat treatment processes.",
   "stem": "The cutting disc shown is made from hardened steel with diamond particles bonded to the cutting surface.\nHeat treatment plays an important role in the manufacture of the cutting disc.",
   "sourceMaterial": {
    "kind": "source-illustration",
@@ -10584,7 +10586,7 @@
    "presentationNote": "The picture as the examination printed it, with its labels."
   },
   "kind": "question",
-  "totalMarks": 2,
+  "totalMarks": 4,
   "tariffModel": {
    "kind": "fixed"
   },
@@ -10608,59 +10610,7 @@
       "The hardened steel is gradually heated until a desired temper colour is achieved to strike the correct balance between hardness and toughness. The steel is then re-quenched at the desired tempered colour / temperature."
      ]
     }
-   }
-  ],
-  "schemePages": [
-   18
-  ],
-  "qa": {
-   "gates": [
-    "paper-text-lift",
-    "scheme-text-lift",
-    "printed-tariff"
-   ],
-   "humanReviewedBy": "agent-verified",
-   "humanReviewedAt": "2026-12-16"
-  }
- },
- {
-  "id": "jc-engineering-2024-cl-q4-c-iii",
-  "subjectId": "jc-engineering",
-  "year": 2024,
-  "level": "common",
-  "section": "Q4",
-  "questionRef": "2024 CL Q4(c)(iii)",
-  "topicId": "jc-engineering-0-0",
-  "conceptId": "jc-engineering-heat-treatment-processes",
-  "questionText": "Name two other heat treatment processes.",
-  "stem": "The cutting disc shown is made from hardened steel with diamond particles bonded to the cutting surface.\nHeat treatment plays an important role in the manufacture of the cutting disc.",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "Image",
-   "title": "Cutting Disc",
-   "pages": [
-    16
-   ],
-   "regions": [
-    {
-     "p": 16,
-     "r": [
-      0.6804,
-      0.0677,
-      0.8719,
-      0.2114
-     ]
-    }
-   ],
-   "attribution": "As printed in the SEC Junior Cycle Engineering 2024 Common Level paper — © State Examinations Commission.",
-   "presentationNote": "The picture as the examination printed it, with its labels."
-  },
-  "kind": "question",
-  "totalMarks": 2,
-  "tariffModel": {
-   "kind": "fixed"
-  },
-  "rows": [
+   },
    {
     "id": "other-heat-treatment-processes",
     "kind": "anyN",
@@ -10684,7 +10634,9 @@
    "gates": [
     "paper-text-lift",
     "scheme-text-lift",
-    "printed-tariff"
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
    ],
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"
@@ -10950,6 +10902,3606 @@
     "paper-text-lift",
     "scheme-text-lift",
     "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-a-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(a)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-dash-cam-advantage",
+  "questionText": "Outline one advantage of using a dash cam.",
+  "stem": "A dash cam for use in a car is shown opposite.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Dash cam",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.6132,
+      0.152,
+      0.8904,
+      0.3587
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage",
+    "kind": "anyN",
+    "verbatim": "Advantage",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "A dash cam can provide a digital record of any incident which may occur while driving. This may be helpful in the processing of any insurance claim."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-a-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(a)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-dash-cam-disadvantage",
+  "questionText": "Outline one disadvantage of using a dash cam.",
+  "stem": "A dash cam for use in a car is shown opposite.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Dash cam",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.6132,
+      0.152,
+      0.8904,
+      0.3587
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "disadvantage",
+    "kind": "anyN",
+    "verbatim": "Disadvantage",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "A dash cam could be a source of distraction while driving, which could be a trigger for an accident."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-b-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(b)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-drinking-straw-environment",
+  "questionText": "Select one of the drinking straws shown and explain how its use may impact negatively on the environment.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Paper drinking straw and stainless steel drinking straw",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.6451,
+      0.4893,
+      0.8904,
+      0.8717
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "selection",
+    "kind": "anyN",
+    "verbatim": "Selection",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Paper drinking straw"
+     ]
+    }
+   },
+   {
+    "id": "negative-impact",
+    "kind": "anyN",
+    "verbatim": "Negative impact",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Incorrect disposal of the paper straw may cause an increase in litter. The production of paper straws requires the cutting of trees, which is harmful to the environment."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-b-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(b)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-stainless-steel-properties",
+  "questionText": "State two properties of stainless steel.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Paper drinking straw and stainless steel drinking straw",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.6451,
+      0.4893,
+      0.8904,
+      0.8717
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "properties",
+    "kind": "anyN",
+    "verbatim": "Two properties",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Stainless steel has good resistance to Corrosion.",
+      "Stainless is a very strong, durable material With good resistance to wear."
+     ],
+     "perOptionSteps": [
+      2,
+      1
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-compression",
+  "questionText": "Explain the meaning of the term compression.",
+  "stem": "A compression spring is used in the 2023 Junior Cycle Engineering Project, as shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Compression spring",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.5931,
+      0.1532,
+      0.8803,
+      0.4762
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "Compression is the act of applying opposite pressing forces to force an object into a smaller space."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-compression-spring-application",
+  "questionText": "Identify one other application of a compression spring.",
+  "stem": "A compression spring is used in the 2023 Junior Cycle Engineering Project, as shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Compression spring",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.5931,
+      0.1532,
+      0.8803,
+      0.4762
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "application",
+    "kind": "anyN",
+    "verbatim": "Application",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "A compression spring is used in a click ball point pen (biro)."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-c-iii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(c)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-separator-mechanism",
+  "questionText": "Describe the function of the separator mechanism shown in the operation of the 2023 Junior Cycle Engineering Project.",
+  "stem": "A compression spring is used in the 2023 Junior Cycle Engineering Project, as shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Separator mechanism",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.6015,
+      0.5772,
+      0.8753,
+      0.8682
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "description",
+    "kind": "anyN",
+    "verbatim": "Description",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "The function of the separator Mechanism is to control the path of each marble around the machine. As a marble falls onto the separator mechanism it turns the marble into one path while closing the the other path. The next marble to drop is then turned into the alternative path. This sequence continues for every second marble."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-d-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(d)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-drones-in-farming",
+  "questionText": "Drones have an increasingly important role in smart farming.\nState two applications for a drone in farming.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drone",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6737,
+      0.1081,
+      0.9055,
+      0.2577
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "applications",
+    "kind": "anyN",
+    "verbatim": "Two applications",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Drone technology can be used to provide additional security monitoring of a farm.",
+      "Drone technology can be used to deploy materials to remote / inaccessible parts of a farm."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-d-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(d)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-3d-printing-drone-parts",
+  "questionText": "Explain why 3D printing is suitable for the manufacture of drone parts.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "3D printed drone parts",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6619,
+      0.2945,
+      0.8971,
+      0.4264
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "3D printing is an additional manufacturing process that results in little manufacturing waste. 3D printing is suitable for the manufacture of light complex plastic parts such as those found in a drone."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-e-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(e)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-pulley-as-fulcrum",
+  "questionText": "Tick the term which best describes the function of the pulley wheel in the gym machine shown.\nLoad\nFulcrum\nEffort",
+  "questionChoices": [
+   "Load",
+   "Fulcrum",
+   "Effort"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Gym machine with pulley wheel",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6367,
+      0.4632,
+      0.9072,
+      0.7132
+     ],
+     "h": [
+      [
+       0.6351,
+       0.6033,
+       0.709,
+       0.7138
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "fulcrum",
+    "kind": "criterion",
+    "verbatim": "Fulcrum",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-e-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(e)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-pulley-wheel-purpose",
+  "questionText": "Explain why a pulley wheel is used in the gym machine shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Gym machine with pulley wheel",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6367,
+      0.4632,
+      0.9072,
+      0.7132
+     ],
+     "h": [
+      [
+       0.6351,
+       0.6033,
+       0.709,
+       0.7138
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "The pulley ensures that the machine cable moves freely, due to reduced friction, when the operator pulls the cable to lift the weights."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q1-e-iii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1(e)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-lathe-processes",
+  "questionText": "Name two lathe processes used in the manufacture of the dumbbell bar shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Dumbbell bar",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.6787,
+      0.728,
+      0.9089,
+      0.8824
+     ],
+     "h": [
+      [
+       0.6771,
+       0.7268,
+       0.6913,
+       0.7524
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "processes",
+    "kind": "anyN",
+    "verbatim": "Two processes",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Facing",
+      "Knurling"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-a-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(a)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-adjustable-design-feature",
+  "questionText": "The novelty table lamp shown has adjustable body parts.\nOutline one reason for this design feature.",
+  "stem": "Engineering and product design are central to the production of custom made (bespoke) furniture and products, such as the novelty table lamp shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Novelty table lamp",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.6855,
+      0.0689,
+      0.8988,
+      0.3207
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason",
+    "kind": "anyN",
+    "verbatim": "Reason",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "This allows the lamp to be adjusted into fun positions. The adjustable feature also allows the lamp light be directed in particular directions."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-a-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(a)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-wing-nut",
+  "questionText": "Name the type of nut shown and explain why it is suitable for use on the novelty table lamp.",
+  "stem": "Engineering and product design are central to the production of custom made (bespoke) furniture and products, such as the novelty table lamp shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Nut",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.714,
+      0.342,
+      0.8484,
+      0.4371
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Novelty table lamp",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.6855,
+       0.0689,
+       0.8988,
+       0.3207
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "wing-nut",
+    "kind": "criterion",
+    "verbatim": "Wing nut.",
+    "marks": 1
+   },
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "A wing nut may be opened or closed by hand (thumb) which is suitable for easy adjustment of the novelty lamp."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-b-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(b)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-overall-dimensions",
+  "questionText": "Calculate, in millimetres, the overall length and overall width of the acrylic body part shown.",
+  "stem": "Engineering and product design are central to the production of custom made (bespoke) furniture and products, such as the novelty table lamp shown.\n\nThe body parts of the novelty table lamp shown are made from acrylic.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Dimensioned (mm) acrylic body part",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.672,
+      0.4869,
+      0.9072,
+      0.8575
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "overall-length-105mm",
+    "kind": "criterion",
+    "verbatim": "Overall Length: 105mm",
+    "marks": 1
+   },
+   {
+    "id": "overall-width-30mm",
+    "kind": "criterion",
+    "verbatim": "Overall Width: 30mm",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-b-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(b)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-marking-out-profile",
+  "questionText": "Describe how the profile of the acrylic body part may be accurately marked out.",
+  "stem": "Engineering and product design are central to the production of custom made (bespoke) furniture and products, such as the novelty table lamp shown.\n\nThe body parts of the novelty table lamp shown are made from acrylic.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Dimensioned (mm) acrylic body part",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.672,
+      0.4869,
+      0.9072,
+      0.8575
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "description",
+    "kind": "anyN",
+    "verbatim": "Description",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 3,
+     "options": [
+      "A centre line is drawn down the middle of the material. Two points, 80mm apart are marked on this centre line. A R15mm arc is drawn at the upper point. A R10mm arc is drawn at the lower point. A tangential line is then drawn at the left and at the right of these arcs to complete the outline profile of the body part."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-drilling-acrylic-safety",
+  "questionText": "Identify two safety precautions to be taken when drilling the acrylic body parts.",
+  "stem": "Engineering and product design are central to the production of custom made (bespoke) furniture and products, such as the novelty table lamp shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drilling machine: drill table and drill base",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.6418,
+      0.2945,
+      0.9156,
+      0.5606
+     ],
+     "h": [
+      [
+       0.6384,
+       0.2969,
+       0.6855,
+       0.3195
+      ],
+      [
+       0.6384,
+       0.5523,
+       0.7207,
+       0.5618
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "safety-precautions",
+    "kind": "anyN",
+    "verbatim": "Two safety precautions",
+    "marks": 4,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 2,
+     "options": [
+      "Ensure to securely hold the material in a vice or a clamp prior to drilling.",
+      "Ensure to select a suitable drill speed when drilling acrylic appropriate to the size of drill hole required."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-cast-iron-drill-base",
+  "questionText": "Explain why the table and the base of a drilling machine are made from Cast Iron.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drilling machine: drill table and drill base",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.6418,
+      0.2945,
+      0.9156,
+      0.5606
+     ],
+     "h": [
+      [
+       0.6384,
+       0.2969,
+       0.6855,
+       0.3195
+      ],
+      [
+       0.6384,
+       0.5523,
+       0.7207,
+       0.5618
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Cast Iron is a heavy, strong, hard Material with excellent resistance to wear. This makes cast iron a suitable material to clamp work on when drilling material."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-c-iii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(c)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-cast-iron-alloy",
+  "questionText": "Circle the correct alloy combination for Cast Iron.\nIron and carbon\nCopper and zinc\nIron and chromium",
+  "questionChoices": [
+   "Iron and carbon",
+   "Copper and zinc",
+   "Iron and chromium"
+  ],
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "iron-carbon",
+    "kind": "criterion",
+    "verbatim": "Iron and carbon",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-c-iv",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(c)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-safety-sign-categories",
+  "questionText": "Match each safety sign shown to the correct category, by drawing a line.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Safety signs and categories",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.205,
+      0.6591,
+      0.7728,
+      0.8539
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "match-each-safety-sign",
+    "kind": "criterion",
+    "verbatim": "Match each safety sign shown to the correct category, by drawing a line.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "figureKey": "jc-engineering-2023-CL-scheme-q2-c-iv",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-d-i-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(d)(i)–(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-lamp-base-design",
+  "questionText": "(i) The novelty table lamp often falls over when in use.\nUsing a rendered sketch, design a base on which the lamp can be securely placed.\n(ii) Identify a suitable material for the base you designed and outline one reason for the selection of this material.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Novelty table lamp",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.6972,
+      0.1413,
+      0.8434,
+      0.3219
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 7,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "using-rendered-sketch-design",
+    "kind": "criterion",
+    "verbatim": "Using a rendered sketch, design a base on which the lamp can be securely placed.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "ask": true
+   },
+   {
+    "id": "material",
+    "kind": "anyN",
+    "verbatim": "Material",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Plywood"
+     ]
+    }
+   },
+   {
+    "id": "reason",
+    "kind": "anyN",
+    "verbatim": "Reason",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Plywood is easy to shape. An attractive finish can be applied to plywood. It is easy to attach the legs of the novelty lamp to a plywood base."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "figureKey": "jc-engineering-2023-CL-scheme-q2-d-i-d-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-e-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(e)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-copper-wire",
+  "questionText": "Explain why copper is used in the manufacture of the electrical wires shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Copper electrical wires",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.714,
+      0.1093,
+      0.8971,
+      0.2767
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Copper is an excellent conductor of heat and electricity which makes it suitable for use as electrical wire."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-e-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(e)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-copper-non-ferrous",
+  "questionText": "Circle the correct classification for copper.\nFerrous metal\nNon-ferrous metal",
+  "questionChoices": [
+   "Ferrous metal",
+   "Non-ferrous metal"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Copper electrical wires",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.714,
+      0.1093,
+      0.8971,
+      0.2767
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "non-ferrous-metal",
+    "kind": "criterion",
+    "verbatim": "Non-ferrous metal",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-e-iii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(e)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-copper-other-use",
+  "questionText": "Suggest one other suitable use for copper.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Copper electrical wires",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.714,
+      0.1093,
+      0.8971,
+      0.2767
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "use",
+    "kind": "anyN",
+    "verbatim": "Use",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Copper water pipes and copper water cylinder are used in plumbing systems."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-e-iv",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(e)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-plug-wire-colours",
+  "questionText": "Insert the correct wire colour for each plug terminal shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Plug terminals and wire colours",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.1243,
+      0.3872,
+      0.9005,
+      0.6039
+     ],
+     "h": [
+      [
+       0.1243,
+       0.3872,
+       0.6863,
+       0.3911
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "insert-correct-wire-colour",
+    "kind": "criterion",
+    "verbatim": "Insert the correct wire colour for each plug terminal shown.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "figureKey": "jc-engineering-2023-CL-scheme-q2-e-iv",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q2-f",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(f)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-upcycling-advantages",
+  "questionText": "State two advantages associated with upcycling to produce bespoke / unique products like the table lamp shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Bespoke table lamp",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.6922,
+      0.6164,
+      0.8921,
+      0.8765
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantages",
+    "kind": "anyN",
+    "verbatim": "Two advantages",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Upcycling materials reduces the amount of material that ends up in landfill which is an environmental benefit of upcycling.",
+      "Using reclaimed materials and parts can drastically reduce manufacturing costs, making upcycling an economic benefit."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-a",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(a)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-e-trike-terms",
+  "questionText": "A vehicle that uses two or more distinct types of power.\nSolar power\nCargo\nHybrid vehicle\nCarbon footprint\nFreight or goods carried by a ship, aircraft, or other vehicle.\nSolar power\nCargo\nHybrid vehicle\nCarbon footprint\nA measure of the amount of carbon dioxide released into the atmosphere by your activities over a particular period.\nSolar power\nCargo\nHybrid vehicle\nCarbon footprint\nHeat radiation from the sun converted into electrical power.\nSolar power\nCargo\nHybrid vehicle\nCarbon footprint",
+  "stem": "The Wello Family E-Trike is a hybrid electric vehicle designed for transporting passengers and cargo in urban areas.\nThis E-Trike has a built-in rechargeable battery and solar panels on the roof to provide power to the motor that assists the user while pedalling.\n\nThe following four terms are associated with the design and engineering of E-Trikes.\nSolar power\nCargo\nHybrid vehicle\nCarbon footprint\nComplete the table below by inserting the most suitable term next to the description of the term.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "Solar power",
+     "Cargo",
+     "Hybrid vehicle",
+     "Carbon footprint"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "Solar power",
+     "Cargo",
+     "Hybrid vehicle",
+     "Carbon footprint"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "Solar power",
+     "Cargo",
+     "Hybrid vehicle",
+     "Carbon footprint"
+    ]
+   },
+   {
+    "part": "4",
+    "options": [
+     "Solar power",
+     "Cargo",
+     "Hybrid vehicle",
+     "Carbon footprint"
+    ]
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Wello Family E-Trike",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.604,
+      0.0689,
+      0.9047,
+      0.2639
+     ],
+     "h": [
+      [
+       0.604,
+       0.1686,
+       0.6089,
+       0.1853
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "vehicle-uses-more-distinct",
+    "kind": "criterion",
+    "verbatim": "A vehicle that uses two or more distinct types of power. — Hybrid vehicle",
+    "marks": 1
+   },
+   {
+    "id": "freight-goods-carried-ship",
+    "kind": "criterion",
+    "verbatim": "Freight or goods carried by a ship, aircraft, or other vehicle. — Cargo",
+    "marks": 1
+   },
+   {
+    "id": "measure-amount-carbon-dioxide",
+    "kind": "criterion",
+    "verbatim": "A measure of the amount of carbon dioxide released into the atmosphere by your activities over a particular period. — Carbon footprint",
+    "marks": 1
+   },
+   {
+    "id": "heat-radiation-sun-converted",
+    "kind": "criterion",
+    "verbatim": "Heat radiation from the sun converted into electrical power. — Solar power",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "figureKey": "jc-engineering-2023-CL-scheme-q3-a",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-b",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(b)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-e-trike-urban-advantages",
+  "questionText": "State two advantages of using the E-Trike for travel in urban areas.",
+  "stem": "The Wello Family E-Trike is a hybrid electric vehicle designed for transporting passengers and cargo in urban areas.\nThis E-Trike has a built-in rechargeable battery and solar panels on the roof to provide power to the motor that assists the user while pedalling.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Wello Family E-Trike",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.604,
+      0.0689,
+      0.9047,
+      0.2639
+     ],
+     "h": [
+      [
+       0.604,
+       0.1686,
+       0.6089,
+       0.1853
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantages",
+    "kind": "anyN",
+    "verbatim": "Two advantages",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "E-trikes use renewable energy making them environmentally friendly",
+      "The compact design of the E-trike makes it suitable for use in urban settings."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-led-meaning",
+  "questionText": "Explain the meaning of the term LED.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "LED spotlight and stainless steel brake disc",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.1512,
+      0.0748,
+      0.882,
+      0.2732
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "LED stands for Light emitting diode. This is a semiconductor device that emits light when current flows through it."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-led-legs",
+  "questionText": "Label the positive leg and negative leg of the LED shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "LED",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.5385,
+      0.3141,
+      0.8585,
+      0.4549
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "label-positive-leg-negative",
+    "kind": "criterion",
+    "verbatim": "Label the positive leg and negative leg of the LED shown.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "figureKey": "jc-engineering-2023-CL-scheme-q3-c-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-c-iii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(c)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-led-advantages",
+  "questionText": "Outline two advantages of using LED lights over traditional light bulbs.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "LED spotlight and stainless steel brake disc",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.1512,
+      0.0748,
+      0.882,
+      0.2732
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantages",
+    "kind": "anyN",
+    "verbatim": "Two advantages",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "LED lights tend to have a longer life span than traditional light bulbs as they do not have a filament making them less prone to blowing.",
+      "LED light bulbs use less energy than traditional light bulbs which making them more environmentally friendly."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-c-iv",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(c)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-brake-disc-holes",
+  "questionText": "Outline two reasons for the holes in the design of the brake disc shown above.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "LED spotlight and stainless steel brake disc",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.1512,
+      0.0748,
+      0.882,
+      0.2732
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reasons",
+    "kind": "anyN",
+    "verbatim": "Two reasons",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "The central holes are used to assemble the brake disc in the breaking system as shown in the diagram above right.",
+      "The outer holes help to reduce the weight of the disc without compromising the function of the disc. These holes also provide an attractive design feature for the disc."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-c-v",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(c)(v)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-allen-screws",
+  "questionText": "Outline one advantage of using Allen screws in the assembly of the stainless steel brake disc.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Allen screws in the brake disc",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.7291,
+      0.0938,
+      0.9005,
+      0.1983
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage",
+    "kind": "anyN",
+    "verbatim": "Advantage",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Allen screws are used as they can only be loosened or tightened by Allen key, thus preventing unintentional stripping of the screw fastener."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-c-vi",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(c)(vi)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-thread-adhesive",
+  "questionText": "Explain why adhesives may be applied to an Allen screw when assembling a brake disc.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Allen screw",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.7409,
+      0.2221,
+      0.9005,
+      0.3349
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "The use of adhesive in the Allen screw assembly helps to ensure that the assembly will not come loose due to vibration."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-d",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(d)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-pneumatic",
+  "questionText": "The E-Trike is fitted with a pneumatic shock absorber.\nExplain the term pneumatic.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Pneumatic shock absorber",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.6905,
+      0.3895,
+      0.9005,
+      0.5392
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Pneumatic refers to the use of air pressure to do work or move parts. Pneumatic shock absorbers are usually filled with air to ensure a smooth journey over bumpy surfaces."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q3-e",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(e)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-renewable-energy-sources",
+  "questionText": "Match the renewable energy source to the correct diagram for that source.\nThe first match is completed for you.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Renewable energy sources",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.1411,
+      0.633,
+      0.8904,
+      0.8563
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "match-renewable-energy-source",
+    "kind": "criterion",
+    "verbatim": "Match the renewable energy source to the correct diagram for that source.",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "figureKey": "jc-engineering-2023-CL-scheme-q3-e",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-a-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(a)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-automated-gate-advantages",
+  "questionText": "Identify two advantages of using an automated electric gate system.",
+  "stem": "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Car park automated gate",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.5662,
+      0.0665,
+      0.8988,
+      0.247
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantages",
+    "kind": "anyN",
+    "verbatim": "Two advantages",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Automated electric gates are very convenient as you do not have to physically open or close the gate, particularly in bad weather.",
+      "Automated electric gates ensure enhanced security as entry and exit from a facility can easily be controlled."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-a-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(a)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-steel-gate-finish",
+  "questionText": "The gate, shown above, is made from steel.\nSuggest a suitable finish which may be applied to the gate to help prevent corrosion.",
+  "stem": "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Car park automated gate",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.5662,
+      0.0665,
+      0.8988,
+      0.247
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "finish",
+    "kind": "anyN",
+    "verbatim": "Finish",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Steel gates are commonly painted to prevent corrosion. Steel gates can also be galvanised for protection from corrosion."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-a-iii-iv",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(a)(iii)–(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-rack-and-pinion",
+  "questionText": "(iii) Circle the correct name for mechanism A shown above.\nPulley and belt\nCrank and slider\nRatchet and pawl\nRack and pinion\n(iv) Suggest one other suitable application for mechanism A.",
+  "partChoices": [
+   {
+    "part": "a-iii",
+    "options": [
+     "Pulley and belt",
+     "Crank and slider",
+     "Ratchet and pawl",
+     "Rack and pinion"
+    ]
+   },
+   {
+    "part": "a-iv",
+    "options": []
+   }
+  ],
+  "stem": "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Car park automated gate",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.5662,
+      0.0665,
+      0.8988,
+      0.247
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rack-pinion",
+    "kind": "criterion",
+    "verbatim": "Rack and pinion",
+    "marks": 2
+   },
+   {
+    "id": "application",
+    "kind": "anyN",
+    "verbatim": "Application",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "A rack and pinion mechanism is used in car steering mechanisms, on a centre lathe and pillar drilling machines."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-a-v",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(a)(v)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-heat-treating-wearing-parts",
+  "questionText": "Explain why the surfaces of the roller wheel and the guide rail are heat treated.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Roller wheel and guide rail",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.6972,
+      0.7245,
+      0.9089,
+      0.8646
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "As the gate requires regular movement to open and close, the guide rail and wheel are prone to wear. Heat treatment of both the wheel and guide rail helps to reduce wear of these parts and increases their life of use."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-b-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(b)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-keypad-input-device",
+  "questionText": "The keypad is a(n):\nInput device\nOutput device\nProcess device",
+  "questionChoices": [
+   "Input device",
+   "Output device",
+   "Process device"
+  ],
+  "stem": "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.\n\nThe automated barrier system shown uses a digital logic gate.\nThe barrier will only lift when the vehicle is detected and the keypad is used.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Automated barrier system",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.4671,
+      0.0653,
+      0.9375,
+      0.2743
+     ],
+     "h": [
+      [
+       0.4637,
+       0.0689,
+       0.4897,
+       0.1057
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "input-device",
+    "kind": "criterion",
+    "verbatim": "Input device",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-b-ii-iii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(b)(ii)–(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-and-gate-barrier",
+  "questionText": "(ii) Name the logic gate which is most suitable to activate the automated barrier system.\n(iii) Draw the symbol for this logic gate and complete the Truth Table.",
+  "stem": "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.\n\nThe automated barrier system shown uses a digital logic gate.\nThe barrier will only lift when the vehicle is detected and the keypad is used.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Logic gate inputs",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.0924,
+      0.3622,
+      0.8955,
+      0.5772
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Truth table",
+    "pages": [
+     14
+    ],
+    "regions": [
+     {
+      "p": 14,
+      "r": [
+       0.5124,
+       0.7102,
+       0.9022,
+       0.8753
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "gate",
+    "kind": "criterion",
+    "verbatim": "And gate.",
+    "marks": 1
+   },
+   {
+    "id": "draw-symbol-logic-gate",
+    "kind": "criterion",
+    "verbatim": "Draw the symbol for this logic gate",
+    "marks": 1,
+    "ask": true
+   },
+   {
+    "id": "complete-truth-table",
+    "kind": "criterion",
+    "verbatim": "complete the Truth Table.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "figureKey": "jc-engineering-2023-CL-scheme-q4-b-ii-b-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-c-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(c)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-keypad-bracket-design",
+  "questionText": "Using a rendered sketch, design a suitable bracket for the keypad shown.\nThe bracket you design should include:\n• A method to securely hold the keypad\n• A method to permanently attach the bracket to the floor.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Keypad",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.8073,
+      0.1817,
+      0.8887,
+      0.3034
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "using-rendered-sketch-design",
+    "kind": "criterion",
+    "verbatim": "Using a rendered sketch, design a suitable bracket for the keypad shown.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "figureKey": "jc-engineering-2023-CL-scheme-q4-c-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-c-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(c)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-keypad-applications",
+  "questionText": "Identify two other applications where a keypad may be used.",
+  "stem": "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.\n\nThe automated barrier system shown uses a digital logic gate.\nThe barrier will only lift when the vehicle is detected and the keypad is used.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Keypad",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.8073,
+      0.1817,
+      0.8887,
+      0.3034
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "applications",
+    "kind": "anyN",
+    "verbatim": "Two applications",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Apartment block entry.",
+      "House alarm."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-d-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(d)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-resistor-colour-code",
+  "questionText": "State the value of the resistors shown.",
+  "stem": "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.\n\nThe automated barrier system contains circuits with various resistors.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Resistors",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.2201,
+      0.1217,
+      0.5141,
+      0.3527
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Resistor colour code",
+    "pages": [
+     16
+    ],
+    "regions": [
+     {
+      "p": 16,
+      "r": [
+       0.5897,
+       0.1045,
+       0.7997,
+       0.3492
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2200",
+    "kind": "criterion",
+    "verbatim": "2200 Ω",
+    "marks": 1,
+    "contextNote": "Red, Red, Red"
+   },
+   {
+    "id": "10000",
+    "kind": "criterion",
+    "verbatim": "10000 Ω",
+    "marks": 1,
+    "contextNote": "Brown, Black, Orange"
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-d-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(d)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-robotic-soldering",
+  "questionText": "State one advantage and one disadvantage of using robotic technology in industrial soldering.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Robotic soldering",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.5796,
+      0.4276,
+      0.9005,
+      0.5903
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage",
+    "kind": "anyN",
+    "verbatim": "Advantage",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Robotic soldering technology helps to improve the rate of completion and quality of soldered joints produced."
+     ]
+    }
+   },
+   {
+    "id": "disadvantage",
+    "kind": "anyN",
+    "verbatim": "Disadvantage",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Robotic technology reduces the need for human input, potentially leading to increased unemployment."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-d-iii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(d)(iii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-soft-solder-alloy",
+  "questionText": "Circle the correct alloy combination for soft solder.\nCopper and tin\nLead and tin\nCopper and zinc\nIron and carbon",
+  "questionChoices": [
+   "Copper and tin",
+   "Lead and tin",
+   "Copper and zinc",
+   "Iron and carbon"
+  ],
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "lead-tin",
+    "kind": "criterion",
+    "verbatim": "Lead and tin",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-d-iv",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(d)(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-ribbon-cable",
+  "questionText": "Outline one advantage of using ribbon cable when wiring electronic devices.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Ribbon cable",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.6519,
+      0.7482,
+      0.8619,
+      0.8789
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage",
+    "kind": "anyN",
+    "verbatim": "Advantage",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Ribbon cable has a number of individual wires grouped together, ensuring a tidy electronic assembly where used."
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-e-i",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(e)(i)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-servo-motor",
+  "questionText": "Explain why a servo motor is suitable to control a barrier boom, as shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Servo motor, barrier boom and drive mechanism",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.52,
+      0.101,
+      0.9072,
+      0.3064
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "explanation",
+    "kind": "anyN",
+    "verbatim": "Explanation",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Servo motors are highly efficient and provide high power output for their size. They are also very quiet When operating. Servo motors also provide fine controls when in operation making it suitable for the Barrier boom"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-e-ii",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(e)(ii)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-worm-and-wormwheel",
+  "questionText": "Name the drive mechanism, shown above, used in the servo motor gearbox.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Servo motor, barrier boom and drive mechanism",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.52,
+      0.101,
+      0.9072,
+      0.3064
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "worm-wormwheel",
+    "kind": "criterion",
+    "verbatim": "Worm and wormwheel.",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-16"
+  }
+ },
+ {
+  "id": "jc-engineering-2023-cl-q4-e-iii-iv",
+  "subjectId": "jc-engineering",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(e)(iii)–(iv)",
+  "topicId": "jc-engineering-0-0",
+  "conceptId": "jc-engineering-gear-ratio-and-speed",
+  "questionText": "(iii) If the driver gear, shown opposite, has 14 teeth and the driven gear has 28 teeth, tick the correct gear ratio for this gear train.\n1:2\n2:1\n1:4\n(iv) Calculate how fast the driven gear turns, in RPM, if the driver gear rotates at 40 RPM.",
+  "partChoices": [
+   {
+    "part": "e-iii",
+    "options": [
+     "1:2",
+     "2:1",
+     "1:4"
+    ]
+   },
+   {
+    "part": "e-iv",
+    "options": []
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Driver and driven gears",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.5628,
+      0.4929,
+      0.8518,
+      0.6568
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-2",
+    "kind": "criterion",
+    "verbatim": "1:2",
+    "marks": 1
+   },
+   {
+    "id": "20-rpm",
+    "kind": "criterion",
+    "verbatim": "20 RPM",
+    "marks": 1,
+    "contextNote": "Drive speed × Gear ratio = Driven speed\n40 rpm × 0.5 = 20 rpm"
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
    ],
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-16"

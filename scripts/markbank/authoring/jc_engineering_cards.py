@@ -45,7 +45,7 @@ SEP = ' — '
 ATTRIBUTION = 'As printed in the SEC Junior Cycle Engineering {year} Common Level paper — © State Examinations Commission.'
 NOTE = 'The picture as the examination printed it, with its labels.'
 DPI = 200          # an answer picture's resolution: the scheme sketches in fine lines
-DARK = 120         # a tick pixel: every channel below this (the scheme's ticks are black)
+DARK = 120         # a tick pixel: any channel below this (the scheme's ticks are black, or 2023's blue 0,102,255)
 ASKS = re.compile(r'(Name|State|Give|List|Describe|Draw|Complete|Indicate|Use|Using|With)\b')
 COLUMN_X = P.COLUMN_X   # page points: the right-hand column of a two-column page starts here
 PART_LABELS = re.compile(r'^(\((?:[a-h]|i|ii|iii|iv|v|vi)\) ?)+')
@@ -220,7 +220,7 @@ def scheme_marks(year, page, grid):
     def ink(x0, y0, x1, y1):
         pix = pg.get_pixmap(dpi=300, clip=fitz.Rect(x0, y0, x1, y1))
         s, n = pix.samples, pix.n
-        return sum(1 for i in range(0, len(s), n) if max(s[i:i + 3]) < DARK)
+        return sum(1 for i in range(0, len(s), n) if min(s[i:i + 3]) < DARK)
     said = []
     for y0, y1 in grid['rows']:
         counts = {name: ink(x0, y0, x1, y1) for name, (x0, x1) in grid['cols'].items()}
