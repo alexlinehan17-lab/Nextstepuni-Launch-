@@ -5317,4 +5317,1330 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q9", topicId: "jc-spanish-0-6", conceptId: "jc-spanish-match-words-images-filling-grid",
+    section: "B", questionRef: "2022 CL Q9",
+    questionText: "Match the following words and images by filling in the grid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "q9-1", kind: "point", verbatim: "A la izquierda — 9", marks: 1 },
+    { id: "q9-2", kind: "point", verbatim: "Escuela — 5", marks: 1 },
+    { id: "q9-3", kind: "point", verbatim: "Semáforo — 7", marks: 1 },
+    { id: "q9-4", kind: "point", verbatim: "Aparcamiento — 1", marks: 1 },
+    { id: "q9-5", kind: "point", verbatim: "A la derecha — 4", marks: 1 },
+    { id: "q9-6", kind: "point", verbatim: "Cruce peatonal — 3", marks: 1 },
+    { id: "q9-7", kind: "point", verbatim: "Estación de tren — 6", marks: 1 },
+    { id: "q9-8", kind: "point", verbatim: "Rotonda — 2", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 9: the words, the signs and the grid",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084,
+                            0.16,
+                            0.874,
+                            0.861
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q10", topicId: "jc-spanish-0-6", conceptId: "jc-spanish-look-images-below-match-correct-number",
+    section: "B", questionRef: "2022 CL Q10",
+    questionText: "Look at the images below and match the correct number with the SPANISH phrase.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q10-1", kind: "point", verbatim: "Hacer los deberes — 2", marks: 2 },
+    { id: "q10-2", kind: "point", verbatim: "Jugar al tenis — 4", marks: 2 },
+    { id: "q10-3", kind: "point", verbatim: "Quedar con amigos — 6", marks: 2 },
+    { id: "q10-4", kind: "point", verbatim: "Tocar la batería — 3", marks: 2 },
+    { id: "q10-5", kind: "point", verbatim: "Usar las redes sociales — 5", marks: 2 },
+    { id: "q10-6", kind: "point", verbatim: "Jugar al ajedrez — 1", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 10: the pictures and the phrases",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.092,
+                            0.133,
+                            0.911,
+                            0.741
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q11-a", topicId: "jc-spanish-0-5", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-mes-tomatina",
+    section: "B", questionRef: "2022 CL Q11(a)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿En qué mes es La Tomatina?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q11-a-1", kind: "point", verbatim: "agosto", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "LA TOMATINA",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.128,
+                            0.135,
+                            0.89,
+                            0.523
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q11-b", topicId: "jc-spanish-0-5", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-tiene-lugar",
+    section: "B", questionRef: "2022 CL Q11(b)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿Dónde tiene lugar?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q11-b-1", kind: "criterion", verbatim: "Buñol, este de España", marks: 5, contextNote: "[Buñol = 2m]; [este de España = 2m]; [Buñol, España = 2m]", permittedMarks: [0,2,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "LA TOMATINA",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.128,
+                            0.135,
+                            0.89,
+                            0.523
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q11-c", topicId: "jc-spanish-0-5", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-hora-empieza",
+    section: "B", questionRef: "2022 CL Q11(c)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿A qué hora empieza?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q11-c-1", kind: "criterion", verbatim: "a las diez/10 de la mañana", marks: 5, contextNote: "[a las diez = 2m]; [diez/10 = 1m]", permittedMarks: [0,1,2,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "LA TOMATINA",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.128,
+                            0.135,
+                            0.89,
+                            0.523
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q11-d", topicId: "jc-spanish-0-5", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-ropa-recomienda-llevar",
+    section: "B", questionRef: "2022 CL Q11(d)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿Qué ropa se recomienda llevar?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q11-d-1", kind: "point", verbatim: "camiseta", marks: 5 },
+    { id: "q11-d-2", kind: "point", verbatim: "pantalón corto", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "LA TOMATINA",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.128,
+                            0.135,
+                            0.89,
+                            0.523
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q12-a", topicId: "jc-spanish-0-5", conceptId: "jc-spanish-cuantos-hermanos-tiene-daniel",
+    section: "B", questionRef: "2022 CL Q12(a)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿Cuántos hermanos tiene Daniel?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q12-a-1", kind: "point", verbatim: "dos/2", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the text about Daniel Stix Soto",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.921,
+                            0.423
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q12-b", topicId: "jc-spanish-0-5", conceptId: "jc-spanish-nacionalidad-madre-padre-madre-padre",
+    section: "B", questionRef: "2022 CL Q12(b)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿De qué nacionalidad es (i) su madre y (ii) su padre?\n(i) su madre:\n(ii) su padre:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q12-b-1", kind: "point", verbatim: "(i) su madre — española", marks: 3 },
+    { id: "q12-b-2", kind: "point", verbatim: "(ii) su padre — estadounidense", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the text about Daniel Stix Soto",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.921,
+                            0.423
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q12-c", topicId: "jc-spanish-0-5", conceptId: "jc-spanish-idiomas-hablan-casa",
+    section: "B", questionRef: "2022 CL Q12(c)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿Qué idiomas hablan en casa?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q12-c-1", kind: "point", verbatim: "español", marks: 3 },
+    { id: "q12-c-2", kind: "point", verbatim: "inglés", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the text about Daniel Stix Soto",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.921,
+                            0.423
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q12-d", topicId: "jc-spanish-0-5", conceptId: "jc-spanish-deporte-practica-daniel",
+    section: "B", questionRef: "2022 CL Q12(d)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿Qué deporte practica Daniel?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q12-d-1", kind: "criterion", verbatim: "baloncesto en silla de ruedas", marks: 3, contextNote: "[baloncesto = 2m]", permittedMarks: [0,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the text about Daniel Stix Soto",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.921,
+                            0.423
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q12-e", topicId: "jc-spanish-0-5", conceptId: "jc-spanish-gano",
+    section: "B", questionRef: "2022 CL Q12(e)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿Qué ganó en 2016?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q12-e-1", kind: "criterion", verbatim: "una medalla de plata", marks: 3, contextNote: "[medalla = 2m]; [plata = 1m]", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the text about Daniel Stix Soto",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.921,
+                            0.423
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q12-f", topicId: "jc-spanish-0-5", conceptId: "jc-spanish-pais-paso-ano-estudiando",
+    section: "B", questionRef: "2022 CL Q12(f)",
+    stem: "Read the text and answer the questions in SPANISH.",
+    questionText: "¿En qué país pasó un año estudiando?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q12-f-1", kind: "point", verbatim: "Estados Unidos", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 12: the text about Daniel Stix Soto",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.126,
+                            0.921,
+                            0.423
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q13-a", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-where-guillermo-waiting-maria",
+    section: "B", questionRef: "2022 CL Q13(a)",
+    stem: "Read the text messages and answer the questions in ENGLISH. NOTE: Guillermo’s messages are in grey and Maria’s messages are in green.",
+    questionText: "Where is Guillermo waiting for Maria?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q13-a-1", kind: "criterion", verbatim: "opposite / in front of (the) town hall", marks: 5, contextNote: "[town hall = 3m]", permittedMarks: [0,3,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text messages between Guillermo and Maria",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.541,
+                            0.865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q13-b", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-where-maria-say-she-feels-pain",
+    section: "B", questionRef: "2022 CL Q13(b)",
+    stem: "Read the text messages and answer the questions in ENGLISH. NOTE: Guillermo’s messages are in grey and Maria’s messages are in green.",
+    questionText: "Where does Maria say she feels pain?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q13-b-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "[First correct answer=7m]", group: {"claimMax":3,"perOption":7,"options":["arms","legs","head"],"perOptionSteps":[7,1,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text messages between Guillermo and Maria",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.541,
+                            0.865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q13-c", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-who-helped-maria-called-ambulance",
+    section: "B", questionRef: "2022 CL Q13(c)",
+    stem: "Read the text messages and answer the questions in ENGLISH. NOTE: Guillermo’s messages are in grey and Maria’s messages are in green.",
+    questionText: "Who helped Maria and called the ambulance?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-c-1", kind: "point", verbatim: "a nurse", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text messages between Guillermo and Maria",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.541,
+                            0.865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q13-d", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-doctor-say",
+    section: "B", questionRef: "2022 CL Q13(d)",
+    stem: "Read the text messages and answer the questions in ENGLISH. NOTE: Guillermo’s messages are in grey and Maria’s messages are in green.",
+    questionText: "What did the doctor say?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-d-1", kind: "point", verbatim: "(she has) broken/fractured (her) left leg", marks: 3, contextNote: "[injured = 0m]" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text messages between Guillermo and Maria",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.541,
+                            0.865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q13-e", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-guillermo-going-hospital",
+    section: "B", questionRef: "2022 CL Q13(e)",
+    stem: "Read the text messages and answer the questions in ENGLISH. NOTE: Guillermo’s messages are in grey and Maria’s messages are in green.",
+    questionText: "How is Guillermo going to the hospital?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-e-1", kind: "point", verbatim: "(by) bus", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text messages between Guillermo and Maria",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.541,
+                            0.865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q13-f", topicId: "jc-spanish-0-4", conceptId: "jc-spanish-long-will-take-him-get-there",
+    section: "B", questionRef: "2022 CL Q13(f)",
+    stem: "Read the text messages and answer the questions in ENGLISH. NOTE: Guillermo’s messages are in grey and Maria’s messages are in green.",
+    questionText: "How long will it take him to get there?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q13-f-1", kind: "point", verbatim: "8 minutes", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Question 13: the text messages between Guillermo and Maria",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.541,
+                            0.865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q14-a", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-seville-ideal-city-cycling",
+    section: "B", questionRef: "2022 CL Q14(a)",
+    stem: "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+    questionText: "Why is Seville an ideal city for cycling?\n(paragraph 1)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-a-1", kind: "criterion", verbatim: "(because it is) sunny all year (round)", marks: 2, contextNote: "[sunny = 1m]", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sevilla: Una ciudad para las bicicletas",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.128,
+                            0.912,
+                            0.888
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q14-b", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-many-hours-day-sevici-bicycle-stations",
+    section: "B", questionRef: "2022 CL Q14(b)",
+    stem: "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+    questionText: "How many hours a day are the Sevici bicycle stations open?\n(paragraph 2)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-b-1", kind: "point", verbatim: "24 / twenty four", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sevilla: Una ciudad para las bicicletas",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.128,
+                            0.912,
+                            0.888
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q14-c", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-0-7","jc-spanish-2-0"], conceptId: "jc-spanish-cycle-lanes-all-neighbourhoods",
+    section: "B", questionRef: "2022 CL Q14(c)",
+    stem: "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+    questionText: "The cycle lanes go to all neighbourhoods.\n(paragraph 3)",
+    questionChoices: ["true","false"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-c-1", kind: "point", verbatim: "true", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sevilla: Una ciudad para las bicicletas",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.128,
+                            0.912,
+                            0.888
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q14-d", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-can-tourists-enjoy-seville",
+    section: "B", questionRef: "2022 CL Q14(d)",
+    stem: "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+    questionText: "What can tourists enjoy in Seville?\n(paragraph 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q14-d-1", kind: "criterion", verbatim: "nice climate", marks: 4, contextNote: "[climate / monuments / cycle lanes = 2m]", permittedMarks: [0,2,4] },
+    { id: "q14-d-2", kind: "criterion", verbatim: "beauty (of its) monuments", marks: 4, contextNote: "[climate / monuments / cycle lanes = 2m]", permittedMarks: [0,2,4] },
+    { id: "q14-d-3", kind: "criterion", verbatim: "long cycle lanes", marks: 4, contextNote: "[climate / monuments / cycle lanes = 2m]", permittedMarks: [0,2,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sevilla: Una ciudad para las bicicletas",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.128,
+                            0.912,
+                            0.888
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q14-e", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-triana-neighbourhood-famous",
+    section: "B", questionRef: "2022 CL Q14(e)",
+    stem: "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+    questionText: "What is the Triana neighbourhood famous for?\n(paragraph 5)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-e-1", kind: "point", verbatim: "flamenco music", marks: 2 },
+    { id: "q14-e-2", kind: "point", verbatim: "pottery shops", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sevilla: Una ciudad para las bicicletas",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.128,
+                            0.912,
+                            0.888
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q14-f", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-said-about-first-thirty-minutes-bicycle",
+    section: "B", questionRef: "2022 CL Q14(f)",
+    stem: "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+    questionText: "What is said about the first thirty minutes of bicycle hire?\n(paragraph 6)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "q14-f-1", kind: "point", verbatim: "(it is) free", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sevilla: Una ciudad para las bicicletas",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.128,
+                            0.912,
+                            0.888
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q14-g", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-can-find-out-more-information",
+    section: "B", questionRef: "2022 CL Q14(g)",
+    stem: "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+    questionText: "How can you find out more information?\n(paragraph 6)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q14-g-1", kind: "anyN", verbatim: "One of:", marks: null, group: {"claimMax":1,"perOption":4,"options":["(visit) webpage","www.sevici.es","phone","900 900 722"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "Sevilla: Una ciudad para las bicicletas",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.087,
+                            0.128,
+                            0.912,
+                            0.888
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q15-a", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-said-about-palma-airport",
+    section: "B", questionRef: "2022 CL Q15(a)",
+    stem: "Read the text about Mallorca and answer the questions in ENGLISH.",
+    questionText: "What is said about Palma airport?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q15-a-1", kind: "anyN", verbatim: "One of:", marks: null, group: {"claimMax":1,"perOption":4,"options":["3rd biggest in Spain","(very) near the city or Palma","(very) modern"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "MALLORCA",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.119,
+                            0.912,
+                            0.41
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q15-b", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-mallorca-suitable-holidays-teenagers",
+    section: "B", questionRef: "2022 CL Q15(b)",
+    stem: "Read the text about Mallorca and answer the questions in ENGLISH.",
+    questionText: "Why is Mallorca suitable for holidays with teenagers?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q15-b-1", kind: "anyN", verbatim: "One of:", marks: null, contextNote: "[beaches = 2m]", group: {"claimMax":1,"perOption":4,"options":["lovely beaches","theme parks","boat trips","beaches"],"optionMarks":[4,4,4,2],"optionOf":[null,null,null,0]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "MALLORCA",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.119,
+                            0.912,
+                            0.41
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q15-c", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-name-one-activity-recommended-people-who",
+    section: "B", questionRef: "2022 CL Q15(c)",
+    stem: "Read the text about Mallorca and answer the questions in ENGLISH.",
+    questionText: "Name one activity recommended for people who seek adventure.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q15-c-1", kind: "anyN", verbatim: "One of:", marks: null, group: {"claimMax":1,"perOption":3,"options":["water sports","mountain climbing"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "MALLORCA",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.119,
+                            0.912,
+                            0.41
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q15-d", topicId: "jc-spanish-0-4", additionalTopicIds: ["jc-spanish-2-0"], conceptId: "jc-spanish-santa-catalina-area-popular",
+    section: "B", questionRef: "2022 CL Q15(d)",
+    stem: "Read the text about Mallorca and answer the questions in ENGLISH.",
+    questionText: "Why is the Santa Catalina area popular?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q15-d-1", kind: "point", verbatim: "art galleries", marks: 3 },
+    { id: "q15-d-2", kind: "criterion", verbatim: "market where you can buy typical food", marks: 3, contextNote: "[food market = 2m]; [market = 1m]; [food = 0m]", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section B",
+          "title": "MALLORCA",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.087,
+                            0.119,
+                            0.912,
+                            0.41
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q16-abcde", topicId: "jc-spanish-0-9", additionalTopicIds: ["jc-spanish-1-0"], conceptId: "jc-spanish-complete-sentences-inserting-correct-phrase-into",
+    section: "C", questionRef: "2022 CL Q16(a)–(e)",
+    questionText: "Complete the following sentences by inserting the correct SPANISH phrase into the space below:\n(a) Voy de vacaciones ___________________________________________________________.\n(b) Me llevo muy bien con ________________________________________________________.\n(c) Tengo que ___________________________________________ porque me duele un diente.\n(d) Quiero comprar ___________________________________________________ para el tren.\n(e) ¡Ana! ¿______________________________________________________________ mañana?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q16-abcde-1", kind: "point", verbatim: "(a) — al sur de España con mi familia", marks: 2 },
+    { id: "q16-abcde-2", kind: "point", verbatim: "(b) — todos mis profesores", marks: 2 },
+    { id: "q16-abcde-3", kind: "point", verbatim: "(c) — ir al dentista", marks: 2 },
+    { id: "q16-abcde-4", kind: "point", verbatim: "(d) — un billete de ida y vuelta", marks: 2 },
+    { id: "q16-abcde-5", kind: "point", verbatim: "(e) — te gustaría ir a la discoteca", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Section C",
+          "title": "Question 16: the example and the phrases to choose from",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.084,
+                            0.181,
+                            0.921,
+                            0.423
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Spanish 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level, p.10 — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q17-abcde", topicId: "jc-spanish-0-10", conceptId: "jc-spanish-staying-garcia-family-valencia-while-doing",
+    section: "C", questionRef: "2022 CL Q17(a)–(e)",
+    questionText: "You are staying with the Garcia family in Valencia while doing a Spanish language course.\nWrite an email to your friend in SPANISH, giving answers to the following:\n(a) Describe la familia García.\n(b) ¿Qué hay en Valencia?\n(c) ¿Cómo es la comida española?\n(d) ¿Cómo es el curso de español?\n(e) ¿Qué haces después de las clases?",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a",
+                      "label": "Describe la familia García.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "b",
+                      "label": "¿Qué hay en Valencia?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "c",
+                      "label": "¿Cómo es la comida española?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "d",
+                      "label": "¿Cómo es el curso de español?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "e",
+                      "label": "¿Qué haces después de las clases?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Vocabulary – possibly rich and idiomatic",
+                                        "Verbs and tenses – correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Vocabulary – very good",
+                                        "Verbs and tenses – mostly correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Lower",
+                                  "marks": [5,6,7,8,9],
+                                  "guidance": [
+                                        "Vocabulary – reasonably good",
+                                        "Verbs and tenses – mostly incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom",
+                                  "marks": [1,2,3,4],
+                                  "guidance": [
+                                        "Vocabulary – limited",
+                                        "Verbs and tenses – limited"
+                                  ]
+                            },
+                            {
+                                  "label": "Incomprehensible / irrelevant",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Candidates are expected to answer all points.\nContent 10 marks + Expression 20 marks = 30 marks\nCONTENT 5 points x 2m = 10 marks\nMark each point individually using the criteria below:\nTop • Content mostly clear and relevant 2m\n• Point developed\nBottom • Content partially clear and relevant 1m\n• Point not developed\n• Content unclear/irrelevant 0m\nAward marks for the overall expression the candidate demonstrates across all points answered.\nIn order to award marks in the Top category all 5 points must be answered – proceed to Table B.\nIf less than 5 points are answered, please refer to Table A and then proceed to Table B to mark.\nTable A\nPoints answered: 1 2 3 4\nMaximum marks awarded: 4m 8m 12m 16m",
+          "practiceNotes": [
+                "One card for the whole email: give each of the five points its content mark first (2 marks each), then place the whole email in one expression category.",
+                "Answered fewer than five points? The scheme caps the expression mark (Table A): one point answered, at most 4 marks; two, 8; three, 12; four, 16. Only an email that answers all five can reach the Top category."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC012CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Spanish 2022 Common Level, p.11 — © State Examinations Commission.",
+    id: "jc-spanish-2022-cl-q18", topicId: "jc-spanish-0-10", conceptId: "jc-spanish-exchange-student-paco-has-written-write",
+    section: "C", questionRef: "2022 CL Q18",
+    questionText: "Your exchange student Paco has written to you. Write a response to him in SPANISH, giving answers to the following:\nDescribe tu casa.\nDescribe tu colegio.\n¿Cómo es tu barrio?\n¿Cuál es tu rutina diaria?\n¿Cuáles son tus pasatiempos?\n¿Qué tiempo hace en Irlanda?\n¿Qué planes tienes para las vacaciones de verano?\n¿Qué hiciste el fin de semana pasado?",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "p1",
+                      "label": "Describe tu casa.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p2",
+                      "label": "Describe tu colegio.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p3",
+                      "label": "¿Cómo es tu barrio?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p4",
+                      "label": "¿Cuál es tu rutina diaria?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p5",
+                      "label": "¿Cuáles son tus pasatiempos?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p6",
+                      "label": "¿Qué tiempo hace en Irlanda?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p7",
+                      "label": "¿Qué planes tienes para las vacaciones de verano?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "p8",
+                      "label": "¿Qué hiciste el fin de semana pasado?",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "expression",
+                      "label": "Expression",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Top",
+                                  "marks": [19,20,21,22,23,24],
+                                  "guidance": [
+                                        "Vocabulary – possibly rich and idiomatic",
+                                        "Verbs and tenses – correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Middle",
+                                  "marks": [13,14,15,16,17,18],
+                                  "guidance": [
+                                        "Vocabulary – very good",
+                                        "Verbs and tenses – mostly correct"
+                                  ]
+                            },
+                            {
+                                  "label": "Lower",
+                                  "marks": [7,8,9,10,11,12],
+                                  "guidance": [
+                                        "Vocabulary – reasonably good",
+                                        "Verbs and tenses – mostly incorrect"
+                                  ]
+                            },
+                            {
+                                  "label": "Bottom",
+                                  "marks": [1,2,3,4,5,6],
+                                  "guidance": [
+                                        "Vocabulary – limited",
+                                        "Verbs and tenses – limited"
+                                  ]
+                            },
+                            {
+                                  "label": "Incomprehensible / irrelevant",
+                                  "marks": [0],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Candidates are expected to answer all points.\nContent 16 marks + Expression 24 marks = 40 marks\nCONTENT 8 points x 2m = 16 marks\nMark each point individually using the criteria below:\nTop • Content mostly clear and relevant 2m\n• Point developed\nBottom • Content partially clear and relevant 1m\n• Point not developed\n• Content unclear/irrelevant 0\nAward marks for the overall expression the candidate demonstrates across all points answered.\nIn order to award marks in the Top category all 8 points must be answered – proceed to Table B.\nIf less than 8 points are answered, please refer to Table A and then proceed to Table B to mark.\nTable A\nPoints answered: 1 2 3 4 5 6 7\nMaximum marks awarded: 5m 7m 9m 11m 13m 15m 18m",
+          "practiceNotes": [
+                "One card for the whole reply: give each of the eight points its content mark first (2 marks each), then place the whole reply in one expression category.",
+                "Answered fewer than eight points? The scheme caps the expression mark (Table A): one point answered, at most 5 marks; two, 7; three, 9; four, 11; five, 13; six, 15; seven, 18. Only a reply that answers all eight can reach the Top category."
+          ]
+    },
+  } as SecCard,
 ];

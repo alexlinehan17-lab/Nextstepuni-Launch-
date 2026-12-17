@@ -1,0 +1,1396 @@
+{
+ "year": 2022,
+ "sources": {
+  "q9": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 9: the words, the signs and the grid",
+   "ownTitle": true,
+   "p": 9,
+   "box": [
+    50,
+    135,
+    520,
+    725
+   ]
+  },
+  "q10": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 10: the pictures and the phrases",
+   "ownTitle": true,
+   "p": 10,
+   "box": [
+    55,
+    112,
+    542,
+    624
+   ]
+  },
+  "q11": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "LA TOMATINA",
+   "p": 11,
+   "box": [
+    76,
+    114,
+    530,
+    440
+   ]
+  },
+  "q12": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 12: the text about Daniel Stix Soto",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    52,
+    106,
+    548,
+    356
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 13: the text messages between Guillermo and Maria",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    52,
+    130,
+    322,
+    728
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Sevilla: Una ciudad para las bicicletas",
+   "p": 14,
+   "box": [
+    52,
+    108,
+    543,
+    748
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "MALLORCA",
+   "p": 16,
+   "box": [
+    52,
+    100,
+    543,
+    345
+   ]
+  },
+  "q16": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Question 16: the example and the phrases to choose from",
+   "ownTitle": true,
+   "p": 17,
+   "box": [
+    50,
+    152,
+    548,
+    356
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 9,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the following words and images by filling in the grid."
+   ],
+   "source": "q9",
+   "topic": "0-6",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "match",
+     "key": "A",
+     "s": "A la izquierda",
+     "v": "9",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "B",
+     "s": "Escuela",
+     "v": "5",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "C",
+     "s": "Semáforo",
+     "v": "7",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "D",
+     "s": "Aparcamiento",
+     "v": "1",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "F",
+     "s": "A la derecha",
+     "v": "4",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "G",
+     "s": "Cruce peatonal",
+     "v": "3",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "H",
+     "s": "Estación de tren",
+     "v": "6",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "I",
+     "s": "Rotonda",
+     "v": "2",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Look at the images below and match the correct number with the SPANISH phrase."
+   ],
+   "source": "q10",
+   "topic": "0-6",
+   "marks": 12,
+   "schemePage": 7,
+   "pairs": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "Hacer los deberes",
+     "v": "2",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Jugar al tenis",
+     "v": "4",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Quedar con amigos",
+     "v": "6",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Tocar la batería",
+     "v": "3",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Usar las redes sociales",
+     "v": "5",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Jugar al ajedrez",
+     "v": "1",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿En qué mes es La Tomatina?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "agosto",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿Dónde tiene lugar?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Buñol, este de España",
+     "m": 5,
+     "steps": [
+      0,
+      2,
+      5
+     ],
+     "schemeNote": [
+      "[Buñol = 2m]",
+      "[este de España = 2m]",
+      "[Buñol, España = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿A qué hora empieza?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "step",
+     "v": "a las diez/10 de la mañana",
+     "m": 5,
+     "steps": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "schemeNote": [
+      "[a las diez = 2m]",
+      "[diez/10 = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿Qué ropa se recomienda llevar?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 10,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "camiseta",
+     "m": 5
+    },
+    {
+     "t": "point",
+     "v": "pantalón corto",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿Cuántos hermanos tiene Daniel?"
+   ],
+   "source": "q12",
+   "topic": "0-5",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "dos/2",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿De qué nacionalidad es (i) su madre y (ii) su padre?",
+    "(i) su madre:",
+    "(ii) su padre:"
+   ],
+   "source": "q12",
+   "topic": "0-5",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "part": "(i)",
+     "head": "su madre:",
+     "v": "española",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "part": "(ii)",
+     "head": "su padre:",
+     "v": "estadounidense",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿Qué idiomas hablan en casa?"
+   ],
+   "source": "q12",
+   "topic": "0-5",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "español",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "inglés",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿Qué deporte practica Daniel?"
+   ],
+   "source": "q12",
+   "topic": "0-5",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "step",
+     "v": "baloncesto en silla de ruedas",
+     "m": 3,
+     "steps": [
+      0,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[baloncesto = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿Qué ganó en 2016?"
+   ],
+   "source": "q12",
+   "topic": "0-5",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "step",
+     "v": "una medalla de plata",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[medalla = 2m]",
+      "[plata = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in SPANISH.",
+   "question": [
+    "¿En qué país pasó un año estudiando?"
+   ],
+   "source": "q12",
+   "topic": "0-5",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Estados Unidos",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": [
+    "Read the text messages and answer the questions in ENGLISH.",
+    "NOTE: Guillermo’s messages are in grey and Maria’s messages are in green."
+   ],
+   "question": [
+    "Where is Guillermo waiting for Maria?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 5,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "step",
+     "v": "opposite / in front of (the) town hall",
+     "m": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "schemeNote": [
+      "[town hall = 3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": [
+    "Read the text messages and answer the questions in ENGLISH.",
+    "NOTE: Guillermo’s messages are in grey and Maria’s messages are in green."
+   ],
+   "question": [
+    "Where does Maria say she feels pain?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 9,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 7,
+     "steps": [
+      7,
+      1,
+      1
+     ],
+     "options": [
+      "arms",
+      "legs",
+      "head"
+     ],
+     "schemeNote": [
+      "[First correct answer=7m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": [
+    "Read the text messages and answer the questions in ENGLISH.",
+    "NOTE: Guillermo’s messages are in grey and Maria’s messages are in green."
+   ],
+   "question": [
+    "Who helped Maria and called the ambulance?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "a nurse",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": [
+    "Read the text messages and answer the questions in ENGLISH.",
+    "NOTE: Guillermo’s messages are in grey and Maria’s messages are in green."
+   ],
+   "question": [
+    "What did the doctor say?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(she has) broken/fractured (her) left leg",
+     "m": 3,
+     "schemeNote": [
+      "[injured = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": [
+    "Read the text messages and answer the questions in ENGLISH.",
+    "NOTE: Guillermo’s messages are in grey and Maria’s messages are in green."
+   ],
+   "question": [
+    "How is Guillermo going to the hospital?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(by) bus",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": [
+    "Read the text messages and answer the questions in ENGLISH.",
+    "NOTE: Guillermo’s messages are in grey and Maria’s messages are in green."
+   ],
+   "question": [
+    "How long will it take him to get there?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "8 minutes",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+   "question": [
+    "Why is Seville an ideal city for cycling?",
+    "(paragraph 1)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "step",
+     "v": "(because it is) sunny all year (round)",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "[sunny = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+   "question": [
+    "How many hours a day are the Sevici bicycle stations open?",
+    "(paragraph 2)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "24 / twenty four",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+   "question": [
+    "The cycle lanes go to all neighbourhoods.",
+    "(paragraph 3)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "0-7",
+    "2-0"
+   ],
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "true",
+     "m": 2
+    }
+   ],
+   "choices": [
+    "true",
+    "false"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+   "question": [
+    "What can tourists enjoy in Seville?",
+    "(paragraph 4)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 12,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "step",
+     "v": "nice climate",
+     "m": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "schemeNote": [
+      "[climate / monuments / cycle lanes = 2m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "beauty (of its) monuments",
+     "m": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "schemeNote": [
+      "[climate / monuments / cycle lanes = 2m]"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "long cycle lanes",
+     "m": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "schemeNote": [
+      "[climate / monuments / cycle lanes = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+   "question": [
+    "What is the Triana neighbourhood famous for?",
+    "(paragraph 5)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "flamenco music",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "pottery shops",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+   "question": [
+    "What is said about the first thirty minutes of bicycle hire?",
+    "(paragraph 6)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(it is) free",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "Read the text about cycling holidays in Seville and answer the questions in ENGLISH.",
+   "question": [
+    "How can you find out more information?",
+    "(paragraph 6)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "(visit) webpage",
+      "www.sevici.es",
+      "phone",
+      "900 900 722"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Mallorca and answer the questions in ENGLISH.",
+   "question": [
+    "What is said about Palma airport?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "3rd biggest in Spain",
+      "(very) near the city or Palma",
+      "(very) modern"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Mallorca and answer the questions in ENGLISH.",
+   "question": [
+    "Why is Mallorca suitable for holidays with teenagers?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "lovely beaches",
+      "theme parks",
+      "boat trips",
+      "beaches"
+     ],
+     "optionMarks": [
+      4,
+      4,
+      4,
+      2
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      0
+     ],
+     "schemeNote": [
+      "[beaches = 2m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Mallorca and answer the questions in ENGLISH.",
+   "question": [
+    "Name one activity recommended for people who seek adventure."
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "water sports",
+      "mountain climbing"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Mallorca and answer the questions in ENGLISH.",
+   "question": [
+    "Why is the Santa Catalina area popular?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "art galleries",
+     "m": 3
+    },
+    {
+     "t": "step",
+     "v": "market where you can buy typical food",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[food market = 2m]",
+      "[market = 1m]",
+      "[food = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "kind": "question",
+   "question": [
+    "Complete the following sentences by inserting the correct SPANISH phrase into the space below:",
+    "(a) Voy de vacaciones ___________________________________________________________.",
+    "(b) Me llevo muy bien con ________________________________________________________.",
+    "(c) Tengo que ___________________________________________ porque me duele un diente.",
+    "(d) Quiero comprar ___________________________________________________ para el tren.",
+    "(e) ¡Ana! ¿______________________________________________________________ mañana?"
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 10,
+   "schemePage": 9,
+   "joinReason": "Five sentences share one box of five phrases, each used once, so the parts lean on each other.",
+   "rows": [
+    {
+     "t": "point",
+     "part": "(a)",
+     "v": "al sur de España con mi familia",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "part": "(b)",
+     "v": "todos mis profesores",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "part": "(c)",
+     "v": "ir al dentista",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "part": "(d)",
+     "v": "un billete de ida y vuelta",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "part": "(e)",
+     "v": "te gustaría ir a la discoteca",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "kind": "rubric",
+   "question": [
+    "You are staying with the Garcia family in Valencia while doing a Spanish language course.",
+    "Write an email to your friend in SPANISH, giving answers to the following:",
+    "(a) Describe la familia García.",
+    "(b) ¿Qué hay en Valencia?",
+    "(c) ¿Cómo es la comida española?",
+    "(d) ¿Cómo es el curso de español?",
+    "(e) ¿Qué haces después de las clases?"
+   ],
+   "topic": "0-10",
+   "marks": 30,
+   "schemePage": 10,
+   "joinReason": "One email, marked as one: the scheme gives a content mark for each of the five points and one expression mark for the whole.",
+   "notes": [
+    "Candidates are expected to answer all points.",
+    "Content 10 marks + Expression 20 marks = 30 marks",
+    "CONTENT 5 points x 2m = 10 marks",
+    "Mark each point individually using the criteria below:",
+    "Top • Content mostly clear and relevant 2m",
+    "• Point developed",
+    "Bottom • Content partially clear and relevant 1m",
+    "• Point not developed",
+    "• Content unclear/irrelevant 0m",
+    "Award marks for the overall expression the candidate demonstrates across all points answered.",
+    "In order to award marks in the Top category all 5 points must be answered – proceed to Table B.",
+    "If less than 5 points are answered, please refer to Table A and then proceed to Table B to mark.",
+    "Table A",
+    "Points answered: 1 2 3 4",
+    "Maximum marks awarded: 4m 8m 12m 16m"
+   ],
+   "practice": [
+    "One card for the whole email: give each of the five points its content mark first (2 marks each), then place the whole email in one expression category.",
+    "Answered fewer than five points? The scheme caps the expression mark (Table A): one point answered, at most 4 marks; two, 8; three, 12; four, 16. Only an email that answers all five can reach the Top category."
+   ],
+   "criteria": [
+    {
+     "id": "a",
+     "label": "Describe la familia García.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "b",
+     "label": "¿Qué hay en Valencia?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "c",
+     "label": "¿Cómo es la comida española?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "d",
+     "label": "¿Cómo es el curso de español?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "e",
+     "label": "¿Qué haces después de las clases?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 20,
+     "bands": [
+      {
+       "label": "Top",
+       "range": "17 – 20m",
+       "guidance": [
+        "Vocabulary – possibly rich and idiomatic",
+        "Verbs and tenses – correct"
+       ]
+      },
+      {
+       "label": "Middle",
+       "range": "10 – 16m",
+       "guidance": [
+        "Vocabulary – very good",
+        "Verbs and tenses – mostly correct"
+       ]
+      },
+      {
+       "label": "Lower",
+       "range": "5 – 9m",
+       "guidance": [
+        "Vocabulary – reasonably good",
+        "Verbs and tenses – mostly incorrect"
+       ]
+      },
+      {
+       "label": "Bottom",
+       "range": "1 – 4m",
+       "guidance": [
+        "Vocabulary – limited",
+        "Verbs and tenses – limited"
+       ]
+      },
+      {
+       "label": "Incomprehensible / irrelevant",
+       "range": "0m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [],
+   "kind": "rubric",
+   "question": [
+    "Your exchange student Paco has written to you. Write a response to him in SPANISH, giving answers to the following:",
+    "Describe tu casa.",
+    "Describe tu colegio.",
+    "¿Cómo es tu barrio?",
+    "¿Cuál es tu rutina diaria?",
+    "¿Cuáles son tus pasatiempos?",
+    "¿Qué tiempo hace en Irlanda?",
+    "¿Qué planes tienes para las vacaciones de verano?",
+    "¿Qué hiciste el fin de semana pasado?"
+   ],
+   "topic": "0-10",
+   "marks": 40,
+   "schemePage": 11,
+   "notes": [
+    "Candidates are expected to answer all points.",
+    "Content 16 marks + Expression 24 marks = 40 marks",
+    "CONTENT 8 points x 2m = 16 marks",
+    "Mark each point individually using the criteria below:",
+    "Top • Content mostly clear and relevant 2m",
+    "• Point developed",
+    "Bottom • Content partially clear and relevant 1m",
+    "• Point not developed",
+    "• Content unclear/irrelevant 0",
+    "Award marks for the overall expression the candidate demonstrates across all points answered.",
+    "In order to award marks in the Top category all 8 points must be answered – proceed to Table B.",
+    "If less than 8 points are answered, please refer to Table A and then proceed to Table B to mark.",
+    "Table A",
+    "Points answered: 1 2 3 4 5 6 7",
+    "Maximum marks awarded: 5m 7m 9m 11m 13m 15m 18m"
+   ],
+   "practice": [
+    "One card for the whole reply: give each of the eight points its content mark first (2 marks each), then place the whole reply in one expression category.",
+    "Answered fewer than eight points? The scheme caps the expression mark (Table A): one point answered, at most 5 marks; two, 7; three, 9; four, 11; five, 13; six, 15; seven, 18. Only a reply that answers all eight can reach the Top category."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "Describe tu casa.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p2",
+     "label": "Describe tu colegio.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p3",
+     "label": "¿Cómo es tu barrio?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p4",
+     "label": "¿Cuál es tu rutina diaria?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p5",
+     "label": "¿Cuáles son tus pasatiempos?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p6",
+     "label": "¿Qué tiempo hace en Irlanda?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p7",
+     "label": "¿Qué planes tienes para las vacaciones de verano?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p8",
+     "label": "¿Qué hiciste el fin de semana pasado?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 24,
+     "bands": [
+      {
+       "label": "Top",
+       "range": "19 – 24m",
+       "guidance": [
+        "Vocabulary – possibly rich and idiomatic",
+        "Verbs and tenses – correct"
+       ]
+      },
+      {
+       "label": "Middle",
+       "range": "13 – 18m",
+       "guidance": [
+        "Vocabulary – very good",
+        "Verbs and tenses – mostly correct"
+       ]
+      },
+      {
+       "label": "Lower",
+       "range": "7 – 12m",
+       "guidance": [
+        "Vocabulary – reasonably good",
+        "Verbs and tenses – mostly incorrect"
+       ]
+      },
+      {
+       "label": "Bottom",
+       "range": "1 – 6m",
+       "guidance": [
+        "Vocabulary – limited",
+        "Verbs and tenses – limited"
+       ]
+      },
+      {
+       "label": "Incomprehensible / irrelevant",
+       "range": "0m"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
