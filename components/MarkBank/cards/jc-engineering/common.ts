@@ -120,8 +120,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2026 Common Level — © State Examinations Commission.",
     id: "jc-engineering-2026-cl-q1-b-i-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-wristband-material",
     section: "Q1", questionRef: "2026 CL Q1(b)(i)–(ii)",
-    stem: "Wristbands are wearable fashion accessories.",
-    questionText: "(b) (i) Circle the most suitable material for the manufacture of the wristbands shown.\nSilicone\nAcrylic\nBakelite\n(ii) Name one property of the selected wristband material.",
+    questionText: "(b) Wristbands are wearable fashion accessories.\n(i) Circle the most suitable material for the manufacture of the wristbands shown.\nSilicone\nAcrylic\nBakelite\n(ii) Name one property of the selected wristband material.",
     partChoices: [{"part":"b-i","options":["Silicone","Acrylic","Bakelite"]},{"part":"b-ii","options":[]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [

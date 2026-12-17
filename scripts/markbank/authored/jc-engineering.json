@@ -157,7 +157,7 @@
   "questionRef": "2026 CL Q1(b)(i)–(ii)",
   "topicId": "jc-engineering-0-0",
   "conceptId": "jc-engineering-wristband-material",
-  "questionText": "(b) (i) Circle the most suitable material for the manufacture of the wristbands shown.\nSilicone\nAcrylic\nBakelite\n(ii) Name one property of the selected wristband material.",
+  "questionText": "(b) Wristbands are wearable fashion accessories.\n(i) Circle the most suitable material for the manufacture of the wristbands shown.\nSilicone\nAcrylic\nBakelite\n(ii) Name one property of the selected wristband material.",
   "partChoices": [
    {
     "part": "b-i",
@@ -172,7 +172,6 @@
     "options": []
    }
   ],
-  "stem": "Wristbands are wearable fashion accessories.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
