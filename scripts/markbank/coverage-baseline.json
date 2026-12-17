@@ -513,19 +513,19 @@
     "refsHash": "4ffd36c271d2ab8c"
   },
   "jc-engineering": {
-    "cards": 157,
-    "contentHash": "f1a26ed6e4272b46",
-    "coveragePct": 63.6,
-    "covered": 164,
+    "cards": 207,
+    "contentHash": "8cd892bb0bc4850e",
+    "coveragePct": 82.6,
+    "covered": 219,
     "excluded": 0,
-    "leaves": 258,
-    "open": 94,
+    "leaves": 265,
+    "open": 46,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "d58cdd8914091300"
     },
-    "refsHash": "8e939ce4ef149284"
+    "refsHash": "6ede55145518b6ff"
   },
   "jc-english": {
     "cards": 277,
