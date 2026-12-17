@@ -65,14 +65,16 @@ def topics():
     return sorted(ids, key=lambda t: [int(x) for x in t.split('-')[3:]])
 
 
-def paper_forms(year):
+def paper_forms(year, column_x=None):
     """The paper's text in reading order, without a picture's own letters (which sit among the lines), and without
     an answer space's printed label, which can sit level with an ask's broken lines (2024 Q5(a)(iii) "Defect name:")."""
     lines = P.lines(year)
     label = re.compile(r'[A-Z][a-z]*( [a-z0-9]+)?:')
     # Engineering sets an ask beside a picture's caption, or two asks side by side (2026 Q3(d)): page by page, the
-    # left-hand column top to bottom, then the right-hand one.
-    columns = sorted(lines, key=lambda r: (r[0], r[1] >= COLUMN_X, r[2], r[1]))
+    # left-hand column top to bottom, then the right-hand one. A page whose pictures start further left names where
+    # in the sitting file ("columnX", page: points), its captions level with the ask's lines (2025 pages 6 and 13).
+    at = column_x or {}
+    columns = sorted(lines, key=lambda r: (r[0], r[1] >= at.get(r[0], COLUMN_X), r[2], r[1]))
     return [''.join(norm(t) for (_, _, _, _, t) in lines),
             ''.join(norm(t) for (_, _, _, _, t) in lines if len(norm(t)) > 3),
             ''.join(norm(t) for (_, _, _, _, t) in lines if len(norm(t)) > 3 and not label.fullmatch(t.strip())),
@@ -244,7 +246,8 @@ def build(year):
     sit = json.load(open(os.path.join(SITTINGS, f'{year}.json')))
     leaves = P.summary(year)['leaves']
     leaf = {(int(lf['q']), part_key(lf)): lf for lf in leaves}
-    pforms, sforms = paper_forms(year), scheme_forms(year)
+    pforms = paper_forms(year, {int(k): v for k, v in sit.get('columnX', {}).items()})
+    sforms = scheme_forms(year)
     known = set(topics())
     paper = fitz.open(P.paper_path(year))
     cards, refusals, seen = [], [], []
@@ -323,18 +326,19 @@ def build(year):
                 if not (spec.get('choices') or spec.get('partChoices')) or said[0] not in opts \
                         or said[0] != rows[0]['verbatim']:
                     refusals.append(f'{cid}: the scheme rings {said[0]}, the card answers {rows[0]["verbatim"]}')
-            elif spec.get('choices'):
-                # A tick against one of the printed options: the ticked line is the card's answer.
+            elif spec.get('choices') or spec.get('partChoices'):
+                # A tick against one of the printed options: the ticked line is the card's answer. The options may be
+                # one part's of a card that joins parts (2025 Q2(e)(i) and (ii)): partChoices, read the same way.
                 marked = [i for i, s in enumerate(said) if s]
                 alt = (spec.get('answerPicture') or {}).get('alt', '')
                 if rows[0].get('ask'):
                     # The scheme ticks its answer inside its picture and prints no words for it (2025 Q2(a)): the
                     # ask row is answered by that picture, whose description names the ticked line.
-                    ok = len(marked) == 1 and f'ticks {spec["choices"][marked[0]]}.' in alt
+                    ok = len(marked) == 1 and f'ticks {opts[marked[0]]}.' in alt
                     if ok and len((spec.get('labels') or {}).get('labelKey', [])) == 1:
-                        read[spec['labels']['labelKey'][0]['letter']] = spec['choices'][marked[0]]
+                        read[spec['labels']['labelKey'][0]['letter']] = opts[marked[0]]
                 else:
-                    ok = len(marked) == 1 and spec['choices'][marked[0]] == rows[0]['verbatim']
+                    ok = len(marked) == 1 and opts[marked[0]] == rows[0]['verbatim']
                 if not ok:
                     refusals.append(f'{cid}: the scheme ticks line {marked}, the card answers {rows[0]["verbatim"]}')
             else:

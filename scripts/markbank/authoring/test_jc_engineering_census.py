@@ -118,6 +118,49 @@ class JcEngineeringCensusTest(unittest.TestCase):
         for tamper in (marks, words, part, dropped):
             self.assertTrue(build_tampered(2026, tamper), tamper.__name__)
 
+    def test_2025_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_engineering('jc-engineering', 2025, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 53)
+        self.assertEqual(sorted({q for q, _, _ in keys}), [1, 2, 3, 4])
+        self.assertEqual(sorted(r or '' for q, l, r in keys if (q, l) == (3, 'g')), ['i', 'ii', 'iii', 'iv'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2025-cl-paper.pdf'))
+
+    def test_2025_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2025)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 51)
+        self.assertEqual([sum(c['totalMarks'] for c in cards if c['section'] == f'Q{q}') for q in (1, 2, 3, 4)],
+                         [29, 29, 35, 27])
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-engineering.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2025], sorted(cards, key=lambda c: c['id']))
+        joined = next(c for c in cards if c['id'].endswith('q2-e-i-ii'))
+        self.assertEqual(joined['partChoices'][0], {'part': 'e-i', 'options': ['Acrylic', 'Polyethylene', 'Bakelite']})
+        terms = next(c for c in cards if c['id'].endswith('2025-cl-q3-a'))
+        self.assertEqual([r['verbatim'].split(' — ')[1] for r in terms['rows']],
+                         ['Transparency', 'Hardness', 'Elasticity', 'Toughness'])
+
+    # 2025: the answer a tick, a ring or a written word names is read from the scheme page; a moved one is refused.
+    # Q2(e)(i) is a tick on a joined card that also holds (ii), so its options come as part choices.
+    def test_2025_an_answer_the_scheme_does_not_mark_is_refused(self):
+        def tick(sit):
+            card(sit, 1, ['c-iii'])['tick']['says'] = ['tick', None, None]
+        def joined(sit):
+            card(sit, 2, ['e-i', 'e-ii'])['tick']['says'] = [None, None, 'tick']
+        def ring(sit):
+            card(sit, 3, ['c-i'])['tick']['says'] = ['Lead']
+        def words(sit):
+            card(sit, 3, ['a'])['tick']['says'] = ['Hardness', 'Transparency', 'Elasticity', 'Toughness']
+        for tamper in (tick, joined, ring, words):
+            self.assertTrue(build_tampered(2025, tamper), tamper.__name__)
+
+    # 2025 pages 6 and 13 print captions left of the usual picture column: the sitting names where it starts.
+    def test_2025_captions_left_of_the_usual_column_are_read(self):
+        def no_column(sit):
+            del sit['columnX']
+        self.assertTrue(any('not in the paper' in r for r in build_tampered(2025, no_column)))
+
 
 if __name__ == '__main__':
     unittest.main()

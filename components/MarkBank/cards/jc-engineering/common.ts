@@ -2265,4 +2265,1899 @@ export const CARDS: SecCard[] = [
     { id: "meaning-term-ergonomics", kind: "anyN", verbatim: "The meaning of the term ‘ergonomics’", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Ergonomics is the study of people in their working environment. This influences design to ensure that there is a perfect fit between a product, its purpose and the person using the product."]} },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-a-i-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-outdoor-light-body-material",
+    section: "Q1", questionRef: "2025 CL Q1(a)(i)–(ii)",
+    stem: "An outdoor light fitted with a Light Emitting Diode (LED) is shown.",
+    questionText: "(i) Name one suitable material for the manufacture of the body of the outdoor light shown.\n(ii) State one reason for the selection of your chosen material.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "suitable-material-manufacture-body", kind: "anyN", verbatim: "Suitable material for the manufacture of the body of the outdoor light shown", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Aluminium"]} },
+    { id: "reason-selection-your-chosen", kind: "anyN", verbatim: "Reason for the selection of your chosen material", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Aluminium is a light material","a relatively cheap material","easy to assemble","have an attractive finish applied"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Outdoor LED light",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6972,
+                            0.114,
+                            0.9072,
+                            0.3088
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-a-iii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-led-lighting-advantages",
+    section: "Q1", questionRef: "2025 CL Q1(a)(iii)",
+    stem: "An outdoor light fitted with a Light Emitting Diode (LED) is shown.",
+    questionText: "Describe two advantages of using LED lighting.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "advantages-using-led-lighting", kind: "anyN", verbatim: "Advantages of using LED lighting", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["LED technology tends to be more robust and therefore have a long life cycle.","LED’s tend to be very energy efficient resulting in reduced energy costs."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Outdoor LED light",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6972,
+                            0.114,
+                            0.9072,
+                            0.3088
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-b-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-gps-pet-collar",
+    section: "Q1", questionRef: "2025 CL Q1(b)(i)",
+    stem: "The smart pet collar shown uses Global Positioning System (GPS) technology.",
+    questionText: "Describe one advantage of using GPS technology in a pet collar.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage-using-gps-technology", kind: "anyN", verbatim: "Advantage of using GPS technology in a pet collar", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["The use of GPS technology will allow the pet owner to monitor the location of their pet in real time. This provides the owner with the ability to quickly locate their pet if they wander off or get lost."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Smart pet collar",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6577,
+                            0.5998,
+                            0.9039,
+                            0.7779
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-b-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-gps-applications",
+    section: "Q1", questionRef: "2025 CL Q1(b)(ii)",
+    stem: "The smart pet collar shown uses Global Positioning System (GPS) technology.",
+    questionText: "State one other application of GPS technology.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "other-application-gps-technology", kind: "anyN", verbatim: "Other application of GPS technology", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["GPS technology is used in a variety of applications from satnavs to mapping, farming and sport."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Smart pet collar",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6577,
+                            0.5998,
+                            0.9039,
+                            0.7779
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-c-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-carbon-fibre-fishing-rod",
+    section: "Q1", questionRef: "2025 CL Q1(c)(i)",
+    stem: "The fishing rod shown is made from carbon fibre and has a foam handle.",
+    questionText: "State two reasons for using carbon fibre for the manufacture of the fishing rod shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reasons-using-carbon-fibre", kind: "anyN", verbatim: "Reasons for using carbon fibre for the manufacture of the fishing rod shown", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Carbon fibre has an excellent strength-to-weight ratio.","Carbon fibre will not corrode when exposed to water."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fishing rod with a foam handle",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.672,
+                            0.1758,
+                            0.9207,
+                            0.5368
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-c-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-foam-handle",
+    section: "Q1", questionRef: "2025 CL Q1(c)(ii)",
+    stem: "The fishing rod shown is made from carbon fibre and has a foam handle.",
+    questionText: "Explain why foam is used for the handle of the fishing rod.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "why-foam-used-handle", kind: "anyN", verbatim: "Why foam is used for the handle of the fishing rod", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Foam will provide a soft and comfortable handle that is easy to grip. Foam is also durable and wear resistant."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fishing rod with a foam handle",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.672,
+                            0.1758,
+                            0.9207,
+                            0.5368
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-c-iii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-force-on-fishing-line",
+    section: "Q1", questionRef: "2025 CL Q1(c)(iii)",
+    questionText: "Select the type of force acting on the fishing line shown.\nCompression Force\nTension Force\nShear Force",
+    questionChoices: ["Compression Force","Tension Force","Shear Force"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "tension-force", kind: "criterion", verbatim: "Tension Force", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fishing line",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.5914,
+                            0.5819,
+                            0.9005,
+                            0.7447
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-c-iv", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-fishing-weight-metal",
+    section: "Q1", questionRef: "2025 CL Q1(c)(iv)",
+    questionText: "Metal fishing weights are often attached to a fishing line to help the bait to sink.\nName one metal which would be suitable for the manufacture of fishing weights.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "metal-which-would-be", kind: "anyN", verbatim: "Metal which would be suitable for the manufacture of fishing weights", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Lead"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Metal fishing weights",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.7594,
+                            0.7838,
+                            0.8988,
+                            0.8848
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-d-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-dpdt-meaning",
+    section: "Q1", questionRef: "2025 CL Q1(d)(i)",
+    stem: "A DPDT switch is used to raise or lower the motorised window blind shown.",
+    questionText: "Explain the meaning of DPDT.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "meaning-dpdt", kind: "anyN", verbatim: "Meaning of DPDT", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["DPDT stands for double pole double throw. This type of switch ensures that the blind shown can be raised and lowered by a flick of the switch."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Window blind",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.672,
+                            0.0914,
+                            0.8904,
+                            0.2221
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-d-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-dpdt-motor-reversing-circuit",
+    section: "Q1", questionRef: "2025 CL Q1(d)(ii)",
+    questionText: "A battery clip, DPDT switch and a DC motor and gearbox are shown below.\nComplete the wiring circuit for these components so that the DC motor and gearbox will operate in forward and reverse.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "complete-wiring-circuit-these", kind: "criterion", verbatim: "Complete the wiring circuit for these components so that the DC motor and gearbox will operate in forward and reverse.", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Battery clip, DPDT switch and DC motor and gearbox",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.1428,
+                            0.2993,
+                            0.9089,
+                            0.5154
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2025-CL-scheme-q1-d-ii",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2025-CL-scheme-q1-d-ii.png",
+          "srcHash": "d50bff81f961814b3f772c0dae7c4a21",
+          "alt": "The scheme’s completed wiring circuit for the battery clip, the DPDT switch and the DC motor and gearbox.",
+          "attribution": "SEC Junior Cycle Engineering 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-e-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-prototyping",
+    section: "Q1", questionRef: "2025 CL Q1(e)(i)",
+    questionText: "Explain why prototyping is important in the early stages of engineering design and development.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "why-prototyping-important-early", kind: "anyN", verbatim: "Why prototyping is important in the early stages of engineering design and development", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Prototyping helps to identify the best initial design possibilities while saving time and money in the overall design process."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A clay prototype helmet",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.6552,
+                            0.576,
+                            0.8837,
+                            0.7043
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q1-e-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-gantt-chart",
+    section: "Q1", questionRef: "2025 CL Q1(e)(ii)",
+    questionText: "State one reason for using a ‘Gantt Chart’ to manage an engineering project.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason-using-gantt-chart", kind: "anyN", verbatim: "Reason for using a ‘Gantt Chart’ to manage an engineering project", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["A Gantt Chart helps to assess how long a project should take","determine the resources needed","plan the order in which the tasks will be completed"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Sample Gantt Chart",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.6443,
+                            0.7613,
+                            0.9223,
+                            0.8753
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-a-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-lathe-processes-thumb-screw",
+    section: "Q2", questionRef: "2025 CL Q2(a)(i)",
+    stem: "Engineering plays an important role in the broadcasting of sport, the development of sporting equipment and the celebration of sporting achievements.\n\nThe AGITO multi-terrain robotic broadcasting camera system is shown opposite.",
+    questionText: "Name three lathe processes used for the manufacture of the camera thumb screw shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "lathe-processes-used-manufacture", kind: "anyN", verbatim: "Lathe processes used for the manufacture of the camera thumb screw shown", marks: 3, openList: true, group: {"claimMax":3,"perOption":1,"options":["Facing","Parallel turning","Knurling"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "AGITO multi-terrain robotic camera system",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.5645,
+                            0.0689,
+                            0.9106,
+                            0.519
+                      ],
+                      "h": [
+                            [
+                                  0.5645,
+                                  0.4228,
+                                  0.6443,
+                                  0.519
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-a-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-cnc-thumb-screw",
+    section: "Q2", questionRef: "2025 CL Q2(a)(ii)",
+    stem: "Engineering plays an important role in the broadcasting of sport, the development of sporting equipment and the celebration of sporting achievements.\n\nThe AGITO multi-terrain robotic broadcasting camera system is shown opposite.",
+    questionText: "State one advantage of using Computer Numerical Control (CNC) in the manufacture of the thumb screw shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage-using-computer-numerical", kind: "anyN", verbatim: "Advantage of using Computer Numerical Control (CNC) in the manufacture of the thumb screw shown", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["CNC ensures the rapid, accurate mass production of components such as the thumb screw."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "AGITO multi-terrain robotic camera system",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.5645,
+                            0.0689,
+                            0.9106,
+                            0.519
+                      ],
+                      "h": [
+                            [
+                                  0.5645,
+                                  0.4228,
+                                  0.6443,
+                                  0.519
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-b", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-robotic-cameras-sport",
+    section: "Q2", questionRef: "2025 CL Q2(b)",
+    stem: "Engineering plays an important role in the broadcasting of sport, the development of sporting equipment and the celebration of sporting achievements.",
+    questionText: "Outline one advantage and one disadvantage of using robotic cameras for sports broadcasting events.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Robotic cameras allow for recording safely close to the action giving angles not usually seen."]} },
+    { id: "disadvantage", kind: "anyN", verbatim: "Disadvantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Robotic cameras are complex and can be very expensive."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Robotic cameras at sports events",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.6073,
+                            0.6259,
+                            0.9072,
+                            0.8848
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-c-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-battery-voltage-meaning",
+    section: "Q2", questionRef: "2025 CL Q2(c)(i)",
+    stem: "The robotic camera is powered by a 3.7 V Lithium-ion rechargeable battery.",
+    questionText: "Explain the meaning of the term 3.7 V.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "meaning-term-3-7", kind: "anyN", verbatim: "Meaning of the term 3.7 V", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["3.7 V stands for 3.7 volts. This represents the force pushing the electrical current in the circuit"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "3.7 V Lithium-ion rechargeable battery",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.672,
+                            0.1473,
+                            0.8971,
+                            0.2672
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-c-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-rechargeable-battery-benefit",
+    section: "Q2", questionRef: "2025 CL Q2(c)(ii)",
+    stem: "The robotic camera is powered by a 3.7 V Lithium-ion rechargeable battery.",
+    questionText: "Outline one benefit of having a rechargeable battery in the robotic camera system.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "benefit-having-rechargeable-battery", kind: "anyN", verbatim: "Benefit of having a rechargeable battery in the robotic camera system", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Rechargeable batteries are a more eco-friendly solution as they help to reduce battery waste."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "3.7 V Lithium-ion rechargeable battery",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.672,
+                            0.1473,
+                            0.8971,
+                            0.2672
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-c-iii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-servo-motor-control",
+    section: "Q2", questionRef: "2025 CL Q2(c)(iii)",
+    questionText: "Explain why a servo motor is suitable to control the movements of a robotic camera.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "why-servo-motor-suitable", kind: "anyN", verbatim: "Why a servo motor is suitable to control the movements of a robotic camera", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Servo motors can control the speed and positions of outputs very accurately making it suitable to control the movements of a robotic camera."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Servo motor",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.6989,
+                            0.4846,
+                            0.8871,
+                            0.6057
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-c-iv", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-coil-spring-function",
+    section: "Q2", questionRef: "2025 CL Q2(c)(iv)",
+    questionText: "Describe the function of the coil spring in the operation of the robotic camera system.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "function-coil-spring-operation", kind: "anyN", verbatim: "Function of the coil spring in the operation of the robotic camera system", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["The coil springs are used to absorb shock and reduce the impact of movement over uneven surfaces. The function of the coil springs is to provide the robot With a smoother ride thus ensuring better quality images for broadcasting."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Coil spring",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.6922,
+                            0.7126,
+                            0.8938,
+                            0.8361
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-d-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-kevlar-cable-cover",
+    section: "Q2", questionRef: "2025 CL Q2(d)(i)",
+    stem: "The Skycam shown is operated by fibre optic cables which are covered with Kevlar.",
+    questionText: "Explain why Kevlar is a suitable material for covering a fibre optic cable.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "why-kevlar-suitable-material", kind: "anyN", verbatim: "Why Kevlar is a suitable material for covering a fibre optic cable", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Kevlar is relatively light and strong. Kevlar is used to protect fibre optic cables from heat, moisture and abrasion while also providing additional strength to the cable."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skycam and its Kevlar covered fibre optic cable",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.6712,
+                            0.1473,
+                            0.9156,
+                            0.4964
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-d-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-fibre-optic-applications",
+    section: "Q2", questionRef: "2025 CL Q2(d)(ii)",
+    stem: "The Skycam shown is operated by fibre optic cables which are covered with Kevlar.",
+    questionText: "State one other application of fibre optic cables.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "other-application-fibre-optic", kind: "anyN", verbatim: "Other application of fibre optic cables", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Telecommunication (telephone and internet) Systems."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skycam and its Kevlar covered fibre optic cable",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.6712,
+                            0.1473,
+                            0.9156,
+                            0.4964
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-e-i-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-tennis-net-polymer",
+    section: "Q2", questionRef: "2025 CL Q2(e)(i)–(ii)",
+    questionText: "(e) (i) Select the most suitable polymer for the manufacture of a tennis net.\nAcrylic\nPolyethylene\nBakelite\n(ii) Explain why the material you selected in (e)(i) above is suitable for use as a tennis net.",
+    partChoices: [{"part":"e-i","options":["Acrylic","Polyethylene","Bakelite"]},{"part":"e-ii","options":[]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "polyethylene", kind: "criterion", verbatim: "Polyethylene", marks: 1 },
+    { id: "why-material-you-selected", kind: "anyN", verbatim: "Why the material you selected in (e)(i) above is suitable for use as a tennis net", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Polyethylene netting is lightweight, weather resistant and capable of absorbing shock from the impact of a tennis ball."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Tennis net",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.6804,
+                            0.5784,
+                            0.9089,
+                            0.8254
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-f-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-bronze-metals",
+    section: "Q2", questionRef: "2025 CL Q2(f)(i)",
+    stem: "Sports competitors finishing in the first three positions are presented with Gold, Silver or Bronze medals.",
+    questionText: "Name two metals that combine to produce bronze.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "copper", kind: "criterion", verbatim: "Copper", marks: 1 },
+    { id: "tin", kind: "criterion", verbatim: "Tin", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bronze Olympic Medal",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.672,
+                            0.076,
+                            0.9055,
+                            0.272
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q2-f-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-rendered-sketch-medal-stand",
+    section: "Q2", questionRef: "2025 CL Q2(f)(ii)",
+    stem: "Sports competitors finishing in the first three positions are presented with Gold, Silver or Bronze medals.",
+    questionText: "Using rendered sketching, design a display stand for the medal shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "using-rendered-sketching-design", kind: "criterion", verbatim: "Using rendered sketching, design a display stand for the medal shown.", marks: 5, permittedMarks: [0,1,2,3,4,5], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bronze Olympic Medal",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.672,
+                            0.076,
+                            0.9055,
+                            0.272
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2025-CL-scheme-q2-f-ii",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2025-CL-scheme-q2-f-ii.png",
+          "srcHash": "6710068f980d45d3bb400be9763f3e9a",
+          "alt": "The scheme’s rendered sketch of a display stand for the medal.",
+          "attribution": "SEC Junior Cycle Engineering 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-a", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-material-properties",
+    section: "Q3", questionRef: "2025 CL Q3(a)",
+    stem: "The Doosan electrically powered concept forklift is a futuristic and innovative design, incorporating features such as joystick control, solar control cabin glass, operator presence system and proximity sensors.\n\nThe materials used in the manufacture of the Doosan concept forklift have the following properties:\nHardness\nToughness\nTransparency\nElasticity\nComplete the table below by inserting the most suitable material property, from the list above, next to the description of the material property.",
+    questionText: "The ability of a material to allow light to completely pass through.\nHardness\nToughness\nTransparency\nElasticity\nThe ability of a material to withstand surface indentation, scratching and wear.\nHardness\nToughness\nTransparency\nElasticity\nThe ability of a material to return to its normal shape after being stretched or compressed.\nHardness\nToughness\nTransparency\nElasticity\nThe ability of a material to withstand shock and impact.\nHardness\nToughness\nTransparency\nElasticity",
+    partChoices: [{"part":"1","options":["Hardness","Toughness","Transparency","Elasticity"]},{"part":"2","options":["Hardness","Toughness","Transparency","Elasticity"]},{"part":"3","options":["Hardness","Toughness","Transparency","Elasticity"]},{"part":"4","options":["Hardness","Toughness","Transparency","Elasticity"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "ability-material-allow-light", kind: "criterion", verbatim: "The ability of a material to allow light to completely pass through. — Transparency", marks: 1 },
+    { id: "ability-material-withstand-surface", kind: "criterion", verbatim: "The ability of a material to withstand surface indentation, scratching and wear. — Hardness", marks: 1 },
+    { id: "ability-material-return-normal", kind: "criterion", verbatim: "The ability of a material to return to its normal shape after being stretched or compressed. — Elasticity", marks: 1 },
+    { id: "ability-material-withstand-shock", kind: "criterion", verbatim: "The ability of a material to withstand shock and impact. — Toughness", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Doosan electrically powered concept forklift",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.5712,
+                            0.0736,
+                            0.8904,
+                            0.3017
+                      ],
+                      "h": [
+                            [
+                                  0.5712,
+                                  0.0903,
+                                  0.6384,
+                                  0.1781
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2025-CL-scheme-q3-a",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2025-CL-scheme-q3-a.png",
+          "srcHash": "d20969feb6fcd633801f0dbecae15b5c",
+          "alt": "The scheme’s completed table. The ability of a material to allow light to completely pass through: Transparency. The ability of a material to withstand surface indentation, scratching and wear: Hardness. The ability of a material to return to its normal shape after being stretched or compressed: Elasticity. The ability of a material to withstand shock and impact: Toughness.",
+          "attribution": "SEC Junior Cycle Engineering 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-b", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-electric-vehicles",
+    section: "Q3", questionRef: "2025 CL Q3(b)",
+    stem: "The Doosan electrically powered concept forklift is a futuristic and innovative design, incorporating features such as joystick control, solar control cabin glass, operator presence system and proximity sensors.",
+    questionText: "Identify one advantage and one disadvantage of using electric powered vehicles.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Less environmental pollution as fossil fuel is not burned in electric powered vehicles."]} },
+    { id: "disadvantage", kind: "anyN", verbatim: "Disadvantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["The journey range is limited by the amount of battery charge and the current lack of availability of charging stations can make be problematic When making long journeys."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-c-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-forklift-fork-material",
+    section: "Q3", questionRef: "2025 CL Q3(c)(i)",
+    questionText: "Circle the most suitable material for the manufacture of the forklift forks shown.\nAcrylic\nCopper\nAlloy Steel\nLead",
+    questionChoices: ["Acrylic","Copper","Alloy Steel","Lead"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "alloy-steel", kind: "criterion", verbatim: "Alloy Steel", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Forklift forks",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.6535,
+                            0.1045,
+                            0.8921,
+                            0.2328
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-c-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-heat-treating-forks",
+    section: "Q3", questionRef: "2025 CL Q3(c)(ii)",
+    questionText: "Explain why the surface of the forklift forks are heat treated.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "why-surface-forklift-forks", kind: "anyN", verbatim: "Why the surface of the forklift forks are heat treated", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Heat treatment ensures that the forks are hard and tough. This will ensure that the forks can withstand impact and therefore extend their overall life."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Forklift forks",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.6535,
+                            0.1045,
+                            0.8921,
+                            0.2328
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-c-iii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-heat-treatment-safety",
+    section: "Q3", questionRef: "2025 CL Q3(c)(iii)",
+    questionText: "State one safety precaution to be observed when heat treating metals.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "safety-precaution-be-observed", kind: "anyN", verbatim: "Safety precaution to be observed when heat treating metals", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Ensure to ware appropriate protective clothing such as goggles boots, overalls and gloves."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-d-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-joystick-control",
+    section: "Q3", questionRef: "2025 CL Q3(d)(i)",
+    stem: "The forklift joystick shown is made from the thermoplastic material, High Density Polyethylene (HDPE), and is marked with the polymer identification code shown.",
+    questionText: "State one advantage of joystick control systems.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage-joystick-control-systems", kind: "anyN", verbatim: "Advantage of joystick control systems", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Joystick control ensure a fast connection between the operator and the device interface."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Forklift joystick",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.7644,
+                            0.5653,
+                            0.8988,
+                            0.7494
+                      ],
+                      "h": [
+                            [
+                                  0.7644,
+                                  0.5653,
+                                  0.8098,
+                                  0.5736
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Polymer identification code",
+                "pages": [
+                      11
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.7157,
+                                  0.7613,
+                                  0.9039,
+                                  0.8812
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-d-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-polymer-code-arrows",
+    section: "Q3", questionRef: "2025 CL Q3(d)(ii)",
+    stem: "The forklift joystick shown is made from the thermoplastic material, High Density Polyethylene (HDPE), and is marked with the polymer identification code shown.",
+    questionText: "Explain the meaning of the arrowed lines in the polymer identification code shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "meaning-arrowed-lines-polymer", kind: "anyN", verbatim: "Meaning of the arrowed lines in the polymer identification code shown", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["The arrows indicate that the product can be recycled."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Forklift joystick",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.7644,
+                            0.5653,
+                            0.8988,
+                            0.7494
+                      ],
+                      "h": [
+                            [
+                                  0.7644,
+                                  0.5653,
+                                  0.8098,
+                                  0.5736
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Polymer identification code",
+                "pages": [
+                      11
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.7157,
+                                  0.7613,
+                                  0.9039,
+                                  0.8812
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-e-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-tilting-cabin",
+    section: "Q3", questionRef: "2025 CL Q3(e)(i)",
+    stem: "The cabin of the Doosan electric concept forklift is capable of tilting forward and backwards and is fitted with solar control glass.",
+    questionText: "Explain the benefit of a tilting cabin in a forklift.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "benefit-tilting-cabin-forklift", kind: "anyN", verbatim: "Benefit of a tilting cabin in a forklift", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Tilting of the cabin allows the operator to view the load form a different perspective as the load is raised. The changed cabin position is also an added safety feature."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Tilting cabin with solar control glass",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6426,
+                            0.095,
+                            0.9072,
+                            0.3955
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-e-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-solar-control-glass",
+    section: "Q3", questionRef: "2025 CL Q3(e)(ii)",
+    stem: "The cabin of the Doosan electric concept forklift is capable of tilting forward and backwards and is fitted with solar control glass.",
+    questionText: "State one reason for fitting solar control glass to the forklift cabin.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason-fitting-solar-control", kind: "anyN", verbatim: "Reason for fitting solar control glass to the forklift cabin", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["The solar glass ensures that the cabin will be comfortable for the operator by keeping the cabin cool in a warm climate."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Tilting cabin with solar control glass",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6426,
+                            0.095,
+                            0.9072,
+                            0.3955
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-f-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-chain-lifting-mechanism",
+    section: "Q3", questionRef: "2025 CL Q3(f)(i)",
+    stem: "The forklift lifting mechanism shown uses a hydraulic ram and chain.",
+    questionText: "State one advantage of using a chain in a lifting mechanism.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage-using-chain-lifting", kind: "anyN", verbatim: "Advantage of using a chain in a lifting mechanism", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["The lifting capacity of the machine is increased by the use of a chain mechanism."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Forklift lifting mechanism",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6418,
+                            0.4893,
+                            0.8904,
+                            0.6829
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-f-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-chain-lubrication",
+    section: "Q3", questionRef: "2025 CL Q3(f)(ii)",
+    stem: "The forklift lifting mechanism shown uses a hydraulic ram and chain.",
+    questionText: "Outline one reason why it is necessary to lubricate a chain mechanism.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason-why-it-necessary", kind: "anyN", verbatim: "Reason why it is necessary to lubricate a chain mechanism", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Lubricating a chain prevents corrosion and wear."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Forklift lifting mechanism",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6418,
+                            0.4893,
+                            0.8904,
+                            0.6829
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-f-iii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-hydraulic-meaning",
+    section: "Q3", questionRef: "2025 CL Q3(f)(iii)",
+    stem: "The forklift lifting mechanism shown uses a hydraulic ram and chain.",
+    questionText: "Explain the meaning of the term hydraulic.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "meaning-term-hydraulic", kind: "anyN", verbatim: "Meaning of the term hydraulic", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Hydraulic is a mechanical function that operates through the force of liquid (frequently oil) pressure."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Hydraulic ram",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6871,
+                            0.7185,
+                            0.8921,
+                            0.7904
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-g-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-operator-presence-system",
+    section: "Q3", questionRef: "2025 CL Q3(g)(i)",
+    stem: "Modern forklifts are fitted with a seatbelt and an ‘Operator Presence System’, which senses when the operator (driver) is seated.",
+    questionText: "Explain one reason for using an Operator Presence System.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "reason-using-operator-presence", kind: "anyN", verbatim: "Reason for using an Operator Presence System", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["The Operator Presence Sensor is a safety device that ensures the forklift will only operate when an operator is present and seated."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Seatbelt and driver presence sensor",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.668,
+                            0.0938,
+                            0.9106,
+                            0.2542
+                      ],
+                      "h": [
+                            [
+                                  0.668,
+                                  0.0938,
+                                  0.6804,
+                                  0.1437
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-g-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-and-gate-truth-table",
+    section: "Q3", questionRef: "2025 CL Q3(g)(ii)",
+    stem: "Modern forklifts are fitted with a seatbelt and an ‘Operator Presence System’, which senses when the operator (driver) is seated.",
+    questionText: "The following information is relevant to activate the forklift controls:\nNo driver detected = Logic level 0\nDriver detected = Logic level 1\nSeat belt not engaged = Logic level 0\nSeat belt engaged = Logic level 1\nThe truth table shown represents the input information outlined above.\nComplete the truth table shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "complete-truth-table-shown", kind: "criterion", verbatim: "Complete the truth table shown.", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "AND logic gate that lets the forklift operate",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.4654,
+                            0.2779,
+                            0.9072,
+                            0.4549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Truth table",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.5326,
+                                  0.4608,
+                                  0.8887,
+                                  0.5962
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-engineering-2025-CL-scheme-q3-g-ii",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2025-CL-scheme-q3-g-ii.png",
+          "srcHash": "c76d135e526db6398deb71fdf17eb380",
+          "alt": "The scheme’s completed truth table. Input 1 0 and Input 2 0: Output 0. Input 1 1 and Input 2 0: Output 0. Input 1 0 and Input 2 1: Output 0. Input 1 1 and Input 2 1: Output 1.",
+          "attribution": "SEC Junior Cycle Engineering 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-g-iii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-not-gate-truth-table",
+    section: "Q3", questionRef: "2025 CL Q3(g)(iii)",
+    questionText: "A NOT gate is used to invert (reverse) an electronic output.\nComplete the truth table for a NOT gate.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "complete-truth-table-not", kind: "criterion", verbatim: "Complete the truth table for a NOT gate.", marks: 2, permittedMarks: [0,1,2], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "NOT gate truth table",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.1932,
+                            0.6449,
+                            0.6082,
+                            0.7458
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2025-CL-scheme-q3-g-iii",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2025-CL-scheme-q3-g-iii.png",
+          "srcHash": "bab700e6e1915ab7cb3eff70384728aa",
+          "alt": "The scheme’s completed truth table for a NOT gate. Input 0: Output 1. Input 1: Output 0.",
+          "attribution": "SEC Junior Cycle Engineering 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q3-g-iv", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-proximity-sensors",
+    section: "Q3", questionRef: "2025 CL Q3(g)(iv)",
+    questionText: "Explain the purpose of proximity sensors on a forklift.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "purpose-proximity-sensors-forklift", kind: "anyN", verbatim: "Purpose of proximity sensors on a forklift", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["The proximity sensors alerts the operator to the potential for a collision with a structure or a person / other workers."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Proximity sensors on a forklift",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.6384,
+                            0.7767,
+                            0.9039,
+                            0.8848
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-a-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-3d-printing-process",
+    section: "Q4", questionRef: "2025 CL Q4(a)(i)",
+    stem: "3D printed turbine blades for a Vertical Axis Wind Turbine (VAWT) are shown.",
+    questionText: "Describe the 3D printing process.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "3d-printing-process", kind: "anyN", verbatim: "The 3D printing process", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["3D printing is an additive manufacturing process that creates a physical object from a digital design. The process works by linking an electronic design file to a 3D printing machine which will allow thin layers of a material, such as plastic resin, to be laid down and then fused together to create the object."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "3D printed turbine blades",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.6552,
+                            0.1544,
+                            0.9089,
+                            0.3884
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-a-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-rendered-sketch-turbine-base",
+    section: "Q4", questionRef: "2025 CL Q4(a)(ii)",
+    stem: "3D printed turbine blades for a Vertical Axis Wind Turbine (VAWT) are shown.",
+    questionText: "Using rendered sketching, design a base for the vertical axis wind turbine.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "using-rendered-sketching-design", kind: "criterion", verbatim: "Using rendered sketching, design a base for the vertical axis wind turbine.", marks: 5, permittedMarks: [0,1,2,3,4,5], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "3D printed turbine blades",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.6552,
+                            0.1544,
+                            0.9089,
+                            0.3884
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2025-CL-scheme-q4-a-ii",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2025-CL-scheme-q4-a-ii.png",
+          "srcHash": "c8aa164467437fa5586f46618262de82",
+          "alt": "The scheme’s rendered sketch of a base for the vertical axis wind turbine.",
+          "attribution": "SEC Junior Cycle Engineering 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-b-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-electronic-symbols-match",
+    section: "Q4", questionRef: "2025 CL Q4(b)(i)",
+    stem: "The electronic components shown below are used in the electric circuit for the vertical axis wind turbine.",
+    questionText: "A capacitor is matched to its electronic symbol as shown.\nMatch the remaining electronic components to the correct electronic symbol for that component.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "match-remaining-electronic-components", kind: "criterion", verbatim: "Match the remaining electronic components to the correct electronic symbol for that component.", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Electronic components and symbols",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.2117,
+                            0.1805,
+                            0.7896,
+                            0.7565
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2025-CL-scheme-q4-b-i",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2025-CL-scheme-q4-b-i.png",
+          "srcHash": "0e0faaf1a8dc9919846eb2333b3a77d9",
+          "alt": "The scheme’s matching lines, the symbols counted from the top: Resistor: 2. Transistor: 5. DC Generator: 1. Light Emitting Diode: 3.",
+          "attribution": "SEC Junior Cycle Engineering 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-b-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-dc-meaning",
+    section: "Q4", questionRef: "2025 CL Q4(b)(ii)",
+    questionText: "A DC generator is used in the circuit. Explain the meaning of DC.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "meaning-dc", kind: "anyN", verbatim: "Meaning of DC", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["DC stands for Direct Current. This is an electrical current that Will be produced by the generator which consistently flows in one direction."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-c-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-soldering-flux",
+    section: "Q4", questionRef: "2025 CL Q4(c)(i)",
+    stem: "The electronic components used in the vertical axis wind turbine are joined by soldering.",
+    questionText: "Describe the function of a flux when soldering.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "function-flux-when-soldering", kind: "anyN", verbatim: "Function of a flux when soldering", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Flux is a chemical compound that helps to clean and protect a connection to be soldered. The flux helps to remove oxides and prevent the formation of oxides and ensures the flow of solder."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Flux",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.6099,
+                            0.1247,
+                            0.8921,
+                            0.2815
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-c-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-soldering-safety",
+    section: "Q4", questionRef: "2025 CL Q4(c)(ii)",
+    stem: "The electronic components used in the vertical axis wind turbine are joined by soldering.",
+    questionText: "State two safety precautions to be observed when soldering electronic components.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "safety-precautions-be-observed", kind: "anyN", verbatim: "Safety precautions to be observed when soldering electronic components", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Wear appropriate eye protection.","Use an extractor fan or have adequate ventilation when Soldering to avoid inhaling toxic fumes."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-c-iii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-dc-generator-energy",
+    section: "Q4", questionRef: "2025 CL Q4(c)(iii)",
+    questionText: "Select the energy conversion that takes place in a DC generator.\nElectrical energy to chemical energy\nMechanical energy to electrical energy\nKinetic energy to mechanical energy",
+    questionChoices: ["Electrical energy to chemical energy","Mechanical energy to electrical energy","Kinetic energy to mechanical energy"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "mechanical-energy-electrical-energy", kind: "criterion", verbatim: "Mechanical energy to electrical energy", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "DC Generator",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.6367,
+                            0.6983,
+                            0.8938,
+                            0.8432
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-d-i", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-pulley-speed-change",
+    section: "Q4", questionRef: "2025 CL Q4(d)(i)",
+    stem: "The vertical axis wind turbine uses a toothed belt and pulley drive mechanism.",
+    questionText: "For the drive mechanism shown, select whether the speed of the driven pulley increases or decreases.\nIncreased driven pulley speed\nDecreased driven pulley speed",
+    questionChoices: ["Increased driven pulley speed","Decreased driven pulley speed"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "increased-driven-pulley-speed", kind: "criterion", verbatim: "Increased driven pulley speed", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Toothed belt and pulley drive",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.5863,
+                            0.1045,
+                            0.9072,
+                            0.2732
+                      ],
+                      "h": [
+                            [
+                                  0.5863,
+                                  0.114,
+                                  0.625,
+                                  0.1496
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-d-ii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-pulley-output-speed",
+    section: "Q4", questionRef: "2025 CL Q4(d)(ii)",
+    stem: "The vertical axis wind turbine uses a toothed belt and pulley drive mechanism.",
+    questionText: "Calculate the output speed of the driven pulley, in RPM, if the driver pulley rotates at 50 RPM.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "output-speed-250-rpm", kind: "criterion", verbatim: "Output speed is 250 RPM", marks: 2, contextNote: "Ratio = Driver / Driven\nRatio = 75 / 15 …….. = 5\n50 RPM X 5 = 250 RPM" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Toothed belt and pulley drive",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.5863,
+                            0.1045,
+                            0.9072,
+                            0.2732
+                      ],
+                      "h": [
+                            [
+                                  0.5863,
+                                  0.114,
+                                  0.625,
+                                  0.1496
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-d-iii", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-ball-bearing-function",
+    section: "Q4", questionRef: "2025 CL Q4(d)(iii)",
+    questionText: "State the function of the ball bearing used in the vertical axis wind turbine assembly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "function-ball-bearing-used", kind: "anyN", verbatim: "Function of the ball bearing used in the vertical axis wind turbine assembly", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["The ball bearing shown helps to position the turbine shaft and ensures that the turbine rotates freely by reducing the impact of friction."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Ball bearing",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.7409,
+                            0.5321,
+                            0.8887,
+                            0.6247
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2025-cl-q4-e", topicId: "jc-engineering-0-0", conceptId: "jc-engineering-wind-turbine-environment",
+    section: "Q4", questionRef: "2025 CL Q4(e)",
+    questionText: "Describe one positive environmental impact and one negative environmental impact of wind turbine technology.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "positive-environmental-impact", kind: "anyN", verbatim: "Positive environmental impact", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Generating energy from wind turbine technology does not release any carbon emissions as is done by burning fossil fuels."]} },
+    { id: "negative-environmental-impact", kind: "anyN", verbatim: "Negative environmental impact", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Wind turbine technology can be dangerous to some wildlife habitats","Wind turbines can be noisy"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Wind turbines",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.6693,
+                            0.7236,
+                            0.9039,
+                            0.8477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
 ];
