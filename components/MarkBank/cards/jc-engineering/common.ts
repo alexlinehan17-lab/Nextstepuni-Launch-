@@ -1252,10 +1252,10 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["LED","Sensor","Visual Display Unit","SD Card"]},{"part":"2","options":["LED","Sensor","Visual Display Unit","SD Card"]},{"part":"3","options":["LED","Sensor","Visual Display Unit","SD Card"]},{"part":"4","options":["LED","Sensor","Visual Display Unit","SD Card"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "device-detects-responds-some", kind: "criterion", verbatim: "A device that detects and responds to some type of input from the physical environment.", marks: 2, ask: true },
-    { id: "removable-memory-device-used", kind: "criterion", verbatim: "A removable memory device used to store and transfer digital data.", marks: 2, ask: true },
-    { id: "semiconductor-device-emits-light", kind: "criterion", verbatim: "A semiconductor device that emits light when current flows through it.", marks: 2, ask: true },
-    { id: "device-screen-displays-represents", kind: "criterion", verbatim: "A device with a screen that displays and represents information in visual form.", marks: 2, ask: true },
+    { id: "device-detects-responds-some", kind: "criterion", verbatim: "A device that detects and responds to some type of input from the physical environment. — Sensor", marks: 2 },
+    { id: "removable-memory-device-used", kind: "criterion", verbatim: "A removable memory device used to store and transfer digital data. — SD Card", marks: 2 },
+    { id: "semiconductor-device-emits-light", kind: "criterion", verbatim: "A semiconductor device that emits light when current flows through it. — LED", marks: 2 },
+    { id: "device-screen-displays-represents", kind: "criterion", verbatim: "A device with a screen that displays and represents information in visual form. — Visual Display Unit", marks: 2 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1991,9 +1991,9 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["Input","Output"]},{"part":"2","options":["Input","Output"]},{"part":"3","options":["Input","Output"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "front-headlight", kind: "criterion", verbatim: "Front headlight", marks: 1, ask: true },
-    { id: "push-button-ignition", kind: "criterion", verbatim: "Push-button ignition", marks: 1, ask: true },
-    { id: "anti-theft-alarm", kind: "criterion", verbatim: "Anti-theft alarm", marks: 1, ask: true },
+    { id: "front-headlight", kind: "criterion", verbatim: "Front headlight — Output", marks: 1 },
+    { id: "push-button-ignition", kind: "criterion", verbatim: "Push-button ignition — Input", marks: 1 },
+    { id: "anti-theft-alarm", kind: "criterion", verbatim: "Anti-theft alarm — Output", marks: 1 },
     ],
     figure: {
           "candId": "jc-engineering-2026-CL-scheme-q4-b-iii",

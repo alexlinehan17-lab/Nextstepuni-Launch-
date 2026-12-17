@@ -77,14 +77,27 @@ class JcEngineeringCensusTest(unittest.TestCase):
             c = card(sit, 4, ['b-iii'])
             c['answerPicture']['alt'] = c['answerPicture']['alt'].replace('headlight: Output.', 'headlight: Input.')
         self.assertEqual([r.split(': ', 1)[1] for r in build_tampered(2026, row_moved)],
-                         ["a tick table's rows must be the question's last lines, one ask row each"])
+                         ["a tick table's rows must be the question's last lines, one row each"])
         self.assertIn('column head not in the paper: Outlet', [r.split(': ', 1)[1] for r in build_tampered(2026, head)])
         self.assertTrue(build_tampered(2026, alt))
+        # Each row names the answer the scheme rings or writes against its line (desk, 17 Dec 2026): an answer the
+        # scheme does not give is refused, whichever table form.
+        def ringed(sit):
+            card(sit, 4, ['b-iii'])['rows'][0]['verbatim'] = 'Front headlight — Input'
+        def written(sit):
+            rows = card(sit, 3, ['a'])['rows']
+            rows[0]['verbatim'], rows[2]['verbatim'] = (rows[0]['verbatim'].replace('Sensor', 'LED'),
+                                                        rows[2]['verbatim'].replace('LED', 'Sensor'))
+        for tamper in (ringed, written):
+            self.assertTrue(any('the table rows answer' in r for r in build_tampered(2026, tamper)), tamper.__name__)
         _, cards, _ = C.build(2026)
         table = next(c for c in cards if c['id'].endswith('q4-b-iii'))
         self.assertEqual(table['partChoices'], [{'part': str(i), 'options': ['Input', 'Output']} for i in (1, 2, 3)])
         self.assertEqual(table['questionText'].split('\n')[:3], ['Front headlight', 'Input', 'Output'])
+        self.assertEqual([r['verbatim'] for r in table['rows']],
+                         ['Front headlight — Output', 'Push-button ignition — Input', 'Anti-theft alarm — Output'])
         terms = next(c for c in cards if c['id'].endswith('q3-a'))
+        self.assertEqual([r['verbatim'].split(' — ')[1] for r in terms['rows']], ['Sensor', 'SD Card', 'LED', 'Visual Display Unit'])
         self.assertEqual([p['options'] for p in terms['partChoices']], [['LED', 'Sensor', 'Visual Display Unit', 'SD Card']] * 4)
 
     # 2026 Q3(a): the scheme writes a term against each description; the words are read from its table.

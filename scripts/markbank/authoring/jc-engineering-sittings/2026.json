@@ -1783,27 +1783,27 @@
       "rows": [
         {
           "kind": "criterion",
-          "verbatim": "A device that detects and responds to some type of input from the physical environment.",
+          "verbatim": "A device that detects and responds to some type of input from the physical environment. — Sensor",
           "marks": 2,
-          "ask": true
+          "table": true
         },
         {
           "kind": "criterion",
-          "verbatim": "A removable memory device used to store and transfer digital data.",
+          "verbatim": "A removable memory device used to store and transfer digital data. — SD Card",
           "marks": 2,
-          "ask": true
+          "table": true
         },
         {
           "kind": "criterion",
-          "verbatim": "A semiconductor device that emits light when current flows through it.",
+          "verbatim": "A semiconductor device that emits light when current flows through it. — LED",
           "marks": 2,
-          "ask": true
+          "table": true
         },
         {
           "kind": "criterion",
-          "verbatim": "A device with a screen that displays and represents information in visual form.",
+          "verbatim": "A device with a screen that displays and represents information in visual form. — Visual Display Unit",
           "marks": 2,
-          "ask": true
+          "table": true
         }
       ],
       "tick": {
@@ -2483,21 +2483,21 @@
       "rows": [
         {
           "kind": "criterion",
-          "verbatim": "Front headlight",
+          "verbatim": "Front headlight — Output",
           "marks": 1,
-          "ask": true
+          "table": true
         },
         {
           "kind": "criterion",
-          "verbatim": "Push-button ignition",
+          "verbatim": "Push-button ignition — Input",
           "marks": 1,
-          "ask": true
+          "table": true
         },
         {
           "kind": "criterion",
-          "verbatim": "Anti-theft alarm",
+          "verbatim": "Anti-theft alarm — Output",
           "marks": 1,
-          "ask": true
+          "table": true
         }
       ],
       "tick": {
