@@ -2286,9 +2286,8 @@
         },
         {
           "kind": "criterion",
-          "verbatim": "complete the Truth Table.",
+          "verbatim": "Complete table",
           "marks": 3,
-          "ask": true,
           "each": 1
         }
       ],

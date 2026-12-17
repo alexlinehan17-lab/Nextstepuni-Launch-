@@ -13869,17 +13869,16 @@
     "ask": true
    },
    {
-    "id": "complete-truth-table",
+    "id": "complete-table",
     "kind": "criterion",
-    "verbatim": "complete the Truth Table.",
+    "verbatim": "Complete table",
     "marks": 3,
     "permittedMarks": [
      0,
      1,
      2,
      3
-    ],
-    "ask": true
+    ]
    }
   ],
   "schemePages": [

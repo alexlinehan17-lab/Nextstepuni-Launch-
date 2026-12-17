@@ -7539,7 +7539,7 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "gate", kind: "criterion", verbatim: "And gate.", marks: 1 },
     { id: "draw-symbol-logic-gate", kind: "criterion", verbatim: "Draw the symbol for this logic gate", marks: 1, ask: true },
-    { id: "complete-truth-table", kind: "criterion", verbatim: "complete the Truth Table.", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    { id: "complete-table", kind: "criterion", verbatim: "Complete table", marks: 3, permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
