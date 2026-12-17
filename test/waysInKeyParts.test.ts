@@ -88,7 +88,7 @@ describe('key parts across every built card', () => {
       return planRowsFor(kp, { basis: m?.planShape.basis ?? 'flexible', prompts: m?.planPrompts ?? [] }).length > 8;
     });
     expect(over.map(({ card }) => card.id).slice(0, 5)).toEqual([]);
-  }, 120_000);
+  }, 300_000); // 84 s on GitHub on 17 Dec 2026, 120 s on a slow machine; it grows with the bank
 });
 
 describe('the parts a student meets most', () => {
