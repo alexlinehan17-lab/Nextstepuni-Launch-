@@ -25,6 +25,7 @@
     "cap:prune": "node scripts/prune-native-assets.mjs",
     "build:account-controls": "node scripts/build-account-controls.mjs",
     "build:approved-controls": "node scripts/build-approved-controls.mjs",
+    "build:kobra-calendar": "node scripts/build-kobra-calendar.mjs",
     "build:sidebar": "node scripts/build-kobra-sidebar.mjs"
   },
   "dependencies": {
@@ -57,6 +58,7 @@
     "pdfjs-dist": "^6.2.108",
     "react": "^19.2.0",
     "react-compare-slider": "^4.0.0",
+    "react-day-picker": "10.0.1",
     "react-dom": "^19.2.0",
     "react-rough-notation": "^1.0.8",
     "recharts": "3.10.1",
@@ -96,10 +98,12 @@
     "@types/three": "^0.185.4",
     "@vitejs/plugin-react": "^5.0.0",
     "autoprefixer": "^10.4.27",
+    "braces": "file:vendor/braces-3.0.4-nextstepuni.1.tgz",
     "esbuild": "0.25.12",
     "eslint": "^10.1.0",
     "firebase-tools": "^15.28.1",
     "jsdom": "^29.1.1",
+    "node-gyp": "file:vendor/node-gyp-13.0.1-nextstepuni.1.tgz",
     "postcss": "^8.5.26",
     "postcss-selector-parser": "6.1.4",
     "tailwindcss": "^3.4.19",
@@ -107,8 +111,6 @@
     "typescript-eslint": "^8.57.2",
     "vite": "^6.4.6",
     "vite-plugin-pwa": "^1.2.0",
-    "vitest": "^4.1.8",
-    "braces": "file:vendor/braces-3.0.4-nextstepuni.1.tgz",
-    "node-gyp": "file:vendor/node-gyp-13.0.1-nextstepuni.1.tgz"
+    "vitest": "^4.1.8"
   }
 }

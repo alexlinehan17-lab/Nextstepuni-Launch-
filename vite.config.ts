@@ -146,6 +146,9 @@ const PRECACHE_IGNORES = [
   // The Mark Bank audit review page (public/markbank-audit) is a standalone
   // static document for the founder, not part of the app.
   'markbank-audit/**',
+  // The admin's key date calendar and its purchased month grid: fetched only when the admin opens that tab,
+  // so no student's device installs them.
+  '**/AdminKeyDateCalendar*',
 ];
 const PRECACHE_MAX_BYTES = 3 * 1024 * 1024;
 
