@@ -623,6 +623,13 @@ service cloud.firestore {
       allow read, write: if false;
     }
 
+    // The admin's key date calendar (components/AdminKeyDateCalendar.tsx): the dated
+    // commitments, their ticks, renames, removed items and added items. The admin's
+    // alone: no student, counsellor, teacher or signed-out visitor may read or write it.
+    match /adminCalendar/{itemId} {
+      allow read, write: if isAdmin();
+    }
+
     // Default deny — no other collections are accessible
     match /{document=**} {
       allow read, write: if false;
