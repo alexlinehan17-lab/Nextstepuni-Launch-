@@ -312,6 +312,7 @@ here: a store hands back its write and never awaits it (`saveInBackground`, `tes
 a new stylesheet may not add a width rule for a laptop layout (`test/phoneDesignScope.guard.test.ts`), so the
 calendar's laptop styles hang on classes the screen sets from the dashboard's own `useWide()`. The loader's
 decisions are one function with no database in it (`planLoad`, `test/loadKeyDates.test.ts`).
+`test/keyDateCalendarAdminOnly.guard.test.ts` holds the screen behind the admin dashboard and out of the precache.
 
 **ModuleProgress is stored flat** at the `progress/{uid}` root, keyed by moduleId (not under a `progress` field).
 Discriminant: a field is a `ModuleProgress` iff `typeof val==='object' && 'unlockedSection' in val`. `ProgressContext`
