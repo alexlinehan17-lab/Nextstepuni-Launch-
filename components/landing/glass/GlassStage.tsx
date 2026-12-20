@@ -79,11 +79,13 @@ export const GlassStage: React.FC<{
   canSelectSubject?: (subject: string) => boolean;
 }> = ({ children, height = 680, auto, active, className = '', logicalWidth, locks, canSelectSubject }) => {
   const reduce = useReducedMotion();
+  // In the design previews the visitor controls the demo and can scroll past it.
+  const handsOn = document.documentElement.hasAttribute('data-hands-on');
   const hostRef = useRef<HTMLDivElement>(null);
   const innerRef = useRef<HTMLDivElement>(null);
   const [hostWidth, setHostWidth] = useState(0);
   const autoLogical = useLogicalWidth(hostWidth);
-  const logical = logicalWidth ?? autoLogical;
+  const logical = logicalWidth ?? (handsOn && hostWidth ? hostWidth : autoLogical);
   const scale = hostWidth > 0 ? Math.min(1, hostWidth / logical) : 1;
 
   useEffect(() => {
@@ -126,6 +128,7 @@ export const GlassStage: React.FC<{
   useEffect(() => {
     const root = innerRef.current;
     if (!root) return;
+    if (handsOn) return;
     const onWheel = (e: WheelEvent) => {
       // A nested app pane may still have room even when this outer frame does not.
       let node = e.target instanceof Element ? e.target : null;
@@ -196,7 +199,7 @@ export const GlassStage: React.FC<{
     return () => { mo.disconnect(); if (raf) cancelAnimationFrame(raf); root.removeEventListener('click', onClick, true); };
   }, [locks, active]);
   useEffect(() => {
-    if (!auto || !active || interacted || reduce) { setCursor(null); return; }
+    if (handsOn || !auto || !active || interacted || reduce) { setCursor(null); return; }
     let cancelled = false;
     const timers: number[] = [];
     const later = (fn: () => void, ms: number) => { const id = window.setTimeout(() => { if (!cancelled) fn(); }, ms); timers.push(id); };
@@ -225,13 +228,13 @@ export const GlassStage: React.FC<{
     };
     run(0);
     return () => { cancelled = true; timers.forEach(clearTimeout); };
-  }, [auto, active, interacted, reduce, scale, height]);
+  }, [auto, active, handsOn, interacted, reduce, scale, height]);
 
   return (
     <div
       ref={hostRef}
       className={`landing-glass-host ${className}`}
-      style={{ position: 'relative', width: '100%', height: Math.round(height * scale), overflow: 'hidden', background: L.paper }}
+      style={{ position: 'relative', width: '100%', height: Math.round(height * scale), overflow: 'hidden', background: handsOn ? 'inherit' : L.paper }}
       onPointerDownCapture={stop}
       onKeyDownCapture={stop}
       onWheelCapture={stop}
@@ -240,7 +243,7 @@ export const GlassStage: React.FC<{
       <div
         ref={innerRef}
         className="landing-glass"
-        style={{ position: 'absolute', top: 0, left: 0, width: logical, height, overflowY: 'auto', overflowX: 'hidden', transform: `scale(${scale})`, transformOrigin: '0 0', overscrollBehavior: 'contain' }}
+        style={{ position: 'absolute', top: 0, left: 0, width: logical, height, overflowY: 'auto', overflowX: 'hidden', transform: `scale(${scale})`, transformOrigin: '0 0', overscrollBehavior: handsOn ? 'auto' : 'contain' }}
       >
         <SubjectAccessContext.Provider value={canSelectSubject}>{children}</SubjectAccessContext.Provider>
         {cursor && (

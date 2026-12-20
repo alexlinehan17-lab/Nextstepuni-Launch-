@@ -21,7 +21,7 @@ describe('Standalone documents under an installed app worker', () => {
       expect(usesAppShell(`/landing-demo.html?view=${view}&ref=chapter`, origin)).toBe(false);
     }
   });
-  it.each(['/components', '/components/', '/components/index.html', '/markbank-audit', '/markbank-audit/', '/markbank-audit/index.html', '/landing', '/landing-dev.html', '/landing-demo.html', '/certle', '/certle/', '/certle.html', '/research', '/research/', '/research.html', '/research/around-the-corner', '/research-around-the-corner.html', '/privacy', '/privacy.html', '/terms', '/terms.html', '/legal/2026-09-24/privacy.html', '/legal/2026-09-24/terms.html', '/legal/2026-10-04/privacy.html'])('preserves %s with and without query parameters', path => {
+  it.each(['/components', '/components/', '/components/index.html', '/markbank-audit', '/markbank-audit/', '/markbank-audit/index.html', '/landing', '/landing-dev.html', '/tools/paper-trail', '/tools/planner?light', '/landing-demo.html', '/certle', '/certle/', '/certle.html', '/research', '/research/', '/research.html', '/research/around-the-corner', '/research-around-the-corner.html', '/privacy', '/privacy.html', '/terms', '/terms.html', '/legal/2026-09-24/privacy.html', '/legal/2026-09-24/terms.html', '/legal/2026-10-04/privacy.html'])('preserves %s with and without query parameters', path => {
     expect(usesAppShell(path)).toBe(false);
     expect(usesAppShell(`${path}?from=landing`)).toBe(false);
   });

@@ -10,9 +10,10 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { MotionGlobalConfig } from 'framer-motion';
-import LandingPage from './components/landing/LandingPage';
+import StudyHome from './components/landing/sections/StudyHome';
 import './index.css';
 import './components/landing/landing.css';
+import './components/landing/study-home.css';
 
 // Returning app users may already have a worker controlling this document.
 // Refresh its routing rules here too, without installing the offline app for
@@ -33,5 +34,5 @@ if (params.get('static')) { MotionGlobalConfig.skipAnimations = true; document.d
 
 const root = document.getElementById('root');
 if (root) {
-  createRoot(root).render(<LandingPage />);
+  createRoot(root).render(<StudyHome />);
 }

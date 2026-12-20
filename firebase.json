@@ -38,6 +38,10 @@
         "destination": "/research.html"
       },
       {
+        "source": "/tools/{mark-bank,paper-trail,topic-atlas,planner,command-word-reflex,points-passport,future-finder}",
+        "destination": "/landing-dev.html"
+      },
+      {
         "source": "/landing",
         "destination": "/landing-dev.html"
       },

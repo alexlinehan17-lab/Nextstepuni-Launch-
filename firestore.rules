@@ -567,6 +567,16 @@ service cloud.firestore {
       allow create, update, delete: if false;
     }
 
+    // Only the joinWaitlist callable writes beta registrations. The public form
+    // has no direct access, including to a single address or the list's size.
+    match /waitlist/{entryId} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+    match /waitlistRateLimits/{bucketId} {
+      allow read, write: if false;
+    }
+
     // Anonymous product feedback is created only by submitAnonymousFeedback,
     // whose Admin SDK write bypasses these client rules. Feedback documents
     // intentionally contain no uid, name, email or school. Only the platform
