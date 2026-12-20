@@ -1,0 +1,53 @@
+/* The Research pages: the list in the landing page's own type, and each report in the type it was approved in. */
+
+/* A report is set in Diatype. A font has to be declared in the page itself; a shadow root cannot declare one. */
+@font-face { font-family: Diatype; src: url('/fonts/abc-diatype-regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: Diatype; src: url('/fonts/abc-diatype-bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
+.research-page { min-height: 100dvh; display: flex; flex-direction: column; }
+/* A report's pop-up notes are placed against the window, so nothing above them may become their frame. */
+.landing-page.research-page > main { flex: 1; contain: none; }
+.research-piece { min-height: 100dvh; }
+.research-failed { padding-block: 96px; font-family: 'DM Sans', system-ui, sans-serif; }
+.research-failed a { color: var(--research-ink); font-weight: 600; }
+.research-footer { border-top: 1.5px solid var(--research-ink); }
+.research-footer a:focus-visible, .research-page .research-lead:focus-visible, .research-page .research-row:focus-visible { outline: 3px solid var(--research-orangeText); outline-offset: 4px; }
+
+/* The list */
+.research-head { padding-top: 56px; padding-bottom: 44px; }
+.research-title { margin-top: 22px !important; }
+.research-lede { margin-top: 22px !important; }
+.research-body { padding-bottom: 96px; }
+
+.research-lead { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 56px; align-items: center; padding-block: 40px; border-top: 1.5px solid var(--research-ink); border-bottom: 1px solid var(--research-hairline); color: var(--research-ink); text-decoration: none; }
+.research-cover { display: block; border: 1px solid var(--research-hairline); background: var(--research-paper); }
+.research-cover img { display: block; width: 100%; height: auto; }
+.research-lead-text { display: flex; flex-direction: column; align-items: flex-start; }
+.research-kind { font-family: 'Apercu Mono Pro', 'Roboto Mono', ui-monospace, monospace; font-size: 11px; line-height: 1; letter-spacing: 0.16em; text-transform: uppercase; color: var(--research-faint); }
+.research-lead-title { margin-top: 18px !important; text-wrap: balance; }
+.research-deck { margin-top: 18px; max-width: 46ch; font-family: 'DM Sans', 'DM Sans Fallback', system-ui, sans-serif; font-size: clamp(16px, 1.35vw, 19px); line-height: 1.55; color: var(--research-muted); }
+.research-read { margin-top: 28px; display: inline-flex; align-items: center; gap: 8px; padding: 10px 4px; border-bottom: 1.5px solid var(--research-ink); font-family: 'DM Sans', 'DM Sans Fallback', system-ui, sans-serif; font-size: 15px; font-weight: 600; }
+.research-read > span { transition: transform 200ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+@media (hover: hover) and (pointer: fine) {
+  .research-lead:hover .research-read > span, .research-row:hover .research-row-go { transform: translateX(4px); }
+}
+
+.research-list { list-style: none; margin: 0; padding: 0; }
+.research-row { display: grid; grid-template-columns: 200px minmax(0, 1fr) 24px; gap: 6px 32px; align-items: baseline; padding-block: 26px; border-bottom: 1px solid var(--research-hairline); color: var(--research-ink); text-decoration: none; }
+.research-row-title { font-family: 'Source Serif 4', 'Source Serif 4 Fallback', Georgia, serif; font-weight: 600; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.15; letter-spacing: -0.012em; }
+.research-row-deck { grid-column: 2; max-width: 60ch; font-family: 'DM Sans', 'DM Sans Fallback', system-ui, sans-serif; font-size: 15px; line-height: 1.55; color: var(--research-muted); }
+.research-row-go { grid-column: 3; grid-row: 1; font-family: 'DM Sans', system-ui, sans-serif; font-weight: 600; transition: transform 200ms cubic-bezier(0.2, 0.7, 0.2, 1); }
+
+@media (max-width: 860px) {
+  .research-head { padding-top: 36px; padding-bottom: 32px; }
+  .research-body { padding-bottom: 64px; }
+  .research-lead { grid-template-columns: minmax(0, 1fr); gap: 26px; padding-block: 28px; }
+  .research-row { grid-template-columns: minmax(0, 1fr) 24px; }
+  .research-row .research-kind { grid-column: 1 / -1; }
+  .research-row-title { grid-column: 1; }
+  .research-row-deck { grid-column: 1; }
+  .research-row-go { grid-column: 2; grid-row: 2; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .research-read > span, .research-row-go { transition: none; }
+}

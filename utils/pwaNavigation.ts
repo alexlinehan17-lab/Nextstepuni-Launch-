@@ -7,4 +7,5 @@ export const standaloneDocumentRoutes = [
   /^\/legal\/\d{4}-\d{2}-\d{2}\/(?:privacy|terms)\.html(?:\?|$)/,
   /^\/landing(?:-dev\.html|-demo\.html)?(?:\?|$)/,
   /^\/certle(?:\.html|\/)?(?:\?|$)/,
+  /^\/research(?:\.html|-[a-z0-9-]+\.html|\/[a-z0-9-]*)?(?:\?|$)/,
 ];

@@ -30,6 +30,14 @@
         "destination": "/certle.html"
       },
       {
+        "source": "/research/around-the-corner",
+        "destination": "/research-around-the-corner.html"
+      },
+      {
+        "source": "/research{,/**}",
+        "destination": "/research.html"
+      },
+      {
         "source": "/landing",
         "destination": "/landing-dev.html"
       },
