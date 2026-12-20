@@ -40,6 +40,8 @@ import {
   NavigationMenuLink as Link,
   NavigationMenuTrigger as Trigger,
 } from '../NavigationMenu';
+import LandingSections from './LandingSections';
+import FrequentlyAskedQuestions from './FrequentlyAskedQuestions';
 import Waitlist, { betaMonth } from '../Waitlist';
 import {
   ArrowUpRight,
@@ -104,7 +106,8 @@ const guides = [
 ];
 const page = slugs.indexOf(location.pathname.split('/')[2]);
 const detail = page !== -1;
-document.title = (detail ? tabs[page].label : 'Study and guidance grounded in research') + ' | Nextstepuni';
+const faq = /^\/faq\/?$/.test(location.pathname);
+document.title = (faq ? 'Frequently asked questions' : detail ? tabs[page].label : 'Study and guidance grounded in research') + ' | Nextstepuni';
 
 function OpenApp() {
   return (
@@ -276,6 +279,11 @@ export default function StudyHome() {
                   Daily question
                 </Link>
               </Item>
+              <Item>
+                <Link className="direct" href={'/faq' + suffix} aria-current={faq ? 'page' : undefined}>
+                  FAQ
+                </Link>
+              </Item>
             </List>
           </Nav>
         </div>
@@ -304,9 +312,11 @@ export default function StudyHome() {
             ))}
             <a href="/research">Research</a>
             <a href="/certle">Daily question</a>
+            <a href={'/faq' + suffix} aria-current={faq ? 'page' : undefined}>FAQ</a>
           </nav>
         )}
       </header>
+      {faq ? <FrequentlyAskedQuestions home={home} /> : (
       <main className="layout">
         <div inert={full} className="opening">
           {detail ? (
@@ -393,7 +403,9 @@ export default function StudyHome() {
             </div>
           </div>
         </section>
+        {!detail && <LandingSections full={full} />}
       </main>
+      )}
       <footer className="end" inert={full}>
         <a href="/privacy.html">Privacy</a>
         <a href="/terms.html">Terms</a>

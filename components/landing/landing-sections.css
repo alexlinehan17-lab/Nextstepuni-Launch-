@@ -1,0 +1,324 @@
+.nsuExamples {
+  margin-top: clamp(72px, 8vw, 128px);
+}
+.nsuExamples .nsuExample {
+  width: 92%;
+  max-width: 1090px;
+  margin-inline: auto;
+  padding-block: clamp(72px, 8vw, 128px);
+}
+.nsuExamples .nsuExample + .nsuExample {
+  border-top: 1px solid var(--stroke);
+}
+.nsuExample {
+  color: var(--fg);
+  font-size: 17px;
+  line-height: 1.49;
+  letter-spacing: -.018em;
+}
+.nsuColumns {
+  display: grid;
+  grid-template-columns: minmax(0,.96fr) minmax(0,1.04fr);
+  gap: clamp(34px, 7vw, 105px);
+  align-items: center;
+}
+.nsuExample :is(h2,h3,p,figure) {
+  margin: 0;
+  font-weight: 400;
+}
+.nsuExample h2 {
+  font-size: clamp(42px,4.65vw,65px);
+  letter-spacing: -.059em;
+  line-height: 1.01;
+  text-wrap: balance;
+}
+.nsuExample h3 {
+  font-size: clamp(32px,3.2vw,48px);
+  letter-spacing: -.045em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.nsuExample p, .nsuExample small {
+  color: var(--sub);
+}
+.nsuExample .nsuText {
+  font-size: clamp(17px,1.47vw,21px);
+  line-height: 1.5;
+  margin-top: 21px;
+  max-width: 44ch;
+}
+.nsuExample .nsuLabel {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 16px;
+  margin-bottom: 27px;
+}
+.nsuExample .nsuHint {
+  margin-top: 28px;
+}
+.nsuExample button {
+  font: inherit;
+  color: var(--sub);
+  letter-spacing: inherit;
+  cursor: pointer;
+  min-height: 42px;
+  line-height: 1.2;
+}
+.nsuExample button:hover {
+  background: var(--over);
+  color: var(--fg);
+}
+.nsuExample :is(button,summary):focus-visible {
+  outline: 2px solid var(--fg);
+  outline-offset: 3px;
+  position: relative;
+  z-index: 1;
+}
+.nsuExample img {
+  object-fit: contain;
+  width: min(100%,182px);
+  aspect-ratio: 1;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+.nsuDiary, .nsuResults {
+  padding: 26px clamp(22px,2.6vw,40px);
+  border: 1px solid var(--stroke);
+  border-radius: 22px;
+}
+.nsuDiary {
+  max-width: 470px;
+  width: 100%;
+  justify-self: end;
+  background: var(--panel);
+}
+.nsuDiary h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: -10px 0 15px;
+  font-size: clamp(29px,2.65vw,40px);
+}
+.nsuDiary img {
+  width: 78px;
+  margin: 0;
+}
+.nsuDiary button {
+  display: grid;
+  grid-template-columns: 39px 1fr auto;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 55px;
+  padding: 0 10px;
+  text-align: left;
+  border-top: 1px solid var(--stroke);
+  color: var(--fg);
+  white-space: normal;
+}
+.nsuDiary button[aria-pressed=true] {
+  background: var(--fg);
+  color: var(--pg);
+  border-radius: 9px;
+  border-color: transparent;
+}
+.nsuDiary button[aria-pressed=true] + button {
+  border-color: transparent;
+}
+.nsuDiary small {
+  font-size: 14px;
+}
+.nsuDiary [aria-pressed=true] small {
+  color: inherit;
+}
+.nsuSwitch {
+  display: inline-flex;
+  max-width: 100%;
+  align-items: stretch;
+  border-radius: 14px;
+  background: var(--panel);
+  border: 1px solid var(--stroke);
+  gap: 3px;
+  padding: 4px;
+  margin-top: 28px;
+}
+.nsuSwitch button {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 0 15px;
+  font-size: 16px;
+  white-space: nowrap;
+}
+.nsuSwitch button[aria-pressed=true] {
+  border-color: var(--fg);
+  background: var(--pg);
+  color: var(--fg);
+}
+.nsuCareers {
+  text-align: center;
+}
+.nsuCareers > .nsuText {
+  margin-inline: auto;
+  max-width: 58ch;
+  text-wrap: balance;
+}
+.nsuPair {
+  text-align: left;
+  margin: 52px auto 0;
+  max-width: 1010px;
+  gap: 6%;
+}
+.nsuTraits {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  text-align: center;
+  align-items: center;
+}
+.nsuTraits svg {
+  color: var(--sub);
+  margin-bottom: 72px;
+}
+.nsuTraits figcaption {
+  font-size: 19px;
+  margin-top: 16px;
+}
+.nsuTraits small {
+  display: block;
+  font-size: 15px;
+  line-height: 1.3;
+}
+.nsuPair .nsuText {
+  margin-top: 14px;
+}
+.nsuPair details {
+  margin-top: 24px;
+  border-top: 1px solid var(--stroke);
+}
+.nsuPair summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  padding: 18px 0;
+  cursor: pointer;
+}
+.nsuPair summary::-webkit-details-marker {
+  display: none;
+}
+.nsuPair [open] svg {
+  transform: rotate(45deg);
+}
+.nsuGrades {
+  width: 100%;
+}
+.nsuGrades button {
+  flex: 1;
+  padding: 0 2px;
+}
+.nsuTotal {
+  margin-top: 32px;
+}
+.nsuTotal strong {
+  font-size: clamp(48px,4.8vw,70px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -.055em;
+}
+.nsuTotal strong span {
+  font-size: .6em;
+  color: var(--sub);
+}
+.nsuTotal p {
+  margin-top: 8px;
+  min-height: 3em;
+}
+.nsuResults table {
+  width: 100%;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.nsuResults :is(th,td) {
+  font-weight: inherit;
+  padding: 12px 0;
+  text-align: right;
+}
+.nsuResults th:first-child {
+  text-align: left;
+  width: 64%;
+}
+.nsuResults th:last-child {
+  width: 20%;
+}
+.nsuResults thead th {
+  color: var(--sub);
+  font-size: 14px;
+  padding-top: 0;
+}
+.nsuResults tbody tr {
+  border-block: 1px solid var(--stroke);
+}
+.nsuResults tbody tr:last-child {
+  font-weight: 700;
+}
+.nsuDropped {
+  color: var(--sub);
+}
+.nsuDropped small {
+  margin-left: 12px;
+  font-size: 13px;
+  font-weight: 400;
+}
+.nsuDropped td:last-child {
+  text-decoration: line-through;
+}
+.nsuResults p {
+  padding-top: 18px;
+  font-size: 14px;
+}
+.nsuResults a {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+@media (max-width: 980px) {
+  .nsuColumns { gap: 5%; }
+  .nsuExamples .nsuExample { width: 100%; }
+  .nsuSwitch:not(.nsuGrades) button { padding-inline: 9px; font-size: 15px; }
+}
+@media (max-width: 800px) {
+  .nsuColumns, .nsuExamples .nsuExample {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    max-width: 580px;
+    margin-inline: auto;
+  }
+  .nsuDiary { justify-self: center; }
+  .nsuCareers .nsuSwitch { display: inline-grid; grid-template-columns: 1fr; }
+  .nsuExample h2 { font-size: clamp(35px, 9.5vw, 52px); }
+  .nsuExample .nsuText { margin-top: 15px; }
+  .nsuExample .nsuHint { margin-top: 16px; font-size: 16px; }
+  .nsuPair { margin-top: 32px; }
+  .nsuTotal p { min-height: 0; }
+}
+@media (max-width: 540px) {
+  .nsuExamples .nsuExample { padding-block: 54px; }
+  .nsuExamples { margin-top: 6px; }
+  .nsuDiary, .nsuResults { padding: 20px; border-radius: 16px; }
+  .nsuSwitch { gap: 1px; margin-top: 22px; }
+  .nsuSwitch button { font-size: 15px; }
+  .nsuDiary button { grid-template-columns: 33px 1fr auto; font-size: 16px; padding: 0 7px; }
+  .nsuDiary img { width: 64px; }
+  .nsuTraits figcaption { font-size: 17px; }
+  .nsuTraits small { font-size: 14px; }
+}
+@media (max-width: 390px) {
+  .nsuDiary, .nsuResults { padding: 17px 12px; }
+  .nsuResults table, .nsuDiary button { font-size: 15px; }
+  .nsuResults th:first-child { width: 57%; }
+  .nsuResults th:last-child { width: 23%; }
+  .nsuDropped small { margin-left: 6px; }
+  .nsuDiary small { font-size: 13px; }
+}

@@ -23,7 +23,7 @@ function landingRoute(): Plugin {
   const rewrite = (req: IncomingMessage, _res: ServerResponse, next: () => void) => {
     const [pathname, query] = (req.url || '').split('?');
     const isTool = /^\/tools\/(mark-bank|paper-trail|topic-atlas|planner|command-word-reflex|points-passport|future-finder)\/?$/.test(pathname);
-    if (pathname === '/landing' || isTool) req.url = '/landing-dev.html' + (query ? `?${query}` : '');
+    if (pathname === '/landing' || pathname === '/faq' || pathname === '/faq/' || isTool) req.url = '/landing-dev.html' + (query ? `?${query}` : '');
     if (pathname === '/certle' || pathname === '/certle/') req.url = '/certle.html' + (query ? `?${query}` : '');
     if (pathname === '/research' || pathname === '/research/') req.url = '/research.html' + (query ? `?${query}` : '');
     if (pathname === '/research/around-the-corner') req.url = '/research-around-the-corner.html' + (query ? `?${query}` : '');

@@ -42,6 +42,10 @@
         "destination": "/landing-dev.html"
       },
       {
+        "source": "/faq{,/}",
+        "destination": "/landing-dev.html"
+      },
+      {
         "source": "/landing",
         "destination": "/landing-dev.html"
       },
@@ -155,6 +159,15 @@
           {
             "key": "Content-Type",
             "value": "application/octet-stream"
+          }
+        ]
+      },
+      {
+        "source": "/faq{,/}",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
           }
         ]
       },
