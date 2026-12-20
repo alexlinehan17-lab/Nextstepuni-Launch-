@@ -14,7 +14,8 @@ import { PDFJS_RESOURCE_DIRS, pdfjsResourceFile, pdfjsResourceRoot } from './com
 const legalStyles = () => readFileSync(new URL('./components/legal/legal-document.css', import.meta.url), 'utf8');
 
 /**
- * /landing is a Firebase hosting rewrite to /landing-dev.html (firebase.json).
+ * /landing is a Firebase hosting rewrite to /landing-dev.html (firebase.json);
+ * /certle and /research are rewrites to documents of their own.
  * The dev and preview servers mirror it, so the sign-in card's "See the
  * landing page" link works on localhost the way it does live.
  */
@@ -23,6 +24,8 @@ function landingRoute(): Plugin {
     const [pathname, query] = (req.url || '').split('?');
     if (pathname === '/landing') req.url = '/landing-dev.html' + (query ? `?${query}` : '');
     if (pathname === '/certle' || pathname === '/certle/') req.url = '/certle.html' + (query ? `?${query}` : '');
+    if (pathname === '/research' || pathname === '/research/') req.url = '/research.html' + (query ? `?${query}` : '');
+    if (pathname === '/research/around-the-corner') req.url = '/research-around-the-corner.html' + (query ? `?${query}` : '');
     next();
   };
   return {
@@ -149,6 +152,9 @@ const PRECACHE_IGNORES = [
   // The admin's key date calendar and its purchased month grid: fetched only when the admin opens that tab,
   // so no student's device installs them.
   '**/AdminKeyDateCalendar*',
+  // A research piece's own figures and code (public/assets/research), fetched
+  // only by its page on the website.
+  'assets/research/**',
 ];
 const PRECACHE_MAX_BYTES = 3 * 1024 * 1024;
 
@@ -357,6 +363,8 @@ export default defineConfig(() => {
             main: path.resolve(__dirname, 'index.html'),
             landing: path.resolve(__dirname, 'landing-dev.html'),
             certle: path.resolve(__dirname, 'certle.html'),
+            research: path.resolve(__dirname, 'research.html'),
+            researchAroundTheCorner: path.resolve(__dirname, 'research-around-the-corner.html'),
             landingDemo: path.resolve(__dirname, 'landing-demo.html'),
           },
           output: {

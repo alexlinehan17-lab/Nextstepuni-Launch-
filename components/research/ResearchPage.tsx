@@ -1,0 +1,149 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The Research pages, under the landing page's own top bar: the list at
+ * /research and each report at /research/<name>. Like CERTLE they are
+ * documents of their own (research.html, research-around-the-corner.html),
+ * so each can be linked, shared and found by a search engine.
+ *
+ * A report keeps the look it was approved in. Its styles, markup and code are
+ * written by its own project into public/assets/research/<name>/ and shown here
+ * inside a shadow root, so neither side's styles reach the other. The site
+ * allows no inline script, so the report's code arrives as one file.
+ */
+
+import React, { useEffect, useRef, useState } from 'react';
+import { COPY } from '../landing/copy';
+import { Container, Display, Eyebrow, Lede } from '../landing/primitives';
+import Nav from '../landing/sections/Nav';
+import { FONT, L } from '../landing/theme';
+import { RESEARCH_ENTRIES } from './entries';
+
+declare global {
+  interface Window { DESERT_ROOT?: ShadowRoot }
+}
+
+const Index: React.FC = () => {
+  const [lead, ...rest] = RESEARCH_ENTRIES;
+  return (
+    <>
+      <Container className="research-head">
+        <Eyebrow as="p" className="m-0">NextStepUni</Eyebrow>
+        <Display as="h1" size="hero" className="research-title">Research</Display>
+        <Lede className="research-lede">
+          Reports, studies and pilots on education in Ireland. Explore the findings and see how we reached them.
+        </Lede>
+      </Container>
+      <Container className="research-body">
+        <a className="research-lead" href={lead.href}>
+          <span className="research-cover">
+            <img src={lead.cover.src} alt={lead.cover.alt} width={lead.cover.width} height={lead.cover.height} />
+          </span>
+          <span className="research-lead-text">
+            <span className="research-kind">{lead.kind} · {lead.date}</span>
+            <Display as="h2" size="section" className="research-lead-title">{lead.title}</Display>
+            <span className="research-deck">{lead.deck}</span>
+            <span className="research-read">Read the {lead.kind.toLowerCase()}<span aria-hidden="true">→</span></span>
+          </span>
+        </a>
+        {rest.length > 0 && (
+          <ul className="research-list">
+            {rest.map(e => (
+              <li key={e.href}>
+                <a className="research-row" href={e.href}>
+                  <span className="research-kind">{e.kind} · {e.date}</span>
+                  <span className="research-row-title">{e.title}</span>
+                  <span className="research-row-deck">{e.deck}</span>
+                  <span className="research-row-go" aria-hidden="true">→</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+      </Container>
+    </>
+  );
+};
+
+const PIECE = '/assets/research/around-the-corner';
+
+const AroundTheCorner: React.FC = () => {
+  const host = useRef<HTMLDivElement>(null);
+  const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    const el = host.current;
+    if (!el) return;
+    let off = false;
+    const read = (file: string) => fetch(`${PIECE}/${file}`).then(r => {
+      if (!r.ok) throw new Error(file);
+      return r.text();
+    });
+    Promise.all([read('piece.css'), read('piece.html')]).then(([css, html]) => {
+      if (off || el.shadowRoot) return;
+      const root = el.attachShadow({ mode: 'open' });
+      const style = document.createElement('style');
+      style.textContent = css;
+      const body = document.createElement('template');
+      body.innerHTML = html;
+      root.append(style, body.content);
+
+      // A link to a part of the report: the browser cannot find a heading inside a shadow root by itself.
+      const go = (id: string, smooth: boolean) => {
+        const to = id ? root.getElementById(id) : null;
+        if (!to) return false;
+        const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        to.scrollIntoView({ behavior: smooth && !still ? 'smooth' : 'auto', block: 'start' });
+        return true;
+      };
+      root.addEventListener('click', e => {
+        const a = e.target instanceof Element ? e.target.closest('a[href^="#"]') : null;
+        const id = a?.getAttribute('href')?.slice(1) ?? '';
+        if (!a || !go(id, true)) return;
+        e.preventDefault();
+        window.history.replaceState(null, '', `#${id}`);
+      });
+
+      window.DESERT_ROOT = root;
+      const code = document.createElement('script');
+      code.src = `${PIECE}/piece.js`;
+      code.onload = () => { go(decodeURIComponent(window.location.hash.slice(1)), false); };
+      code.onerror = () => setFailed(true);
+      document.head.appendChild(code);
+    }).catch(() => { if (!off) setFailed(true); });
+    return () => { off = true; };
+  }, []);
+
+  if (failed) {
+    return (
+      <Container className="research-failed">
+        <Display as="h1" size="sub">This report did not load.</Display>
+        <p><a href="/research/around-the-corner">Try again</a></p>
+      </Container>
+    );
+  }
+  return <div ref={host} className="research-piece" />;
+};
+
+const ResearchFooter: React.FC = () => (
+  <footer className="research-footer">
+    <Container className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-5" style={{ fontFamily: FONT.sans, fontSize: 13, color: L.faint }}>
+      <nav aria-label="Legal" className="flex flex-wrap gap-x-6 gap-y-2">
+        {COPY.footer.links.map(l => <a key={l.href} href={l.href} style={{ color: L.ink, textDecoration: 'none', fontWeight: 600 }}>{l.label}</a>)}
+        <a href={`mailto:${COPY.brand.supportEmail}`} style={{ color: L.ink, textDecoration: 'none', fontWeight: 600 }}>{COPY.footer.contact}</a>
+      </nav>
+      <span>{COPY.footer.small}</span>
+    </Container>
+  </footer>
+);
+
+const ResearchPage: React.FC<{ view: 'index' | 'around-the-corner' }> = ({ view }) => (
+  <div className="landing-page research-page">
+    <Nav page="research" />
+    <main>{view === 'index' ? <Index /> : <AroundTheCorner />}</main>
+    <ResearchFooter />
+  </div>
+);
+
+export default ResearchPage;

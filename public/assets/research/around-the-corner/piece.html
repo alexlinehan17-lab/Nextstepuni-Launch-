@@ -1,0 +1,183 @@
+<main class="page">
+  <p class="kicker">Grinds and the Leaving Certificate <span>&middot; December 2026</span></p>
+  <h1>Around the corner, out of reach</h1>
+  <p class="deck" id="deck"></p>
+  <div class="hero" id="hero"></div>
+  <ol class="brief" id="brief"></ol>
+
+  <section class="sec" id="distance">
+    <div class="sec-head">
+      <div><p class="sec-no">1 &nbsp; Distance</p><h2 id="h-distance"></h2></div>
+      <div class="sec-text" id="t-distance"></div>
+    </div>
+    <p class="fig-no"><b>Figure 1</b>How far each school is from its nearest weekly grind school, and how many of its students go on to college. Choose a figure to shade the map, then a county to see its schools.</p>
+  <section class="card" id="map-card" aria-label="Grind school desert map">
+    <div class="card-head">
+      <div class="ch-left">
+        <h3 id="place">Ireland</h3>
+        <button class="btn" id="back" type="button" hidden>
+          <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M7.5 2L3.5 6l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back to Ireland
+        </button>
+      </div>
+      <div class="ch-right">
+        <label class="switch"><input type="checkbox" id="marks"><span class="track" aria-hidden="true"></span><span>Show schools</span></label>
+        <label class="sel"><span class="vh">Schools counted</span>
+          <select id="group">
+            <option value="deis">DEIS schools</option>
+            <option value="all">All schools</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <div class="metrics four" id="metrics" role="radiogroup" aria-label="Figure shown on the map">
+      <button class="metric" type="button" role="radio" aria-checked="true" data-m="0">
+        <span class="m-top"><span class="m-radio" aria-hidden="true"></span>Typical distance</span>
+        <span class="m-val"><span class="v">&ndash;</span><small> km</small></span>
+        <span class="m-sub"></span>
+      </button>
+      <button class="metric" type="button" role="radio" aria-checked="false" data-m="1" tabindex="-1">
+        <span class="m-top"><span class="m-radio" aria-hidden="true"></span>Schools over 25 km</span>
+        <span class="m-val"><span class="v">&ndash;</span><small></small></span>
+        <span class="m-sub"></span>
+      </button>
+      <button class="metric" type="button" role="radio" aria-checked="false" data-m="2" tabindex="-1">
+        <span class="m-top"><span class="m-radio" aria-hidden="true"></span>Students over 25 km</span>
+        <span class="m-val"><span class="v">&ndash;</span><small></small></span>
+        <span class="m-sub"></span>
+      </button>
+      <button class="metric" type="button" role="radio" aria-checked="false" data-m="3" tabindex="-1">
+        <span class="m-top"><span class="m-radio" aria-hidden="true"></span>Go on to college</span>
+        <span class="m-val"><span class="v">&ndash;</span><small>%</small></span>
+        <span class="m-sub"></span>
+      </button>
+    </div>
+
+    <div class="body">
+      <div class="mapcol">
+        <div class="mapwrap">
+          <svg id="map" viewBox="0 0 1000 1280" role="img" aria-label="Map of Ireland's counties shaded by the chosen figure. The same figures are in the table."></svg>
+        </div>
+        <ul class="key" id="key" hidden>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path class="k-dm" d="M8 1.5L14.5 8L8 14.5L1.5 8Z"/></svg>Weekly grind school</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle class="k-near" cx="8" cy="8" r="4"/></svg>School within 25 km</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><circle class="k-far" cx="8" cy="8" r="4.5"/></svg>School over 25 km</li>
+          <li><svg viewBox="0 0 16 16" aria-hidden="true"><path class="k-ln" d="M1 12L15 4" fill="none"/></svg>School to its nearest grind school</li>
+        </ul>
+      </div>
+      <div class="panel"><div class="panel-in" id="panel"></div></div>
+    </div>
+
+    <div class="card-foot">
+      <div class="legend">
+        <div class="lg-title" id="lg-title"></div>
+        <ol class="lg-items" id="lg-items"></ol>
+      </div>
+      <div class="strip">
+        <div class="dots" id="dots"></div>
+        <div class="strip-cap">One dot per county, highest first</div>
+      </div>
+    </div>
+  </section>
+    <p class="src" id="src-map"></p>
+    <div class="aside" id="a-northwest"></div>
+  </section>
+
+  <section class="sec" id="gap">
+    <div class="sec-head">
+      <div><p class="sec-no">2 &nbsp; Outcomes</p><h2 id="h-gap"></h2></div>
+      <div class="sec-text" id="t-gap"></div>
+    </div>
+    <p class="fig-no"><b>Figure 2</b>The share of Leaving Cert students who went on to college. Choose a kind of school, or a county.</p>
+    <section class="card" aria-label="Who goes on to college, by school type">
+      <div class="card-head">
+        <div class="ch-left"><h3 id="gap-place">Ireland</h3><button class="btn" id="gap-back" type="button" hidden><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M7.5 2L3.5 6l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>All counties</button></div>
+        <div class="ch-right"><label class="sel"><span class="vh">Figure shown</span><select id="gap-measure"><option value="p">Went on to college, 2022 to 2024</option><option value="u">Went to a university, 2023</option><option value="p5">Went on to college, 2025 (provisional)</option></select></label></div>
+      </div>
+      <div class="metrics" id="gap-cards" role="radiogroup" aria-label="Kind of school">
+        <button class="metric" type="button" role="radio" aria-checked="true" data-m="0">
+          <span class="m-top"><span class="m-radio" aria-hidden="true"></span>DEIS schools</span>
+          <span class="m-val"><span class="v">&ndash;</span><small></small></span>
+          <span class="m-sub"></span>
+        </button>
+        <button class="metric" type="button" role="radio" aria-checked="false" data-m="1" tabindex="-1">
+          <span class="m-top"><span class="m-radio" aria-hidden="true"></span>Other free schools</span>
+          <span class="m-val"><span class="v">&ndash;</span><small></small></span>
+          <span class="m-sub"></span>
+        </button>
+        <button class="metric" type="button" role="radio" aria-checked="false" data-m="2" tabindex="-1">
+          <span class="m-top"><span class="m-radio" aria-hidden="true"></span>Fee-charging schools</span>
+          <span class="m-val"><span class="v">&ndash;</span><small></small></span>
+          <span class="m-sub"></span>
+        </button>
+      </div>
+      <div class="body plot">
+        <div>
+          <div class="chart" id="gap-chart"></div>
+
+        </div>
+        <div class="panel"><div class="panel-in" id="gap-panel"></div></div>
+      </div>
+      <div class="card-foot">
+        <div class="legend"><div class="lg-title" id="gap-lg-title"></div><ol class="lg-items" id="gap-lg"></ol></div>
+        <div class="strip"><div class="dots" id="gap-dots"></div><div class="strip-cap">One dot per county, highest first. Choose one to pick out its schools.</div></div>
+      </div>
+    </section>
+    <p class="src" id="src-gap"></p>
+  </section>
+
+  <section class="sec" id="test">
+    <div class="sec-head">
+      <div><p class="sec-no">3 &nbsp; The test</p><h2 id="h-test"></h2></div>
+      <div class="sec-text" id="t-test"></div>
+    </div>
+    <p class="fig-no"><b>Figure 3</b>The share of students who went on to college by distance from a grind school, 2022 to 2024. Choose a distance.</p>
+    <section class="card" aria-label="Distance to a grind school against the share who go on to college">
+      <div class="card-head">
+        <div class="ch-left"><h3>Went on to college, by distance from a grind school</h3></div>
+        <div class="ch-right"><label class="sel"><span class="vh">Schools shown</span><select id="dist-group"><option value="0">DEIS schools</option><option value="1">Other free schools</option><option value="2">All schools</option></select></label></div>
+      </div>
+      <div class="metrics four" id="dist-cards" role="radiogroup" aria-label="Distance from the nearest weekly grind school">
+        <button class="metric" type="button" role="radio" aria-checked="true" data-m="0">
+          <span class="m-top"><span class="m-radio" aria-hidden="true"></span>Within 5 km</span>
+          <span class="m-val"><span class="v">&ndash;</span><small></small></span>
+          <span class="m-sub"></span>
+        </button>
+        <button class="metric" type="button" role="radio" aria-checked="false" data-m="1" tabindex="-1">
+          <span class="m-top"><span class="m-radio" aria-hidden="true"></span>5 to 25 km</span>
+          <span class="m-val"><span class="v">&ndash;</span><small></small></span>
+          <span class="m-sub"></span>
+        </button>
+        <button class="metric" type="button" role="radio" aria-checked="false" data-m="2" tabindex="-1">
+          <span class="m-top"><span class="m-radio" aria-hidden="true"></span>25 to 50 km</span>
+          <span class="m-val"><span class="v">&ndash;</span><small></small></span>
+          <span class="m-sub"></span>
+        </button>
+        <button class="metric" type="button" role="radio" aria-checked="false" data-m="3" tabindex="-1">
+          <span class="m-top"><span class="m-radio" aria-hidden="true"></span>Over 50 km</span>
+          <span class="m-val"><span class="v">&ndash;</span><small></small></span>
+          <span class="m-sub"></span>
+        </button>
+      </div>
+      <div class="body plot">
+        <div>
+          <div class="chart" id="dist-chart"></div>
+
+        </div>
+        <div class="panel"><div class="panel-in" id="dist-panel"></div></div>
+      </div>
+    </section>
+    <p class="src" id="src-test"></p>
+  </section>
+
+  <div id="more"></div>
+
+  <section class="sec" id="method">
+    <div class="sec-head">
+      <div><p class="sec-no">How this was put together</p><h2>Method and sources</h2></div>
+      <ul class="notes" id="notes"></ul>
+    </div>
+  </section>
+</main>
+<div class="tip" id="tip" role="status" hidden></div>
