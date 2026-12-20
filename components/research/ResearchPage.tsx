@@ -139,7 +139,14 @@ const ResearchFooter: React.FC = () => (
 );
 
 const ResearchPage: React.FC<{ view: 'index' | 'around-the-corner' }> = ({ view }) => (
-  <div className="landing-page research-page">
+  <div className="landing-page research-page" style={{
+    '--research-ink': L.ink,
+    '--research-paper': L.paper,
+    '--research-orangeText': L.orangeText,
+    '--research-muted': L.muted,
+    '--research-faint': L.faint,
+    '--research-hairline': L.hairline,
+  } as React.CSSProperties}>
     <Nav page="research" />
     <main>{view === 'index' ? <Index /> : <AroundTheCorner />}</main>
     <ResearchFooter />
