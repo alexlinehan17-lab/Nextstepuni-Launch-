@@ -574,52 +574,6 @@ body:has(.expanded) {
     border-color: var(--sub);
   }
 }
-.papersIntro {
-  overflow: hidden;
-}
-.papersIntro .introCopy {
-  width: 60%;
-}
-.papersIntro h1 {
-  max-width: 19ch;
-}
-.papersIntro p {
-  max-width: 54ch;
-}
-.papers {
-  position: absolute;
-  width: 37%;
-  right: 1%;
-  bottom: 0;
-  height: min(295px, 23vw);
-  user-select: none;
-  pointer-events: none;
-}
-.papers img {
-  position: absolute;
-  width: 48%;
-  max-width: 208px;
-  display: block;
-  height: auto;
-  transform-origin: 50% 100%;
-  border: 1px solid #0002;
-  box-shadow: 0 2px 14px #0003;
-}
-.papers img:first-child {
-  top: 39%;
-  left: 17%;
-  transform: rotate(-17deg);
-}
-.papers img:nth-child(2) {
-  top: 20%;
-  left: 31%;
-  transform: rotate(-5deg);
-}
-.papers img:nth-child(3) {
-  top: 29%;
-  left: 39%;
-  transform: rotate(11deg);
-}
 .guideIntro {
   border-top: 1px solid var(--stroke);
   padding: 24px 0 42px;
@@ -672,20 +626,8 @@ body:has(.expanded) {
   :where(:root:not(.app-phone-design)) #try .tools svg {
     width: 16px;
   }
-  :where(:root:not(.app-phone-design)) .papers img {
-    width: 54%;
-  }
-  :where(:root:not(.app-phone-design)) .papersIntro p {
-    font-size: 18px;
-  }
 }
 @media (max-width: 800px) {
-  .papersIntro > div:first-child {
-    width: 70%;
-  }
-  .papersIntro h1 {
-    font-size: 36px;
-  }
   .intro {
     padding: 30px 4px 34px;
   }
@@ -707,28 +649,6 @@ body:has(.expanded) {
   }
   .opening p {
     font-size: 16px;
-  }
-  .papers {
-    right: 0;
-    width: 30%;
-  }
-  .papers img {
-    width: 62%;
-  }
-  .papers img:first-child {
-    top: auto;
-    bottom: -26%;
-    left: 5%;
-  }
-  .papers img:nth-child(2) {
-    top: auto;
-    bottom: -14%;
-    left: 16%;
-  }
-  .papers img:nth-child(3) {
-    top: auto;
-    bottom: -24%;
-    left: 23%;
   }
   .guideIntro {
     padding: 10px 4px 26px;
@@ -754,43 +674,6 @@ body:has(.expanded) {
   #try .surface[data-tool='mark-bank'] .landing-glass-pad,
   #try .landing-glass-pad--airy {
     padding-top: 20px;
-  }
-}
-@media (max-width: 570px) {
-  .papersIntro > div:first-child {
-    width: auto;
-  }
-  .papersIntro h1 {
-    width: 69%;
-    font-size: clamp(22px, 6.6vw, 36px);
-  }
-  .papersIntro p {
-    margin-top: 18px;
-    max-width: 40ch;
-  }
-  .papers {
-    width: 30%;
-    max-width: 158px;
-    top: 24px;
-    bottom: auto;
-    height: clamp(54px, 16vw, 86px);
-    overflow: hidden;
-  }
-  .papers img {
-    width: 52%;
-    bottom: auto !important;
-  }
-  .papers img:first-child {
-    top: 32%;
-    left: 21%;
-  }
-  .papers img:nth-child(2) {
-    top: 11%;
-    left: 28%;
-  }
-  .papers img:nth-child(3) {
-    top: 23%;
-    left: 32%;
   }
 }
 @media (max-width: 360px) {

@@ -12,7 +12,7 @@ import ReflexGlass, { REFLEX_SUBJECTS_LIVE } from '../glass/ReflexGlass';
 import PassportGlass, { PASSPORT_MODES_LIVE } from '../glass/PassportGlass';
 import FutureFinderGlass, { FUTUREFINDER_MODES_LIVE } from '../glass/FutureFinderGlass';
 import { DEMO_EVENT, type DemoEventDetail } from '../glass/demoEvent';
-import { STACK_PAPERS } from '../fx-c/papers';
+import StarRings from '../StarRings';
 
 const SUBTABS: Record<PlaygroundTabId, { id: string; label: string }[]> = {
   markbank: MARKBANK_SUBJECTS_LIVE,
@@ -78,17 +78,12 @@ const faq = /^\/faq\/?$/.test(location.pathname);
 const app = location.pathname.startsWith('/landing') && new URLSearchParams(location.search).has('app');
 if (app) markAppPhoneDesign();
 const demoRoute = () => location.hash.slice(1) || 'home';
-document.title = (app ? 'Student demo' : faq ? 'Frequently asked questions' : schools ? 'School dashboards' : detail ? tabs[page].label : 'Study and guidance grounded in research') + ' | Nextstepuni';
+document.title = (app ? 'Student demo' : faq ? 'Frequently asked questions' : schools ? 'School dashboards' : detail ? tabs[page].label : 'Take on your Leaving Cert') + ' | Nextstepuni';
 
 function Introduction({ waitlist, suffix }: { suffix: string; waitlist: React.Ref<HTMLButtonElement> }) {
   return (
-    <section className="intro papersIntro">
-      <div className="introCopy">
-        <h1>Study and guidance grounded in research</h1>
-        <p>
-          Practise exam questions, plan your revision and explore courses across Ireland.
-          At schools using Nextstepuni, your teachers can see where you’re stuck and your guidance counsellor can see your shortlist.
-        </p>
+    <StarRings>
+      <div>
         <div className="introActions">
           <Waitlist triggerRef={waitlist} />
           <a className="exploreTools" href={'/research' + suffix}>
@@ -100,13 +95,7 @@ function Introduction({ waitlist, suffix }: { suffix: string; waitlist: React.Re
           <span>Public beta opens in <strong>{betaMonth}</strong>.</span>
         </p>
       </div>
-      <div className="papers" aria-hidden="true">
-        {['english', 'physics', 'maths'].map((key) => {
-          const paper = STACK_PAPERS.find((p) => p.id === key)!;
-          return <img key={key} alt="" width="800" height="1132" src={paper.src} />;
-        })}
-      </div>
-    </section>
+    </StarRings>
   );
 }
 
