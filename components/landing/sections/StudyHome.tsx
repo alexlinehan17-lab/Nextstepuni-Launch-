@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 
 import { COPY, type PlaygroundTabId } from '../copy';
 import { APP_URL } from '../theme';
+import { DemoStudentContext, useDemoStudent } from '../glass/demoProfile';
 import type { GlassProps } from '../glass/GlassStage';
 import MarkBankGlass, { MARKBANK_SUBJECTS_LIVE } from '../glass/MarkBankGlass';
 import PaperTrailGlass, { PAPERTRAIL_MODES_LIVE } from '../glass/PaperTrailGlass';
@@ -42,7 +43,8 @@ import {
 } from '../NavigationMenu';
 import { ToolExample } from './LandingSections';
 import { ResearchExample } from './ResearchExample';
-import { PreviewNav, SchoolPreview, SchoolGuide } from './SchoolPreview';
+import StudentDemo from './StudentDemo';
+import { SchoolGuide } from './SchoolPreview';
 import FrequentlyAskedQuestions from './FrequentlyAskedQuestions';
 import Waitlist, { betaMonth } from '../Waitlist';
 import {
@@ -83,7 +85,7 @@ const slugs = [
   'command-word-reflex',
   'points-passport',
   'future-finder',
-];
+] as const;
 const icons = [Layers, Files, Map, CalendarDays, ScanText, Calculator, Compass];
 const tabs = COPY.playground.tabs;
 const descriptions = [
@@ -98,7 +100,7 @@ const descriptions = [
 const guides = [
   'A mark tells you how you did. The scheme shows you what to work on. Answer a question from memory, check each marking point and choose what you’d like to practise again.',
   'See how long a paper is and where the marks go before you sit it. Choose Biology or Maths, then open a year to read the questions and the marking scheme side by side.',
-  'When one topic keeps catching you out, practise it across several years. Pick a Biology topic, compare how the questions change and open a marking scheme to check your answer.',
+  'When one topic keeps catching you out, practise it across several years. Pick a Biology or Maths topic, compare how the questions change and open a marking scheme to check your answer.',
   'Turn a list of subjects into a week you can follow. Try moving between the week and day views, then open a study block to start a session.',
   'You can know the topic and still miss the point of the question. Pick out the command word, then check what kind of answer the examiner is looking for.',
   'See which subjects make a difference to your total. Try changing a grade, then compare the results before deciding where to put your study time.',
@@ -106,14 +108,25 @@ const guides = [
 ];
 const menuOrder = [0, 1, 2, 4, 3, 5, 6];
 const schools = /^\/tools\/school-dashboards\/?$/.test(location.pathname);
-const page = slugs.indexOf(location.pathname.split('/')[2]);
+const page = slugs.findIndex(slug => slug === location.pathname.split('/')[2]);
 const detail = page !== -1;
 const faq = /^\/faq\/?$/.test(location.pathname);
-document.title = (faq ? 'Frequently asked questions' : schools ? 'School dashboards' : detail ? tabs[page].label : 'Study and guidance grounded in research') + ' | Nextstepuni';
+const app = location.pathname.startsWith('/landing') && new URLSearchParams(location.search).has('app');
+const demoTool = () => slugs.findIndex(slug => location.hash === '#' + slug);
+const demoTools = slugs.map((slug, index) => ({
+  id: slug === 'future-finder' ? 'future-finder-revamped' as const : slug,
+  slug,
+  title: tabs[index].label,
+  description: descriptions[index],
+  tag: '',
+  locked: false,
+  pending: false,
+}));
+document.title = (app ? 'Student demo' : faq ? 'Frequently asked questions' : schools ? 'School dashboards' : detail ? tabs[page].label : 'Study and guidance grounded in research') + ' | Nextstepuni';
 
-function OpenApp() {
+function OpenApp({ href }: { href: string }) {
   return (
-    <a className="openApp" href={APP_URL}>
+    <a className="openApp" href={href}>
       Open the app <ArrowUpRight size={17} aria-hidden="true" />
     </a>
   );
@@ -134,7 +147,10 @@ function Introduction({ waitlist }: { waitlist: React.Ref<HTMLButtonElement> }) 
             Research <ArrowUpRight size={17} aria-hidden="true" />
           </a>
         </div>
-        <p className="betaDate">Public beta opens in {betaMonth}.</p>
+        <p className="betaDate">
+          <CalendarDays size={18} aria-hidden="true" />
+          <span>Public beta opens in <strong>{betaMonth}</strong>.</span>
+        </p>
       </div>
       <div className="papers" aria-hidden="true">
         {['english', 'physics', 'maths'].map((key) => {
@@ -147,10 +163,10 @@ function Introduction({ waitlist }: { waitlist: React.Ref<HTMLButtonElement> }) 
 }
 
 export default function StudyHome() {
+  const student = useDemoStudent();
   const waitlist = useRef<HTMLButtonElement>(null);
-  const [guidance, setGuidance] = useState(false);
-  const [exploring, explore] = useState(() => new URLSearchParams(location.search).has('demo'));
-  const [n, setTool] = useState(() => {
+  const [workspace, setWorkspace] = useState(demoTool);
+  const [preview, setTool] = useState(() => {
       const demo = new URLSearchParams(location.search).get('demo');
       const selected = tabs.findIndex((tab) => tab.id === demo);
       return detail ? page : selected >= 0 ? selected : 1;
@@ -161,6 +177,18 @@ export default function StudyHome() {
   const suffix = dark ? '' : '?light';
   const toolUrl = (i: number) => '/tools/' + slugs[i] + suffix;
   const home = '/landing' + suffix;
+  const appUrl = '/landing?app' + (dark ? '' : '&light');
+  const n = app && workspace >= 0 ? workspace : preview;
+  useEffect(() => {
+    if (!app) return;
+    function navigate() {
+      setWorkspace(demoTool());
+      window.scrollTo(0, 0);
+      document.getElementById('student-demo')?.focus({ preventScroll: true });
+    }
+    window.addEventListener('hashchange', navigate);
+    return () => window.removeEventListener('hashchange', navigate);
+  }, []);
   const [[width, height], resize] = useState([innerWidth, innerHeight]);
   useEffect(() => {
     function size() {
@@ -176,8 +204,7 @@ export default function StudyHome() {
   });
   const id = tabs[n].id as PlaygroundTabId,
     Tool = GLASS[id],
-    modesHere = SUBTABS[id],
-    sub = modes[id] || modesHere[0]?.id || '';
+    sub = modes[id] || '';
   const menuButton = useRef<HTMLButtonElement>(null);
   const tray = useRef<HTMLDivElement>(null);
   function pick(i: number, scroll = false) {
@@ -185,7 +212,10 @@ export default function StudyHome() {
       location.assign(toolUrl(i));
       return;
     }
-    explore(true);
+    if (app) {
+      location.hash = slugs[i];
+      return;
+    }
     setTool(i);
     toggle(false);
     if (scroll)
@@ -237,7 +267,7 @@ export default function StudyHome() {
     if (t && b && t.scrollWidth > t.clientWidth)
       t.scrollLeft +=
         b.getBoundingClientRect().left - t.getBoundingClientRect().left - (t.clientWidth - b.offsetWidth) / 2;
-  }, [n, full, exploring]);
+  }, [n, full]);
   function links(Entry: 'a' | typeof Link = Link) {
     return (
       <>
@@ -257,6 +287,29 @@ export default function StudyHome() {
       </>
     );
   }
+  // Both entry points mount the same signed-out tool, with its own subject picker.
+  const surface = (
+    <div className="surface theme-compat" data-tool={slugs[n]}>
+      <DemoStudentContext.Provider value={student}>
+        <Tool
+          key={id + sub}
+          sub={sub}
+          active
+          height={app
+            ? Math.max(height - 69, 230)
+            : full
+              ? Math.max(height - (detail ? 73 : 123), 230)
+              : width < 700 ? 610 : n === 0 ? 505 : n === 1 ? 676 : n === 3 ? 760 : 680}
+        />
+      </DemoStudentContext.Provider>
+    </div>
+  );
+  if (app) return (
+    <StudentDemo tools={demoTools} current={demoTools[workspace]} home={home}
+      phone={width < 700} dark={dark} onTheme={() => theme(!dark)}>
+      {surface}
+    </StudentDemo>
+  );
   return (
     <div className={'concept ' + (detail ? 'guide' : 'home') + (full ? ' expanded' : '')}>
       <IllustrationTheme />
@@ -271,6 +324,7 @@ export default function StudyHome() {
                 <Trigger>Tools</Trigger>
                 <Panel><div className="choices">{links()}</div></Panel>
               </Item>
+              <Item><Link className="direct" href={appUrl}>App</Link></Item>
               <Item>
                 <Link className="direct" href="/research">
                   Research
@@ -294,7 +348,7 @@ export default function StudyHome() {
             {dark ? <Sun /> : <Moon />}
           </button>
           {detail ? (
-            <OpenApp />
+            <OpenApp href={appUrl + '#' + slugs[page]} />
           ) : (
             <a className="loginLink" href={APP_URL}>
               Sign in
@@ -310,6 +364,7 @@ export default function StudyHome() {
               <summary>Tools</summary>
               {links('a')}
             </details>
+            <a href={appUrl}>App</a>
             <a href="/research">Research</a>
             <a href="/certle">Certle</a>
             <a href={'/faq' + suffix} aria-current={faq ? 'page' : undefined}>FAQ</a>
@@ -334,19 +389,7 @@ export default function StudyHome() {
             <Introduction waitlist={waitlist} />
           )}
         </div>
-        {!detail && (
-          <section className="product" aria-label="How Nextstepuni works" inert={full}>
-            <PreviewNav guidance={guidance} exploring={exploring} select={next => { explore(false); setGuidance(next); }}>
-              <button className="productToggle" aria-pressed={exploring} onClick={() => explore(!exploring)}>
-                {exploring ? <><ArrowLeft size={17} /> <span>Back<span className="backDetail"> to the example</span></span></> : <>Try all 7 tools <ArrowRight size={17} /></>}
-              </button>
-            </PreviewNav>
-            <div hidden={exploring}>
-              <SchoolPreview guidance={guidance} suffix={suffix} />
-            </div>
-          </section>
-        )}
-        {(detail || exploring) && <section id="try" aria-label={detail ? tabs[page].label : 'Try the tools'} tabIndex={-1}>
+        <section id="try" aria-label={detail ? tabs[page].label : 'Try the tools'} tabIndex={-1}>
           {!detail && (
             <label className="mobileToolPicker">
               Choose a tool
@@ -379,53 +422,21 @@ export default function StudyHome() {
                     </>
                   ) : (
                     <>
-                      <span className="statusLead">Try it here · </span>No account needed
+                      <span className="statusLead">Biology and Maths · </span>No account needed
                     </>
                   )}
                 </span>
               </div>
-              {modesHere.length > 0 && (
-                <select
-                  aria-label="Choose a subject or topic"
-                  value={sub}
-                  onChange={(e) => change({ ...modes, [id]: e.target.value })}
-                >
-                  {modesHere.map((m) => (
-                    <option key={m.id} value={m.id}>
-                      {m.label}
-                    </option>
-                  ))}
-                </select>
-              )}
               <button aria-label={full ? 'Exit full screen' : 'Full screen'} onClick={() => expand(!full)}>
                 {full ? <Minimize2 /> : <Maximize2 />}
               </button>
             </div>
-            <div className="surface theme-compat" data-tool={slugs[n]}>
-              <Tool
-                key={id + sub}
-                sub={sub}
-                active
-                height={
-                  full
-                    ? Math.max(height - (detail ? 73 : 123), 230)
-                    : width < 700
-                      ? 610
-                      : n === 0
-                        ? 505
-                        : n === 1
-                          ? 676
-                          : n === 3
-                            ? 760
-                            : 680
-                }
-              />
-            </div>
+            {surface}
           </div>
-        </section>}
+        </section>
         {detail ? <ToolExample id={id} full={full} /> : (
           <div className="productEvidence" inert={full}>
-            <ResearchExample key={guidance ? 'guidance' : 'study'} startAt={guidance ? 2 : 0} />
+            <ResearchExample />
             <div className="productJoin">
               <h2>Public beta opens in {betaMonth}.</h2>
               <button type="button" className="openApp" aria-haspopup="dialog" onClick={() => waitlist.current?.click()}>

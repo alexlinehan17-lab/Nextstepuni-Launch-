@@ -20,19 +20,16 @@ const courses = [
   return { label: title, meta: institution + ' · ' + code, ask };
 });
 
-export function PreviewNav({ guidance, select, exploring = false, children }: {
+function PreviewNav({ guidance, select }: {
   guidance: boolean;
   select: (next: boolean) => void;
-  exploring?: boolean;
-  children?: React.ReactNode;
 }) {
   return (
     <div className="productNav">
       <div role="group" aria-label="See how it works">
-        <button aria-pressed={!exploring && !guidance} onClick={() => select(false)}>Study</button>
-        <button aria-pressed={!exploring && guidance} onClick={() => select(true)}>Guidance</button>
+        <button aria-pressed={!guidance} onClick={() => select(false)}>Study</button>
+        <button aria-pressed={guidance} onClick={() => select(true)}>Guidance</button>
       </div>
-      {children}
     </div>
   );
 }

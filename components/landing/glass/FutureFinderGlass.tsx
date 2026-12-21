@@ -18,7 +18,7 @@ import type { FutureFinderRevampedState } from '../../../hooks/useFutureFinderRe
 import { ProgressProvider } from '../../../contexts/ProgressContext';
 import { DEMO_STUDENT_UID } from '../../../data/devStudent';
 import { GlassStage, type AutoStep, type GlassProps } from './GlassStage';
-import { DEMO_PROFILE } from './demoProfile';
+import { DEMO_PROFILE, useDemoStudent } from './demoProfile';
 import { APP_URL } from '../theme';
 
 export const FUTUREFINDER_MODES_LIVE: { id: string; label: string }[] = [];
@@ -28,13 +28,13 @@ const INTEREST: Record<string, number> = { I: 5, R: 4, C: 3, S: 3, A: 2, E: 2 };
 const VALUES: Record<string, number> = { achievement: 5, independence: 4, recognition: 3, relationships: 3, 'working-conditions': 3, support: 2 };
 const KEY = `nextstepuni:future-finder:v1:${DEMO_STUDENT_UID}`;
 
-export const seedFutureFinder = (): void => {
+export const seedFutureFinder = (profile = DEMO_PROFILE): void => {
   const responses: Record<string, number> = {};
   RIASEC_ITEMS.forEach((it, i) => { responses[it.id] = Math.max(1, Math.min(5, INTEREST[it.scale] + (i % 4 === 0 ? -1 : 0))); });
   const valueResponses: Record<string, number> = {};
   VALUE_ITEMS.forEach(v => { valueResponses[v.id] = VALUES[v.value] ?? 3; });
-  const points = computeTargetCAOPoints(DEMO_PROFILE);
-  const ranked = computeAnalysis(responses, valueResponses, points, DEMO_PROFILE.subjects.map(s => s.subjectName));
+  const points = computeTargetCAOPoints(profile);
+  const ranked = computeAnalysis(responses, valueResponses, points, profile.subjects.map(s => s.subjectName));
   const top = ranked.shown.slice(0, 10).map(x => x.course.code);
   const now = new Date().toISOString();
   const state: FutureFinderRevampedState = {
@@ -69,15 +69,22 @@ export function SampleResultsSign() {
 }
 
 const FutureFinderGlass: React.FC<GlassProps> = ({ active, height = 720, logicalWidth }) => {
+  const { profile, finderSeeded } = useDemoStudent();
   const [seeded, setSeeded] = useState(false);
-  useEffect(() => { seedFutureFinder(); setSeeded(true); }, []);
+  useEffect(() => {
+    if (!finderSeeded.current) {
+      seedFutureFinder(profile);
+      finderSeeded.current = true;
+    }
+    setSeeded(true);
+  }, [profile, finderSeeded]);
   return (
     <GlassStage active={active} height={height} logicalWidth={logicalWidth} auto={AUTO}>
       {active && seeded && (
         <ProgressProvider>
           <div className="landing-glass-pad landing-glass-pad--airy">
             {!document.documentElement.hasAttribute('data-hands-on') && <SampleResultsSign />}
-            <FutureFinderRevamped resultsOnly uid={DEMO_STUDENT_UID} profile={DEMO_PROFILE} />
+            <FutureFinderRevamped resultsOnly uid={DEMO_STUDENT_UID} profile={profile} />
           </div>
         </ProgressProvider>
       )}

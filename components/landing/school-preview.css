@@ -24,17 +24,10 @@
   gap: 9px;
   transition: background-color .17s, border-color .17s, color .17s;
 }
-.productNav button[aria-pressed=true]:not(.productToggle), .previewPicks button[aria-pressed=true] {
+.productNav button[aria-pressed=true], .previewPicks button[aria-pressed=true] {
   border-color: var(--fg);
   color: var(--fg);
   background: var(--pg);
-}
-.productNav .productToggle {
-  color: var(--fg);
-  padding-inline: 10px;
-}
-.concept:not(.expanded) .product + #try {
-  border-radius: 0 0 22px 22px;
 }
 .schoolPreview {
   display: grid;
@@ -218,15 +211,11 @@
 @media (max-width: 540px) {
   .productNav { padding: 6px; }
   .productNav button, .previewPicks button { padding-inline: 10px; gap: 4px; font-size: 14px; }
-  .productNav .productToggle { padding-inline: 6px; }
   .previewPicks { margin: 18px 0 7px; }
   .recordHeader img { width: 68px; height: 68px; }
   .previewLink, .previewRole { font-size: 15px; }
   .schoolSide small { font-size: 13px; }
-  .productToggle .backDetail { display: none; }
 }
 @media (max-width: 360px) {
   .productNav button, .previewPicks button { padding-inline: 7px; }
-  .productNav .productToggle svg { display: none; }
-  .productNav .productToggle[aria-pressed=true] svg { display: block; }
 }

@@ -851,7 +851,11 @@ body:has(.expanded) {
 }
 
 .intro .betaDate {
-  font-size: 15px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--fg);
+  font-size: clamp(15px, 1.35vw, 17px);
   line-height: 1.4;
   margin-top: 15px;
   letter-spacing: -0.01em;

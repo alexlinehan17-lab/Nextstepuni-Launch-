@@ -3,6 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import { useSubjectAccess } from './launchpad/SubjectAccess';
 import React, { useState, useMemo, useEffect, useRef, useCallback } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { MotionDiv } from './Motion';
@@ -136,6 +137,7 @@ const PointsCard: React.FC<{
 // ─── CAOPointsSimulator ──────────────────────────────────────────────────────
 
 const CAOPointsSimulator: React.FC<CAOPointsSimulatorProps> = ({ profile, uid, onOpenSettings, initialTab = 'overview', overviewLocked = false, passport = false }) => {
+  const canSelectSubject = useSubjectAccess();
   const { updateDemoProgress } = useProgress();
   const isDemo = uid === DEMO_STUDENT_UID;
   const [activeTab, setActiveTab] = useState<'overview' | 'what-if'>(overviewLocked ? 'what-if' : initialTab);
@@ -257,6 +259,7 @@ const CAOPointsSimulator: React.FC<CAOPointsSimulatorProps> = ({ profile, uid, o
 
 
   const handleWhatIfGradeChange = (subjectName: string, grade: Grade) => {
+    if (!canSelectSubject(subjectName)) return;
     setSimSubjects(prev => {
       const next = prev.map(s =>
         s.subjectName === subjectName ? { ...s, whatIfGrade: grade } : s
@@ -354,8 +357,10 @@ const CAOPointsSimulator: React.FC<CAOPointsSimulatorProps> = ({ profile, uid, o
           return (
             <section key={sub.subjectName} className="pp7-wsub" aria-label={sub.subjectName}>
               <div className="pp7-wsub-head"><span className="pp7-wsub-name">{sub.subjectName}{isInBestSix ? <Star size={14} className="pp7-star" aria-label="In your best six" /> : null}</span><span className="t-meta"><b>{subjectPoints}</b> points{mathsBonus ? ' with the maths bonus' : ''}</span></div>
-              <ChoiceRuler label={`${sub.subjectName} grade`} value={sub.whatIfGrade} onChange={grade => handleWhatIfGradeChange(sub.subjectName, grade)}
+              {canSelectSubject(sub.subjectName) ? (
+                <ChoiceRuler label={`${sub.subjectName} grade`} value={sub.whatIfGrade} onChange={grade => handleWhatIfGradeChange(sub.subjectName, grade)}
                 options={grades.map(grade => ({ value: grade, label: grade, name: `${sub.subjectName} ${grade}`, marked: sub.currentGrade === grade }))} />
+              ) : <span className="t-meta">{sub.whatIfGrade} · Sample grade</span>}
             </section>
           );
         })}
