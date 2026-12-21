@@ -1,4 +1,4 @@
-import { useSyncExternalStore } from 'react';
+import { createContext, useContext, useSyncExternalStore } from 'react';
 import { Capacitor } from '@capacitor/core';
 
 /** This rollout is device-scoped, not a desktop redesign at a smaller width.
@@ -38,6 +38,11 @@ const subscribe = (update: () => void) => {
   return () => window.removeEventListener('resize', update);
 };
 
+/** A study room embedded in a narrow demo pane needs the phone layout even on a laptop. */
+export const CompactPreview = createContext(false);
+
 export function useMobileAppDesign() {
-  return useSyncExternalStore(subscribe, isMobileAppDesign, () => false);
+  const compact = useContext(CompactPreview);
+  const mobile = useSyncExternalStore(subscribe, isMobileAppDesign, () => false);
+  return compact || mobile;
 }

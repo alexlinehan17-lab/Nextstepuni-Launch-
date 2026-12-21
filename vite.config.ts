@@ -11,7 +11,15 @@ import { LEGAL_ARCHIVE, renderLegalPage } from './components/legal/legalPage';
 import { PDFJS_RESOURCE_DIRS, pdfjsResourceFile, pdfjsResourceRoot } from './components/PaperTrail/pdfjsResources';
 
 // The app and public documents share the same copy, renderer helpers and CSS.
-const legalStyles = () => readFileSync(new URL('./components/legal/legal-document.css', import.meta.url), 'utf8');
+// Standalone documents need the shared colours without importing the app reset.
+const legalStyles = () => {
+  const tokens = readFileSync(new URL('./index.css', import.meta.url), 'utf8');
+  const palette = Array.from(tokens.matchAll(/^(:root|\.dark) \{([\s\S]*?)^\}/gm), ([, selector, block]) => {
+    const declarations = block.match(/^\s*--(?:nsu-orange|surface-canvas|ink-primary|ink-muted|outline-soft):[^;]+;/gm);
+    return declarations ? selector + ' {' + declarations.join('') + '}' : '';
+  }).join('\n');
+  return palette + '\n' + readFileSync(new URL('./components/legal/legal-document.css', import.meta.url), 'utf8');
+};
 
 /**
  * /landing is a Firebase hosting rewrite to /landing-dev.html (firebase.json);
@@ -22,7 +30,8 @@ const legalStyles = () => readFileSync(new URL('./components/legal/legal-documen
 function landingRoute(): Plugin {
   const rewrite = (req: IncomingMessage, _res: ServerResponse, next: () => void) => {
     const [pathname, query] = (req.url || '').split('?');
-    if (pathname === '/landing') req.url = '/landing-dev.html' + (query ? `?${query}` : '');
+    const isTool = /^\/tools\/(mark-bank|paper-trail|topic-atlas|planner|command-word-reflex|points-passport|future-finder|school-dashboards)\/?$/.test(pathname);
+    if (pathname === '/landing' || pathname === '/faq' || pathname === '/faq/' || isTool) req.url = '/landing-dev.html' + (query ? `?${query}` : '');
     if (pathname === '/certle' || pathname === '/certle/') req.url = '/certle.html' + (query ? `?${query}` : '');
     if (pathname === '/research' || pathname === '/research/') req.url = '/research.html' + (query ? `?${query}` : '');
     if (pathname === '/research/around-the-corner') req.url = '/research-around-the-corner.html' + (query ? `?${query}` : '');

@@ -1,0 +1,316 @@
+.finish {
+  --surface: var(--fg);
+  --ink: var(--pg);
+  --quiet: color-mix(in srgb, var(--ink) 74%, var(--surface));
+  --hair: color-mix(in srgb, var(--ink) 23%, var(--surface));
+  --turn: cubic-bezier(0.23, 1, 0.32, 1);
+  margin-top: clamp(50px, 5vw, 90px);
+  isolation: isolate;
+  font: 400 16px/1.35 var(--family);
+  letter-spacing: -0.016em;
+  color: var(--fg);
+  background: var(--pg);
+}
+.finish *,
+.finish *::before,
+.finish *::after {
+  box-sizing: border-box;
+}
+.finish :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+  font: inherit;
+  letter-spacing: inherit;
+  background: none;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  text-decoration: none;
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+.finish a {
+  text-underline-offset: 0.2em;
+}
+.finish :focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+.finish h2,
+.finish h3,
+.finish p {
+  font: inherit;
+  color: inherit;
+  margin: 0;
+}
+.lastBody {
+  background: var(--surface);
+  color: var(--ink);
+  margin-top: -1px;
+}
+.lastWrap {
+  width: min(90%, 1190px);
+  margin: auto;
+  padding-bottom: var(--safe-bottom);
+}
+.lastMain {
+  display: grid;
+  grid-template-columns: 58% 38%;
+  justify-content: space-between;
+  align-items: start;
+  padding-block: clamp(32px, 3.8vw, 72px) clamp(36px, 4vw, 70px);
+}
+.lastPitch {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+.finish time {
+  white-space: nowrap;
+}
+.finish .lastJoin {
+  gap: 16px;
+  transition: transform 150ms var(--turn);
+}
+.finish .solidJoin {
+  font-size: 16px;
+  min-height: 50px;
+  border-radius: 30px;
+  background: var(--ink);
+  color: var(--surface);
+  padding: 0 24px;
+}
+.finish .solidJoin:focus-visible {
+  outline-color: var(--ink);
+}
+.lastNav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.lastNav > div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+.finish .lastNav h3 {
+  font-size: 14px;
+  letter-spacing: -0.006em;
+  color: var(--quiet);
+  margin: 1px 0 11px;
+}
+.lastNav a {
+  font-size: clamp(16px, 1.3vw, 19px);
+  letter-spacing: -0.025em;
+}
+.lastLine {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.4vw, 44px);
+  border-top: 1px solid var(--hair);
+  padding-block: 23px 26px;
+  font-size: 15px;
+  letter-spacing: -0.008em;
+}
+.rights {
+  margin-right: auto;
+  color: var(--quiet);
+}
+.finish .lastUp {
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, var(--ink) 50%, var(--surface));
+}
+.finish :is(button, a) svg {
+  transition: transform 240ms var(--turn);
+}
+.finish button:active {
+  transform: scale(0.97);
+}
+.lastScene {
+  overflow: hidden;
+  position: relative;
+  margin-bottom: -1px;
+  pointer-events: none;
+}
+.lastScene svg {
+  display: block;
+  width: 100%;
+  overflow: visible;
+}
+@media (hover: hover) {
+  .finish a:hover {
+    text-decoration: underline;
+  }
+  .finish .lastJoin:hover svg {
+    transform: translateX(4px);
+  }
+  .finish .lastUp:hover svg {
+    transform: translateY(-3px);
+  }
+  .lastNav a:hover svg {
+    transform: translate(2px, -2px);
+  }
+  .finish .lastUp:hover {
+    border-color: currentColor;
+  }
+}
+.starjump .lastPitch h2 {
+  max-width: 12em;
+  font-size: clamp(32px, 3.4vw, 50px);
+  line-height: 1.04;
+  letter-spacing: -0.05em;
+  text-wrap: balance;
+}
+.starjump .lastMain {
+  padding-top: clamp(24px, 2vw, 40px);
+}
+@media (max-width: 980px) {
+  .lastMain {
+    grid-template-columns: 55% 41%;
+  }
+}
+@media (max-width: 760px) {
+  .lastMain {
+    grid-template-columns: 1fr;
+    gap: 33px;
+    padding-block: 30px 24px;
+  }
+  .lastWrap {
+    width: 90%;
+  }
+  .lastLine {
+    font-size: 14px;
+    gap: 16px;
+    padding-block: 18px 22px;
+    flex-wrap: wrap;
+  }
+  .finish .lastNav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .finish .lastNav h3 {
+    margin: 0 0 5px;
+  }
+  .lastNav a {
+    font-size: 17px;
+  }
+  .starjump .lastPitch h2 {
+    font-size: clamp(27px, 7.8vw, 44px);
+  }
+  .starjump .lastPitch {
+    gap: 21px;
+  }
+}
+@media (max-width: 415px) {
+  .lastLine {
+    column-gap: 11px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 365px) {
+  .lastLine .rights {
+    flex: 0 1 36%;
+    max-width: 110px;
+  }
+  .lastNav a {
+    font-size: 16px;
+  }
+  .lastWrap {
+    width: 91%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .finish :is(button, a),
+  .finish :is(button, a) svg {
+    transition: none !important;
+    transform: none !important;
+  }
+}
+.skateArt {
+  position: relative;
+  isolation: isolate;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.skateArt > svg {
+  position: relative;
+  overflow: hidden;
+}
+.skater {
+  position: absolute;
+  width: 12.3%;
+  transform-origin: 50% 100%;
+}
+.skater span {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 1;
+}
+.skater img {
+  position: absolute;
+  display: block;
+  top: 0;
+  left: 0;
+  width: 300%;
+  max-width: none;
+  height: 100%;
+}
+.skater.air img {
+  left: -100%;
+}
+:root.dark .skater {
+  filter: drop-shadow(0 1px white) drop-shadow(0 -1px white) drop-shadow(1px 0 white) drop-shadow(-1px 0 white);
+}
+.skateArt .rolling {
+  opacity: 0;
+}
+.skateArt :is(.rolling, .freeze) {
+  transform: translate(-50%, -100%);
+  left: 0;
+  top: 0;
+}
+
+.skateArt .burst {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+@media (max-width: 760px) {
+  .skateFrame {
+    margin-top: 5vw;
+  }
+  :root.dark .skater {
+    filter: drop-shadow(0 0.6px white) drop-shadow(0 -0.6px white) drop-shadow(0.6px 0 white)
+      drop-shadow(-0.6px 0 white);
+  }
+}
+@media (min-width: 761px) {
+  .skateFrame + .lastBody .lastMain {
+    padding-block: clamp(24px, 2vw, 40px) clamp(28px, 2.7vw, 54px);
+  }
+  .skateFrame + .lastBody .lastLine {
+    padding-block: 17px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .skateArt:not([data-ready]) :is(.skater, .jumpStar, .burst, .streaks) {
+    visibility: hidden;
+  }
+}
+.starjump .skateFrame {
+  padding-top: 6.8vw;
+}
+.starjump .freeze {
+  width: 12.3%;
+  transform: translate(566.802%, -41.129%) rotate(-5.8deg);
+}
+.starjump .jumpStar {
+  transform-origin: 0 0;
+}

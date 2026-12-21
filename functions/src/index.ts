@@ -29,6 +29,7 @@ export { claimStaffAccess } from "./staffAccess";
 export { claimStudentSchool } from "./schoolAccess";
 // Anonymous product feedback — see ./anonymousFeedback.ts.
 export { submitAnonymousFeedback } from "./anonymousFeedback";
+export { joinWaitlist } from "./waitlist";
 // Why sign-ins fail, as anonymous log lines — see ./signInDiagnostics.ts.
 export { reportSignInFailure } from "./signInDiagnostics";
 // Privacy-preserving programme measurement: server-only raw events and an

@@ -21,7 +21,7 @@ export const Eyebrow: React.FC<{ numeral?: string; children: React.ReactNode; cl
   return (
     <Tag
       className={`flex items-center gap-3 uppercase ${className}`}
-      style={{ fontFamily: FONT.mono, fontSize: 11, letterSpacing: '0.16em', color: L.faint, lineHeight: 1 }}
+      style={{ fontFamily: FONT.mono, fontSize: 11, letterSpacing: '0.16em', color: `var(--research-faint, ${L.faint})`, lineHeight: 1 }}
     >
       {numeral && <span className="landing-numeral" style={{ color: L.orangeText, fontFamily: FONT.serif, fontSize: 13, letterSpacing: '0.04em', fontWeight: 600 }}>{numeral}</span>}
       <span>{children}</span>
@@ -48,7 +48,7 @@ export const Display: React.FC<{
 }> = ({ size = 'section', as = 'h2', className = '', style, children, id }) => {
   const Tag = as;
   return (
-    <Tag id={id} className={className} style={{ fontFamily: FONT.serif, fontWeight: 600, color: L.ink, margin: 0, ...DISPLAY[size], ...style }}>
+    <Tag id={id} className={className} style={{ fontFamily: FONT.serif, fontWeight: 600, color: `var(--research-ink, ${L.ink})`, margin: 0, ...DISPLAY[size], ...style }}>
       {children}
     </Tag>
   );
@@ -67,7 +67,7 @@ export const DropLine: React.FC<{ children: string; className?: string }> = ({ c
 );
 
 export const Lede: React.FC<{ children: React.ReactNode; className?: string; style?: React.CSSProperties }> = ({ children, className = '', style }) => (
-  <p className={`landing-lede landing-prose ${className}`} style={{ fontFamily: FONT.sans, fontSize: 'clamp(16px, 1.35vw, 19px)', lineHeight: 1.55, color: L.muted, margin: 0, maxWidth: '52ch', ...style }}>{children}</p>
+  <p className={`landing-lede landing-prose ${className}`} style={{ fontFamily: FONT.sans, fontSize: 'clamp(16px, 1.35vw, 19px)', lineHeight: 1.55, color: `var(--research-muted, ${L.muted})`, margin: 0, maxWidth: '52ch', ...style }}>{children}</p>
 );
 
 /** Running copy. Its line-height and margin live in the stylesheet so ruled variants can put it on the grid. */

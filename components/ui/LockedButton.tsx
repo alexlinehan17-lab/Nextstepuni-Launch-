@@ -1,13 +1,13 @@
 import React from 'react';
 import './lockedControl.css';
 
-const timers = new WeakMap<HTMLElement, ReturnType<typeof setTimeout>>();
+const timers = new WeakMap<Element, ReturnType<typeof setTimeout>>();
 
 /** Restart the small lock feedback even when a visitor taps repeatedly. */
-export function shakeLockedControl(element: HTMLElement) {
+export function shakeLockedControl(element: Element) {
   clearTimeout(timers.get(element));
   element.classList.remove('locked-control-shake');
-  void element.offsetWidth;
+  element.getBoundingClientRect();
   element.classList.add('locked-control-shake');
   timers.set(element, setTimeout(() => {
     element.classList.remove('locked-control-shake');

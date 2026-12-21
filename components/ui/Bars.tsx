@@ -22,7 +22,7 @@
  * them to the glass wraps them in its own frame layer.
  */
 import { useEffect, useState, type ReactNode } from 'react';
-import { ChevronLeft, X, type LucideIcon } from 'lucide-react';
+import { ChevronLeft, LockKeyhole, X, type LucideIcon } from 'lucide-react';
 import { IconButton, TextButton } from './Button';
 import { useFrameTabBar, useFrameTaskActive } from './Frame';
 import ThemeArtwork from '../ThemeArtwork';
@@ -121,6 +121,7 @@ export interface TabBarItem<V extends string = string> {
   id: V;
   label: string;
   icon: LucideIcon;
+  locked?: boolean;
   /** A first-visit tour stop on this tab (data-coach). */
   coach?: string;
 }
@@ -180,8 +181,9 @@ export function TabBar<V extends string>({ items, current, onSelect, label = 'Pl
       {items.map(item => {
         const Icon = item.icon;
         return (
-          <button key={item.id} type="button" className="ui-tab" data-coach={item.coach} aria-current={item.id === current ? 'page' : undefined} onClick={() => onSelect(item.id)}>
+          <button key={item.id} type="button" className="ui-tab" data-sound={item.locked ? 'blocked' : undefined} aria-haspopup={item.locked ? 'dialog' : undefined} data-coach={item.coach} aria-current={item.id === current ? 'page' : undefined} onClick={() => onSelect(item.id)}>
             <Icon className="ui-icon" width={24} height={24} strokeWidth={1.75} aria-hidden="true" focusable="false" />
+            {item.locked && <span className="ui-tab-lock" aria-hidden="true"><LockKeyhole size={12} /></span>}
             <span>{item.label}</span>
           </button>
         );

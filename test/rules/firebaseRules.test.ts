@@ -275,6 +275,32 @@ describe('Firestore ownership and staff boundaries', () => {
   });
 });
 
+describe('Public beta waitlist', () => {
+  it('reserves sign-up reads for the verified admin and all writes for the callable', async () => {
+    const entry = { email: 'student@example.com', createdAt: serverTimestamp() };
+    await environment.withSecurityRulesDisabled(async context => {
+      await setDoc(doc(context.firestore(), 'waitlist/signup'), entry);
+    });
+    const claims = { email: ADMIN_EMAIL, email_verified: true, admin: true, auth_time: 1 };
+    for (const db of [
+      environment.unauthenticatedContext().firestore(),
+      environment.authenticatedContext('alice', { auth_time: 1 }).firestore(),
+      environment.authenticatedContext('gc-a', { auth_time: 1 }).firestore(),
+      environment.authenticatedContext('admin', { ...claims, email_verified: false }).firestore(),
+      environment.authenticatedContext('admin', { ...claims, admin: false }).firestore(),
+    ]) {
+      await assertFails(getDoc(doc(db, 'waitlist/signup')));
+      await assertFails(getDocs(collection(db, 'waitlist')));
+      await assertFails(setDoc(doc(db, 'waitlist/another'), entry));
+    }
+    const adminDb = environment.authenticatedContext('admin', claims).firestore();
+    await assertSucceeds(getDocs(collection(adminDb, 'waitlist')));
+    await assertFails(deleteDoc(doc(adminDb, 'waitlist/signup')));
+    await assertFails(updateDoc(doc(adminDb, 'waitlist/signup'), { email: 'other@example.com' }));
+    await assertFails(getDocs(collection(adminDb, 'waitlistRateLimits')));
+  });
+});
+
 describe('Anonymous feedback boundary', () => {
   beforeEach(async () => {
     await environment.withSecurityRulesDisabled(async context => {
