@@ -11,7 +11,15 @@ import { LEGAL_ARCHIVE, renderLegalPage } from './components/legal/legalPage';
 import { PDFJS_RESOURCE_DIRS, pdfjsResourceFile, pdfjsResourceRoot } from './components/PaperTrail/pdfjsResources';
 
 // The app and public documents share the same copy, renderer helpers and CSS.
-const legalStyles = () => readFileSync(new URL('./components/legal/legal-document.css', import.meta.url), 'utf8');
+// Standalone documents need the shared colours without importing the app reset.
+const legalStyles = () => {
+  const tokens = readFileSync(new URL('./index.css', import.meta.url), 'utf8');
+  const palette = Array.from(tokens.matchAll(/^(:root|\.dark) \{([\s\S]*?)^\}/gm), ([, selector, block]) => {
+    const declarations = block.match(/^\s*--(?:nsu-orange|surface-canvas|ink-primary|ink-muted|outline-soft):[^;]+;/gm);
+    return declarations ? selector + ' {' + declarations.join('') + '}' : '';
+  }).join('\n');
+  return palette + '\n' + readFileSync(new URL('./components/legal/legal-document.css', import.meta.url), 'utf8');
+};
 
 /**
  * /landing is a Firebase hosting rewrite to /landing-dev.html (firebase.json);

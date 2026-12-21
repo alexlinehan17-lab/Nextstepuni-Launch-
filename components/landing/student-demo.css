@@ -113,7 +113,7 @@
 .studentDemo .sh-phone .ui-bar { margin-inline: 0; padding-inline: 0; }
 @media (max-width: 767px) {
   .studentDemo, .studentDemo[data-folded] { grid-template-columns: minmax(0, 1fr); }
-  .studentDemo .demoTabs { position: fixed; inset: auto 0 0; }
+  .studentDemo .demoTabs { inset: auto 0 0; z-index: var(--z-tabbar); }
   .studentDemo .sh-phone { padding-bottom: calc(90px + var(--safe-bottom)); }
   .studentDemo .home-section-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
   .demoLaunchpad { padding: 12px 16px calc(92px + var(--safe-bottom)); }

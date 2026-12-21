@@ -208,9 +208,11 @@ body div:has(> .popover-panel) {
 .choice svg {
   color: var(--sub);
 }
+#try:not(.frame-takeover) {
+  position: relative;
+}
 #try {
   scroll-margin: 16px;
-  position: relative;
   border: 1px solid var(--stroke);
   border-radius: 22px;
   background: var(--panel);
@@ -301,9 +303,7 @@ body div:has(> .popover-panel) {
   margin-right: auto;
 }
 .expanded #try {
-  position: fixed;
-  inset: 0;
-  z-index: 50;
+  z-index: var(--z-takeover);
   display: flex;
   flex-direction: column;
   background: var(--pg);

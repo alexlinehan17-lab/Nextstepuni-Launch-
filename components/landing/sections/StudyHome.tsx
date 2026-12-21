@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from 'react';
 
 import { markAppPhoneDesign } from '../../../hooks/useMobileAppDesign';
 import { COPY, type PlaygroundTabId } from '../copy';
-import { APP_URL } from '../theme';
 import { DemoStudentContext, useDemoStudent } from '../glass/demoProfile';
 import type { GlassProps } from '../glass/GlassStage';
 import MarkBankGlass, { MARKBANK_SUBJECTS_LIVE } from '../glass/MarkBankGlass';
@@ -34,15 +33,10 @@ const GLASS: Record<PlaygroundTabId, React.FC<GlassProps>> = {
   passport: PassportGlass,
   futurefinder: FutureFinderGlass,
 };
-import {
-  NavigationMenu as Nav,
-  NavigationMenuList as List,
-  NavigationMenuContent as Panel,
-  NavigationMenuItem as Item,
-  NavigationMenuLink as Link,
-  NavigationMenuTrigger as Trigger,
-} from '../NavigationMenu';
+import PublicHeader, { icons, slugs } from './PublicHeader';
+import { usePublicTheme } from '../usePublicTheme';
 import { ToolExample } from './LandingSections';
+import StarJumpFooter from './StarJumpFooter';
 import OurStory from './OurStory';
 import StudentDemo from './StudentDemo';
 import { demoTool } from './demoCatalogue';
@@ -52,19 +46,7 @@ import Waitlist, { betaMonth } from '../Waitlist';
 import {
   ArrowUpRight,
   ArrowLeft,
-  Sun,
-  Moon,
-  Menu,
-  X,
-  Layers,
-  Files,
-  Map,
   CalendarDays,
-  ScanText,
-  Calculator,
-  Compass,
-  School,
-  ArrowRight,
   Maximize2,
   Minimize2,
 } from 'lucide-react';
@@ -79,26 +61,7 @@ const names = [
   'Points Passport',
   'Future Finder',
 ];
-const slugs = [
-  'mark-bank',
-  'paper-trail',
-  'topic-atlas',
-  'planner',
-  'command-word-reflex',
-  'points-passport',
-  'future-finder',
-] as const;
-const icons = [Layers, Files, Map, CalendarDays, ScanText, Calculator, Compass];
 const tabs = COPY.playground.tabs;
-const descriptions = [
-  'Check your answer against the marking scheme to see where you lost marks.',
-  'Open a paper beside its marking scheme and see how marks are split.',
-  'Find questions on one topic across different exam years.',
-  'Fit revision around your week and start a session from your timetable.',
-  'Know what to write when a question asks you to explain or outline.',
-  'Change a grade to see which six results count towards your CAO points.',
-  'Compare courses by your interests, values and target grades.',
-];
 const guides = [
   'A mark tells you how you did. The scheme shows you what to work on. Answer a question from memory, check each marking point and choose what you’d like to practise again.',
   'See how long a paper is and where the marks go before you sit it. Choose Biology or Maths, then open a year to read the questions and the marking scheme side by side.',
@@ -108,7 +71,6 @@ const guides = [
   'See which subjects make a difference to your total. Try changing a grade, then compare the results before deciding where to put your study time.',
   'Start with what you enjoy doing. Future Finder uses your interests and values to suggest options, then lets you check course requirements and compare your favourites.',
 ];
-const menuOrder = [0, 1, 2, 4, 3, 5, 6];
 const schools = /^\/tools\/school-dashboards\/?$/.test(location.pathname);
 const page = slugs.findIndex(slug => slug === location.pathname.split('/')[2]);
 const detail = page !== -1;
@@ -118,15 +80,7 @@ if (app) markAppPhoneDesign();
 const demoRoute = () => location.hash.slice(1) || 'home';
 document.title = (app ? 'Student demo' : faq ? 'Frequently asked questions' : schools ? 'School dashboards' : detail ? tabs[page].label : 'Study and guidance grounded in research') + ' | Nextstepuni';
 
-function OpenApp({ href }: { href: string }) {
-  return (
-    <a className="openApp" href={href}>
-      Open the app <ArrowUpRight size={17} aria-hidden="true" />
-    </a>
-  );
-}
-
-function Introduction({ waitlist }: { waitlist: React.Ref<HTMLButtonElement> }) {
+function Introduction({ waitlist, suffix }: { suffix: string; waitlist: React.Ref<HTMLButtonElement> }) {
   return (
     <section className="intro papersIntro">
       <div className="introCopy">
@@ -137,7 +91,7 @@ function Introduction({ waitlist }: { waitlist: React.Ref<HTMLButtonElement> }) 
         </p>
         <div className="introActions">
           <Waitlist triggerRef={waitlist} />
-          <a className="exploreTools" href="/research">
+          <a className="exploreTools" href={'/research' + suffix}>
             Research <ArrowUpRight size={17} aria-hidden="true" />
           </a>
         </div>
@@ -166,13 +120,11 @@ export default function StudyHome() {
       const selected = tabs.findIndex((tab) => tab.id === demo);
       return detail ? page : selected >= 0 ? selected : 1;
     }),
-    [menu, toggle] = useState(false),
-    [dark, theme] = useState(!new URLSearchParams(location.search).has('light')),
+    [dark, theme] = usePublicTheme(),
     [full, expand] = useState(false);
   const suffix = dark ? '' : '?light';
   const toolUrl = (i: number) => '/tools/' + slugs[i] + suffix;
   const home = '/landing' + suffix;
-  const appUrl = '/landing?app' + (dark ? '' : '&light');
   const n = current ? slugs.findIndex(slug => current.slug === slug) : preview;
   useEffect(() => {
     if (!app) return;
@@ -200,7 +152,6 @@ export default function StudyHome() {
   const id = tabs[n].id as PlaygroundTabId,
     Tool = GLASS[id],
     sub = modes[id] || '';
-  const menuButton = useRef<HTMLButtonElement>(null);
   const tray = useRef<HTMLDivElement>(null);
   function pick(i: number, scroll = false) {
     if (detail && i !== page) {
@@ -212,7 +163,6 @@ export default function StudyHome() {
       return;
     }
     setTool(i);
-    toggle(false);
     if (scroll)
       requestAnimationFrame(() => {
         const stage = document.getElementById('try');
@@ -220,13 +170,6 @@ export default function StudyHome() {
         stage?.scrollIntoView({ block: 'start' });
       });
   }
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', dark);
-    const url = new URL(location.href);
-    if (dark) url.searchParams.delete('light');
-    else url.searchParams.set('light', '');
-    if (url.href !== location.href) history.replaceState(null, '', url);
-  }, [dark]);
   useEffect(() => {
     const demo = (event: Event) => {
       const e = event as CustomEvent<DemoEventDetail>;
@@ -237,21 +180,10 @@ export default function StudyHome() {
         if (mode) change((m) => ({ ...m, [e.detail.demo]: mode }));
       }
     };
-    const dismiss = (e: PointerEvent) => {
-      if (!(e.target as Element).closest('.mast')) toggle(false);
-    };
-    document.addEventListener('pointerdown', dismiss);
-    const esc = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        if (menuButton.current?.getAttribute('aria-expanded') === 'true') menuButton.current.focus();
-        toggle(false);
-        expand(false);
-      }
-    };
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') expand(false); };
     window.addEventListener(DEMO_EVENT, demo);
     window.addEventListener('keydown', esc);
     return () => {
-      document.removeEventListener('pointerdown', dismiss);
       window.removeEventListener(DEMO_EVENT, demo);
       window.removeEventListener('keydown', esc);
     };
@@ -263,25 +195,6 @@ export default function StudyHome() {
       t.scrollLeft +=
         b.getBoundingClientRect().left - t.getBoundingClientRect().left - (t.clientWidth - b.offsetWidth) / 2;
   }, [n, full]);
-  function links(Entry: 'a' | typeof Link = Link) {
-    return (
-      <>
-        {menuOrder.map(i => {
-          const Icon = icons[i];
-          return (
-            <Entry className="choice" key={i} href={toolUrl(i)} aria-current={page === i ? 'page' : undefined}>
-              <strong><Icon size={17} aria-hidden="true" />{tabs[i].label}</strong>
-              <span>{descriptions[i]}</span>
-            </Entry>
-          );
-        })}
-        <Entry className="choice" href={'/tools/school-dashboards' + suffix} aria-current={schools ? 'page' : undefined}>
-          <strong><School size={17} aria-hidden="true" />School dashboards</strong>
-          <span>See how teachers and guidance counsellors can support students.</span>
-        </Entry>
-      </>
-    );
-  }
   const subjectNotice = slugs[n] === 'mark-bank' || slugs[n] === 'topic-atlas' ? (
     <span className="demoNotice">
       This demo includes <strong>Biology and Maths</strong> only. All subjects will be available from {betaMonth}.
@@ -318,66 +231,10 @@ export default function StudyHome() {
     </StudentDemo>
   );
   return (
+    <>
     <div className={'concept ' + (detail ? 'guide' : 'home') + (full ? ' expanded' : '')}>
       <IllustrationTheme />
-      <header className="mast" inert={full}>
-        <a href={home} className="brand">
-          nextstepuni
-        </a>
-        <div className="desktopNav">
-          <Nav align="center">
-            <List>
-              <Item>
-                <Trigger>Tools</Trigger>
-                <Panel><div className="choices">{links()}</div></Panel>
-              </Item>
-              <Item><Link className="direct" href={appUrl}>Explore App</Link></Item>
-              <Item>
-                <Link className="direct" href="/research">
-                  Research
-                </Link>
-              </Item>
-              <Item>
-                <Link className="direct" href="/certle">
-                  Certle
-                </Link>
-              </Item>
-              <Item>
-                <Link className="direct" href={'/faq' + suffix} aria-current={faq ? 'page' : undefined}>
-                  FAQ
-                </Link>
-              </Item>
-            </List>
-          </Nav>
-        </div>
-        <div className="actions">
-          <button aria-label={dark ? 'Light mode' : 'Dark mode'} onClick={() => theme(!dark)}>
-            {dark ? <Sun /> : <Moon />}
-          </button>
-          {detail ? (
-            <OpenApp href={appUrl + '#' + (demoTool(slugs[page]) ? slugs[page] : 'launchpad')} />
-          ) : (
-            <a className="loginLink" href={APP_URL}>
-              Sign in
-            </a>
-          )}
-          <button ref={menuButton} className="burger" aria-expanded={menu} aria-label="Menu" onClick={() => toggle(!menu)}>
-            {menu ? <X /> : <Menu />}
-          </button>
-        </div>
-        {menu && (
-          <nav className="mobileNav">
-            <details>
-              <summary>Tools</summary>
-              {links('a')}
-            </details>
-            <a href={appUrl}>Explore App</a>
-            <a href="/research">Research</a>
-            <a href="/certle">Certle</a>
-            <a href={'/faq' + suffix} aria-current={faq ? 'page' : undefined}>FAQ</a>
-          </nav>
-        )}
-      </header>
+      <PublicHeader dark={dark} onTheme={() => theme(!dark)} page={page} full={full} />
       {faq ? <FrequentlyAskedQuestions home={home} /> : schools ? <SchoolGuide home={home} suffix={suffix} /> : (
       <main className="layout">
         <div inert={full} className="opening">
@@ -393,10 +250,10 @@ export default function StudyHome() {
               </div>
             </section>
           ) : (
-            <Introduction waitlist={waitlist} />
+            <Introduction waitlist={waitlist} suffix={suffix} />
           )}
         </div>
-        <section id="try" aria-label={detail ? tabs[page].label : 'Try the tools'} tabIndex={-1}>
+        <section id="try" className={full ? 'frame-takeover' : undefined} aria-label={detail ? tabs[page].label : 'Try the tools'} tabIndex={-1}>
           {!detail && (
             <label className="mobileToolPicker">
               Choose a tool
@@ -444,20 +301,16 @@ export default function StudyHome() {
         {detail ? <ToolExample id={id} full={full} /> : (
           <div className="productEvidence" inert={full}>
             <OurStory />
-            <div className="productJoin">
-              <h2>Public beta opens in {betaMonth}.</h2>
-              <button type="button" className="openApp" aria-haspopup="dialog" onClick={() => waitlist.current?.click()}>
-                Join waitlist <ArrowRight size={17} aria-hidden="true" />
-              </button>
-            </div>
           </div>
         )}
       </main>
       )}
-      <footer className="end" inert={full}>
+      {(faq || schools || detail) && <footer className="end" inert={full}>
         <a href="/privacy.html">Privacy</a>
         <a href="/terms.html">Terms</a>
-      </footer>
+      </footer>}
     </div>
+    {!faq && !schools && !detail && !full && <StarJumpFooter dark={dark} onJoin={()=>waitlist.current?.click()} />}
+    </>
   );
 }

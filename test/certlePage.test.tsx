@@ -187,18 +187,18 @@ describe("CERTLE player flow", () => {
     );
     expect(await open()).toHaveValue("");
   });
-  it("keeps navigation back to landing sections and includes CERTLE in the mobile menu", async () => {
+  it("shares the public navigation, theme and tool links on desktop and mobile", async () => {
     await open();
     const primary = screen.getByRole("navigation", { name: "Primary" });
-    expect(
-      within(primary).getByRole("link", { name: "CERTLE" }),
-    ).toHaveAttribute("href", "/certle");
-    expect(
-      within(primary).getByRole("link", { name: "What's inside" }),
-    ).toHaveAttribute("href", "/landing#chapters");
+    expect(within(primary).getByRole("link", { name: "Certle" }).getAttribute("href")).toMatch(/^\/certle/);
+    expect(within(primary).getByRole("link", { name: "Explore App" }).getAttribute("href")).toMatch(/^\/landing\?app/);
+    const dark = document.documentElement.classList.contains("dark");
+    fireEvent.click(screen.getByRole("button", { name: dark ? "Light mode" : "Dark mode" }));
+    expect(document.documentElement.classList.contains("dark")).toBe(!dark);
     fireEvent.click(screen.getByRole("button", { name: "Menu" }));
-    await waitFor(() =>
-      expect(screen.getAllByRole("link", { name: "CERTLE" })).toHaveLength(2),
-    );
+    const mobile = screen.getByRole("navigation", { name: "Mobile" });
+    expect(within(mobile).getByRole("link", { name: "Certle" })).toHaveAttribute("href", dark ? "/certle?light" : "/certle");
+    fireEvent.click(within(mobile).getByText("Tools"));
+    expect(within(mobile).getByRole("link", { name: /Mark Bank/ })).toHaveAttribute("href", dark ? "/tools/mark-bank?light" : "/tools/mark-bank");
   });
 });

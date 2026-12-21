@@ -6,14 +6,12 @@
   --tip-bg:#1c1c1a; --tip-ink:#ffffff; --tip-ink2:#d3d3cc;
   --orange:#eb692a; --dot:#b9b9b2;
 }
-@media (prefers-color-scheme: dark){
-  :host{
+:host([data-theme="dark"]){
     color-scheme:dark;
     --page:#161615; --ink:#f2f2ee; --ink2:#b9b9b1; --ink3:#8f8f88;
     --line:#3a3a37; --line2:#6b6b65; --land:#2b2b29; --ni:#1f1f1e; --soft:#20201f;
     --r1:#1757ac; --r2:#2370cd; --r3:#338ced; --r4:#6aabf1; --r5:#b6d5f8;
     --tip-bg:#f2f2ee; --tip-ink:#161615; --tip-ink2:#4a4a45; --dot:#5c5c57;
-  }
 }
 
 *{box-sizing:border-box}

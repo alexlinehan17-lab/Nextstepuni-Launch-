@@ -4,7 +4,17 @@
 @font-face { font-family: Diatype; src: url('/fonts/abc-diatype-regular.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
 @font-face { font-family: Diatype; src: url('/fonts/abc-diatype-bold.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
 
-.research-page { min-height: 100dvh; display: flex; flex-direction: column; }
+.research-page {
+  --research-ink: var(--fg);
+  --research-paper: var(--pg);
+  --research-muted: var(--sub);
+  --research-faint: var(--sub);
+  --research-hairline: var(--stroke);
+  --research-orangeText: var(--accent-text);
+  background: var(--pg);
+  color: var(--fg);
+  min-height: 100dvh; display: flex; flex-direction: column;
+}
 /* A report's pop-up notes are placed against the window, so nothing above them may become their frame. */
 .landing-page.research-page > main { flex: 1; contain: none; }
 .research-piece { min-height: 100dvh; }

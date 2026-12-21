@@ -43,6 +43,8 @@ export function renderLegalPage(doc: LegalDoc, stylesheet: string, archivedVersi
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="robots" content="${archived ? 'noindex, follow' : 'index, follow'}" />
+  <meta name="theme-color" />
+  <script src="/site-theme.js"></script>
   <title>${LEGAL_TITLES[doc]} · NextStepUni</title>
   <link rel="icon" href="/icons/north-star-favicon-32x32.png" />
   <link rel="preload" href="/fonts/dm-sans-wordmark-bold.woff2" as="font" type="font/woff2" crossorigin />

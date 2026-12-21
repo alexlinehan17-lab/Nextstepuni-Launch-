@@ -1,3 +1,4 @@
+import { usePublicTheme } from '../landing/usePublicTheme';
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -16,8 +17,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { COPY } from '../landing/copy';
 import { Container, Display, Eyebrow, Lede } from '../landing/primitives';
-import Nav from '../landing/sections/Nav';
-import { FONT, L } from '../landing/theme';
+import PublicHeader from '../landing/sections/PublicHeader';
+import { FONT } from '../landing/theme';
 import { RESEARCH_ENTRIES } from './entries';
 
 declare global {
@@ -68,7 +69,7 @@ const Index: React.FC = () => {
 
 const PIECE = '/assets/research/around-the-corner';
 
-const AroundTheCorner: React.FC = () => {
+const AroundTheCorner: React.FC<{ dark: boolean }> = ({ dark }) => {
   const host = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
 
@@ -123,34 +124,28 @@ const AroundTheCorner: React.FC = () => {
       </Container>
     );
   }
-  return <div ref={host} className="research-piece" />;
+  return <div ref={host} className="research-piece" data-theme={dark ? 'dark' : 'light'} />;
 };
 
 const ResearchFooter: React.FC = () => (
   <footer className="research-footer">
-    <Container className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-5" style={{ fontFamily: FONT.sans, fontSize: 13, color: L.faint }}>
+    <Container className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 py-5" style={{ fontFamily: FONT.sans, fontSize: 13, color: 'var(--research-faint)' }}>
       <nav aria-label="Legal" className="flex flex-wrap gap-x-6 gap-y-2">
-        {COPY.footer.links.map(l => <a key={l.href} href={l.href} style={{ color: L.ink, textDecoration: 'none', fontWeight: 600 }}>{l.label}</a>)}
-        <a href={`mailto:${COPY.brand.supportEmail}`} style={{ color: L.ink, textDecoration: 'none', fontWeight: 600 }}>{COPY.footer.contact}</a>
+        {COPY.footer.links.map(l => <a key={l.href} href={l.href} style={{ color: 'var(--research-ink)', textDecoration: 'none', fontWeight: 600 }}>{l.label}</a>)}
+        <a href={`mailto:${COPY.brand.supportEmail}`} style={{ color: 'var(--research-ink)', textDecoration: 'none', fontWeight: 600 }}>{COPY.footer.contact}</a>
       </nav>
       <span>{COPY.footer.small}</span>
     </Container>
   </footer>
 );
 
-const ResearchPage: React.FC<{ view: 'index' | 'around-the-corner' }> = ({ view }) => (
-  <div className="landing-page research-page" style={{
-    '--research-ink': L.ink,
-    '--research-paper': L.paper,
-    '--research-orangeText': L.orangeText,
-    '--research-muted': L.muted,
-    '--research-faint': L.faint,
-    '--research-hairline': L.hairline,
-  } as React.CSSProperties}>
-    <Nav page="research" />
-    <main>{view === 'index' ? <Index /> : <AroundTheCorner />}</main>
+const ResearchPage: React.FC<{ view: 'index' | 'around-the-corner' }> = ({ view }) => {
+  const [dark, setDark] = usePublicTheme();
+  return <div className="concept landing-page research-page">
+    <PublicHeader dark={dark} onTheme={() => setDark(!dark)} />
+    <main>{view === 'index' ? <Index /> : <AroundTheCorner dark={dark} />}</main>
     <ResearchFooter />
-  </div>
-);
+  </div>;
+};
 
 export default ResearchPage;

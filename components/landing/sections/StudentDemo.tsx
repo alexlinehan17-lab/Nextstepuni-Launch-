@@ -212,7 +212,7 @@ export default function StudentDemo({ route, current, home, phone, dark, onTheme
         ) : (
           <section id="try" aria-label={current?.title ?? 'Study session'}>{children}</section>
         )}
-        {phone && (welcome || launch) && <TabBar className="demoTabs" label="Main navigation" items={phoneTabs} current={place} onSelect={go} />}
+        {phone && (welcome || launch) && <div className="demoTabs frame-float"><TabBar label="Main navigation" items={phoneTabs} current={place} onSelect={go} /></div>}
       </div>
       <Sheet open={showFeature} onClose={() => setShowFeature(false)} title={feature.title}
         className="demoFeatureCard">
