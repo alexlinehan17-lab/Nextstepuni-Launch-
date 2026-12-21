@@ -331,7 +331,7 @@ export default function StudyHome() {
                 <Trigger>Tools</Trigger>
                 <Panel><div className="choices">{links()}</div></Panel>
               </Item>
-              <Item><Link className="direct" href={appUrl}>App</Link></Item>
+              <Item><Link className="direct" href={appUrl}>Explore App</Link></Item>
               <Item>
                 <Link className="direct" href="/research">
                   Research
@@ -371,7 +371,7 @@ export default function StudyHome() {
               <summary>Tools</summary>
               {links('a')}
             </details>
-            <a href={appUrl}>App</a>
+            <a href={appUrl}>Explore App</a>
             <a href="/research">Research</a>
             <a href="/certle">Certle</a>
             <a href={'/faq' + suffix} aria-current={faq ? 'page' : undefined}>FAQ</a>
