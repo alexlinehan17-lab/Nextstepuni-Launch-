@@ -47,16 +47,6 @@
   margin-top: 21px;
   max-width: 44ch;
 }
-.nsuExample .nsuLabel {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  font-size: 16px;
-  margin-bottom: 27px;
-}
-.nsuExample .nsuHint {
-  margin-top: 28px;
-}
 .nsuExample button {
   font: inherit;
   color: var(--sub);
@@ -83,55 +73,10 @@
   display: block;
   margin: auto;
 }
-.nsuDiary, .nsuResults {
+.nsuResults {
   padding: 26px clamp(22px,2.6vw,40px);
   border: 1px solid var(--stroke);
   border-radius: 22px;
-}
-.nsuDiary {
-  max-width: 470px;
-  width: 100%;
-  justify-self: end;
-  background: var(--panel);
-}
-.nsuDiary h3 {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin: -10px 0 15px;
-  font-size: clamp(29px,2.65vw,40px);
-}
-.nsuDiary img {
-  width: 78px;
-  margin: 0;
-}
-.nsuDiary button {
-  display: grid;
-  grid-template-columns: 39px 1fr auto;
-  align-items: center;
-  gap: 8px;
-  width: 100%;
-  min-height: 55px;
-  padding: 0 10px;
-  text-align: left;
-  border-top: 1px solid var(--stroke);
-  color: var(--fg);
-  white-space: normal;
-}
-.nsuDiary button[aria-pressed=true] {
-  background: var(--fg);
-  color: var(--pg);
-  border-radius: 9px;
-  border-color: transparent;
-}
-.nsuDiary button[aria-pressed=true] + button {
-  border-color: transparent;
-}
-.nsuDiary small {
-  font-size: 14px;
-}
-.nsuDiary [aria-pressed=true] small {
-  color: inherit;
 }
 .nsuSwitch {
   display: inline-flex;
@@ -295,30 +240,25 @@
     max-width: 580px;
     margin-inline: auto;
   }
-  .nsuDiary { justify-self: center; }
   .nsuCareers .nsuSwitch { display: inline-grid; grid-template-columns: 1fr; }
   .nsuExample h2 { font-size: clamp(35px, 9.5vw, 52px); }
   .nsuExample .nsuText { margin-top: 15px; }
-  .nsuExample .nsuHint { margin-top: 16px; font-size: 16px; }
   .nsuPair { margin-top: 32px; }
   .nsuTotal p { min-height: 0; }
 }
 @media (max-width: 540px) {
   .nsuExamples .nsuExample { padding-block: 54px; }
   .nsuExamples { margin-top: 6px; }
-  .nsuDiary, .nsuResults { padding: 20px; border-radius: 16px; }
+  .nsuResults { padding: 20px; border-radius: 16px; }
   .nsuSwitch { gap: 1px; margin-top: 22px; }
   .nsuSwitch button { font-size: 15px; }
-  .nsuDiary button { grid-template-columns: 33px 1fr auto; font-size: 16px; padding: 0 7px; }
-  .nsuDiary img { width: 64px; }
   .nsuTraits figcaption { font-size: 17px; }
   .nsuTraits small { font-size: 14px; }
 }
 @media (max-width: 390px) {
-  .nsuDiary, .nsuResults { padding: 17px 12px; }
-  .nsuResults table, .nsuDiary button { font-size: 15px; }
+  .nsuResults { padding: 17px 12px; }
+  .nsuResults table { font-size: 15px; }
   .nsuResults th:first-child { width: 57%; }
   .nsuResults th:last-child { width: 23%; }
   .nsuDropped small { margin-left: 6px; }
-  .nsuDiary small { font-size: 13px; }
 }

@@ -2,6 +2,8 @@ import React from 'react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
+import { MarkBankExample } from '../components/landing/sections/MarkBankExample';
+import { ResearchExample } from '../components/landing/sections/ResearchExample';
 import PassportGlass from '../components/landing/glass/PassportGlass';
 import FutureFinderGlass from '../components/landing/glass/FutureFinderGlass';
 import FutureFinderRevamped from '../components/FutureFinderRevamped';
@@ -22,6 +24,47 @@ vi.mock('../contexts/InnovationDataContext', () => ({
 afterEach(() => { cleanup(); localStorage.clear(); });
 
 describe('Landing interactions', () => {
+  it('keeps the answer in place, scores each marking point once and retries only missed or uncertain questions', async () => {
+    const user = userEvent.setup();
+    render(<MarkBankExample />);
+    for (const [i, rating] of ['Got it', 'Shaky', 'Missed it'].entries()) {
+      const field = screen.getByRole('textbox');
+      expect(field).toHaveValue('');
+      expect(screen.queryByRole('checkbox')).toBeNull();
+      await user.type(field, 'My answer');
+      await user.click(screen.getByText('Reveal the marking scheme'));
+      expect(field).toHaveValue('My answer');
+      expect(field).toHaveAttribute('readonly');
+      const next = screen.getByText(i === 2 ? 'See my results' : 'Next question');
+      expect(next).toBeDisabled();
+      if (i !== 2) {
+        await user.click(screen.getByRole('checkbox'));
+        expect(screen.getByText('3 / 3')).toBeInTheDocument();
+      }
+      await user.click(screen.getByText(rating));
+      await user.click(next);
+    }
+    expect(screen.getByText('6 out of 9 marks')).toBeInTheDocument();
+    await user.click(screen.getByText('Practise again (2)'));
+    expect(screen.getByText('1 of 2')).toBeInTheDocument();
+    expect(screen.getByText(/term producer/)).toHaveFocus();
+  });
+
+  it('shows the evidence and proposed trial for each tool with links to Nextstepuni research', async () => {
+    const user = userEvent.setup();
+    render(<ResearchExample />);
+    expect(screen.getByText('61%')).toBeInTheDocument();
+    await user.click(screen.getByText('After 5 minutes'));
+    expect(screen.getByText('71%')).toBeInTheDocument();
+    await user.click(screen.getByText('Planner'));
+    expect(screen.getByText('Why come back to a topic?')).toBeInTheDocument();
+    await user.click(screen.getByText('Future Finder'));
+    expect(screen.getByText('Why start with interests?')).toBeInTheDocument();
+    expect(screen.getByText('Proposed student trial')).toBeInTheDocument();
+    expect(screen.getByText('Explore our research')).toHaveAttribute('href', '/research');
+    expect(screen.getByText(/Around the corner/).closest('a')).toHaveAttribute('href', '/research/around-the-corner');
+  });
+
   it('gives keyboard lock feedback without running the action', async () => {
     const action = vi.fn();
     const user = userEvent.setup();

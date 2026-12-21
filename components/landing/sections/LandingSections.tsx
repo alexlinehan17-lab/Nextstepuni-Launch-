@@ -1,47 +1,13 @@
 import React, { useState } from 'react';
-import { CalendarDays, Plus } from 'lucide-react';
+import { Plus } from 'lucide-react';
 import { HIGHER_POINTS } from '../../subjectData';
+import { MarkBankExample } from './MarkBankExample';
+import { ResearchExample } from './ResearchExample';
 import '../landing-sections.css';
-
-const week = [
-  ['Mon', 'Get started', '15 min', 'A Biology test on Friday.',
-    'You have training on Wednesday. What can you do tonight? Start with a blank page and draw what you remember about photosynthesis.'],
-  ['Tue', 'Check the gaps', '10 min', 'What did you leave out?',
-    'Compare your drawing with your notes. Add the missing labels in a second colour, then cover them and try again.'],
-  ['Wed', 'Football training', 'Day off', 'Wednesday is for training.',
-    'Leave the books in your bag. You’ve already got a short session on Thursday to check what stuck.'],
-  ['Thu', 'Try a question', '20 min', 'Can you explain it?',
-    'Put the notes away. Explain where the oxygen in photosynthesis comes from. Check your answer against the marking scheme.'],
-  ['Fri', 'Biology test', 'In class', 'Keep one thing from the test.',
-    'After class, jot down the question you found hardest. That’s somewhere useful to start next week.'],
-];
+import '../landing-practice.css';
 
 function Crew({ drawing }: { drawing: string }) {
   return <img loading="lazy" alt="" width="182" height="182" src={`/assets/dark/star-crew/${drawing}.png`} />;
-}
-
-export function SampleWeek() {
-  const [day, selectDay] = useState(0);
-  return (
-    <section className="nsuExample nsuColumns" aria-label="A sample week in fifth year">
-      <div>
-        <p className="nsuLabel"><CalendarDays size={18} aria-hidden="true" /> Fifth year · A sample week</p>
-        <div aria-live="polite" aria-atomic="true">
-          <h2>{week[day][3]}</h2>
-          <p className="nsuText">{week[day][4]}</p>
-        </div>
-        <p className="nsuHint">Pick a day to see the plan.</p>
-      </div>
-      <div className="nsuDiary" role="group" aria-label="Choose a day">
-        <h3>This week <Crew drawing="subjects/biology" /></h3>
-        {week.map(([name, task, duration], i) => (
-          <button key={name} type="button" aria-pressed={i === day} onClick={() => selectDay(i)}>
-            <small>{name}</small><span>{task}</span><small>{duration}</small>
-          </button>
-        ))}
-      </div>
-    </section>
-  );
 }
 
 // Examples use the first two O*NET interest codes. Future Finder uses the full profile.
@@ -166,7 +132,8 @@ export function PointsExample() {
 export default function LandingSections({ full }: { full: boolean }) {
   return (
     <div className="nsuExamples" inert={full}>
-      <SampleWeek />
+      <MarkBankExample />
+      <ResearchExample />
       <CareerInterests />
       <PointsExample />
     </div>
