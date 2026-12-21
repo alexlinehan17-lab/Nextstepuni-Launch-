@@ -14,6 +14,7 @@ import StudyHome from './components/landing/sections/StudyHome';
 import './index.css';
 import './components/landing/landing.css';
 import './components/landing/study-home.css';
+import './components/landing/star-rings.css';
 
 // Returning app users may already have a worker controlling this document.
 // Refresh its routing rules here too, without installing the offline app for
