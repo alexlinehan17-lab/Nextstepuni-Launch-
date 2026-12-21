@@ -272,6 +272,22 @@ body div:has(> .popover-panel) {
 .live b {
   color: var(--fg);
 }
+.toolbar button { flex-shrink: 0; }
+.demoNotice { line-height: 1.4; text-wrap: pretty; }
+.demoNotice strong { color: var(--fg); }
+.studentDemo .surface:has(> .demoNotice) {
+  display: flex;
+  flex-direction: column;
+  height: calc(100dvh - 69px);
+}
+.studentDemo .surface > .demoNotice {
+  color: var(--sub);
+  font-size: 14px;
+  padding: 12px clamp(16px, 3vw, 48px);
+  border-bottom: 1px solid var(--stroke);
+}
+.studentDemo .demoNotice + .landing-glass-host { flex: 1; min-height: 0; }
+.studentDemo .demoNotice + .landing-glass-host .landing-glass { height: 100% !important; }
 .surface .landing-glass-host {
   background: var(--pg) !important;
 }
@@ -469,16 +485,16 @@ body:has(.expanded) {
   padding-block: 36px;
 }
 @media (min-width: 1024px) {
-  #try .pt-cols {
+  :where(:root:not(.app-phone-design)) #try .pt-cols {
     align-items: start;
     gap: clamp(35px, 6vw, 92px);
   }
-  #try .pt-cols > :is(.pt-lead, .pt-side) {
+  :where(:root:not(.app-phone-design)) #try .pt-cols > :is(.pt-lead, .pt-side) {
     min-height: 0;
     padding-block: 10px;
     justify-content: flex-start;
   }
-  #try .pt-lead .pt-top-art {
+  :where(:root:not(.app-phone-design)) #try .pt-lead .pt-top-art {
     width: 140px;
     height: 140px;
   }
@@ -642,24 +658,24 @@ body:has(.expanded) {
   border-radius: 18px;
 }
 @media (min-width: 801px) and (max-width: 1200px) {
-  .mast,
-  .layout,
-  .end {
+  :where(:root:not(.app-phone-design)) .mast,
+  :where(:root:not(.app-phone-design)) .layout,
+  :where(:root:not(.app-phone-design)) .end {
     width: 94%;
   }
-  #try .tools button {
+  :where(:root:not(.app-phone-design)) #try .tools button {
     padding: 0 7px;
     gap: 6px;
     flex: auto;
     font-size: 14px;
   }
-  #try .tools svg {
+  :where(:root:not(.app-phone-design)) #try .tools svg {
     width: 16px;
   }
-  .papers img {
+  :where(:root:not(.app-phone-design)) .papers img {
     width: 54%;
   }
-  .papersIntro p {
+  :where(:root:not(.app-phone-design)) .papersIntro p {
     font-size: 18px;
   }
 }
@@ -827,24 +843,24 @@ body:has(.expanded) {
 }
 /* A tablet has the two-column planner but less room inside the preview. */
 @media (min-width: 768px) and (max-width: 1023px) {
-  #try [data-tool='planner'] .landing-glass-pad {
+  :where(:root:not(.app-phone-design)) #try [data-tool='planner'] .landing-glass-pad {
     padding-inline: 24px;
   }
-  #try .pl7-cols {
+  :where(:root:not(.app-phone-design)) #try .pl7-cols {
     grid-template-columns: minmax(0, 1fr) minmax(260px, 40%);
     gap: 30px;
   }
-  #try .pl7-weekbar {
+  :where(:root:not(.app-phone-design)) #try .pl7-weekbar {
     flex-wrap: wrap;
     row-gap: 0;
   }
-  #try .pl7-weeknav {
+  :where(:root:not(.app-phone-design)) #try .pl7-weeknav {
     width: min(100%, 330px);
   }
-  #try .pl7-viewbar {
+  :where(:root:not(.app-phone-design)) #try .pl7-viewbar {
     flex-wrap: wrap;
   }
-  #try .pl7-intro h1.t-title {
+  :where(:root:not(.app-phone-design)) #try .pl7-intro h1.t-title {
     font-size: 34px;
     line-height: 1.1;
   }
@@ -1024,7 +1040,7 @@ html:has(.betaDialog[open]) {
   text-wrap: pretty;
 }
 @media (min-width: 801px) {
-  .faqContent {
+  :where(:root:not(.app-phone-design)) .faqContent {
     grid-template-rows: auto 1fr;
   }
 }

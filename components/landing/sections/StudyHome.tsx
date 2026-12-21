@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 
+import { markAppPhoneDesign } from '../../../hooks/useMobileAppDesign';
 import { COPY, type PlaygroundTabId } from '../copy';
 import { APP_URL } from '../theme';
 import { DemoStudentContext, useDemoStudent } from '../glass/demoProfile';
@@ -44,6 +45,7 @@ import {
 import { ToolExample } from './LandingSections';
 import { ResearchExample } from './ResearchExample';
 import StudentDemo from './StudentDemo';
+import { demoTool } from './demoCatalogue';
 import { SchoolGuide } from './SchoolPreview';
 import FrequentlyAskedQuestions from './FrequentlyAskedQuestions';
 import Waitlist, { betaMonth } from '../Waitlist';
@@ -112,16 +114,8 @@ const page = slugs.findIndex(slug => slug === location.pathname.split('/')[2]);
 const detail = page !== -1;
 const faq = /^\/faq\/?$/.test(location.pathname);
 const app = location.pathname.startsWith('/landing') && new URLSearchParams(location.search).has('app');
-const demoTool = () => slugs.findIndex(slug => location.hash === '#' + slug);
-const demoTools = slugs.map((slug, index) => ({
-  id: slug === 'future-finder' ? 'future-finder-revamped' as const : slug,
-  slug,
-  title: tabs[index].label,
-  description: descriptions[index],
-  tag: '',
-  locked: false,
-  pending: false,
-}));
+if (app) markAppPhoneDesign();
+const demoRoute = () => location.hash.slice(1) || 'home';
 document.title = (app ? 'Student demo' : faq ? 'Frequently asked questions' : schools ? 'School dashboards' : detail ? tabs[page].label : 'Study and guidance grounded in research') + ' | Nextstepuni';
 
 function OpenApp({ href }: { href: string }) {
@@ -165,7 +159,8 @@ function Introduction({ waitlist }: { waitlist: React.Ref<HTMLButtonElement> }) 
 export default function StudyHome() {
   const student = useDemoStudent();
   const waitlist = useRef<HTMLButtonElement>(null);
-  const [workspace, setWorkspace] = useState(demoTool);
+  const [route, setRoute] = useState(demoRoute);
+  const current = app ? demoTool(route) : undefined;
   const [preview, setTool] = useState(() => {
       const demo = new URLSearchParams(location.search).get('demo');
       const selected = tabs.findIndex((tab) => tab.id === demo);
@@ -178,11 +173,11 @@ export default function StudyHome() {
   const toolUrl = (i: number) => '/tools/' + slugs[i] + suffix;
   const home = '/landing' + suffix;
   const appUrl = '/landing?app' + (dark ? '' : '&light');
-  const n = app && workspace >= 0 ? workspace : preview;
+  const n = current ? slugs.findIndex(slug => current.slug === slug) : preview;
   useEffect(() => {
     if (!app) return;
     function navigate() {
-      setWorkspace(demoTool());
+      setRoute(demoRoute());
       window.scrollTo(0, 0);
       document.getElementById('student-demo')?.focus({ preventScroll: true });
     }
@@ -287,9 +282,15 @@ export default function StudyHome() {
       </>
     );
   }
+  const subjectNotice = slugs[n] === 'mark-bank' || slugs[n] === 'topic-atlas' ? (
+    <span className="demoNotice">
+      This demo includes <strong>Biology and Maths</strong> only. All subjects will be available from {betaMonth}.
+    </span>
+  ) : null;
   // Both entry points mount the same signed-out tool, with its own subject picker.
   const surface = (
     <div className="surface theme-compat" data-tool={slugs[n]}>
+      {app && subjectNotice}
       <DemoStudentContext.Provider value={student}>
         <Tool
           key={id + sub}
@@ -305,9 +306,15 @@ export default function StudyHome() {
     </div>
   );
   if (app) return (
-    <StudentDemo tools={demoTools} current={demoTools[workspace]} home={home}
-      phone={width < 700} dark={dark} onTheme={() => theme(!dark)}>
-      {surface}
+    <StudentDemo route={route} current={current} home={home}
+      phone={width < 768} dark={dark} onTheme={() => theme(!dark)}>
+      {route === 'study-session' ? (
+        <div className="surface theme-compat" data-tool="study-session">
+          <DemoStudentContext.Provider value={student}>
+            <PlannerGlass active sub="" height={Math.max(height - 69, 230)} onLeaveStudy={() => { location.hash = 'home'; }} />
+          </DemoStudentContext.Provider>
+        </div>
+      ) : current ? surface : null}
     </StudentDemo>
   );
   return (
@@ -348,7 +355,7 @@ export default function StudyHome() {
             {dark ? <Sun /> : <Moon />}
           </button>
           {detail ? (
-            <OpenApp href={appUrl + '#' + slugs[page]} />
+            <OpenApp href={appUrl + '#' + (demoTool(slugs[page]) ? slugs[page] : 'launchpad')} />
           ) : (
             <a className="loginLink" href={APP_URL}>
               Sign in
@@ -415,7 +422,7 @@ export default function StudyHome() {
             <div className="toolbar">
               <div className="live">
                 <span>
-                  {n === 3 || n === 5 || n === 6 ? (
+                  {subjectNotice ?? (n === 3 || n === 5 || n === 6 ? (
                     <>
                       {n === 3 ? 'Sample timetable' : n === 5 ? 'Sample grades' : 'Sample student'}
                       <span className="statusLead"> · No account needed</span>
@@ -424,7 +431,7 @@ export default function StudyHome() {
                     <>
                       <span className="statusLead">Biology and Maths · </span>No account needed
                     </>
-                  )}
+                  ))}
                 </span>
               </div>
               <button aria-label={full ? 'Exit full screen' : 'Full screen'} onClick={() => expand(!full)}>

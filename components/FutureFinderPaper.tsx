@@ -201,7 +201,7 @@ export default function FutureFinderPaper({uid, profile, resultsOnly = false, on
 
     {phase === 'results' && <>
       <div className="ff7-results-head">{resultsOnly && document.documentElement.hasAttribute('data-hands-on') ? (
-          <h2 className="t-title ff7-results-title">Course matches</h2>
+          <h2 className="t-title ff7-results-title">Sample course matches</h2>
         ) : (<><p className="t-label">Your possibilities</p><h2 className="t-title ff7-results-title">A few directions<br/>worth exploring.</h2><p className="t-sub">Your interests, values and target grades, brought together.</p></>)}
         <div className="ff7-results-tools"><Button onClick={() => setExplainerOpen(true)}><span className="ff7-inline"><Glyph icon={CircleHelp} size={20} />How this works</span></Button>{!resultsOnly && <Button onClick={() => setRestartOpen(true)}><span className="ff7-inline"><Glyph icon={RotateCcw} size={20} />Start again</span></Button>}</div></div>
       <div className="ff7-results">

@@ -762,6 +762,7 @@ html[data-message-room] .ui-sheet-foot { padding-top: calc(var(--message-room, 0
   font-weight: 400;
   line-height: 12px;
 }
+.ui-tab-lock { position: absolute; top: 5px; left: calc(50% + 10px); padding: 1px; border-radius: 3px; background: var(--surface-paper); }
 .ui-tabbar[hidden] { display: none; }
 .ui-tab[aria-current='page'] { color: var(--ink-primary); font-weight: 700; }
 .ui-tab[aria-current='page']::before { content: ''; position: absolute; top: -1px; left: 50%; width: 22px; height: 2px; margin-left: -11px; background: var(--ink-primary); }

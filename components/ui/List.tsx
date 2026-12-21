@@ -169,6 +169,7 @@ export function PaperSheet({ children, className = '', label, fitTilt = false }:
 }
 
 export interface PressBoxProps {
+  'data-sound'?: string;
   children: ReactNode;
   onPress?: () => void;
   href?: string;
@@ -188,8 +189,8 @@ export interface PressBoxProps {
 }
 
 /** A box you press (level 1): a line; it looks pressed when pressed. */
-export function PressBox({ children, onPress, href, label, expanded, pressed, disabled, describedBy, className = '' }: PressBoxProps) {
+export function PressBox({ 'data-sound': sound, children, onPress, href, label, expanded, pressed, disabled, describedBy, className = '' }: PressBoxProps) {
   const classes = `ui-part ui-press ${className}`.trim();
-  if (href) return <a className={classes} href={href} aria-label={label} aria-describedby={describedBy}>{children}</a>;
-  return <button type="button" className={classes} onClick={onPress} aria-label={label} aria-describedby={describedBy} aria-expanded={expanded} aria-pressed={pressed} disabled={disabled}>{children}</button>;
+  if (href) return <a className={classes} data-sound={sound} href={href} aria-label={label} aria-describedby={describedBy}>{children}</a>;
+  return <button type="button" className={classes} data-sound={sound} onClick={onPress} aria-label={label} aria-describedby={describedBy} aria-expanded={expanded} aria-pressed={pressed} disabled={disabled}>{children}</button>;
 }

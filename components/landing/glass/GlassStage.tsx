@@ -13,6 +13,7 @@
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { MotionDiv, useReducedMotion } from '../../Motion';
+import { CompactPreview } from '../../../hooks/useMobileAppDesign';
 import { L } from '../theme';
 import { useLogicalWidth } from './useLogicalWidth';
 import { getLenis } from '../scroll';
@@ -74,10 +75,11 @@ export const GlassStage: React.FC<{
   className?: string;
   /** Override the width the surface is laid out at (default: the app's own breakpoint logic). */
   logicalWidth?: number;
+  compactBelow?: number;
   /** Controls to show locked. */
   locks?: GlassLocks;
   canSelectSubject?: (subject: string) => boolean;
-}> = ({ children, height = 680, auto, active, className = '', logicalWidth, locks, canSelectSubject }) => {
+}> = ({ children, height = 680, auto, active, className = '', logicalWidth, compactBelow = 0, locks, canSelectSubject }) => {
   const reduce = useReducedMotion();
   // In the design previews the visitor controls the demo and can scroll past it.
   const handsOn = document.documentElement.hasAttribute('data-hands-on');
@@ -245,7 +247,9 @@ export const GlassStage: React.FC<{
         className="landing-glass"
         style={{ position: 'absolute', top: 0, left: 0, width: logical, height, overflowY: 'auto', overflowX: 'hidden', transform: `scale(${scale})`, transformOrigin: '0 0', overscrollBehavior: handsOn ? 'auto' : 'contain' }}
       >
-        <SubjectAccessContext.Provider value={canSelectSubject}>{children}</SubjectAccessContext.Provider>
+        <CompactPreview.Provider value={handsOn && logical < compactBelow}>
+          <SubjectAccessContext.Provider value={canSelectSubject}>{children}</SubjectAccessContext.Provider>
+        </CompactPreview.Provider>
         {cursor && (
           <MotionDiv
             aria-hidden="true"

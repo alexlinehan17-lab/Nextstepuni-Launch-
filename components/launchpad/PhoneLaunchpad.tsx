@@ -29,6 +29,7 @@ export interface PhoneLaunchpadTool {
   pending: boolean;
   /** The tool needs the student's subjects and they have not added them. */
   locked: boolean;
+  lockedReason?: string;
   /** The counsellor who recommended it. */
   recommendation?: string;
 }
@@ -77,12 +78,12 @@ function sortIntoSections(tools: PhoneLaunchpadTool[]) {
 /** What stands in for the words while a tool cannot be opened yet. */
 function ToolState({ tool }: { tool: PhoneLaunchpadTool }) {
   if (tool.pending) return <>Checking your profile…</>;
-  return <><Lock className="lpp-lock" width={14} height={14} strokeWidth={1.75} aria-hidden="true" focusable="false" />Add your subjects to unlock</>;
+  return <><Lock className="lpp-lock" width={14} height={14} strokeWidth={1.75} aria-hidden="true" focusable="false" />{tool.lockedReason ?? 'Add your subjects to unlock'}</>;
 }
 
 function ToolBox({ tool, lead, onOpen }: { tool: PhoneLaunchpadTool; lead: boolean; onOpen: (id: string) => void }) {
   return (
-    <PressBox className={lead ? 'lpp-lead' : 'lpp-tile'} label={toolDoorLabel(tool)} disabled={tool.pending} onPress={() => onOpen(tool.id)}>
+    <PressBox data-sound={tool.lockedReason && tool.locked ? 'blocked' : undefined} className={lead ? 'lpp-lead' : 'lpp-tile'} label={toolDoorLabel(tool)} disabled={tool.pending} onPress={() => onOpen(tool.id)}>
       <span className="lpp-art"><ToolArtwork tool={tool.id as ToolIconKey} fit={lead ? { size: 118 } : { size: 50, maxWidth: 96, maxHeight: 46 }} /></span>
       <span className="lpp-words">
         <span className={lead ? 't-name lpp-name' : 'lpp-name'}>{tool.title}</span>
@@ -156,7 +157,7 @@ export function LaunchpadToolSearch({ tools, onOpen, onClose }: { tools: PhoneLa
             {found.map(tool => (
               <Row key={tool.id} className="lpp-row" label={toolDoorLabel(tool)} title={tool.title}
                 art={<ToolArtwork tool={tool.id as ToolIconKey} fit={{ size: 34, maxWidth: 44, maxHeight: 38 }} />}
-                trailing={<span className="t-meta lpp-line">{tool.pending ? 'Checking…' : tool.locked ? 'Add your subjects' : shortWords(tool)}</span>}
+                trailing={<span className="t-meta lpp-line">{tool.pending ? 'Checking…' : tool.locked ? tool.lockedReason ?? 'Add your subjects' : shortWords(tool)}</span>}
                 onPress={() => onOpen(tool.id)} />
             ))}
           </List>

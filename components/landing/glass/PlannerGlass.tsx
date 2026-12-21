@@ -30,7 +30,7 @@ const NO_STREAK = { currentStreak: 0, lastActiveDate: '', longestStreak: 0 };
 /** First-run guides (the Journey Points explainer) stay closed in the window; they belong to a real first session. */
 const GUIDES_SEEN: Record<string, string> = { 'points-explainer': 'landing', 'study-session-intro': 'landing' };
 
-const PlannerGlass: React.FC<GlassProps> = ({ active, height = 720, logicalWidth }) => {
+const PlannerGlass: React.FC<GlassProps & { onLeaveStudy?: () => void }> = ({ active, height = 720, logicalWidth, onLeaveStudy }) => {
   const student = useDemoStudent();
   const profile = useMemo(() => studyProfile(student.profile), [student.profile]);
   const [block, setBlock] = useState<TimetableBlockInfo | null>(null);
@@ -38,13 +38,13 @@ const PlannerGlass: React.FC<GlassProps> = ({ active, height = 720, logicalWidth
   const progress = useMemo(() => createDemoModuleProgress(profile), [profile]);
   const courses = useMemo(() => filterCoursesForStudent(ALL_COURSES, demoUser.curriculumLevel, profile), [demoUser, profile]);
   return (
-    <GlassStage canSelectSubject={isFree} active={active} height={height} logicalWidth={logicalWidth}>
+    <GlassStage compactBelow={900} canSelectSubject={isFree} active={active} height={height} logicalWidth={logicalWidth}>
       {active && (
         <ProgressProvider>
           <InnovationDataProvider uid={undefined} subjectProfile={profile}>
             <Suspense fallback={null}>
               <div className="landing-glass-pad landing-glass-pad--airy">
-                {block ? (
+                {block || onLeaveStudy ? (
                   <StudySessionView
                     user={demoUser}
                     studentProfile={profile}
@@ -52,9 +52,9 @@ const PlannerGlass: React.FC<GlassProps> = ({ active, height = 720, logicalWidth
                     allCourses={courses}
                     pointsReload={() => undefined}
                     streak={NO_STREAK}
-                    onBack={() => setBlock(null)}
+                    onBack={onLeaveStudy ?? (() => setBlock(null))}
                     timetableBlock={block}
-                    onTimetableBlockComplete={() => setBlock(null)}
+                    onTimetableBlockComplete={block ? () => setBlock(null) : undefined}
                     dismissedGuides={GUIDES_SEEN}
                   />
                 ) : (
