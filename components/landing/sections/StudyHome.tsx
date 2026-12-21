@@ -43,7 +43,7 @@ import {
   NavigationMenuTrigger as Trigger,
 } from '../NavigationMenu';
 import { ToolExample } from './LandingSections';
-import { ResearchExample } from './ResearchExample';
+import OurStory from './OurStory';
 import StudentDemo from './StudentDemo';
 import { demoTool } from './demoCatalogue';
 import { SchoolGuide } from './SchoolPreview';
@@ -443,7 +443,7 @@ export default function StudyHome() {
         </section>
         {detail ? <ToolExample id={id} full={full} /> : (
           <div className="productEvidence" inert={full}>
-            <ResearchExample />
+            <OurStory />
             <div className="productJoin">
               <h2>Public beta opens in {betaMonth}.</h2>
               <button type="button" className="openApp" aria-haspopup="dialog" onClick={() => waitlist.current?.click()}>
