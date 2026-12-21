@@ -129,13 +129,9 @@ export function PointsExample() {
   );
 }
 
-export default function LandingSections({ full }: { full: boolean }) {
-  return (
-    <div className="nsuExamples" inert={full}>
-      <MarkBankExample />
-      <ResearchExample />
-      <CareerInterests />
-      <PointsExample />
-    </div>
-  );
+// Keep each hands-on example with the tool it demonstrates.
+export function ToolExample({ id, full }: { id: string; full: boolean }) {
+  const example = id === 'markbank' ? <MarkBankExample /> : id === 'passport' ? <PointsExample />
+    : id === 'futurefinder' ? <CareerInterests /> : id === 'planner' ? <ResearchExample startAt={1} /> : null;
+  return example ? <div className="nsuExamples" inert={full}>{example}</div> : null;
 }

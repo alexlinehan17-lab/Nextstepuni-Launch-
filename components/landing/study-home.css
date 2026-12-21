@@ -185,7 +185,9 @@ body div:has(> .popover-panel) {
 }
 .choices {
   display: grid;
-  width: 570px;
+  width: 640px;
+  max-height: calc(100dvh - 105px);
+  overflow-y: auto;
   grid-template-columns: 1fr 1fr;
   padding: 14px;
   gap: 6px;
@@ -427,38 +429,6 @@ body:has(.expanded) {
 [data-slot='navigation-menu-pill'] {
   z-index: 0;
 }
-.menuDrawing {
-  display: none;
-}
-.featured .choice:first-child {
-  grid-row: span 2;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  align-items: start;
-  background: var(--panel);
-  padding: 18px;
-}
-.featured .choice:first-child strong svg {
-  display: none;
-}
-.featured .menuDrawing {
-  display: block;
-  width: 94px;
-  height: 86px;
-  object-fit: contain;
-  margin: 0 auto 15px;
-}
-.featured .choice:first-child strong,
-.featured .choice:first-child span {
-  background: var(--panel);
-}
-@media (hover: hover) and (pointer: fine) {
-  .featured .choice:first-child:hover {
-    box-shadow: inset 0 0 0 1px var(--stroke);
-  }
-}
-
 .expanded .window {
   display: flex;
   flex-direction: column;

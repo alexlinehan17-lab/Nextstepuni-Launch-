@@ -6,7 +6,7 @@ const tools = [
     title: 'Mark Bank',
     question: 'Why do you answer first?',
     body: 'In a study, university students read a passage and then either read it again or tried to recall it. A week later, the recall group remembered more.',
-    check: 'Mark Bank hides the scheme until you’ve had a go. We check the marking points and marks available against the official exam scheme.',
+    check: 'Mark Bank lets you try the question before you see the scheme. We check the marking points and marks available against the official exam scheme.',
     trial: 'Give students equal time with Mark Bank or their notes. A week later, compare their scores on new questions and ask how sure they felt about each answer.',
   },
   {
@@ -73,13 +73,13 @@ function InterestsStudy() {
   );
 }
 
-export function ResearchExample({ researchUrl = '/research' }: { researchUrl?: string }) {
-  const [tool, selectTool] = useState<typeof tools[number]>(tools[0]);
+export function ResearchExample({ researchUrl = '/research', startAt = 0 }: { researchUrl?: string; startAt?: 0 | 1 | 2 }) {
+  const [tool, selectTool] = useState<typeof tools[number]>(tools[startAt]);
   return (
     <section className="nsuExample nsuColumns nsuInquiry" aria-labelledby="research-heading">
       <div>
-        <h2 id="research-heading">How do we know it helps?</h2>
-        <p className="nsuText">Before our public beta in September 2027, we’re checking each tool against the research behind it. To find out how much it helps, we’d compare what students can do with and without it.</p>
+        <h2 id="research-heading">What’s the evidence?</h2>
+        <p className="nsuText">Can you remember more a week later? Can you explain why a course suits you? See the research behind each tool, what we check before launch and how we propose to test it with students.</p>
         <a className="nsuAction nsuLibrary" href={researchUrl}>Explore our research <ArrowUpRight size={18} aria-hidden="true" /></a>
       </div>
       <div className="nsuEvidence">

@@ -38,7 +38,7 @@
         "destination": "/research.html"
       },
       {
-        "source": "/tools/{mark-bank,paper-trail,topic-atlas,planner,command-word-reflex,points-passport,future-finder}",
+        "source": "/tools/{mark-bank,paper-trail,topic-atlas,planner,command-word-reflex,points-passport,future-finder,school-dashboards}",
         "destination": "/landing-dev.html"
       },
       {

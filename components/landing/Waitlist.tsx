@@ -3,7 +3,7 @@ import { ArrowRight, X } from 'lucide-react';
 
 export const betaMonth = 'September 2027';
 
-export default function Waitlist() {
+export default function Waitlist({ triggerRef }: { triggerRef?: React.Ref<HTMLButtonElement> }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const input = useRef<HTMLInputElement>(null);
   const done = useRef<HTMLButtonElement>(null);
@@ -42,6 +42,7 @@ export default function Waitlist() {
     <>
       <button
         type="button"
+        ref={triggerRef}
         className="openApp"
         aria-haspopup="dialog"
         onClick={() => {

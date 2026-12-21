@@ -40,7 +40,9 @@ import {
   NavigationMenuLink as Link,
   NavigationMenuTrigger as Trigger,
 } from '../NavigationMenu';
-import LandingSections from './LandingSections';
+import { ToolExample } from './LandingSections';
+import { ResearchExample } from './ResearchExample';
+import { PreviewNav, SchoolPreview, SchoolGuide } from './SchoolPreview';
 import FrequentlyAskedQuestions from './FrequentlyAskedQuestions';
 import Waitlist, { betaMonth } from '../Waitlist';
 import {
@@ -57,6 +59,8 @@ import {
   ScanText,
   Calculator,
   Compass,
+  School,
+  ArrowRight,
   Maximize2,
   Minimize2,
 } from 'lucide-react';
@@ -81,33 +85,31 @@ const slugs = [
   'future-finder',
 ];
 const icons = [Layers, Files, Map, CalendarDays, ScanText, Calculator, Compass];
-const descriptions = [
-  'Practise questions and check the marking scheme.',
-  'Browse papers and marking schemes by year.',
-  'Find past questions on a single topic.',
-  'Plan a week around your subjects.',
-  'Find out what “explain” and “outline” mean in an exam.',
-  'See how different grades change your points.',
-  'Compare courses that fit your interests.',
-];
-const groups = [
-  ['Exam practice', [0, 1, 2, 4]],
-  ['Study & courses', [3, 5, 6]],
-] as const;
 const tabs = COPY.playground.tabs;
-const guides = [
-  'Choose Biology or Maths. Try a mixed set of questions or open one topic for more practice. You can check the marking scheme after you answer.',
-  'Choose Biology or Maths, then pick a year. Open the paper beside the marking scheme to see how the marks are divided up.',
-  'Start with Ecology or choose another Biology topic. Open the questions from different years to compare the wording and the marking schemes.',
-  'Try a week planned around seven subjects. Pick a study block to start a session, or switch to Day to look at one day in detail.',
-  'Read the question and pick out the command word. Check what the examiner is asking you to do before you write an answer.',
-  'Change a grade in the sample results. Watch what happens to the best six subjects and the total CAO points.',
-  'See how a sample student’s interests and target grades affect their course matches. Open a course or compare three side by side.',
+const descriptions = [
+  'Check your answer against the marking scheme to see where you lost marks.',
+  'Open a paper beside its marking scheme and see how marks are split.',
+  'Find questions on one topic across different exam years.',
+  'Fit revision around your week and start a session from your timetable.',
+  'Know what to write when a question asks you to explain or outline.',
+  'Change a grade to see which six results count towards your CAO points.',
+  'Compare courses by your interests, values and target grades.',
 ];
+const guides = [
+  'A mark tells you how you did. The scheme shows you what to work on. Answer a question from memory, check each marking point and choose what you’d like to practise again.',
+  'See how long a paper is and where the marks go before you sit it. Choose Biology or Maths, then open a year to read the questions and the marking scheme side by side.',
+  'When one topic keeps catching you out, practise it across several years. Pick a Biology topic, compare how the questions change and open a marking scheme to check your answer.',
+  'Turn a list of subjects into a week you can follow. Try moving between the week and day views, then open a study block to start a session.',
+  'You can know the topic and still miss the point of the question. Pick out the command word, then check what kind of answer the examiner is looking for.',
+  'See which subjects make a difference to your total. Try changing a grade, then compare the results before deciding where to put your study time.',
+  'Start with what you enjoy doing. Future Finder uses your interests and values to suggest options, then lets you check course requirements and compare your favourites.',
+];
+const menuOrder = [0, 1, 2, 4, 3, 5, 6];
+const schools = /^\/tools\/school-dashboards\/?$/.test(location.pathname);
 const page = slugs.indexOf(location.pathname.split('/')[2]);
 const detail = page !== -1;
 const faq = /^\/faq\/?$/.test(location.pathname);
-document.title = (faq ? 'Frequently asked questions' : detail ? tabs[page].label : 'Study and guidance grounded in research') + ' | Nextstepuni';
+document.title = (faq ? 'Frequently asked questions' : schools ? 'School dashboards' : detail ? tabs[page].label : 'Study and guidance grounded in research') + ' | Nextstepuni';
 
 function OpenApp() {
   return (
@@ -117,17 +119,17 @@ function OpenApp() {
   );
 }
 
-function Introduction() {
+function Introduction({ waitlist }: { waitlist: React.Ref<HTMLButtonElement> }) {
   return (
     <section className="intro papersIntro">
       <div className="introCopy">
         <h1>Study and guidance grounded in research</h1>
         <p>
-          Our tools help second-level students in Ireland build confidence, improve their results and explore
-          their options after school.
+          Practise exam questions, plan your revision and explore courses across Ireland.
+          At schools using Nextstepuni, your teachers can see where you’re stuck and your guidance counsellor can see your shortlist.
         </p>
         <div className="introActions">
-          <Waitlist />
+          <Waitlist triggerRef={waitlist} />
           <a className="exploreTools" href="/research">
             Research <ArrowUpRight size={17} aria-hidden="true" />
           </a>
@@ -145,6 +147,9 @@ function Introduction() {
 }
 
 export default function StudyHome() {
+  const waitlist = useRef<HTMLButtonElement>(null);
+  const [guidance, setGuidance] = useState(false);
+  const [exploring, explore] = useState(() => new URLSearchParams(location.search).has('demo'));
   const [n, setTool] = useState(() => {
       const demo = new URLSearchParams(location.search).get('demo');
       const selected = tabs.findIndex((tab) => tab.id === demo);
@@ -173,12 +178,14 @@ export default function StudyHome() {
     Tool = GLASS[id],
     modesHere = SUBTABS[id],
     sub = modes[id] || modesHere[0]?.id || '';
+  const menuButton = useRef<HTMLButtonElement>(null);
   const tray = useRef<HTMLDivElement>(null);
   function pick(i: number, scroll = false) {
     if (detail && i !== page) {
       location.assign(toolUrl(i));
       return;
     }
+    explore(true);
     setTool(i);
     toggle(false);
     if (scroll)
@@ -211,6 +218,7 @@ export default function StudyHome() {
     document.addEventListener('pointerdown', dismiss);
     const esc = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
+        if (menuButton.current?.getAttribute('aria-expanded') === 'true') menuButton.current.focus();
         toggle(false);
         expand(false);
       }
@@ -229,27 +237,25 @@ export default function StudyHome() {
     if (t && b && t.scrollWidth > t.clientWidth)
       t.scrollLeft +=
         b.getBoundingClientRect().left - t.getBoundingClientRect().left - (t.clientWidth - b.offsetWidth) / 2;
-  }, [n, full]);
-  function links(ids: readonly number[], Mobile: 'a' | typeof Link = Link) {
-    return ids.map((i) => {
-      const Icon = icons[i];
-      return (
-        <Mobile className="choice" key={i} href={toolUrl(i)} aria-current={page === i ? 'page' : undefined}>
-          {i === 3 && (
-            <img
-              className="menuDrawing tool-line-art theme-filled-art"
-              src="/assets/tools/planner.png"
-              alt=""
-            />
-          )}
-          <strong>
-            <Icon size={17} />
-            {tabs[i].label}
-          </strong>
-          <span>{descriptions[i]}</span>
-        </Mobile>
-      );
-    });
+  }, [n, full, exploring]);
+  function links(Entry: 'a' | typeof Link = Link) {
+    return (
+      <>
+        {menuOrder.map(i => {
+          const Icon = icons[i];
+          return (
+            <Entry className="choice" key={i} href={toolUrl(i)} aria-current={page === i ? 'page' : undefined}>
+              <strong><Icon size={17} aria-hidden="true" />{tabs[i].label}</strong>
+              <span>{descriptions[i]}</span>
+            </Entry>
+          );
+        })}
+        <Entry className="choice" href={'/tools/school-dashboards' + suffix} aria-current={schools ? 'page' : undefined}>
+          <strong><School size={17} aria-hidden="true" />School dashboards</strong>
+          <span>See how teachers and guidance counsellors can support students.</span>
+        </Entry>
+      </>
+    );
   }
   return (
     <div className={'concept ' + (detail ? 'guide' : 'home') + (full ? ' expanded' : '')}>
@@ -261,14 +267,10 @@ export default function StudyHome() {
         <div className="desktopNav">
           <Nav align="center">
             <List>
-              {groups.map(([label, ids]) => (
-                <Item key={label}>
-                  <Trigger>{label}</Trigger>
-                  <Panel>
-                    <div className={ids.length === 3 ? 'choices featured' : 'choices'}>{links(ids)}</div>
-                  </Panel>
-                </Item>
-              ))}
+              <Item>
+                <Trigger>Tools</Trigger>
+                <Panel><div className="choices">{links()}</div></Panel>
+              </Item>
               <Item>
                 <Link className="direct" href="/research">
                   Research
@@ -276,7 +278,7 @@ export default function StudyHome() {
               </Item>
               <Item>
                 <Link className="direct" href="/certle">
-                  Daily question
+                  Certle
                 </Link>
               </Item>
               <Item>
@@ -298,32 +300,30 @@ export default function StudyHome() {
               Sign in
             </a>
           )}
-          <button className="burger" aria-expanded={menu} aria-label="Menu" onClick={() => toggle(!menu)}>
+          <button ref={menuButton} className="burger" aria-expanded={menu} aria-label="Menu" onClick={() => toggle(!menu)}>
             {menu ? <X /> : <Menu />}
           </button>
         </div>
         {menu && (
           <nav className="mobileNav">
-            {groups.map(([label, ids]) => (
-              <details key={label}>
-                <summary>{label}</summary>
-                {links(ids, 'a')}
-              </details>
-            ))}
+            <details>
+              <summary>Tools</summary>
+              {links('a')}
+            </details>
             <a href="/research">Research</a>
-            <a href="/certle">Daily question</a>
+            <a href="/certle">Certle</a>
             <a href={'/faq' + suffix} aria-current={faq ? 'page' : undefined}>FAQ</a>
           </nav>
         )}
       </header>
-      {faq ? <FrequentlyAskedQuestions home={home} /> : (
+      {faq ? <FrequentlyAskedQuestions home={home} /> : schools ? <SchoolGuide home={home} suffix={suffix} /> : (
       <main className="layout">
         <div inert={full} className="opening">
           {detail ? (
             <section className="guideIntro">
               <a href={home}>
                 <ArrowLeft size={16} />
-                All study tools
+                Back to Nextstepuni
               </a>
               <div>
                 <h1>{tabs[page].label}</h1>
@@ -331,10 +331,30 @@ export default function StudyHome() {
               </div>
             </section>
           ) : (
-            <Introduction />
+            <Introduction waitlist={waitlist} />
           )}
         </div>
-        <section id="try" aria-label={detail ? tabs[page].label : 'Try the tools'} tabIndex={-1}>
+        {!detail && (
+          <section className="product" aria-label="How Nextstepuni works" inert={full}>
+            <PreviewNav guidance={guidance} exploring={exploring} select={next => { explore(false); setGuidance(next); }}>
+              <button className="productToggle" aria-pressed={exploring} onClick={() => explore(!exploring)}>
+                {exploring ? <><ArrowLeft size={17} /> <span>Back<span className="backDetail"> to the example</span></span></> : <>Try all 7 tools <ArrowRight size={17} /></>}
+              </button>
+            </PreviewNav>
+            <div hidden={exploring}>
+              <SchoolPreview guidance={guidance} suffix={suffix} />
+            </div>
+          </section>
+        )}
+        {(detail || exploring) && <section id="try" aria-label={detail ? tabs[page].label : 'Try the tools'} tabIndex={-1}>
+          {!detail && (
+            <label className="mobileToolPicker">
+              Choose a tool
+              <select value={n} onChange={(event) => pick(Number(event.target.value))}>
+                {names.map((name, i) => <option key={name} value={i}>{name}</option>)}
+              </select>
+            </label>
+          )}
           {!detail && (
             <div className="tools" ref={tray} role="group" aria-label="Choose a tool">
               {names.map((name, i) => {
@@ -402,8 +422,18 @@ export default function StudyHome() {
               />
             </div>
           </div>
-        </section>
-        {!detail && <LandingSections full={full} />}
+        </section>}
+        {detail ? <ToolExample id={id} full={full} /> : (
+          <div className="productEvidence" inert={full}>
+            <ResearchExample key={guidance ? 'guidance' : 'study'} startAt={guidance ? 2 : 0} />
+            <div className="productJoin">
+              <h2>Public beta opens in {betaMonth}.</h2>
+              <button type="button" className="openApp" aria-haspopup="dialog" onClick={() => waitlist.current?.click()}>
+                Join waitlist <ArrowRight size={17} aria-hidden="true" />
+              </button>
+            </div>
+          </div>
+        )}
       </main>
       )}
       <footer className="end" inert={full}>
