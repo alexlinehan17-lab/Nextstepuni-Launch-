@@ -6,10 +6,19 @@
   --tip-bg:#1c1c1a; --tip-ink:#ffffff; --tip-ink2:#d3d3cc;
   --orange:#eb692a; --dot:#b9b9b2;
 }
+@media (prefers-color-scheme: dark){
+  :host{
+    color-scheme:dark;
+    --page:#161615; --ink:#f2f2ee; --ink2:#b9b9b1; --ink3:#8f8f88;
+    --line:#3a3a37; --line2:#6b6b65; --land:#2b2b29; --ni:#1f1f1e; --soft:#20201f;
+    --r1:#1757ac; --r2:#2370cd; --r3:#338ced; --r4:#6aabf1; --r5:#b6d5f8;
+    --tip-bg:#f2f2ee; --tip-ink:#161615; --tip-ink2:#4a4a45; --dot:#5c5c57;
+  }
+}
 
 *{box-sizing:border-box}
 [hidden]{display:none!important}
-:host{all:initial;display:block;background:var(--page);color:var(--ink);font:400 15px/1.45 Diatype,-apple-system,'Helvetica Neue',Arial,sans-serif}
+:host{display:block;-webkit-text-size-adjust:100%;background:var(--page);color:var(--ink);font:400 15px/1.45 Diatype,-apple-system,'Helvetica Neue',Arial,sans-serif}
 button,select,input{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -269,6 +278,7 @@ h1{font-weight:400;font-size:64px;line-height:1;letter-spacing:-.03em;margin:0 0
 
 /* On the website: line up with the top bar's column, leave room under it, and land below it on a jump. */
 .page{max-width:1200px;padding-top:40px}
+.chart .ring[cx="-99"]{visibility:hidden}
 .kicker span{color:var(--ink3)}
 .sec,.card{scroll-margin-top:88px}
 @media (max-width:860px){.page{padding:26px 32px 32px}}

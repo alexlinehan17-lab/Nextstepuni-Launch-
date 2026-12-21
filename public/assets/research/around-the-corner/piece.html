@@ -89,8 +89,8 @@
       <div><p class="sec-no">2 &nbsp; Outcomes</p><h2 id="h-gap"></h2></div>
       <div class="sec-text" id="t-gap"></div>
     </div>
-    <p class="fig-no"><b>Figure 2</b>The share of Leaving Cert students who went on to college. Choose a kind of school, or a county.</p>
-    <section class="card" aria-label="Who goes on to college, by school type">
+    <p class="fig-no"><b>Figure 2</b>The share of each school&rsquo;s Leaving Cert students who went on to college. Choose a kind of school, or a county. To protect anonymity, we’ve replaced school names with numbers in Figures 2 and 3.</p>
+    <section class="card" aria-label="Who goes on to college, one dot per school">
       <div class="card-head">
         <div class="ch-left"><h3 id="gap-place">Ireland</h3><button class="btn" id="gap-back" type="button" hidden><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M7.5 2L3.5 6l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>All counties</button></div>
         <div class="ch-right"><label class="sel"><span class="vh">Figure shown</span><select id="gap-measure"><option value="p">Went on to college, 2022 to 2024</option><option value="u">Went to a university, 2023</option><option value="p5">Went on to college, 2025 (provisional)</option></select></label></div>
@@ -115,7 +115,7 @@
       <div class="body plot">
         <div>
           <div class="chart" id="gap-chart"></div>
-
+          <ul class="key"><li><svg viewBox="0 0 16 16" aria-hidden="true"><circle class="k-dot" cx="8" cy="8" r="4"/></svg>One dot is one school, in the group chosen</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><circle class="k-dot2" cx="8" cy="8" r="4"/></svg>A school in another group</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path class="k-mk" d="M8 1v14" fill="none"/></svg>The rate for the whole group</li></ul>
         </div>
         <div class="panel"><div class="panel-in" id="gap-panel"></div></div>
       </div>
@@ -132,7 +132,7 @@
       <div><p class="sec-no">3 &nbsp; The test</p><h2 id="h-test"></h2></div>
       <div class="sec-text" id="t-test"></div>
     </div>
-    <p class="fig-no"><b>Figure 3</b>The share of students who went on to college by distance from a grind school, 2022 to 2024. Choose a distance.</p>
+    <p class="fig-no"><b>Figure 3</b>Each school by its distance from a grind school and the share of its students who went on to college, 2022 to 2024. Choose a distance.</p>
     <section class="card" aria-label="Distance to a grind school against the share who go on to college">
       <div class="card-head">
         <div class="ch-left"><h3>Went on to college, by distance from a grind school</h3></div>
@@ -163,7 +163,7 @@
       <div class="body plot">
         <div>
           <div class="chart" id="dist-chart"></div>
-
+          <ul class="key"><li><svg viewBox="0 0 16 16" aria-hidden="true"><circle class="k-dot" cx="8" cy="8" r="4"/></svg>One dot is one school, in the distance band chosen</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><circle class="k-dot2" cx="8" cy="8" r="4"/></svg>A school in another band</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><path class="k-mk" d="M1 8h14" fill="none"/></svg>The rate for every school in that band</li></ul>
         </div>
         <div class="panel"><div class="panel-in" id="dist-panel"></div></div>
       </div>
