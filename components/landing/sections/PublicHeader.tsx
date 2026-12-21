@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { publicHref } from '../publicRoutes';
 import { COPY } from '../copy';
 import { APP_URL } from '../theme';
 import { demoTool } from './demoCatalogue';
@@ -67,7 +68,7 @@ export default function PublicHeader({ dark, onTheme, full = false, page = -1 }:
   const suffix = dark ? '' : '?light';
   const home = '/landing' + suffix;
   const appUrl = '/landing?app' + (dark ? '' : '&light');
-  const toolUrl = (i: number) => '/tools/' + slugs[i] + suffix;
+  const toolUrl = (i: number) => publicHref('/tools/' + slugs[i], dark);
   const detail = page !== -1;
   const current = (path: string): 'page' | undefined => (location.pathname.split('/')[1] === path ? 'page' : undefined);
   useEffect(() => {
@@ -105,7 +106,7 @@ export default function PublicHeader({ dark, onTheme, full = false, page = -1 }:
         })}
         <Entry
           className="choice"
-          href={'/tools/school-dashboards' + suffix}
+          href={publicHref('/tools/school-dashboards', dark)}
           aria-current={location.pathname.startsWith('/tools/school-dashboards') ? 'page' : undefined}
         >
           <strong>
@@ -137,17 +138,17 @@ export default function PublicHeader({ dark, onTheme, full = false, page = -1 }:
               </Link>
             </Item>
             <Item>
-              <Link className="direct" href={'/research' + suffix} aria-current={current('research')}>
+              <Link className="direct" href={publicHref('/research', dark)} aria-current={current('research')}>
                 Research
               </Link>
             </Item>
             <Item>
-              <Link className="direct" href={'/certle' + suffix} aria-current={current('certle')}>
+              <Link className="direct" href={publicHref('/certle', dark)} aria-current={current('certle')}>
                 Certle
               </Link>
             </Item>
             <Item>
-              <Link className="direct" href={'/faq' + suffix} aria-current={current('faq')}>
+              <Link className="direct" href={publicHref('/faq', dark)} aria-current={current('faq')}>
                 FAQ
               </Link>
             </Item>
@@ -182,13 +183,13 @@ export default function PublicHeader({ dark, onTheme, full = false, page = -1 }:
             {links('a')}
           </details>
           <a href={appUrl}>Explore App</a>
-          <a href={'/research' + suffix} aria-current={current('research')}>
+          <a href={publicHref('/research', dark)} aria-current={current('research')}>
             Research
           </a>
-          <a href={'/certle' + suffix} aria-current={current('certle')}>
+          <a href={publicHref('/certle', dark)} aria-current={current('certle')}>
             Certle
           </a>
-          <a href={'/faq' + suffix} aria-current={current('faq')}>
+          <a href={publicHref('/faq', dark)} aria-current={current('faq')}>
             FAQ
           </a>
         </nav>

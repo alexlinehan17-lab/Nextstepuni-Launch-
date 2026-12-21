@@ -1,5 +1,14 @@
 import { useLayoutEffect, useState } from 'react';
 
+// Returning app users may already have a worker controlling this document.
+// Refresh its routing rules here too, without installing the offline app for
+// first-time marketing visitors.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  void navigator.serviceWorker.getRegistration()
+    .then(registration => registration?.update())
+    .catch(() => {});
+}
+
 // site-theme.js sets the initial class before the public documents render.
 export function usePublicTheme() {
   const [dark, setDark] = useState(() => document.documentElement.classList.contains('dark'));

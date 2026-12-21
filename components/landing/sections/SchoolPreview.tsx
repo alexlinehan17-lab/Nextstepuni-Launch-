@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { publicHref } from '../publicRoutes';
 import { ArrowLeft, ArrowRight, ArrowUpRight, Plus } from 'lucide-react';
 import { CAO_COURSES } from '../../futureFinderData';
 import { ATLAS_TOPICS_LIVE } from '../glass/AtlasGlass';
@@ -35,12 +36,12 @@ function PreviewNav({ guidance, select }: {
 }
 
 // These choices belong only to this illustration. They never enter a student record.
-export function SchoolPreview({ guidance, suffix }: { guidance: boolean; suffix: string }) {
+export function SchoolPreview({ guidance, dark }: { guidance: boolean; dark: boolean }) {
   const [topic, pickTopic] = useState(topics[0]);
   const [course, pickCourse] = useState(courses[0]);
   const example = guidance ? course : topic;
-  const link = guidance ? '/tools/future-finder' + suffix
-    : '/tools/topic-atlas' + (suffix ? suffix + '&' : '?') + 'mode=' + topic.mode;
+  const guide = publicHref(guidance ? '/tools/future-finder' : '/tools/topic-atlas', dark);
+  const link = guidance ? guide : guide + (guide.includes('?') ? '&' : '?') + 'mode=' + topic.mode;
   return (
     <div className="schoolPreview">
       <div className="studentSide">
@@ -91,7 +92,7 @@ export function SchoolPreview({ guidance, suffix }: { guidance: boolean; suffix:
   );
 }
 
-export function SchoolGuide({ home, suffix }: { home: string; suffix: string }) {
+export function SchoolGuide({ home, dark }: { home: string; dark: boolean }) {
   const [guidance, select] = useState(false);
   return (
     <main className="layout">
@@ -107,7 +108,7 @@ export function SchoolGuide({ home, suffix }: { home: string; suffix: string }) 
       </div>
       <section className="product" aria-label="An example from the school dashboard">
         <PreviewNav guidance={guidance} select={select} />
-        <SchoolPreview guidance={guidance} suffix={suffix} />
+        <SchoolPreview guidance={guidance} dark={dark} />
       </section>
       <div className="schoolDetails">
         <h2>What can staff see?</h2>

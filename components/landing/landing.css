@@ -1,5 +1,6 @@
 /* Landing page — the few things inline styles cannot express: hover, press, focus, scrollbars. */
-.landing-page { background: #FFFFFF; color: #1A1A1A; overflow-x: clip; }
+/* Shared defaults can be emitted after the individual pages in production. */
+:where(.landing-page) { background: var(--pg, #fff); color: var(--fg, #1a1a1a); overflow-x: clip; }
 .landing-page *:focus-visible { outline: 2px solid #B84A0C; outline-offset: 3px; border-radius: 4px; }
 
 /* .landing-btn press physics live in fx-foundation/foundation.css. */
