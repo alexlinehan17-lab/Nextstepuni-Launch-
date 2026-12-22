@@ -18,6 +18,7 @@ import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 import { CURRICULUM } from '../curriculum';
+import { rubricLanguage } from '../components/MarkBank/frenchRubric';
 
 const ROOT = resolve(__dirname, '..');
 type Group = { claimMax: number; perOption: number; options: string[]; optionMarks?: number[] };
@@ -138,5 +139,10 @@ describe('Junior Cycle Music deck', () => {
       expect(ids.has(card.topicId), card.id).toBe(true);
       expect(filings.asks[card.id]?.[0], card.id).toEqual([card.topicId]);
     }
+  });
+
+  // The marking-grid panel names the scheme by the card's subject; without its line a Music card read "SEC French".
+  it('a card on the marking grid names its scheme as Music', () => {
+    expect(rubricLanguage('jc-music')).toBe('Music');
   });
 });
