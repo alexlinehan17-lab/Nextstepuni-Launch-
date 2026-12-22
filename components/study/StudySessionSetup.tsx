@@ -317,7 +317,7 @@ const StudySessionSetup: React.FC<StudySessionSetupProps> = (props) => {
             <p id={`${id}-appearance-help`} className="t-meta">
               {props.colourfulTimer
                 ? 'Paper horizon · gentle layers in your subject’s colour.'
-                : 'After hours · a quiet dark study room.'}
+                : 'The timer follows your light or dark mode setting.'}
             </p>
           </div>
           <Switch id={`${id}-colourful`} checked={!!props.colourfulTimer} onChange={props.onColourfulTimerChange}

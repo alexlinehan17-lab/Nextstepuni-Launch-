@@ -1,29 +1,8 @@
 /* The study room, Pause and the breathing guide in the agreed look (c-study.html:
-   c-study-timer, c-study-pause; r5-b1.html: r5-study-running). The charcoal
-   room stays (a named surface, the same in both themes): one bar with Close
-   and sound, the subject in the one typeface, the countdown, the room's light
-   Pause, and the Rule along the bottom instead of the orange strip and dot.
+   c-study-timer, c-study-pause; r5-b1.html: r5-study-running).
+   The default room follows the app theme, including the bar and controls.
    Loaded after study-session.css, study-motion.css and study-crew.css. */
 
-/* ── the room's own values: the shared parts read these inside it ── */
-.ss-timer-content.ss-room-ink {
-  --surface-canvas: var(--surface-room);
-  --surface-paper: var(--room-raised);
-  --surface-raised: var(--room-raised);
-  --surface-soft: var(--room-sunken);
-  --ink-primary: var(--room-ink);
-  --ink-secondary: var(--room-ink-2);
-  --ink-muted: var(--room-ink-3);
-  --hairline: var(--room-line);
-  --outline-soft: var(--room-line-2);
-  --action: var(--room-action);
-  --action-ink: var(--room-action-ink);
-  --action-press: var(--room-action-press);
-  --ss-ink: var(--room-ink);
-  --ss-muted: var(--room-ink-2);
-  --ss-rule: var(--room-line-2);
-  color-scheme: dark;
-}
 /* "more colour": today's hills stay; it stays light in both themes */
 .ss-timer-content.ss-room-layers {
   --surface-paper: var(--room-light-paper);
@@ -51,11 +30,11 @@
 /* the one bar: it owns the status area */
 .ss-room-barwrap { margin: 0 calc(-1 * var(--space-6)); }
 .ss-timer-content .ui-bar.ss-room-bar { background: transparent; }
-.ss-room-ink .ui-bar.ss-room-bar { background: var(--surface-room); }
+.ss-room-ink .ui-bar.ss-room-bar { background: var(--surface-canvas); }
 .ss-room-bar .ui-bar-title { color: var(--ink-primary); }
 .ss-room-bar .study-sound-toggle,
 .study-room-stage .ui-bar .study-sound-toggle { min-width: 44px; min-height: 44px; padding: 0 10px; border: 0; border-radius: var(--r-ctl); background: none; color: var(--ink-primary); }
-.ss-room-ink .ss-room-bar .study-sound-toggle { color: var(--room-ink); }
+.ss-room-ink .ss-room-bar .study-sound-toggle { color: var(--ink-primary); }
 
 /* subject, countdown, one action */
 .ss-timer-content:is(.ss-room-ink, .ss-room-layers) .ss-timer-main { flex: 1; min-height: 0; justify-content: center; padding: 0 0 56px; gap: 0; }

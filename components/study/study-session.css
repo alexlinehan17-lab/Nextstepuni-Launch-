@@ -146,16 +146,16 @@
 .ss-appearance-choice button[aria-checked=true] {background:var(--nsu-orange)}
 .ss-appearance-choice button[aria-checked=true] span {transform:translateX(23px)}
 .ss-timer-content.ss-room-ink,.ss-timer-content.ss-room-layers {position:relative;isolation:isolate;overflow:hidden;max-width:none;min-height:100dvh;padding:calc(28px + var(--safe-top)) max(28px,calc((100vw - 1120px)/2)) 30px}
-.ss-room-ink {--ss-paper:var(--surface-room);--ss-ink:#f6f0df;--ss-muted:#c8d0b8;--ss-rule:#e5ecd439;--ss-orange:var(--nsu-orange);background:var(--ss-paper);color:var(--ss-ink)}
+.ss-room-ink {--ss-paper:var(--surface-canvas);--ss-ink:var(--ink-primary);--ss-muted:var(--ink-secondary);--ss-rule:var(--outline-soft);--ss-orange:var(--nsu-orange);background:var(--ss-paper);color:var(--ss-ink)}
 .ss-room-ink .ss-eyebrow {color:var(--ss-muted)}
 .ss-room-ink .ss-timer-subject {font-family:'DM Sans',sans-serif;font-size:19px;font-weight:400;letter-spacing:.025em}
 .ss-room-ink .ss-timer-subject i,.ss-room-ink .ss-timer-track>span {background:var(--nsu-orange)}
 .ss-room-ink .ss-timer-digits {font-size:clamp(100px,16vw,205px);margin-top:20px;line-height:1.05}
 .ss-room-ink .ss-timer-status {letter-spacing:.18em;text-transform:uppercase;font-size:10px;margin-top:22px}
-.ss-room-ink .ss-timer-pause {background:var(--nsu-orange);color:#252721;border-radius:4px;min-width:124px;justify-content:center;margin-top:5px}
+.ss-room-ink .ss-timer-pause {background:var(--nsu-orange);color:var(--action-ink);border-radius:4px;min-width:124px;justify-content:center;margin-top:5px}
 .ss-ink-edge {position:absolute;right:0;top:0;bottom:0;width:7px;background:#393c30}
 .ss-ink-edge i {position:absolute;inset:0 0 auto;background:var(--nsu-orange);transition:height 1s linear}
-.ss-room-ink.ss-room-paused .ss-timer-digits {color:#c1c8b5}
+.ss-room-ink.ss-room-paused .ss-timer-digits {color:var(--ink-secondary)}
 .ss-room-layers {--ss-ink:#232720;--ss-muted:#111;--ss-rule:#23272040;--ss-paper:#fff;--ss-orange:#814016;background:color-mix(in srgb,var(--ss-landscape) 6%,white);color:var(--ss-ink)}
 /* Paper horizon: five overlapping sheets, with room above the hills. */
 .ss-colour-landscape {position:absolute;inset:0;z-index:-1;overflow:hidden;transform-origin:50% 100%;transform:scale(1);transition:transform 1.1s cubic-bezier(.22,1,.36,1)}
