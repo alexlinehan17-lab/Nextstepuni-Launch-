@@ -60,10 +60,12 @@ export function anyNHeading(group: NonNullable<MarkRow['group']>): string {
 /**
  * What each number of right answers comes to, for steps that hold a 0:
  * [4, 0, 0, 0, 1, 1, 4] is "4 marks for 1 to 4, 5 for 5, 6 for 6, 10 for all
- * 7", and an all-or-nothing [0, 0, 3] is "3 marks for all 3, 0 for fewer".
+ * 7", and an all-or-nothing [0, 0, 3] is "3 marks for all 3". The scheme
+ * prints one mark for such a set and no split, so the line says what the
+ * scheme prints and nothing about fewer answers.
  * `all` is whether the menu asks for every option it lists; where it asks for
- * some of them the last count is the bare number ("3 marks for 3, 0 for
- * fewer"). The rule behind the numbers is the scheme's own note under the row.
+ * some of them the last count is the bare number ("3 marks for 3"). The rule
+ * behind the numbers is the scheme's own note under the row.
  */
 function stepTotals(steps: number[], all: boolean): string {
   const bands: { from: number; to: number; total: number }[] = [];
@@ -81,7 +83,6 @@ function stepTotals(steps: number[], all: boolean): string {
   };
   const said = bands.filter(band => band.total > 0)
     .map((band, index) => `${band.total}${index === 0 ? ` ${marksWord(band.total)}` : ''} for ${count(band)}`);
-  if (bands[0].total === 0) said.push('0 for fewer');
   return said.join(', ');
 }
 

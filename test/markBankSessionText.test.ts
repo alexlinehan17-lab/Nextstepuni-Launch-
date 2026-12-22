@@ -63,13 +63,13 @@ describe('an any-N menu states its price in good English', () => {
       .toBe('All 7 of these — 4 marks for 1 or 2, 6 for 3 or 4, 9 for 5 or 6, 11 for all 7');
     // All or nothing: Leaving Cert Spanish 2015 Higher Section L Q3(d) read "Any 3 of these — 0 then 0 then 3 marks".
     expect(anyNHeading({ claimMax: 3, perOption: 0, perOptionSteps: [0, 0, 3], options: options(4) }))
-      .toBe('Any 3 of these — 3 marks for 3, 0 for fewer');
+      .toBe('Any 3 of these — 3 marks for 3');
     expect(anyNHeading({ claimMax: 3, perOption: 0, perOptionSteps: [0, 0, 3], options: options(3) }))
-      .toBe('All 3 of these — 3 marks for all 3, 0 for fewer');
+      .toBe('All 3 of these — 3 marks for all 3');
     expect(anyNHeading({ claimMax: 2, perOption: 0, perOptionSteps: [0, 2], options: options(2) }))
-      .toBe('All 2 of these — 2 marks for both, 0 for fewer');
+      .toBe('All 2 of these — 2 marks for both');
     expect(anyNHeading({ claimMax: 2, perOption: 0, perOptionSteps: [0, 1], options: options(3) }))
-      .toBe('Any 2 of these — 1 mark for 2, 0 for fewer');
+      .toBe('Any 2 of these — 1 mark for 2');
     // A 0 at the end, and steps past what the menu asks for, which do not count.
     expect(anyNHeading({ claimMax: 3, perOption: 2, perOptionSteps: [4, 2, 0], options: options(3) }))
       .toBe('All 3 of these — 4 marks for 1, 6 for 2 or 3');
