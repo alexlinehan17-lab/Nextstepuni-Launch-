@@ -13395,16 +13395,6 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-engineering-0",
-        "name": "Final Examination",
-        "subtopics": [
-          {
-            "id": "jc-engineering-0-0",
-            "name": "Structured questions (engineering in context)"
-          }
-        ]
-      },
-      {
         "id": "jc-engineering-1",
         "name": "Processes and principles",
         "subtopics": [

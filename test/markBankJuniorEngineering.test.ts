@@ -281,24 +281,21 @@ describe('Junior Cycle Engineering deck', () => {
   });
 
   // The specification's 36 learning outcomes are the topics (desk, 22 Dec 2026): jc-engineering-<strand>-<outcome>,
-  // numbered as printed. 2022 is filed under them; 2023 to 2026 wait under the placeholder until the desk refiles them.
-  it('every built card is the authored card, 2022 filed under a printed learning outcome in the Topic Atlas', async () => {
+  // numbered as printed. Every card of every sitting is filed under exactly one of them; no placeholder is left.
+  it('every built card is the authored card, filed under one printed learning outcome in the Topic Atlas', async () => {
     const built = await loadCards(SUBJECT, 'common');
     expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
-    const printed = new Set([
+    const printed = [
       ...Array.from({ length: 13 }, (_, i) => `jc-engineering-1-${i + 1}`),
       ...Array.from({ length: 12 }, (_, i) => `jc-engineering-2-${i + 1}`),
       ...Array.from({ length: 11 }, (_, i) => `jc-engineering-3-${i + 1}`),
-    ]);
-    expect([...filings.groups[0].topics].sort()).toEqual(['jc-engineering-0-0', ...printed].sort());
+    ];
+    expect(filings.groups[0].topics).toEqual(printed);
+    expect(new Set(authored.map(card => card.year))).toEqual(new Set([2022, 2023, 2024, 2025, 2026]));
     for (const card of authored) {
       const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
-      if (card.year === 2022) {
-        expect(topics.length, card.id).toBe(1);
-        expect(printed.has(topics[0]), card.id).toBe(true);
-      } else {
-        expect(topics, card.id).toEqual(['jc-engineering-0-0']);
-      }
+      expect(topics.length, card.id).toBe(1);
+      expect(printed.includes(topics[0]), card.id).toBe(true);
       expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
     }
   });

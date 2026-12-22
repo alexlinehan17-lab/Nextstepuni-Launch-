@@ -637,7 +637,7 @@
         "a-i",
         "a-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-3",
       "concept": "outdoor-light-body-material",
       "about": "A material for the body of an outdoor light, and why.",
       "stem": [
@@ -688,7 +688,7 @@
       "parts": [
         "a-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "led-lighting-advantages",
       "about": "Advantages of LED lighting.",
       "stem": [
@@ -724,7 +724,7 @@
       "parts": [
         "b-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "gps-pet-collar",
       "about": "GPS in a pet collar.",
       "stem": [
@@ -759,7 +759,7 @@
       "parts": [
         "b-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "gps-applications",
       "about": "Other uses of GPS technology.",
       "stem": [
@@ -794,7 +794,7 @@
       "parts": [
         "c-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-7",
       "concept": "carbon-fibre-fishing-rod",
       "about": "Why a fishing rod is made from carbon fibre.",
       "stem": [
@@ -830,7 +830,7 @@
       "parts": [
         "c-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-4",
       "concept": "foam-handle",
       "about": "Why a fishing rod has a foam handle.",
       "stem": [
@@ -865,7 +865,7 @@
       "parts": [
         "c-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-1",
       "concept": "force-on-fishing-line",
       "about": "The force acting on a fishing line.",
       "text": [
@@ -907,7 +907,7 @@
       "parts": [
         "c-iv"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-3",
       "concept": "fishing-weight-metal",
       "about": "A metal for fishing weights.",
       "text": [
@@ -940,7 +940,7 @@
       "parts": [
         "d-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-13",
       "concept": "dpdt-meaning",
       "about": "What DPDT means.",
       "stem": [
@@ -975,7 +975,7 @@
       "parts": [
         "d-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-8",
       "concept": "dpdt-motor-reversing-circuit",
       "about": "Wiring a DPDT switch to run a motor forward and reverse.",
       "text": [
@@ -1019,7 +1019,7 @@
       "parts": [
         "e-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-11",
       "concept": "prototyping",
       "about": "Why prototyping matters early in design.",
       "text": [
@@ -1051,7 +1051,7 @@
       "parts": [
         "e-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-10",
       "concept": "gantt-chart",
       "about": "Why a Gantt Chart is used to manage a project.",
       "text": [
@@ -1085,7 +1085,7 @@
       "parts": [
         "a-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-2",
       "concept": "lathe-processes-thumb-screw",
       "about": "Lathe processes for making a thumb screw.",
       "stem": [
@@ -1123,7 +1123,7 @@
       "parts": [
         "a-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-2",
       "concept": "cnc-thumb-screw",
       "about": "An advantage of CNC manufacture.",
       "stem": [
@@ -1159,7 +1159,7 @@
       "parts": [
         "b"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-5",
       "concept": "robotic-cameras-sport",
       "about": "For and against robotic cameras at sports events.",
       "stem": [
@@ -1206,7 +1206,7 @@
       "parts": [
         "c-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-13",
       "concept": "battery-voltage-meaning",
       "about": "What a battery's voltage means.",
       "stem": [
@@ -1241,7 +1241,7 @@
       "parts": [
         "c-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-2",
       "concept": "rechargeable-battery-benefit",
       "about": "A benefit of a rechargeable battery.",
       "stem": [
@@ -1276,7 +1276,7 @@
       "parts": [
         "c-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-11",
       "concept": "servo-motor-control",
       "about": "Why a servo motor suits a robotic camera.",
       "text": [
@@ -1308,7 +1308,7 @@
       "parts": [
         "c-iv"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "coil-spring-function",
       "about": "What a coil spring does on a robotic camera.",
       "text": [
@@ -1340,7 +1340,7 @@
       "parts": [
         "d-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-7",
       "concept": "kevlar-cable-cover",
       "about": "Why Kevlar covers a fibre optic cable.",
       "stem": [
@@ -1375,7 +1375,7 @@
       "parts": [
         "d-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "fibre-optic-applications",
       "about": "Other uses of fibre optic cables.",
       "stem": [
@@ -1411,7 +1411,7 @@
         "e-i",
         "e-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-3",
       "concept": "tennis-net-polymer",
       "about": "A polymer for a tennis net, and why it suits.",
       "text": [
@@ -1475,7 +1475,7 @@
       "parts": [
         "f-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-4",
       "concept": "bronze-metals",
       "about": "The metals that make bronze.",
       "stem": [
@@ -1508,7 +1508,7 @@
       "parts": [
         "f-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-11",
       "concept": "rendered-sketch-medal-stand",
       "about": "Designing a medal display stand in a rendered sketch.",
       "stem": [
@@ -1555,7 +1555,7 @@
       "parts": [
         "a"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-4",
       "concept": "material-properties",
       "about": "Material properties and what they mean.",
       "stem": [
@@ -1630,7 +1630,7 @@
       "parts": [
         "b"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "electric-vehicles",
       "about": "For and against electric powered vehicles.",
       "stem": [
@@ -1675,7 +1675,7 @@
       "parts": [
         "c-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-3",
       "concept": "forklift-fork-material",
       "about": "A material for forklift forks.",
       "text": [
@@ -1716,7 +1716,7 @@
       "parts": [
         "c-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-4",
       "concept": "heat-treating-forks",
       "about": "Why forklift forks are heat treated.",
       "text": [
@@ -1748,7 +1748,7 @@
       "parts": [
         "c-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-3",
       "concept": "heat-treatment-safety",
       "about": "Safety when heat treating metals.",
       "text": [
@@ -1778,7 +1778,7 @@
       "parts": [
         "d-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-4",
       "concept": "joystick-control",
       "about": "An advantage of joystick control.",
       "stem": [
@@ -1814,7 +1814,7 @@
       "parts": [
         "d-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-13",
       "concept": "polymer-code-arrows",
       "about": "The arrows in a polymer identification code.",
       "stem": [
@@ -1850,7 +1850,7 @@
       "parts": [
         "e-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-4",
       "concept": "tilting-cabin",
       "about": "Why a forklift cabin tilts.",
       "stem": [
@@ -1885,7 +1885,7 @@
       "parts": [
         "e-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-4",
       "concept": "solar-control-glass",
       "about": "Why a forklift cabin has solar control glass.",
       "stem": [
@@ -1920,7 +1920,7 @@
       "parts": [
         "f-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "chain-lifting-mechanism",
       "about": "An advantage of a chain in a lifting mechanism.",
       "stem": [
@@ -1955,7 +1955,7 @@
       "parts": [
         "f-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "chain-lubrication",
       "about": "Why a chain mechanism is lubricated.",
       "stem": [
@@ -1990,7 +1990,7 @@
       "parts": [
         "f-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-13",
       "concept": "hydraulic-meaning",
       "about": "What hydraulic means.",
       "stem": [
@@ -2025,7 +2025,7 @@
       "parts": [
         "g-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-4",
       "concept": "operator-presence-system",
       "about": "Why a forklift has an Operator Presence System.",
       "stem": [
@@ -2060,7 +2060,7 @@
       "parts": [
         "g-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-2",
       "concept": "and-gate-truth-table",
       "about": "The truth table for an AND gate.",
       "stem": [
@@ -2107,7 +2107,7 @@
       "parts": [
         "g-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-2",
       "concept": "not-gate-truth-table",
       "about": "The truth table for a NOT gate.",
       "text": [
@@ -2145,7 +2145,7 @@
       "parts": [
         "g-iv"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-4",
       "concept": "proximity-sensors",
       "about": "Why a forklift has proximity sensors.",
       "text": [
@@ -2177,7 +2177,7 @@
       "parts": [
         "a-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-2",
       "concept": "3d-printing-process",
       "about": "How 3D printing works.",
       "stem": [
@@ -2212,7 +2212,7 @@
       "parts": [
         "a-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-11",
       "concept": "rendered-sketch-turbine-base",
       "about": "Designing a wind turbine base in a rendered sketch.",
       "stem": [
@@ -2259,7 +2259,7 @@
       "parts": [
         "b-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-8",
       "concept": "electronic-symbols-match",
       "about": "Matching electronic components to their symbols.",
       "stem": [
@@ -2300,7 +2300,7 @@
       "parts": [
         "b-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-13",
       "concept": "dc-meaning",
       "about": "What DC means.",
       "text": [
@@ -2330,7 +2330,7 @@
       "parts": [
         "c-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-2",
       "concept": "soldering-flux",
       "about": "What flux does in soldering.",
       "stem": [
@@ -2365,7 +2365,7 @@
       "parts": [
         "c-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-3",
       "concept": "soldering-safety",
       "about": "Safety when soldering.",
       "stem": [
@@ -2399,7 +2399,7 @@
       "parts": [
         "c-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-1",
       "concept": "dc-generator-energy",
       "about": "The energy conversion in a DC generator.",
       "text": [
@@ -2441,7 +2441,7 @@
       "parts": [
         "d-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "pulley-speed-change",
       "about": "Whether a pulley drive speeds up or slows down.",
       "stem": [
@@ -2483,7 +2483,7 @@
       "parts": [
         "d-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "pulley-output-speed",
       "about": "Working out a driven pulley's speed.",
       "stem": [
@@ -2516,7 +2516,7 @@
       "parts": [
         "d-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "ball-bearing-function",
       "about": "What a ball bearing does.",
       "text": [
@@ -2548,7 +2548,7 @@
       "parts": [
         "e"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "wind-turbine-environment",
       "about": "Good and bad effects of wind turbines on the environment.",
       "text": [
