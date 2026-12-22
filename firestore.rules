@@ -567,6 +567,16 @@ service cloud.firestore {
       allow create, update, delete: if false;
     }
 
+    // Only the joinWaitlist callable writes beta registrations. The public form
+    // has no direct access, including to a single address or the list's size.
+    match /waitlist/{entryId} {
+      allow read: if isAdmin();
+      allow write: if false;
+    }
+    match /waitlistRateLimits/{bucketId} {
+      allow read, write: if false;
+    }
+
     // Anonymous product feedback is created only by submitAnonymousFeedback,
     // whose Admin SDK write bypasses these client rules. Feedback documents
     // intentionally contain no uid, name, email or school. Only the platform
@@ -621,6 +631,13 @@ service cloud.firestore {
     }
     match /programmeEventRateLimits/{bucketId} {
       allow read, write: if false;
+    }
+
+    // The admin's key date calendar (components/AdminKeyDateCalendar.tsx): the dated
+    // commitments, their ticks, renames, removed items and added items. The admin's
+    // alone: no student, counsellor, teacher or signed-out visitor may read or write it.
+    match /adminCalendar/{itemId} {
+      allow read, write: if isAdmin();
     }
 
     // Default deny — no other collections are accessible

@@ -30,6 +30,22 @@
         "destination": "/certle.html"
       },
       {
+        "source": "/research/around-the-corner",
+        "destination": "/research-around-the-corner.html"
+      },
+      {
+        "source": "/research{,/**}",
+        "destination": "/research.html"
+      },
+      {
+        "source": "/tools/{mark-bank,paper-trail,topic-atlas,planner,command-word-reflex,points-passport,future-finder,school-dashboards}",
+        "destination": "/landing-dev.html"
+      },
+      {
+        "source": "/faq{,/}",
+        "destination": "/landing-dev.html"
+      },
+      {
         "source": "/landing",
         "destination": "/landing-dev.html"
       },
@@ -143,6 +159,15 @@
           {
             "key": "Content-Type",
             "value": "application/octet-stream"
+          }
+        ]
+      },
+      {
+        "source": "/faq{,/}",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
           }
         ]
       },

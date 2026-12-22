@@ -4,13 +4,29 @@
   font-display: swap;
 }
 .certle-page {
-  --certle-ink: #1a1a1a;
+  --certle-ink: var(--fg);
+  --certle-paper: var(--pg);
+  --certle-muted: var(--sub);
+  --certle-faint: #69635f;
+  --certle-edge: #766a5f;
+  --certle-line: #d3d1cf;
+  --certle-rule: var(--stroke);
+  --certle-over: var(--over);
+  --certle-inactive: #e7e5e3;
   --certle-orange: var(--nsu-orange);
-  background: #fff;
+  background: var(--certle-paper);
   color: var(--certle-ink);
   min-height: 100vh;
   font-family: "DM Sans", sans-serif;
 }
+.dark .certle-page {
+  --certle-faint: #bcb8b5;
+  --certle-edge: #999;
+  --certle-line: #626262;
+  --certle-inactive: #363636;
+  --accent-text: #ff9a61;
+}
+.certle-page .mast { font-family: var(--family); }
 .certle-page * {
   box-sizing: border-box;
 }
@@ -71,11 +87,11 @@
   align-items: center;
   justify-content: center;
   font-size: 43px;
-  border: 1.5px solid #1a1a1a;
+  border: 1.5px solid var(--certle-ink);
   border-radius: 8px;
-  box-shadow: 0 3px 0 #1a1a1a;
-  background: #1a1a1a;
-  color: #fff;
+  box-shadow: 0 3px 0 var(--certle-ink);
+  background: var(--certle-ink);
+  color: var(--certle-paper);
 }
 .certle-letter-0,
 .certle-letter-3 {
@@ -83,16 +99,16 @@
   color: #1a1a1a;
 }
 .certle-letter-2 {
-  background: #fff;
-  color: #1a1a1a;
+  background: var(--certle-paper);
+  color: var(--certle-ink);
 }
 .certle-tagline {
   margin: 21px 0 0;
-  color: #5f5a55;
+  color: var(--certle-muted);
   font-size: 15px;
 }
 .certle-tagline strong {
-  color: #1a1a1a;
+  color: var(--certle-ink);
   font-weight: 500;
 }
 .certle-companion {
@@ -113,7 +129,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  border-top: 1px solid #1a1a1a;
+  border-top: 1px solid var(--certle-ink);
   padding: 7px 0;
 }
 .certle-date {
@@ -141,7 +157,7 @@
   padding: 10px 0;
   min-height: 44px;
   font-size: 12px !important;
-  color: #1a1a1a;
+  color: var(--certle-ink);
 }
 .certle-tool-button:hover {
   color: var(--accent-text);
@@ -149,12 +165,14 @@
 .certle-play {
   display: grid;
   grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
-  border: 1px solid #1a1a1a;
+  border: 1px solid var(--certle-ink);
   border-radius: 14px;
   overflow: hidden;
-  background: #fff;
+  background: var(--certle-paper);
 }
 .certle-question-sheet {
+  --certle-ink: #1a1a1a;
+  color: var(--certle-ink);
   background: var(--nsu-orange);
   padding: 30px 32px 25px;
   display: flex;
@@ -174,7 +192,7 @@
 .certle-tariff {
   flex-shrink: 0;
   padding: 6px 11px;
-  border: 1px solid #1a1a1a;
+  border: 1px solid var(--certle-ink);
   border-radius: 5px;
   font-size: 12px;
   font-weight: 600;
@@ -195,7 +213,7 @@
 .certle-paper-source {
   margin-top: auto;
   padding-top: 20px;
-  border-top: 1px solid #1a1a1a;
+  border-top: 1px solid var(--certle-ink);
   display: grid;
   grid-template-columns: 1fr auto;
   align-items: end;
@@ -217,7 +235,7 @@
     500 26px "Source Serif 4",
     Georgia,
     serif;
-  border: 1px solid #1a1a1a;
+  border: 1px solid var(--certle-ink);
   border-radius: 50%;
   width: 46px;
   height: 46px;
@@ -233,8 +251,8 @@
   height: auto;
   max-height: 300px;
   object-fit: contain;
-  background: #fff;
-  border: 1px solid #1a1a1a;
+  background: var(--certle-paper);
+  border: 1px solid var(--certle-ink);
 }
 .certle-figure figcaption {
   margin-top: 7px;
@@ -243,7 +261,7 @@
 .certle-workspace {
   min-width: 0;
   padding: 28px 32px 26px;
-  border-left: 1px solid #1a1a1a;
+  border-left: 1px solid var(--certle-ink);
 }
 .certle-board-heading {
   display: flex;
@@ -259,7 +277,7 @@
 }
 .certle-board-heading > span {
   font-size: 12px;
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-attempts {
   display: grid;
@@ -274,7 +292,7 @@
 }
 .certle-attempt-number,
 .certle-attempt-score {
-  color: #76716c;
+  color: var(--certle-faint);
   font:
     12px "Apercu Mono Pro",
     monospace;
@@ -284,7 +302,7 @@
 }
 .certle-attempt.is-current .certle-attempt-number,
 .certle-attempt.is-played .certle-attempt-score {
-  color: #1a1a1a;
+  color: var(--certle-ink);
 }
 .certle-attempt.is-current .certle-attempt-number {
   text-decoration: underline;
@@ -298,28 +316,28 @@
 .certle-squares > span {
   width: 100%;
   aspect-ratio: 1;
-  border: 1px solid #d3d1cf;
+  border: 1px solid var(--certle-line);
   border-radius: 4px;
-  background: #fff;
+  background: var(--certle-paper);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 .certle-attempt.is-current .certle-squares > span {
-  border-color: #766a5f;
-  box-shadow: 0 2px 0 #e7e5e3;
+  border-color: var(--certle-edge);
+  box-shadow: 0 2px 0 var(--certle-inactive);
 }
 .certle-squares > span.is-earned {
   background: var(--nsu-orange);
-  border-color: #1a1a1a;
   color: #1a1a1a;
-  box-shadow: 0 2px 0 #1a1a1a;
+  border-color: var(--certle-ink);
+  box-shadow: 0 2px 0 var(--certle-ink);
   animation: certle-reveal 0.32s ease backwards;
   animation-delay: var(--tile-delay);
 }
 .certle-squares > span.is-unmatched {
-  border-color: #766a5f;
-  color: #5f5a55;
+  border-color: var(--certle-edge);
+  color: var(--certle-muted);
   animation: certle-reveal 0.32s ease backwards;
   animation-delay: var(--tile-delay);
 }
@@ -342,11 +360,11 @@
 }
 .certle-result-line strong {
   display: block;
-  color: #1a1a1a;
+  color: var(--certle-ink);
   font-weight: 650;
 }
 .certle-result-line p {
-  color: #5f5a55;
+  color: var(--certle-muted);
   margin: 3px 0 0;
 }
 .certle-answer-heading {
@@ -364,27 +382,27 @@
   font:
     10px "Apercu Mono Pro",
     monospace;
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-answer-form textarea {
   width: 100%;
   min-height: 113px;
   resize: vertical;
-  border: 1px solid #766a5f;
+  border: 1px solid var(--certle-edge);
   border-radius: 6px;
-  background: #fff;
+  background: var(--certle-paper);
   padding: 15px;
-  color: #1a1a1a;
+  color: var(--certle-ink);
   line-height: 1.55;
   font-size: 16px;
   display: block;
 }
 .certle-answer-form textarea::placeholder {
-  color: #76716c;
+  color: var(--certle-faint);
 }
 .certle-answer-form textarea:focus {
-  border-color: #1a1a1a;
-  outline: 2px solid #1a1a1a;
+  border-color: var(--certle-ink);
+  outline: 2px solid var(--certle-ink);
   outline-offset: 2px;
 }
 .certle-form-bottom {
@@ -398,7 +416,7 @@
   margin: 0;
   font-size: 11px;
   line-height: 1.6;
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-primary,
 .certle-secondary {
@@ -407,7 +425,7 @@
   justify-content: center;
   gap: 10px;
   min-height: 47px;
-  border: 1px solid #1a1a1a;
+  border: 1px solid var(--certle-ink);
   border-radius: 6px;
   font-size: 13px !important;
   font-weight: 600 !important;
@@ -419,27 +437,27 @@
   text-decoration: none;
 }
 .certle-primary {
-  background: #1a1a1a;
-  color: #fff;
-  box-shadow: 0 2px 0 #1a1a1a;
+  background: var(--certle-ink);
+  color: var(--certle-paper);
+  box-shadow: 0 2px 0 var(--certle-ink);
 }
 .certle-secondary {
-  background: #fff;
-  color: #1a1a1a;
+  background: var(--certle-paper);
+  color: var(--certle-ink);
 }
 .certle-primary:not(:disabled):hover {
   background: var(--nsu-orange);
   color: #1a1a1a;
   transform: translateY(-1px);
-  box-shadow: 0 3px 0 #1a1a1a;
+  box-shadow: 0 3px 0 var(--certle-ink);
 }
 .certle-secondary:not(:disabled):hover {
-  background: #f5f5f5;
+  background: var(--certle-over);
 }
 .certle-primary:disabled {
-  background: #e7e5e3;
-  border-color: #d3d1cf;
-  color: #76716c;
+  background: var(--certle-inactive);
+  border-color: var(--certle-line);
+  color: var(--certle-faint);
   box-shadow: none;
 }
 .certle-secondary:disabled {
@@ -451,7 +469,7 @@
   background: none;
   padding: 10px 0;
   min-height: 44px;
-  color: #1a1a1a;
+  color: var(--certle-ink);
   text-decoration: underline;
   text-underline-offset: 4px;
   font-size: 12px !important;
@@ -475,7 +493,7 @@
 .certle-answer-history {
   margin-top: 18px;
   padding-top: 4px;
-  border-top: 1px solid #dedbd8;
+  border-top: 1px solid var(--certle-rule);
   font-size: 12px;
 }
 .certle-answer-history summary {
@@ -484,7 +502,7 @@
   min-height: 44px;
 }
 .certle-answer-history > div {
-  border-top: 1px solid #dedbd8;
+  border-top: 1px solid var(--certle-rule);
   padding: 14px 0 2px;
 }
 .certle-answer-history b {
@@ -494,7 +512,7 @@
   line-height: 1.6;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-daily-foot {
   display: flex;
@@ -509,21 +527,21 @@
   margin: 0;
 }
 .certle-daily-foot p > span {
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-next {
-  color: #5f5a55;
+  color: var(--certle-muted);
   white-space: nowrap;
 }
 .certle-next time {
   font:
     13px "Apercu Mono Pro",
     monospace;
-  color: #1a1a1a;
+  color: var(--certle-ink);
   margin-left: 8px;
 }
 .certle-result-heading > .certle-eyebrow {
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-score-display {
   display: flex;
@@ -538,14 +556,14 @@
   line-height: 1.1;
 }
 .certle-score-display > strong > span {
-  color: #766a5f;
+  color: var(--certle-edge);
   font-size: 51px;
   font-weight: 450;
   letter-spacing: -3px;
 }
 .certle-score-display > span {
   font-size: 14px;
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-result-heading h2 {
   font:
@@ -560,7 +578,7 @@
 }
 .certle-result-heading > p:last-child {
   font-size: 13px;
-  color: #5f5a55;
+  color: var(--certle-muted);
   line-height: 1.6;
   margin: 0 0 22px;
 }
@@ -579,11 +597,11 @@
 }
 .certle-finished-actions > span {
   font-size: 11px;
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-scheme {
   padding: 34px 0 10px;
-  border-top: 1px solid #1a1a1a;
+  border-top: 1px solid var(--certle-ink);
   margin-top: 20px;
 }
 .certle-scheme-title {
@@ -613,7 +631,7 @@
   max-width: 720px;
   font-size: 14px;
   line-height: 1.7;
-  color: #5f5a55;
+  color: var(--certle-muted);
   margin: 20px 0 25px;
 }
 .certle-scheme ul {
@@ -625,24 +643,25 @@
   display: grid;
   grid-template-columns: 30px minmax(0, 1fr) auto;
   gap: 14px;
-  border-top: 1px solid #dedbd8;
+  border-top: 1px solid var(--certle-rule);
   padding: 20px 0;
   align-items: start;
 }
 .certle-scheme li:last-child {
-  border-bottom: 1px solid #dedbd8;
+  border-bottom: 1px solid var(--certle-rule);
 }
 .certle-scheme-status {
   display: grid;
   place-items: center;
-  border: 1px solid #766a5f;
+  border: 1px solid var(--certle-edge);
   width: 27px;
   height: 27px;
   border-radius: 4px;
 }
 .certle-scheme .is-earned .certle-scheme-status {
   background: var(--nsu-orange);
-  border-color: #1a1a1a;
+  color: #1a1a1a;
+  border-color: var(--certle-ink);
 }
 .certle-scheme li p {
   margin: 0 0 8px;
@@ -650,7 +669,7 @@
   line-height: 1.55;
 }
 .certle-scheme li small {
-  color: #5f5a55;
+  color: var(--certle-muted);
   font-size: 12px;
 }
 .certle-scheme li > strong {
@@ -658,18 +677,18 @@
   font-weight: 600;
 }
 .certle-scheme li > strong > span {
-  color: #5f5a55;
+  color: var(--certle-muted);
   font-size: 12px;
   font-weight: 400;
 }
 .certle-attribution {
-  color: #5f5a55;
+  color: var(--certle-muted);
   font-size: 11px;
   line-height: 1.7;
   margin: 16px 0;
 }
 .certle-footer {
-  border-top: 1px solid #dedbd8;
+  border-top: 1px solid var(--certle-rule);
   padding-top: 22px;
   margin-top: 26px;
 }
@@ -679,13 +698,13 @@
   justify-content: center;
   gap: 12px;
   font-size: 12px;
-  color: #5f5a55;
+  color: var(--certle-muted);
   text-decoration: none;
 }
 .certle-footer a > span {
   font-size: 17px;
   font-weight: 750;
-  color: #1a1a1a;
+  color: var(--certle-ink);
   letter-spacing: -0.65px;
   margin-right: 7px;
 }
@@ -712,7 +731,7 @@
 }
 .certle-load p {
   margin: 0;
-  color: #5f5a55;
+  color: var(--certle-muted);
   line-height: 1.7;
 }
 .certle-loading-tiles {
@@ -723,7 +742,7 @@
   width: 27px;
   height: 27px;
   background: var(--nsu-orange);
-  border: 1px solid #1a1a1a;
+  border: 1px solid var(--certle-ink);
   border-radius: 4px;
   animation: certle-loading 1.5s infinite;
 }
@@ -734,9 +753,9 @@
   animation-delay: 0.3s;
 }
 .certle-dialog {
-  color: #1a1a1a;
-  background: #fff;
-  border: 1px solid #1a1a1a;
+  color: var(--certle-ink);
+  background: var(--certle-paper);
+  border: 1px solid var(--certle-ink);
   border-radius: 14px;
   padding: 28px;
   width: min(520px, calc(100% - 32px));
@@ -771,20 +790,20 @@
   align-items: center;
   justify-content: center;
   background: none;
-  border: 1px solid #dedbd8;
+  border: 1px solid var(--certle-rule);
   border-radius: 50%;
-  color: #1a1a1a;
+  color: var(--certle-ink);
   flex-shrink: 0;
 }
 .certle-icon-button:hover {
-  background: #f5f5f5;
+  background: var(--certle-over);
 }
 .certle-dialog > p {
   font-size: 14px;
   line-height: 1.7;
 }
 .certle-dialog .certle-dialog-note {
-  color: #5f5a55;
+  color: var(--certle-muted);
   font-size: 12px;
   line-height: 1.7;
   margin: 22px 0 0;
@@ -795,7 +814,7 @@
 }
 .certle-help-intro {
   margin: 20px 0 26px;
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-help-steps {
   list-style: none;
@@ -819,12 +838,12 @@
 }
 .certle-help-steps p {
   margin: 5px 0 0;
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-help-scoring {
   margin-top: 26px;
   padding-top: 22px;
-  border-top: 1px solid #dedbd8;
+  border-top: 1px solid var(--certle-rule);
 }
 .certle-help-example {
   display: flex;
@@ -834,12 +853,13 @@
 .certle-help-example > span {
   width: 20px;
   height: 20px;
-  border: 1px solid #aaa5a0;
+  border: 1px solid var(--certle-edge);
   border-radius: 2px;
 }
 .certle-help-example > .is-earned {
   background: var(--nsu-orange);
-  border-color: #1a1a1a;
+  color: #1a1a1a;
+  border-color: var(--certle-ink);
 }
 .certle-help-example > strong {
   margin-left: 8px;
@@ -858,7 +878,7 @@
   grid-template-columns: repeat(3, 1fr);
   text-align: center;
   gap: 15px;
-  border-block: 1px solid #dedbd8;
+  border-block: 1px solid var(--certle-rule);
   padding: 23px 0;
   margin: 25px 0;
 }
@@ -870,7 +890,7 @@
 }
 .certle-stat-grid span {
   font-size: 12px;
-  color: #5f5a55;
+  color: var(--certle-muted);
 }
 .certle-dialog h3 {
   font-size: 15px;
@@ -891,7 +911,7 @@
 .certle-distribution-track {
   height: 30px;
   border-radius: 3px;
-  background: #f0efee;
+  background: var(--certle-over);
   overflow: hidden;
 }
 .certle-distribution-fill {
@@ -905,12 +925,12 @@
 .certle-share-intro {
   font-size: 13px;
   line-height: 1.6;
-  color: #5f5a55;
+  color: var(--certle-muted);
   margin: 0 0 20px;
 }
 .certle-share-card {
   padding: 20px 24px 17px;
-  background: #fff;
+  background: var(--certle-paper);
   border: 7px solid var(--nsu-orange);
   border-radius: 8px;
   text-align: center;
@@ -965,8 +985,8 @@
   width: 22px;
   max-width: 5%;
   aspect-ratio: 1;
-  background: #fff;
-  border: 1px solid #1a1a1a;
+  background: var(--certle-paper);
+  border: 1px solid var(--certle-ink);
   border-radius: 3px;
 }
 .certle-share-tiles i.earned {
@@ -977,7 +997,7 @@
   justify-content: space-between;
   gap: 10px;
   align-items: baseline;
-  border-top: 1px solid #1a1a1a;
+  border-top: 1px solid var(--certle-ink);
   padding-top: 12px;
 }
 .certle-share-card-foot b {
@@ -1002,12 +1022,12 @@
   gap: 8px;
   font-size: 11px;
   text-decoration: none;
-  color: #1a1a1a;
+  color: var(--certle-ink);
 }
 .certle-socials a > span {
   width: 47px;
   height: 47px;
-  border: 1px solid #1a1a1a;
+  border: 1px solid var(--certle-ink);
   border-radius: 50%;
   display: grid;
   place-items: center;
@@ -1016,13 +1036,14 @@
     transform 0.15s;
 }
 .certle-socials a:hover > span {
+  color: #1a1a1a;
   background: var(--nsu-orange);
   transform: translateY(-2px);
 }
 .certle-share-tip {
   font-size: 11px;
   line-height: 1.6;
-  color: #5f5a55;
+  color: var(--certle-muted);
   margin: 15px 0;
 }
 .certle-share-actions {
@@ -1037,7 +1058,7 @@
 .certle-share-notice {
   font-size: 12px;
   line-height: 1.5;
-  color: #5f5a55;
+  color: var(--certle-muted);
   margin: 12px 0 0;
 }
 .certle-share-notice:empty {
@@ -1048,7 +1069,7 @@
   min-height: 130px;
   font-size: 13px;
   line-height: 1.6;
-  border: 1px solid #766a5f;
+  border: 1px solid var(--certle-edge);
   padding: 12px;
   border-radius: 5px;
   margin-top: 12px;
@@ -1115,7 +1136,7 @@
   }
   .certle-workspace {
     border-left: 0;
-    border-top: 1px solid #1a1a1a;
+    border-top: 1px solid var(--certle-ink);
     padding: 25px 28px;
   }
   .certle-companion {

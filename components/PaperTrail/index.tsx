@@ -21,6 +21,7 @@ import { COLORS } from '../../design/tokens';
  * orange controls and the shared Source Serif / DM Sans type system.
  */
 
+import { useSubjectAccess } from '../launchpad/SubjectAccess';
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { ArrowRight, Bookmark } from 'lucide-react';
 import { useBackStep, useOptionalNavigation } from '../../contexts/NavigationContext';
@@ -107,7 +108,7 @@ const SEARCH_ALIASES: Record<string, string[]> = {
   'jc-business-studies': ['business'],
 };
 
-const subjectById = new Map(PAPER_TRAIL_SUBJECTS.map(s => [s.id, s]));
+const allSubjectsById = new Map(PAPER_TRAIL_SUBJECTS.map(s => [s.id, s]));
 
 // The SEC archive contains a small number of distinct syllabuses whose
 // cycle-filtered display names collapse to the same label (for example,
@@ -163,7 +164,7 @@ export const paperTrailSubjectMatchesProfileCycle = (
     studentSubjects.some(name => baseName(name) === baseName(course.name)) && resolveSubjectId(course.name) === subject.id));
 
 const subjectLabelForId = (id: string) => {
-  const subject = subjectById.get(id);
+  const subject = allSubjectsById.get(id);
   return subject ? paperTrailSubjectLabel(subject) : displayName(id);
 };
 
@@ -243,9 +244,12 @@ interface PaperTrailProps {
   onboardingExamDate?: string;
   /** Cross-tool routing (error autopsy) — opens another Launchpad tool by id. */
   onOpenTool?: (toolId: string) => void;
+  /** The signed-out preview has no Examiner’s Chair. */
+  disableExaminer?: boolean;
   /** Open straight into a sub-surface (the Topic Atlas tool card mounts the
    *  same component aimed at the topic browser). */
   initialView?: 'revise';
+  initialTopic?: VaultOrigin;
   /** The Topic Atlas tool for a junior student: list only these subjects (the released Junior Cycle subjects,
    *  MarkBank/juniorRelease.ts). Unset, the topic browser lists every tagged subject in the student's cycle. */
   atlasSubjectIds?: readonly string[];
@@ -259,17 +263,26 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   isLca = false,
   onboardingExamDate,
   onOpenTool,
+  disableExaminer = false,
   initialView,
+  initialTopic,
   atlasSubjectIds,
 }) => {
+  const canSelectSubject = useSubjectAccess();
+  const availableSubjects = useMemo(
+    () => PAPER_TRAIL_SUBJECTS.filter(subject => canSelectSubject(paperTrailSubjectLabel(subject))),
+    [canSelectSubject],
+  );
+  const subjectById = useMemo(() => new Map(availableSubjects.map(s => [s.id, s])), [availableSubjects]);
   const { state, isLoaded, recordRecent, updatePage, setFilters, finishReading } = usePaperFinder(uid);
   const journeyView = useOptionalProgress()?.journeyView ?? null;
   const profileExamYear = examinationYearFromDate(onboardingExamDate);
   const junior = studentCycle === 'junior-cycle';
   // The Examiner's Chair marks Leaving Cert scripts: a junior student is not sent there.
-  const chairClosed = toolClosedForCycle('examiners-chair', junior ? 'junior' : 'senior');
+  const chairClosed = disableExaminer || toolClosedForCycle('examiners-chair', junior ? 'junior' : 'senior');
 
   const [view, setView] = useState<View>(() => {
+    if (initialTopic && subjectById.has(initialTopic.subjectId)) return { v: 'revise', restore: initialTopic };
     const launch = peekTopicPractice(uid);
     return launch ? { v: 'revise', restore: launch, ...(launch.byLink ? { byLink: true } : {}) } : initialView === 'revise' ? { v: 'revise' } : { v: 'home' };
   });
@@ -303,7 +316,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
   // failures as an archive outage. A later visit can detect recovery.
   const [archiveDown, setArchiveDown] = useState(false);
   useEffect(() => {
-    const subj = PAPER_TRAIL_SUBJECTS.find(s => (PAPER_TRAIL_INDEX[s.id] ?? []).some(e => e.papers.length > 0));
+    const subj = availableSubjects.find(s => (PAPER_TRAIL_INDEX[s.id] ?? []).some(e => e.papers.length > 0));
     const entry = subj && PAPER_TRAIL_INDEX[subj.id]!.find(e => e.papers.length > 0);
     if (!subj || !entry) return;
     let cancelled = false;
@@ -314,7 +327,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [availableSubjects]);
 
   /** Outage notice — rendered on the home screen AND the subject view (deep
    *  links land on the subject view without ever passing through home, and on
@@ -338,7 +351,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
 
   const groups = useMemo(() => {
     const mineNames = new Set(studentSubjects ?? []);
-    const inCycle = PAPER_TRAIL_SUBJECTS.filter(s =>
+    const inCycle = availableSubjects.filter(s =>
       junior ? s.cycle === 'jc' : s.cycle !== 'jc',
     );
     const main = inCycle
@@ -354,7 +367,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
       ...lca.filter(s => matchesStudent(s, mineNames)).map(s => s.id),
     ];
     return { main, lca, mineIds };
-  }, [junior, isLca, studentSubjects, matchesStudent]);
+  }, [junior, isLca, studentSubjects, matchesStudent, availableSubjects]);
 
   /** The student's chosen level for a subject, where the profile knows it. */
   const profileLevelFor = useCallback(
@@ -387,8 +400,8 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
     }
     const name = words.join(' ');
     const pool = junior
-      ? PAPER_TRAIL_SUBJECTS.filter(s => s.cycle === 'jc')
-      : PAPER_TRAIL_SUBJECTS.filter(s => s.cycle === 'lc' || (isLca && s.cycle === 'lca'));
+      ? availableSubjects.filter(s => s.cycle === 'jc')
+      : availableSubjects.filter(s => s.cycle === 'lc' || (isLca && s.cycle === 'lca'));
     return pool
       .filter(s => {
         if (name.length === 0) return true;
@@ -399,7 +412,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
       })
       .slice(0, 6)
       .map(s => ({ subject: s, year: yr, level: lv }));
-  }, [query, junior, isLca]);
+  }, [query, junior, isLca, availableSubjects]);
 
   // ── viewer launch helpers ──
   const openItem = useCallback(
@@ -458,7 +471,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
     } else {
       setView({ v: 'subject', subjectId });
     }
-  }, [isLoaded, junior, openItem]);
+  }, [isLoaded, junior, openItem, subjectById]);
 
   // Cross-year topic jump: resolve the sibling's paper from the index and open
   // it on the paper side, focused on the target question. Close must return the
@@ -491,7 +504,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
         returnTo,
       };
     });
-  }, []);
+  }, [subjectById]);
 
   // ── local recents + pins (recentsStore) ──
   // Bumped whenever the localStorage-backed rails change, so home re-reads them.
@@ -532,7 +545,7 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
       sub: `${paperTrailSubjectLabel(subj)} · ${view.year} · ${LEVEL_LABEL[view.level]}`,
     });
     bumpRails(n => n + 1);
-  }, [view, uid]);
+  }, [view, uid, subjectById]);
 
   const handleTogglePin = useCallback(
     (ref: Omit<PaperRef, 'at'>) => {
@@ -552,12 +565,13 @@ const PaperTrail: React.FC<PaperTrailProps> = ({
       const { entry, item } = found;
       openItem(subj, entry, item, r.kind === 'scheme' && item.scheme ? 'scheme' : 'paper');
     },
-    [openItem],
+    [openItem, subjectById],
   );
 
   const subjects = [...groups.main, ...groups.lca];
   const visibleSubjects = scope === 'mine' ? subjects.filter(s => groups.mineIds.includes(s.id)) : subjects;
   const pickSubject = (id: string, selectedYear?: number, selectedLevel?: PaperLevel) => {
+    if (!subjectById.has(id)) return;
     setQuery('');
     setYear(selectedYear ?? null);
     setLevel(selectedLevel ?? null);

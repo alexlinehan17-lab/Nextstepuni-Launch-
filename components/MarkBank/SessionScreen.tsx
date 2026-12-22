@@ -2123,6 +2123,9 @@ const PartLabel: React.FC<{ children: React.ReactNode; nested?: boolean }> = ({ 
     minWidth: 0,
     font: `500 ${nested ? 14.5 : 15}px/1.95 ${MONO}`,
     color: MUTED,
+    // "(iii)" is a little wider than its column: it stays whole, whatever the question text does.
+    whiteSpace: 'nowrap',
+    overflowWrap: 'normal',
   }}>
     {children}
   </span>
@@ -2164,6 +2167,8 @@ const QuestionText: React.FC<{ text: string }> = ({ text }) => {
           // it into one dense paragraph; ordinary wrapping still behaves as
           // normal because `pre-line` collapses runs of spaces.
           whiteSpace: 'pre-line',
+          // A printed answer line ("________") can be wider than a phone.
+          overflowWrap: 'anywhere',
         }}
       >
         <Clause text={text} />
@@ -2171,7 +2176,7 @@ const QuestionText: React.FC<{ text: string }> = ({ text }) => {
     );
   }
   return (
-    <div data-testid="mark-bank-question-text" style={{ margin: '9px 0 0' }}>
+    <div data-testid="mark-bank-question-text" style={{ margin: '9px 0 0', overflowWrap: 'anywhere' }}>
       {parts.map((part, partIndex) => (
         <div
           key={`${part.label}-${partIndex}`}

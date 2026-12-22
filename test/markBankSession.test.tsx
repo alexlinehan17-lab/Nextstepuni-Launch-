@@ -586,6 +586,16 @@ describe('the question comes first and stays', () => {
       .toHaveStyle({ display: 'grid', gridTemplateColumns: '34px minmax(0, 1fr)' });
   });
 
+  test('a long printed answer line wraps on a phone, and a part label never breaks', () => {
+    renderSession([card({ questionText: `(i) Wie oft? ${'_'.repeat(45)} (ii) Wie lange? (iii) (a) Wann? (b) Wo?` })]);
+
+    const rendered = screen.getByTestId('mark-bank-question-text');
+    expect(rendered).toHaveStyle({ overflowWrap: 'anywhere' });
+    const labels = [...rendered.querySelectorAll('[data-question-depth]')].map(part => part.firstElementChild!);
+    expect(labels.map(label => label.textContent)).toEqual(['(i)', '(ii)', '(iii)', '(a)', '(b)']);
+    for (const label of labels) expect(label).toHaveStyle({ whiteSpace: 'nowrap', overflowWrap: 'normal' });
+  });
+
   test('leaves a bracketed symbol or a reference to an earlier part inside the part that prints it', () => {
     // Synthetic, shaped like Chemistry 2026 OL Q5(a): "(B)" is an element
     // symbol and "(ii)" a reference back, not printed part labels.

@@ -188,7 +188,9 @@ export default function PlannerWorkbench({ uid, timetable, subjects, weekStart, 
   return <div className="pl7-planner"><div className="pl7-main">
     <div className="pl7-cols">
       <div className="pl7-week-col">
-        <div className="pl7-intro"><h1 className="t-title">A little room for what’s next.</h1><p className="t-sub">Your week, in manageable blocks.</p></div>
+        <div className="pl7-intro">{document.documentElement.hasAttribute('data-hands-on') ? (
+          <><h1 className="t-title">Leaving Cert study planner</h1><p className="t-sub">Choose a study block to try a session.</p></>
+        ) : (<><h1 className="t-title">A little room for what’s next.</h1><p className="t-sub">Your week, in manageable blocks.</p></>)}</div>
         <div className="pl7-weekbar">
           <div className="pl7-weeknav">
             <IconButton className="pl7-arrow" label="Previous timetable week" icon={<Glyph icon={ChevronLeft} size={20} />} aria-disabled={weekOffset <= 0 || undefined} onClick={() => { if (weekOffset > 0) onWeekChange(weekOffset - 1); }} />

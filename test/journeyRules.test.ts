@@ -10,8 +10,10 @@ import {
   JOURNEY_EVENT_KINDS,
   addDays,
   applyJourneyEvent,
+  giftLine,
   irishDay,
   pickRestDays,
+  replayOrder,
   streakView,
   studyBlocksJp,
   type JourneyEventInput,
@@ -428,5 +430,122 @@ describe('first set-ups and the admin weekly check (Alex, 6 Dec 2026)', () => {
     expect(s.state!.pw).toEqual({ w: '2026-12-07', jp: 2, rf: 1 });
     expect(s.state!.wk).toMatchObject({ w: '2026-12-14', jp: 2 });
     expect(s.state!.wk.rf).toBeUndefined();
+  });
+});
+
+/** Every key whose value is `undefined`, anywhere inside. The server's database refuses to save one. */
+function emptyValues(value: unknown, path = ''): string[] {
+  if (!value || typeof value !== 'object') return [];
+  return Object.entries(value).flatMap(([key, inner]) =>
+    inner === undefined ? [`${path}${key}`] : emptyValues(inner, `${path}${key}.`));
+}
+
+/** What the trigger saves from one outcome: the state, the ledger lines and what has paid once. */
+function saved(out: ReturnType<typeof applyJourneyEvent>) {
+  return { state: out.state, lines: out.lines, paid: out.paid ?? {} };
+}
+
+describe('what the server saves (22 Dec 2026: 31 events from five students were refused)', () => {
+  // The database refuses a document that holds `undefined`, and the trigger saves the
+  // state as the rules return it. Two places returned one, so the whole event was
+  // refused: no points, no ledger line, no streak. A student wrote in on 22 December
+  // 2026 ("The points doesn't count on my island bank").
+
+  it('saves the streak once the win-back window has closed', () => {
+    const s = new Student();
+    s.keep('2026-12-07');
+    s.keep('2026-12-08');
+    // Wednesday the 9th is missed; the 10th and 11th are kept, so the window closes on the 11th.
+    s.keep('2026-12-10');
+    s.keep('2026-12-11');
+    // The first event on Monday the 14th settles the days up to the 11th. It is this
+    // event's state the database refused; every later one met the same refusal.
+    const out = s.send(noon('2026-12-14'), 'session-start', 'ss_monday');
+    expect(out.state.cp).toMatchObject({ day: '2026-12-11', current: 2 });
+    expect(emptyValues(saved(out))).toEqual([]);
+    expect(Object.keys(out.state.cp)).not.toContain('broken');
+    expect(s.keep('2026-12-14').earned).toBe(20);
+  });
+
+  it('saves the streak once it has been won back', () => {
+    const s = new Student();
+    s.keep('2026-12-07');
+    s.keep('2026-12-08');
+    // The 9th is missed; a double day on the 10th (50 minutes) wins the streak back.
+    s.session(noon('2026-12-10'), 50);
+    // The first event on Sunday the 13th settles the days up to the 10th.
+    const out = s.send(noon('2026-12-13'), 'session-start', 'ss_sunday');
+    expect(out.state.cp).toMatchObject({ day: '2026-12-10', current: 3, winBackMonth: '2026-12' });
+    expect(emptyValues(saved(out))).toEqual([]);
+    expect(Object.keys(out.state.cp)).not.toContain('broken');
+  });
+
+  it('saves a session the server never saw start', () => {
+    const s = new Student();
+    const start = noon('2026-12-07');
+    const out = s.send(start + 31 * MIN, 'session', 'ss_unseen', { startedAt: start, endedAt: start + 30 * MIN, minutes: 30 });
+    expect(out.earned).toBe(30);
+    expect(Object.keys(out.state.ss.ss_unseen)).not.toContain('st');
+    expect(emptyValues(saved(out))).toEqual([]);
+  });
+
+  it('never returns an empty value, whatever a student does over ten weeks', () => {
+    // A fixed pseudo-random run, so a failure can be repeated.
+    let seed = 20261222;
+    const random = () => {
+      seed = (seed + 0x6d2b79f5) | 0;
+      let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+    const pick = <T,>(items: readonly T[]): T => items[Math.floor(random() * items.length)];
+    let events = 0;
+    for (let student = 0; student < 12; student++) {
+      const s = new Student();
+      s.progress = { restDays: pick([['Sunday'], ['Friday', 'Saturday'], [], undefined, ['Saturday', 'Sunday']]) };
+      let day = '2026-10-05';
+      for (let n = 0; n < 70; n++, day = addDays(day, 1)) {
+        // Gaps of every length, so streaks break, are covered, are won back and lapse.
+        if (random() < 0.45) continue;
+        let at = noon(day) + Math.floor(random() * 6) * HOUR;
+        for (let k = 0, count = 1 + Math.floor(random() * 5); k < count; k++, at += 20 * MIN) {
+          const kind = pick(JOURNEY_EVENT_KINDS);
+          const ref = `${kind}_${Math.floor(random() * 40)}`;
+          const minutes = pick([5, 20, 30, 50, 120]);
+          const out = s.send(at, kind, pick([ref, ref, '']), pick([
+            {},
+            { startedAt: at - minutes * MIN, endedAt: at - MIN, minutes, planned: minutes, byClock: true, debrief: pick([0, 1, 2]) },
+            { marks: pick([2, 10, 50]), shownAt: at - 90_000, revealedAt: at - 5_000, due: true, topic: 'topic', done: true },
+            { studiedOn: addDays(day, -pick([0, 1, 2, 5])), startAt: at - 26 * HOUR, minutes },
+            { minutes, seconds: minutes * 60, playedSeconds: minutes * 60, length: minutes * 60, sections: 3, section: 1, last: true, tool: 'passport', score: 8, total: 10 },
+          ]));
+          events++;
+          expect(emptyValues(saved(out)), `${kind} on ${day}`).toEqual([]);
+        }
+      }
+    }
+    expect(events).toBeGreaterThan(1000);
+  });
+});
+
+describe('gifts and replays, which only the server can add', () => {
+  it('reads a gift as one ledger line, and refuses figures it cannot use', () => {
+    expect(giftLine({ jp: 1000, label: 'A thank-you from Nextstepuni' })).toEqual({ label: 'A thank-you from Nextstepuni', jp: 1000 });
+    expect(giftLine({ jp: 130.9, label: ' Study the app missed ' })).toEqual({ label: 'Study the app missed', jp: 130 });
+    for (const data of [{}, { jp: 1000 }, { jp: 0, label: 'x' }, { jp: -5, label: 'x' }, { jp: 5001, label: 'x' }, { jp: '1000', label: 'x' }, { jp: 10, label: '  ' }]) {
+      expect(giftLine(data)).toBeNull();
+    }
+    expect(JOURNEY_EVENT_KINDS).not.toContain('gift');
+    expect(JOURNEY_EVENT_KINDS).not.toContain('replay');
+  });
+
+  it('replays waiting events oldest first, and only those nothing later has overtaken', () => {
+    const waiting = [{ id: 'c', ms: 300 }, { id: 'a', ms: 100 }, { id: 'b', ms: 200 }, { id: 'd', ms: 400 }];
+    // Nothing applied since: all of them, in the order they happened, up to the grace line.
+    expect(replayOrder(waiting, 0, 350)).toEqual(['a', 'b', 'c']);
+    // An event applied at 200 means the state has moved past a and b.
+    expect(replayOrder(waiting, 200, 1000)).toEqual(['c', 'd']);
+    expect(replayOrder(waiting, 500, 1000)).toEqual([]);
+    expect(replayOrder([], 0, 1000)).toEqual([]);
   });
 });

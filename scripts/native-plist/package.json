@@ -1,0 +1,9 @@
+{
+  "name": "@nextstepuni/native-plist",
+  "private": true,
+  "version": "1.0.0",
+  "main": "index.cjs",
+  "peerDependencies": {
+    "plist-parser": "npm:plist@6.0.0"
+  }
+}
