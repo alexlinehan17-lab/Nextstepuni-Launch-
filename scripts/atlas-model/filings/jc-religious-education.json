@@ -43,6 +43,201 @@
   }
  ],
  "asks": {
+  "jc-religious-education-2025-cl-q1-a": [
+   [
+    "jc-religious-education-1-2",
+    "jc-religious-education-1-10"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q1-b": [
+   [
+    "jc-religious-education-1-2",
+    "jc-religious-education-0-5"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q10-a-i-ii-iii-iv": [
+   [
+    "jc-religious-education-0-6"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q10-b-c": [
+   [
+    "jc-religious-education-0-6",
+    "jc-religious-education-0-4"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q11-a": [
+   [
+    "jc-religious-education-2-3"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q11-b": [
+   [
+    "jc-religious-education-2-3"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q12": [
+   [
+    "jc-religious-education-2-4"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q13": [
+   [
+    "jc-religious-education-2-5",
+    "jc-religious-education-2-2"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q14-a": [
+   [
+    "jc-religious-education-2-7",
+    "jc-religious-education-1-8"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q14-b-c": [
+   [
+    "jc-religious-education-0-11",
+    "jc-religious-education-2-7"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q15-a-i-ii-iii-iv-v": [
+   [
+    "jc-religious-education-2-8"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q15-b": [
+   [
+    "jc-religious-education-2-8",
+    "jc-religious-education-0-11"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q15-c": [
+   [
+    "jc-religious-education-2-8",
+    "jc-religious-education-1-7"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q2-a-b": [
+   [
+    "jc-religious-education-1-9"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q2-c": [
+   [
+    "jc-religious-education-1-9",
+    "jc-religious-education-0-5"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q3-a": [
+   [
+    "jc-religious-education-1-9"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q3-b": [
+   [
+    "jc-religious-education-1-10",
+    "jc-religious-education-1-8"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q4-a": [
+   [
+    "jc-religious-education-0-9"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q4-b": [
+   [
+    "jc-religious-education-0-9"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q5-a": [
+   [
+    "jc-religious-education-1-5"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q5-b": [
+   [
+    "jc-religious-education-1-5",
+    "jc-religious-education-1-8"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q6-a-b": [
+   [
+    "jc-religious-education-0-4"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q7-a": [
+   [
+    "jc-religious-education-0-1"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q7-b": [
+   [
+    "jc-religious-education-0-3",
+    "jc-religious-education-0-12"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q8-a-i-ii-iii-iv": [
+   [
+    "jc-religious-education-0-7"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q8-b": [
+   [
+    "jc-religious-education-0-7"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q9-a": [
+   [
+    "jc-religious-education-0-8"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q9-b": [
+   [
+    "jc-religious-education-0-6",
+    "jc-religious-education-0-8"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q9-c": [
+   [
+    "jc-religious-education-0-8",
+    "jc-religious-education-0-6"
+   ],
+   "r1"
+  ],
+  "jc-religious-education-2025-cl-q9-d": [
+   [
+    "jc-religious-education-0-6",
+    "jc-religious-education-0-8"
+   ],
+   "r1"
+  ],
   "jc-religious-education-2026-cl-q1-a": [
    [
     "jc-religious-education-0-7",

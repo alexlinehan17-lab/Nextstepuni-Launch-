@@ -54,9 +54,12 @@ NOTE = {
 }
 GRID_OPEN = '[The marking grid above, read column by column along its table lines]'
 GRID_CLOSE = '[End of the marking grid]'
-# A scheme part's heading: "Question 1(a) 6 marks X 2", "Question 1b 14 Marks", "Question 11 7 marks x 2".
-PART_HEAD = re.compile(r'^Question (\d+)\s*\(?([a-z])?\)?\s+(\d+)\s*marks?(?:\s*x\s*(\d+))?\s*$', re.I)
+# A scheme part's heading: "Question 1(a) 6 marks X 2", "Question 1b 14 Marks", "Question 11 7 marks x 2"; 2025
+# gives the whole and then the split, on the heading ("Question 4 (a) 10 marks 5M x 2") or on the line under it
+# ("Question 3 (a) 14 marks" then "7Mx2").
+PART_HEAD = re.compile(r'^Question (\d+)\s*\(?([a-z])?\)?\s+(\d+)\s*marks?(?:\s*x\s*(\d+))?(?:\s+(\d+)M\s*x\s*(\d+))?\s*$', re.I)
 CRITERIA_HEAD = re.compile(r'^Marking criteria and', re.I)
+SPLIT_LINE = re.compile(r'^(\d+)\s*M\s*x\s*(\d+)$', re.I)
 SECTION_TOTAL = re.compile(r'^Section [ABC] Total: \d+ marks')
 # The line of a card's question that asks (its concept is named from it, not from the scene-setting line before it).
 ASKS = re.compile(r'(\([a-z]+\) )?(State|Describe|Discuss|Examine|Explain|Name|Outline|Suggest|Match|Tick|Using|From your reading)\b')
@@ -209,6 +212,12 @@ def join(lines):
     return out
 
 
+def split(part, each, times):
+    if each * times != part['marks']:
+        raise ValueError(f"part heading {part['head']!r}: {each} x {times} does not make the whole")
+    part['marks'], part['times'] = each, times
+
+
 def scheme_parts(year):
     """Each part the scheme marks, in order: its marks, its criteria, its examples and its notes, lifted from the
     .md's plain reading of each page (not its column reading, not the grid readings)."""
@@ -239,8 +248,15 @@ def scheme_parts(year):
                 close()
                 cur = {'q': int(head[1]), 'letter': head[2] or '', 'marks': int(head[3]), 'times': int(head[4] or 1),
                        'page': pno, 'head': s, 'criteriaHead': None, 'criteria': None, 'bullets': [], 'notes': []}
+                if head[5]:
+                    split(cur, int(head[5]), int(head[6]))
                 parts.append(cur)
                 state = 'ask'
+                continue
+            split_line = SPLIT_LINE.match(s) if state == 'ask' and cur['times'] == 1 and not cur['criteriaHead'] else None
+            if split_line:
+                split(cur, int(split_line[1]), int(split_line[2]))
+                cur['head'] += ' ' + s
                 continue
             if cur is None or state == 'done':
                 continue
@@ -296,7 +312,13 @@ def source_material(year, src):
     regions = []
     for box in src.get('boxes') or [src['box']]:
         x0, y0, x1, y1 = box
-        regions.append({'p': src['p'], 'r': [round(x0 / PAGE_W, 3), round(y0 / PAGE_H, 3), round(x1 / PAGE_W, 3), round(y1 / PAGE_H, 3)]})
+        region = {'p': src['p'], 'r': [round(x0 / PAGE_W, 3), round(y0 / PAGE_H, 3), round(x1 / PAGE_W, 3), round(y1 / PAGE_H, 3)]}
+        # Print inside the box that belongs to the question, not the source (its heading, a part's label, the
+        # instruction above an account): left blank, as paper, so the box can take in the whole picture or shading.
+        holes = [h for h in src.get('holes', []) if x0 <= h[0] and y0 <= h[1] and h[2] <= x1 and h[3] <= y1]
+        if holes:
+            region['h'] = [[round(h[0] / PAGE_W, 3), round(h[1] / PAGE_H, 3), round(h[2] / PAGE_W, 3), round(h[3] / PAGE_H, 3)] for h in holes]
+        regions.append(region)
     out = {'kind': src['kind'], 'label': src['label'], 'title': src['title'], 'pages': [src['p']], 'regions': regions,
            'attribution': ATTRIBUTION.format(year=year), 'presentationNote': NOTE[src['kind']]}
     if src.get('inline'):
@@ -436,6 +458,10 @@ def build(year):
             card['sourceMaterial'] = srcs[0]
         if len(srcs) > 1:
             card['additionalSourceMaterials'] = srcs[1:]
+            # The deck builder writes a marking-grid card with its first source only and drops the rest unseen:
+            # a grid card cuts everything it needs into one source (`boxes`) instead.
+            if graded:
+                refusals.append(f'{cid}: a grid card takes one source; give it one cut in several boxes')
         pages = sorted({p['page'] for p, _ in used} | {g['page'] for _, g in used if g})
         if graded:
             criteria = [c for p, g in used for c in criteria_for(p, g)]

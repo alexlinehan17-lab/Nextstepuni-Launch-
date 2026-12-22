@@ -34,6 +34,7 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 // The scheme's total for each question, Questions 1 to 15, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 28, questions: [26, 22, 32, 20, 20, 23, 18, 33, 24, 22, 14, 32, 26, 15, 33] },
+  2025: { cards: 30, questions: [22, 27, 24, 24, 23, 15, 25, 19, 35, 26, 22, 15, 15, 33, 35] },
 };
 
 describe('Junior Cycle Religious Education deck', () => {
@@ -77,7 +78,8 @@ describe('Junior Cycle Religious Education deck', () => {
   it('a matching part pays each right match its marks, up to the number the paper asks for', () => {
     const matching = authored.flatMap(card => (card.rows ?? []).filter(row => row.kind === 'anyN').map(row => ({ card, row })));
     expect(matching.map(({ card }) => card.id.replace('jc-religious-education-', ''))).toEqual(
-      ['2026-cl-q2-a', '2026-cl-q5-a', '2026-cl-q7-a', '2026-cl-q9-a']);
+      ['2026-cl-q2-a', '2026-cl-q5-a', '2026-cl-q7-a', '2026-cl-q9-a',
+        '2025-cl-q11-a', '2025-cl-q4-a', '2025-cl-q7-a', '2025-cl-q9-a']);
     for (const { card, row } of matching) {
       expect(row.group!.claimMax * row.group!.perOption, card.id).toBe(row.marks);
       expect(row.group!.options.length, card.id).toBe(5);
@@ -90,6 +92,15 @@ describe('Junior Cycle Religious Education deck', () => {
     expect(q6a.rows!.map(row => [row.kind, row.marks])).toEqual([['point', 3], ['point', 3], ['point', 3]]);
     expect(q6a.totalMarks).toBe(9);
     expect(q6a.questionText).toContain('true story');
+  });
+
+  // 2025 prints three sets of sentences finished from a box; its scheme lists only the answers, not the example.
+  it('2025 Questions 8(a), 10(a) and 15(a) are one card each: the printed example earns nothing, each answer 3 marks', () => {
+    const rows = (id: string) => authored.find(card => card.id === `jc-religious-education-2025-cl-${id}`)!.rows!
+      .map(row => [row.kind, row.marks]);
+    expect(rows('q8-a-i-ii-iii-iv')).toEqual([['point', 3], ['point', 3], ['point', 3]]);
+    expect(rows('q10-a-i-ii-iii-iv')).toEqual([['point', 3], ['point', 3], ['point', 3]]);
+    expect(rows('q15-a-i-ii-iii-iv-v')).toEqual([['point', 3], ['point', 3], ['point', 3], ['point', 3]]);
   });
 
   // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).
