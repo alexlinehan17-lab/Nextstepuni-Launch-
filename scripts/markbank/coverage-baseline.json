@@ -497,6 +497,21 @@
     },
     "refsHash": "999ffad1ef9e4b50"
   },
+  "jc-applied-technology": {
+    "cards": 51,
+    "contentHash": "c8e6a30b18517797",
+    "coveragePct": 23.3,
+    "covered": 53,
+    "excluded": 0,
+    "leaves": 227,
+    "open": 174,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "bed3aba85b4955f4"
+    },
+    "refsHash": "0c9a185cba66aa01"
+  },
   "jc-business-studies": {
     "cards": 221,
     "contentHash": "5ad4a34520abae52",

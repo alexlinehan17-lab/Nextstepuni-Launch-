@@ -23,7 +23,7 @@ type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; questionFigureKey?: string;
   stem?: string; questionText: string; partChoices?: { part: string; options: string[] }[]; practiceNotes?: string[];
-  sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
+  sourceMaterial?: { title?: string; regions?: Region[] }; additionalSourceMaterials?: { title?: string; regions?: Region[] }[];
   rows?: { id: string; kind: string; marks: number; permittedMarks?: number[]; contextNote?: string }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string };
@@ -91,6 +91,32 @@ describe('Junior Cycle Applied Technology deck', () => {
   // Applied Technology's stems are the paper's printed lines, one a line, so the card keeps them.
   it("keeps the paper's line breaks in a stem", () => {
     expect(stemKeepsPrintedBreaks(SUBJECT)).toBe(true);
+  });
+
+  // An introduction never points at a picture the card does not show (the desk's rule): 2026 Q4's "The image opposite
+  // shows a mechanical ventilation system ..." stays only on the cards that carry the greenhouse picture, and Q4(c)(ii)
+  // shows the aluminium linkage without it. The sitting names the picture each pointing sentence is about.
+  it('an introduction points only at a picture the card shows', () => {
+    const dir = resolve(ROOT, `scripts/markbank/authoring/${SUBJECT}-sittings`);
+    let checked = 0;
+    for (const year of Object.keys(SITTINGS).map(Number)) {
+      const sit = JSON.parse(readFileSync(resolve(dir, `${year}.json`), 'utf8'));
+      for (const [key, pic] of Object.entries(sit.stemPictures ?? {}) as [string, string][]) {
+        const q = key.match(/^q(\d+)/)![1];
+        const title: string = sit.questions[q].sources[pic].title;
+        for (const line of sit.stems[key] as string[]) {
+          if (!/\b(?:is|are) shown\b|\bshows?\b|\bopposite\b|\bbelow\b|\babove\b/i.test(line)) continue;
+          for (const card of authored.filter(c => c.year === year && c.stem?.split('\n').includes(line))) {
+            const titles = [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])].map(source => source?.title);
+            expect(titles, `${card.id}: "${line}"`).toContain(title);
+            checked++;
+          }
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(0);
+    expect(byId('2026-cl-q4-c-ii').stem ?? '').not.toContain('The image opposite');
+    expect(byId('2026-cl-q4-a-iv').stem).toContain('The image opposite');
   });
 
   // The scheme's own drawing or table is the answer: it is drawn only after the reveal. 2026 Q4(b)(i) names the parts

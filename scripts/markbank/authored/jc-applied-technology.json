@@ -173,7 +173,6 @@
   "topicId": "jc-applied-technology-1-11",
   "conceptId": "jc-applied-technology-propeller-car-risk",
   "questionText": "In the early twentieth century, engineers began to explore the design of propeller-driven vehicles.\nIn relation to the car shown opposite, describe a risk associated with this design.",
-  "stem": "A solar-powered car is shown.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -241,7 +240,6 @@
   "topicId": "jc-applied-technology-1-6",
   "conceptId": "jc-applied-technology-propeller-car-inspiration",
   "questionText": "In the early twentieth century, engineers began to explore the design of propeller-driven vehicles.\nFrom what other technology, in your opinion, did designers get their inspiration for propeller-driven cars?",
-  "stem": "A solar-powered car is shown.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -383,7 +381,6 @@
   "topicId": "jc-applied-technology-2-9",
   "conceptId": "jc-applied-technology-body-panel-development",
   "questionText": "The body panel has three bends as shown.\nIn the space below, sketch the development (flat pattern) of this body panel showing all bend lines.\nInclude the location of the two holes.",
-  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -566,7 +563,6 @@
   "topicId": "jc-applied-technology-2-9",
   "conceptId": "jc-applied-technology-orthographic-views",
   "questionText": "Three orthographic views of the solar-powered buggy are shown.\nName each of the views in the table below.",
-  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -637,7 +633,6 @@
   "topicId": "jc-applied-technology-1-10",
   "conceptId": "jc-applied-technology-marking-out-panel",
   "questionText": "One of the side panels of the buggy is shown.\nThis was marked out on a rectangular piece of wood as shown below (the wood is the exact length and height of the side panel).\nNote the positions of corners A, B, C, and D.\nEstimate the position of corner E and sketch in the marking out necessary to make this panel (holes may be omitted).",
-  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -753,7 +748,6 @@
   "topicId": "jc-applied-technology-1-8",
   "conceptId": "jc-applied-technology-bracket-manufacture",
   "questionText": "The motor bracket is made from a plastic material.\nList three important stages in the manufacture of this bracket from a rectangular piece of plastic.",
-  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -1103,7 +1097,6 @@
   "topicId": "jc-applied-technology-2-9",
   "conceptId": "jc-applied-technology-resistor-colour-code",
   "questionText": "Using the resistor colour code shown opposite, complete the table below by filling in each missing colour or value in the appropriate box.",
-  "stem": "The circuit diagram for the solar-powered buggy is shown below.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -1663,7 +1656,7 @@
   "topicId": "jc-applied-technology-2-7",
   "conceptId": "jc-applied-technology-worm-drive",
   "questionText": "The main drive mechanism is shown opposite.\nName this mechanism and state two reasons that make it a suitable choice in this design.",
-  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -1743,7 +1736,7 @@
   "topicId": "jc-applied-technology-2-1",
   "conceptId": "jc-applied-technology-lift-travel-time",
   "questionText": "Each revolution of the screw thread raises or lowers the lift by 8 mm.\nEach revolution takes 2 seconds to complete.\nCalculate how long it will take the lift to rise or fall by a distance of 80 mm.",
-  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -1802,7 +1795,7 @@
   "topicId": "jc-applied-technology-2-6",
   "conceptId": "jc-applied-technology-bearing-function",
   "questionText": "The bearing shown opposite is used at the top and bottom of the screw thread.\nWhat is the function of this bearing?",
-  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -1894,7 +1887,7 @@
   "topicId": "jc-applied-technology-2-9",
   "conceptId": "jc-applied-technology-shading-a-drawing",
   "questionText": "Plastic guide brackets are attached to the opposite sides of the lift box.\nThis allows the lift box to slide up and down smoothly on the brass rods.\nAn outline drawing of a guide bracket is shown opposite.\nApply shading to this drawing to enhance its appearance.",
-  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -1982,7 +1975,7 @@
   "topicId": "jc-applied-technology-1-9",
   "conceptId": "jc-applied-technology-metal-for-feet",
   "questionText": "One of the four feet for the model is shown.\nName a suitable metal for the feet and indicate with a tick (✓) if it is a ferrous or a non-ferrous metal.",
-  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -3302,7 +3295,6 @@
   "topicId": "jc-applied-technology-1-9",
   "conceptId": "jc-applied-technology-manufactured-board",
   "questionText": "A working model of a greenhouse vent which opens automatically is shown.\nName a suitable manufactured board from which to make the base of the model.",
-  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -3420,7 +3412,6 @@
   "topicId": "jc-applied-technology-2-7",
   "conceptId": "jc-applied-technology-temperature-sensor",
   "questionText": "A temperature-sensing component is required to detect changes in temperature.\nName this component.",
-  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -3603,7 +3594,6 @@
   "topicId": "jc-applied-technology-2-10",
   "conceptId": "jc-applied-technology-rack-and-pinion",
   "questionText": "A closeup of the opening system is shown.\nName the parts A and B, of the mechanism shown.",
-  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
   "questionFigureKey": "jc-applied-technology-2026-CL-paper-q4-b-i",
   "questionFigureIncludesPrompt": false,
   "labelKey": [
@@ -3660,7 +3650,6 @@
   "topicId": "jc-applied-technology-2-1",
   "conceptId": "jc-applied-technology-vent-closing-time",
   "questionText": "Gear B of the mechanism has ten teeth.\nIt must move ten of the teeth on part A to fully close the vent from the open position shown.\nThe rotational speed of Gear B is 5 RPM.\nCalculate how long it will take for the vent to fully close from the open position shown.",
-  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -3719,7 +3708,6 @@
   "topicId": "jc-applied-technology-1-10",
   "conceptId": "jc-applied-technology-threading-a-hole",
   "questionText": "The vent hinges on two green mounting blocks, one of which is shown opposite.\nThe hole on the underside must be threaded so that it can receive a machine screw.\nName the tool required to thread the hole and briefly describe the process.",
-  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -3784,7 +3772,6 @@
   "topicId": "jc-applied-technology-1-10",
   "conceptId": "jc-applied-technology-bending-acrylic",
   "questionText": "The vent window has a 60° bend as shown.\nName the machine used to make this bend.\nIn the correct order, list two steps in the bending process.",
-  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -3880,7 +3867,6 @@
   "topicId": "jc-applied-technology-1-10",
   "conceptId": "jc-applied-technology-finishing-aluminium-ends",
   "questionText": "In the space opposite describe, with the aid of sketches, the processes required to round the ends of the aluminium linkage to produce a smooth safe finish.",
-  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",

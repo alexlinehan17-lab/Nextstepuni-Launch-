@@ -116,7 +116,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q1-a-iii", topicId: "jc-applied-technology-1-11", conceptId: "jc-applied-technology-propeller-car-risk",
     section: "Q1", questionRef: "2026 CL Q1(a)(iii)",
-    stem: "A solar-powered car is shown.",
     questionText: "In the early twentieth century, engineers began to explore the design of propeller-driven vehicles.\nIn relation to the car shown opposite, describe a risk associated with this design.",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
@@ -151,7 +150,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q1-a-iv", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-propeller-car-inspiration",
     section: "Q1", questionRef: "2026 CL Q1(a)(iv)",
-    stem: "A solar-powered car is shown.",
     questionText: "In the early twentieth century, engineers began to explore the design of propeller-driven vehicles.\nFrom what other technology, in your opinion, did designers get their inspiration for propeller-driven cars?",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
@@ -222,7 +220,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q1-b-ii", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-body-panel-development",
     section: "Q1", questionRef: "2026 CL Q1(b)(ii)",
-    stem: "A student design for a propeller-driven solar-powered toy buggy is shown.",
     questionText: "The body panel has three bends as shown.\nIn the space below, sketch the development (flat pattern) of this body panel showing all bend lines.\nInclude the location of the two holes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -328,7 +325,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q1-b-iv", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-orthographic-views",
     section: "Q1", questionRef: "2026 CL Q1(b)(iv)",
-    stem: "A student design for a propeller-driven solar-powered toy buggy is shown.",
     questionText: "Three orthographic views of the solar-powered buggy are shown.\nName each of the views in the table below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -365,7 +361,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q1-b-v", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-marking-out-panel",
     section: "Q1", questionRef: "2026 CL Q1(b)(v)",
-    stem: "A student design for a propeller-driven solar-powered toy buggy is shown.",
     questionText: "One of the side panels of the buggy is shown.\nThis was marked out on a rectangular piece of wood as shown below (the wood is the exact length and height of the side panel).\nNote the positions of corners A, B, C, and D.\nEstimate the position of corner E and sketch in the marking out necessary to make this panel (holes may be omitted).",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -456,7 +451,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q1-b-vi", topicId: "jc-applied-technology-1-8", conceptId: "jc-applied-technology-bracket-manufacture",
     section: "Q1", questionRef: "2026 CL Q1(b)(vi)",
-    stem: "A student design for a propeller-driven solar-powered toy buggy is shown.",
     questionText: "The motor bracket is made from a plastic material.\nList three important stages in the manufacture of this bracket from a rectangular piece of plastic.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -659,7 +653,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q1-d-ii", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-resistor-colour-code",
     section: "Q1", questionRef: "2026 CL Q1(d)(ii)",
-    stem: "The circuit diagram for the solar-powered buggy is shown below.",
     questionText: "Using the resistor colour code shown opposite, complete the table below by filling in each missing colour or value in the appropriate box.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -983,7 +976,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q2-b-ii", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-worm-drive",
     section: "Q2", questionRef: "2026 CL Q2(b)(ii)",
-    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
     questionText: "The main drive mechanism is shown opposite.\nName this mechanism and state two reasons that make it a suitable choice in this design.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -1019,7 +1012,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q2-b-iii", topicId: "jc-applied-technology-2-1", conceptId: "jc-applied-technology-lift-travel-time",
     section: "Q2", questionRef: "2026 CL Q2(b)(iii)",
-    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
     questionText: "Each revolution of the screw thread raises or lowers the lift by 8 mm.\nEach revolution takes 2 seconds to complete.\nCalculate how long it will take the lift to rise or fall by a distance of 80 mm.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -1054,7 +1047,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q2-b-iv", topicId: "jc-applied-technology-2-6", conceptId: "jc-applied-technology-bearing-function",
     section: "Q2", questionRef: "2026 CL Q2(b)(iv)",
-    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
     questionText: "The bearing shown opposite is used at the top and bottom of the screw thread.\nWhat is the function of this bearing?",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
@@ -1112,7 +1105,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q2-b-v", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-shading-a-drawing",
     section: "Q2", questionRef: "2026 CL Q2(b)(v)",
-    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
     questionText: "Plastic guide brackets are attached to the opposite sides of the lift box.\nThis allows the lift box to slide up and down smoothly on the brass rods.\nAn outline drawing of a guide bracket is shown opposite.\nApply shading to this drawing to enhance its appearance.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -1180,7 +1173,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q2-b-vi", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-metal-for-feet",
     section: "Q2", questionRef: "2026 CL Q2(b)(vi)",
-    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+    stem: "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
     questionText: "One of the four feet for the model is shown.\nName a suitable metal for the feet and indicate with a tick (✓) if it is a ferrous or a non-ferrous metal.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -1921,7 +1914,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q4-a-ii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-manufactured-board",
     section: "Q4", questionRef: "2026 CL Q4(a)(ii)",
-    stem: "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
     questionText: "A working model of a greenhouse vent which opens automatically is shown.\nName a suitable manufactured board from which to make the base of the model.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -2006,7 +1998,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q4-a-iii", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-temperature-sensor",
     section: "Q4", questionRef: "2026 CL Q4(a)(iii)",
-    stem: "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
     questionText: "A temperature-sensing component is required to detect changes in temperature.\nName this component.",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
@@ -2126,7 +2117,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q4-b-i", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-rack-and-pinion",
     section: "Q4", questionRef: "2026 CL Q4(b)(i)",
-    stem: "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
     questionText: "A closeup of the opening system is shown.\nName the parts A and B, of the mechanism shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -2150,7 +2140,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q4-b-ii", topicId: "jc-applied-technology-2-1", conceptId: "jc-applied-technology-vent-closing-time",
     section: "Q4", questionRef: "2026 CL Q4(b)(ii)",
-    stem: "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
     questionText: "Gear B of the mechanism has ten teeth.\nIt must move ten of the teeth on part A to fully close the vent from the open position shown.\nThe rotational speed of Gear B is 5 RPM.\nCalculate how long it will take for the vent to fully close from the open position shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -2185,7 +2174,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q4-b-iii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-threading-a-hole",
     section: "Q4", questionRef: "2026 CL Q4(b)(iii)",
-    stem: "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
     questionText: "The vent hinges on two green mounting blocks, one of which is shown opposite.\nThe hole on the underside must be threaded so that it can receive a machine screw.\nName the tool required to thread the hole and briefly describe the process.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -2221,7 +2209,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q4-c-i", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-bending-acrylic",
     section: "Q4", questionRef: "2026 CL Q4(c)(i)",
-    stem: "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
     questionText: "The vent window has a 60° bend as shown.\nName the machine used to make this bend.\nIn the correct order, list two steps in the bending process.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -2258,7 +2245,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2026 Common Level — © State Examinations Commission.",
     id: "jc-applied-technology-2026-cl-q4-c-ii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-finishing-aluminium-ends",
     section: "Q4", questionRef: "2026 CL Q4(c)(ii)",
-    stem: "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
     questionText: "In the space opposite describe, with the aid of sketches, the processes required to round the ends of the aluminium linkage to produce a smooth safe finish.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [

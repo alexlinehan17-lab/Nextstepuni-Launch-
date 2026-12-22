@@ -44,6 +44,14 @@
       "The image opposite shows a mechanical ventilation system in the roof of a greenhouse."
     ]
   },
+  "stemPictures": {
+    "q1": "1a",
+    "q1b": "1b",
+    "q1d": "1d",
+    "q2b": "2b",
+    "q2d": "2d",
+    "q4": "4"
+  },
   "columnX": {
     "6": 270,
     "11": 330,

@@ -171,6 +171,20 @@ def part_key(lf):
     return '-'.join(x for x in (lf['label'], lf['roman']) if x)
 
 
+# A sentence of a question's introduction that points at a picture ("A solar-powered car is shown.", "The image
+# opposite shows ..."). The sitting names that picture in stemPictures; a card that does not carry it leaves the
+# sentence out and keeps the introduction's other printed sentences (the desk's rule: an introduction never points at
+# something the card does not show).
+POINTS = re.compile(r'\b(?:is|are) shown\b|\bshows?\b|\bopposite\b|\bbelow\b|\babove\b', re.I)
+
+
+def intro_lines(sit, spec, key):
+    lines, pic = sit['stems'][key], sit.get('stemPictures', {}).get(key)
+    if pic and pic not in spec['sources']:
+        return [line for line in lines if not POINTS.search(line)]
+    return lines
+
+
 def paren(p):
     return ''.join(f'({x})' for x in p.split('-') if x)
 
@@ -271,6 +285,9 @@ def build(year):
         # The question's introduction first, then the part's own lead-in, one printed sentence a line (Applied Technology
         # is in stemText.ts's stemKeepsPrintedBreaks).
         stem = [line for key in spec.get('stem', []) for line in sit['stems'][key]]
+        for key in spec.get('stem', []):
+            if any(POINTS.search(line) for line in sit['stems'][key]) and key not in sit.get('stemPictures', {}):
+                refusals.append(f'{cid}: the introduction {key} points at a picture; name it in stemPictures')
         for line in spec['text'] + stem:
             if not found(printed(line), pforms):
                 refusals.append(f'{cid}: not in the paper: {line[:90]}')
@@ -382,7 +399,9 @@ def build(year):
         if spec.get('partChoices'):
             card['partChoices'] = spec['partChoices']
         if spec.get('stem'):
-            card['stem'] = '\n\n'.join('\n'.join(sit['stems'][key]) for key in spec['stem'])
+            stem_text = '\n\n'.join(x for x in ('\n'.join(intro_lines(sit, spec, key)) for key in spec['stem']) if x)
+            if stem_text:
+                card['stem'] = stem_text
         if table:
             card['questionText'] = '\n'.join(line for row in spec['text'][lead:] for line in [row, *table])
             card['stem'] = '\n\n'.join(x for x in [card.get('stem'), '\n'.join(spec['text'][:lead])] if x)
