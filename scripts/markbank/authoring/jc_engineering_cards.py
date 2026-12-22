@@ -166,6 +166,27 @@ def part_key(lf):
     return '-'.join(x for x in (lf['label'], lf['roman']) if x)
 
 
+# A sentence of a question's introduction that points at a picture ("The fork shown has been ...", "A dash cam for use
+# in a car is shown opposite."). The sitting names that picture in stemPictures (one key, or a list of keys that each
+# show the thing it points at: 2022 Q1(b)'s fork is printed again in (ii)'s drawing box). A card that carries none of
+# them leaves the sentence out and keeps the introduction's other printed sentences (the desk's ruling, 22 Dec 2026: a
+# card never opens with a sentence that points at a picture it does not carry). Engineering writes "The X shown is",
+# so the pattern takes "shown" alone, wider than Applied Technology's "is shown".
+POINTS = re.compile(r'\bshown\b|\bshows?\b|\bopposite\b|\bbelow\b|\babove\b|\bpictured\b|\bimages?\b|\bphotographs?\b', re.I)
+
+
+def stem_pictures(sit, key):
+    pics = sit.get('stemPictures', {}).get(key)
+    return [pics] if isinstance(pics, str) else list(pics or [])
+
+
+def intro_lines(sit, spec, key):
+    lines, pics = sit['stems'][key], stem_pictures(sit, key)
+    if pics and not any(pic in spec['sources'] for pic in pics):
+        return [line for line in lines if not POINTS.search(line)]
+    return lines
+
+
 def paren(p):
     return ''.join(f'({x})' for x in p.split('-') if x)
 
@@ -266,6 +287,13 @@ def build(year):
         # The question's introduction first, then the part's own lead-in, one printed sentence a line (Engineering
         # is in stemText.ts's stemKeepsPrintedBreaks).
         stem = [line for key in spec.get('stem', []) for line in sit['stems'][key]]
+        for key in spec.get('stem', []):
+            pics = stem_pictures(sit, key)
+            if any(POINTS.search(line) for line in sit['stems'][key]) and not pics:
+                refusals.append(f'{cid}: the introduction {key} points at a picture; name it in stemPictures')
+            for pic in pics:
+                if pic not in qs['sources']:
+                    refusals.append(f'{cid}: stemPictures names {pic}, which is not one of Q{q}\'s pictures')
         for line in spec['text'] + stem:
             if not found(printed(line), pforms):
                 refusals.append(f'{cid}: not in the paper: {line[:90]}')
@@ -374,7 +402,9 @@ def build(year):
         if spec.get('partChoices'):
             card['partChoices'] = spec['partChoices']
         if spec.get('stem'):
-            card['stem'] = '\n\n'.join('\n'.join(sit['stems'][key]) for key in spec['stem'])
+            stem_text = '\n\n'.join(x for x in ('\n'.join(intro_lines(sit, spec, key)) for key in spec['stem']) if x)
+            if stem_text:
+                card['stem'] = stem_text
         if table:
             card['questionText'] = '\n'.join(line for row in spec['text'][lead:] for line in [row, *table])
             card['stem'] = '\n\n'.join(x for x in [card.get('stem'), '\n'.join(spec['text'][:lead])] if x)

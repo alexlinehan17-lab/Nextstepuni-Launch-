@@ -57,6 +57,14 @@
       "Personal safety equipment such as a helmet, gloves, and eye goggles are vital for rider safety when operating an All Terrain Vehicle."
     ]
   },
+  "stemPictures": {
+    "q1c": "1c",
+    "q2e-iii": "2e-iii",
+    "q3b": "3b",
+    "q3c": "3c",
+    "q3d": "3d",
+    "q4d": "4d-drawing"
+  },
   "tickGrids": {
     "5": {
       "mark": "circle",
