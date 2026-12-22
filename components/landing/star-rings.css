@@ -72,8 +72,6 @@
 }
 .intro.starRings {
   padding: 0;
-  overflow: hidden;
-
   display: grid;
   grid-template-columns: 47% 53%;
   align-items: center;
@@ -106,8 +104,15 @@
   pointer-events: none;
   user-select: none;
 }
-.jScene {
-  overflow: hidden;
+/* Keep the paper edges behind the tools panel without clipping the jump. */
+.jStack {
+  clip-path: inset(-50% -6% 0);
+}
+.jPrevious {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
 }
 .jPlate {
   overflow: visible;
@@ -117,7 +122,6 @@
   position: absolute;
   aspect-ratio: 1;
   overflow: hidden;
-  transform-origin: 50% 91%;
 }
 .jActor img {
   display: block;
@@ -127,13 +131,6 @@
   height: 100%;
   top: 0;
   left: -100%;
-}
-.jRun,
-.jExit {
-  opacity: 0;
-}
-.jRun img {
-  left: 0;
 }
 :root.dark .jActor {
   filter: drop-shadow(0 1px #fff) drop-shadow(0 -1px #fff) drop-shadow(1px 0 #fff) drop-shadow(-1px 0 #fff);
@@ -244,25 +241,40 @@
     transform: translateY(35%) rotate(calc(var(--tilt) - 16deg));
   }
 }
+@keyframes j-previous {
+  0%, 30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10%);
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
-  .jScene:not([data-ready]) + .jFlip,
-  .jScene:not([data-ready]) :is(.jAir, [data-angle]) {
+  .jScene:not([data-ready]) :is(.jActor, [data-angle]) {
     opacity: 0;
   }
-  .jRingPath {
+  .jScene[data-replay="false"] + .jFlip {
+    animation: j-appear 180ms linear 405ms backwards;
+  }
+  .jScene[data-replay="false"] .jRingPath {
     stroke-dasharray: 1;
     animation: j-draw 0.74s var(--out) backwards;
   }
-  .jGlint {
+  .jScene[data-replay="false"] .jGlint {
     animation: j-appear var(--t-step) var(--out) backwards;
   }
-  .jStack img {
+  .jStack .jPrevious {
+    display: block;
+    animation: j-previous 500ms linear both;
+  }
+  .jCurrent img {
     animation: j-flip 0.63s var(--out) backwards;
   }
-  .jStack img:nth-child(2) {
+  .jCurrent img:nth-child(2) {
     animation-delay: 0.045s;
   }
-  .jStack img:nth-child(3) {
+  .jCurrent img:nth-child(3) {
     animation-delay: 0.09s;
   }
   .jFlip svg {
