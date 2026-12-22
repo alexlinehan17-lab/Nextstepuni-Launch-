@@ -20,6 +20,7 @@ import { Container, Display, Eyebrow, Lede } from '../landing/primitives';
 import PublicHeader from '../landing/sections/PublicHeader';
 import { FONT } from '../landing/theme';
 import { RESEARCH_ENTRIES } from './entries';
+import { ReportCover } from './ReportCover';
 
 declare global {
   interface Window { DESERT_ROOT?: ShadowRoot }
@@ -39,7 +40,7 @@ const Index: React.FC = () => {
       <Container className="research-body">
         <a className="research-lead" href={lead.href}>
           <span className="research-cover">
-            <img src={lead.cover.src} alt={lead.cover.alt} width={lead.cover.width} height={lead.cover.height} />
+            <ReportCover cover={lead.cover} />
           </span>
           <span className="research-lead-text">
             <span className="research-kind">{lead.kind} · {lead.date}</span>

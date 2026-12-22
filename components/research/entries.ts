@@ -21,7 +21,12 @@ export interface ResearchEntry {
   /** Month and year it was published. */
   date: string;
   href: string;
-  cover: { src: string; alt: string; width: number; height: number };
+  /**
+   * The cover picture. `src` is drawn on white. `darkSrc`, where a report has one, is the same picture with
+   * a clear background for the dark theme, so it sits on the page's own colour (ReportCover.tsx). The alt
+   * has to be true of both, so it never says which counties are dark or light.
+   */
+  cover: { src: string; darkSrc?: string; alt: string; width: number; height: number };
 }
 
 export const RESEARCH_ENTRIES: ResearchEntry[] = [
@@ -33,7 +38,10 @@ export const RESEARCH_ENTRIES: ResearchEntry[] = [
     href: '/research/around-the-corner',
     cover: {
       src: '/assets/research/around-the-corner/cover.jpg',
-      alt: 'A map of Ireland, each county shaded by how far its DEIS schools are from the nearest grind school. The north-west is darkest.',
+      // The report's own map in its own dark colours, drawn by scripts/site_cover.cjs in the schools-sheet
+      // project (which also writes piece.js). In the dark the furthest counties are the lightest.
+      darkSrc: '/assets/research/around-the-corner/cover-dark.png',
+      alt: 'A map of Ireland, each county shaded by how far its DEIS schools are from the nearest grind school. The north-west is furthest.',
       width: 960,
       height: 1200,
     },

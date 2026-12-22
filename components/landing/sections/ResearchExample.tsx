@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
+import { RESEARCH_ENTRIES } from '../../research/entries';
+import { ReportCover } from '../../research/ReportCover';
 
 const tools = [
   {
@@ -97,7 +99,7 @@ export function ResearchExample({ researchUrl = '/research', startAt = 0 }: { re
         <div className="nsuCheck"><h4>Proposed student trial</h4><p>{tool.trial}</p></div>
       </div>
       <a className="nsuReport" href={researchUrl + '/around-the-corner'}>
-        <img alt="" loading="lazy" width="90" height="113" src="/assets/research/around-the-corner/cover.jpg" />
+        <ReportCover cover={RESEARCH_ENTRIES[0].cover} alt="" width={90} height={113} />
         <span><small>Our research in Ireland</small><strong>Around the corner, out of reach</strong>
           <span>How far are Irish secondary schools from the nearest grind school?</span>
         </span>
