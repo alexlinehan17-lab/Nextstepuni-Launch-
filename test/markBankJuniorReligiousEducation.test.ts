@@ -1,0 +1,143 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Junior Cycle Religious Education in Mark Bank (jc/terminals/religious.md, 22 Dec 2026).
+ *
+ * One Common Level paper a sitting, 360 marks over fifteen questions in three sections. Most parts are marked on
+ * the scheme's grid of bands; the matching parts and 2026 Question 6(a) are marked point by point. The cards are
+ * written by scripts/markbank/authoring/jc_religious_education_cards.py, which refuses any card whose words are not
+ * the paper's or whose bands and points are not the scheme's; this pins what it wrote, so a sitting that loses a
+ * part or a mark fails here.
+ */
+import { describe, expect, it } from 'vitest';
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
+import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+import { CURRICULUM } from '../curriculum';
+
+const ROOT = resolve(__dirname, '..');
+type Band = { label: string; marks: number[]; guidance: string[] };
+type Criterion = { id: string; maxMarks: number; permittedMarks?: number[]; guidance: string[]; bands: Band[] };
+type Row = { kind: string; verbatim: string; marks: number; group?: { claimMax: number; perOption: number; options: string[] } };
+type Region = { p: number; r: number[] };
+type Authored = {
+  id: string; year: number; section: string; kind?: string; totalMarks: number; topicId: string; additionalTopicIds?: string[];
+  questionText: string; stem?: string; rows?: Row[]; rubric?: { criteria: Criterion[]; practiceNotes?: string[] };
+  sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
+};
+const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-religious-education.json'), 'utf8'));
+const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-religious-education.json'), 'utf8'));
+
+// The scheme's total for each question, Questions 1 to 15, as it prints them.
+const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2026: { cards: 28, questions: [26, 22, 32, 20, 20, 23, 18, 33, 24, 22, 14, 32, 26, 15, 33] },
+};
+
+describe('Junior Cycle Religious Education deck', () => {
+  it('is a Junior Cycle subject with one Common Level deck', () => {
+    expect(JUNIOR_SUBJECTS.some(subject => subject.id === 'jc-religious-education')).toBe(true);
+    expect(Object.keys(JUNIOR_DECKS['jc-religious-education'] ?? {})).toEqual(['common']);
+  });
+
+  for (const [year, sitting] of Object.entries(SITTINGS)) {
+    it(`${year}: every question carries the scheme's marks, 360 in all`, () => {
+      const cards = authored.filter(card => card.year === Number(year));
+      expect(cards).toHaveLength(sitting.cards);
+      const perQuestion = sitting.questions.map((_, i) => cards
+        .filter(card => card.section === `Q${i + 1}`)
+        .reduce((sum, card) => sum + card.totalMarks, 0));
+      expect(perQuestion).toEqual(sitting.questions);
+      expect(perQuestion.reduce((a, b) => a + b, 0)).toBe(360);
+    });
+  }
+
+  // The scheme's grid is drawn as bands, label, marks and text as printed (desk, Irish ruling): every mark from 0 to
+  // the criterion's full marks sits in exactly one band, and each band carries its column's four printed lines.
+  it("every grid's bands cover each mark from 0 to full marks once, with the column's printed lines", () => {
+    const graded = authored.filter(card => card.kind === 'rubric');
+    expect(graded.length).toBeGreaterThan(0);
+    for (const card of graded) {
+      expect(card.rubric!.criteria.reduce((sum, criterion) => sum + criterion.maxMarks, 0), card.id).toBe(card.totalMarks);
+      for (const criterion of card.rubric!.criteria) {
+        const marks = criterion.bands.flatMap(band => band.marks).sort((a, b) => a - b);
+        expect(marks, `${card.id} ${criterion.id}`).toEqual(Array.from({ length: criterion.maxMarks + 1 }, (_, i) => i));
+        expect(criterion.permittedMarks, criterion.id).toEqual(marks);
+        for (const band of criterion.bands) {
+          expect(band.guidance.slice(1).map(line => line.split(':')[0]), `${criterion.id} ${band.label}`)
+            .toEqual(['Relevance', 'Use of skill(s)', 'Factual Accuracy']);
+        }
+      }
+    }
+  });
+
+  // A matching part pays the scheme's marks for each right match up to the number asked for, whichever ones they are.
+  it('a matching part pays each right match its marks, up to the number the paper asks for', () => {
+    const matching = authored.flatMap(card => (card.rows ?? []).filter(row => row.kind === 'anyN').map(row => ({ card, row })));
+    expect(matching.map(({ card }) => card.id.replace('jc-religious-education-', ''))).toEqual(
+      ['2026-cl-q2-a', '2026-cl-q5-a', '2026-cl-q7-a', '2026-cl-q9-a']);
+    for (const { card, row } of matching) {
+      expect(row.group!.claimMax * row.group!.perOption, card.id).toBe(row.marks);
+      expect(row.group!.options.length, card.id).toBe(5);
+    }
+  });
+
+  // 2026 Question 6(a): (i) is the paper's worked example and earns nothing; (ii) to (iv) are 3 marks each.
+  it('2026 Question 6(a) is one card: the printed example and three answers at 3 marks', () => {
+    const q6a = authored.find(card => card.id === 'jc-religious-education-2026-cl-q6-a-i-ii-iii-iv')!;
+    expect(q6a.rows!.map(row => [row.kind, row.marks])).toEqual([['point', 3], ['point', 3], ['point', 3]]);
+    expect(q6a.totalMarks).toBe(9);
+    expect(q6a.questionText).toContain('true story');
+  });
+
+  // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).
+  const SOURCE = '(?:account|cartoon|sources?|extracts?|photographs?|posters?|maps?|documents?|pictures?|images?|illustrations?|timeline|letters?|speech|diary|table|text|diagram|drawings?|paintings?|graphs?|comics?|charts?)';
+  const POINTS_AT = new RegExp(`\\bfollowing (?:(?:two|three|four|\\d+) )?${SOURCE}\\b|\\b${SOURCE} (?:below|above|on the (?:previous|next|opposite) page)\\b`, 'i');
+  it('a card with no source attached has no sentence that points at one', () => {
+    expect(POINTS_AT.test('Look at the pictures below and answer the questions.')).toBe(true);
+    expect(POINTS_AT.test('Read the following account and answer the questions which follow.')).toBe(true);
+    const pointing = authored
+      .filter(card => !card.sourceMaterial)
+      .filter(card => `${card.stem ?? ''}\n${card.questionText}`.split(/(?<=[.?!])\s+|\n/).some(sentence => POINTS_AT.test(sentence)))
+      .map(card => card.id);
+    expect(pointing).toEqual([]);
+  });
+
+  // No source picture is cut through its own print (desk, 16 Dec 2026). jc_religious_education_edges.py cuts every
+  // region out of the paper page and records what lies in its outermost pixels; a region with print on an edge passes
+  // only as a photograph that fills its crop, looked at.
+  it('no source picture is cut through its own print', () => {
+    const edges: Record<string, { edges: Record<string, number>; fills: boolean }> = JSON.parse(
+      readFileSync(resolve(ROOT, 'scripts/markbank/authoring/jc-religious-education-sittings/edges.json'), 'utf8'));
+    const shown = new Set(authored.flatMap(card => [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])]
+      .flatMap(source => source?.regions ?? [])
+      .map(region => `${card.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
+    expect(shown.size).toBeGreaterThan(0);
+    for (const key of shown) {
+      expect(edges[key], `${key}: run scripts/markbank/authoring/jc_religious_education_edges.py`).toBeDefined();
+      expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
+    }
+  });
+
+  it('every built card is the authored card, filed under Religious Education topics in the Topic Atlas', async () => {
+    const built = await loadCards('jc-religious-education', 'common');
+    expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
+    for (const card of authored) {
+      const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
+      expect(topics.every(topic => /^jc-religious-education-\d+-\d+$/.test(topic)), card.id).toBe(true);
+      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+    }
+  });
+
+  // The topics are the specification's 31 learning outcomes under its three strands, and every card files under
+  // one of them; the placeholder topics 0-0, 1-0 and 2-0 are gone and never reused.
+  it('Religious Education topics are the 31 learning outcomes, and every card files under one', () => {
+    const subject = CURRICULUM.find(entry => entry.id === 'jc-religious-education');
+    const outcomes = (subject?.strands ?? []).map(strand => [strand.id, strand.subtopics.length]);
+    expect(outcomes).toEqual([['jc-religious-education-0', 12], ['jc-religious-education-1', 10], ['jc-religious-education-2', 9]]);
+    const ids = new Set((subject?.strands ?? []).flatMap(strand => strand.subtopics.map(topic => topic.id)));
+    expect([...ids].some(id => /-\d-0$/.test(id))).toBe(false);
+    for (const card of authored) for (const topic of [card.topicId, ...(card.additionalTopicIds ?? [])]) expect(ids.has(topic), `${card.id} ${topic}`).toBe(true);
+  });
+});

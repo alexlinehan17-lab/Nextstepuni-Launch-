@@ -1,0 +1,555 @@
+#!/usr/bin/env python3
+"""Junior Cycle Religious Education: cards for one sitting, from the paper, the scheme and a sitting file.
+
+    python3 scripts/markbank/authoring/jc_religious_education_cards.py 2026 [--check]
+
+The paper is one Common Level booklet, Questions 1-15 in three sections of 120 marks. The scheme marks almost every
+part on a grid of seven columns (Excellent to Very Weak) and three rows (Relevance, Use of skill(s), Factual
+Accuracy), under the part's own marking criteria and points of reference. Such a part becomes a grid card
+(kind "rubric"): one graded criterion per answer the scheme marks ("7 marks x 2" is two), its guidance the
+scheme's criteria, examples and notes, its bands the grid's columns. A part the scheme marks by a list of right
+answers (a matching question, the Q6(a) sentences) becomes a question card whose rows are those answers.
+
+The sitting file (jc-religious-education-sittings/<year>.json) says which printed parts share a card and why,
+the card's question lines and sources, and where it is filed in the Topic Atlas. Everything the scheme says is
+read here from the scheme itself: the part's marks ("Question 12a 8 marks x2"), its criteria and examples (the
+scheme's .md), and its grid (the PDF's table lines, read cell by cell). Nothing in the sitting file is trusted:
+every question line is looked for in the paper's own text, every scheme part is used once, and the marks must add
+up per question to the scheme's parts and in all to the scheme's section totals.
+
+The grid's text in the .md is one reading of the whole table row after row, which no band's line can be traced
+in. So this script also writes, under each grid's page in the .md, a reading of the grid column by column (read
+from the table's cells, between the two marker lines below); the build traces each band's lines there. It is
+rewritten on every run; --check refuses a stale one.
+
+Writes scripts/markbank/authored/jc-religious-education.json (the sitting's cards replaced), the Topic Atlas
+filings for the cards the deck build kept, and the sitting's entries in the Paper Trail topic tags (the English and
+the Irish paper). Run it again after build-deck.mjs so the filings follow the built deck.
+"""
+import json
+import os
+import re
+import sys
+
+import fitz
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import paper_census  # noqa: E402
+
+ROOT = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
+SUBJECT = 'jc-religious-education'
+DECK = os.path.join(ROOT, f'scripts/markbank/authored/{SUBJECT}.json')
+FILINGS = os.path.join(ROOT, f'scripts/atlas-model/filings/{SUBJECT}.json')
+TAGS = os.path.join(ROOT, f'scripts/paper-trail/topic-tags/tags/{SUBJECT}.json')
+BUILT = os.path.join(ROOT, f'components/MarkBank/cards/{SUBJECT}/common.ts')
+SITTINGS = os.path.join(HERE, f'{SUBJECT}-sittings')
+FILEID = {'ev': 'JC223CLP000EV', 'iv': 'JC223CLP000IV'}
+PAGE_W, PAGE_H = 595.28, 841.89
+FOOTER_Y = 775
+ATTRIBUTION = 'As printed in the SEC Junior Cycle Religious Education {year} Common Level paper — © State Examinations Commission.'
+NOTE = {
+    'source-text': 'The printed material this question is about, exactly as the examination set it, cut where the questions begin.',
+    'source-illustration': 'The pictures this question asks about, as the examination printed them.',
+}
+GRID_OPEN = '[The marking grid above, read column by column along its table lines]'
+GRID_CLOSE = '[End of the marking grid]'
+# A scheme part's heading: "Question 1(a) 6 marks X 2", "Question 1b 14 Marks", "Question 11 7 marks x 2".
+PART_HEAD = re.compile(r'^Question (\d+)\s*\(?([a-z])?\)?\s+(\d+)\s*marks?(?:\s*x\s*(\d+))?\s*$', re.I)
+CRITERIA_HEAD = re.compile(r'^Marking criteria and', re.I)
+SECTION_TOTAL = re.compile(r'^Section [ABC] Total: \d+ marks')
+# The line of a card's question that asks (its concept is named from it, not from the scene-setting line before it).
+ASKS = re.compile(r'(\([a-z]+\) )?(State|Describe|Discuss|Examine|Explain|Name|Outline|Suggest|Match|Tick|Using|From your reading)\b')
+SKILL = 'Use of skill(s)'
+ROWS = ('Relevance', SKILL, 'Factual Accuracy')
+PRACTICE_ONE = ('The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. '
+                'Its points of reference are examples of what can earn credit, not a checklist.')
+PRACTICE_TWO = ('The scheme marks each of your two answers by impression on the grid it prints, once for each: place '
+                'your first answer in one band of the first grid and your second in one band of the second. Its points '
+                'of reference are examples of what can earn credit, not a checklist.')
+
+
+def norm(text):
+    """schemeText.mjs normalise(): the same characters survive on both sides."""
+    text = text.lower()
+    text = re.sub(r'[‐-―−]', '-', text)
+    return re.sub(r'[^a-z0-9Ā-ſЀ-ӿ]+', '', text)
+
+
+def fold(text):
+    # The paper's tick box is a symbol-font glyph (U+F050) that reads as nothing: it is a tick.
+    return re.sub(r'[\s\u00a0]+', ' ', text.replace('\uf050', '✓')).strip()
+
+
+def paper_path(year):
+    return os.path.join(ROOT, f'examiner-reports/{SUBJECT}/papers/{year}-cl-paper.pdf')
+
+
+def scheme_pdf(year):
+    return os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.pdf')
+
+
+def scheme_md(year):
+    return os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.md')
+
+
+def topics():
+    src = open(os.path.join(ROOT, 'curriculum.ts')).read()
+    ids = set(re.findall(rf'"id": "({SUBJECT}-\d+-\d+)"', src))
+    return sorted(ids, key=lambda t: [int(x) for x in t.split('-')[3:]])
+
+
+def paper_form(year):
+    with fitz.open(paper_path(year)) as doc:
+        lines = []
+        for page in doc:
+            for block in page.get_text('dict')['blocks']:
+                for line in block.get('lines', []):
+                    if line['bbox'][1] < FOOTER_Y:
+                        lines.append(fold(''.join(s['text'] for s in line['spans'])))
+    return norm(''.join(lines))
+
+
+def leaves(year):
+    """The printed parts the census reads: (q, "a" | "a-i" | "")."""
+    keys = paper_census.census_merged(SUBJECT, year, 'cl')[1].keys()
+    parents = {(q, a) for (q, a, r) in keys if r}
+    out = set()
+    for q, a, r in keys:
+        if r is None and (q, a) in parents:
+            continue
+        out.add((int(q), '-'.join(x for x in (a, r) if x)))
+    return out
+
+
+# ---------------------------------------------------------------------------------------------------- the grids
+
+def cell(text):
+    return re.sub(r'\s+', ' ', (text or '').replace('\n', ' ')).strip()
+
+
+def marks_of(text):
+    """A grid column's marks: "6 - 5" is 5 and 6, "4" is 4, "-" gives none (a column that carries no mark)."""
+    text = cell(text)
+    if re.fullmatch(r'[-–−]', text):
+        return None
+    m = re.fullmatch(r'(\d+)\s*[-–−]\s*(\d+)', text)
+    if m:
+        a, b = sorted((int(m[1]), int(m[2])))
+        return list(range(a, b + 1))
+    if re.fullmatch(r'\d+', text):
+        return [int(text)]
+    raise ValueError(f'grid marks cell {text!r}')
+
+
+def grids(year):
+    """Every marking grid in the scheme, in reading order, read along its table lines."""
+    out = []
+    with fitz.open(scheme_pdf(year)) as doc:
+        for pno, page in enumerate(doc, start=1):
+            words = page.get_text('words')
+            for t in page.find_tables(strategy='lines_strict').tables:
+                rows = t.extract()
+                if len(rows) != 6 or not re.match(r'\d+ marks', cell(rows[-1][0]), re.I):
+                    continue
+                top = t.rows[0].bbox
+                cols = []
+                for i, c in enumerate(t.rows[1].cells[1:], start=1):
+                    # The header row's labels sit in merged cells: a label is the words over its own column.
+                    ws = [w for w in words if c[0] - 1 <= (w[0] + w[2]) / 2 <= c[2] + 1
+                          and top[1] - 1 <= (w[1] + w[3]) / 2 < t.rows[1].bbox[1]]
+                    label = ' '.join(w[4] for w in sorted(ws, key=lambda w: (round(w[1]), w[0])))
+                    cols.append({'label': label, 'marks': marks_of(rows[5][i]),
+                                 'cells': [cell(rows[r][i]) for r in range(1, 5)]})
+                heads = [cell(r[0]) for r in rows]
+                m = re.match(r'(\d+) marks(?:\s*x\s*(\d+))?', heads[5], re.I)
+                assert [h.split(' –')[0].split(' -')[0] for h in heads[2:5]][0] == 'Relevance', heads
+                out.append({'page': pno, 'y': top[1], 'head': heads[0], 'rows': heads[2:5], 'cols': cols,
+                            'top': int(m[1]), 'times': int(m[2] or 1)})
+    return out
+
+
+def grid_reading(g):
+    lines = [GRID_OPEN, g['head'], g['rows'][1]]
+    for col in g['cols']:
+        lines.append(col['label'])
+        lines += band_lines(col)
+    return lines + [GRID_CLOSE]
+
+
+def band_lines(col):
+    evidence, *rows = col['cells']
+    return [evidence] + [f'{name}: {text}' for name, text in zip(ROWS, rows)]
+
+
+def md_with_readings(year, gs):
+    """The scheme's .md with each page's grid readings (re)written at the end of that page's text."""
+    md = open(scheme_md(year)).read()
+    md = re.sub(rf'\n{re.escape(GRID_OPEN)}\n.*?\n{re.escape(GRID_CLOSE)}(?=\n)', '', md, flags=re.S)
+    parts = re.split(r'(?=^## Page \d+\s*$)', md, flags=re.M)
+    out = []
+    for chunk in parts:
+        m = re.match(r'## Page (\d+)', chunk)
+        mine = [g for g in gs if m and g['page'] == int(m[1])]
+        if mine:
+            body = chunk.rstrip('\n')
+            for g in mine:
+                body += '\n' + '\n'.join(grid_reading(g))
+            chunk = body + chunk[len(chunk.rstrip('\n')):]
+        out.append(chunk)
+    return ''.join(out)
+
+
+# ---------------------------------------------------------------------------------------------------- the scheme
+
+def join(lines):
+    out = ''
+    for line in lines:
+        out = out + line if not out or out.endswith(('‐', '-')) and not out.endswith(' -') else out + ' ' + line
+    return out
+
+
+def scheme_parts(year):
+    """Each part the scheme marks, in order: its marks, its criteria, its examples and its notes, lifted from the
+    .md's plain reading of each page (not its column reading, not the grid readings)."""
+    md = open(scheme_md(year)).read()
+    pages = re.split(r'^## Page (\d+)\s*$', md, flags=re.M)
+    parts, cur, state, para = [], None, None, []
+
+    def close():
+        nonlocal para
+        if cur is not None and para:
+            if state == 'criteria':
+                cur['criteria'] = join(para)
+            elif state == 'bullets':
+                cur['bullets'].append(join(para))
+            elif state == 'note':
+                cur['notes'].append(join(para))
+        para = []
+
+    for i in range(1, len(pages), 2):
+        pno = int(pages[i])
+        body = pages[i + 1].split('<!-- columns -->')[0].split(GRID_OPEN)[0]
+        for raw in body.split('\n'):
+            s = raw.strip()
+            if not s or re.fullmatch(r'\d{1,3}', s):
+                continue
+            head = PART_HEAD.match(s)
+            if head:
+                close()
+                cur = {'q': int(head[1]), 'letter': head[2] or '', 'marks': int(head[3]), 'times': int(head[4] or 1),
+                       'page': pno, 'head': s, 'criteriaHead': None, 'criteria': None, 'bullets': [], 'notes': []}
+                parts.append(cur)
+                state = 'ask'
+                continue
+            if cur is None or state == 'done':
+                continue
+            if s.startswith('Evidence of') or SECTION_TOTAL.match(s) or s.startswith('Coimisiún'):
+                close()
+                state = 'done'
+            elif state == 'ask' and CRITERIA_HEAD.match(s):
+                cur['criteriaHead'] = s
+                state = 'criteria'
+            elif state == 'ask':
+                continue
+            elif s.startswith('Code MC'):
+                close()
+                state = 'code'
+            elif state == 'code':
+                if s.startswith('Note:'):
+                    state = 'note'
+                    para = [s]
+            elif s.startswith('•') or s == 'Etc.':
+                close()
+                state = 'bullets'
+                para = [s]
+            elif s.startswith('Note:'):
+                close()
+                state = 'note'
+                para = [s]
+            else:
+                para.append(s)
+        close()
+    for p in parts:
+        p['key'] = f"{p['q']}{p['letter']}"
+    return parts
+
+
+def section_total(year):
+    """The paper's marks: the scheme prints no total, only each section's ("Section A Total: 120 marks")."""
+    md = open(scheme_md(year)).read()
+    return sum(int(x) for x in dict(re.findall(r'^Section ([ABC]) Total: (\d+) marks', md, re.M)).values())
+
+
+# ---------------------------------------------------------------------------------------------------- cards
+
+def slug(text, words=6):
+    stop = {'the', 'a', 'an', 'of', 'to', 'in', 'and', 'or', 'by', 'for', 'what', 'why', 'is', 'are', 'was', 'were',
+            'one', 'two', 'three', 'four', 'six', 'which', 'this', 'you', 'your', 'from', 'on', 'that', 'how', 'with',
+            'according', 'give', 'name', 'explain', 'describe', 'use', 'following', 'its', 'his', 'her', 'evidence',
+            'above', 'below', 'state', 'outline', 'suggest', 'examine', 'using', 'examples', 'example', 'could', 'be'}
+    kept = [w for w in re.findall(r'[a-z0-9]+', text.lower().replace('’', '')) if w not in stop]
+    return '-'.join(kept[:words])
+
+
+def source_material(year, src):
+    regions = []
+    for box in src.get('boxes') or [src['box']]:
+        x0, y0, x1, y1 = box
+        regions.append({'p': src['p'], 'r': [round(x0 / PAGE_W, 3), round(y0 / PAGE_H, 3), round(x1 / PAGE_W, 3), round(y1 / PAGE_H, 3)]})
+    out = {'kind': src['kind'], 'label': src['label'], 'title': src['title'], 'pages': [src['p']], 'regions': regions,
+           'attribution': ATTRIBUTION.format(year=year), 'presentationNote': NOTE[src['kind']]}
+    if src.get('inline'):
+        # Drawn on the card under the question: the box of words the sentences are finished from.
+        out = {'kind': out['kind'], 'displayInline': True, **{k: v for k, v in out.items() if k != 'kind'}}
+    return out
+
+
+def paren(p):
+    """ "a-i" -> "(a)(i)", "" -> "" """
+    return ''.join(f'({x})' for x in p.split('-') if x)
+
+
+def card_id(year, q, parts):
+    if not parts:
+        return f'{SUBJECT}-{year}-cl-q{q}'
+    if len(parts) > 1 and all('-' in p for p in parts) and len({p.split('-')[0] for p in parts}) == 1:
+        return f'{SUBJECT}-{year}-cl-q{q}-{parts[0]}-' + '-'.join(p.split('-')[1] for p in parts[1:])
+    return f'{SUBJECT}-{year}-cl-q{q}-' + '-'.join(parts)
+
+
+def card_ref(year, q, parts):
+    if not parts:
+        return f'{year} CL Q{q}'
+    if len(parts) == 1:
+        return f'{year} CL Q{q}{paren(parts[0])}'
+    last = parts[-1].split('-')[-1]
+    return f'{year} CL Q{q}{paren(parts[0])}–({last})'
+
+
+def criteria_for(part, grid):
+    """One graded criterion per answer the scheme marks on this grid ("x 2" is two), each with the grid's bands;
+    the scheme's criteria, examples and notes are the first one's guidance."""
+    guidance = [part['criteriaHead'], part['criteria']] + part['bullets'] + part['notes'] + [grid['rows'][1]]
+    bands = [{'label': col['label'], 'marks': col['marks'], 'guidance': band_lines(col)}
+             for col in grid['cols'] if col['marks'] is not None]
+    base = (part['letter'] + '-' if part['letter'] else '') + slug(grid['head'], 4)
+    out = []
+    for n in range(1, part['times'] + 1):
+        out.append({'id': f'{base}-{n}' if part['times'] > 1 else base, 'label': grid['head'], 'maxMarks': part['marks'],
+                    'permittedMarks': list(range(part['marks'] + 1)), 'guidance': guidance if n == 1 else [],
+                    'bands': [dict(b, guidance=list(b['guidance'])) for b in bands]})
+    return out
+
+
+def answer_rows(spec, part):
+    """A part the scheme marks by its list of right answers."""
+    context = [part['criteriaHead'], part['criteria']] + part['notes']
+    if spec.get('match'):
+        m = spec['match']
+        options = [re.sub(r'^•\s*', '', b) for b in part['bullets']]
+        return [{'id': slug(m['verbatim'], 4), 'kind': 'anyN', 'verbatim': m['verbatim'],
+                 'marks': part['marks'] * part['times'],
+                 'group': {'claimMax': part['times'], 'perOption': part['marks'], 'options': options},
+                 'contextNote': '\n'.join(context)}]
+    # The sentences finished from the box: the scheme's first line is the paper's own worked example.
+    rows = []
+    for n, b in enumerate(part['bullets'][spec['points']['skip']:], start=1):
+        text = re.sub(r'^•\s*', '', b)
+        row = {'id': f'sentence-{n}', 'kind': 'point', 'verbatim': text, 'marks': part['marks']}
+        if n == 1:
+            row['contextNote'] = '\n'.join(context)
+        rows.append(row)
+    return rows
+
+
+def practice(spec, used):
+    notes = list(spec.get('practice', []))
+    graded = [(p, g) for p, g in used if g]
+    if graded:
+        notes.append(PRACTICE_TWO if any(p['times'] > 1 for p, _ in graded) else PRACTICE_ONE)
+    return notes
+
+
+def build(year):
+    sit = json.load(open(os.path.join(SITTINGS, f'{year}.json')))
+    printed = leaves(year)
+    pform = paper_form(year)
+    parts = scheme_parts(year)
+    gs = grids(year)
+    by_key = {p['key']: p for p in parts}
+    refusals = []
+    if len(by_key) != len(parts):
+        refusals.append('the scheme names a part twice')
+    # Each grid belongs to the last part heading before it.
+    grid_of = {}
+    for g in gs:
+        before = [p for p in parts if p['page'] <= g['page']]
+        owner = before[-1]['key'] if before else None
+        if owner in grid_of:
+            refusals.append(f'two grids under part {owner}')
+        grid_of[owner] = g
+        if before and (g['top'] != before[-1]['marks'] or g['times'] != before[-1]['times']):
+            refusals.append(f'part {owner}: grid marks {g["top"]} x {g["times"]}, heading {before[-1]["head"]}')
+        covered = sorted(m for c in g['cols'] if c['marks'] for m in c['marks'])
+        if covered != list(range(g['top'] + 1)):
+            refusals.append(f'part {owner}: grid bands cover {covered}')
+    known = set(topics())
+    cards, seen, used_parts, per_q = [], [], [], {}
+    for spec in sit['cards']:
+        q, cparts = spec['q'], spec['parts']
+        cid, ref = card_id(year, q, cparts), card_ref(year, q, cparts)
+        for p in cparts or ['']:
+            if (q, p) not in printed:
+                refusals.append(f'{cid}: Q{q}{paren(p)} is not a printed part')
+            seen.append((q, p))
+        qtext = '\n'.join(spec['text'])
+        for line in spec['text']:
+            if not norm(line) or norm(line) not in pform:
+                refusals.append(f'{cid}: not in the paper: {line[:90]}')
+        used = []
+        for key in spec['scheme']:
+            if key not in by_key:
+                refusals.append(f'{cid}: the scheme has no part {key}')
+                continue
+            used_parts.append(key)
+            part = by_key[key]
+            if part['q'] != q:
+                refusals.append(f'{cid}: scheme part {key} is not Q{q}')
+            if not part['criteriaHead'] or not part['criteria']:
+                refusals.append(f'{cid}: part {key} has no marking criteria')
+            used.append((part, grid_of.get(key)))
+        graded = [g for _, g in used if g]
+        if graded and len(graded) != len(used):
+            refusals.append(f'{cid}: a card mixes graded and listed parts')
+        total = sum(p['marks'] * p['times'] for p, _ in used)
+        per_q[q] = per_q.get(q, 0) + total
+        for t in [spec['topic']] + spec.get('also', []):
+            if t not in known:
+                refusals.append(f'{cid}: unknown topic {t}')
+        ask = next((l for l in spec['text'] if ASKS.match(l)), spec['text'][0])
+        card = {'id': cid, 'subjectId': SUBJECT, 'year': year, 'level': 'common', 'section': f'Q{q}', 'questionRef': ref,
+                'topicId': spec['topic'], 'conceptId': f'{SUBJECT}-' + (spec.get('concept') or slug(re.sub(r'^\([a-z]+\) ', '', ask))),
+                'questionText': qtext}
+        srcs = [source_material(year, sit['questions'][str(q)]['sources'][s]) for s in spec.get('sources', [])]
+        if srcs:
+            card['sourceMaterial'] = srcs[0]
+        if len(srcs) > 1:
+            card['additionalSourceMaterials'] = srcs[1:]
+        pages = sorted({p['page'] for p, _ in used} | {g['page'] for _, g in used if g})
+        if graded:
+            criteria = [c for p, g in used for c in criteria_for(p, g)]
+            card.update({'kind': 'rubric', 'totalMarks': total,
+                         'rubric': {'system': 'french', 'taskRequirements': [], 'criteria': criteria,
+                                    'markingGuideNote': '', 'practiceNotes': practice(spec, used)},
+                         'schemePages': pages})
+        else:
+            rows = [r for p, _ in used for r in answer_rows(spec, p)]
+            if sum(r['marks'] for r in rows) != total:
+                refusals.append(f'{cid}: rows total {sum(r["marks"] for r in rows)}, scheme {total}')
+            card.update({'kind': 'question', 'totalMarks': total, 'tariffModel': {'kind': 'fixed'}, 'rows': rows,
+                         'schemePages': pages})
+            if spec.get('practice'):
+                card['practiceNotes'] = list(spec['practice'])
+        if spec.get('also'):
+            card['additionalTopicIds'] = spec['also']
+        gates = ['paper-text-lift', 'scheme-text-lift', 'printed-tariff']
+        if len(cparts) > 1:
+            gates += ['wording-join', 'parts-joined']
+        card['qa'] = {'gates': gates, 'humanReviewedBy': 'agent-verified', 'humanReviewedAt': sit['reviewed']}
+        cards.append(card)
+    missing = sorted(printed - set(seen))
+    twice = sorted({k for k in seen if seen.count(k) > 1})
+    if missing:
+        refusals.append(f'printed parts with no card: {missing}')
+    if twice:
+        refusals.append(f'parts carded twice: {twice}')
+    unused = [k for k in by_key if k not in used_parts]
+    if unused or len(used_parts) != len(set(used_parts)):
+        refusals.append(f'scheme parts unused {unused} or used twice')
+    scheme_q = {}
+    for p in parts:
+        scheme_q[p['q']] = scheme_q.get(p['q'], 0) + p['marks'] * p['times']
+    for q, m in sorted(scheme_q.items()):
+        if per_q.get(q) != m:
+            refusals.append(f'Q{q}: cards total {per_q.get(q)}, scheme {m}')
+    if sum(per_q.values()) != section_total(year):
+        refusals.append(f'cards total {sum(per_q.values())}, the scheme\'s sections {section_total(year)}')
+    return sit, cards, gs, refusals
+
+
+def update_tags(year, cards):
+    langs = [lang for lang in ('ev', 'iv')
+             if os.path.exists(os.path.join(ROOT, f'paper-trail-corpus/exampapers/{year}/{FILEID[lang]}.pdf'))]
+    tags = [t for t in json.load(open(TAGS)) if not (t['year'] == year and t['lang'] in langs)]
+    for lang in langs:
+        entry = {'subjectId': SUBJECT, 'level': 'common', 'lang': lang, 'year': year,
+                 'fileid': f'{FILEID[lang]}.pdf', 'paperKey': 'single', 'q': []}
+        for q in sorted({int(c['section'][1:]) for c in cards}):
+            counts = {}
+            for c in cards:
+                if c['section'] == f'Q{q}':
+                    for t in [c['topicId']] + c.get('additionalTopicIds', []):
+                        counts[t] = counts.get(t, 0) + (2 if t == c['topicId'] else 1) * c['totalMarks']
+            ranked = sorted(counts, key=lambda t: (-counts[t], t))
+            item = {'n': str(q), 'primary': ranked[0]}
+            if len(ranked) > 1:
+                item['secondary'] = ranked[1]
+            entry['q'].append(item)
+        tags.append(entry)
+    tags.sort(key=lambda t: (t['year'], t['lang']))
+    return tags
+
+
+def update_filings(year, cards):
+    if os.path.exists(FILINGS):
+        fil = json.load(open(FILINGS))
+    else:
+        fil = {'v': 1, 'subject': SUBJECT,
+               'headingSource': f'curriculum.ts {SUBJECT} outline (Junior Cycle Religious Education: the learning outcomes of the specification)',
+               'groups': [{'id': f'{SUBJECT}-common', 'level': 'common', 'label': 'Common Level', 'topics': topics()}],
+               'asks': {}}
+    for group in fil['groups']:
+        group['topics'] = topics()
+    # File exactly the cards the deck build kept: a card the build dropped is not an ask the Atlas can show.
+    built = set(re.findall(r'\bid: "([^"]+)"', open(BUILT).read())) if os.path.exists(BUILT) else set()
+    fil['asks'] = {k: v for k, v in fil['asks'].items() if int(k.split('-')[3]) != year}
+    for c in cards:
+        if c['id'] in built:
+            fil['asks'][c['id']] = [[c['topicId']] + c.get('additionalTopicIds', []), 'r1']
+    fil['asks'] = dict(sorted(fil['asks'].items()))
+    return fil
+
+
+def dump(obj):
+    return json.dumps(obj, ensure_ascii=False, indent=1) + '\n'
+
+
+def main():
+    year = int(sys.argv[1])
+    check = '--check' in sys.argv
+    sit, cards, gs, refusals = build(year)
+    md = md_with_readings(year, gs)
+    stale = md != open(scheme_md(year)).read()
+    if stale and check:
+        refusals.append('the scheme .md lacks the current grid readings: run without --check')
+    for r in refusals:
+        print('REFUSED', r)
+    print(f'{year}: {len(cards)} cards, {sum(c["totalMarks"] for c in cards)} marks, {len(gs)} grids, {len(refusals)} refusals')
+    if refusals and not (stale and check and len(refusals) == 1):
+        sys.exit(1)
+    if check:
+        sys.exit(1 if refusals else 0)
+    if stale:
+        open(scheme_md(year), 'w').write(md)
+    old = json.load(open(DECK)) if os.path.exists(DECK) else []
+    deck = sorted([c for c in old if c['year'] != year] + cards, key=lambda c: (-c['year'], c['id']))
+    for path, obj in ((DECK, deck), (FILINGS, update_filings(year, cards)), (TAGS, update_tags(year, cards))):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, 'w') as f:
+            f.write(dump(obj) if path != TAGS else dump(obj).rstrip('\n'))
+    print('wrote', *(os.path.relpath(p, ROOT) for p in (DECK, FILINGS, TAGS)), '(and the grid readings)' if stale else '')
+
+
+if __name__ == '__main__':
+    main()

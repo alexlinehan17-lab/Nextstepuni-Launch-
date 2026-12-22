@@ -553,6 +553,9 @@ JUNIOR_SUBJECTS = {
     # Section B Questions 16-18 with (a)-(c) and (i)-(iv), numbered straight
     # through; the merged walker reads every part (2026: 42 printed parts).
     'jc-business-studies': {'mode': 'merged'},
+    # One Common Level paper in Sections A, B and C, Questions 1-15 numbered
+    # straight through, with lettered parts (2026 Q6(a) has romans).
+    'jc-religious-education': {'mode': 'merged'},
 }
 
 

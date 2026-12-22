@@ -13502,31 +13502,143 @@ export const CURRICULUM: CurriculumSubject[] = [
     "strands": [
       {
         "id": "jc-religious-education-0",
-        "name": "Beliefs, Faith & Sacred Texts",
+        "name": "Expressing beliefs",
         "subtopics": [
           {
-            "id": "jc-religious-education-0-0",
-            "name": "Faith, beliefs, sacred texts & founders"
+            "id": "jc-religious-education-0-1",
+            "name": "Key religious beliefs of the five major world religions found in Ireland today"
+          },
+          {
+            "id": "jc-religious-education-0-2",
+            "name": "Two communities of faith in the locality or region"
+          },
+          {
+            "id": "jc-religious-education-0-3",
+            "name": "Engaging with a faith community: how beliefs influence day-to-day life"
+          },
+          {
+            "id": "jc-religious-education-0-4",
+            "name": "How Christianity has contributed to Irish culture and heritage"
+          },
+          {
+            "id": "jc-religious-education-0-5",
+            "name": "Religious themes in contemporary culture: art, music, literature or film"
+          },
+          {
+            "id": "jc-religious-education-0-6",
+            "name": "Expressing religious belief in rituals, places of worship and sacred spaces"
+          },
+          {
+            "id": "jc-religious-education-0-7",
+            "name": "The significance of non-religious rituals and celebrations"
+          },
+          {
+            "id": "jc-religious-education-0-8",
+            "name": "The role of prayer in the lives of people of faith"
+          },
+          {
+            "id": "jc-religious-education-0-9",
+            "name": "The development of a sacred text and its significance for believers"
+          },
+          {
+            "id": "jc-religious-education-0-10",
+            "name": "Dialogue between and within major world religions for peace and reconciliation"
+          },
+          {
+            "id": "jc-religious-education-0-11",
+            "name": "Organisations promoting justice, peace and reconciliation, and their founding vision"
+          },
+          {
+            "id": "jc-religious-education-0-12",
+            "name": "How people express and live out their beliefs, religious or otherwise"
           }
         ]
       },
       {
         "id": "jc-religious-education-1",
-        "name": "Communities, Worship & Ritual",
+        "name": "Exploring questions",
         "subtopics": [
           {
-            "id": "jc-religious-education-1-0",
-            "name": "Communities, worship, ritual & pilgrimage"
+            "id": "jc-religious-education-1-1",
+            "name": "Artistic, architectural or archaeological evidence of the search for meaning and purpose"
+          },
+          {
+            "id": "jc-religious-education-1-2",
+            "name": "Religious and non-religious responses to big questions about the meaning of life"
+          },
+          {
+            "id": "jc-religious-education-1-3",
+            "name": "Religious and non-religious narratives of creation and the natural world"
+          },
+          {
+            "id": "jc-religious-education-1-4",
+            "name": "The understanding of the Divine in two major world religions"
+          },
+          {
+            "id": "jc-religious-education-1-5",
+            "name": "A biography of a founder or early followers of a major world religion"
+          },
+          {
+            "id": "jc-religious-education-1-6",
+            "name": "A timeline of one major world religion: key people, expansion and challenge"
+          },
+          {
+            "id": "jc-religious-education-1-7",
+            "name": "Religious teachings addressing an issue of concern for the world today"
+          },
+          {
+            "id": "jc-religious-education-1-8",
+            "name": "Individuals or groups in two major world religions who lived out their beliefs"
+          },
+          {
+            "id": "jc-religious-education-1-9",
+            "name": "How the faith of a believer can change at different stages in life"
+          },
+          {
+            "id": "jc-religious-education-1-10",
+            "name": "How people respond to questions of meaning, purpose and relationships"
           }
         ]
       },
       {
         "id": "jc-religious-education-2",
-        "name": "Morality & Values",
+        "name": "Living our values",
         "subtopics": [
           {
-            "id": "jc-religious-education-2-0",
-            "name": "Morality, values & living a good life"
+            "id": "jc-religious-education-2-1",
+            "name": "Sources of values and how they relate to everyday choices, relationships and responsibilities"
+          },
+          {
+            "id": "jc-religious-education-2-2",
+            "name": "What it means to be moral: influences on and sources of authority for moral decision-making"
+          },
+          {
+            "id": "jc-religious-education-2-3",
+            "name": "A moral code in two major world religions and moral decision-making"
+          },
+          {
+            "id": "jc-religious-education-2-4",
+            "name": "Living a morally good life in two major world religions and a non-religious world view"
+          },
+          {
+            "id": "jc-religious-education-2-5",
+            "name": "A moral decision-making process for an everyday situation"
+          },
+          {
+            "id": "jc-religious-education-2-6",
+            "name": "Debating a moral issue: two different viewpoints"
+          },
+          {
+            "id": "jc-religious-education-2-7",
+            "name": "Compassion, justice, peace and reconciliation in two major world religions"
+          },
+          {
+            "id": "jc-religious-education-2-8",
+            "name": "Care for the earth in a major world religion"
+          },
+          {
+            "id": "jc-religious-education-2-9",
+            "name": "The norms, values and principles that inform decision-making and actions"
           }
         ]
       }
