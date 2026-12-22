@@ -1668,5 +1668,700 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-22"
   }
+ },
+ {
+  "id": "jc-music-2024-cl-q2-a-i-ii-iii-iv",
+  "subjectId": "jc-music",
+  "year": 2024,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2024 CL Q2(a)(i)–(iv)",
+  "topicId": "jc-music-1-5",
+  "conceptId": "jc-music-identify-meaning-following-terms-symbols",
+  "questionText": "Identify the meaning of the following terms and symbols:",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Terms and symbols",
+   "title": "The term and the three symbols printed for Question 2(a)(i)–(iv), each with its three choices",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.092,
+      0.089,
+      0.916,
+      0.606
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 16,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-i-ii-iii-iv-1",
+    "kind": "point",
+    "verbatim": "(i) — walking pace",
+    "marks": 4
+   },
+   {
+    "id": "q2-a-i-ii-iii-iv-2",
+    "kind": "point",
+    "verbatim": "(ii) — repeat this section",
+    "marks": 4
+   },
+   {
+    "id": "q2-a-i-ii-iii-iv-3",
+    "kind": "point",
+    "verbatim": "(iii) — short and detached",
+    "marks": 4
+   },
+   {
+    "id": "q2-a-i-ii-iii-iv-4",
+    "kind": "anyN",
+    "verbatim": "(iv)",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 4,
+     "options": [
+      "hold for the full value of the note",
+      "strong and accented"
+     ],
+     "optionMarks": [
+      4,
+      2
+     ],
+     "optionOf": [
+      null,
+      null
+     ]
+    },
+    "contextNote": "Allow 2 marks for Strong and accented."
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 1 is played three times for part (a). Each answer is the meaning of a printed term or symbol, so it needs no recording."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2024-cl-q3-c-i-ii-iii",
+  "subjectId": "jc-music",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(c)(i)–(iii)",
+  "topicId": "jc-music-1-5",
+  "conceptId": "jc-music-name-four-notes-score-three-these",
+  "questionText": "(i) Name the four notes at X on the score.\n(ii) Three of these notes form the chord of:\nA minor D major G major\n(iii) Name one note at X which is not part of this chord.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Score",
+   "title": "Man in the Mirror, bars 1–4, with the four notes under X, printed with Question 3(c)",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.092,
+      0.131,
+      0.916,
+      0.404
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 11,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-c-i-ii-iii-1",
+    "kind": "point",
+    "verbatim": "Note 1 — B",
+    "marks": 1
+   },
+   {
+    "id": "q3-c-i-ii-iii-2",
+    "kind": "point",
+    "verbatim": "Note 2 — D",
+    "marks": 1
+   },
+   {
+    "id": "q3-c-i-ii-iii-3",
+    "kind": "point",
+    "verbatim": "Note 3 — E",
+    "marks": 1
+   },
+   {
+    "id": "q3-c-i-ii-iii-4",
+    "kind": "point",
+    "verbatim": "Note 4 — G",
+    "marks": 1
+   },
+   {
+    "id": "q3-c-i-ii-iii-5",
+    "kind": "point",
+    "verbatim": "G major",
+    "marks": 4
+   },
+   {
+    "id": "q3-c-i-ii-iii-6",
+    "kind": "point",
+    "verbatim": "Note name — E",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 2 is played once only for part (c). The answer here can be read from the printed score."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2024-cl-q3-f",
+  "subjectId": "jc-music",
+  "year": 2024,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2024 CL Q3(f)",
+  "topicId": "jc-music-1-4",
+  "conceptId": "jc-music-composing-insert-suitable-chord-symbols-six",
+  "questionText": "Composing Task\nInsert suitable chord symbols in the six empty boxes provided.\nDo not repeat the same chord in adjacent boxes.\nDo not use Roman numerals.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Big Yellow Taxi",
+   "title": "Big Yellow Taxi: the score with its six empty chord boxes, and the chord bank grid, printed with Question 3(f)",
+   "pages": [
+    14,
+    15
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.092,
+      0.243,
+      0.916,
+      0.727
+     ]
+    },
+    {
+     "p": 15,
+     "r": [
+      0.092,
+      0.101,
+      0.916,
+      0.423
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 30,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-f-1",
+    "kind": "anyN",
+    "verbatim": "Box 1",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "F",
+      "Dm",
+      "Am",
+      "B °"
+     ],
+     "optionMarks": [
+      5,
+      3,
+      3,
+      3
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null
+     ]
+    },
+    "contextNote": "5 marks per suitable chord\nWhere a chord is repeated in adjacent boxes award the higher scoring chord.\nWhere the root of a chord is correct but the suffix is missing: 0 marks\nAllow 2 marks for each chord awarded 5 that is notated in Roman Numerals.\nAllow 1 mark for each chord awarded 3 or 1 that is notated in Roman Numerals.\nChords must be fully correct to be awarded this mark. Roman numeral notation must be completely accurate: Upper case for major chords (i.e. no dots on the “I”s);Lower case for minor chords (i.e. dots on the “i”s)."
+   },
+   {
+    "id": "q3-f-2",
+    "kind": "anyN",
+    "verbatim": "Box 2",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "C",
+      "Em",
+      "Am",
+      "G"
+     ],
+     "optionMarks": [
+      5,
+      5,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   {
+    "id": "q3-f-3",
+    "kind": "anyN",
+    "verbatim": "Box 3",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "F",
+      "Am",
+      "C",
+      "Dm"
+     ],
+     "optionMarks": [
+      5,
+      5,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   {
+    "id": "q3-f-4",
+    "kind": "anyN",
+    "verbatim": "Box 4",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "Dm",
+      "F",
+      "Am",
+      "G"
+     ],
+     "optionMarks": [
+      5,
+      1,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   {
+    "id": "q3-f-5",
+    "kind": "anyN",
+    "verbatim": "Box 5",
+    "marks": null,
+    "group": {
+     "claimMax": 1,
+     "perOption": 5,
+     "options": [
+      "G",
+      "G7"
+     ]
+    },
+    "contextNote": "The last two chords must be G or G7 and C.\nThese chords are marked independently, therefore 5m each."
+   },
+   {
+    "id": "q3-f-6",
+    "kind": "point",
+    "verbatim": "Box 6 — C",
+    "marks": 5
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "practiceNotes": [
+   "Box 1 to Box 6 are the six empty boxes in the order the score prints them, numbered as the scheme's picture of the answer numbers them."
+  ],
+  "figureKey": "jc-music-2024-CL-scheme-q3-f",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2024-cl-q5-a",
+  "subjectId": "jc-music",
+  "year": 2024,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2024 CL Q5(a)",
+  "topicId": "jc-music-2-6",
+  "conceptId": "jc-music-explain-term-ostinato",
+  "questionText": "Explain the term ostinato.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-a-1",
+    "kind": "criterion",
+    "verbatim": "Answer —\na repeated [accompaniment] pattern (that can be rhythmic/harmonic/or melodic) that is maintained continually throughout a piece of music\na continuous/repeated musical idea/pattern/motif",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "contextNote": "Up to 4 marks for correct explanation of the term ostinato.\nAny other valid answer"
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 1 is played three times for part (a). The scheme's answer explains the term without the excerpt, so the answer here needs no recording."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2024-cl-q5-c-i-ii",
+  "subjectId": "jc-music",
+  "year": 2024,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2024 CL Q5(c)(i)–(ii)",
+  "topicId": "jc-music-1-1",
+  "conceptId": "jc-music-composing-have-been-asked-compose-theme",
+  "questionText": "Composing Task\nYou have been asked to compose a theme for a school sports event. Your music teacher has provided you with the first bar to get you started.\n(i) Compose your own melody in the key of D major to complete a four-bar theme.\n(ii) End on the keynote/doh.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Score",
+   "title": "The given first bar in D major, and the empty bars 2–4, printed with Question 5(c)",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.092,
+      0.267,
+      0.916,
+      0.534
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "rubric",
+  "totalMarks": 28,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "melody",
+     "label": "Quality of melody and rhythm.",
+     "maxMarks": 28,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ],
+     "guidance": [
+      "Clarifications",
+      "1. Melodies must be excellent in all respects (shape, flow, sense of direction) to be considered in the top band.",
+      "2. A minor error in rhythm does not imply a melody cannot be in the excellent band.",
+      "Following on from this:",
+      "a. Melodies that do not end on doh cannot be considered as excellent (sense of direction not excellent) and cannot be in the top band.",
+      "b. Melodies that have a limited range cannot be considered as excellent (sense of shape and sense of direction not excellent) and so cannot be in the top band."
+     ],
+     "bands": [
+      {
+       "label": "Excellent shape, flow, sense of key and sense of direction in melody",
+       "marks": [
+        25,
+        26,
+        27,
+        28
+       ],
+       "guidance": [
+        "Excellent rhythm."
+       ]
+      },
+      {
+       "label": "Very good shape, flow, sense of key and sense of direction in melody",
+       "marks": [
+        20,
+        21,
+        22,
+        23,
+        24
+       ],
+       "guidance": [
+        "Very good rhythm."
+       ]
+      },
+      {
+       "label": "Good shape, flow, sense of key and sense of direction in melody",
+       "marks": [
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "guidance": [
+        "Good rhythm."
+       ]
+      },
+      {
+       "label": "Fair shape, flow, sense of key and sense of direction in melody.",
+       "marks": [
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "guidance": [
+        "Fair rhythm."
+       ]
+      },
+      {
+       "label": "Poor shape, flow and sense of direction, poor sense of key.",
+       "marks": [
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "Poor rhythm."
+       ]
+      },
+      {
+       "label": "Little or no attempt, erratic melodic shape",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "Very poor rhythm."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Play or sing the given first bar and your three bars, then place them in the band whose descriptions fit them, and at a mark inside it."
+   ]
+  },
+  "schemePages": [
+   20,
+   21
+  ]
+ },
+ {
+  "id": "jc-music-2024-cl-q5-c-iii",
+  "subjectId": "jc-music",
+  "year": 2024,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2024 CL Q5(c)(iii)",
+  "topicId": "jc-music-3-10",
+  "conceptId": "jc-music-have-been-asked-compose-theme-school",
+  "questionText": "You have been asked to compose a theme for a school sports event.\n(iii) Describe one way that you could copyright your composition.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-c-iii-1",
+    "kind": "criterion",
+    "verbatim": "Answer —\nDocument your work (tangible form)\nRegister with a third party\nUse the © symbol, year of creation, name\nConsider legal counsel",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "contextNote": "Up to 4 marks for correct identification of one way you could copyright your composition.\nAllow 2 marks for IMRO"
+   }
+  ],
+  "schemePages": [
+   20
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2024-cl-q6-b-i-ii",
+  "subjectId": "jc-music",
+  "year": 2024,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2024 CL Q6(b)(i)–(ii)",
+  "topicId": "jc-music-2-8",
+  "conceptId": "jc-music-line-ends-chord-progression-cadence-forms",
+  "questionText": "(i) Line 1 ends with the chord progression V–I. The cadence this forms is\nperfect plagal imperfect interrupted\n(ii) Line 2 ends with the chord progression I–V. The cadence this forms is\nperfect plagal imperfect interrupted",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-b-i-ii-1",
+    "kind": "point",
+    "verbatim": "(i) — perfect",
+    "marks": 4
+   },
+   {
+    "id": "q6-b-i-ii-2",
+    "kind": "point",
+    "verbatim": "(ii) — imperfect",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   23
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 2 is played three times for part (b). Each answer names the cadence the printed chord progression forms, so it needs no recording."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
  }
 ]

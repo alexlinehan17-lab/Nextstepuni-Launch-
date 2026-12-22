@@ -618,19 +618,19 @@
     "refsHash": "4eb3afd95de2f819"
   },
   "jc-music": {
-    "cards": 20,
-    "contentHash": "60e08b0aca8b7d53",
-    "coveragePct": 14.1,
-    "covered": 32,
+    "cards": 27,
+    "contentHash": "ad587c2ca8df0112",
+    "coveragePct": 19.8,
+    "covered": 46,
     "excluded": 0,
-    "leaves": 227,
-    "open": 195,
+    "leaves": 232,
+    "open": 186,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "b81de7ae29204de7"
     },
-    "refsHash": "3c2064fecf40af86"
+    "refsHash": "400a732e1669e3bb"
   },
   "jc-science": {
     "cards": 369,

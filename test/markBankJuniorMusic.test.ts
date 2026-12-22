@@ -40,6 +40,7 @@ const sitting = (year: number): { waiting: Waiting[] } => JSON.parse(
 const SITTINGS: Record<number, { cards: number; carded: number[]; listening: number; doubt: number }> = {
   2026: { cards: 9, carded: [4, 30, 33, 0, 32, 8], listening: 173, doubt: 0 },
   2025: { cards: 11, carded: [8, 19, 38, 37, 14, 0], listening: 164, doubt: 0 },
+  2024: { cards: 7, carded: [0, 16, 41, 0, 36, 8], listening: 179, doubt: 0 },
 };
 
 describe('Junior Cycle Music deck', () => {
@@ -80,6 +81,35 @@ describe('Junior Cycle Music deck', () => {
     expect(rows.map(row => (row.group ? row.group.optionMarks ?? row.group.perOption : row.marks))).toEqual([5, [5, 5, 2], [5, 2, 2], 5, 5, 5]);
     expect(rows.map(row => row.group ? row.group.perOption * row.group.claimMax : row.marks)).toEqual([5, 5, 5, 5, 5, 5]);
     expect(card.figureKey).toBe('jc-music-2026-CL-scheme-q2-c');
+  });
+
+  // 2024 Q3(f): six chord boxes at 5 marks each; the scheme gives 3 or 1 for some chords, and the last two boxes are
+  // marked independently. 2024 Q2(a)(iv): the line below the note means "hold for the full value of the note" (4); the
+  // scheme allows 2 for "strong and accented".
+  it('2024 Q3(f) marks each chord box, and Q2(a)(iv) its 2-mark answer, as the scheme does', () => {
+    const card = authored.find(c => c.id === 'jc-music-2024-cl-q3-f')!;
+    const rows = card.rows!;
+    expect(rows.map(row => row.verbatim.split(' — ')[0])).toEqual(['Box 1', 'Box 2', 'Box 3', 'Box 4', 'Box 5', 'Box 6']);
+    expect(rows.map(row => (row.group ? row.group.optionMarks ?? row.group.perOption : row.marks)))
+      .toEqual([[5, 3, 3, 3], [5, 5, 1, 1], [5, 5, 1, 1], [5, 1, 1, 1], 5, 5]);
+    expect(rows.map(row => row.group ? row.group.perOption * row.group.claimMax : row.marks)).toEqual([5, 5, 5, 5, 5, 5]);
+    expect(card.figureKey).toBe('jc-music-2024-CL-scheme-q3-f');
+    const terms = authored.find(c => c.id === 'jc-music-2024-cl-q2-a-i-ii-iii-iv')!;
+    const last = terms.rows!.at(-1)!;
+    expect([last.verbatim, last.group?.options, last.group?.optionMarks])
+      .toEqual(['(iv)', ['hold for the full value of the note', 'strong and accented'], [4, 2]]);
+    expect(terms.totalMarks).toBe(16);
+  });
+
+  // 2024 Q5(c): (i) composes the theme and (ii) ends it on the keynote; the scheme marks the one melody in six bands of
+  // 0 to 28. (iii), how to copyright it, is its own card, answered without the melody.
+  it('2024 Q5(c) places the theme in bands that cover 0 to 28 once, with (iii) on its own card', () => {
+    const card = authored.find(c => c.id === 'jc-music-2024-cl-q5-c-i-ii')!;
+    expect(card.rubric?.system).toBe('french');
+    const [melody, ...rest] = card.rubric!.criteria;
+    expect([melody.maxMarks, rest.length]).toEqual([28, 0]);
+    expect(melody.bands!.flatMap(band => band.marks).sort((a, b) => a - b)).toEqual(Array.from({ length: 29 }, (_, i) => i));
+    expect(authored.find(c => c.id === 'jc-music-2024-cl-q5-c-iii')!.totalMarks).toBe(4);
   });
 
   // 2026 Q5(c): the composed phrase is placed in the scheme's six bands of 0 to 28, and (ii), which asks about the
@@ -146,11 +176,12 @@ describe('Junior Cycle Music deck', () => {
     const figures: Record<string, { src: string; md5: string; solution?: boolean }> = JSON.parse(
       readFileSync(resolve(ROOT, 'components/MarkBank/figures-jc-music.json'), 'utf8'));
     expect(built.filter(card => 'figure' in card && card.figure).map(card => card.id).sort()).toEqual([
-      'jc-music-2025-cl-q2-a-i-ii-iii-iv-v', 'jc-music-2025-cl-q3-e', 'jc-music-2026-cl-q2-c', 'jc-music-2026-cl-q3-b-i-ii-iii',
+      'jc-music-2024-cl-q3-f', 'jc-music-2025-cl-q2-a-i-ii-iii-iv-v', 'jc-music-2025-cl-q3-e', 'jc-music-2026-cl-q2-c', 'jc-music-2026-cl-q3-b-i-ii-iii',
       'jc-music-2026-cl-q3-f', 'jc-music-2026-cl-q3-g-ii-iii-iv-v',
     ]);
     expect(Object.keys(figures).sort()).toEqual([
-      'jc-music-2025-CL-scheme-q2-a-i-a-ii-a-iii-a-iv-a-v', 'jc-music-2025-CL-scheme-q3-e', 'jc-music-2026-CL-scheme-q2-c',
+      'jc-music-2024-CL-scheme-q3-f', 'jc-music-2025-CL-scheme-q2-a-i-a-ii-a-iii-a-iv-a-v', 'jc-music-2025-CL-scheme-q3-e',
+      'jc-music-2026-CL-scheme-q2-c',
       'jc-music-2026-CL-scheme-q3-b-i-b-ii-b-iii', 'jc-music-2026-CL-scheme-q3-f', 'jc-music-2026-CL-scheme-q3-g-ii-g-iii-g-iv-g-v',
     ]);
     for (const [key, figure] of Object.entries(figures)) {

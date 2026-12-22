@@ -161,6 +161,14 @@ def summary(year, level=LEVEL):
         return nodes[key]
 
     printed = lines(year, level)
+
+    def boxed(pno, x, y):
+        # A roman set further in, inside a printed box, is an ask when words are printed on its line (2024 p7 Q2(a):
+        # "(i)" at x 113 beside "Andante", "(ii)" at x 334 in the next box on that line, "(iii)" beside "(the dot above
+        # the note)"). A label inside a score or figure has nothing on its line (2026 Q1(c) x 137, Q3(f) x 119).
+        return x > ROMAN_X[1] and any(p == pno and abs(yy - y) <= 3 and xx != x and not ROMAN.match(t)
+                                      and re.search(r'[A-Za-z]{2,}', t) for p, xx, yy, _, t in printed)
+
     for pno, x, y, bold, text in printed:
         if q is not None and text.startswith(END):
             break
@@ -180,7 +188,10 @@ def summary(year, level=LEVEL):
             else:
                 pending.append(text)   # introduces the letter (or roman) printed after it
             continue
-        if INSTRUCTION.match(text) or pending and is_ask(x, text):
+        # A part letter printed on one line with its ask (2024 p5 "(c) Select the correct statement ...") opens its
+        # part, even right after an excerpt heading: it is never the heading's own line.
+        marker = bold and x < LEFT and LETTER.match(text)
+        if INSTRUCTION.match(text) or pending and is_ask(x, text) and not marker:
             pending.append(text)       # "• You have eight minutes to answer (c)." and an excerpt's own lines
             continue
         m = LETTER.match(text)
@@ -198,7 +209,7 @@ def summary(year, level=LEVEL):
                     nodes[(q, letter, roman)]['text'].append(rest)
             continue
         m = ROMAN.match(text)
-        if bold and m and (ROMAN_X[0] <= x <= ROMAN_X[1] or x < LEFT):
+        if bold and m and (ROMAN_X[0] <= x <= ROMAN_X[1] or x < LEFT or boxed(pno, x, y)):
             if letter and (q, letter) in example and not any(k[:2] == (q, letter) and k[2] for k in order) \
                     and m.group(1) == 'i' and (q, letter, 'example') not in nodes:
                 nodes[(q, letter, 'example')] = {'page': pno, 'text': []}   # the completed example row
