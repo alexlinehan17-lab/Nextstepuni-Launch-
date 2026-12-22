@@ -47,6 +47,42 @@
    "The line PQ is tangent to the ellipse at point P on the curve."
   ]
  },
+ "_stemPictures": "For each sentence of an introduction that points at a picture, in order, the picture it is about (null: it points at none). A card that does not carry that picture leaves the sentence out (desk ruling, 22 Dec 2026).",
+ "stemPictures": {
+  "q1b": [
+   "1b-draw"
+  ],
+  "q1c": [
+   "1c-photo",
+   "1c-draw"
+  ],
+  "q2a": [
+   "2a"
+  ],
+  "q2b": [
+   "2b"
+  ],
+  "q2c": [
+   "2c-photo"
+  ],
+  "q3": [
+   "3-model",
+   "3-model"
+  ],
+  "q3d": [
+   "3d-photo",
+   "3d-draw"
+  ],
+  "q3e": [
+   "3e"
+  ],
+  "q5c": [
+   "5c-logo"
+  ],
+  "q6d": [
+   "6d-rocket"
+  ]
+ },
  "tickGrids": {
   "5": {
    "ink": "dark",

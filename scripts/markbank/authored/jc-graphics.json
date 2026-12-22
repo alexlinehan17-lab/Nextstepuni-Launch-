@@ -6089,7 +6089,7 @@
   "topicId": "jc-graphics-2-10",
   "conceptId": "jc-graphics-naming-truncated-solids",
   "questionText": "(i) Fill in the missing word in the sentence below.\nThe pen holder is a truncated square-based ______________.",
-  "stem": "A company sells a range of office supplies and equipment.\n\nThe image across shows a pen holder.\nShown below is the plan and incomplete elevation of a similar pen holder.",
+  "stem": "A company sells a range of office supplies and equipment.\n\nThe image across shows a pen holder.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",
@@ -6550,7 +6550,7 @@
   "topicId": "jc-graphics-1-12",
   "conceptId": "jc-graphics-dividing-a-line-into-equal-parts",
   "questionText": "Shown below is a design for a helicopter landing pad.\nThe outline of a similar pad is also shown.\nDivide the line AB into 5 equal parts and complete the drawing of the landing pad.\nShow all constructions clearly.",
-  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe body of the helicopter is based on an ellipse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",
@@ -6651,7 +6651,7 @@
   "topicId": "jc-graphics-2-13",
   "conceptId": "jc-graphics-surface-development-of-a-rectangular-prism",
   "questionText": "The 3D image on the right below shows the packaging for the toy helicopter.\nShown below is the elevation, end view, and incomplete surface development of the packaging.\nComplete the surface development of the packaging.",
-  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe body of the helicopter is based on an ellipse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",
@@ -6775,7 +6775,7 @@
    "Half the minor axis",
    "The major axis"
   ],
-  "stem": "The image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+  "stem": "The body of the helicopter is based on an ellipse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",
@@ -6833,7 +6833,7 @@
   "topicId": "jc-graphics-1-12",
   "conceptId": "jc-graphics-tangent-to-an-ellipse",
   "questionText": "(ii) Construct a tangent to the ellipse at point P.",
-  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe body of the helicopter is based on an ellipse.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",
@@ -6900,7 +6900,7 @@
   "topicId": "jc-graphics-1-12",
   "conceptId": "jc-graphics-ellipse-from-minor-axis-and-foci",
   "questionText": "(i) The length of the minor axis BD, the focal points F₁ and F₂ and the position of the major axis are given below.\nFind the length of the major axis and draw the ellipse.\n(ii) Using the dimensions given, complete the drawing of the helicopter.",
-  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.\n\nShown on the right is a dimensioned drawing of the toy helicopter.\nThe curve ABCD is an ellipse.\nBD is the minor axis and F₁ and F₂ are the focal points of the ellipse.\nOT is a tangent to the circle.",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe body of the helicopter is based on an ellipse.\n\nShown on the right is a dimensioned drawing of the toy helicopter.\nThe curve ABCD is an ellipse.\nBD is the minor axis and F₁ and F₂ are the focal points of the ellipse.\nOT is a tangent to the circle.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",
@@ -10577,7 +10577,6 @@
   "topicId": "jc-graphics-1-12",
   "conceptId": "jc-graphics-dividing-a-line-into-equal-parts",
   "questionText": "The camera has WiFi connectivity for uploading videos.\nThe drawing across shows a logo for a wireless connection.\nDivide the line AB into 5 equal parts and complete the drawing of the wireless logo below.\nShow all constructions clearly.",
-  "stem": "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",
@@ -10678,7 +10677,6 @@
   "topicId": "jc-graphics-1-12",
   "conceptId": "jc-graphics-logo-on-a-regular-hexagon",
   "questionText": "The camera has Bluetooth connectivity to enable it to connect to other devices.\nShown on the right is the outline drawing of the Bluetooth symbol, based on a regular hexagon.\nComplete the drawing of the Bluetooth symbol below.",
-  "stem": "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",
@@ -10787,7 +10785,7 @@
   "topicId": "jc-graphics-1-9",
   "conceptId": "jc-graphics-indexing-and-true-length",
   "questionText": "(i) Complete the indexing of the elevation from the plan.\n(ii) Find the true length of the leg oa.",
-  "stem": "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.\n\nShown on the right is the action camera mounted on a tripod.\nThe tripod is based on a triangular-based pyramid.\nShown below is the outline elevation and plan of a similar tripod.",
+  "stem": "Shown on the right is the action camera mounted on a tripod.\nThe tripod is based on a triangular-based pyramid.\nShown below is the outline elevation and plan of a similar tripod.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",
@@ -10890,7 +10888,7 @@
   "topicId": "jc-graphics-1-9",
   "conceptId": "jc-graphics-orthographic-views-and-true-shape",
   "questionText": "(i) An elevation in the direction of arrow A.\n(ii) A plan projected from the elevation.\n(iii) An end view in the direction of arrow B.\n(iv) Determine the true shape of surface S.",
-  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nShown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.\n\nThe image below shows the design of a similar action camera.\nDraw:",
+  "stem": "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image below shows the design of a similar action camera.\nDraw:",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Drawing",

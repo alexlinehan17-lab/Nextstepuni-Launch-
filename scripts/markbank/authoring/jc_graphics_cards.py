@@ -163,6 +163,31 @@ def part_key(lf):
     return '-'.join(x for x in (lf['label'], lf['roman']) if x)
 
 
+# A sentence of a question's introduction that points at a picture ("Shown below is a 3D model of an action camera.",
+# "The image across shows a toy helicopter packaged for display."). The sitting's stemPictures names, for each such
+# sentence of an introduction in order, the picture it is about (null: it points at no picture, as "complete the
+# sentences below"). A card that does not carry that picture leaves the sentence out and keeps the introduction's other
+# printed sentences (the desk's rule, 22 Dec 2026: an introduction never points at something the card does not show).
+POINTS = re.compile(r'\bshown\b|\bshows?\b|\bopposite\b|\bbelow\b|\babove\b|\bacross\b', re.I)
+
+
+def carries(qs, spec, pic):
+    """The card shows the named picture: it carries it, or the same printed picture (same page and box) under
+    another name (2023 Q1(b)(ii)'s clock to measure is the clock Q1(b)(i) shows)."""
+    named = qs['sources'][pic]
+    return any(s == pic or (qs['sources'][s]['p'], qs['sources'][s]['box']) == (named['p'], named['box'])
+               for s in spec['sources'])
+
+
+def intro_lines(sit, qs, spec, key):
+    lines, pics = sit['stems'][key], sit.get('stemPictures', {}).get(key, [])
+    pointing = [line for line in lines if POINTS.search(line)]
+    if len(pics) != len(pointing):
+        return lines
+    keep = {line for line, pic in zip(pointing, pics) if pic is not None and not carries(qs, spec, pic)}
+    return [line for line in lines if line not in keep]
+
+
 def paren(p):
     return ''.join(f'({x})' for x in p.split('-') if x)
 
@@ -250,7 +275,18 @@ def build(year):
         # The paper's general instructions first, each on its own line, then a gap and the question's own lead-in,
         # one printed line to a line (stemText.ts keeps Graphics' breaks).
         groups = sorted(spec.get('stem', []), key=lambda k: k != 'given')
-        stem = [line for key in groups for line in sit['stems'][key]]
+        for key in groups:
+            pointing = [line for line in sit['stems'][key] if POINTS.search(line)]
+            pics = sit.get('stemPictures', {}).get(key, [])
+            if len(pics) != len(pointing):
+                refusals.append(f'{cid}: the introduction {key} has {len(pointing)} sentence(s) pointing at a picture; '
+                                f'name each in stemPictures ({len(pics)} named)')
+            for pic in pics:
+                if pic is not None and pic not in qs['sources']:
+                    refusals.append(f'{cid}: stemPictures names {pic}, not a picture of Q{q}')
+        intro = {key: intro_lines(sit, qs, spec, key) for key in groups}
+        groups = [key for key in groups if intro[key]]
+        stem = [line for key in groups for line in intro[key]]
         for line in spec['text'] + stem:
             if not found(re.sub(r'^\([a-z]+\) ', '', line).lstrip('• '), pforms):
                 refusals.append(f'{cid}: not in the paper: {line[:90]}')
@@ -311,7 +347,7 @@ def build(year):
         if spec.get('choices'):
             card['questionChoices'] = spec['choices']
         if stem:
-            card['stem'] = '\n\n'.join('\n'.join(sit['stems'][key]) for key in groups)
+            card['stem'] = '\n\n'.join('\n'.join(intro[key]) for key in groups)
         srcs = [source_material(year, qs['sources'][s], paper) for s in spec['sources']]
         if srcs:
             # A part with no printed figure (2025 Q1(b), statements about a right cone) has no picture.

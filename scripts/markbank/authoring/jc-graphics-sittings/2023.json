@@ -26,6 +26,26 @@
    "The body of the submarine is based on an ellipse."
   ]
  },
+ "_stemPictures": "For each sentence of an introduction that points at a picture, in order, the picture it is about (null: it points at none). A card that does not carry that picture leaves the sentence out (desk ruling, 22 Dec 2026).",
+ "stemPictures": {
+  "q1b": [
+   "1b-clock"
+  ],
+  "q1c": [
+   "1c-photo",
+   "1c-draw"
+  ],
+  "q3": [
+   "3-machine",
+   "3-machine"
+  ],
+  "q3d": [
+   "3d"
+  ],
+  "q5": [
+   "5-sub"
+  ]
+ },
  "questions": {
   "1": {
    "schemeTotal": 41,

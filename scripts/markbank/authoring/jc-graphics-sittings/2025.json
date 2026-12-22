@@ -40,6 +40,30 @@
    "QRS is an arc."
   ]
  },
+ "_stemPictures": "For each sentence of an introduction that points at a picture, in order, the picture it is about (null: it points at none). A card that does not carry that picture leaves the sentence out (desk ruling, 22 Dec 2026).",
+ "stemPictures": {
+  "q1c": [
+   "1c-photo",
+   "1c-draw"
+  ],
+  "q3c": [
+   "3c"
+  ],
+  "q3f": [
+   "3f"
+  ],
+  "q4d": [
+   "4d-ball",
+   "4d-draw"
+  ],
+  "q5d": [
+   "5d-photo",
+   "5d-views"
+  ],
+  "q5e": [
+   "5e-logo"
+  ]
+ },
  "tickGrids": {
   "4": {
    "cols": {

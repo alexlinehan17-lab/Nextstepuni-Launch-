@@ -3569,7 +3569,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2024-cl-q3-d-i", topicId: "jc-graphics-2-10", conceptId: "jc-graphics-naming-truncated-solids",
     section: "Q3", questionRef: "2024 CL Q3(d)(i)",
-    stem: "A company sells a range of office supplies and equipment.\n\nThe image across shows a pen holder.\nShown below is the plan and incomplete elevation of a similar pen holder.",
+    stem: "A company sells a range of office supplies and equipment.\n\nThe image across shows a pen holder.",
     questionText: "(i) Fill in the missing word in the sentence below.\nThe pen holder is a truncated square-based ______________.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -3814,7 +3814,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2024-cl-q4-b", topicId: "jc-graphics-1-12", conceptId: "jc-graphics-dividing-a-line-into-equal-parts",
     section: "Q4", questionRef: "2024 CL Q4(b)",
-    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe body of the helicopter is based on an ellipse.",
     questionText: "Shown below is a design for a helicopter landing pad.\nThe outline of a similar pad is also shown.\nDivide the line AB into 5 equal parts and complete the drawing of the landing pad.\nShow all constructions clearly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
@@ -3882,7 +3882,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2024-cl-q4-c", topicId: "jc-graphics-2-13", conceptId: "jc-graphics-surface-development-of-a-rectangular-prism",
     section: "Q4", questionRef: "2024 CL Q4(c)",
-    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe body of the helicopter is based on an ellipse.",
     questionText: "The 3D image on the right below shows the packaging for the toy helicopter.\nShown below is the elevation, end view, and incomplete surface development of the packaging.\nComplete the surface development of the packaging.",
     tariffModel: {"kind":"fixed"}, totalMarks: 13,
     rows: [
@@ -3959,7 +3959,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2024-cl-q4-d-i", topicId: "jc-graphics-1-10", conceptId: "jc-graphics-focal-radii-of-an-ellipse",
     section: "Q4", questionRef: "2024 CL Q4(d)(i)",
-    stem: "The image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+    stem: "The body of the helicopter is based on an ellipse.",
     questionText: "(i) Using a ✔ indicate the correct answer to complete the following statement.\nThe sum of the Focal Radii |PF₁| + |PF₂| is equal to:\nHalf the major axis\nHalf the minor axis\nThe major axis",
     questionChoices: ["Half the major axis","Half the minor axis","The major axis"],
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
@@ -3995,7 +3995,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2024-cl-q4-d-ii", topicId: "jc-graphics-1-12", conceptId: "jc-graphics-tangent-to-an-ellipse",
     section: "Q4", questionRef: "2024 CL Q4(d)(ii)",
-    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe body of the helicopter is based on an ellipse.",
     questionText: "(ii) Construct a tangent to the ellipse at point P.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -4039,7 +4039,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2024 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2024-cl-q4-e-i-ii", topicId: "jc-graphics-1-12", conceptId: "jc-graphics-ellipse-from-minor-axis-and-foci",
     section: "Q4", questionRef: "2024 CL Q4(e)(i)–(ii)",
-    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image across shows a toy helicopter packaged for display.\nThe body of the helicopter is based on an ellipse.\n\nShown on the right is a dimensioned drawing of the toy helicopter.\nThe curve ABCD is an ellipse.\nBD is the minor axis and F₁ and F₂ are the focal points of the ellipse.\nOT is a tangent to the circle.",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe body of the helicopter is based on an ellipse.\n\nShown on the right is a dimensioned drawing of the toy helicopter.\nThe curve ABCD is an ellipse.\nBD is the minor axis and F₁ and F₂ are the focal points of the ellipse.\nOT is a tangent to the circle.",
     questionText: "(i) The length of the minor axis BD, the focal points F₁ and F₂ and the position of the major axis are given below.\nFind the length of the major axis and draw the ellipse.\n(ii) Using the dimensions given, complete the drawing of the helicopter.",
     tariffModel: {"kind":"fixed"}, totalMarks: 49,
     rows: [
@@ -6189,7 +6189,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2022-cl-q3-b", topicId: "jc-graphics-1-12", conceptId: "jc-graphics-dividing-a-line-into-equal-parts",
     section: "Q3", questionRef: "2022 CL Q3(b)",
-    stem: "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.",
     questionText: "The camera has WiFi connectivity for uploading videos.\nThe drawing across shows a logo for a wireless connection.\nDivide the line AB into 5 equal parts and complete the drawing of the wireless logo below.\nShow all constructions clearly.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
@@ -6257,7 +6256,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2022-cl-q3-c", topicId: "jc-graphics-1-12", conceptId: "jc-graphics-logo-on-a-regular-hexagon",
     section: "Q3", questionRef: "2022 CL Q3(c)",
-    stem: "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.",
     questionText: "The camera has Bluetooth connectivity to enable it to connect to other devices.\nShown on the right is the outline drawing of the Bluetooth symbol, based on a regular hexagon.\nComplete the drawing of the Bluetooth symbol below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
@@ -6333,7 +6331,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2022-cl-q3-d-i-ii", topicId: "jc-graphics-1-9", conceptId: "jc-graphics-indexing-and-true-length",
     section: "Q3", questionRef: "2022 CL Q3(d)(i)–(ii)",
-    stem: "Shown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.\n\nShown on the right is the action camera mounted on a tripod.\nThe tripod is based on a triangular-based pyramid.\nShown below is the outline elevation and plan of a similar tripod.",
+    stem: "Shown on the right is the action camera mounted on a tripod.\nThe tripod is based on a triangular-based pyramid.\nShown below is the outline elevation and plan of a similar tripod.",
     questionText: "(i) Complete the indexing of the elevation from the plan.\n(ii) Find the true length of the leg oa.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
@@ -6401,7 +6399,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Graphics 2022 Common Level — © State Examinations Commission.",
     id: "jc-graphics-2022-cl-q3-e-i-ii-iii-iv", topicId: "jc-graphics-1-9", conceptId: "jc-graphics-orthographic-views-and-true-shape",
     section: "Q3", questionRef: "2022 CL Q3(e)(i)–(iv)",
-    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nShown below is a 3D model of an action camera.\nAlso shown is a drawing of the LCD panel on the back surface of the camera which displays the power level, Bluetooth, and WiFi connection.\n\nThe image below shows the design of a similar action camera.\nDraw:",
+    stem: "All measurements are in millimetres\nThe graphics presented are not necessarily drawn to scale\n\nThe image below shows the design of a similar action camera.\nDraw:",
     questionText: "(i) An elevation in the direction of arrow A.\n(ii) A plan projected from the elevation.\n(iii) An end view in the direction of arrow B.\n(iv) Determine the true shape of surface S.",
     tariffModel: {"kind":"fixed"}, totalMarks: 53,
     rows: [

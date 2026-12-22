@@ -22,7 +22,7 @@ type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; stem?: string;
   rows: { verbatim: string; marks: number; permittedMarks?: number[]; ask?: boolean }[];
-  sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
+  sourceMaterial?: { title?: string; regions?: Region[] }; additionalSourceMaterials?: { title?: string; regions?: Region[] }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-graphics.json'), 'utf8'));
@@ -213,6 +213,51 @@ describe('Junior Cycle Graphics deck', () => {
       expect(edges[key], `${key}: run scripts/markbank/authoring/jc_graphics_edges.py`).toBeDefined();
       expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
     }
+  });
+
+  // An introduction never points at a picture the card does not show (the desk's rule, 22 Dec 2026). The sitting names,
+  // for every sentence of an introduction that points at a picture, the picture it is about; a card keeps the sentence
+  // only when it carries that picture, or the same printed picture under another name (2023 Q1(b)(ii)'s clock to
+  // measure is the clock Q1(b)(i) shows). 2022 Q3(b) onwards show neither the action camera's 3D model nor its LCD
+  // panel, and 2024 Q4(b) onwards do not show the packaged helicopter, so those cards open without the sentence.
+  it('an introduction points only at a picture the card shows', () => {
+    const byId = (id: string) => authored.find(card => card.id === `jc-graphics-${id}`)!;
+    const points = /\bshown\b|\bshows?\b|\bopposite\b|\bbelow\b|\babove\b|\bacross\b/i;
+    const dir = resolve(ROOT, 'scripts/markbank/authoring/jc-graphics-sittings');
+    let kept = 0;
+    let left = 0;
+    for (const year of Object.keys(SITTINGS).map(Number)) {
+      const sit = JSON.parse(readFileSync(resolve(dir, `${year}.json`), 'utf8'));
+      for (const [key, lines] of Object.entries(sit.stems) as [string, string[]][]) {
+        const pointing = lines.filter(line => points.test(line));
+        const pics: (string | null)[] = sit.stemPictures?.[key] ?? [];
+        expect(pics.length, `${year} ${key}: name the picture of every pointing sentence`).toBe(pointing.length);
+        if (!pointing.length) continue;
+        const sources = sit.questions[key.match(/^q(\d+)/)![1]].sources;
+        pointing.forEach((line, i) => {
+          const pic = pics[i];
+          if (pic === null) return;
+          const same = Object.values(sources) as { p: number; box: number[]; title: string }[];
+          const titles = same.filter(s => s.p === sources[pic].p && String(s.box) === String(sources[pic].box)).map(s => s.title);
+          const ofQuestion = new RegExp(`^jc-graphics-${year}-cl-q${key.match(/^q(\d+)/)![1]}-`);
+          for (const card of authored.filter(c => ofQuestion.test(c.id))) {
+            const shows = [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])].some(s => titles.includes(s?.title ?? ''));
+            const opens = (card.stem ?? '').split('\n').includes(line);
+            if (opens) kept++;
+            else if (!shows) left++;
+            if (opens) expect(shows, `${card.id}: "${line}" points at ${pic}`).toBe(true);
+          }
+        });
+      }
+    }
+    expect(kept).toBeGreaterThan(40);
+    expect(left).toBeGreaterThan(0);
+    expect(byId('2022-cl-q3-b').stem).toBeUndefined();
+    expect(byId('2022-cl-q3-a').stem).toContain('Shown below is a 3D model of an action camera.');
+    expect(byId('2024-cl-q4-c').stem).not.toContain('The image across shows a toy helicopter');
+    expect(byId('2024-cl-q4-c').stem).toContain('The body of the helicopter is based on an ellipse.');
+    expect(byId('2024-cl-q3-d-i').stem).not.toContain('Shown below is the plan and incomplete elevation');
+    expect(byId('2023-cl-q1-b-ii').stem).toContain('Shown below is a clock based on a regular polygon.');
   });
 
   // The specification's 37 learning outcomes are the topics (desk, 22 Dec 2026): jc-graphics-<strand>-<outcome>,

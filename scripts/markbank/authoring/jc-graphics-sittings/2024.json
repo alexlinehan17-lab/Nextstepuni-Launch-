@@ -39,6 +39,29 @@
    "OT is a tangent to the circle."
   ]
  },
+ "_stemPictures": "For each sentence of an introduction that points at a picture, in order, the picture it is about (null: it points at none). A card that does not carry that picture leaves the sentence out (desk ruling, 22 Dec 2026).",
+ "stemPictures": {
+  "q1c": [
+   "1c-photo",
+   "1c-photo"
+  ],
+  "q2c": [
+   "2c-trophy"
+  ],
+  "q3d": [
+   "3d-photo",
+   "3d-draw"
+  ],
+  "q3e": [
+   "3e"
+  ],
+  "q4": [
+   "4-photo"
+  ],
+  "q4e": [
+   "4e-heli"
+  ]
+ },
  "tickGrids": {
   "4": {
    "cols": {

@@ -37,6 +37,30 @@
    "The tripod is based on a truncated triangular based pyramid."
   ]
  },
+ "_stemPictures": "For each sentence of an introduction that points at a picture, in order, the picture it is about (null: it points at none). A card that does not carry that picture leaves the sentence out (desk ruling, 22 Dec 2026).",
+ "stemPictures": {
+  "q1c": [
+   "1c"
+  ],
+  "q3e": [
+   "3e"
+  ],
+  "q4a": [
+   "4a",
+   null
+  ],
+  "q4d": [
+   "4d-left"
+  ],
+  "q5b": [
+   "5b-pic",
+   "5b"
+  ],
+  "q5c": [
+   "5c-photo",
+   "5c"
+  ]
+ },
  "questions": {
   "1": {
    "schemeTotal": 36,
