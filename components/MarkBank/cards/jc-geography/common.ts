@@ -4901,15 +4901,39 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "LEGEND",
-          "title": "Legend for the map of Blessington, supplied separately to this paper",
+          "label": "OS MAP",
+          "title": "Map of Blessington, supplied separately to this paper",
           "pages": [
                 1
           ],
-          "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The official legend supplied with the examination, as printed.",
-          "sourceFileid": "JC005CLPC00EV"
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0076,
+                            0.0065,
+                            0.9925,
+                            0.9116
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Legend for the map of Blessington, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
@@ -4976,15 +5000,39 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "LEGEND",
-          "title": "Legend for the map of Blessington, supplied separately to this paper",
+          "label": "OS MAP",
+          "title": "Map of Blessington, supplied separately to this paper",
           "pages": [
                 1
           ],
-          "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The official legend supplied with the examination, as printed.",
-          "sourceFileid": "JC005CLPC00EV"
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0076,
+                            0.0065,
+                            0.9925,
+                            0.9116
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Legend for the map of Blessington, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
@@ -6308,15 +6356,39 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "LEGEND",
-          "title": "Legend for the map of Blessington, supplied separately to this paper",
+          "label": "OS MAP",
+          "title": "Map of Blessington, supplied separately to this paper",
           "pages": [
                 1
           ],
-          "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The official legend supplied with the examination, as printed.",
-          "sourceFileid": "JC005CLPC00EV"
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0076,
+                            0.0065,
+                            0.9925,
+                            0.9116
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Legend for the map of Blessington, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
@@ -6335,15 +6407,39 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-illustration",
-          "label": "LEGEND",
-          "title": "Legend for the map of Blessington, supplied separately to this paper",
+          "label": "OS MAP",
+          "title": "Map of Blessington, supplied separately to this paper",
           "pages": [
                 1
           ],
-          "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The official legend supplied with the examination, as printed.",
-          "sourceFileid": "JC005CLPC00EV"
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0076,
+                            0.0065,
+                            0.9925,
+                            0.9116
+                      ]
+                }
+          ],
+          "attribution": "The Ordnance Survey map extract supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The official Ordnance Survey map extract supplied with the examination, as printed, cut to the part of the map the question asks about. Enlarge opens the whole sheet.",
+          "sourceFileid": "JC005CLP003EV"
     },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "LEGEND",
+                "title": "Legend for the map of Blessington, supplied separately to this paper",
+                "pages": [
+                      1
+                ],
+                "attribution": "The Ordnance Survey legend supplied with the SEC Junior Cycle Geography 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The official legend supplied with the examination, as printed.",
+                "sourceFileid": "JC005CLPC00EV"
+          }
+    ],
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
