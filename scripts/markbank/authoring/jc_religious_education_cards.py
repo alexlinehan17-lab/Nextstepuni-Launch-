@@ -57,7 +57,7 @@ GRID_CLOSE = '[End of the marking grid]'
 # A scheme part's heading: "Question 1(a) 6 marks X 2", "Question 1b 14 Marks", "Question 11 7 marks x 2"; 2025
 # gives the whole and then the split, on the heading ("Question 4 (a) 10 marks 5M x 2") or on the line under it
 # ("Question 3 (a) 14 marks" then "7Mx2").
-PART_HEAD = re.compile(r'^Question (\d+)\s*\(?([a-z])?\)?\s+(\d+)\s*marks?(?:\s*x\s*(\d+))?(?:\s+(\d+)M\s*x\s*(\d+))?\s*$', re.I)
+PART_HEAD = re.compile(r'^Question (\d+)\s*\(?([a-z])?\)?\s+(\d+)\s*marks?(?:\s*x\s*(\d+))?(?:\s+(\d+)M\s*x\s*(\d+))?(?:\s*\((\d+)\s*(?:M|marks?)\s*x\s*(\d+)\))?\s*$', re.I)
 CRITERIA_HEAD = re.compile(r'^Marking criteria and', re.I)
 GRID_HEADER = re.compile(r'^Q\s+EXCELLENT\b')
 SPLIT_LINE = re.compile(r'^(\d+)\s*M\s*x\s*(\d+)$', re.I)
@@ -70,6 +70,8 @@ PRACTICE_ONE = ('The scheme marks this answer by impression: place your whole an
                 'Its points of reference are examples of what can earn credit, not a checklist.')
 PRACTICE_TAIL = 'Its points of reference are examples of what can earn credit, not a checklist.'
 NUMBER = {2: 'two', 3: 'three', 4: 'four', 5: 'five'}
+PRACTICE_SENTENCES = ('The scheme marks each sentence you finish on the grid it prints, once for each sentence: place '
+                      'each one in one band of the grid. The sentence the paper completes as an example earns nothing.')
 PRACTICE_TWO = ('The scheme marks each of your two answers by impression on the grid it prints, once for each: place '
                 'your first answer in one band of the first grid and your second in one band of the second. Its points '
                 'of reference are examples of what can earn credit, not a checklist.')
@@ -196,7 +198,7 @@ def grids(year):
                 m = re.match(r'(\d+) marks(?:\s*x\s*(\d+))?', heads[5], re.I)
                 assert [h.split(' –')[0].split(' -')[0] for h in heads[2:5]][0] == 'Relevance', heads
                 out.append({'page': pno, 'y': top[1], 'head': heads[0], 'rows': heads[2:5], 'cols': cols,
-                            'top': int(m[1]), 'times': int(m[2] or 1)})
+                            'top': int(m[1]), 'times': int(m[2] or 1), 'counted': bool(m[2])})
     return out
 
 
@@ -283,6 +285,9 @@ def scheme_parts(year):
                        'notes': []}
                 if head[5]:
                     split(cur, int(head[5]), int(head[6]))
+                if head[7]:
+                    # 2023 prints the split in brackets on the heading line: "18 marks (9 marks x2)", "8 marks (2Mx4)".
+                    split(cur, int(head[7]), int(head[8]))
                 parts.append(cur)
                 state = 'ask'
                 continue
@@ -300,6 +305,10 @@ def scheme_parts(year):
             elif state == 'ask' and CRITERIA_HEAD.match(s):
                 cur['criteriaHead'] = s
                 state = 'criteria'
+            elif state == 'ask' and s.startswith('An excellent answer'):
+                # 2023 Q15(a) prints its criteria with no "Marking criteria" line above them.
+                state = 'criteria'
+                para = [s]
             elif state == 'ask':
                 continue
             elif s.startswith('Code MC'):
@@ -397,16 +406,24 @@ def card_ref(year, q, parts):
     return f'{year} CL Q{q}{paren(parts[0])}–({last})'
 
 
-def criteria_for(part, grid):
+def criteria_for(part, grid, sentences=False):
     """One graded criterion per answer the scheme marks on this grid ("x 2" is two), each with the grid's bands;
-    the scheme's criteria, examples and notes are the first one's guidance."""
-    guidance = [part['criteriaHead'], part['criteria']] + part['bullets'] + part['notes'] + [grid['rows'][1]]
+    the scheme's criteria, examples and notes are the first one's guidance. A part that finishes sentences from a
+    box on a grid (2023 Q13(a) "2Mx4") labels each answer with the scheme's own finished sentence, so the student
+    knows which mark is for which; the sentences then leave the guidance."""
+    labels = [grid['head']] * part['times']
+    if sentences:
+        labels = [re.sub(r'^•\s*', '', b) for b in part['bullets']]
+        guidance = [part['criteriaHead'], part['criteria']] + part['notes'] + [grid['rows'][1]]
+    else:
+        guidance = [part['criteriaHead'], part['criteria']] + part['bullets'] + part['notes'] + [grid['rows'][1]]
+    guidance = [g for g in guidance if g]
     bands = [{'label': col['label'], 'marks': col['marks'], 'guidance': band_lines(col)}
              for col in grid['cols'] if col['marks'] is not None]
     base = (part['letter'] + '-' if part['letter'] else '') + slug(grid['head'], 4)
     out = []
     for n in range(1, part['times'] + 1):
-        out.append({'id': f'{base}-{n}' if part['times'] > 1 else base, 'label': grid['head'], 'maxMarks': part['marks'],
+        out.append({'id': f'{base}-{n}' if part['times'] > 1 else base, 'label': labels[n - 1], 'maxMarks': part['marks'],
                     'permittedMarks': list(range(part['marks'] + 1)), 'guidance': guidance if n == 1 else [],
                     'bands': [dict(b, guidance=list(b['guidance'])) for b in bands]})
     return out
@@ -442,6 +459,8 @@ def practice(spec, used):
         notes.append('The scheme marks each part by impression on its own grid'
                      + (', ' + ' and '.join(twice) + ' once each' if twice else '')
                      + ': place each answer in one band of its grid. ' + PRACTICE_TAIL)
+    elif graded and spec.get('sentences'):
+        notes.append(PRACTICE_SENTENCES)
     elif graded:
         notes.append(PRACTICE_TWO if graded[0][0]['times'] > 1 else PRACTICE_ONE)
     return notes
@@ -477,7 +496,10 @@ def build(year):
         if owner in grid_of:
             refusals.append(f'two grids under part {owner}')
         grid_of[owner] = g
-        if before and (g['top'] != before[-1]['marks'] or g['times'] != before[-1]['times']):
+        # A grid that prints no count ("10 marks") is the grid for one answer: 2023 Q5 prints it under a heading of
+        # "20 marks (10 marks x2)". A grid that prints a count must agree with the heading's.
+        if before and (g['top'] != before[-1]['marks']
+                       or (g['times'] != before[-1]['times'] and (g['counted'] or before[-1]['times'] == 1))):
             refusals.append(f'part {owner}: grid marks {g["top"]} x {g["times"]}, heading {before[-1]["head"]}')
         covered = sorted(m for c in g['cols'] if c['marks'] for m in c['marks'])
         if covered != list(range(g['top'] + 1)):
@@ -504,8 +526,10 @@ def build(year):
             part = by_key[key]
             if part['q'] != q:
                 refusals.append(f'{cid}: scheme part {key} is not Q{q}')
-            if not part['criteriaHead'] or not part['criteria']:
+            if not part['criteria']:
                 refusals.append(f'{cid}: part {key} has no marking criteria')
+            if spec.get('sentences') and len(part['bullets']) != part['times']:
+                refusals.append(f'{cid}: part {key} marks {part["times"]} sentences, the scheme finishes {len(part["bullets"])}')
             used.append((part, grid_of.get(key)))
         graded = [g for _, g in used if g]
         if graded and len(graded) != len(used):
@@ -530,7 +554,7 @@ def build(year):
                 refusals.append(f'{cid}: a grid card takes one source; give it one cut in several boxes')
         pages = sorted({p['page'] for p, _ in used} | {g['page'] for _, g in used if g})
         if graded:
-            criteria = [c for p, g in used for c in criteria_for(p, g)]
+            criteria = [c for p, g in used for c in criteria_for(p, g, spec.get('sentences', False))]
             card.update({'kind': 'rubric', 'totalMarks': total,
                          'rubric': {'system': 'french', 'taskRequirements': [], 'criteria': criteria,
                                     'markingGuideNote': '', 'practiceNotes': practice(spec, used)},

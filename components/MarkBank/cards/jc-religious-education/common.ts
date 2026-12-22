@@ -11689,4 +11689,3766 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The pictures this question asks about, as the examination printed them."
     },
   } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.4 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q1", topicId: "jc-religious-education-0-12", additionalTopicIds: ["jc-religious-education-0-3"], conceptId: "jc-religious-education-importance-religious-belief-lives-people-can",
+    section: "Q1", questionRef: "2023 CL Q1",
+    questionText: "Read the reports below and answer the question that follows.\nExplain how the importance of religious belief in the lives of people can be seen in each of the above reports.",
+    totalMarks: 18,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "way-respect-religious-belief-1",
+                      "label": "Evidence of way respect for religious belief can be seen in each report",
+                      "maxMarks": 9,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9],
+                      "guidance": [
+                            "Marking criteria and points of reference:",
+                            "An excellent answer will show an understanding of religious belief by giving an accurate account of one or more ways that the importance of religious belief in the lives of people can be seen in each of the sports reports given in the question e.g.",
+                            "• Footballer made time for his religious rituals and prayers part of our match-day plans etc.",
+                            "• Katie Taylor talks about clinging onto God when she is fearful etc.",
+                            "• Etc.",
+                            "Use of skill(s) – accurate account of way"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [8,9],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account of way",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account of way",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [5],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good account of way",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): Some account of way",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account of way",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account of way",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account of way",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "way-respect-religious-belief-2",
+                      "label": "Evidence of way respect for religious belief can be seen in each report",
+                      "maxMarks": 9,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [8,9],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account of way",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account of way",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [5],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good account of way",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): Some account of way",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account of way",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account of way",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account of way",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "The two reports",
+          "title": "The two reports printed with Question 1, with their photographs",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.087,
+                            0.154,
+                            0.907,
+                            0.504
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.21 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q10", topicId: "jc-religious-education-2-5", conceptId: "jc-religious-education-involved-another-stage-process-person-goes",
+    section: "Q10", questionRef: "2023 CL Q10",
+    questionText: "Thinking about the consequences of different actions is one stage in the process a person goes through when deciding what is right and wrong in a situation.\nOutline what is involved in another stage of the process a person goes through in deciding what is right and wrong in a situation.",
+    totalMarks: 14,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "stage-deciding-right-wrong",
+                      "label": "Evidence of a stage in deciding what is right and wrong",
+                      "maxMarks": 14,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of the moral decision-making process by setting out accurate information on a stage involved in deciding what is right and wrong in a situation other than thinking about the consequences e.g.",
+                            "• Conduct research to inform decision-making etc.",
+                            "• Consider alternative etc.",
+                            "• Seek advice, guidance from others to support decision-making etc.",
+                            "• Etc.",
+                            "Use of skill(s) – set out accurate information"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [13,14],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little setting out information",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.22 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q11", topicId: "jc-religious-education-2-8", conceptId: "jc-religious-education-reading-story-reason-gardener-planted-fruit",
+    section: "Q11", questionRef: "2023 CL Q11",
+    questionText: "Read the story below and answer the question that follows.\nFrom your reading of the above story, suggest one reason why the gardener planted the fruit tree.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "fruit-tree-planted",
+                      "label": "Evidence of why the fruit tree was planted",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of care for the earth by putting forward one accurate reason why the fruit tree was planted by the gardener in the story given in the question e.g.",
+                            "• To keep the garden as he received etc.",
+                            "• To benefit the next generation etc.",
+                            "• Etc.",
+                            "Use of skill(s) – put forward one accurate reason"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent putting forward a reason",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good putting forward a reason",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good putting forward a reason",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some putting forward a reason",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little putting forward a reason",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little putting forward a reason",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no putting forward a reason",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "The gardener’s story",
+          "title": "The story printed with Question 11",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.089,
+                            0.17,
+                            0.627,
+                            0.314
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.23 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q12-a", topicId: "jc-religious-education-2-8", conceptId: "jc-religious-education-match-religious-teachings-religion-it-most",
+    section: "Q12", questionRef: "2023 CL Q12(a)",
+    questionText: "Care for the earth is encouraged in different religious teachings −\nMatch one of the above religious teachings to the religion with which it is most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-linking-religious-teaching-religion",
+                      "label": "Evidence of linking religious teaching to a religion",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of care for the earth by accurately linking a religious teaching to the religion with which it is most associated listed in the question e.g.",
+                            "• A − Ahimsa & Hinduism.",
+                            "• B − Right Action & Buddhism.",
+                            "• C − Stewardship of Creation & Christianity.",
+                            "• D – Tikkun Olam & Judaism.",
+                            "• E − Viceregents of the earth & Islam.",
+                            "Note: Allow candidate’s reference to letter and /or name given in the question.",
+                            "Use of skill(s) – linking"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent linking",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good linking",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good linking",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some linking",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little linking",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little linking",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no linking",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Religious teachings",
+          "title": "Religious teachings A to E printed with Question 12(a)",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.143,
+                            0.58,
+                            0.88,
+                            0.708
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.24 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q12-b", topicId: "jc-religious-education-2-8", conceptId: "jc-religious-education-care-earth-promoted-teaching-religion-list",
+    section: "Q12", questionRef: "2023 CL Q12(b)",
+    questionText: "Describe an example of how care for the earth is promoted in the teaching of one religion from the following list: Buddhism Christianity Hinduism Islam Judaism",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-care-earth-teaching-religion",
+                      "label": "Evidence of care for the earth in the teaching of a religion",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of care for the earth by giving an accurate account of one example of how care for the earth is promoted in the teaching of one religion listed in the question e.g.",
+                            "• Buddhism – the Five Precepts teach that it is good to avoid doing harm to any living being etc.",
+                            "• Christianity – Stewardship of Creation, co-creators with God, responsibility to leave it in good condition for future generations Jesus taught his followers to treat all people with compassion and kindness etc.",
+                            "• Hinduism – The Law of Karma teaches that it is good to avoid wrongdoing in life; Ahimsa – Not causing harm to living things etc.",
+                            "• Islam – Viceregents of the earth – everything has been created with the purpose of serving and obeying God etc.",
+                            "• Judaism – Tikkun Olam, aspiration to behave and act constructively and beneficially etc.",
+                            "Use of skill(s) – giving an accurate account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an account",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good giving an account",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an account",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little giving an account",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an account",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.25 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q13-a", topicId: "jc-religious-education-0-11", conceptId: "jc-religious-education-reading-report-complete-sentences-words-box",
+    section: "Q13", questionRef: "2023 CL Q13(a)",
+    questionText: "Read the report below and answer the question that follows.\nFrom your reading of the above report, complete the following sentences using the words from the box below. One sentence has been completed as an example for you.\nCharlie Bird wanted to raise awareness of motor neurone … disease\nHe decided to raise …\nCharlie Bird climbed …\n‘Climb with Charlie’ took place in …\nWithin a month the campaign raised close to …",
+    totalMarks: 8,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-sentences-story-about-promoting-1",
+                      "label": "He decided to raise … funds.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of promoting the wellbeing of all people by accurately finishing the sentences from the report using the words given in the question −",
+                            "Use of skill(s) – accurately finishing sentences"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent finishing sentences",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some finishing sentences",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no finishing sentences",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "a-sentences-story-about-promoting-2",
+                      "label": "Charlie Bird climbed … Croagh Patrick.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent finishing sentences",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some finishing sentences",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no finishing sentences",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "a-sentences-story-about-promoting-3",
+                      "label": "‘Climb with Charlie’ took place in … April 2022.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent finishing sentences",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some finishing sentences",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no finishing sentences",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "a-sentences-story-about-promoting-4",
+                      "label": "Within a month the campaign raised close to … 2.75 million euro.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent finishing sentences",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some finishing sentences",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no finishing sentences",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each sentence you finish on the grid it prints, once for each sentence: place each one in one band of the grid. The sentence the paper completes as an example earns nothing."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Climb with Charlie, and the words",
+          "title": "The report printed with Question 13(a), and the box of words it gives",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.089,
+                            0.447,
+                            0.91,
+                            0.611
+                      ]
+                },
+                {
+                      "p": 18,
+                      "r": [
+                            0.097,
+                            0.654,
+                            0.899,
+                            0.691
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.26 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q13-b", topicId: "jc-religious-education-0-11", conceptId: "jc-religious-education-another-non-religious-organisation-works-promote",
+    section: "Q13", questionRef: "2023 CL Q13(b)",
+    questionText: "Describe another example of how a non-religious organisation works to promote the wellbeing of all people in the world today.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-non-religious-organisation-promotes",
+                      "label": "Evidence of how a non- religious organisation promotes the wellbeing of all",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of promoting the wellbeing of all people by giving an accurate account of an example of how a non-religious organisation works to promote the wellbeing of all people in the world today e.g.",
+                            "• Doctors Without Borders – work to promote peace by delivering medical assistance to anyone in need regardless of country borders etc.",
+                            "• ‘Third Age’ organisation – promotes wellbeing and fulfilment for older people within society etc.",
+                            "• Etc.",
+                            "Note: Allow descriptive answers but if no reference is made to a non-religious organisation as the question requires – 6 marks max.",
+                            "Use of skill(s) – giving an accurate account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good account",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Another example: one other than the ‘Climb with Charlie’ campaign in the report printed with part (a).",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Climb with Charlie",
+          "title": "The report printed with Question 13(a)",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.089,
+                            0.447,
+                            0.91,
+                            0.611
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.27 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q14-a", topicId: "jc-religious-education-0-6", additionalTopicIds: ["jc-religious-education-0-2"], conceptId: "jc-religious-education-another-particular-place-ireland-has-religious",
+    section: "Q14", questionRef: "2023 CL Q14(a)",
+    questionText: "Croagh Patrick is a place of religious importance for a community of faith in Ireland.\nName another particular place in Ireland that has religious importance for a community of faith associated with one of the following religions: Buddhism Christianity Hinduism Islam Judaism",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-naming-place-religious-importance",
+                      "label": "Evidence of naming a place of religious importance in Ireland",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show knowledge of sacred spaces by accurately naming a particular place or building in Ireland, other than Croagh Patrick, that is of religious importance for a community of faith associated with a religion listed in the question e.g.",
+                            "• Buddhism − Dublin Buddhist Centre etc.",
+                            "• Christianity − Knock, Co. Mayo etc.",
+                            "• Hinduism − Vedic Cultural Centre etc.",
+                            "• Islam – Clonskeagh Mosque etc.",
+                            "• Judaism – South Circular Road Synagogue etc.",
+                            "Note: In keeping with the spirit of the question, if reference is made to a general place or building, rather than a particular place or building of religious importance in Ireland, as the question requires – 5 marks max.",
+                            "Use of skill(s) – naming/ identifying"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.28 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q14-b", topicId: "jc-religious-education-0-6", conceptId: "jc-religious-education-particular-place-ireland-has-religious-importance",
+    section: "Q14", questionRef: "2023 CL Q14(b)",
+    questionText: "Explain why a particular place in Ireland has religious importance for a community of faith.",
+    totalMarks: 14,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-place-building-has-religious",
+                      "label": "Evidence of why place or building has religious importance",
+                      "maxMarks": 14,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show knowledge of sacred spaces by giving an accurate account of one or more reasons why a particular place or building in Ireland has religious importance for a community of faith e.g.",
+                            "• A place in Ireland associated with a person of importance for a community of faith – St. Brigid’s well, Liscannor, County Clare etc.",
+                            "• A building associated with significant events in the story for a community of faith – Christ Church Dublin etc.",
+                            "• Etc.",
+                            "Note: Avoid consequential penalties.",
+                            "Use of skill(s) – accurate account of reason(s)"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [13,14],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account of reason(s)",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account of reason(s)",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good account of reason(s)",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account of reason(s)",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account of reason(s)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account of reason(s)",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account of reason(s)",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.29 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q15-a", topicId: "jc-religious-education-0-6", conceptId: "jc-religious-education-reading-account-complete-sentences-words-box",
+    section: "Q15", questionRef: "2023 CL Q15(a)",
+    questionText: "Read the account below and answer the question that follows.\nFrom your reading of the above account, complete the following sentences using the words from the box below. One sentence has been completed as an example for you.\nI will always remember that Friday in … July 2020.\nBecause of the need for social distancing during …\nThe Islamic community gathered in Dublin’s …\nAs we gathered on the sport’s field for …\nI thought about all the good …\nGave thanks to …",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-sentences-story-about-religious-1",
+                      "label": "Because of the need for social distancing during … Covid.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "An excellent answer will show an understanding of the expression to religious belief in religious rituals by accurately finishing the sentences from the account using the words given in the question −",
+                            "Use of skill(s) – accurately finishing the sentences"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent finishing sentences",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some finishing sentences",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no finishing sentences",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "a-sentences-story-about-religious-2",
+                      "label": "The Islamic community gathered in Dublin’s … Croke Park.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent finishing sentences",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some finishing sentences",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no finishing sentences",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "a-sentences-story-about-religious-3",
+                      "label": "As we gathered on the sports field for … Id al-Adha.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent finishing sentences",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some finishing sentences",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no finishing sentences",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "a-sentences-story-about-religious-4",
+                      "label": "I thought about all the good … experiences.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent finishing sentences",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some finishing sentences",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no finishing sentences",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "a-sentences-story-about-religious-5",
+                      "label": "Gave thanks to … Allah.",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent finishing sentences",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some finishing sentences",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no finishing sentences",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each sentence you finish on the grid it prints, once for each sentence: place each one in one band of the grid. The sentence the paper completes as an example earns nothing."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Id al-Adha in Croke Park, and the words",
+          "title": "The account printed with Question 15(a), with its photographs, and the box of words it gives",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.089,
+                            0.41,
+                            0.91,
+                            0.592
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.097,
+                            0.639,
+                            0.894,
+                            0.675
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, pp.30-31 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q15-b-c", topicId: "jc-religious-education-0-6", conceptId: "jc-religious-education-another-religious-festival-marked-at-particular",
+    section: "Q15", questionRef: "2023 CL Q15(b)–(c)",
+    questionText: "(b) The festival of Id al-Adha is marked each year by members of the Islamic community.\nName another religious festival, that is marked at a particular time each year by members of one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism.\n(c) Explain two reasons why the religious festival that you named in part (b) above is marked each year by members of a religion.",
+    totalMarks: 28,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-naming-religious-festival",
+                      "label": "Evidence of naming religious festival",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of the expression to religious belief in rituals by accurately naming a religious festival, other than Id al-Adha, that is marked each year by members of a religion listed in the question e.g.",
+                            "• Buddhism – Vesak etc.",
+                            "• Christianity – Easter etc.",
+                            "• Hinduism – Diwali etc.",
+                            "• Islam – Eid al-Fitr etc.",
+                            "• Judaism – Yom Kipper etc.",
+                            "Note: Allow reference to a time of religious significance associated with a religious festival e.g. Ramadan, Lent etc.",
+                            "Use of skill(s) – accurately naming /identifying"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-religious-festival-marked-each-1",
+                      "label": "Evidence of why religious festival is marked each year",
+                      "maxMarks": 9,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9],
+                      "guidance": [
+                            "Marking criteria and points of reference:",
+                            "An excellent answer will show an understanding of the expression to religious belief in religious rituals by giving an account of two accurate reasons why the religious festival named in part (b) of the question is marked each year by members of a religion. Possible Points:",
+                            "• Buddhism – Vesak is sacred as Buddhists celebrate the day the Buddha was born and remember his enlightenment and death etc.",
+                            "• Christianity – Easter is marked by Christians each year to mark the death and resurrection of Jesus Christ etc.",
+                            "• Hinduism – Diwali – festival of lights celebrates the triumph of light over darkness, good over evil and the human ability to overcome adversity etc.",
+                            "• Islam – Ramadan marks the believers’ submission to the will of Allah etc.",
+                            "• Judaism – Yom Kippur is a day of atonement when believers ask for forgiveness from God etc.",
+                            "Note: Allow descriptive answers and avoid consequential penalties.",
+                            "Use of skill(s) – account of accurate reasons"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [8,9],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account of reasons",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account of reasons",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [5],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good account of reasons",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account of reasons",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account of reasons",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account of reasons",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account of reasons",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-religious-festival-marked-each-2",
+                      "label": "Evidence of why religious festival is marked each year",
+                      "maxMarks": 9,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [8,9],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account of reasons",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account of reasons",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [5],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good account of reasons",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account of reasons",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account of reasons",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account of reasons",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account of reasons",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Part (c) is about the festival you named in part (b).",
+                "The scheme marks each part by impression on its own grid, part (c)’s two answers once each: place each answer in one band of its grid. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.5 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q2-a", topicId: "jc-religious-education-0-9", conceptId: "jc-religious-education-match-sacred-texts-religion-it-most",
+    section: "Q2", questionRef: "2023 CL Q2(a)",
+    questionText: "Match one of the above sacred texts to the religion with which it is most associated from the following list: Buddhism Christianity Hinduism Islam Judaism",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-linking-sacred-text-religion",
+                      "label": "Evidence of linking a sacred text to a religion",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show knowledge of a sacred text by accurately linking one sacred text to the religion named in the question with which it is most associated −",
+                            "• The Tipitaka/Tripitaka & Buddhism.",
+                            "• The New Testament & Christianity.",
+                            "• The Vedas & Hinduism.",
+                            "• The Koran/Qur’an & Islam.",
+                            "• The Tanakh/Tenakh & Judaism.",
+                            "Note: Allow candidate’s reference to letter and /or name given in the question.",
+                            "Use of skill(s) – accurately linking"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent linking",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good linking",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good linking",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): Some linking",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little linking",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little linking",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no linking",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Sacred texts",
+          "title": "Sacred texts A to E printed with Question 2(a)",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.138,
+                            0.097,
+                            0.89,
+                            0.233
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.6 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q2-b", topicId: "jc-religious-education-0-9", conceptId: "jc-religious-education-reason-text-sacred-members-religions-buddhism",
+    section: "Q2", questionRef: "2023 CL Q2(b)",
+    questionText: "Explain a reason why a text is sacred for members of one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-text-considered-holy-divinely",
+                      "label": "Evidence of why a text is considered holy or divinely inspired",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of a sacred text by giving an account of one accurate reason why a text is considered holy or divinely inspired by members of one religion listed in the question e.g.",
+                            "• The text contains the words of God/gods/the divine etc.",
+                            "• The text gives guidance about living in relationship with God/gods/the divine etc.",
+                            "• The text recalls events that revealed the teaching of God/gods/the divine in the founding story of the religion etc.",
+                            "• Etc.",
+                            "Note: Allow descriptive answers.",
+                            "Use of skill(s) accurate account of reason"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account of reason",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account of reason",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good account of reason",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account of reason",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account of reason",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account of reason",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account of reason",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.7 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q2-c", topicId: "jc-religious-education-0-9", conceptId: "jc-religious-education-way-sacred-text-plays-part-lives",
+    section: "Q2", questionRef: "2023 CL Q2(c)",
+    questionText: "Describe an example of the way a sacred text plays a part in the lives of believers in one of the following religions: Buddhism Christianity Hinduism Islam Judaism",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "c-part-sacred-text-plays",
+                      "label": "Evidence of the part a sacred text plays in the lives of believers",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of a sacred text by giving an accurate account of the part a sacred text plays in the lives of believers in one religion listed in the question e.g.",
+                            "• Buddhism – The Tripitaka - Gives the believer guidance about aspects of life etc.",
+                            "• Christianity – The New Testament parables, teaching of Jesus give guidance to Christians on values and lifestyle etc.",
+                            "• Hinduism – The Vedas – Contains stories and poems from the founding story of Hinduism etc.",
+                            "• Islam – The Koran/Qur’an may be read daily during prayers etc.",
+                            "• Judaism – The Tanakh/Tenakh outlines key events from founding story of Judaism and guidance on the lifestyle of a Jewish person etc.",
+                            "Note: Allow descriptive answers but if no reference is made to the part a text plays in the lives of believers as the question requires – 7 marks max.",
+                            "Use of skill(s) accurate account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good account",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.8 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q3-a", topicId: "jc-religious-education-1-9", conceptId: "jc-religious-education-reason-child-appears-trust-adult-photograph",
+    section: "Q3", questionRef: "2023 CL Q3(a)",
+    questionText: "The child pictured opposite appears to trust the adult in the photograph.\nSuggest one reason why the child appears to trust the adult in the photograph opposite.",
+    totalMarks: 12,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-child-trusts-adult",
+                      "label": "Evidence of why the child trusts the adult",
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of faith development by putting forward one accurate reason why the child appears to trust the adult in the photograph given in the question e.g.",
+                            "• The child jumps with their hands in the air confident that the adult will catch them etc.",
+                            "• The child relies on the strength of the adult to catch them and is not worried about getting hurt in jumping off the wall etc.",
+                            "• Etc.",
+                            "Note: No implicit reference to the photograph as the question requires - 5 marks max.",
+                            "Use of skill(s) put forward one reason"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [11,12],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent putting forward reason",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good putting forward reason",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good putting forward reason",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some putting forward reason",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3,4],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little putting forward reason",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little putting forward reason",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no putting forward reason",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The photograph",
+          "title": "The photograph printed with Question 3",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.608,
+                            0.613,
+                            0.9,
+                            0.81
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.9 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q3-b", topicId: "jc-religious-education-1-9", conceptId: "jc-religious-education-reason-trust-associated-development-person-s",
+    section: "Q3", questionRef: "2023 CL Q3(b)",
+    questionText: "Explain one reason why trust is associated with the development of a person's religious faith.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-trust-associated-religious-belief",
+                      "label": "Evidence of why trust is associated with religious belief and/or practice",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of faith development by giving an account of one accurate reason why trust is associated with the development of religious belief and/or practice e.g.",
+                            "• Trust allows a person to feel comfortable with having unanswered questions etc.",
+                            "• Trust allows a person to build a relationship with God, gods, the divine etc.",
+                            "• Etc.",
+                            "Use of skill(s) – accurate account of reason"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account of reason",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account of reason",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good account of reason",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account of reason",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account of reason",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account of reason",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account of reason",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.10 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q4", topicId: "jc-religious-education-1-9", conceptId: "jc-religious-education-person-s-beliefs-can-change-at",
+    section: "Q4", questionRef: "2023 CL Q4",
+    questionText: "Describe an example of how a person's beliefs can change at different stages in the development of religious faith.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "religious-beliefs-can-change",
+                      "label": "Evidence of how religious beliefs can change in development",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of faith development by giving an accurate account of one example of how a person's religious beliefs can change at different stages in their development e.g.",
+                            "• Childhood - religious faith influenced by imitating parents/family; concrete image of God − old man in the sky etc.",
+                            "• Adolescence - the person starts to gain their own understanding of what their faith means to them personally; the person questions the stories/beliefs they were told etc.",
+                            "• Maturity – the person is able to live with ambiguity in life; with not having answers to life questions etc.",
+                            "• Etc.",
+                            "Note: Allow descriptive answers.",
+                            "Use of skill(s) accurate account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good account",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.11 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q5", topicId: "jc-religious-education-1-9", conceptId: "jc-religious-education-each-can-influence-person-s-religious",
+    section: "Q5", questionRef: "2023 CL Q5",
+    questionText: "Family\nFriends\nExamine how each of the above can influence a person's religious faith.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "family-friends-influence-religious-1",
+                      "label": "Evidence of how family and friends influence religious faith",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of faith development by looking closely at the influence of family and friends on religious faith e.g.",
+                            "• Family – share/introduce religious faith to a child; a child may imitate or hold similar beliefs to older family members etc.",
+                            "• Friends – introduce a person to different viewpoints, questions, religious traditions; peer pressure may influence a person to imitate or hold similar beliefs to their friends etc.",
+                            "Use of skill(s) – looking closely"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent looking closely",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good looking closely",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good looking closely",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some looking closely",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little looking closely",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little looking closely",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no looking closely",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "family-friends-influence-religious-2",
+                      "label": "Evidence of how family and friends influence religious faith",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent looking closely",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good looking closely",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good looking closely",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some looking closely",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little looking closely",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little looking closely",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no looking closely",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.12 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q6-a", topicId: "jc-religious-education-0-2", conceptId: "jc-religious-education-reading-notice-reason-people-join-choir",
+    section: "Q6", questionRef: "2023 CL Q6(a)",
+    questionText: "Read the notice below and answer the questions that follow.\nFrom your reading of the above notice, state one reason why people join this choir.",
+    totalMarks: 7,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-people-join-choir",
+                      "label": "Evidence of why people join the choir",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of communities of faith by identifying in a concise statement one accurate reason why people join the choir described in the notice given in the question e.g.",
+                            "• Make new friends etc.",
+                            "• Meet people of all ages and walks of life etc.",
+                            "• To help clear/focus a person’s mind etc.",
+                            "• etc.",
+                            "Use of skill(s) – identifying one reason"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent identifying reason",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [5],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good identifying reason",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good identifying reason",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some identifying reason",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little identifying reason",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no identifying reason",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "The choir notice",
+          "title": "The notice printed with Question 6",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.092,
+                            0.169,
+                            0.904,
+                            0.55
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.13 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q6-b", topicId: "jc-religious-education-0-2", conceptId: "jc-religious-education-reason-choir-described-community",
+    section: "Q6", questionRef: "2023 CL Q6(b)",
+    questionText: "Read the notice below and answer the questions that follow.\nGive one reason why this choir can be described as a community.",
+    totalMarks: 8,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-choir-can-described-as",
+                      "label": "Evidence of why the choir can be described as a community",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of communities by presenting one accurate reason why the choir, described in the notice, can be described as a community e.g.",
+                            "• The choir is inviting people with similar interests to come together to share their interest in music etc.",
+                            "• The choir share their talents to benefit other groups within a community etc.",
+                            "• Etc.",
+                            "Use of skill(s) - presenting one accurate reason"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent presenting reason",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good presenting reason",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [5],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good presenting reason",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some presenting reason",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little presenting reason",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little presenting reason",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no presenting reason",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "The choir notice",
+          "title": "The notice printed with Question 6",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.092,
+                            0.169,
+                            0.904,
+                            0.55
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.14 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q7-a", topicId: "jc-religious-education-0-2", conceptId: "jc-religious-education-community-faith-associated-religions-found-ireland",
+    section: "Q7", questionRef: "2023 CL Q7(a)",
+    questionText: "Buddhism Christianity Hinduism Islam Judaism\nName a community of faith associated with one of the above religions found in Ireland today.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-naming-community-faith-ireland",
+                      "label": "Evidence of naming one community of faith in Ireland",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of communities of faith by accurately naming one community of faith in Ireland that is associated with a religion listed in the question e.g.",
+                            "• Buddhism – Dublin Buddhist Centre etc.",
+                            "• Christianity – The Legion of Mary; Saint Vincent DePaul Society; Redemptorist Order etc.",
+                            "• Hinduism – The Vedic Hindu Cultural Centre Ireland etc.",
+                            "• Islam – Islamic Cultural Centre, Clonskeagh Dublin etc.",
+                            "• Judaism – The Belfast Hebrew Congregation. etc.",
+                            "Note: Allow descriptive answers.",
+                            "Use of skill(s) – naming/ identifying"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): Good",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/no",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.15 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q7-b", topicId: "jc-religious-education-0-3", additionalTopicIds: ["jc-religious-education-2-1"], conceptId: "jc-religious-education-another-value-inspire-actions-community-faith",
+    section: "Q7", questionRef: "2023 CL Q7(b)",
+    questionText: "Ideas about what is important in life can inspire the actions of members within a community of faith.\nPictured opposite are women from a community of faith offering food to people in a park.\nGive another example of how a value could inspire the actions of members within a community of faith.",
+    totalMarks: 12,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-value-inspires-community-faith",
+                      "label": "Evidence of a value that inspires community of faith",
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of values by presenting a concise example of how a value could inspire the actions of members within a community of faith, other than the example given in the question e.g.",
+                            "• Valuing charity could inspire Zakat in Islam etc.",
+                            "• Forgiveness could inspire Christians to take part in the sacrament of reconciliation etc.",
+                            "• Right action could inspire Buddhists to care for the environment etc.",
+                            "• Etc.",
+                            "Use of skill(s) – accurately presenting"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [11,12],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent presenting",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good presenting",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good presenting",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some presenting",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3,4],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little presenting",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little presenting",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no presenting",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The photograph",
+          "title": "The photograph printed with Question 7(b)",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.417,
+                            0.267,
+                            0.877,
+                            0.45
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.16 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q7-c", topicId: "jc-religious-education-2-3", conceptId: "jc-religious-education-moral-codes-most-associated-religions-list",
+    section: "Q7", questionRef: "2023 CL Q7(c)",
+    questionText: "Name the moral codes most associated with two religions from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism.",
+    totalMarks: 20,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "c-moral-codes-religions-1",
+                      "label": "Evidence of moral codes of two religions",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show knowledge of moral codes by choosing two of the religions listed in the question and accurately naming their moral code/set of rules which orients moral behaviour e.g.",
+                            "• Buddhism – The Eightfold Path etc.",
+                            "• Christianity – Love of neighbour etc.",
+                            "• Hinduism – The Law of Karma etc.",
+                            "• Islam – The Five Pillars etc.",
+                            "• Judaism – The Ten Commandments/Decalogue etc.",
+                            "Note:If a candidate chooses two of the religions listed in the question and names the same moral code/set of rules for each - Consult your Advising Examiner.",
+                            "Use of skill(s) – naming/ identifying"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): Little",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little /no",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-moral-codes-religions-2",
+                      "label": "Evidence of moral codes of two religions",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): Little",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little /no",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.17 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q7-d", topicId: "jc-religious-education-2-3", conceptId: "jc-religious-education-value-being-expressed-moral-code-associated",
+    section: "Q7", questionRef: "2023 CL Q7(d)",
+    questionText: "Outline what value is being expressed in one moral code associated with a religion from the following list: Buddhism Christianity Hinduism Islam Judaism",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "d-value-expressed-moral-code",
+                      "label": "Evidence of a value expressed in a moral code",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of moral codes by setting out accurate information on an ideal or standard of behaviour that is expressed in one moral code associated with a religion listed in the question e.g.",
+                            "• Buddhism – The Five Precepts, abstain from wrong speech etc.",
+                            "• Christianity – Parables and teachings of Jesus, love your neighbour etc.",
+                            "• Hinduism – The Law of Karma, treat others the way you would like to be treated etc.",
+                            "• Islam – The Five Pillars, Charity /Almsgiving / Zakat - Instruction from Allah to share with others in need etc.",
+                            "• Judaism – The Ten Commandments, respect the property of others/do not steal etc.",
+                            "Use of skill(s) – setting out accurate information"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little setting out information",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.18 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q8", topicId: "jc-religious-education-1-6", additionalTopicIds: ["jc-religious-education-1-8"], conceptId: "jc-religious-education-believers-religions-have-tried-overcome-difficulty",
+    section: "Q8", questionRef: "2023 CL Q8",
+    questionText: "Buddhism Christianity Hinduism Islam Judaism\nDescribe an example of how believers in one of the above religions have tried to overcome a difficulty or challenge they experienced in living according to the values of their religion.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "overcoming-challenge-experienced-living",
+                      "label": "Evidence of overcoming a challenge experienced in living by the values of a religion",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show knowledge of times of challenge in a major world religion by giving an accurate account of one example of how believers have tried to overcome a challenge they experienced in witnessing to the values of a religion listed in the question e.g.",
+                            "• Buddhism – the value of religious freedom led the Dalai Lama, Tibetan monks etc.to move and settle in India, following the religious intolerance resulting from the Chinese invasion of Tibet etc.",
+                            "• Christianity – the value of gathering for the Eucharist led Roman Catholics during Penal Times to worship in secret, engage in interfaith dialogue etc.",
+                            "• Hinduism - the value of respecting different religious belief led Hindus to take part in peaceful protests calling for an end to religious violence in Bangladesh etc.",
+                            "• Islam – the value of praying daily, led believer to overcome difficulties posed by work, lifestyle etc. to use prayer mats facing Mecca to pray in whatever circumstances they find themselves etc.",
+                            "• Judaism – the value of the food laws outlined in the Hebrew Bible has led Jewish People to overcome the difficulties of sourcing such food by making local arrangements for Kosher food preparation etc.",
+                            "Use of skill(s) - accurate account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [14,15],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [11,12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [8,9,10],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good account",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [7],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.19 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q9-a", topicId: "jc-religious-education-2-2", conceptId: "jc-religious-education-difficulty-sam-faced-situation-described-story",
+    section: "Q9", questionRef: "2023 CL Q9(a)",
+    questionText: "Read the story below about a student’s experience and answer the questions that follow.\nState one difficulty that Sam faced in the situation described in the above story.",
+    totalMarks: 7,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-difficulty-sam-faced-situation",
+                      "label": "Evidence of difficulty Sam faced in the situation",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of the moral decision-making process by accurately identifying in a concise statement one difficulty that Sam faced in the situation described in the story given in the question e.g.",
+                            "• the fear of being bullied if she confronted the bullies etc.",
+                            "• not knowing how the bullies would react to her standing by the young student etc.",
+                            "• Etc.",
+                            "Use of skill(s) – identifying in a concise statement"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [6,7],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent identifying in a concise statement",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [5],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good identifying in a concise statement",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good identifying in a concise statement",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some identifying in a concise statement",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little identifying in a concise statement",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no identifying in a concise statement",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Sam’s story",
+          "title": "The story printed with Question 9",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.089,
+                            0.54,
+                            0.615,
+                            0.719
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC223CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Religious Education 2023 Common Level, p.20 — © State Examinations Commission.",
+    id: "jc-religious-education-2023-cl-q9-b", topicId: "jc-religious-education-2-2", conceptId: "jc-religious-education-reading-story-reason-sam-decided-speak",
+    section: "Q9", questionRef: "2023 CL Q9(b)",
+    questionText: "Read the story below about a student’s experience and answer the questions that follow.\nFrom your reading of the above story, explain one reason why Sam decided to speak up for the young student in this situation.",
+    totalMarks: 12,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-reason-sam-decided-speak",
+                      "label": "Evidence of reason why Sam decided to speak up",
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
+                      "guidance": [
+                            "Marking Criteria and points of reference:",
+                            "An excellent answer will show an understanding of the moral decision-making process by giving an account of an accurate reason why Sam decided to speak up in the situation given in the question e.g.",
+                            "• To show respect for the rights of the young student etc.",
+                            "• A person would not want to be treated by others in the way described in the story etc.",
+                            "• etc.",
+                            "Use of skill(s) – accurate account of reason"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent",
+                                  "marks": [11,12],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent account of reason",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Good",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good account of reason",
+                                        "Factual Accuracy: very little evidence of errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Good",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good account of reason",
+                                        "Factual Accuracy: little evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Fair",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some account of reason",
+                                        "Factual Accuracy: some evidence of major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Weak",
+                                  "marks": [3,4],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little account of reason",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "−",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "little evidence",
+                                        "Relevance: very little relevance",
+                                        "Use of skill(s): very little account of reason",
+                                        "Factual Accuracy: substantial error(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "Very Weak",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no account of reason",
+                                        "Factual Accuracy: Many substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Sam’s story",
+          "title": "The story printed with Question 9",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.089,
+                            0.54,
+                            0.615,
+                            0.719
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Religious Education 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
 ];

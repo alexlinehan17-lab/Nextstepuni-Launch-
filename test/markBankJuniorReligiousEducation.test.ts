@@ -36,6 +36,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 28, questions: [26, 22, 32, 20, 20, 23, 18, 33, 24, 22, 14, 32, 26, 15, 33] },
   2025: { cards: 30, questions: [22, 27, 24, 24, 23, 15, 25, 19, 35, 26, 22, 15, 15, 33, 35] },
   2024: { cards: 31, questions: [8, 20, 35, 16, 41, 24, 32, 20, 8, 36, 20, 23, 41, 16, 20] },
+  2023: { cards: 27, questions: [18, 40, 27, 15, 20, 15, 57, 15, 19, 14, 10, 25, 23, 24, 38] },
 };
 
 describe('Junior Cycle Religious Education deck', () => {
@@ -111,6 +112,23 @@ describe('Junior Cycle Religious Education deck', () => {
     expect(card('q1').rows!.map(row => [row.kind, row.marks])).toEqual([['point', 2], ['point', 2], ['point', 2], ['point', 2]]);
     expect(card('q4-a').rows!.map(row => [row.kind, row.marks])).toEqual([['point', 2], ['point', 2], ['point', 2]]);
     expect(card('q4-a').rows!.some(row => row.verbatim.includes('Stamps'))).toBe(false);
+  });
+
+  // 2023 marks each sentence finished from a box on its own grid (Excellent 2, Fair 1, Very Weak 0; "2Mx4", "2 marks
+  // x5"): each mark is labelled with the scheme's finished sentence, and the paper's worked example is not one of them.
+  it('2023 Questions 13(a) and 15(a) mark each finished sentence on the grid, labelled with the sentence', () => {
+    const criteria = (id: string) => authored.find(c => c.id === `jc-religious-education-2023-cl-${id}`)!.rubric!.criteria as (Criterion & { label: string })[];
+    expect(criteria('q13-a').map(c => [c.label, c.maxMarks])).toEqual([
+      ['He decided to raise … funds.', 2], ['Charlie Bird climbed … Croagh Patrick.', 2],
+      ['‘Climb with Charlie’ took place in … April 2022.', 2], ['Within a month the campaign raised close to … 2.75 million euro.', 2]]);
+    expect(criteria('q15-a').map(c => c.label)).toEqual(['Because of the need for social distancing during … Covid.',
+      'The Islamic community gathered in Dublin’s … Croke Park.', 'As we gathered on the sports field for … Id al-Adha.',
+      'I thought about all the good … experiences.', 'Gave thanks to … Allah.']);
+    for (const c of [...criteria('q13-a'), ...criteria('q15-a')]) {
+      expect(c.bands.map(b => [b.label, b.marks])).toEqual([['Excellent', [2]], ['Fair', [1]], ['Very Weak', [0]]]);
+    }
+    // Question 5's grid prints "10 marks" under "20 marks (10 marks x2)": it is used once for each answer.
+    expect(criteria('q5').map(c => c.maxMarks)).toEqual([10, 10]);
   });
 
   // 2024 prints a matching part's answers inside its criteria ("i.e. A − ... to ...; B − ..."), and Question 13(b)'s
