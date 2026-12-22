@@ -31,7 +31,8 @@ export const stemWithListBreaks = (stem: string): string =>
  * lines. Classical Studies also records source-verified passage paragraphs and
  * headings. Physics also retains source-reviewed passage paragraphs. Junior
  * Cycle Engineering's stems are the paper's printed lines, one a line
- * (scripts/markbank/authoring/jc_engineering_cards.py).
+ * (scripts/markbank/authoring/jc_engineering_cards.py), and so are Junior
+ * Cycle Applied Technology's (jc_applied_technology_cards.py).
  * These readers record breaks like these, so their stems
  * are shown through this (stemKeepsPrintedBreaks); every other subject keeps
  * stemWithListBreaks, unchanged.
@@ -43,4 +44,5 @@ export const stemWithPrintedBreaks = (stem: string): string =>
 /** The subjects whose stems record the paper's own line breaks. */
 export const stemKeepsPrintedBreaks = (subjectId: string): boolean =>
   subjectId === 'history' || subjectId === 'music' || subjectId === 'classical-studies' || subjectId === 'physics'
-  || subjectId === 'jc-business-studies' || subjectId === 'jc-engineering';
+  || subjectId === 'jc-business-studies' || subjectId === 'jc-engineering'
+  || subjectId === 'jc-applied-technology';

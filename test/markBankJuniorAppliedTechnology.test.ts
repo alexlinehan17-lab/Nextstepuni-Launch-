@@ -1,0 +1,172 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Junior Cycle Applied Technology in Mark Bank (jc/terminals/applied.md, 22 Dec 2026).
+ *
+ * One Common Level paper a sitting, 120 marks in four questions, every question answered. The cards are written by
+ * scripts/markbank/authoring/jc_applied_technology_cards.py, which refuses any card whose words are not the paper's
+ * or whose rows are not the scheme's; this pins what it wrote, so a sitting that loses a part or a mark, shows the
+ * scheme's drawing before the reveal, or cuts a picture through its own print fails here.
+ */
+import { describe, expect, it } from 'vitest';
+import { existsSync, readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
+import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
+import { stemKeepsPrintedBreaks } from '../components/MarkBank/stemText';
+
+const ROOT = resolve(__dirname, '..');
+const SUBJECT = 'jc-applied-technology';
+type Region = { p: number; r: number[] };
+type Authored = {
+  id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
+  additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; questionFigureKey?: string;
+  stem?: string; questionText: string; partChoices?: { part: string; options: string[] }[]; practiceNotes?: string[];
+  sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
+  rows?: { id: string; kind: string; marks: number; permittedMarks?: number[]; contextNote?: string }[];
+};
+type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string };
+const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, `scripts/markbank/authored/${SUBJECT}.json`), 'utf8'));
+const filings = JSON.parse(readFileSync(resolve(ROOT, `scripts/atlas-model/filings/${SUBJECT}.json`), 'utf8'));
+const figures: Record<string, Figure> = JSON.parse(readFileSync(resolve(ROOT, `components/MarkBank/figures-${SUBJECT}.json`), 'utf8'));
+const edges: Record<string, { edges: Record<string, number>; fills: boolean }> = JSON.parse(
+  readFileSync(resolve(ROOT, `scripts/markbank/authoring/${SUBJECT}-sittings/edges.json`), 'utf8'));
+const byId = (id: string) => authored.find(card => card.id === `${SUBJECT}-${id}`)!;
+
+// The scheme's total for each question, as its outline prints them ("Question 1 (39 marks)").
+const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2026: { cards: 51, questions: [39, 37, 24, 20] },
+};
+
+describe('Junior Cycle Applied Technology deck', () => {
+  it('is a Junior Cycle subject with one Common Level deck', () => {
+    expect(JUNIOR_SUBJECTS.some(subject => subject.id === SUBJECT)).toBe(true);
+    expect(Object.keys(JUNIOR_DECKS[SUBJECT] ?? {})).toEqual(['common']);
+  });
+
+  for (const [year, sitting] of Object.entries(SITTINGS)) {
+    it(`${year}: every question carries the scheme's marks, 120 in all`, () => {
+      const cards = authored.filter(card => card.year === Number(year));
+      expect(cards).toHaveLength(sitting.cards);
+      const perQuestion = sitting.questions.map((_, i) => cards
+        .filter(card => card.section === `Q${i + 1}`)
+        .reduce((sum, card) => sum + card.totalMarks, 0));
+      expect(perQuestion).toEqual(sitting.questions);
+      expect(perQuestion.reduce((a, b) => a + b, 0)).toBe(120);
+    });
+  }
+
+  // Every part leans only on printed pictures and lead-ins, which its card carries, except the parts joined here:
+  // 2026 Q3(b)(ii) names "one other type of motion", other than the one Q3(b)(i) names, and Q3(c)(ii) names "one other
+  // structure that uses a triangulated framework", other than the one whose triangular frames Q3(c)(i) prints.
+  const JOINED: Record<string, string> = {
+    'jc-applied-technology-2026-cl-q3-b-i-ii': '2026 CL Q3(b)(i)–(ii)',
+    'jc-applied-technology-2026-cl-q3-c-i-ii': '2026 CL Q3(c)(i)–(ii)',
+  };
+  it('ids and citations name one printed part each, or a listed join', () => {
+    for (const card of authored) {
+      if (card.id in JOINED) {
+        expect(card.questionRef, card.id).toBe(JOINED[card.id]);
+        continue;
+      }
+      expect(card.id, card.id).toMatch(/^jc-applied-technology-\d{4}-cl-q[1-5](?:-[a-h])?(?:-[iv]+)?$/);
+      expect(card.questionRef, card.id).toMatch(/^\d{4} CL Q[1-5](?:\([a-h]\))?(?:\([iv]+\))?$/);
+    }
+    expect(authored.filter(card => card.id in JOINED).map(card => card.id).sort()).toEqual(Object.keys(JOINED).sort());
+  });
+
+  // 2026 Q1(a)(ii) ticks True or False against three printed statements: each row takes the two printed heads as its
+  // buttons, and the scheme's ticked table is the answer after the reveal.
+  it('a table the scheme ticks is answered by its picture', () => {
+    expect(authored.filter(card => card.questionChoices)).toEqual([]);
+    expect(authored.filter(card => card.partChoices).map(card => card.id.replace(`${SUBJECT}-`, ''))).toEqual(['2026-cl-q1-a-ii']);
+    expect(byId('2026-cl-q1-a-ii').partChoices).toEqual(
+      [1, 2, 3].map(i => ({ part: String(i), options: ['True', 'False'] })));
+    expect(figures[byId('2026-cl-q1-a-ii').figureKey!].alt)
+      .toMatch(/kinetic energy: False\..*light energy to electrical energy: True\..*cannot be stored: False\.$/);
+    expect(authored.filter(card => card.practiceNotes)).toEqual([]);
+  });
+
+  // Applied Technology's stems are the paper's printed lines, one a line, so the card keeps them.
+  it("keeps the paper's line breaks in a stem", () => {
+    expect(stemKeepsPrintedBreaks(SUBJECT)).toBe(true);
+  });
+
+  // The scheme's own drawing or table is the answer: it is drawn only after the reveal. 2026 Q4(b)(i) names the parts
+  // A and B of its picture, so that picture is the paper's own, shown whole with its letters.
+  it("the scheme's picture is the answer, shown only after the reveal", () => {
+    const keyed = authored.filter(card => card.figureKey);
+    expect(keyed.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2026-cl-q1-a-ii', '2026-cl-q1-b-ii', '2026-cl-q1-b-v', '2026-cl-q1-c-i', '2026-cl-q1-c-iii', '2026-cl-q1-d-ii',
+      '2026-cl-q2-b-v', '2026-cl-q2-c-i', '2026-cl-q2-d-iii', '2026-cl-q3-b-iii',
+    ]);
+    for (const card of keyed) {
+      const figure = figures[card.figureKey!];
+      expect(figure, card.id).toBeDefined();
+      expect(figure.solution, card.id).toBe(true);
+      expect(figure.questionRef, card.id).toBe(card.questionRef);
+      expect(existsSync(resolve(ROOT, 'public', figure.src.replace(/^\//, ''))), figure.src).toBe(true);
+    }
+    const lettered = authored.filter(card => card.questionFigureKey);
+    expect(lettered.map(card => card.id.replace(`${SUBJECT}-`, ''))).toEqual(['2026-cl-q4-b-i']);
+    const question = figures[lettered[0].questionFigureKey!];
+    expect(question.solution).toBeUndefined();
+    expect(existsSync(resolve(ROOT, 'public', question.src.replace(/^\//, ''))), question.src).toBe(true);
+    expect(Object.keys(figures).sort()).toEqual([...keyed.map(card => card.figureKey!), lettered[0].questionFigureKey!].sort());
+    // The answers are marks in the scheme's picture; its description names each one.
+    expect(figures[byId('2026-cl-q2-c-i').figureKey!].alt).toMatch(/The push switch: Input\. The motor: Output\. The lever microswitch: Input\.$/);
+    expect(figures[byId('2026-cl-q2-d-iii').figureKey!].alt).toMatch(/Input 1 is 0 and Input 2 is 1: Output 1\. Input 1 is 0 and Input 2 is 0: Output 0\.$/);
+  });
+
+  // A drawing the scheme marks with one sum of three or more is judged as a whole, so any whole mark up to that sum
+  // may be given (desk rule, 16 Dec 2026); a count the scheme prints ("2 x Sketches") moves in ones as it does.
+  it('a drawing marked as one sum takes any whole mark up to it', () => {
+    const steps = (id: string) => byId(id).rows!.map(row => row.permittedMarks);
+    expect(steps('2026-cl-q1-c-iii')).toEqual([[0, 1, 2]]);            // two wire connections, 1 mark each
+    expect(steps('2026-cl-q2-c-i')).toEqual([[0, 1, 2, 3]]);           // three ticks, 1 mark each
+    expect(steps('2026-cl-q2-d-iii')).toEqual([[0, 1, 2, 3]]);         // truth table, three answers
+    expect(steps('2026-cl-q4-c-ii')).toEqual([[0, 1, 2], [0, 1, 2]]);  // "2 x Sketches", "2 x Process"
+    const stepped = authored.flatMap(card => (card.rows ?? []).filter(row => row.permittedMarks).map(() => card.id));
+    expect(stepped.sort()).toEqual([
+      '2026-cl-q1-c-iii', '2026-cl-q2-c-i', '2026-cl-q2-d-iii', '2026-cl-q4-c-ii', '2026-cl-q4-c-ii',
+    ].map(id => `${SUBJECT}-${id}`));
+  });
+
+  // No picture is cut through its own print (desk, 16 Dec 2026): a picture ends on white paper with its last line
+  // whole and no neighbouring print in it. jc_applied_technology_edges.py cuts every region out of the paper page and
+  // measures every picture, and records what lies in its outermost pixels.
+  it('no picture is cut through its own print', () => {
+    const shown = new Set(authored.flatMap(card => [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])]
+      .flatMap(source => source?.regions ?? [])
+      .map(region => `${card.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
+    for (const card of authored) {
+      if (card.figureKey) shown.add(`answer ${card.figureKey}`);
+      if (card.questionFigureKey) shown.add(`question ${card.questionFigureKey}`);
+    }
+    expect(shown.size).toBeGreaterThan(30);
+    for (const key of shown) {
+      expect(edges[key], `${key}: run scripts/markbank/authoring/jc_applied_technology_edges.py`).toBeDefined();
+      expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
+    }
+  });
+
+  // The specification's 32 learning outcomes are the topics: jc-applied-technology-<strand>-<outcome>, numbered as
+  // printed. Every card is filed under one of them, never under the catalogue's placeholder.
+  it('every built card is the authored card, filed under a printed learning outcome in the Topic Atlas', async () => {
+    const built = await loadCards(SUBJECT, 'common');
+    expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
+    const printed = new Set([
+      ...Array.from({ length: 13 }, (_, i) => `jc-applied-technology-1-${i + 1}`),
+      ...Array.from({ length: 10 }, (_, i) => `jc-applied-technology-2-${i + 1}`),
+      ...Array.from({ length: 9 }, (_, i) => `jc-applied-technology-3-${i + 1}`),
+    ]);
+    expect([...filings.groups[0].topics].sort()).toEqual(['jc-applied-technology-0-0', ...printed].sort());
+    for (const card of authored) {
+      const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
+      expect(topics.length, card.id).toBe(1);
+      expect(printed.has(topics[0]), card.id).toBe(true);
+      expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
+    }
+  });
+});

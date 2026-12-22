@@ -1,0 +1,2862 @@
+{
+  "year": 2026,
+  "_note": "Junior Cycle Applied Technology 2026 Common Level (JC125CLP000EV, 120 marks): how each printed part is carded. Read by scripts/markbank/authoring/jc_applied_technology_cards.py.",
+  "stems": {
+    "q1": [
+      "A solar-powered car is shown."
+    ],
+    "q1b": [
+      "A student design for a propeller-driven solar-powered toy buggy is shown."
+    ],
+    "q1d": [
+      "The circuit diagram for the solar-powered buggy is shown below."
+    ],
+    "q2": [
+      "Elisha Graves Otis installed the first commercial lift in New York in 1857.",
+      "The lift was powered by a steam engine."
+    ],
+    "q2b": [
+      "A student design for a working model of a lift is shown.",
+      "The design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.",
+      "Two PTM switches are used to control the upward and downward movement of the lift.",
+      "Two lever microswitches are also used as part of the control system."
+    ],
+    "q2c-box": [
+      "The control box was made using a thermoplastic."
+    ],
+    "q2d": [
+      "The control system components for raising the lift to its top position are shown.",
+      "When the master on/off switch is on and the red PTM switch is pressed, the motorised mechanism activates and the lift rises.",
+      "It continues to rise until it makes contact, and presses the lever, of the top microswitch (T).",
+      "Summary of Logic Levels:",
+      "Master switch on = Logic 1",
+      "Master switch off = Logic 0",
+      "Red PTM pressed = Logic 1",
+      "Red PTM not pressed = Logic 0",
+      "Microswitch T pressed = Logic 1",
+      "Microswitch T not pressed = Logic 0"
+    ],
+    "q3": [
+      "Theme parks play an important role in the tourism industry.",
+      "Health and safety is an important consideration in theme parks."
+    ],
+    "q4": [
+      "The image opposite shows a mechanical ventilation system in the roof of a greenhouse."
+    ]
+  },
+  "columnX": {
+    "6": 270,
+    "11": 330,
+    "13": 355,
+    "17": 320,
+    "18": 300
+  },
+  "tickGrids": {
+    "5": {
+      "mark": "tick",
+      "rows": [
+        [
+          284,
+          304
+        ],
+        [
+          309,
+          329
+        ],
+        [
+          334,
+          354
+        ]
+      ],
+      "cols": {
+        "True": [
+          418,
+          463
+        ],
+        "False": [
+          481,
+          526
+        ]
+      }
+    }
+  },
+  "questions": {
+    "1": {
+      "schemeTotal": 39,
+      "sources": {
+        "1a": {
+          "p": 3,
+          "box": [
+            344.6,
+            75.3,
+            541.5,
+            191
+          ],
+          "title": "Solar-powered car"
+        },
+        "1a-iii": {
+          "p": 3,
+          "box": [
+            331.8,
+            407.9,
+            541.5,
+            621
+          ],
+          "title": "Propeller-driven car"
+        },
+        "1b": {
+          "p": 4,
+          "box": [
+            309,
+            54,
+            541,
+            322
+          ],
+          "title": "Solar powered buggy"
+        },
+        "1b-ii": {
+          "p": 4,
+          "box": [
+            341.4,
+            338.3,
+            539.6,
+            429.9
+          ],
+          "title": "The body panel with three bends"
+        },
+        "1b-iii": {
+          "p": 4,
+          "box": [
+            436,
+            625.4,
+            541,
+            745
+          ],
+          "title": "A plastic wheel rim"
+        },
+        "1b-iv": {
+          "p": 5,
+          "box": [
+            353,
+            43.7,
+            542,
+            253.5
+          ],
+          "title": "Views A, B and C of the buggy"
+        },
+        "1b-v": {
+          "p": 5,
+          "box": [
+            372,
+            253.5,
+            541,
+            375
+          ],
+          "title": "Wooden side panel",
+          "h": [
+            [
+              371,
+              358,
+              374.4,
+              372
+            ]
+          ]
+        },
+        "1b-v-wood": {
+          "p": 5,
+          "box": [
+            95,
+            373.5,
+            527,
+            561
+          ],
+          "title": "The rectangular piece of wood, with corners A, B, C and D",
+          "h": [
+            [
+              113,
+              373.5,
+              178,
+              386.5
+            ],
+            [
+              459,
+              556,
+              528,
+              562
+            ]
+          ]
+        },
+        "1b-vi": {
+          "p": 5,
+          "box": [
+            461.5,
+            555.8,
+            540,
+            742
+          ],
+          "title": "Motor bracket"
+        },
+        "1c-i": {
+          "p": 6,
+          "box": [
+            86.6,
+            118,
+            261.2,
+            237
+          ],
+          "title": "Wooden side panel"
+        },
+        "1c-ii": {
+          "p": 6,
+          "box": [
+            366.4,
+            327.8,
+            540.3,
+            525.7
+          ],
+          "title": "A wheel on its axle"
+        },
+        "1c-iii": {
+          "p": 6,
+          "box": [
+            280,
+            522.5,
+            547,
+            745
+          ],
+          "title": "The undersides of the two solar cells",
+          "h": [
+            [
+              279,
+              543,
+              295.5,
+              558
+            ]
+          ]
+        },
+        "1d": {
+          "p": 7,
+          "box": [
+            258,
+            95,
+            537,
+            273
+          ],
+          "title": "The circuit diagram for the solar-powered buggy"
+        },
+        "1d-ii-table": {
+          "p": 7,
+          "box": [
+            87,
+            367,
+            397,
+            474
+          ],
+          "title": "The table of resistor bands and values"
+        },
+        "1d-ii-code": {
+          "p": 7,
+          "box": [
+            419,
+            305,
+            529,
+            592
+          ],
+          "title": "The resistor colour code"
+        },
+        "1d-ii-bands": {
+          "p": 7,
+          "box": [
+            104,
+            494,
+            269,
+            584
+          ],
+          "title": "Position of bands"
+        },
+        "1d-iii": {
+          "p": 7,
+          "box": [
+            424,
+            612.2,
+            533.1,
+            726.1
+          ],
+          "title": "The motor"
+        }
+      }
+    },
+    "2": {
+      "schemeTotal": 37,
+      "sources": {
+        "2a": {
+          "p": 8,
+          "box": [
+            296.7,
+            53.7,
+            539.6,
+            220.6
+          ],
+          "title": "Elisha Graves Otis"
+        },
+        "2a-iii": {
+          "p": 8,
+          "box": [
+            409.4,
+            449.4,
+            539.6,
+            642.3
+          ],
+          "title": "A lift"
+        },
+        "2b": {
+          "p": 9,
+          "box": [
+            307.1,
+            49.4,
+            544,
+            447
+          ],
+          "title": "Working model of a lift"
+        },
+        "2b-ii": {
+          "p": 9,
+          "box": [
+            340.2,
+            498,
+            542.2,
+            720.8
+          ],
+          "title": "Drive mechanism"
+        },
+        "2b-iii": {
+          "p": 10,
+          "box": [
+            332,
+            54.4,
+            540.8,
+            306
+          ],
+          "title": "Detail view of the lifting mechanism"
+        },
+        "2b-iv": {
+          "p": 10,
+          "box": [
+            411.3,
+            325.1,
+            523.3,
+            388.2
+          ],
+          "title": "The bearing"
+        },
+        "2b-v-photo": {
+          "p": 10,
+          "box": [
+            223.8,
+            474.6,
+            317.4,
+            557.4
+          ],
+          "title": "A plastic guide bracket"
+        },
+        "2b-v": {
+          "p": 10,
+          "box": [
+            318,
+            465,
+            541,
+            618
+          ],
+          "title": "Outline drawing of a guide bracket"
+        },
+        "2b-vi": {
+          "p": 10,
+          "box": [
+            434.3,
+            640.2,
+            539.4,
+            746
+          ],
+          "title": "One of the four feet"
+        },
+        "2c-i": {
+          "p": 11,
+          "box": [
+            307,
+            55,
+            540,
+            275
+          ],
+          "title": "The components"
+        },
+        "2c-ii": {
+          "p": 11,
+          "box": [
+            328.5,
+            298.5,
+            541.3,
+            459
+          ],
+          "title": "Control box"
+        },
+        "2c-iv": {
+          "p": 11,
+          "box": [
+            376.5,
+            543.8,
+            531,
+            634.2
+          ],
+          "title": "A wooden part of the lift model"
+        },
+        "2d": {
+          "p": 12,
+          "box": [
+            280,
+            56,
+            542,
+            472
+          ],
+          "title": "The control system components"
+        },
+        "2d-ii": {
+          "p": 12,
+          "box": [
+            68,
+            512,
+            394,
+            622
+          ],
+          "title": "The logic gates A, B and C",
+          "h": [
+            [
+              321,
+              615,
+              395,
+              623
+            ]
+          ]
+        },
+        "2d-iii": {
+          "p": 12,
+          "box": [
+            321,
+            613,
+            540,
+            744.5
+          ],
+          "title": "The partly completed truth table for an OR gate"
+        }
+      }
+    },
+    "3": {
+      "schemeTotal": 24,
+      "sources": {
+        "3a": {
+          "p": 13,
+          "box": [
+            319,
+            83,
+            541,
+            253
+          ],
+          "title": "Theme park roller coaster"
+        },
+        "3a-ii": {
+          "p": 13,
+          "box": [
+            55.6,
+            298,
+            534.3,
+            519.2
+          ],
+          "title": "The swinging-boat model with the roof on and the roof off"
+        },
+        "3a-ii-pulley": {
+          "p": 13,
+          "box": [
+            353,
+            536,
+            542,
+            747
+          ],
+          "title": "The pulley mechanism"
+        },
+        "3b": {
+          "p": 14,
+          "box": [
+            364,
+            54.4,
+            537,
+            270.8
+          ],
+          "title": "Swinging-boat"
+        },
+        "3b-iii": {
+          "p": 14,
+          "box": [
+            424.7,
+            286.2,
+            533.4,
+            426.1
+          ],
+          "title": "The component"
+        },
+        "3b-iv": {
+          "p": 14,
+          "box": [
+            80.3,
+            551.2,
+            257.4,
+            708
+          ],
+          "title": "Swinging-boat side panel"
+        },
+        "3c": {
+          "p": 15,
+          "box": [
+            418,
+            58,
+            541.5,
+            261.9
+          ],
+          "title": "A support frame and its strut",
+          "h": [
+            [
+              417,
+              174,
+              422.5,
+              188
+            ]
+          ]
+        },
+        "3c-iv": {
+          "p": 15,
+          "box": [
+            453,
+            304,
+            529.5,
+            524.2
+          ],
+          "title": "The pulley belt of the drive mechanism"
+        },
+        "3c-v": {
+          "p": 15,
+          "box": [
+            349.8,
+            615,
+            542.5,
+            722
+          ],
+          "title": "Aluminium T-section"
+        }
+      }
+    },
+    "4": {
+      "schemeTotal": 20,
+      "sources": {
+        "4": {
+          "p": 16,
+          "box": [
+            341,
+            74.8,
+            541.3,
+            226.4
+          ],
+          "title": "Ventilation in the roof of a greenhouse"
+        },
+        "4a-ii": {
+          "p": 16,
+          "box": [
+            253,
+            238,
+            541,
+            603
+          ],
+          "title": "A working model of a greenhouse vent",
+          "h": [
+            [
+              237,
+              255,
+              306,
+              269
+            ],
+            [
+              239,
+              269.5,
+              295.5,
+              284
+            ],
+            [
+              238.5,
+              290,
+              326,
+              304.5
+            ],
+            [
+              233.5,
+              305,
+              301.5,
+              319
+            ],
+            [
+              253,
+              329,
+              285,
+              384
+            ],
+            [
+              234.5,
+              532,
+              343,
+              546
+            ],
+            [
+              235.5,
+              546.5,
+              284,
+              561
+            ],
+            [
+              253,
+              590,
+              356,
+              604
+            ]
+          ]
+        },
+        "4b": {
+          "p": 17,
+          "box": [
+            251.9,
+            59.2,
+            540.8,
+            264.8
+          ],
+          "title": "Mechanism"
+        },
+        "4b-ii": {
+          "p": 17,
+          "box": [
+            295.1,
+            290.8,
+            540.3,
+            514
+          ],
+          "title": "Front view of the mechanism"
+        },
+        "4b-iii": {
+          "p": 17,
+          "box": [
+            419.4,
+            562,
+            537,
+            738.8
+          ],
+          "title": "A green mounting block"
+        },
+        "4c-i": {
+          "p": 18,
+          "box": [
+            256.2,
+            61,
+            542,
+            191.1
+          ],
+          "title": "The vent window's 60° bend"
+        },
+        "4c-ii": {
+          "p": 18,
+          "box": [
+            77.9,
+            521,
+            273.5,
+            679
+          ],
+          "title": "Aluminium linkage"
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q": 1,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-applied-technology-2-6",
+      "concept": "solar-advantage",
+      "about": "An advantage of solar technology.",
+      "stem": [
+        "q1"
+      ],
+      "text": [
+        "State one advantage of solar technology."
+      ],
+      "sources": [
+        "1a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Advantage of solar technology",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "non polluting",
+              "renewable",
+              "Free/clean energy",
+              "reduce bills",
+              "‘C’ footprint"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-applied-technology-2-10",
+      "concept": "solar-cell-energy",
+      "about": "True or false: what solar cells do with energy.",
+      "stem": [
+        "q1"
+      ],
+      "text": [
+        "Solar cell technology is in common use today.",
+        "Use a tick (✓) to show if each of the following statements is true or false.",
+        "Solar cells convert electrical energy to kinetic energy",
+        "Solar cells convert light energy to electrical energy",
+        "The energy captured by solar cells cannot be stored"
+      ],
+      "sources": [
+        "1a"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Solar cells convert electrical energy to kinetic energy — False",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Solar cells convert light energy to electrical energy — True",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "The energy captured by solar cells cannot be stored — False",
+          "marks": 1,
+          "table": true
+        }
+      ],
+      "tick": {
+        "p": 5,
+        "says": [
+          "False",
+          "True",
+          "False"
+        ]
+      },
+      "answerPicture": {
+        "p": 5,
+        "box": [
+          83,
+          253,
+          534,
+          360
+        ],
+        "alt": "The scheme’s ticks. Solar cells convert electrical energy to kinetic energy: False. Solar cells convert light energy to electrical energy: True. The energy captured by solar cells cannot be stored: False."
+      },
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "a-iii"
+      ],
+      "topic": "jc-applied-technology-1-11",
+      "concept": "propeller-car-risk",
+      "about": "A risk of a propeller-driven car.",
+      "stem": [
+        "q1"
+      ],
+      "text": [
+        "In the early twentieth century, engineers began to explore the design of propeller-driven vehicles.",
+        "In relation to the car shown opposite, describe a risk associated with this design."
+      ],
+      "sources": [
+        "1a-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Risk associated with this design",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "injury associated with large rotating propeller",
+              "bird kill",
+              "flying debris"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "a-iv"
+      ],
+      "topic": "jc-applied-technology-1-6",
+      "concept": "propeller-car-inspiration",
+      "about": "Where propeller-driven cars got their idea.",
+      "stem": [
+        "q1"
+      ],
+      "text": [
+        "In the early twentieth century, engineers began to explore the design of propeller-driven vehicles.",
+        "From what other technology, in your opinion, did designers get their inspiration for propeller-driven cars?"
+      ],
+      "sources": [
+        "1a-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other technology",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "aircraft (helicopter)",
+              "any item with a fan/propeller"
+            ]
+          }
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-applied-technology-1-9",
+      "concept": "buggy-body-plastic",
+      "about": "A plastic for the buggy body, and why.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "Name a suitable plastic for the body and give a reason for your choice."
+      ],
+      "sources": [
+        "1b"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "any suitable thermoplastic",
+          "marks": 1
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Reason for your choice",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "easy to shape (bend)",
+              "easy to cut/work/drill",
+              "durable",
+              "low m.p.",
+              "attractive appearance"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-applied-technology-2-9",
+      "concept": "body-panel-development",
+      "about": "Sketching the development of a bent panel.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "The body panel has three bends as shown.",
+        "In the space below, sketch the development (flat pattern) of this body panel showing all bend lines.",
+        "Include the location of the two holes."
+      ],
+      "sources": [
+        "1b-ii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Rectangle",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "2 bend lines",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "3d bend line",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Location of holes",
+          "marks": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 6,
+        "box": [
+          86,
+          429,
+          540.5,
+          622.3
+        ],
+        "alt": "The scheme’s development (flat pattern): a long rectangle with three dotted bend lines across it, and the two holes side by side in the end section. Its marks: Rectangle, 2 bend lines, 3d bend line and Location of holes, 1 mark each."
+      },
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-applied-technology-1-9",
+      "concept": "wheel-rim-process",
+      "about": "A process for making plastic wheel rims, and why.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "Name a suitable manufacturing process for making the plastic wheel rims and give a reason for selecting this process."
+      ],
+      "sources": [
+        "1b-iii",
+        "1b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Name of process",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "3D printing",
+              "injection moulding"
+            ]
+          }
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Reason for selecting this process",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "manufacture of precision/complex parts possible",
+              "CAD (Onshape) design",
+              "easily duplicated",
+              "custom parts"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-iv"
+      ],
+      "topic": "jc-applied-technology-2-9",
+      "concept": "orthographic-views",
+      "about": "Naming three orthographic views.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "Three orthographic views of the solar-powered buggy are shown.",
+        "Name each of the views in the table below."
+      ],
+      "sources": [
+        "1b-iv"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "A Front (view)/elevation, or Elevation",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "B Side (view) / End (view) / Side elevation",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "C Top view / plan",
+          "marks": 1,
+          "contextNote": [
+            "Suggested answers for A & B interchangeable"
+          ]
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-v"
+      ],
+      "topic": "jc-applied-technology-1-10",
+      "concept": "marking-out-panel",
+      "about": "Marking out a curved side panel on wood.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "One of the side panels of the buggy is shown.",
+        "This was marked out on a rectangular piece of wood as shown below (the wood is the exact length and height of the side panel).",
+        "Note the positions of corners A, B, C, and D.",
+        "Estimate the position of corner E and sketch in the marking out necessary to make this panel (holes may be omitted)."
+      ],
+      "sources": [
+        "1b-v",
+        "1b-v-wood"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Line ED",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Location E",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Line AB",
+          "marks": 2
+        }
+      ],
+      "answerPicture": {
+        "p": 7,
+        "box": [
+          96,
+          385,
+          540,
+          566
+        ],
+        "h": [
+          [
+            455,
+            553,
+            541,
+            567
+          ]
+        ],
+        "alt": "The scheme’s marking out on the wood: corner E on the left edge, above A; a straight line from E up to D; and a curved line from A that rises to B on the right edge. Its marks: Line ED 1, Location E 1, Line AB 2."
+      },
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-vi"
+      ],
+      "topic": "jc-applied-technology-1-8",
+      "concept": "bracket-manufacture",
+      "about": "Stages in making a plastic bracket.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "The motor bracket is made from a plastic material.",
+        "List three important stages in the manufacture of this bracket from a rectangular piece of plastic."
+      ],
+      "sources": [
+        "1b-vi"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Important stages in the manufacture of this bracket",
+          "group": {
+            "claimMax": 3,
+            "perOption": 1,
+            "options": [
+              "Marking out",
+              "cutting",
+              "drilling holes",
+              "forming curved edges",
+              "Filing",
+              "finishing edges",
+              "sanding",
+              "polishing"
+            ]
+          },
+          "openList": true,
+          "contextNote": [
+            "3 laser processes, 3 milling machine processes"
+          ]
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-applied-technology-2-9",
+      "concept": "pictorial-sketch",
+      "about": "A pictorial sketch of the side panel.",
+      "text": [
+        "In the space opposite make a pictorial sketch of the side panel shown below."
+      ],
+      "sources": [
+        "1c-i"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Top surface",
+          "marks": 1,
+          "contextNote": [
+            "Suitable Pictorial / 3D sketch (H, W & D)"
+          ]
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Extrusion",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Location of (2) holes",
+          "marks": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 8,
+        "box": [
+          267,
+          55,
+          545.5,
+          306
+        ],
+        "alt": "The scheme’s pictorial sketch of the curved side panel, drawn in 3D on isometric paper to show its height, width and depth. Its marks: Top surface, Extrusion and Location of (2) holes, 1 mark each."
+      },
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-applied-technology-1-9",
+      "concept": "wheel-nut",
+      "about": "The nut that holds a wheel on its axle.",
+      "text": [
+        "Each wheel is attached to its axle using a special type of nut.",
+        "Name this nut and give a reason for its use."
+      ],
+      "sources": [
+        "1c-ii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "lock nut / nyloc nut",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "provides a secure fixing while allowing wheel to rotate freely",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-applied-technology-2-7",
+      "concept": "cells-in-parallel",
+      "about": "Wiring two solar cells in parallel.",
+      "text": [
+        "The undersides of the two solar cells that power the buggy are shown opposite.",
+        "These cells must be connected in parallel.",
+        "Draw in the two wire connections needed to connect these cells in parallel."
+      ],
+      "sources": [
+        "1c-iii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Draw in the two wire connections needed to connect these cells in parallel.",
+          "marks": 2,
+          "ask": true,
+          "each": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 8,
+        "box": [
+          271,
+          525,
+          540,
+          745
+        ],
+        "h": [
+          [
+            270,
+            543,
+            291,
+            572
+          ]
+        ],
+        "alt": "The scheme’s two wires: a red wire joins the positive solder terminals of the two cells, and a blue wire joins their negative solder terminals, 1 mark each."
+      },
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-applied-technology-2-3",
+      "concept": "circuit-components",
+      "about": "Naming components from their circuit symbols.",
+      "stem": [
+        "q1d"
+      ],
+      "text": [
+        "Name the components A, B, and C represented by their symbols in the circuit diagram."
+      ],
+      "sources": [
+        "1d"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "A Switch / SPST / toggle",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "B resistor",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "C LED",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-applied-technology-2-9",
+      "concept": "resistor-colour-code",
+      "about": "Reading and writing resistor colour bands.",
+      "stem": [
+        "q1d"
+      ],
+      "text": [
+        "Using the resistor colour code shown opposite, complete the table below by filling in each missing colour or value in the appropriate box."
+      ],
+      "sources": [
+        "1d-ii-table",
+        "1d-ii-code",
+        "1d-ii-bands"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Red Red RED",
+          "marks": 1,
+          "contextNote": [
+            "2200 Ω"
+          ]
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "BROWN",
+          "marks": 1,
+          "contextNote": [
+            "Black Brown 100 Ω"
+          ]
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Green Blue Orange 56000 (Ω)",
+          "marks": 1,
+          "contextNote": [
+            "56k"
+          ]
+        }
+      ],
+      "answerPicture": {
+        "p": 9,
+        "box": [
+          86,
+          352,
+          400,
+          484
+        ],
+        "alt": "The scheme’s completed table. Red, Red, RED: 2200 Ω. BROWN, Black, Brown: 100 Ω. Green, Blue, Orange: 56000 (Ω), with 56k written below. The three answers are shaded, 1 mark each."
+      },
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "d-iii"
+      ],
+      "topic": "jc-applied-technology-2-8",
+      "concept": "motor-reverse",
+      "about": "Making a motor run the other way.",
+      "stem": [
+        "q1d"
+      ],
+      "text": [
+        "When the circuit was fully connected, it was found that the motor was driving the buggy in reverse, instead of forward.",
+        "Suggest a solution to this problem."
+      ],
+      "sources": [
+        "1d",
+        "1d-iii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "reverse / switch wire connections on motor",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-applied-technology-1-6",
+      "concept": "lift-improvements",
+      "about": "How lifts have improved since 1857.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Describe two improvements to lift design/operation since the lift was first invented."
+      ],
+      "sources": [
+        "2a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Improvements to lift design/operation",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "appropriate safety feature described",
+              "user controlled",
+              "change in power source (electricity)",
+              "design features",
+              "doors will not close if obstruction detected",
+              "weight restrictions",
+              "Automatic braking",
+              "faster",
+              "quiet"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-applied-technology-3-8",
+      "concept": "lifts-and-buildings",
+      "about": "How lifts changed building design.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "How has the invention of lifts influenced building design in recent decades?"
+      ],
+      "sources": [
+        "2a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "How has the invention of lifts influenced building design in recent decades?",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "height of buildings has increased",
+              "access for all",
+              "allow high density living"
+            ]
+          }
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "a-iii"
+      ],
+      "topic": "jc-applied-technology-3-6",
+      "concept": "lift-wheelchair-features",
+      "about": "Lift features for wheelchair users.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Suggest two features of lift design that make them suitable for wheelchair users."
+      ],
+      "sources": [
+        "2a-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Features of lift design that make them suitable for wheelchair users",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "easy access (wide doors)",
+              "push button controls within reach",
+              "Intercom for emergency",
+              "voice activation controls",
+              "double doors"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "a-iv"
+      ],
+      "topic": "jc-applied-technology-3-3",
+      "concept": "reduced-mobility-technology",
+      "about": "Technology at home for people with reduced mobility.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Describe one other technology that can be used in the home for persons with reduced mobility."
+      ],
+      "sources": [
+        "2a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Technology that can be used in the home for persons with reduced mobility",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "stairs lift",
+              "bed/bathroom hoist",
+              "ALEXA",
+              "voice control of appliances",
+              "Phone apps",
+              "electric wheelchair",
+              "robotic assistants",
+              "adjustable worktop / bed"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-applied-technology-1-9",
+      "concept": "lift-model-hardwood",
+      "about": "A hardwood for the lift model, and why.",
+      "stem": [
+        "q2",
+        "q2b"
+      ],
+      "text": [
+        "Name a suitable hardwood for the main structure and give two reasons for your choice."
+      ],
+      "sources": [
+        "2b"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "named hardwood",
+          "marks": 1
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Reasons for your choice",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "appearance",
+              "strength",
+              "durability",
+              "easy to shape / form",
+              "Takes a good finish",
+              "grain"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-applied-technology-2-7",
+      "concept": "worm-drive",
+      "about": "Naming the drive mechanism, and why it suits.",
+      "stem": [
+        "q2",
+        "q2b"
+      ],
+      "text": [
+        "The main drive mechanism is shown opposite.",
+        "Name this mechanism and state two reasons that make it a suitable choice in this design."
+      ],
+      "sources": [
+        "2b-ii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "worm / worm & worm wheel",
+          "marks": 1
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Reasons that make it a suitable choice in this design",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "speed reduction",
+              "high torque",
+              "small size",
+              "no slippage",
+              "Transmits motion through 90 degrees",
+              "self locking",
+              "hold lift in place",
+              "Smooth operation",
+              "compact"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-applied-technology-2-1",
+      "concept": "lift-travel-time",
+      "about": "How long the lift takes to rise 80 mm.",
+      "stem": [
+        "q2",
+        "q2b"
+      ],
+      "text": [
+        "Each revolution of the screw thread raises or lowers the lift by 8 mm.",
+        "Each revolution takes 2 seconds to complete.",
+        "Calculate how long it will take the lift to rise or fall by a distance of 80 mm."
+      ],
+      "sources": [
+        "2b-iii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "20 (seconds)",
+          "marks": 2,
+          "contextNote": [
+            "80 ÷ 8 = 10 revolutions",
+            "10 × 2 = 20 (seconds )"
+          ]
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-iv"
+      ],
+      "topic": "jc-applied-technology-2-6",
+      "concept": "bearing-function",
+      "about": "What a bearing does.",
+      "stem": [
+        "q2",
+        "q2b"
+      ],
+      "text": [
+        "The bearing shown opposite is used at the top and bottom of the screw thread.",
+        "What is the function of this bearing?"
+      ],
+      "sources": [
+        "2b-iv",
+        "2b-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Function of this bearing",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "allow screw thread (& gear) to rotate freely",
+              "smooth operation",
+              "Reduce friction",
+              "less stress on motor",
+              "no lubrication required"
+            ]
+          }
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-v"
+      ],
+      "topic": "jc-applied-technology-2-9",
+      "concept": "shading-a-drawing",
+      "about": "Shading an outline drawing.",
+      "stem": [
+        "q2",
+        "q2b"
+      ],
+      "text": [
+        "Plastic guide brackets are attached to the opposite sides of the lift box.",
+        "This allows the lift box to slide up and down smoothly on the brass rods.",
+        "An outline drawing of a guide bracket is shown opposite.",
+        "Apply shading to this drawing to enhance its appearance."
+      ],
+      "sources": [
+        "2b-v-photo",
+        "2b-v"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Reasonable attempt",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Different surfaces",
+          "marks": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 12,
+        "box": [
+          319,
+          465,
+          543.5,
+          618
+        ],
+        "alt": "The scheme’s guide bracket drawing with its marks: Reasonable attempt 1, Different surfaces 1."
+      },
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-vi"
+      ],
+      "topic": "jc-applied-technology-1-9",
+      "concept": "metal-for-feet",
+      "about": "A metal for the feet, ferrous or not.",
+      "stem": [
+        "q2",
+        "q2b"
+      ],
+      "text": [
+        "One of the four feet for the model is shown.",
+        "Name a suitable metal for the feet and indicate with a tick (✓) if it is a ferrous or a non-ferrous metal."
+      ],
+      "sources": [
+        "2b-vi"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "suitable metal",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Correct identification",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-applied-technology-2-3",
+      "concept": "inputs-and-outputs",
+      "about": "Input or output: three components.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Control systems involve the use of either input or output components.",
+        "Using one tick (✓) per component, indicate whether each component shown is an input or an output."
+      ],
+      "sources": [
+        "2c-i"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Using one tick (✓) per component, indicate whether each component shown is an input or an output.",
+          "marks": 3,
+          "ask": true,
+          "each": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 13,
+        "box": [
+          308,
+          55,
+          540,
+          275
+        ],
+        "alt": "The scheme’s ticks, 1 mark each. The push switch: Input. The motor: Output. The lever microswitch: Input."
+      },
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-applied-technology-1-9",
+      "concept": "thermoplastic-meaning",
+      "about": "What a thermoplastic is.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "The control box was made using a thermoplastic.",
+        "Explain the term thermoplastic."
+      ],
+      "sources": [
+        "2c-ii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Heat",
+          "marks": 1,
+          "contextNote": [
+            "‘can be softened many times by heating’"
+          ]
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "reforming",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-applied-technology-1-9",
+      "concept": "thermoplastic-choice",
+      "about": "A thermoplastic for the control box.",
+      "stem": [
+        "q2",
+        "q2c-box"
+      ],
+      "text": [
+        "Name a suitable thermoplastic from which to make the control box."
+      ],
+      "sources": [
+        "2c-ii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Suitable thermoplastic",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "HIPs",
+              "acrylic",
+              "polyester",
+              "PP",
+              "PET",
+              "PVC",
+              "ABS",
+              "nylon"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-iv"
+      ],
+      "topic": "jc-applied-technology-1-10",
+      "concept": "preparing-wood-for-spraying",
+      "about": "Preparing wood for a spray finish.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Each of the wooden parts of the lift model is to be finished using a spray lacquer.",
+        "Describe two important steps in preparing the wood for a spray finish."
+      ],
+      "sources": [
+        "2c-iv"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Important steps in preparing the wood for a spray finish",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "sanding",
+              "priming",
+              "sealing",
+              "dust removal"
+            ]
+          }
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-applied-technology-2-3",
+      "concept": "ptm-meaning",
+      "about": "What PTM stands for.",
+      "stem": [
+        "q2",
+        "q2d"
+      ],
+      "text": [
+        "What does PTM stand for?"
+      ],
+      "sources": [
+        "2d"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "P: PUSH",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "T: TO",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "M: MAKE",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-applied-technology-2-4",
+      "concept": "logic-gates-lift",
+      "about": "The logic gates that raise the lift.",
+      "stem": [
+        "q2",
+        "q2d"
+      ],
+      "text": [
+        "Name the logic gates at A, B, and C required to make this system work when raising the lift to its top position."
+      ],
+      "sources": [
+        "2d",
+        "2d-ii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Logic Gate A NOT",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Logic Gate B AND",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Logic Gate C AND",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-iii"
+      ],
+      "topic": "jc-applied-technology-2-4",
+      "concept": "or-gate-truth-table",
+      "about": "Completing an OR gate's truth table.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "The partly completed truth table for an OR gate is shown.",
+        "Complete this truth table."
+      ],
+      "sources": [
+        "2d-iii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Complete this truth table.",
+          "marks": 3,
+          "ask": true,
+          "each": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 14,
+        "box": [
+          320,
+          613,
+          556,
+          745.5
+        ],
+        "alt": "The scheme’s completed truth table for an OR gate, 1 mark for each box filled in. Input 1 is 1 and Input 2 is 1: Output 1. Input 1 is 1 and Input 2 is 0: Output 1. Input 1 is 0 and Input 2 is 1: Output 1. Input 1 is 0 and Input 2 is 0: Output 0."
+      },
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-applied-technology-1-11",
+      "concept": "roller-coaster-safety",
+      "about": "A safety feature on a roller coaster.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Describe a safety feature important for the safety of a person on a roller coaster."
+      ],
+      "sources": [
+        "3a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Safety feature important for the safety of a person on a roller coaster",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "safety belt/bar (seat)",
+              "Safety harness",
+              "evacuation plan",
+              "Brakes",
+              "height limit",
+              "sensors"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        15
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-applied-technology-2-1",
+      "concept": "pulley-speed",
+      "about": "The crankshaft's speed from a pulley drive.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "The images below show a student model of a swinging-boat attraction with the roof on and the roof off.",
+        "A pulley mechanism is used to rotate the crankshaft.",
+        "If the rotational speed of the driver pulley is 24 RPM, calculate the rotational speed of the crankshaft."
+      ],
+      "sources": [
+        "3a-ii",
+        "3a-ii-pulley"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "8 (RPM)",
+          "marks": 2,
+          "contextNote": [
+            "Pulley ratio 20 ÷ 60 [1/3]",
+            "Output speed 24 × (20/60) = 8 (RPM)",
+            "Output = (Driver/Driven)* Input speed"
+          ]
+        }
+      ],
+      "schemePages": [
+        15
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-i",
+        "b-ii"
+      ],
+      "topic": "jc-applied-technology-2-10",
+      "concept": "types-of-motion",
+      "about": "The swinging boat's motion, and one other.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "(i) Name the type of motion produced in the swinging-boat by the rotating crankshaft.",
+        "(ii) Name one other type of motion and give an example of it."
+      ],
+      "sources": [
+        "3b"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "oscillating",
+          "marks": 1
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Other type of motion",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "rotary",
+              "linear",
+              "circular",
+              "reciprocating"
+            ]
+          }
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Example: suitable ex:",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-applied-technology-2-8",
+      "concept": "variable-resistor",
+      "about": "The part that varies a motor's speed, and its symbol.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "It was decided to modify the control circuit so that the speed of the motor could be varied.",
+        "This required the use of the component shown opposite.",
+        "Name this component and draw its symbol."
+      ],
+      "sources": [
+        "3b-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Name of component",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Variable resistor",
+              "Potentiometer (Pot)"
+            ]
+          }
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "draw its symbol",
+          "marks": 1,
+          "ask": true
+        }
+      ],
+      "answerPicture": {
+        "p": 16,
+        "box": [
+          86,
+          352,
+          416,
+          424
+        ],
+        "alt": "The scheme’s table. Name of component: Variable resistor, or Potentiometer (Pot). Symbol: a resistor box on a line, with an arrow drawn through it. 1 mark each."
+      },
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-iv"
+      ],
+      "topic": "jc-applied-technology-1-10",
+      "concept": "making-side-panel",
+      "about": "Making a wooden side panel, with sketches.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "In the space opposite describe, with the aid of sketches, the processes required to make the wooden side panel shown below, from a rectangular piece of wood."
+      ],
+      "sources": [
+        "3b-iv"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "1st Sketch",
+          "marks": 2
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "1st Process",
+          "marks": 2,
+          "contextNote": [
+            "Marking out",
+            "Drilling holes",
+            "Cutting / shaping",
+            "Finishing"
+          ]
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "2nd Sketch / 2nd Process",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-i",
+        "c-ii"
+      ],
+      "topic": "jc-applied-technology-1-1",
+      "concept": "triangulated-frames",
+      "about": "Why frames are triangular, and another example.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "(i) The support frames of the structure are triangular in shape.",
+        "Give a reason for this design feature.",
+        "(ii) Name one other structure that uses a triangulated framework."
+      ],
+      "sources": [
+        "3c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Reason for this design feature",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "stronger structure (stronger)",
+              "improve rigidity"
+            ]
+          }
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Other structure that uses a triangulated framework",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "bridges",
+              "roofs"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-applied-technology-1-2",
+      "concept": "force-in-strut",
+      "about": "The force in a strut.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Name the force acting on the strut of the support frame when the swinging boat is stationary."
+      ],
+      "sources": [
+        "3c"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "compression",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-iv"
+      ],
+      "topic": "jc-applied-technology-1-2",
+      "concept": "force-in-belt",
+      "about": "The force in a pulley belt, and another example.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Name the force acting in the pulley belt of the drive mechanism and give one other example in everyday life where this force is present."
+      ],
+      "sources": [
+        "3c-iv"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "tension",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "any valid example",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-v"
+      ],
+      "topic": "jc-applied-technology-1-11",
+      "concept": "cutting-and-drilling-aluminium",
+      "about": "Cutting aluminium, and drilling it safely.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "The shaped aluminium T-section at the base of each frame is shown.",
+        "This section has holes drilled at both ends.",
+        "Name a hand tool you could use to cut the ends of the aluminium.",
+        "State two safety precautions you would take when drilling the holes."
+      ],
+      "sources": [
+        "3c-v"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "hacksaw",
+          "marks": 2
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Safety precautions you would take when drilling the holes",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Clamp",
+              "drill",
+              "correct drill feed/speed",
+              "pilot hole",
+              "Glasses",
+              "tie back hair"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-applied-technology-3-4",
+      "concept": "greenhouse-ventilation",
+      "about": "Why a greenhouse needs ventilation.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "Why is ventilation required in a greenhouse?"
+      ],
+      "sources": [
+        "4"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Why is ventilation required in a greenhouse?",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "temperature / humidity control",
+              "Air circulation",
+              "prevent disease (mould)",
+              "Help pollination",
+              "prevent wilting"
+            ]
+          }
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-applied-technology-1-9",
+      "concept": "manufactured-board",
+      "about": "A manufactured board for the model's base.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "A working model of a greenhouse vent which opens automatically is shown.",
+        "Name a suitable manufactured board from which to make the base of the model."
+      ],
+      "sources": [
+        "4a-ii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Suitable manufactured board",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Plywood",
+              "MDF",
+              "blockboard",
+              "chipboard"
+            ]
+          }
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-iii"
+      ],
+      "topic": "jc-applied-technology-2-7",
+      "concept": "temperature-sensor",
+      "about": "The component that senses temperature.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "A temperature-sensing component is required to detect changes in temperature.",
+        "Name this component."
+      ],
+      "sources": [
+        "4a-ii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "thermistor, temp. dependant resistor",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-iv"
+      ],
+      "topic": "jc-applied-technology-3-4",
+      "concept": "temperature-control-appliances",
+      "about": "Home appliances with temperature control.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "Name two appliances in the home that have temperature control."
+      ],
+      "sources": [
+        "4"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Appliances in the home that have temperature control",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "fridge / freezer",
+              "oven",
+              "freezers",
+              "dishwasher",
+              "washing machine",
+              "airfryer",
+              "slow cooker",
+              "electric kettles",
+              "egg steamer",
+              "iron",
+              "mobile phone"
+            ]
+          }
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-applied-technology-2-10",
+      "concept": "rack-and-pinion",
+      "about": "Naming the parts of the vent's mechanism.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "A closeup of the opening system is shown.",
+        "Name the parts A and B, of the mechanism shown."
+      ],
+      "sources": [
+        "4b"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "A: Rack",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "B: Pinion (gear)",
+          "marks": 1
+        }
+      ],
+      "labels": {
+        "source": "4b",
+        "alt": "A close-up of the vent's opening system, labelled Mechanism: a yellow motor turns a small ten-toothed gear, B, which meshes with a long toothed bar, A, fixed along a wooden rail. A grey linkage arm, labelled Linkage, runs from the mechanism up to the vent window.",
+        "labelKey": [
+          {
+            "letter": "A",
+            "meaning": "Rack",
+            "askedInThisQuestion": true
+          },
+          {
+            "letter": "B",
+            "meaning": "Pinion (gear)",
+            "askedInThisQuestion": true
+          }
+        ]
+      },
+      "schemePages": [
+        19
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-applied-technology-2-1",
+      "concept": "vent-closing-time",
+      "about": "How long the vent takes to close.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "Gear B of the mechanism has ten teeth.",
+        "It must move ten of the teeth on part A to fully close the vent from the open position shown.",
+        "The rotational speed of Gear B is 5 RPM.",
+        "Calculate how long it will take for the vent to fully close from the open position shown."
+      ],
+      "sources": [
+        "4b-ii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "12 sec",
+          "marks": 2,
+          "contextNote": [
+            "5 RPM × 10T in 60 sec",
+            "= 50T in 60 sec",
+            "10T in 60 ÷ 5 sec = 12 (sec)"
+          ]
+        }
+      ],
+      "schemePages": [
+        19
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-applied-technology-1-10",
+      "concept": "threading-a-hole",
+      "about": "Threading a hole for a machine screw.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "The vent hinges on two green mounting blocks, one of which is shown opposite.",
+        "The hole on the underside must be threaded so that it can receive a machine screw.",
+        "Name the tool required to thread the hole and briefly describe the process."
+      ],
+      "sources": [
+        "4b-iii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "tap / tapper / tap & die / tap wrench",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "correct use of tap (& T wrench)",
+          "marks": 1,
+          "contextNote": [
+            "Clamp, drill (smaller hole), thread the hole with the tap"
+          ]
+        }
+      ],
+      "schemePages": [
+        19
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-applied-technology-1-10",
+      "concept": "bending-acrylic",
+      "about": "Bending the vent window: machine and steps.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "The vent window has a 60° bend as shown.",
+        "Name the machine used to make this bend.",
+        "In the correct order, list two steps in the bending process."
+      ],
+      "sources": [
+        "4c-i"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Machine Name",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "hotwire",
+              "line bender",
+              "strip heater",
+              "acrylic bending machine"
+            ]
+          }
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Step 1",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "plug in machine and allow to heat up",
+              "place plastic on the machine with the bend line over the heating element"
+            ]
+          }
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Step 2",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "when the plastic is soft (time), move to a former (with a 60 degree angle)",
+              "Shape the plastic with a former, bend to required angle"
+            ]
+          }
+        }
+      ],
+      "schemePages": [
+        20
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-applied-technology-1-10",
+      "concept": "finishing-aluminium-ends",
+      "about": "Rounding and finishing aluminium ends, with sketches.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "In the space opposite describe, with the aid of sketches, the processes required to round the ends of the aluminium linkage to produce a smooth safe finish."
+      ],
+      "sources": [
+        "4c-ii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "2 x Sketches",
+          "marks": 2,
+          "each": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "2 x Process",
+          "marks": 2,
+          "each": 1,
+          "contextNote": [
+            "File",
+            "Sand",
+            "Buff"
+          ]
+        }
+      ],
+      "schemePages": [
+        20
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3948 @@
+[
+ {
+  "id": "jc-applied-technology-2026-cl-q1-a-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(i)",
+  "topicId": "jc-applied-technology-2-6",
+  "conceptId": "jc-applied-technology-solar-advantage",
+  "questionText": "State one advantage of solar technology.",
+  "stem": "A solar-powered car is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Solar-powered car",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.5789,
+      0.0894,
+      0.9097,
+      0.2268
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "advantage-solar-technology",
+    "kind": "anyN",
+    "verbatim": "Advantage of solar technology",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "non polluting",
+      "renewable",
+      "Free/clean energy",
+      "reduce bills",
+      "‘C’ footprint"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-a-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(ii)",
+  "topicId": "jc-applied-technology-2-10",
+  "conceptId": "jc-applied-technology-solar-cell-energy",
+  "questionText": "Solar cells convert electrical energy to kinetic energy\nTrue\nFalse\nSolar cells convert light energy to electrical energy\nTrue\nFalse\nThe energy captured by solar cells cannot be stored\nTrue\nFalse",
+  "stem": "A solar-powered car is shown.\n\nSolar cell technology is in common use today.\nUse a tick (✓) to show if each of the following statements is true or false.",
+  "partChoices": [
+   {
+    "part": "1",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "2",
+    "options": [
+     "True",
+     "False"
+    ]
+   },
+   {
+    "part": "3",
+    "options": [
+     "True",
+     "False"
+    ]
+   }
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Solar-powered car",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.5789,
+      0.0894,
+      0.9097,
+      0.2268
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "solar-cells-convert-electrical",
+    "kind": "criterion",
+    "verbatim": "Solar cells convert electrical energy to kinetic energy — False",
+    "marks": 1
+   },
+   {
+    "id": "solar-cells-convert-light",
+    "kind": "criterion",
+    "verbatim": "Solar cells convert light energy to electrical energy — True",
+    "marks": 1
+   },
+   {
+    "id": "energy-captured-solar-cells",
+    "kind": "criterion",
+    "verbatim": "The energy captured by solar cells cannot be stored — False",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q1-a-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-a-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(iii)",
+  "topicId": "jc-applied-technology-1-11",
+  "conceptId": "jc-applied-technology-propeller-car-risk",
+  "questionText": "In the early twentieth century, engineers began to explore the design of propeller-driven vehicles.\nIn relation to the car shown opposite, describe a risk associated with this design.",
+  "stem": "A solar-powered car is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Propeller-driven car",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.5574,
+      0.4844,
+      0.9097,
+      0.7375
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "risk-associated-design",
+    "kind": "anyN",
+    "verbatim": "Risk associated with this design",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "injury associated with large rotating propeller",
+      "bird kill",
+      "flying debris"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-a-iv",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)(iv)",
+  "topicId": "jc-applied-technology-1-6",
+  "conceptId": "jc-applied-technology-propeller-car-inspiration",
+  "questionText": "In the early twentieth century, engineers began to explore the design of propeller-driven vehicles.\nFrom what other technology, in your opinion, did designers get their inspiration for propeller-driven cars?",
+  "stem": "A solar-powered car is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Propeller-driven car",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.5574,
+      0.4844,
+      0.9097,
+      0.7375
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "other-technology",
+    "kind": "anyN",
+    "verbatim": "Other technology",
+    "marks": 1,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "aircraft (helicopter)",
+      "any item with a fan/propeller"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-b-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(i)",
+  "topicId": "jc-applied-technology-1-9",
+  "conceptId": "jc-applied-technology-buggy-body-plastic",
+  "questionText": "Name a suitable plastic for the body and give a reason for your choice.",
+  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Solar powered buggy",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.5191,
+      0.0641,
+      0.9089,
+      0.3824
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "any-suitable-thermoplastic",
+    "kind": "criterion",
+    "verbatim": "any suitable thermoplastic",
+    "marks": 1
+   },
+   {
+    "id": "reason-your-choice",
+    "kind": "anyN",
+    "verbatim": "Reason for your choice",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "easy to shape (bend)",
+      "easy to cut/work/drill",
+      "durable",
+      "low m.p.",
+      "attractive appearance"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-b-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(ii)",
+  "topicId": "jc-applied-technology-2-9",
+  "conceptId": "jc-applied-technology-body-panel-development",
+  "questionText": "The body panel has three bends as shown.\nIn the space below, sketch the development (flat pattern) of this body panel showing all bend lines.\nInclude the location of the two holes.",
+  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The body panel with three bends",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.5736,
+      0.4018,
+      0.9066,
+      0.5106
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rectangle",
+    "kind": "criterion",
+    "verbatim": "Rectangle",
+    "marks": 1
+   },
+   {
+    "id": "2-bend-lines",
+    "kind": "criterion",
+    "verbatim": "2 bend lines",
+    "marks": 1
+   },
+   {
+    "id": "3d-bend-line",
+    "kind": "criterion",
+    "verbatim": "3d bend line",
+    "marks": 1
+   },
+   {
+    "id": "location-holes",
+    "kind": "criterion",
+    "verbatim": "Location of holes",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q1-b-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-b-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(iii)",
+  "topicId": "jc-applied-technology-1-9",
+  "conceptId": "jc-applied-technology-wheel-rim-process",
+  "questionText": "Name a suitable manufacturing process for making the plastic wheel rims and give a reason for selecting this process.",
+  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A plastic wheel rim",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.7325,
+      0.7428,
+      0.9089,
+      0.8848
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Solar powered buggy",
+    "pages": [
+     4
+    ],
+    "regions": [
+     {
+      "p": 4,
+      "r": [
+       0.5191,
+       0.0641,
+       0.9089,
+       0.3824
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "process",
+    "kind": "anyN",
+    "verbatim": "Name of process",
+    "marks": 1,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "3D printing",
+      "injection moulding"
+     ]
+    }
+   },
+   {
+    "id": "reason-selecting-process",
+    "kind": "anyN",
+    "verbatim": "Reason for selecting this process",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "manufacture of precision/complex parts possible",
+      "CAD (Onshape) design",
+      "easily duplicated",
+      "custom parts"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-b-iv",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(iv)",
+  "topicId": "jc-applied-technology-2-9",
+  "conceptId": "jc-applied-technology-orthographic-views",
+  "questionText": "Three orthographic views of the solar-powered buggy are shown.\nName each of the views in the table below.",
+  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Views A, B and C of the buggy",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.5931,
+      0.0519,
+      0.9106,
+      0.3011
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "front-view-elevation-elevation",
+    "kind": "criterion",
+    "verbatim": "A Front (view)/elevation, or Elevation",
+    "marks": 1
+   },
+   {
+    "id": "b-side-view-end",
+    "kind": "criterion",
+    "verbatim": "B Side (view) / End (view) / Side elevation",
+    "marks": 1
+   },
+   {
+    "id": "c-top-view-plan",
+    "kind": "criterion",
+    "verbatim": "C Top view / plan",
+    "marks": 1,
+    "contextNote": "Suggested answers for A & B interchangeable"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-b-v",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(v)",
+  "topicId": "jc-applied-technology-1-10",
+  "conceptId": "jc-applied-technology-marking-out-panel",
+  "questionText": "One of the side panels of the buggy is shown.\nThis was marked out on a rectangular piece of wood as shown below (the wood is the exact length and height of the side panel).\nNote the positions of corners A, B, C, and D.\nEstimate the position of corner E and sketch in the marking out necessary to make this panel (holes may be omitted).",
+  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Wooden side panel",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.625,
+      0.3011,
+      0.9089,
+      0.4454
+     ],
+     "h": [
+      [
+       0.6233,
+       0.4252,
+       0.629,
+       0.4418
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The rectangular piece of wood, with corners A, B, C and D",
+    "pages": [
+     5
+    ],
+    "regions": [
+     {
+      "p": 5,
+      "r": [
+       0.1596,
+       0.4436,
+       0.8854,
+       0.6663
+      ],
+      "h": [
+       [
+        0.1898,
+        0.4436,
+        0.299,
+        0.459
+       ],
+       [
+        0.7711,
+        0.6603,
+        0.8871,
+        0.6675
+       ]
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "line-ed",
+    "kind": "criterion",
+    "verbatim": "Line ED",
+    "marks": 1
+   },
+   {
+    "id": "location-e",
+    "kind": "criterion",
+    "verbatim": "Location E",
+    "marks": 1
+   },
+   {
+    "id": "line-ab",
+    "kind": "criterion",
+    "verbatim": "Line AB",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q1-b-v",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-b-vi",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)(vi)",
+  "topicId": "jc-applied-technology-1-8",
+  "conceptId": "jc-applied-technology-bracket-manufacture",
+  "questionText": "The motor bracket is made from a plastic material.\nList three important stages in the manufacture of this bracket from a rectangular piece of plastic.",
+  "stem": "A student design for a propeller-driven solar-powered toy buggy is shown.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Motor bracket",
+   "pages": [
+    5
+   ],
+   "regions": [
+    {
+     "p": 5,
+     "r": [
+      0.7753,
+      0.6601,
+      0.9072,
+      0.8812
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "important-stages-manufacture-bracket",
+    "kind": "anyN",
+    "verbatim": "Important stages in the manufacture of this bracket",
+    "marks": 3,
+    "openList": true,
+    "group": {
+     "claimMax": 3,
+     "perOption": 1,
+     "options": [
+      "Marking out",
+      "cutting",
+      "drilling holes",
+      "forming curved edges",
+      "Filing",
+      "finishing edges",
+      "sanding",
+      "polishing"
+     ]
+    },
+    "contextNote": "3 laser processes, 3 milling machine processes"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-c-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(i)",
+  "topicId": "jc-applied-technology-2-9",
+  "conceptId": "jc-applied-technology-pictorial-sketch",
+  "questionText": "In the space opposite make a pictorial sketch of the side panel shown below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Wooden side panel",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.1455,
+      0.1401,
+      0.4388,
+      0.2815
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "top-surface",
+    "kind": "criterion",
+    "verbatim": "Top surface",
+    "marks": 1,
+    "contextNote": "Suitable Pictorial / 3D sketch (H, W & D)"
+   },
+   {
+    "id": "extrusion",
+    "kind": "criterion",
+    "verbatim": "Extrusion",
+    "marks": 1
+   },
+   {
+    "id": "location-2-holes",
+    "kind": "criterion",
+    "verbatim": "Location of (2) holes",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q1-c-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-c-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(ii)",
+  "topicId": "jc-applied-technology-1-9",
+  "conceptId": "jc-applied-technology-wheel-nut",
+  "questionText": "Each wheel is attached to its axle using a special type of nut.\nName this nut and give a reason for its use.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A wheel on its axle",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.6156,
+      0.3893,
+      0.9077,
+      0.6243
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "lock-nut-nyloc-nut",
+    "kind": "criterion",
+    "verbatim": "lock nut / nyloc nut",
+    "marks": 1
+   },
+   {
+    "id": "provides-secure-fixing-while",
+    "kind": "criterion",
+    "verbatim": "provides a secure fixing while allowing wheel to rotate freely",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-c-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)(iii)",
+  "topicId": "jc-applied-technology-2-7",
+  "conceptId": "jc-applied-technology-cells-in-parallel",
+  "questionText": "The undersides of the two solar cells that power the buggy are shown opposite.\nThese cells must be connected in parallel.\nDraw in the two wire connections needed to connect these cells in parallel.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The undersides of the two solar cells",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.4704,
+      0.6205,
+      0.919,
+      0.8848
+     ],
+     "h": [
+      [
+       0.4687,
+       0.6449,
+       0.4965,
+       0.6627
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "draw-wire-connections-needed",
+    "kind": "criterion",
+    "verbatim": "Draw in the two wire connections needed to connect these cells in parallel.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q1-c-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-d-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(d)(i)",
+  "topicId": "jc-applied-technology-2-3",
+  "conceptId": "jc-applied-technology-circuit-components",
+  "questionText": "Name the components A, B, and C represented by their symbols in the circuit diagram.",
+  "stem": "The circuit diagram for the solar-powered buggy is shown below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The circuit diagram for the solar-powered buggy",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.4335,
+      0.1128,
+      0.9022,
+      0.3242
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "switch-spst-toggle",
+    "kind": "criterion",
+    "verbatim": "A Switch / SPST / toggle",
+    "marks": 1
+   },
+   {
+    "id": "b-resistor",
+    "kind": "criterion",
+    "verbatim": "B resistor",
+    "marks": 1
+   },
+   {
+    "id": "c-led",
+    "kind": "criterion",
+    "verbatim": "C LED",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-d-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(d)(ii)",
+  "topicId": "jc-applied-technology-2-9",
+  "conceptId": "jc-applied-technology-resistor-colour-code",
+  "questionText": "Using the resistor colour code shown opposite, complete the table below by filling in each missing colour or value in the appropriate box.",
+  "stem": "The circuit diagram for the solar-powered buggy is shown below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The table of resistor bands and values",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.1462,
+      0.4359,
+      0.667,
+      0.5629
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The resistor colour code",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.7039,
+       0.3622,
+       0.8887,
+       0.7031
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   },
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Position of bands",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.1747,
+       0.5867,
+       0.4519,
+       0.6936
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "red-red-red",
+    "kind": "criterion",
+    "verbatim": "Red Red RED",
+    "marks": 1,
+    "contextNote": "2200 Ω"
+   },
+   {
+    "id": "brown",
+    "kind": "criterion",
+    "verbatim": "BROWN",
+    "marks": 1,
+    "contextNote": "Black Brown 100 Ω"
+   },
+   {
+    "id": "green-blue-orange-56000",
+    "kind": "criterion",
+    "verbatim": "Green Blue Orange 56000 (Ω)",
+    "marks": 1,
+    "contextNote": "56k"
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q1-d-ii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q1-d-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(d)(iii)",
+  "topicId": "jc-applied-technology-2-8",
+  "conceptId": "jc-applied-technology-motor-reverse",
+  "questionText": "When the circuit was fully connected, it was found that the motor was driving the buggy in reverse, instead of forward.\nSuggest a solution to this problem.",
+  "stem": "The circuit diagram for the solar-powered buggy is shown below.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The circuit diagram for the solar-powered buggy",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.4335,
+      0.1128,
+      0.9022,
+      0.3242
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The motor",
+    "pages": [
+     7
+    ],
+    "regions": [
+     {
+      "p": 7,
+      "r": [
+       0.7123,
+       0.7271,
+       0.8956,
+       0.8624
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reverse-switch-wire-connections",
+    "kind": "criterion",
+    "verbatim": "reverse / switch wire connections on motor",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-a-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(i)",
+  "topicId": "jc-applied-technology-1-6",
+  "conceptId": "jc-applied-technology-lift-improvements",
+  "questionText": "Describe two improvements to lift design/operation since the lift was first invented.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Elisha Graves Otis",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.4985,
+      0.0638,
+      0.9066,
+      0.262
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "improvements-lift-design-operation",
+    "kind": "anyN",
+    "verbatim": "Improvements to lift design/operation",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "appropriate safety feature described",
+      "user controlled",
+      "change in power source (electricity)",
+      "design features",
+      "doors will not close if obstruction detected",
+      "weight restrictions",
+      "Automatic braking",
+      "faster",
+      "quiet"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-a-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(ii)",
+  "topicId": "jc-applied-technology-3-8",
+  "conceptId": "jc-applied-technology-lifts-and-buildings",
+  "questionText": "How has the invention of lifts influenced building design in recent decades?",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Elisha Graves Otis",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.4985,
+      0.0638,
+      0.9066,
+      0.262
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "has-invention-lifts-influenced",
+    "kind": "anyN",
+    "verbatim": "How has the invention of lifts influenced building design in recent decades?",
+    "marks": 1,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "height of buildings has increased",
+      "access for all",
+      "allow high density living"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-a-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(iii)",
+  "topicId": "jc-applied-technology-3-6",
+  "conceptId": "jc-applied-technology-lift-wheelchair-features",
+  "questionText": "Suggest two features of lift design that make them suitable for wheelchair users.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A lift",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.6878,
+      0.5337,
+      0.9066,
+      0.7628
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "features-lift-design-make",
+    "kind": "anyN",
+    "verbatim": "Features of lift design that make them suitable for wheelchair users",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "easy access (wide doors)",
+      "push button controls within reach",
+      "Intercom for emergency",
+      "voice activation controls",
+      "double doors"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-a-iv",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(iv)",
+  "topicId": "jc-applied-technology-3-3",
+  "conceptId": "jc-applied-technology-reduced-mobility-technology",
+  "questionText": "Describe one other technology that can be used in the home for persons with reduced mobility.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Elisha Graves Otis",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.4985,
+      0.0638,
+      0.9066,
+      0.262
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "technology-can-be-used",
+    "kind": "anyN",
+    "verbatim": "Technology that can be used in the home for persons with reduced mobility",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "stairs lift",
+      "bed/bathroom hoist",
+      "ALEXA",
+      "voice control of appliances",
+      "Phone apps",
+      "electric wheelchair",
+      "robotic assistants",
+      "adjustable worktop / bed"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-b-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)(i)",
+  "topicId": "jc-applied-technology-1-9",
+  "conceptId": "jc-applied-technology-lift-model-hardwood",
+  "questionText": "Name a suitable hardwood for the main structure and give two reasons for your choice.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Working model of a lift",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.5159,
+      0.0587,
+      0.9139,
+      0.5309
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "named-hardwood",
+    "kind": "criterion",
+    "verbatim": "named hardwood",
+    "marks": 1
+   },
+   {
+    "id": "reasons-your-choice",
+    "kind": "anyN",
+    "verbatim": "Reasons for your choice",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "appearance",
+      "strength",
+      "durability",
+      "easy to shape / form",
+      "Takes a good finish",
+      "grain"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-b-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)(ii)",
+  "topicId": "jc-applied-technology-2-7",
+  "conceptId": "jc-applied-technology-worm-drive",
+  "questionText": "The main drive mechanism is shown opposite.\nName this mechanism and state two reasons that make it a suitable choice in this design.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Drive mechanism",
+   "pages": [
+    9
+   ],
+   "regions": [
+    {
+     "p": 9,
+     "r": [
+      0.5716,
+      0.5914,
+      0.9109,
+      0.8561
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "worm-worm-worm-wheel",
+    "kind": "criterion",
+    "verbatim": "worm / worm & worm wheel",
+    "marks": 1
+   },
+   {
+    "id": "reasons-make-it-suitable",
+    "kind": "anyN",
+    "verbatim": "Reasons that make it a suitable choice in this design",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "speed reduction",
+      "high torque",
+      "small size",
+      "no slippage",
+      "Transmits motion through 90 degrees",
+      "self locking",
+      "hold lift in place",
+      "Smooth operation",
+      "compact"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-b-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)(iii)",
+  "topicId": "jc-applied-technology-2-1",
+  "conceptId": "jc-applied-technology-lift-travel-time",
+  "questionText": "Each revolution of the screw thread raises or lowers the lift by 8 mm.\nEach revolution takes 2 seconds to complete.\nCalculate how long it will take the lift to rise or fall by a distance of 80 mm.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Detail view of the lifting mechanism",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.5578,
+      0.0646,
+      0.9086,
+      0.3634
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "20-seconds",
+    "kind": "criterion",
+    "verbatim": "20 (seconds)",
+    "marks": 2,
+    "contextNote": "80 ÷ 8 = 10 revolutions\n10 × 2 = 20 (seconds )"
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-b-iv",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)(iv)",
+  "topicId": "jc-applied-technology-2-6",
+  "conceptId": "jc-applied-technology-bearing-function",
+  "questionText": "The bearing shown opposite is used at the top and bottom of the screw thread.\nWhat is the function of this bearing?",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The bearing",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.691,
+      0.3861,
+      0.8792,
+      0.461
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Detail view of the lifting mechanism",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.5578,
+       0.0646,
+       0.9086,
+       0.3634
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "function-bearing",
+    "kind": "anyN",
+    "verbatim": "Function of this bearing",
+    "marks": 1,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "allow screw thread (& gear) to rotate freely",
+      "smooth operation",
+      "Reduce friction",
+      "less stress on motor",
+      "no lubrication required"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-b-v",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)(v)",
+  "topicId": "jc-applied-technology-2-9",
+  "conceptId": "jc-applied-technology-shading-a-drawing",
+  "questionText": "Plastic guide brackets are attached to the opposite sides of the lift box.\nThis allows the lift box to slide up and down smoothly on the brass rods.\nAn outline drawing of a guide bracket is shown opposite.\nApply shading to this drawing to enhance its appearance.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A plastic guide bracket",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.376,
+      0.5637,
+      0.5332,
+      0.662
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "Outline drawing of a guide bracket",
+    "pages": [
+     10
+    ],
+    "regions": [
+     {
+      "p": 10,
+      "r": [
+       0.5343,
+       0.5523,
+       0.9089,
+       0.734
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reasonable-attempt",
+    "kind": "criterion",
+    "verbatim": "Reasonable attempt",
+    "marks": 1
+   },
+   {
+    "id": "different-surfaces",
+    "kind": "criterion",
+    "verbatim": "Different surfaces",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q2-b-v",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-b-vi",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)(vi)",
+  "topicId": "jc-applied-technology-1-9",
+  "conceptId": "jc-applied-technology-metal-for-feet",
+  "questionText": "One of the four feet for the model is shown.\nName a suitable metal for the feet and indicate with a tick (✓) if it is a ferrous or a non-ferrous metal.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nA student design for a working model of a lift is shown.\nThe design involves the use of a motorised mechanism which turns a screw thread to raise and lower the lift.\nTwo PTM switches are used to control the upward and downward movement of the lift.\nTwo lever microswitches are also used as part of the control system.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "One of the four feet",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.7296,
+      0.7603,
+      0.9062,
+      0.886
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "suitable-metal",
+    "kind": "criterion",
+    "verbatim": "suitable metal",
+    "marks": 1
+   },
+   {
+    "id": "correct-identification",
+    "kind": "criterion",
+    "verbatim": "Correct identification",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-c-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(i)",
+  "topicId": "jc-applied-technology-2-3",
+  "conceptId": "jc-applied-technology-inputs-and-outputs",
+  "questionText": "Control systems involve the use of either input or output components.\nUsing one tick (✓) per component, indicate whether each component shown is an input or an output.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The components",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.5158,
+      0.0653,
+      0.9072,
+      0.3266
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "using-tick-per-component",
+    "kind": "criterion",
+    "verbatim": "Using one tick (✓) per component, indicate whether each component shown is an input or an output.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q2-c-i",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-c-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(ii)",
+  "topicId": "jc-applied-technology-1-9",
+  "conceptId": "jc-applied-technology-thermoplastic-meaning",
+  "questionText": "The control box was made using a thermoplastic.\nExplain the term thermoplastic.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Control box",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.5519,
+      0.3545,
+      0.9094,
+      0.5451
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "heat",
+    "kind": "criterion",
+    "verbatim": "Heat",
+    "marks": 1,
+    "contextNote": "‘can be softened many times by heating’"
+   },
+   {
+    "id": "reforming",
+    "kind": "criterion",
+    "verbatim": "reforming",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-c-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(iii)",
+  "topicId": "jc-applied-technology-1-9",
+  "conceptId": "jc-applied-technology-thermoplastic-choice",
+  "questionText": "Name a suitable thermoplastic from which to make the control box.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe control box was made using a thermoplastic.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Control box",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.5519,
+      0.3545,
+      0.9094,
+      0.5451
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "suitable-thermoplastic",
+    "kind": "anyN",
+    "verbatim": "Suitable thermoplastic",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "HIPs",
+      "acrylic",
+      "polyester",
+      "PP",
+      "PET",
+      "PVC",
+      "ABS",
+      "nylon"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-c-iv",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)(iv)",
+  "topicId": "jc-applied-technology-1-10",
+  "conceptId": "jc-applied-technology-preparing-wood-for-spraying",
+  "questionText": "Each of the wooden parts of the lift model is to be finished using a spray lacquer.\nDescribe two important steps in preparing the wood for a spray finish.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A wooden part of the lift model",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.6325,
+      0.6458,
+      0.8921,
+      0.7532
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "important-steps-preparing-wood",
+    "kind": "anyN",
+    "verbatim": "Important steps in preparing the wood for a spray finish",
+    "marks": 2,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "sanding",
+      "priming",
+      "sealing",
+      "dust removal"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-d-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(d)(i)",
+  "topicId": "jc-applied-technology-2-3",
+  "conceptId": "jc-applied-technology-ptm-meaning",
+  "questionText": "What does PTM stand for?",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe control system components for raising the lift to its top position are shown.\nWhen the master on/off switch is on and the red PTM switch is pressed, the motorised mechanism activates and the lift rises.\nIt continues to rise until it makes contact, and presses the lever, of the top microswitch (T).\nSummary of Logic Levels:\nMaster switch on = Logic 1\nMaster switch off = Logic 0\nRed PTM pressed = Logic 1\nRed PTM not pressed = Logic 0\nMicroswitch T pressed = Logic 1\nMicroswitch T not pressed = Logic 0",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The control system components",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.4704,
+      0.0665,
+      0.9106,
+      0.5606
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "p-push",
+    "kind": "criterion",
+    "verbatim": "P: PUSH",
+    "marks": 1
+   },
+   {
+    "id": "t",
+    "kind": "criterion",
+    "verbatim": "T: TO",
+    "marks": 1
+   },
+   {
+    "id": "m-make",
+    "kind": "criterion",
+    "verbatim": "M: MAKE",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-d-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(d)(ii)",
+  "topicId": "jc-applied-technology-2-4",
+  "conceptId": "jc-applied-technology-logic-gates-lift",
+  "questionText": "Name the logic gates at A, B, and C required to make this system work when raising the lift to its top position.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.\n\nThe control system components for raising the lift to its top position are shown.\nWhen the master on/off switch is on and the red PTM switch is pressed, the motorised mechanism activates and the lift rises.\nIt continues to rise until it makes contact, and presses the lever, of the top microswitch (T).\nSummary of Logic Levels:\nMaster switch on = Logic 1\nMaster switch off = Logic 0\nRed PTM pressed = Logic 1\nRed PTM not pressed = Logic 0\nMicroswitch T pressed = Logic 1\nMicroswitch T not pressed = Logic 0",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The control system components",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.4704,
+      0.0665,
+      0.9106,
+      0.5606
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The logic gates A, B and C",
+    "pages": [
+     12
+    ],
+    "regions": [
+     {
+      "p": 12,
+      "r": [
+       0.1142,
+       0.6081,
+       0.6619,
+       0.7387
+      ],
+      "h": [
+       [
+        0.5393,
+        0.7304,
+        0.6636,
+        0.7399
+       ]
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "logic-gate-not",
+    "kind": "criterion",
+    "verbatim": "Logic Gate A NOT",
+    "marks": 1
+   },
+   {
+    "id": "logic-gate-b",
+    "kind": "criterion",
+    "verbatim": "Logic Gate B AND",
+    "marks": 1
+   },
+   {
+    "id": "logic-gate-c",
+    "kind": "criterion",
+    "verbatim": "Logic Gate C AND",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q2-d-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(d)(iii)",
+  "topicId": "jc-applied-technology-2-4",
+  "conceptId": "jc-applied-technology-or-gate-truth-table",
+  "questionText": "The partly completed truth table for an OR gate is shown.\nComplete this truth table.",
+  "stem": "Elisha Graves Otis installed the first commercial lift in New York in 1857.\nThe lift was powered by a steam engine.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The partly completed truth table for an OR gate",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.5393,
+      0.728,
+      0.9072,
+      0.8842
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "complete-truth-table",
+    "kind": "criterion",
+    "verbatim": "Complete this truth table.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q2-d-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q3-a-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)(i)",
+  "topicId": "jc-applied-technology-1-11",
+  "conceptId": "jc-applied-technology-roller-coaster-safety",
+  "questionText": "Describe a safety feature important for the safety of a person on a roller coaster.",
+  "stem": "Theme parks play an important role in the tourism industry.\nHealth and safety is an important consideration in theme parks.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Theme park roller coaster",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.5359,
+      0.0986,
+      0.9089,
+      0.3005
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "safety-feature-important-safety",
+    "kind": "anyN",
+    "verbatim": "Safety feature important for the safety of a person on a roller coaster",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "safety belt/bar (seat)",
+      "Safety harness",
+      "evacuation plan",
+      "Brakes",
+      "height limit",
+      "sensors"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q3-a-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)(ii)",
+  "topicId": "jc-applied-technology-2-1",
+  "conceptId": "jc-applied-technology-pulley-speed",
+  "questionText": "The images below show a student model of a swinging-boat attraction with the roof on and the roof off.\nA pulley mechanism is used to rotate the crankshaft.\nIf the rotational speed of the driver pulley is 24 RPM, calculate the rotational speed of the crankshaft.",
+  "stem": "Theme parks play an important role in the tourism industry.\nHealth and safety is an important consideration in theme parks.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The swinging-boat model with the roof on and the roof off",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.0934,
+      0.3539,
+      0.8977,
+      0.6166
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Image",
+    "title": "The pulley mechanism",
+    "pages": [
+     13
+    ],
+    "regions": [
+     {
+      "p": 13,
+      "r": [
+       0.5931,
+       0.6366,
+       0.9106,
+       0.8872
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The picture as the examination printed it, with its labels."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "8-rpm",
+    "kind": "criterion",
+    "verbatim": "8 (RPM)",
+    "marks": 2,
+    "contextNote": "Pulley ratio 20 ÷ 60 [1/3]\nOutput speed 24 × (20/60) = 8 (RPM)\nOutput = (Driver/Driven)* Input speed"
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q3-b-i-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)(i)–(ii)",
+  "topicId": "jc-applied-technology-2-10",
+  "conceptId": "jc-applied-technology-types-of-motion",
+  "questionText": "(i) Name the type of motion produced in the swinging-boat by the rotating crankshaft.\n(ii) Name one other type of motion and give an example of it.",
+  "stem": "Theme parks play an important role in the tourism industry.\nHealth and safety is an important consideration in theme parks.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Swinging-boat",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.6115,
+      0.0646,
+      0.9022,
+      0.3216
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "oscillating",
+    "kind": "criterion",
+    "verbatim": "oscillating",
+    "marks": 1
+   },
+   {
+    "id": "other-type-motion",
+    "kind": "anyN",
+    "verbatim": "Other type of motion",
+    "marks": 1,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "rotary",
+      "linear",
+      "circular",
+      "reciprocating"
+     ]
+    }
+   },
+   {
+    "id": "example-suitable-ex",
+    "kind": "criterion",
+    "verbatim": "Example: suitable ex:",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q3-b-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)(iii)",
+  "topicId": "jc-applied-technology-2-8",
+  "conceptId": "jc-applied-technology-variable-resistor",
+  "questionText": "It was decided to modify the control circuit so that the speed of the motor could be varied.\nThis required the use of the component shown opposite.\nName this component and draw its symbol.",
+  "stem": "Theme parks play an important role in the tourism industry.\nHealth and safety is an important consideration in theme parks.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The component",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.7135,
+      0.3399,
+      0.8961,
+      0.5061
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "component",
+    "kind": "anyN",
+    "verbatim": "Name of component",
+    "marks": 1,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "Variable resistor",
+      "Potentiometer (Pot)"
+     ]
+    }
+   },
+   {
+    "id": "draw-symbol",
+    "kind": "criterion",
+    "verbatim": "draw its symbol",
+    "marks": 1,
+    "ask": true
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "figureKey": "jc-applied-technology-2026-CL-scheme-q3-b-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q3-b-iv",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)(iv)",
+  "topicId": "jc-applied-technology-1-10",
+  "conceptId": "jc-applied-technology-making-side-panel",
+  "questionText": "In the space opposite describe, with the aid of sketches, the processes required to make the wooden side panel shown below, from a rectangular piece of wood.",
+  "stem": "Theme parks play an important role in the tourism industry.\nHealth and safety is an important consideration in theme parks.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Swinging-boat side panel",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.1349,
+      0.6546,
+      0.4324,
+      0.8409
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1st-sketch",
+    "kind": "criterion",
+    "verbatim": "1st Sketch",
+    "marks": 2
+   },
+   {
+    "id": "1st-process",
+    "kind": "criterion",
+    "verbatim": "1st Process",
+    "marks": 2,
+    "contextNote": "Marking out\nDrilling holes\nCutting / shaping\nFinishing"
+   },
+   {
+    "id": "2nd-sketch-2nd-process",
+    "kind": "criterion",
+    "verbatim": "2nd Sketch / 2nd Process",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q3-c-i-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)(i)–(ii)",
+  "topicId": "jc-applied-technology-1-1",
+  "conceptId": "jc-applied-technology-triangulated-frames",
+  "questionText": "(i) The support frames of the structure are triangular in shape.\nGive a reason for this design feature.\n(ii) Name one other structure that uses a triangulated framework.",
+  "stem": "Theme parks play an important role in the tourism industry.\nHealth and safety is an important consideration in theme parks.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A support frame and its strut",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.7023,
+      0.0689,
+      0.9097,
+      0.311
+     ],
+     "h": [
+      [
+       0.7006,
+       0.2067,
+       0.7098,
+       0.2233
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "reason-design-feature",
+    "kind": "anyN",
+    "verbatim": "Reason for this design feature",
+    "marks": 2,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "stronger structure (stronger)",
+      "improve rigidity"
+     ]
+    }
+   },
+   {
+    "id": "other-structure-uses-triangulated",
+    "kind": "anyN",
+    "verbatim": "Other structure that uses a triangulated framework",
+    "marks": 1,
+    "openList": true,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "bridges",
+      "roofs"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q3-c-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)(iii)",
+  "topicId": "jc-applied-technology-1-2",
+  "conceptId": "jc-applied-technology-force-in-strut",
+  "questionText": "Name the force acting on the strut of the support frame when the swinging boat is stationary.",
+  "stem": "Theme parks play an important role in the tourism industry.\nHealth and safety is an important consideration in theme parks.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A support frame and its strut",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.7023,
+      0.0689,
+      0.9097,
+      0.311
+     ],
+     "h": [
+      [
+       0.7006,
+       0.2067,
+       0.7098,
+       0.2233
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "compression",
+    "kind": "criterion",
+    "verbatim": "compression",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q3-c-iv",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)(iv)",
+  "topicId": "jc-applied-technology-1-2",
+  "conceptId": "jc-applied-technology-force-in-belt",
+  "questionText": "Name the force acting in the pulley belt of the drive mechanism and give one other example in everyday life where this force is present.",
+  "stem": "Theme parks play an important role in the tourism industry.\nHealth and safety is an important consideration in theme parks.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The pulley belt of the drive mechanism",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.7611,
+      0.361,
+      0.8896,
+      0.6226
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "tension",
+    "kind": "criterion",
+    "verbatim": "tension",
+    "marks": 1
+   },
+   {
+    "id": "any-valid-example",
+    "kind": "criterion",
+    "verbatim": "any valid example",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q3-c-v",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)(v)",
+  "topicId": "jc-applied-technology-1-11",
+  "conceptId": "jc-applied-technology-cutting-and-drilling-aluminium",
+  "questionText": "The shaped aluminium T-section at the base of each frame is shown.\nThis section has holes drilled at both ends.\nName a hand tool you could use to cut the ends of the aluminium.\nState two safety precautions you would take when drilling the holes.",
+  "stem": "Theme parks play an important role in the tourism industry.\nHealth and safety is an important consideration in theme parks.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Aluminium T-section",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.5877,
+      0.7304,
+      0.9114,
+      0.8575
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "hacksaw",
+    "kind": "criterion",
+    "verbatim": "hacksaw",
+    "marks": 2
+   },
+   {
+    "id": "safety-precautions-you-would",
+    "kind": "anyN",
+    "verbatim": "Safety precautions you would take when drilling the holes",
+    "marks": 2,
+    "openList": true,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "Clamp",
+      "drill",
+      "correct drill feed/speed",
+      "pilot hole",
+      "Glasses",
+      "tie back hair"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q4-a-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(i)",
+  "topicId": "jc-applied-technology-3-4",
+  "conceptId": "jc-applied-technology-greenhouse-ventilation",
+  "questionText": "Why is ventilation required in a greenhouse?",
+  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Ventilation in the roof of a greenhouse",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.5729,
+      0.0888,
+      0.9094,
+      0.2689
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "why-ventilation-required-greenhouse",
+    "kind": "anyN",
+    "verbatim": "Why is ventilation required in a greenhouse?",
+    "marks": 2,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "temperature / humidity control",
+      "Air circulation",
+      "prevent disease (mould)",
+      "Help pollination",
+      "prevent wilting"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q4-a-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(ii)",
+  "topicId": "jc-applied-technology-1-9",
+  "conceptId": "jc-applied-technology-manufactured-board",
+  "questionText": "A working model of a greenhouse vent which opens automatically is shown.\nName a suitable manufactured board from which to make the base of the model.",
+  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A working model of a greenhouse vent",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.4251,
+      0.2827,
+      0.9089,
+      0.7162
+     ],
+     "h": [
+      [
+       0.3982,
+       0.3029,
+       0.5141,
+       0.3195
+      ],
+      [
+       0.4015,
+       0.3201,
+       0.4965,
+       0.3373
+      ],
+      [
+       0.4007,
+       0.3444,
+       0.5477,
+       0.3616
+      ],
+      [
+       0.3923,
+       0.3622,
+       0.5065,
+       0.3789
+      ],
+      [
+       0.4251,
+       0.3907,
+       0.4788,
+       0.4561
+      ],
+      [
+       0.394,
+       0.6318,
+       0.5763,
+       0.6485
+      ],
+      [
+       0.3957,
+       0.649,
+       0.4771,
+       0.6663
+      ],
+      [
+       0.4251,
+       0.7007,
+       0.5981,
+       0.7173
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "suitable-manufactured-board",
+    "kind": "anyN",
+    "verbatim": "Suitable manufactured board",
+    "marks": 2,
+    "group": {
+     "claimMax": 1,
+     "perOption": 2,
+     "options": [
+      "Plywood",
+      "MDF",
+      "blockboard",
+      "chipboard"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q4-a-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(iii)",
+  "topicId": "jc-applied-technology-2-7",
+  "conceptId": "jc-applied-technology-temperature-sensor",
+  "questionText": "A temperature-sensing component is required to detect changes in temperature.\nName this component.",
+  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A working model of a greenhouse vent",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.4251,
+      0.2827,
+      0.9089,
+      0.7162
+     ],
+     "h": [
+      [
+       0.3982,
+       0.3029,
+       0.5141,
+       0.3195
+      ],
+      [
+       0.4015,
+       0.3201,
+       0.4965,
+       0.3373
+      ],
+      [
+       0.4007,
+       0.3444,
+       0.5477,
+       0.3616
+      ],
+      [
+       0.3923,
+       0.3622,
+       0.5065,
+       0.3789
+      ],
+      [
+       0.4251,
+       0.3907,
+       0.4788,
+       0.4561
+      ],
+      [
+       0.394,
+       0.6318,
+       0.5763,
+       0.6485
+      ],
+      [
+       0.3957,
+       0.649,
+       0.4771,
+       0.6663
+      ],
+      [
+       0.4251,
+       0.7007,
+       0.5981,
+       0.7173
+      ]
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 1,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "thermistor-temp-dependant-resistor",
+    "kind": "criterion",
+    "verbatim": "thermistor, temp. dependant resistor",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q4-a-iv",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(iv)",
+  "topicId": "jc-applied-technology-3-4",
+  "conceptId": "jc-applied-technology-temperature-control-appliances",
+  "questionText": "Name two appliances in the home that have temperature control.",
+  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Ventilation in the roof of a greenhouse",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.5729,
+      0.0888,
+      0.9094,
+      0.2689
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "appliances-home-have-temperature",
+    "kind": "anyN",
+    "verbatim": "Appliances in the home that have temperature control",
+    "marks": 2,
+    "group": {
+     "claimMax": 2,
+     "perOption": 1,
+     "options": [
+      "fridge / freezer",
+      "oven",
+      "freezers",
+      "dishwasher",
+      "washing machine",
+      "airfryer",
+      "slow cooker",
+      "electric kettles",
+      "egg steamer",
+      "iron",
+      "mobile phone"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q4-b-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(i)",
+  "topicId": "jc-applied-technology-2-10",
+  "conceptId": "jc-applied-technology-rack-and-pinion",
+  "questionText": "A closeup of the opening system is shown.\nName the parts A and B, of the mechanism shown.",
+  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
+  "questionFigureKey": "jc-applied-technology-2026-CL-paper-q4-b-i",
+  "questionFigureIncludesPrompt": false,
+  "labelKey": [
+   {
+    "letter": "A",
+    "meaning": "Rack",
+    "askedInThisQuestion": true
+   },
+   {
+    "letter": "B",
+    "meaning": "Pinion (gear)",
+    "askedInThisQuestion": true
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rack",
+    "kind": "criterion",
+    "verbatim": "A: Rack",
+    "marks": 1
+   },
+   {
+    "id": "b-pinion-gear",
+    "kind": "criterion",
+    "verbatim": "B: Pinion (gear)",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q4-b-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(ii)",
+  "topicId": "jc-applied-technology-2-1",
+  "conceptId": "jc-applied-technology-vent-closing-time",
+  "questionText": "Gear B of the mechanism has ten teeth.\nIt must move ten of the teeth on part A to fully close the vent from the open position shown.\nThe rotational speed of Gear B is 5 RPM.\nCalculate how long it will take for the vent to fully close from the open position shown.",
+  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Front view of the mechanism",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.4958,
+      0.3454,
+      0.9077,
+      0.6105
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "12-sec",
+    "kind": "criterion",
+    "verbatim": "12 sec",
+    "marks": 2,
+    "contextNote": "5 RPM × 10T in 60 sec\n= 50T in 60 sec\n10T in 60 ÷ 5 sec = 12 (sec)"
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q4-b-iii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)(iii)",
+  "topicId": "jc-applied-technology-1-10",
+  "conceptId": "jc-applied-technology-threading-a-hole",
+  "questionText": "The vent hinges on two green mounting blocks, one of which is shown opposite.\nThe hole on the underside must be threaded so that it can receive a machine screw.\nName the tool required to thread the hole and briefly describe the process.",
+  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A green mounting block",
+   "pages": [
+    17
+   ],
+   "regions": [
+    {
+     "p": 17,
+     "r": [
+      0.7046,
+      0.6675,
+      0.9022,
+      0.8774
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "tap-tapper-tap-die",
+    "kind": "criterion",
+    "verbatim": "tap / tapper / tap & die / tap wrench",
+    "marks": 1
+   },
+   {
+    "id": "correct-use-tap-t",
+    "kind": "criterion",
+    "verbatim": "correct use of tap (& T wrench)",
+    "marks": 1,
+    "contextNote": "Clamp, drill (smaller hole), thread the hole with the tap"
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q4-c-i",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(c)(i)",
+  "topicId": "jc-applied-technology-1-10",
+  "conceptId": "jc-applied-technology-bending-acrylic",
+  "questionText": "The vent window has a 60° bend as shown.\nName the machine used to make this bend.\nIn the correct order, list two steps in the bending process.",
+  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The vent window's 60° bend",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.4304,
+      0.0724,
+      0.9106,
+      0.227
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "machine",
+    "kind": "anyN",
+    "verbatim": "Machine Name",
+    "marks": 1,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "hotwire",
+      "line bender",
+      "strip heater",
+      "acrylic bending machine"
+     ]
+    }
+   },
+   {
+    "id": "step-1",
+    "kind": "anyN",
+    "verbatim": "Step 1",
+    "marks": 1,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "plug in machine and allow to heat up",
+      "place plastic on the machine with the bend line over the heating element"
+     ]
+    }
+   },
+   {
+    "id": "step-2",
+    "kind": "anyN",
+    "verbatim": "Step 2",
+    "marks": 1,
+    "group": {
+     "claimMax": 1,
+     "perOption": 1,
+     "options": [
+      "when the plastic is soft (time), move to a former (with a 60 degree angle)",
+      "Shape the plastic with a former, bend to required angle"
+     ]
+    }
+   }
+  ],
+  "schemePages": [
+   20
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-applied-technology-2026-cl-q4-c-ii",
+  "subjectId": "jc-applied-technology",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(c)(ii)",
+  "topicId": "jc-applied-technology-1-10",
+  "conceptId": "jc-applied-technology-finishing-aluminium-ends",
+  "questionText": "In the space opposite describe, with the aid of sketches, the processes required to round the ends of the aluminium linkage to produce a smooth safe finish.",
+  "stem": "The image opposite shows a mechanical ventilation system in the roof of a greenhouse.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "Aluminium linkage",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.1309,
+      0.6188,
+      0.4595,
+      0.8064
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2-x-sketches",
+    "kind": "criterion",
+    "verbatim": "2 x Sketches",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "2-x-process",
+    "kind": "criterion",
+    "verbatim": "2 x Process",
+    "marks": 2,
+    "contextNote": "File\nSand\nBuff",
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   20
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ }
+]

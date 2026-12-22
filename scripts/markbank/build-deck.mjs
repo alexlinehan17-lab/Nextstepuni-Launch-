@@ -230,6 +230,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-engineering',
     blocked: new Set(),
   },
+  'jc-applied-technology': {
+    title: 'Junior Cycle Applied Technology',
+    specVersion: 'jc-applied-technology-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Applied Technology specification.\n * One Common Level paper a sitting, set in two columns; most questions have a picture.',
+    figureDir: 'public/exam-figures/jc-applied-technology',
+    blocked: new Set(),
+  },
   'jc-science': {
     title: 'Junior Cycle Science',
     specVersion: 'jc-science-specification',
