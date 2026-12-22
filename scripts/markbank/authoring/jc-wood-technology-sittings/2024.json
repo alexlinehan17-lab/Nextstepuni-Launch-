@@ -1807,7 +1807,9 @@
    "text": [
     "Name and sketch one other wood defect."
    ],
-   "sources": [],
+   "sources": [
+    "5a"
+   ],
    "rows": [
     {
      "kind": "anyN",

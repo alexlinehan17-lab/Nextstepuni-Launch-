@@ -2302,11 +2302,33 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2025-cl-q3-a-ii", topicId: "jc-wood-technology-1-8", conceptId: "jc-wood-technology-carving-methods",
     section: "Q3", questionRef: "2025 CL Q3(a)(ii)",
+    stem: "The image shows a napkin holder which is made from a native Irish hardwood.\nThe front includes an owl logo which has been carved into the wood.",
     questionText: "Name one other method of carving.",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
     { id: "other-method-carving", kind: "anyN", verbatim: "One other method of carving", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Incised carving","Chip carving","Sculpture, 3D carving, carving in the round","Whittling."]} },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A napkin holder with a carved owl logo",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.5359,
+                            0.0641,
+                            0.9089,
+                            0.2565
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
@@ -2435,13 +2457,34 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2025-cl-q3-d-iii", topicId: "jc-wood-technology-3-11", conceptId: "jc-wood-technology-timber-conversion-methods",
     section: "Q3", questionRef: "2025 CL Q3(d)(iii)",
-    stem: "The wood used to make the napkin holder came from a plank of wood converted from a log of timber.",
+    stem: "The wood used to make the napkin holder came from a plank of wood converted from a log of timber.\n\nThe image on the right shows a method of timber conversion.",
     questionText: "Name and sketch one other timber conversion method.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "other-timber-conversion-method", kind: "anyN", verbatim: "Name of one other timber conversion method", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Through and through sawing","Tangental sawing."]} },
     { id: "sketch-other-timber-conversion", kind: "criterion", verbatim: "sketch one other timber conversion method", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A method of timber conversion",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6216,
+                            0.0641,
+                            0.9089,
+                            0.2838
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
     figure: {
           "candId": "jc-wood-technology-2025-CL-scheme-q3-d-iii",
           "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2025-CL-scheme-q3-d-iii.png",
@@ -4047,6 +4090,27 @@ export const CARDS: SecCard[] = [
     { id: "other-defect", kind: "anyN", verbatim: "Name of one other defect", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Cup shake","Ring shake","Heart rot","Live knot."]} },
     { id: "sketch-other-wood-defect", kind: "criterion", verbatim: "sketch one other wood defect", marks: 3, permittedMarks: [0,1,2,3], ask: true },
     ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The block of wood for the egg cup, with a defect labelled A",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.5511,
+                            0.2185,
+                            0.7359,
+                            0.3919
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
     figure: {
           "candId": "jc-wood-technology-2024-CL-scheme-q5-a-iii",
           "src": "/exam-figures/jc-wood-technology/markbank/jc-wood-technology-2024-CL-scheme-q5-a-iii.png",
@@ -4995,6 +5059,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2023 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2023-cl-q3-c-iii", topicId: "jc-wood-technology-3-11", conceptId: "jc-wood-technology-kiln-seasoning",
     section: "Q3", questionRef: "2023 CL Q3(c)(iii)",
+    stem: "It is important that wood for the cake stand is properly seasoned.  The image shows a method of seasoning wood.",
     questionText: "Name one other method of seasoning wood.",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [

@@ -4143,6 +4143,28 @@
   "topicId": "jc-wood-technology-1-8",
   "conceptId": "jc-wood-technology-carving-methods",
   "questionText": "Name one other method of carving.",
+  "stem": "The image shows a napkin holder which is made from a native Irish hardwood.\nThe front includes an owl logo which has been carved into the wood.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A napkin holder with a carved owl logo",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.5359,
+      0.0641,
+      0.9089,
+      0.2565
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
   "kind": "question",
   "totalMarks": 1,
   "tariffModel": {
@@ -4448,7 +4470,28 @@
   "topicId": "jc-wood-technology-3-11",
   "conceptId": "jc-wood-technology-timber-conversion-methods",
   "questionText": "Name and sketch one other timber conversion method.",
-  "stem": "The wood used to make the napkin holder came from a plank of wood converted from a log of timber.",
+  "stem": "The wood used to make the napkin holder came from a plank of wood converted from a log of timber.\n\nThe image on the right shows a method of timber conversion.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "A method of timber conversion",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.6216,
+      0.0641,
+      0.9089,
+      0.2838
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
   "kind": "question",
   "totalMarks": 5,
   "tariffModel": {
@@ -7417,6 +7460,27 @@
   "topicId": "jc-wood-technology-3-2",
   "conceptId": "jc-wood-technology-wood-defects-named",
   "questionText": "Name and sketch one other wood defect.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image",
+   "title": "The block of wood for the egg cup, with a defect labelled A",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.5511,
+      0.2185,
+      0.7359,
+      0.3919
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The picture as the examination printed it, with its labels."
+  },
   "kind": "question",
   "totalMarks": 4,
   "tariffModel": {
@@ -9100,6 +9164,7 @@
   "topicId": "jc-wood-technology-3-11",
   "conceptId": "jc-wood-technology-kiln-seasoning",
   "questionText": "Name one other method of seasoning wood.",
+  "stem": "It is important that wood for the cake stand is properly seasoned.  The image shows a method of seasoning wood.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",

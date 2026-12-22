@@ -1348,13 +1348,18 @@
    "parts": [
     "a-ii"
    ],
+   "stem": [
+    "q3"
+   ],
    "topic": "jc-wood-technology-1-8",
    "concept": "carving-methods",
    "about": "Other methods of carving.",
    "text": [
     "Name one other method of carving."
    ],
-   "sources": [],
+   "sources": [
+    "3"
+   ],
    "rows": [
     {
      "kind": "anyN",
@@ -1538,12 +1543,15 @@
    "concept": "timber-conversion-methods",
    "about": "Another way to convert a log.",
    "stem": [
-    "q3d"
+    "q3d",
+    "q3di"
    ],
    "text": [
     "Name and sketch one other timber conversion method."
    ],
-   "sources": [],
+   "sources": [
+    "3d"
+   ],
    "rows": [
     {
      "kind": "anyN",

@@ -289,6 +289,21 @@ describe('Junior Cycle Wood Technology deck', () => {
       .toBe('The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.');
   });
 
+  // "Name one other method of carving." on a card by itself lets a student give the answer the paper has already used
+  // (the desk, 17 Dec 2026): a part that asks for one other shows what it is other than, the printed picture of it and
+  // the introduction that names it, as the part before it does.
+  it('a part asking for one other shows what it is other than', () => {
+    const others = authored.filter(card => /\bone other\b/i.test(card.questionText));
+    expect(others.length).toBe(11);
+    for (const card of others) expect(card.sourceMaterial?.title ?? card.questionFigureKey, card.id).toBeTruthy();
+    const byId = new Map(authored.map(card => [card.id.slice(SUBJECT.length + 1), card]));
+    expect(byId.get('2025-cl-q3-a-ii')!.sourceMaterial!.title).toBe('A napkin holder with a carved owl logo');
+    expect(byId.get('2025-cl-q3-d-iii')!.sourceMaterial!.title).toBe('A method of timber conversion');
+    expect(byId.get('2025-cl-q3-d-iii')!.stem).toContain('The image on the right shows a method of timber conversion.');
+    expect(byId.get('2024-cl-q5-a-iii')!.sourceMaterial!.title).toBe('The block of wood for the egg cup, with a defect labelled A');
+    expect(byId.get('2023-cl-q3-c-iii')!.stem).toContain('The image shows a method of seasoning wood.');
+  });
+
   // The specification's 38 learning outcomes are the topics (desk, 22 Dec 2026): jc-wood-technology-<strand>-<outcome>,
   // numbered as printed. Every card of every sitting is filed under exactly one of them; no placeholder is left.
   it('every built card is the authored card, filed under one printed learning outcome in the Topic Atlas', async () => {
