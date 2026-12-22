@@ -405,7 +405,7 @@
    "parts": [
     "a-i"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-2",
    "concept": "wood-knots",
    "about": "Recognising a knot in wood.",
    "stem": [
@@ -444,7 +444,7 @@
    "parts": [
     "a-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-2",
    "concept": "what-a-knot-does-to-wood",
    "about": "What a knot does to a piece of wood.",
    "stem": [
@@ -492,7 +492,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "why-mark-out",
    "about": "Why marking out matters.",
    "text": [
@@ -529,7 +529,7 @@
    "parts": [
     "c-i"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "tenon-saw",
    "about": "Recognising a tenon saw.",
    "stem": [
@@ -558,7 +558,7 @@
    "parts": [
     "c-ii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "back-of-a-tenon-saw",
    "about": "What the back of a tenon saw does.",
    "stem": [
@@ -600,7 +600,7 @@
    "parts": [
     "c-iii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "saws-for-cutting-corners",
    "about": "Another saw to cut the base.",
    "stem": [
@@ -665,7 +665,7 @@
    "parts": [
     "d-i"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "screw-joint-pros-cons",
    "about": "For and against a screwed joint.",
    "stem": [
@@ -714,7 +714,7 @@
    "parts": [
     "d-ii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "screw-heads",
    "about": "Recognising a Pozidriv screw head, and why use one.",
    "stem": [
@@ -762,7 +762,7 @@
    "parts": [
     "d-iii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "joints-for-a-small-box",
    "about": "Another joint for the watch stand.",
    "stem": [
@@ -827,7 +827,7 @@
     "a-i",
     "a-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-7",
    "concept": "choosing-a-manufactured-board",
    "about": "Naming manufactured boards, then recommending one.",
    "stem": [
@@ -875,7 +875,7 @@
    "parts": [
     "a-iii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-3",
    "concept": "manufactured-boards-true-or-false",
    "about": "True or false statements about manufactured boards.",
    "text": [
@@ -942,7 +942,7 @@
    "parts": [
     "b-i"
    ],
-   "topic": "jc-wood-technology-2-0",
+   "topic": "jc-wood-technology-1-6",
    "concept": "completing-an-elevation",
    "about": "Completing the elevation of a child’s seat.",
    "stem": [
@@ -998,7 +998,7 @@
    "parts": [
     "b-ii"
    ],
-   "topic": "jc-wood-technology-2-0",
+   "topic": "jc-wood-technology-1-6",
    "concept": "completing-a-plan",
    "about": "Completing the plan of a child’s seat.",
    "stem": [
@@ -1039,7 +1039,7 @@
    "parts": [
     "c-i"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "sanding-tools",
    "about": "Naming three sanding tools.",
    "stem": [
@@ -1098,7 +1098,7 @@
    "parts": [
     "c-ii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-10",
    "concept": "sanding-machine-safety",
    "about": "Working safely at a sanding machine.",
    "stem": [
@@ -1158,7 +1158,7 @@
    "parts": [
     "d"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "preparing-wood-for-a-finish",
    "about": "Getting the wood ready for a clear finish.",
    "text": [
@@ -1209,7 +1209,7 @@
    "parts": [
     "a-i"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-10",
    "concept": "why-plant-trees",
    "about": "Why the Tree Council promotes tree planting.",
    "stem": [
@@ -1247,7 +1247,7 @@
    "parts": [
     "a-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-10",
    "concept": "life-cycle-of-a-tree",
    "about": "The stages in the life cycle of an oak tree.",
    "text": [
@@ -1315,7 +1315,7 @@
    "parts": [
     "b-i"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-2",
    "concept": "parts-of-a-tree",
    "about": "Naming the parts of a tree.",
    "stem": [
@@ -1374,7 +1374,7 @@
    "parts": [
     "b-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-2",
    "concept": "functions-of-the-parts-of-a-tree",
    "about": "What the crown, the trunk and the roots do.",
    "stem": [
@@ -1456,7 +1456,7 @@
    "parts": [
     "c-i"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-5",
    "concept": "deciduous-and-coniferous",
    "about": "Telling deciduous trees from coniferous trees.",
    "text": [
@@ -1524,7 +1524,7 @@
    "parts": [
     "c-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-1",
    "concept": "identifying-tree-leaves",
    "about": "Naming three deciduous trees from their leaves.",
    "text": [
@@ -1581,7 +1581,7 @@
    "parts": [
     "c-iii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-10",
    "concept": "photosynthesis",
    "about": "What a leaf needs for photosynthesis.",
    "text": [
@@ -1614,7 +1614,7 @@
    "parts": [
     "d"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-10",
    "concept": "photosynthesis-poster",
    "about": "A poster on photosynthesis.",
    "text": [
@@ -1663,7 +1663,7 @@
    "parts": [
     "a-i"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "marquetry",
    "about": "Recognising marquetry.",
    "stem": [
@@ -1691,7 +1691,7 @@
    "parts": [
     "a-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-11",
    "concept": "cutting-veneers",
    "about": "How veneer is cut from a log.",
    "stem": [
@@ -1744,7 +1744,7 @@
    "parts": [
     "a-iii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-2-14",
    "concept": "veneers-and-sustainability",
    "about": "Why use veneers instead of solid wood.",
    "stem": [
@@ -1783,7 +1783,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "transferring-a-design",
    "about": "Transferring a drawn outline onto a veneer.",
    "text": [
@@ -1847,7 +1847,7 @@
    "parts": [
     "c-i"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "window-method",
    "about": "The steps of the window method of veneering.",
    "text": [
@@ -1886,7 +1886,7 @@
    "parts": [
     "c-ii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "g-clamp",
    "about": "Recognising a G clamp.",
    "text": [
@@ -1911,7 +1911,7 @@
    "parts": [
     "d"
    ],
-   "topic": "jc-wood-technology-2-0",
+   "topic": "jc-wood-technology-2-6",
    "concept": "designing-a-coaster-holder",
    "about": "Designing a holder for six coasters.",
    "text": [

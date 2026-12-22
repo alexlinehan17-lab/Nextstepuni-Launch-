@@ -235,12 +235,22 @@ describe('Junior Cycle Wood Technology deck', () => {
     }
   });
 
-  it('every built card is the authored card, filed under Wood Technology strands in the Topic Atlas', async () => {
+  // The specification's 38 learning outcomes are the topics (desk, 22 Dec 2026): jc-wood-technology-<strand>-<outcome>,
+  // numbered as printed. Every card of every sitting is filed under exactly one of them; no placeholder is left.
+  it('every built card is the authored card, filed under one printed learning outcome in the Topic Atlas', async () => {
     const built = await loadCards(SUBJECT, 'common');
     expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
+    const printed = [
+      ...Array.from({ length: 12 }, (_, i) => `jc-wood-technology-1-${i + 1}`),
+      ...Array.from({ length: 14 }, (_, i) => `jc-wood-technology-2-${i + 1}`),
+      ...Array.from({ length: 12 }, (_, i) => `jc-wood-technology-3-${i + 1}`),
+    ];
+    expect(filings.groups[0].topics).toEqual(printed);
+    expect(new Set(authored.map(card => card.year))).toEqual(new Set([2022, 2023, 2024, 2025, 2026]));
     for (const card of authored) {
       const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
-      expect(topics.every(topic => /^jc-wood-technology-[1-3]-0$/.test(topic)), card.id).toBe(true);
+      expect(topics.length, card.id).toBe(1);
+      expect(printed.includes(topics[0]), card.id).toBe(true);
       expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
     }
   });

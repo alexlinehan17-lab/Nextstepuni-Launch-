@@ -9,22 +9,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-3-7"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-10",
+    "secondary": "jc-wood-technology-3-2"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    }
   ]
  },
@@ -38,22 +39,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-3-7"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-10",
+    "secondary": "jc-wood-technology-3-2"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    }
   ]
  },
@@ -67,22 +69,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-2",
+    "secondary": "jc-wood-technology-3-10"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-11",
+    "secondary": "jc-wood-technology-1-8"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-2-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    }
   ]
  },
@@ -96,22 +99,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-2",
+    "secondary": "jc-wood-technology-3-10"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-11",
+    "secondary": "jc-wood-technology-1-8"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-2-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    }
   ]
  },
@@ -125,27 +129,28 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-3-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-1-1",
+    "secondary": "jc-wood-technology-1-6"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-10",
+    "secondary": "jc-wood-technology-3-5"
    },
    {
     "n": "5",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    }
   ]
  },
@@ -159,27 +164,28 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-3-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-1-1",
+    "secondary": "jc-wood-technology-1-6"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-10",
+    "secondary": "jc-wood-technology-3-5"
    },
    {
     "n": "5",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    }
   ]
  },
@@ -193,23 +199,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-3-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-3-10",
+    "secondary": "jc-wood-technology-1-10"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-3-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-3-11"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    }
   ]
  },
@@ -223,23 +229,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-3-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-3-10",
+    "secondary": "jc-wood-technology-1-10"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-1-7"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-3-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-3-11"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    }
   ]
  },
@@ -253,23 +259,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-3-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-3-2",
+    "secondary": "jc-wood-technology-1-8"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-7",
+    "secondary": "jc-wood-technology-1-8"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-11",
+    "secondary": "jc-wood-technology-1-8"
    }
   ]
  },
@@ -283,23 +289,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-wood-technology-3-0",
-    "secondary": "jc-wood-technology-1-0"
+    "primary": "jc-wood-technology-3-2",
+    "secondary": "jc-wood-technology-1-8"
    },
    {
     "n": "2",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-1-7",
+    "secondary": "jc-wood-technology-1-8"
    },
    {
     "n": "3",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-2-0"
+    "primary": "jc-wood-technology-1-8",
+    "secondary": "jc-wood-technology-2-6"
    },
    {
     "n": "4",
-    "primary": "jc-wood-technology-1-0",
-    "secondary": "jc-wood-technology-3-0"
+    "primary": "jc-wood-technology-3-11",
+    "secondary": "jc-wood-technology-1-8"
    }
   ]
  }

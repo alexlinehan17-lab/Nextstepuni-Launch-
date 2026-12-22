@@ -441,7 +441,7 @@
    "parts": [
     "a-i"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-10",
    "concept": "why-plant-native-trees",
    "about": "Why plant native Irish trees.",
    "stem": [
@@ -480,7 +480,7 @@
    "parts": [
     "a-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-1",
    "concept": "identifying-tree-leaves",
    "about": "Naming three native trees from their leaves.",
    "text": [
@@ -527,7 +527,7 @@
    "parts": [
     "b-i"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-10",
    "concept": "benefits-of-forestry",
    "about": "What forestry gives people and the environment.",
    "stem": [
@@ -567,7 +567,7 @@
    "parts": [
     "b-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-5",
    "concept": "coniferous-trees",
    "about": "What marks out a coniferous tree.",
    "text": [
@@ -615,7 +615,7 @@
    "parts": [
     "c-i"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-2",
    "concept": "parts-of-a-tree-trunk",
    "about": "The parts of a tree trunk’s cross-section.",
    "stem": [
@@ -664,7 +664,7 @@
    "parts": [
     "c-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-2",
    "concept": "functions-of-tree-trunk-parts",
    "about": "What the heartwood and the bark do for a tree.",
    "stem": [
@@ -726,7 +726,7 @@
    "parts": [
     "c-iii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-2",
    "concept": "tree-trunk-cross-section",
    "about": "Sketching a tree trunk’s cross-section and its parts.",
    "stem": [
@@ -788,7 +788,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "face-side-and-face-edge",
    "about": "Marking the face side and face edge.",
    "stem": [
@@ -829,7 +829,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "marking-out-tools",
    "about": "A tool to mark out a leg.",
    "text": [
@@ -888,7 +888,7 @@
    "parts": [
     "c-i"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "bevel-edge-chisel",
    "about": "Recognising a bevel edge chisel.",
    "stem": [
@@ -917,7 +917,7 @@
    "parts": [
     "c-ii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "sharpening-a-chisel",
    "about": "The steps in sharpening a chisel.",
    "text": [
@@ -957,7 +957,7 @@
    "parts": [
     "d"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "saws-for-curves",
    "about": "Naming two saws for shaping, and what each does well.",
    "text": [
@@ -1018,7 +1018,7 @@
    "parts": [
     "e"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-8",
    "concept": "why-apply-a-surface-finish",
    "about": "Why wood is given a surface finish.",
    "stem": [
@@ -1062,7 +1062,7 @@
    "parts": [
     "f"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "applying-a-clear-finish",
    "about": "The steps in applying a clear finish.",
    "text": [
@@ -1107,7 +1107,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "edge-mouldings",
    "about": "Naming a chamfer, and why add one.",
    "stem": [
@@ -1173,7 +1173,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-7",
    "concept": "choosing-a-hardwood",
    "about": "Choosing a hardwood, and why.",
    "stem": [
@@ -1219,7 +1219,7 @@
    "parts": [
     "c-i"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-11",
    "concept": "air-seasoning",
    "about": "Recognising air seasoning.",
    "stem": [
@@ -1247,7 +1247,7 @@
    "parts": [
     "c-ii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-11",
    "concept": "air-seasoning-pros-cons",
    "about": "What air seasoning has going for it.",
    "stem": [
@@ -1285,7 +1285,7 @@
    "parts": [
     "c-iii"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-11",
    "concept": "kiln-seasoning",
    "about": "Naming another way to season wood.",
    "text": [
@@ -1310,7 +1310,7 @@
    "parts": [
     "c-iv"
    ],
-   "topic": "jc-wood-technology-3-0",
+   "topic": "jc-wood-technology-3-11",
    "concept": "seasoning-true-or-false",
    "about": "True or false statements about seasoning.",
    "text": [
@@ -1377,7 +1377,7 @@
    "parts": [
     "d-i"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-7",
    "concept": "parts-of-a-lathe",
    "about": "Naming the parts of a woodturning lathe.",
    "stem": [
@@ -1426,7 +1426,7 @@
    "parts": [
     "d-ii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-10",
    "concept": "woodturning-safety",
    "about": "Working safely at a woodturning lathe.",
    "stem": [
@@ -1483,7 +1483,7 @@
    "parts": [
     "e"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "preparing-a-block-for-the-lathe",
    "about": "Getting a block ready to turn.",
    "text": [
@@ -1534,7 +1534,7 @@
    "parts": [
     "a-i"
    ],
-   "topic": "jc-wood-technology-2-0",
+   "topic": "jc-wood-technology-2-1",
    "concept": "researching-a-design",
    "about": "What to research before designing.",
    "stem": [
@@ -1579,7 +1579,7 @@
    "parts": [
     "a-ii"
    ],
-   "topic": "jc-wood-technology-2-0",
+   "topic": "jc-wood-technology-2-2",
    "concept": "primary-and-secondary-research",
    "about": "Telling primary from secondary research.",
    "stem": [
@@ -1649,7 +1649,7 @@
    "parts": [
     "b-i"
    ],
-   "topic": "jc-wood-technology-2-0",
+   "topic": "jc-wood-technology-1-6",
    "concept": "sketching-an-elevation",
    "about": "Sketching the elevation of a headset stand.",
    "stem": [
@@ -1695,7 +1695,7 @@
    "parts": [
     "b-ii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-1",
    "concept": "cutting-list",
    "about": "Completing a cutting list.",
    "stem": [
@@ -1736,7 +1736,7 @@
    "parts": [
     "c-i"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "bridle-joint",
    "about": "Recognising a bridle joint.",
    "stem": [
@@ -1764,7 +1764,7 @@
    "parts": [
     "c-ii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "bridle-joint-pros-cons",
    "about": "For and against a bridle joint.",
    "stem": [
@@ -1816,7 +1816,7 @@
    "parts": [
     "c-iii"
    ],
-   "topic": "jc-wood-technology-1-0",
+   "topic": "jc-wood-technology-1-8",
    "concept": "frame-joints",
    "about": "Another joint for the support and the top.",
    "stem": [
@@ -1877,7 +1877,7 @@
    "parts": [
     "d"
    ],
-   "topic": "jc-wood-technology-2-0",
+   "topic": "jc-wood-technology-2-6",
    "concept": "designing-controller-storage",
    "about": "Redesigning a headset stand to hold two controllers.",
    "text": [
