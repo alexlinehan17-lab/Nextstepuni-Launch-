@@ -938,8 +938,11 @@ const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elec
  * in its column runs) and the name is never contiguous. For these subjects a
  * band name also traces where its words stand in that order with nothing but
  * range digits between them. Only band NAMES take this path; descriptors and
- * requirements trace as before. */
-const SPLIT_BAND_NAMES = new Set(['polish']);
+ * requirements trace as before. Junior Cycle Music's 2023 scheme (p15) sets each
+ * melody band's number in its own cell at the height of the descriptor's second
+ * line, so the text reads "... sense of direction in" over "1 melody." (JC Music
+ * lane, 22 Dec 2026). */
+const SPLIT_BAND_NAMES = new Set(['polish', 'jc-music']);
 const bandNameTraces = (scheme, label) => {
   if (!SPLIT_BAND_NAMES.has(SUBJECT_ID)) return false;
   const words = String(label).split(/\s+/).map(w => normalise(w)).filter(Boolean);

@@ -383,12 +383,12 @@
    "source": "excerpt5g",
    "about": "Reading a score: the term or symbol it uses for four definitions.",
    "joinReason": "(ii) to (v) are four rows of one table, answered from one score, under one instruction and one example.",
+   "stem": "Insert the correct term or symbol in the boxes below to match the definitions (using the score on page 18). The first has been completed for you as an example.",
    "question": [
-    "Insert the correct term or symbol in the boxes below to match the definitions (using the score on page 18). The first has been completed for you as an example.",
-    "A tempo marking.",
-    "Gradually speeding up.",
-    "Play the notes one octave higher.",
-    "Gradually getting quieter."
+    "(ii) A tempo marking.",
+    "(iii) Gradually speeding up.",
+    "(iv) Play the notes one octave higher.",
+    "(v) Gradually getting quieter."
    ],
    "answerPicture": {
     "p": 17,
@@ -513,8 +513,8 @@
    "source": "phrase",
    "about": "Composing: a four-bar answering phrase in B flat major, then the brass instrument that suits its range.",
    "joinReason": "(ii) asks which brass instrument suits the range of the melody the student composed in (i): it cannot be answered without (i).",
+   "stem": "Composing Task",
    "question": [
-    "Composing Task",
     "(i) Compose your own phrase in the key of B flat major in bars 5–8. End on the keynote/doh.",
     "(ii) Which brass instrument is best suited to the range of this melody?"
    ],

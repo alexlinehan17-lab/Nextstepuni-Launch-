@@ -71,6 +71,20 @@ def scheme_squash(text):
     return squash(text.replace('♭', '-'))
 
 
+def paper_rows(lines):
+    """The paper read a printed row at a time: lines of one page within 3 points of each other, left to right.
+    A label can sit a point below its text (2026 p14: "(ii)" at y 520, "A tempo marking." at y 519), which
+    the plain reading order puts after its text; read by rows, "(ii) A tempo marking." is the print."""
+    rows, last = [], None
+    for page, x, y, _bold, t in sorted(lines, key=lambda l: (l[0], l[2])):
+        if last and last[0] == page and y - last[1] <= 3:
+            rows[-1].append((x, t))
+        else:
+            rows.append([(x, t)])
+            last = (page, y)
+    return squash(' '.join(t for row in rows for _, t in sorted(row, key=lambda r: r[0])))
+
+
 def concept(text, address):
     plain = unicodedata.normalize('NFKD', text.lower()).encode('ascii', 'ignore').decode()
     words = [w for w in re.findall(r'[a-z]+', plain) if w not in STOP and len(w) > 2]
@@ -123,7 +137,8 @@ def build(year):
     spec = json.load(open(os.path.join(SITTINGS, f'{year}.json')))
     cards, refusals, qtags, joins = [], [], {}, []
     md = open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.md')).read()
-    texts = {'paper': squash(' '.join(t for *_, t in P.lines(year))), 'scheme': scheme_squash(md)}
+    texts = {'paper': squash(' '.join(t for *_, t in P.lines(year))), 'scheme': scheme_squash(md),
+             'paper rows': paper_rows(P.lines(year))}
     census = P.summary(year)
     with fitz.open(P.paper_path(year)) as doc:
         pw, ph = doc[0].rect.width, doc[0].rect.height
@@ -133,6 +148,8 @@ def build(year):
         for t in pieces:
             if MANGLED.search(t):
                 refusals.append(f'{label}: mangled glyph in {t!r}')
+            if where == 'paper' and squash(t) in texts['paper rows']:
+                continue
             if (scheme_squash(t) if where == 'scheme' else squash(t)) not in texts[where]:
                 refusals.append(f'{label}: not found on the {where}: {t[:90]!r}')
         return ' '.join(flat(t) for t in pieces)
@@ -250,7 +267,7 @@ def build(year):
                 crit = {'id': k['id'], 'label': k['label'], 'maxMarks': k['max'],
                         'permittedMarks': list(range(0, k['max'] + 1)), 'guidance': guidance}
                 if k.get('bands'):
-                    crit['bands'] = bands_of(k['bands'], k['max'], cid, k['id'], lifted, refusals)
+                    crit['bands'] = bands_of(k['bands'], k['max'], cid, k['id'], lifted, refusals, texts['scheme'])
                 criteria.append(crit)
             total = sum(k['maxMarks'] for k in criteria)
             card.update(kind='rubric', totalMarks=total,
@@ -264,7 +281,7 @@ def build(year):
             refusals.append(f'{cid}: rows add to {total}, the spec says {c["marks"]}')
         carded += total
         cards.append(card)
-        qtags.setdefault(n, []).append(card['topicId'])
+        qtags.setdefault(n, []).append((card['topicId'], c['marks']))
     # --- census reconcile: every printed ask on exactly one card or named once as waiting; marks add to the cover
     leaves = {P.key(leaf): leaf for leaf in census['leaves']}
     by_ref = {P.ref(leaf): P.key(leaf) for leaf in census['leaves']}
@@ -276,7 +293,7 @@ def build(year):
             refusals.append(f"waiting {w['parts'][0]}: no topic")
         else:
             for n in dict.fromkeys(int(re.match(r'Q(\d+)', r).group(1)) for r in w['parts']):
-                qtags.setdefault(n, []).append(f"{SUBJECT}-{w['topic']}")
+                qtags.setdefault(n, []).append((f"{SUBJECT}-{w['topic']}", w['marks']))
         for r in w['parts']:
             if r not in by_ref:
                 refusals.append(f'waiting {r}: not a census leaf')
@@ -295,16 +312,26 @@ def build(year):
     return spec, cards, refusals, qtags, joins, waiting
 
 
-def bands_of(spec_bands, top, cid, which, lifted, refusals):
+def bands_of(spec_bands, top, cid, which, lifted, refusals, scheme_text):
     """Each band's descriptor, guidance and printed range lifted; together they cover 0 to the top once."""
     bands = []
     for b in spec_bands:
-        lifted([b['label'], b['range']] + b.get('guidance', []), 'scheme', f'{cid} {which} band')
+        label = b['label']
+        if isinstance(label, list):
+            # A descriptor the band number splits in the print (2023 p15: "... sense of direction in", "1",
+            # "melody."): two pieces, and between them on the scheme only that band's number.
+            first, rest = (scheme_squash(x) for x in label)
+            if len(label) != 2 or not re.search(re.escape(first) + r'\d' + re.escape(rest), scheme_text):
+                refusals.append(f'{cid}: {which} band {label!r} is not two pieces split by a band number')
+            label = ' '.join(flat(x) for x in label)
+        else:
+            lifted(label, 'scheme', f'{cid} {which} band')
+        lifted([b['range']] + b.get('guidance', []), 'scheme', f'{cid} {which} band')
         marks = printed_range(b['range'])
         if not marks:
             refusals.append(f'{cid}: {which} band range {b["range"]!r} not read')
             continue
-        bands.append({'label': b['label'], 'marks': marks, 'guidance': [flat(g) for g in b.get('guidance', [])]})
+        bands.append({'label': label, 'marks': marks, 'guidance': [flat(g) for g in b.get('guidance', [])]})
     spans = sorted(m for b in bands for m in b['marks'])
     if spans != list(range(0, top + 1)):
         refusals.append(f'{cid}: {which} bands cover {spans}, not 0 to {top} once')
@@ -353,11 +380,15 @@ def update_tags(year, question_tags):
     tags = json.load(open(TAGS)) if os.path.exists(TAGS) else []
     entry = {'subjectId': SUBJECT, 'level': LEVEL, 'lang': 'ev', 'year': year,
              'fileid': f'{P.fileid(year)}.pdf', 'paperKey': 'single', 'q': []}
+    # A question's topics rank by the marks the paper puts on each, then by how many cards and waiting parts carry
+    # it: ranked by count alone, a tie went to the lowest id, so 2023 Q6's 8-mark form part led over its 15-mark
+    # style card and 2025 Q3's 12 marks of form over its 30-mark composing task (JC Music lane, 22 Dec 2026).
     for n in sorted(question_tags):
-        counts = {}
-        for primary in question_tags[n]:
-            counts[primary] = counts.get(primary, 0) + 1
-        ranked = sorted(counts, key=lambda t: (-counts[t], t))
+        marks, counts = {}, {}
+        for topic, m in question_tags[n]:
+            marks[topic] = marks.get(topic, 0) + m
+            counts[topic] = counts.get(topic, 0) + 1
+        ranked = sorted(marks, key=lambda t: (-marks[t], -counts[t], t))
         item = {'n': str(n), 'primary': ranked[0]}
         if len(ranked) > 1:
             item['secondary'] = ranked[1]
@@ -411,7 +442,7 @@ def main():
         if q['n'] not in qtags:
             refusals.append(f"Q{q['n']}: no card or waiting part gives it a topic")
     for n, ids in qtags.items():
-        for t in ids:
+        for t, _marks in ids:
             if t not in topics:
                 refusals.append(f'Q{n}: {t} is not a jc-music learning outcome in curriculum.ts')
     old = json.load(open(DECK)) if os.path.exists(DECK) else []

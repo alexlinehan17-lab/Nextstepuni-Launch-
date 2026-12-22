@@ -22,7 +22,7 @@
     {"q": 3, "parts": ["c-i", "c-ii", "c-iii"], "kind": "question", "topic": "1-5", "marks": 11, "schemePage": 12, "source": "mirror",
      "about": "Reading a score: the four notes at X, the chord three of them form, and the note outside it.",
      "joinReason": "(ii) asks which chord three of the notes named in (i) form, and (iii) asks for the note at X outside that chord.",
-     "question": ["(i) Name the four notes at X on the score.", "(ii) Three of these notes form the chord of:", "A minor D major G major", "(iii) Name one note at X which is not part of this chord."],
+     "question": ["(i) Name the four notes at X on the score.", "(ii) Three of these notes form the chord of:", "A minor", "D major", "G major", "(iii) Name one note at X which is not part of this chord."],
      "practice": ["In the exam, Excerpt 2 is played once only for part (c). The answer here can be read from the printed score."],
      "rows": [
        {"t": "point", "box": "Note 1", "v": "B", "m": 1},
@@ -58,7 +58,7 @@
     {"q": 5, "parts": ["c-i", "c-ii"], "kind": "rubric", "topic": "1-1", "marks": 28, "schemePage": 20, "morePages": [21], "source": "theme",
      "about": "Composing: a four-bar theme in D major from a given first bar, ending on the keynote.",
      "joinReason": "(ii) is the ending of the melody composed in (i): the scheme marks both as one melody, up to 28.",
-     "question": ["Composing Task", "You have been asked to compose a theme for a school sports event. Your music teacher has provided you with the first bar to get you started.", "(i) Compose your own melody in the key of D major to complete a four-bar theme.", "(ii) End on the keynote/doh."],
+     "stem": ["Composing Task", "You have been asked to compose a theme for a school sports event. Your music teacher has provided you with the first bar to get you started."], "question": ["(i) Compose your own melody in the key of D major to complete a four-bar theme.", "(ii) End on the keynote/doh."],
      "criteria": [{"id": "melody", "label": "Quality of melody and rhythm.", "max": 28,
        "guidance": ["Clarifications", "1. Melodies must be excellent in all respects (shape, flow, sense of direction) to be considered in the top band.", "2. A minor error in rhythm does not imply a melody cannot be in the excellent band.", "Following on from this:", "a. Melodies that do not end on doh cannot be considered as excellent (sense of direction not excellent) and cannot be in the top band.", "b. Melodies that have a limited range cannot be considered as excellent (sense of shape and sense of direction not excellent) and so cannot be in the top band."],
        "bands": [
@@ -73,7 +73,7 @@
      "practice": ["Play or sing the given first bar and your three bars, then place them in the band whose descriptions fit them, and at a mark inside it."]},
     {"q": 5, "parts": ["c-iii"], "kind": "question", "topic": "3-10", "marks": 4, "schemePage": 20,
      "about": "Music property rights: one way to copyright a composition.",
-     "question": ["You have been asked to compose a theme for a school sports event.", "(iii) Describe one way that you could copyright your composition."],
+     "stem": "You have been asked to compose a theme for a school sports event.", "question": ["(iii) Describe one way that you could copyright your composition."],
      "rows": [
        {"t": "criterion", "head": "Answer", "m": 4, "steps": [0, 1, 2, 3, 4], "openList": true,
         "v": ["Document your work (tangible form)", "Register with a third party", "Use the © symbol, year of creation, name", "Consider legal counsel"],
@@ -82,7 +82,7 @@
     {"q": 6, "parts": ["b-i", "b-ii"], "kind": "question", "topic": "2-8", "marks": 8, "schemePage": 23,
      "about": "Cadences: the cadence a printed chord progression forms, twice.",
      "joinReason": "The two parts ask the same question of two printed progressions, under one excerpt and one set of lyrics.",
-     "question": ["(i) Line 1 ends with the chord progression V–I. The cadence this forms is", "perfect plagal imperfect interrupted", "(ii) Line 2 ends with the chord progression I–V. The cadence this forms is", "perfect plagal imperfect interrupted"],
+     "question": ["(i) Line 1 ends with the chord progression V–I. The cadence this forms is", "perfect", "plagal", "imperfect", "interrupted", "(ii) Line 2 ends with the chord progression I–V. The cadence this forms is", "perfect", "plagal", "imperfect", "interrupted"],
      "practice": ["In the exam, Excerpt 2 is played three times for part (b). Each answer names the cadence the printed chord progression forms, so it needs no recording."],
      "rows": [
        {"t": "point", "box": "(i)", "v": "perfect", "m": 4},

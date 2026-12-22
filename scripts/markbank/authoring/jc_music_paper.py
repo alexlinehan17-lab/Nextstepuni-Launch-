@@ -46,7 +46,7 @@ EXAMPLE = re.compile(r'completed for you as an example')
 INSTRUCTION = re.compile(r'^• (You have \w+ minutes to answer|Listen to the excerpt|Answer the questions on the next page)')
 COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 LEFT = 70             # heads and part letters sit at x 54-57
-ROMAN_X = (76, 95)    # romans at x 84-90
+ROMAN_X = (74, 95)    # romans at x 84-90; 2023 p4 Q1(a) sets its two at x 75
 ASK_MAX_X = 150       # ask text at x 83-90; staff notation, labels and answer boxes sit further in or are glyphs
 FOOTER_Y = 750
 # The answer boxes' "Roughwork" labels sit inside questions (2026 p11, p17): only these end the asks.

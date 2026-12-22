@@ -211,9 +211,10 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "common",
     paperFileid: "JC046CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2026 Common Level — © State Examinations Commission.",
-    id: "jc-music-2026-cl-q3-g-ii-iii-iv-v", topicId: "jc-music-1-5", conceptId: "jc-music-insert-correct-term-symbol-boxes-below",
+    id: "jc-music-2026-cl-q3-g-ii-iii-iv-v", topicId: "jc-music-1-5", conceptId: "jc-music-tempo-marking-iii-gradually-speeding-play",
     section: "Q3", questionRef: "2026 CL Q3(g)(ii)–(v)",
-    questionText: "Insert the correct term or symbol in the boxes below to match the definitions (using the score on page 18). The first has been completed for you as an example.\nA tempo marking.\nGradually speeding up.\nPlay the notes one octave higher.\nGradually getting quieter.",
+    stem: "Insert the correct term or symbol in the boxes below to match the definitions (using the score on page 18). The first has been completed for you as an example.",
+    questionText: "(ii) A tempo marking.\n(iii) Gradually speeding up.\n(iv) Play the notes one octave higher.\n(v) Gradually getting quieter.",
     practiceNotes: ["In the exam, Excerpt 5 is played three times while you follow this score for this part. The answer here can be read from the printed score."],
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -306,9 +307,10 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "common",
     paperFileid: "JC046CLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Music 2026 Common Level, p.24 — © State Examinations Commission.",
-    id: "jc-music-2026-cl-q5-c-i-ii", topicId: "jc-music-1-1", conceptId: "jc-music-composing-compose-phrase-key-flat-major",
+    id: "jc-music-2026-cl-q5-c-i-ii", topicId: "jc-music-1-1", conceptId: "jc-music-compose-phrase-key-flat-major-bars",
     section: "Q5", questionRef: "2026 CL Q5(c)(i)–(ii)",
-    questionText: "Composing Task\n(i) Compose your own phrase in the key of B flat major in bars 5–8. End on the keynote/doh.\n(ii) Which brass instrument is best suited to the range of this melody?",
+    stem: "Composing Task",
+    questionText: "(i) Compose your own phrase in the key of B flat major in bars 5–8. End on the keynote/doh.\n(ii) Which brass instrument is best suited to the range of this melody?",
     totalMarks: 32,
     rubric: {
           "system": "french",
@@ -480,7 +482,7 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 19,
     rows: [
     { id: "q2-a-i-ii-iii-iv-v-1", kind: "criterion", verbatim: "X —\nIf written as ¾ = 4 marks\nIf only number 3 written = 2 marks", marks: 4, permittedMarks: [0,2,4] },
-    { id: "q2-a-i-ii-iii-iv-v-2", kind: "criterion", verbatim: "Y — Note 1: D Note 2: F# Note 3: A", marks: 7, contextNote: "7 marks (4,2,1)", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "q2-a-i-ii-iii-iv-v-2", kind: "criterion", verbatim: "Y — Note 1: D Note 2: F# Note 3: A", marks: 7, contextNote: "7 marks (4,2,1)", permittedMarks: [0,4,6,7] },
     { id: "q2-a-i-ii-iii-iv-v-3", kind: "point", verbatim: "D major", marks: 4 },
     { id: "q2-a-i-ii-iii-iv-v-4", kind: "point", verbatim: "Note name — G", marks: 2 },
     { id: "q2-a-i-ii-iii-iv-v-5", kind: "point", verbatim: "Ornamentation", marks: 2 },
@@ -818,7 +820,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2024 Common Level — © State Examinations Commission.",
     id: "jc-music-2024-cl-q3-c-i-ii-iii", topicId: "jc-music-1-5", conceptId: "jc-music-name-four-notes-score-three-these",
     section: "Q3", questionRef: "2024 CL Q3(c)(i)–(iii)",
-    questionText: "(i) Name the four notes at X on the score.\n(ii) Three of these notes form the chord of:\nA minor D major G major\n(iii) Name one note at X which is not part of this chord.",
+    questionText: "(i) Name the four notes at X on the score.\n(ii) Three of these notes form the chord of:\nA minor\nD major\nG major\n(iii) Name one note at X which is not part of this chord.",
     practiceNotes: ["In the exam, Excerpt 2 is played once only for part (c). The answer here can be read from the printed score."],
     tariffModel: {"kind":"fixed"}, totalMarks: 11,
     rows: [
@@ -931,9 +933,10 @@ export const CARDS: SecCard[] = [
     year: 2024, level: "common",
     paperFileid: "JC046CLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Music 2024 Common Level, pp.20-21 — © State Examinations Commission.",
-    id: "jc-music-2024-cl-q5-c-i-ii", topicId: "jc-music-1-1", conceptId: "jc-music-composing-have-been-asked-compose-theme",
+    id: "jc-music-2024-cl-q5-c-i-ii", topicId: "jc-music-1-1", conceptId: "jc-music-compose-melody-key-major-complete-four",
     section: "Q5", questionRef: "2024 CL Q5(c)(i)–(ii)",
-    questionText: "Composing Task\nYou have been asked to compose a theme for a school sports event. Your music teacher has provided you with the first bar to get you started.\n(i) Compose your own melody in the key of D major to complete a four-bar theme.\n(ii) End on the keynote/doh.",
+    stem: "Composing Task\nYou have been asked to compose a theme for a school sports event. Your music teacher has provided you with the first bar to get you started.",
+    questionText: "(i) Compose your own melody in the key of D major to complete a four-bar theme.\n(ii) End on the keynote/doh.",
     totalMarks: 28,
     rubric: {
           "system": "french",
@@ -1031,9 +1034,10 @@ export const CARDS: SecCard[] = [
     year: 2024, level: "common",
     paperFileid: "JC046CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2024 Common Level — © State Examinations Commission.",
-    id: "jc-music-2024-cl-q5-c-iii", topicId: "jc-music-3-10", conceptId: "jc-music-have-been-asked-compose-theme-school",
+    id: "jc-music-2024-cl-q5-c-iii", topicId: "jc-music-3-10", conceptId: "jc-music-iii-describe-way-could-copyright-composition",
     section: "Q5", questionRef: "2024 CL Q5(c)(iii)",
-    questionText: "You have been asked to compose a theme for a school sports event.\n(iii) Describe one way that you could copyright your composition.",
+    stem: "You have been asked to compose a theme for a school sports event.",
+    questionText: "(iii) Describe one way that you could copyright your composition.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
     { id: "q5-c-iii-1", kind: "criterion", verbatim: "Answer —\nDocument your work (tangible form)\nRegister with a third party\nUse the © symbol, year of creation, name\nConsider legal counsel", marks: 4, contextNote: "Up to 4 marks for correct identification of one way you could copyright your composition.\nAllow 2 marks for IMRO", permittedMarks: [0,1,2,3,4] },
@@ -1046,12 +1050,294 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2024 Common Level — © State Examinations Commission.",
     id: "jc-music-2024-cl-q6-b-i-ii", topicId: "jc-music-2-8", conceptId: "jc-music-line-ends-chord-progression-cadence-forms",
     section: "Q6", questionRef: "2024 CL Q6(b)(i)–(ii)",
-    questionText: "(i) Line 1 ends with the chord progression V–I. The cadence this forms is\nperfect plagal imperfect interrupted\n(ii) Line 2 ends with the chord progression I–V. The cadence this forms is\nperfect plagal imperfect interrupted",
+    questionText: "(i) Line 1 ends with the chord progression V–I. The cadence this forms is\nperfect\nplagal\nimperfect\ninterrupted\n(ii) Line 2 ends with the chord progression I–V. The cadence this forms is\nperfect\nplagal\nimperfect\ninterrupted",
     practiceNotes: ["In the exam, Excerpt 2 is played three times for part (b). Each answer names the cadence the printed chord progression forms, so it needs no recording."],
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
     { id: "q6-b-i-ii-1", kind: "point", verbatim: "(i) — perfect", marks: 4 },
     { id: "q6-b-i-ii-2", kind: "point", verbatim: "(ii) — imperfect", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2023 Common Level — © State Examinations Commission.",
+    id: "jc-music-2023-cl-q1-b-i-ii-iii", topicId: "jc-music-3-8", conceptId: "jc-music-name-advertisement-have-studied-describe-two",
+    section: "Q1", questionRef: "2023 CL Q1(b)(i)–(iii)",
+    stem: "Music is used in advertising to support the message and promote the product.",
+    questionText: "(i) Name an advertisement you have studied.\n(ii) Describe two features of the music used in this advertisement.\n(iii) Describe how the music helps to support the message and promote the product in this advertisement.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q1-b-i-ii-iii-1", kind: "criterion", verbatim: "Answer: — Naming the advertisement = 2 marks", marks: 2, contextNote: "If the music used in the advertisement cannot be identified, the candidate cannot get any marks for parts (ii) and (iii). If the ad cannot be found - give marks for naming the ad only", permittedMarks: [0,2] },
+    { id: "q1-b-i-ii-iii-2", kind: "criterion", verbatim: "Feature 1: — Valid Description", marks: 3, contextNote: "Candidates can get full marks for correct features if the piece of music can be identified from their answer.\nMood/lyrics without reference to the music = 1\nIn open questions mark the overall quality of the statement as below.\nFully correct = 3\nNot fully correct/General statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3] },
+    { id: "q1-b-i-ii-iii-3", kind: "criterion", verbatim: "Feature 2: — Valid Description", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "q1-b-i-ii-iii-4", kind: "criterion", verbatim: "Answer: — Answer must reference the music, the message in the ad and how it promotes the product.", marks: 4, contextNote: "May include: style/genre, mood, lyrics, tempo, dynamics, instruments.\nCandidates who do not answer part (i) can still get full marks for (ii) and (iii) if the piece of music in the advertisement can be identified at this point (but they still cannot get any marks for (i)).\nIn open questions mark the overall quality of the statement as below.\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2023 Common Level — © State Examinations Commission.",
+    id: "jc-music-2023-cl-q2-d", topicId: "jc-music-3-11", conceptId: "jc-music-media-very-important-irish-songwriters-musicians",
+    section: "Q2", questionRef: "2023 CL Q2(d)",
+    questionText: "The media is very important to Irish songwriters and musicians.\nGive two ways in which Irish musicians would benefit from more airplay on Irish radio.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q2-d-1", kind: "criterion", verbatim: "Answer 1: —\nmore royalties\nmore recognition\nmore streaming\nnominations/awards\nMore opportunities to promote the artist - interviews.\nMore work for the songwriters and musicians\nAny other valid answer", marks: 3, contextNote: "Any 2 of the following (or similar): 3+3\nIn open questions mark the overall quality of the statement as below.\nFully correct = 3\nNot fully correct/General statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3] },
+    { id: "q2-d-2", kind: "criterion", verbatim: "Answer 2: —\nmore royalties\nmore recognition\nmore streaming\nnominations/awards\nMore opportunities to promote the artist - interviews.\nMore work for the songwriters and musicians\nAny other valid answer", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2023 Common Level — © State Examinations Commission.",
+    id: "jc-music-2023-cl-q3-c-i-ii", topicId: "jc-music-2-8", conceptId: "jc-music-name-two-songs-have-studied-use",
+    section: "Q3", questionRef: "2023 CL Q3(c)(i)–(ii)",
+    questionText: "(i) Name two songs you have studied that use chord progressions that are similar to each other.\n(ii) Describe how the chord progressions in the songs you have named are similar.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "q3-c-i-ii-1", kind: "criterion", verbatim: "Song 1: — … 2", marks: 2, contextNote: "1 song named = 0m.\nsong title not fully correct = 1m", permittedMarks: [0,1,2] },
+    { id: "q3-c-i-ii-2", kind: "criterion", verbatim: "Song 2: — … 2", marks: 2, permittedMarks: [0,1,2] },
+    { id: "q3-c-i-ii-3", kind: "criterion", verbatim: "Description: — Progressions must be similar in both songs for at least one phrase", marks: 3, contextNote: "For example. I-vi-ii-V ; I-vi-IV-V\nupper or lower case chords/symbols acceptable here\nGeneric statements = 1m – e.g. uses primary triads\nIf the candidate uses “cadences” in the description without any other similarity between the songs, allow 1m for each song.\nIn open questions mark the overall quality of the statement as below.\nFully correct = 3\nNot fully correct/General statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2023 Common Level — © State Examinations Commission.",
+    id: "jc-music-2023-cl-q3-d", topicId: "jc-music-1-4", conceptId: "jc-music-composing-friend-who-plays-flute-has",
+    section: "Q3", questionRef: "2023 CL Q3(d)",
+    questionText: "Composing Task\nA friend who plays the flute has asked you to add backing chords to a melody they are practising for a school show.\nInsert suitable chord symbols in the boxes provided. The first chord has been inserted for you.",
+    practiceNotes: ["Box 1 to Box 6 are the six empty boxes in the order the score prints them, numbered as the scheme's picture of the answer numbers them."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "q3-d-1", kind: "anyN", verbatim: "Box 1", marks: null, contextNote: "5 marks per suitable chord\nIn boxes 1-2 and 3-4 if Am to G is used - Am = 3 marks, G = 5 marks.\nWhere the root of a chord is correct but the suffix is missing: 0 marks\nAllow 2 marks for each suitable chord that is notated in Roman Numerals.\nAs above in box 1-2 and 3-4 if ii-I is used - ii = 1 mark, I = 2 marks.\nChords must be fully correct to be awarded this mark. Roman numeral notation must be completely accurate: Upper case for major chords (i.e. no dots on the “I”s); Lower case for minor chords (i.e. dots on the “i”s).", group: {"claimMax":1,"perOption":5,"options":["C","Am","if Am to G is used - Am = 3 marks"],"optionMarks":[5,5,3],"optionOf":[null,null,1]} },
+    { id: "q3-d-2", kind: "anyN", verbatim: "Box 2", marks: null, group: {"claimMax":1,"perOption":5,"options":["G","D","D7","Bm"],"optionMarks":[5,5,3,1],"optionOf":[null,null,null,null]} },
+    { id: "q3-d-3", kind: "anyN", verbatim: "Box 3", marks: null, group: {"claimMax":1,"perOption":5,"options":["Am","D7","F#°","if Am to G is used - Am = 3 marks"],"optionMarks":[5,5,1,3],"optionOf":[null,null,null,0]} },
+    { id: "q3-d-4", kind: "anyN", verbatim: "Box 4", marks: null, group: {"claimMax":1,"perOption":5,"options":["G","Em"]} },
+    { id: "q3-d-5", kind: "anyN", verbatim: "Box 5", marks: null, contextNote: "The last two chords must be D or D7 and G.", group: {"claimMax":1,"perOption":5,"options":["D","D7"]} },
+    { id: "q3-d-6", kind: "point", verbatim: "Box 6 — G", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Score",
+          "title": "The flute melody with its six empty chord boxes, and the chord bank grid, printed with Question 3(d)",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.092,
+                            0.19,
+                            0.916,
+                            0.778
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Music 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The score this question is about, as the examination printed it."
+    },
+    figure: {
+          "candId": "jc-music-2023-CL-scheme-q3-d",
+          "src": "/exam-figures/jc-music/markbank/jc-music-2023-CL-scheme-q3-d.png",
+          "srcHash": "315018e9d7c1440bba7ce1b1bec6eaa6",
+          "alt": "The scheme's chords for the six boxes of the flute melody, with the chords it gives 3 marks and 1 mark.",
+          "attribution": "SEC Junior Cycle Music 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2023 Common Level — © State Examinations Commission.",
+    id: "jc-music-2023-cl-q4-c-ii-iii-iv", topicId: "jc-music-1-5", conceptId: "jc-music-name-three-notes-score-iii-these",
+    section: "Q4", questionRef: "2023 CL Q4(c)(ii)–(iv)",
+    questionText: "(ii) Name the three notes at X on the score.\n(iii) These notes form the triad of:\n(iv) Select one of the following bars where the same triad fits the melody.",
+    practiceNotes: ["In the exam, Excerpt 3 is played twice for part (c). The answer here can be read from the printed score."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 11,
+    rows: [
+    { id: "q4-c-ii-iii-iv-1", kind: "point", verbatim: "Note 1 — C", marks: 1 },
+    { id: "q4-c-ii-iii-iv-2", kind: "point", verbatim: "Note 2 — A", marks: 1 },
+    { id: "q4-c-ii-iii-iv-3", kind: "point", verbatim: "Note 3 — F", marks: 1 },
+    { id: "q4-c-ii-iii-iv-4", kind: "point", verbatim: "F major", marks: 4 },
+    { id: "q4-c-ii-iii-iv-5", kind: "point", verbatim: "bar 6", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Score",
+          "title": "The score printed with Question 4(c), its three notes under X, and the choices printed for Question 4(c)(iii) and (iv)",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.083,
+                            0.916,
+                            0.398
+                      ]
+                },
+                {
+                      "p": 14,
+                      "r": [
+                            0.092,
+                            0.612,
+                            0.916,
+                            0.873
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Music 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The score this question is about, as the examination printed it."
+    },
+    figure: {
+          "candId": "jc-music-2023-CL-scheme-q4-c-ii-c-iii-c-iv",
+          "src": "/exam-figures/jc-music/markbank/jc-music-2023-CL-scheme-q4-c-ii-c-iii-c-iv.png",
+          "srcHash": "3a2eefb7ee8ec8b6c260d544c915fb35",
+          "alt": "The scheme's answers to Question 4(c)(ii) to (iv): the notes C, A and F, F major ticked, and bar 6 ticked.",
+          "attribution": "SEC Junior Cycle Music 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Music 2023 Common Level, p.15 — © State Examinations Commission.",
+    id: "jc-music-2023-cl-q5-c-i", topicId: "jc-music-1-1", conceptId: "jc-music-compose-melody-key-major-given-rhythm",
+    section: "Q5", questionRef: "2023 CL Q5(c)(i)",
+    stem: "Composing task\nA member of the school band has asked you to compose a melody to a rhythm they composed and to suggest a processing effect that could be added to the music.",
+    questionText: "(i) Compose a melody in the key of C major to the given rhythm. End on the keynote/doh.",
+    totalMarks: 28,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "melody",
+                      "label": "Quality of melody, including ending on doh.",
+                      "maxMarks": 28,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Excellent shape, flow, sense of key and sense of direction in melody.",
+                                  "marks": [25,26,27,28],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Very good shape, flow, sense of key and sense of direction in melody",
+                                  "marks": [20,21,22,23,24],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good shape, flow, sense of key and sense of direction in melody",
+                                  "marks": [15,16,17,18,19],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Fair shape, flow, sense of key and sense of direction in melody, rhythm mostly accurate",
+                                  "marks": [10,11,12,13,14],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Poor shape, flow and sense of direction, poor sense of key, rhythm somewhat accurate",
+                                  "marks": [5,6,7,8,9],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Little or no attempt, erratic melodic shape, given rhythm not used",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Play or sing your melody to the given rhythm, then place it in the band whose description fits it, and at a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Score",
+          "title": "The given rhythm, bars 1–4, and the empty melody stave in C major, printed with Question 5(c)",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.092,
+                            0.243,
+                            0.916,
+                            0.422
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Music 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The score this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2023 Common Level — © State Examinations Commission.",
+    id: "jc-music-2023-cl-q5-c-ii", topicId: "jc-music-3-9", conceptId: "jc-music-name-processing-effect-could-added-melody",
+    section: "Q5", questionRef: "2023 CL Q5(c)(ii)",
+    stem: "A member of the school band has asked you to compose a melody to a rhythm they composed and to suggest a processing effect that could be added to the music.",
+    questionText: "Name a processing effect that could be added to the melody and describe its effect on the music.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q5-c-ii-1", kind: "criterion", verbatim: "Processing effect: — panning; overdubbing; reverberation; multitracking; echo; compression;", marks: 3, contextNote: "Any 1 of the following (or similar): 3 + 3\nAny other valid answer\nLayers =1", permittedMarks: [0,1,3] },
+    { id: "q5-c-ii-2", kind: "criterion", verbatim: "Description: — up to … 3", marks: 3, contextNote: "If no effect is named but description is of a valid effect allow up to 3 marks for the description.\nIn open questions mark the overall quality of the statement as below.\nFully correct = 3\nNot fully correct/General statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2023 Common Level — © State Examinations Commission.",
+    id: "jc-music-2023-cl-q5-c-iii", topicId: "jc-music-2-11", conceptId: "jc-music-explain-band-could-share-their-music",
+    section: "Q5", questionRef: "2023 CL Q5(c)(iii)",
+    stem: "A member of the school band has asked you to compose a melody to a rhythm they composed and to suggest a processing effect that could be added to the music.",
+    questionText: "Explain how the band could share their music online.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q5-c-iii-1", kind: "criterion", verbatim: "Answer: — Platform must be named.", marks: 4, contextNote: "Social media/share online/email =1m\nIn open questions mark the overall quality of the statement as below.\nFully correct = 4\nNot fully correct = 3\nGeneral statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2023 Common Level — © State Examinations Commission.",
+    id: "jc-music-2023-cl-q6-c-i-ii-iii-iv", topicId: "jc-music-3-3", conceptId: "jc-music-name-contemporary-historical-style-music-have",
+    section: "Q6", questionRef: "2023 CL Q6(c)(i)–(iv)",
+    questionText: "(i) Name a contemporary or historical style of music that you have studied.\n(ii) Describe two features of this style.\n(iii) Name a piece of music from this style.\n(iv) Describe one musical feature of this piece of music.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q6-c-i-ii-iii-iv-1", kind: "criterion", verbatim: "Answer: — Contemporary/historical style of music: 3m", marks: 3, contextNote: "Irish music, Irish trad music, Sean Nós = 3m\nIrish style/traditional music = 0m", permittedMarks: [0,3] },
+    { id: "q6-c-i-ii-iii-iv-2", kind: "criterion", verbatim: "Feature 1: — valid description.", marks: 3, contextNote: "A generic feature that is valid for many styles = 0m\nIn open questions mark the overall quality of the statement as below.\nFully correct = 3\nNot fully correct/General statement = 2\nSome Merit = 1", permittedMarks: [0,1,2,3] },
+    { id: "q6-c-i-ii-iii-iv-3", kind: "criterion", verbatim: "Feature 2: — valid description.", marks: 3, contextNote: "A generic feature that is valid for many styles = 0m", permittedMarks: [0,1,2,3] },
+    { id: "q6-c-i-ii-iii-iv-4", kind: "criterion", verbatim: "Answer: — … 3", marks: 3, permittedMarks: [0,3] },
+    { id: "q6-c-i-ii-iii-iv-5", kind: "criterion", verbatim: "Answer: — up to …3", marks: 3, contextNote: "Where a candidate does not answer part (i), they cannot get any marks for parts (ii), (iii) and (iv) unless they name the style in these parts of the question.\nNB - Marks cannot be awarded for correct features of a piece unless a style has been named and that piece is valid for the style.", permittedMarks: [0,1,2,3] },
     ],
   } as SecCard,
 ];
