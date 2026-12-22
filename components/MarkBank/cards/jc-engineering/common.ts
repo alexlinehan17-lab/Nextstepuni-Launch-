@@ -6076,7 +6076,7 @@ export const CARDS: SecCard[] = [
     questionText: "State two properties of stainless steel.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "properties", kind: "anyN", verbatim: "Two properties", marks: 3, openList: true, group: {"claimMax":2,"perOption":2,"options":["Stainless steel has good resistance to Corrosion.","Stainless is a very strong, durable material With good resistance to wear."],"perOptionSteps":[2,1]} },
+    { id: "properties", kind: "criterion", verbatim: "Two properties", marks: 3, contextNote: "Stainless steel has good resistance to Corrosion.\nStainless is a very strong, durable material With good resistance to wear.", permittedMarks: [0,1,2,3] },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -7917,6 +7917,1645 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "As printed in the SEC Junior Cycle Engineering 2023 Common Level paper — © State Examinations Commission.",
           "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q1-a-i", topicId: "jc-engineering-1-5", conceptId: "jc-engineering-gps-in-sport",
+    section: "Q1", questionRef: "2022 CL Q1(a)(i)",
+    stem: "Global Positioning System (GPS) technology is widely used in sport.",
+    questionText: "Describe one use for GPS technology in sport.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "description", kind: "anyN", verbatim: "Description", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"options":["GPS trackers are used in sport to track a player’s movement on the pitch and to collect vast amounts of data on their performance such as their running speed, distance covered on the pitch as well as the number and frequency of impacts during a Match."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Rugby player fitted with GPS tracker",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6401,
+                            0.0998,
+                            0.9089,
+                            0.3444
+                      ],
+                      "h": [
+                            [
+                                  0.6418,
+                                  0.0974,
+                                  0.6939,
+                                  0.1128
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q1-a-ii", topicId: "jc-engineering-1-5", conceptId: "jc-engineering-gps-other-use",
+    section: "Q1", questionRef: "2022 CL Q1(a)(ii)",
+    stem: "Global Positioning System (GPS) technology is widely used in sport.",
+    questionText: "State one other use for GPS technology, apart from sport.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "use", kind: "anyN", verbatim: "Use", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["GPS technology is used to determine a precise location, navigating from one location to another (satnav in cars), tracking or monitoring the movement of objects or people (tracking a parcel), mapping by creating maps of the world (google maps) and timing by bring precise timing to the world. (timing for high speed sports use GPS timing)."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Rugby player fitted with GPS tracker",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6401,
+                            0.0998,
+                            0.9089,
+                            0.3444
+                      ],
+                      "h": [
+                            [
+                                  0.6418,
+                                  0.0974,
+                                  0.6939,
+                                  0.1128
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q1-b-i", topicId: "jc-engineering-2-4", conceptId: "jc-engineering-foam-handle",
+    section: "Q1", questionRef: "2022 CL Q1(b)(i)",
+    stem: "The fork shown has been specifically designed for people with a disability.",
+    questionText: "Why is the handle of the fork made from foam?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["The foam handle is designed to provide extra grip for those with limited dexterity. The thick, soft foam is non-slip and it fits comfortably and securely in the palm of the hand of the user."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Fork with contoured foam handle",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.5847,
+                            0.6105,
+                            0.9089,
+                            0.7743
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q1-b-ii", topicId: "jc-engineering-2-9", conceptId: "jc-engineering-fork-design-feature",
+    section: "Q1", questionRef: "2022 CL Q1(b)(ii)",
+    stem: "The fork shown has been specifically designed for people with a disability.",
+    questionText: "Draw an additional feature which may improve the design of the fork shown below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "draw-additional-feature-which", kind: "criterion", verbatim: "Draw an additional feature which may improve the design of the fork shown below.", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The fork",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.3192,
+                            0.1449,
+                            0.6569,
+                            0.2886
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2022-CL-scheme-q1-b-ii",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2022-CL-scheme-q1-b-ii.png",
+          "srcHash": "874c988525081d14e8df226a0787be39",
+          "alt": "The scheme’s drawing: the fork with three features that could be added, each joined to it by an arrow. A handle that bends round into a band over the user’s wrist. A ridged foam grip. A longer, straight foam grip.",
+          "attribution": "SEC Junior Cycle Engineering 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q1-c-i", topicId: "jc-engineering-2-4", conceptId: "jc-engineering-double-walled-bottle",
+    section: "Q1", questionRef: "2022 CL Q1(c)(i)",
+    questionText: "Explain why the stainless steel water bottle shown is double walled.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 4, openList: true, group: {"claimMax":1,"perOption":4,"options":["A double walled structure keep the water cool as it insulates the water from external temperature changes. Leakage is also prevented if the bottle is dropped or if the outer wall is accidentally pierced."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Double walled stainless steel water bottle",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.6804,
+                            0.4287,
+                            0.9005,
+                            0.7458
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q1-c-ii", topicId: "jc-engineering-2-7", conceptId: "jc-engineering-stainless-steel-bottle",
+    section: "Q1", questionRef: "2022 CL Q1(c)(ii)",
+    questionText: "State two reasons why stainless steel is suitable for the manufacture of a water bottle.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "reasons", kind: "anyN", verbatim: "Two reasons", marks: 3, openList: true, group: {"claimMax":2,"perOption":2,"options":["The presence of chromium in the alloy stainless steel ensures a high resistance to attack from corrosion, making it suitable for use as a vessel to hold water and other liquids.","Stainless steel is stain resistant. This helps to prevent a build up of bacteria and helps to prevent the formation of mould."],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Double walled stainless steel water bottle",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.6804,
+                            0.4287,
+                            0.9005,
+                            0.7458
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q1-c-iii", topicId: "jc-engineering-1-10", conceptId: "jc-engineering-anodising-aluminium",
+    section: "Q1", questionRef: "2022 CL Q1(c)(iii)",
+    questionText: "The aluminium tumblers shown are anodised.\nState two reasons for anodising aluminium.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "reasons", kind: "anyN", verbatim: "Two reasons", marks: 3, openList: true, group: {"claimMax":2,"perOption":2,"options":["Anodising produces a hard, wear resistant layer that protects the aluminium making it more durable and long lasting.","Anodising can be done in a variety of colours which can make aluminium products more attractive in appearance."],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Anodised aluminium tumblers",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.6552,
+                            0.1033,
+                            0.8988,
+                            0.2779
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q1-d-i", topicId: "jc-engineering-3-1", conceptId: "jc-engineering-solenoid-operation",
+    section: "Q1", questionRef: "2022 CL Q1(d)(i)",
+    stem: "The solenoid shown is used in the operation of the Junior Cycle Engineering Project 2022, Model Marble Machine.",
+    questionText: "Describe the operation of a solenoid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "description", kind: "anyN", verbatim: "Description", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"options":["A solenoid consists of a coil of wire wound around a moveable core. When an electrical current is induced magnetic field forms around the coil. This magnetic field causes the plunger (armature) in the core to move, thus converting electrical energy to mechanical energy. The movement of the armature may be used to push, pull or release another object."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Solenoid in the Junior Cycle Engineering Project 2022, Model Marble Machine",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5947,
+                            0.4038,
+                            0.9089,
+                            0.8527
+                      ],
+                      "h": [
+                            [
+                                  0.5947,
+                                  0.4014,
+                                  0.6099,
+                                  0.6722
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q1-d-ii", topicId: "jc-engineering-3-4", conceptId: "jc-engineering-solenoid-uses",
+    section: "Q1", questionRef: "2022 CL Q1(d)(ii)",
+    stem: "The solenoid shown is used in the operation of the Junior Cycle Engineering Project 2022, Model Marble Machine.",
+    questionText: "Identify any two other uses for a solenoid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "other-uses", kind: "anyN", verbatim: "Two other uses", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Hotel door locks operate using an electromagnetic solenoid in its mechanism.","Hot drink machines that dispense tea, coffee and other beverages use solenoid valves to control the movement of liquid."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Solenoid in the Junior Cycle Engineering Project 2022, Model Marble Machine",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5947,
+                            0.4038,
+                            0.9089,
+                            0.8527
+                      ],
+                      "h": [
+                            [
+                                  0.5947,
+                                  0.4014,
+                                  0.6099,
+                                  0.6722
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-a", topicId: "jc-engineering-1-5", conceptId: "jc-engineering-inventors",
+    section: "Q2", questionRef: "2022 CL Q2(a)",
+    stem: "For centuries, engineers have used innovative engineering solutions to solve problems for society and to improve the quality of life for people.",
+    questionText: "Three of the five inventors shown below have been matched to their invention.\nMatch the remaining two inventors to their inventions.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "match-remaining-inventors-their", kind: "criterion", verbatim: "Match the remaining two inventors to their inventions.", marks: 2, permittedMarks: [0,1,2], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Five inventors and their inventions",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0958,
+                            0.2185,
+                            0.9005,
+                            0.6912
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2022-CL-scheme-q2-a",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2022-CL-scheme-q2-a.png",
+          "srcHash": "24dca773cba7e160cfb1742a76ca41e0",
+          "alt": "The scheme’s matches, with the three printed matches left as they are. Henry Ford: an Irish-American, who founded a Motor Company in his name, which developed the assembly line technique of mass production for his Model T automobile. Steve Jobs: an American inventor, designer and entrepreneur who was the co-founder of Apple Computers and developed the iPod, iPhone and iPad.",
+          "attribution": "SEC Junior Cycle Engineering 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-b-i", topicId: "jc-engineering-1-6", conceptId: "jc-engineering-cars-and-society",
+    section: "Q2", questionRef: "2022 CL Q2(b)(i)",
+    questionText: "State two impacts of automobiles (cars) on society.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "impacts", kind: "anyN", verbatim: "Two impacts", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Automobiles (cars) have given greater freedom of movement and mobility to societies, particularly those in remote settings.","Automobiles generate increased rates of environmental pollution, resulting in increased incidence of ill-health in society."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-b-ii", topicId: "jc-engineering-1-2", conceptId: "jc-engineering-mass-production",
+    section: "Q2", questionRef: "2022 CL Q2(b)(ii)",
+    questionText: "Outline one advantage and one disadvantage of mass production in engineering.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Mass production increases efficiency of production and reduces costs."]} },
+    { id: "disadvantage", kind: "anyN", verbatim: "Disadvantage", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["High set-up costs, increased pollution from over production and increased unemployment."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Mass production of cars",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.6468,
+                            0.1105,
+                            0.8938,
+                            0.2565
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-b-iii", topicId: "jc-engineering-2-2", conceptId: "jc-engineering-greener-car-design",
+    section: "Q2", questionRef: "2022 CL Q2(b)(iii)",
+    questionText: "Identify two features in the design of modern cars that reduce their impact on the environment.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "features", kind: "anyN", verbatim: "Two features", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Improved engine design and fuel efficiency help to reduce the impact of cars on the environment.","The move to design and develop hybrid and electric cars will lower the environmental impact of cars."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-c-i", topicId: "jc-engineering-1-4", conceptId: "jc-engineering-steel-alloy",
+    section: "Q2", questionRef: "2022 CL Q2(c)(i)",
+    questionText: "Circle the correct material which is alloyed with iron to make steel.\nAluminium\nSilicone\nCarbon\nLead",
+    questionChoices: ["Aluminium","Silicone","Carbon","Lead"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "carbon", kind: "criterion", verbatim: "Carbon", marks: 1 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-c-ii", topicId: "jc-engineering-1-4", conceptId: "jc-engineering-alloy-advantages",
+    section: "Q2", questionRef: "2022 CL Q2(c)(ii)",
+    questionText: "Alloy steel is used in many engineering applications.\nExplain two advantages of using alloys in engineering.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantages", kind: "anyN", verbatim: "Two advantages", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Alloying materials improves the properties of such a materials. Properties like strength, hardness and resistance to corrosion are improved by alloying.","Alloying increases the range of uses for such materials."]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-c-iii", topicId: "jc-engineering-2-7", conceptId: "jc-engineering-hss-knurling-tool",
+    section: "Q2", questionRef: "2022 CL Q2(c)(iii)",
+    questionText: "Explain why the wheels of a knurling tool are made from high speed steel (HSS).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["High speed steel is a tool steel with high hardness, high wear resistance and high heat resistance. These properties ensure that the knurling tool wheel will be capable of cutting into other materials and keep a good cutting edge over a long period of time."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Knurling tool with HSS wheels",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.7123,
+                            0.1306,
+                            0.8997,
+                            0.2993
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-d-i", topicId: "jc-engineering-1-4", conceptId: "jc-engineering-copper-metal-group",
+    section: "Q2", questionRef: "2022 CL Q2(d)(i)",
+    questionText: "Circle the correct metal group for copper.\nFerrous metal\nNon-ferrous metal",
+    questionChoices: ["Ferrous metal","Non-ferrous metal"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "non-ferrous-metal", kind: "criterion", verbatim: "Non-ferrous metal", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-d-ii", topicId: "jc-engineering-2-7", conceptId: "jc-engineering-copper-wire-property",
+    section: "Q2", questionRef: "2022 CL Q2(d)(ii)",
+    questionText: "Copper wire is used in the manufacture of an induction coil as shown.\nName one property of copper which makes it suitable for wire manufacture.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "property", kind: "anyN", verbatim: "Property", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Copper is a ductile material."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Induction coil",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.7409,
+                            0.4002,
+                            0.8753,
+                            0.5475
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-d-iii", topicId: "jc-engineering-2-7", conceptId: "jc-engineering-bronze-sculpture",
+    section: "Q2", questionRef: "2022 CL Q2(d)(iii)",
+    questionText: "The sculpture shown is made from bronze which is an alloy of copper and tin.\nExplain why bronze is a suitable metal for this sculpture.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Bronze is widely used for the manufacture of both indoor and outdoor sculptures. Bronze has a relatively low melting point making it easy to melt and sculpt into attractive shapes. Bronze does not rust or corrode which makes it suitable for use in an outdoor setting. Bronze is a shiny attractive material which also makes it suitable as a sculpture material."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The ‘Pomodoro Sphere’, Trinity College Dublin",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.6829,
+                            0.6283,
+                            0.8871,
+                            0.8124
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-e-i", topicId: "jc-engineering-1-13", conceptId: "jc-engineering-pneumatic-tyres",
+    section: "Q2", questionRef: "2022 CL Q2(e)(i)",
+    questionText: "Kevlar reinforced pneumatic tyres are used on bicycles and cars.\nExplain the term pneumatic.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Pneumatic is the term that refers to systems that use compressed air. Tyres that are inflated with compressed air are called pneumatic tyres and are used on the majority of modern vehicles."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Kevlar reinforced pneumatic tyres",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.5779,
+                            0.0641,
+                            0.9005,
+                            0.2993
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-e-ii", topicId: "jc-engineering-2-7", conceptId: "jc-engineering-kevlar-property",
+    section: "Q2", questionRef: "2022 CL Q2(e)(ii)",
+    questionText: "State one property of Kevlar which makes it suitable as a material for pneumatic tyres.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "property", kind: "anyN", verbatim: "Property", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Exceptional strength and stiffness"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Kevlar reinforced pneumatic tyres",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.5779,
+                            0.0641,
+                            0.9005,
+                            0.2993
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-e-iii", topicId: "jc-engineering-1-2", conceptId: "jc-engineering-3d-printing-process",
+    section: "Q2", questionRef: "2022 CL Q2(e)(iii)",
+    questionText: "A Kevlar pedal crank which has been 3D printed is shown opposite.\nDescribe the additive manufacturing process of 3D printing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "description", kind: "anyN", verbatim: "Description", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"options":["3D printing or additive manufacturing is a process of making three dimensional solid objects from a digital file. In an additive process an object is created by laying down successive layers of material until the object is created. Each of these layers can be seen as a thinly sliced cross-section of the object. 3D printing enables you to produce complex shapes using less material than traditional manufacturing methods. 3D printing is used to produce consumer products like eyewear, footwear and furniture, industrial products, prosthetics and prototypes."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "3D printed Kevlar pedal crank",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.6813,
+                            0.5178,
+                            0.9089,
+                            0.8159
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-e-iv", topicId: "jc-engineering-3-3", conceptId: "jc-engineering-chain-and-sprocket",
+    section: "Q2", questionRef: "2022 CL Q2(e)(iv)",
+    questionText: "Name the bicycle drive mechanism shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "chain-sprocket", kind: "criterion", verbatim: "Chain and sprocket", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bicycle drive mechanism",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.2789,
+                            0.1556,
+                            0.714,
+                            0.2827
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-e-v", topicId: "jc-engineering-3-3", conceptId: "jc-engineering-oiling-a-chain",
+    section: "Q2", questionRef: "2022 CL Q2(e)(v)",
+    questionText: "Explain why oil is applied to this drive mechanism.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"options":["Oil is applied to a chain and sprocket mechanism to reduce wear between parts that make contact when moving. Oil also helps to reduce noise generated by these moving parts."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bicycle drive mechanism",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.2789,
+                            0.1556,
+                            0.714,
+                            0.2827
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Oil being applied to a bicycle chain",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.6687,
+                                  0.3646,
+                                  0.8921,
+                                  0.4941
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q2-f", topicId: "jc-engineering-3-5", conceptId: "jc-engineering-mobile-devices-society",
+    section: "Q2", questionRef: "2022 CL Q2(f)",
+    questionText: "Outline one positive and one negative impact of personal mobile devices on society.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "positive-impact", kind: "anyN", verbatim: "Positive impact", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Personal mobile devices enable people from opposite sides of the world to remain connected virtually online."]} },
+    { id: "negative-impact", kind: "anyN", verbatim: "Negative impact", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Misuse of personal mobile devices by some people can lead to situations of online bullying."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Personal mobile device",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.6367,
+                            0.6045,
+                            0.9022,
+                            0.8088
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-a-i", topicId: "jc-engineering-2-7", conceptId: "jc-engineering-polypropylene-feeder",
+    section: "Q3", questionRef: "2022 CL Q3(a)(i)",
+    stem: "The Bird Buddy is a smart bird feeder.\nIt includes features such as a high resolution camera and a built-in microphone to identify bird species and stream live video to a mobile app.",
+    questionText: "The Bird Buddy is made from recycled polypropylene.\nExplain why polypropylene is a suitable material for the bird feeder.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Polypropylene is a relatively cheap material which can be easily shaped. Polypropylene is available is a range of attractive colours. Polypropylene is suitable for outdoor use in a variety of types of weather."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The Bird Buddy",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.6577,
+                            0.0629,
+                            0.9022,
+                            0.2221
+                      ],
+                      "h": [
+                            [
+                                  0.6577,
+                                  0.0974,
+                                  0.667,
+                                  0.1271
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-a-ii", topicId: "jc-engineering-2-8", conceptId: "jc-engineering-mark-out-and-shape",
+    section: "Q3", questionRef: "2022 CL Q3(a)(ii)",
+    questionText: "Describe the steps required to accurately mark out and shape the Bird Buddy roof shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "description", kind: "anyN", verbatim: "Description", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"options":["Mark out: Measure in from each edge a distance equal to the corner radius (20mm) to locate the centre of each arc in each corner. Using the located centre and draw the radius. Mark a vertical fold line equal distance from the left and right hand ends of the material. To Shape: Cut, file edges & round the R20 curves. Drawfile all edges to a high finish. Bend along centre line at 60° using strip heater."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bird Buddy roof",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.5863,
+                            0.3587,
+                            0.9089,
+                            0.5226
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-a-iii", topicId: "jc-engineering-1-9", conceptId: "jc-engineering-bending-plastic",
+    section: "Q3", questionRef: "2022 CL Q3(a)(iii)",
+    questionText: "Explain how the Bird Buddy roof may be accurately bent into shape.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 4, openList: true, group: {"claimMax":1,"perOption":4,"options":["Heat the polymer material along the fold line using a strip heater. When soft, the material can be bent to the required shape. The accuracy of the bend is checked using an engineers protractor."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bird Buddy roof",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.5863,
+                            0.3587,
+                            0.9089,
+                            0.5226
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-b-i", topicId: "jc-engineering-3-1", conceptId: "jc-engineering-smart-technology",
+    section: "Q3", questionRef: "2022 CL Q3(b)(i)",
+    stem: "The Bird Buddy is a smart bird feeder.\nIt includes features such as a high resolution camera and a built-in microphone to identify bird species and stream live video to a mobile app.",
+    questionText: "The Bird Buddy uses a digital logic gate and smart technology to alert the user when the feed containers need to be refilled.\nExplain the term smart technology.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Self-Monitoring, Analysis, and Reporting Technology is where a smart device (electronic device), can be connected to other devices or networks, using e.g. Bluetooth or WiFi, to operate interactively."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The Bird Buddy",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.6577,
+                            0.0629,
+                            0.9022,
+                            0.2221
+                      ],
+                      "h": [
+                            [
+                                  0.6577,
+                                  0.0974,
+                                  0.667,
+                                  0.1271
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-b-ii-iii", topicId: "jc-engineering-3-2", conceptId: "jc-engineering-or-gate-alert",
+    section: "Q3", questionRef: "2022 CL Q3(b)(ii)–(iii)",
+    stem: "The Bird Buddy is a smart bird feeder.\nIt includes features such as a high resolution camera and a built-in microphone to identify bird species and stream live video to a mobile app.\n\nThe Bird Buddy uses a digital logic gate and smart technology to alert the user when the feed containers need to be refilled.\n\nThe following information is relevant to activate the feed refill alert.\nBird seed full = Logic Level 0\nBird seed low = Logic Level 1\nWater level full = Logic Level 0\nWater level low = Logic Level 1",
+    questionText: "(ii) Name the logic gate which is most suitable to activate the app alert when either feeding system is depleted.\n(iii) Draw the symbol for this logic gate and complete the truth table.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "gate", kind: "criterion", verbatim: "OR gate", marks: 1 },
+    { id: "draw-symbol-logic-gate", kind: "criterion", verbatim: "Draw the symbol for this logic gate", marks: 1, ask: true },
+    { id: "complete-truth-table", kind: "criterion", verbatim: "Complete the truth table", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The feed refill alert",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.1109,
+                            0.196,
+                            0.5712,
+                            0.3682
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Truth table",
+                "pages": [
+                      12
+                ],
+                "regions": [
+                      {
+                            "p": 12,
+                            "r": [
+                                  0.5074,
+                                  0.481,
+                                  0.8887,
+                                  0.6461
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-engineering-2022-CL-scheme-q3-b-ii-b-iii",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2022-CL-scheme-q3-b-ii-b-iii.png",
+          "srcHash": "f03d1b2ca85fe9b596020ba437a678c0",
+          "alt": "The scheme’s OR gate symbol and completed truth table. Input 1 1 and Input 2 0: Output 1, printed on the paper. Input 1 0 and Input 2 1: Output 1. Input 1 1 and Input 2 1: Output 1. Input 1 0 and Input 2 0: Output 0.",
+          "attribution": "SEC Junior Cycle Engineering 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-c-i", topicId: "jc-engineering-3-1", conceptId: "jc-engineering-solar-panel-power",
+    section: "Q3", questionRef: "2022 CL Q3(c)(i)",
+    stem: "A solar panel attachment for the Bird Buddy is shown.",
+    questionText: "Describe how the solar panel is used to power an electronic circuit.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Solar panels convert light energy to electrical energy. They work by allowing photons (light particles) to knock electrons free from atoms and in doing so generate electrical energy. The energy generated is used to supply power to a product."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Solar panel attachment",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6687,
+                            0.7162,
+                            0.9005,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-c-ii", topicId: "jc-engineering-1-5", conceptId: "jc-engineering-renewable-sources",
+    section: "Q3", questionRef: "2022 CL Q3(c)(ii)",
+    stem: "A solar panel attachment for the Bird Buddy is shown.",
+    questionText: "Identify two other sources of renewable energy.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "other-sources", kind: "anyN", verbatim: "Two other sources", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Wind power / energy","Tidal power / energy"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Solar panel attachment",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6687,
+                            0.7162,
+                            0.9005,
+                            0.8688
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-d", topicId: "jc-engineering-1-11", conceptId: "jc-engineering-wall-bracket-design",
+    section: "Q3", questionRef: "2022 CL Q3(d)",
+    stem: "The Bird Buddy is a smart bird feeder.\nIt includes features such as a high resolution camera and a built-in microphone to identify bird species and stream live video to a mobile app.",
+    questionText: "Using rendered sketching, draw a design for a wall mounted bracket on which the Bird Buddy can be placed.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "draw-design-wall-mounted", kind: "criterion", verbatim: "Draw a design for a wall mounted bracket on which the Bird Buddy can be placed.", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    { id: "using-rendered-sketching", kind: "criterion", verbatim: "Using rendered sketching", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The Bird Buddy",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.6989,
+                            0.2452,
+                            0.8745,
+                            0.4026
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2022-CL-scheme-q3-d",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2022-CL-scheme-q3-d.png",
+          "srcHash": "083217bfff58291c58f6b892096556e9",
+          "alt": "The scheme’s examples of wall brackets, beside the Bird Buddy: a black bracket with a square platform on an arm, a black L-shaped bracket, a white L-shaped bracket with a round platform and a steel L-shaped bracket.",
+          "attribution": "SEC Junior Cycle Engineering 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-e-i", topicId: "jc-engineering-3-8", conceptId: "jc-engineering-electronic-components",
+    section: "Q3", questionRef: "2022 CL Q3(e)(i)",
+    stem: "The electronic components shown may be included in a controller unit circuit.\n\nMatch the number to the correct electronic component in the table below.",
+    questionText: "On/Off Switch\n1\n2\n3\n4\n5\n6\nCapacitor\n1\n2\n3\n4\n5\n6\nLED\n1\n2\n3\n4\n5\n6\nTransistor\n1\n2\n3\n4\n5\n6\nResistor\n1\n2\n3\n4\n5\n6\nPrinted Circuit Board\n1\n2\n3\n4\n5\n6",
+    partChoices: [{"part":"1","options":["1","2","3","4","5","6"]},{"part":"2","options":["1","2","3","4","5","6"]},{"part":"3","options":["1","2","3","4","5","6"]},{"part":"4","options":["1","2","3","4","5","6"]},{"part":"5","options":["1","2","3","4","5","6"]},{"part":"6","options":["1","2","3","4","5","6"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "off-switch", kind: "criterion", verbatim: "On/Off Switch — 6", marks: 1 },
+    { id: "capacitor", kind: "criterion", verbatim: "Capacitor — 1", marks: 1 },
+    { id: "led", kind: "criterion", verbatim: "LED — 2", marks: 1 },
+    { id: "transistor", kind: "criterion", verbatim: "Transistor — 4", marks: 1 },
+    { id: "resistor", kind: "criterion", verbatim: "Resistor — 3", marks: 1 },
+    { id: "printed-circuit-board", kind: "criterion", verbatim: "Printed Circuit Board — 5", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Controller unit components",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.2016,
+                            0.1045,
+                            0.7997,
+                            0.3777
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2022-CL-scheme-q3-e-i",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2022-CL-scheme-q3-e-i.png",
+          "srcHash": "3aabb1af4752fd2d612093490a31b295",
+          "alt": "The scheme’s completed table. On/Off Switch: 6. Capacitor: 1. LED: 2. Transistor: 4. Resistor: 3. Printed Circuit Board: 5.",
+          "attribution": "SEC Junior Cycle Engineering 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-e-ii", topicId: "jc-engineering-1-13", conceptId: "jc-engineering-led-symbol",
+    section: "Q3", questionRef: "2022 CL Q3(e)(ii)",
+    questionText: "Draw the electronic symbol for an LED.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "draw-electronic-symbol-led", kind: "criterion", verbatim: "Draw the electronic symbol for an LED.", marks: 2, permittedMarks: [0,1,2], ask: true },
+    ],
+    figure: {
+          "candId": "jc-engineering-2022-CL-scheme-q3-e-ii",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2022-CL-scheme-q3-e-ii.png",
+          "srcHash": "6df4fe9cc1cbb7e10461be1bcc0b6145",
+          "alt": "The scheme’s LED symbol: a diode, a triangle pointing at a bar, on a line inside a circle, with two arrows pointing away from it for the light.",
+          "attribution": "SEC Junior Cycle Engineering 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q3-e-iii", topicId: "jc-engineering-1-3", conceptId: "jc-engineering-soldering-safety",
+    section: "Q3", questionRef: "2022 CL Q3(e)(iii)",
+    questionText: "State two safety precautions to be observed when soldering electronic components on a Printed Circuit Board.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "safety-precautions", kind: "anyN", verbatim: "Two safety precautions", marks: 3, openList: true, group: {"claimMax":2,"perOption":2,"options":["Always return the soldering iron to its stand when not in use.","Keep the cleaning sponge wet during use."],"perOptionSteps":[2,1]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q4-a", topicId: "jc-engineering-1-13", conceptId: "jc-engineering-skateboard-terms",
+    section: "Q4", questionRef: "2022 CL Q4(a)",
+    stem: "Modern engineering techniques play an important role in the world of leisure and recreation.\n\nThe following three engineering terms are associated with skateboard design:\nWasher\nLamination\nBearing\nComplete the table below by inserting the most suitable term next to the description of the term.",
+    questionText: "Is the process of manufacturing a material in multiple layers, creating a material with improved properties.\nWasher\nLamination\nBearing\nA device that supports moving parts and allows them to move more smoothly by reducing friction.\nWasher\nLamination\nBearing\nA small flat metal, rubber or plastic ring placed over a bolt before a nut is applied.\nWasher\nLamination\nBearing",
+    partChoices: [{"part":"1","options":["Washer","Lamination","Bearing"]},{"part":"2","options":["Washer","Lamination","Bearing"]},{"part":"3","options":["Washer","Lamination","Bearing"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "process-manufacturing-material-multiple", kind: "criterion", verbatim: "Is the process of manufacturing a material in multiple layers, creating a material with improved properties. — Lamination", marks: 1 },
+    { id: "device-supports-moving-parts", kind: "criterion", verbatim: "A device that supports moving parts and allows them to move more smoothly by reducing friction. — Bearing", marks: 1 },
+    { id: "small-flat-metal-rubber", kind: "criterion", verbatim: "A small flat metal, rubber or plastic ring placed over a bolt before a nut is applied. — Washer", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skateboard",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.5595,
+                            0.0713,
+                            0.9039,
+                            0.1865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2022-CL-scheme-q4-a",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2022-CL-scheme-q4-a.png",
+          "srcHash": "50d028ac83e6b4bcda3e08afbf67a168",
+          "alt": "The scheme’s completed table. Is the process of manufacturing a material in multiple layers, creating a material with improved properties: Lamination. A device that supports moving parts and allows them to move more smoothly by reducing friction: Bearing. A small flat metal, rubber or plastic ring placed over a bolt before a nut is applied: Washer.",
+          "attribution": "SEC Junior Cycle Engineering 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q4-b", topicId: "jc-engineering-1-4", conceptId: "jc-engineering-lamination-properties",
+    section: "Q4", questionRef: "2022 CL Q4(b)",
+    questionText: "State two properties of the skateboard deck which are improved by the process of lamination during manufacture.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "properties", kind: "anyN", verbatim: "Two properties", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Lamination can increases the strength of a material in the manufacture of a product.","Lamination can improve the stiffness and flexibility of a material in a product."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skateboard deck and laminated material",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.6233,
+                            0.5819,
+                            0.9072,
+                            0.8278
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q4-c-i", topicId: "jc-engineering-1-9", conceptId: "jc-engineering-griptape-adhesive",
+    section: "Q4", questionRef: "2022 CL Q4(c)(i)",
+    questionText: "Explain why adhesive is the most suitable method for attaching the griptape material to a skateboard deck.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"options":["Adhesive is used as it covers the entire area of each surface to be joined thus ensuring even bonding of the griptape to the skateboard deck."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skateboard assembly",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.1168,
+                            0.0665,
+                            0.8938,
+                            0.3052
+                      ],
+                      "h": [
+                            [
+                                  0.1168,
+                                  0.0665,
+                                  0.1243,
+                                  0.0891
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q4-c-ii", topicId: "jc-engineering-1-9", conceptId: "jc-engineering-locknut",
+    section: "Q4", questionRef: "2022 CL Q4(c)(ii)",
+    questionText: "State one reason for the use of a locknut in the wheel assembly of a skateboard.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Skateboards are subject to persistent vibration and impacts. The nylon insert in the locknut will ensure that the wheel assembly will not come apart from such vibration and impacts."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skateboard assembly",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.1168,
+                            0.0665,
+                            0.8938,
+                            0.3052
+                      ],
+                      "h": [
+                            [
+                                  0.1168,
+                                  0.0665,
+                                  0.1243,
+                                  0.0891
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q4-c-iii", topicId: "jc-engineering-1-9", conceptId: "jc-engineering-allen-csk-screw",
+    section: "Q4", questionRef: "2022 CL Q4(c)(iii)",
+    questionText: "Outline one advantage of using an Allen CSK screw for the assembly of the skateboard deck to the baseplate.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["The hexagonal socket ensures the Allen screw is easily tightened, without slippage, using an Allen Key. The CSK head ensures that the screw will be flush (level) with the surface of the skateboard deck."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skateboard assembly",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.1168,
+                            0.0665,
+                            0.8938,
+                            0.3052
+                      ],
+                      "h": [
+                            [
+                                  0.1168,
+                                  0.0665,
+                                  0.1243,
+                                  0.0891
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Allen CSK screw",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.7359,
+                                  0.5808,
+                                  0.8904,
+                                  0.7162
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q4-c-iv", topicId: "jc-engineering-1-2", conceptId: "jc-engineering-lathe-processes",
+    section: "Q4", questionRef: "2022 CL Q4(c)(iv)",
+    questionText: "List three lathe processes used to produce the skateboard bushing shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "three-lathe-processes", kind: "anyN", verbatim: "Three lathe processes", marks: 3, openList: true, group: {"claimMax":3,"perOption":1,"options":["Facing","Parallel turning","Taper turning"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skateboard bushing",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.714,
+                            0.7518,
+                            0.8904,
+                            0.8658
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q4-d-i", topicId: "jc-engineering-1-4", conceptId: "jc-engineering-thermosetting",
+    section: "Q4", questionRef: "2022 CL Q4(d)(i)",
+    stem: "The skateboard wheel shown is made from the thermosetting polymer polyurethane.",
+    questionText: "Explain the term thermosetting.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "explanation", kind: "anyN", verbatim: "Explanation", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"options":["A thermosetting plastic is a polymer that irreversibly becomes rigid when heated. Any subsequent heating will not cause the plastic material to change shape or soften."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skateboard wheel",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.7039,
+                            0.1211,
+                            0.8635,
+                            0.2423
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q4-d-ii", topicId: "jc-engineering-1-4", conceptId: "jc-engineering-thermosetting-products",
+    section: "Q4", questionRef: "2022 CL Q4(d)(ii)",
+    stem: "The skateboard wheel shown is made from the thermosetting polymer polyurethane.",
+    questionText: "Circle the two plastic products which are made from thermosetting plastics.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "circle-plastic-products-which", kind: "criterion", verbatim: "Circle the two plastic products which are made from thermosetting plastics.", marks: 2, permittedMarks: [0,1,2], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Four plastic products",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.1781,
+                            0.3325,
+                            0.8182,
+                            0.4133
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2022-CL-scheme-q4-d-ii",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2022-CL-scheme-q4-d-ii.png",
+          "srcHash": "a0a000979a625b065d2e2aa764267a0a",
+          "alt": "The scheme rings the first product, the electric socket, and the fourth, the saucepan handle, at 1 mark each. The food box and the plastic pipe are not ringed.",
+          "attribution": "SEC Junior Cycle Engineering 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC027CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
+    id: "jc-engineering-2022-cl-q4-e", topicId: "jc-engineering-2-9", conceptId: "jc-engineering-upcycled-skateboard-deck",
+    section: "Q4", questionRef: "2022 CL Q4(e)",
+    questionText: "Upcycling is the process of transforming by-products, waste materials or unwanted products into new products of higher quality.\nDescribe, with the aid of a diagram, one upcycled use for a skateboard deck.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "description", kind: "anyN", verbatim: "Description", marks: 3, openList: true, group: {"claimMax":1,"perOption":3,"options":["Skateboards may be upcycled to a variety of new products or products of greater quality with the ability to have new life applications such as seating, shelving light fixtures and stairs as shown opposite."]} },
+    { id: "aid-diagram", kind: "criterion", verbatim: "with the aid of a diagram", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Skateboard deck",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.5763,
+                            0.4549,
+                            0.8988,
+                            0.5546
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Engineering 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-engineering-2022-CL-scheme-q4-e",
+          "src": "/exam-figures/jc-engineering/markbank/jc-engineering-2022-CL-scheme-q4-e.png",
+          "srcHash": "a243948e76718c3d7ffbbfef9a8d46e8",
+          "alt": "The scheme’s diagram: photographs of skateboard decks reused as a bench, as shelves, as a hanging shelf, as a wall light with two bulbs and as stair treads.",
+          "attribution": "SEC Junior Cycle Engineering 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
     },
   } as SecCard,
 ];

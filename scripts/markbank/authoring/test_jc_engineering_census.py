@@ -237,5 +237,40 @@ class JcEngineeringCensusTest(unittest.TestCase):
         for tamper in (tick, joined, ring, words):
             self.assertTrue(build_tampered(2023, tamper), tamper.__name__)
 
+    # 2022: four questions, every part answered; Q2(e) prints five numerals, the most of any part.
+    def test_2022_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_engineering('jc-engineering', 2022, 'common')
+        self.assertEqual((len(keys), total), (46, 120))
+        self.assertEqual([sum(1 for k in keys if k[0] == q) for q in (1, 2, 3, 4)], [9, 16, 12, 9])
+        self.assertEqual(sorted(r for k, l, r in keys if (k, l) == (2, 'e')), ['i', 'ii', 'iii', 'iv', 'v'])
+        self.assertTrue(all(texts[k].strip() for k in keys))
+        self.assertTrue(papers[0].endswith('2022-cl-paper.pdf'))
+
+    def test_2022_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2022)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 45)
+        self.assertEqual([sum(c['totalMarks'] for c in cards if c['section'] == f'Q{q}') for q in (1, 2, 3, 4)],
+                         [25, 32, 37, 26])
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-engineering.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2022], sorted(cards, key=lambda c: c['id']))
+        parts = next(c for c in cards if c['id'].endswith('2022-cl-q3-e-i'))
+        self.assertEqual([r['verbatim'].split(' — ')[1] for r in parts['rows']], ['6', '1', '2', '4', '3', '5'])
+        terms = next(c for c in cards if c['id'].endswith('2022-cl-q4-a'))
+        self.assertEqual([r['verbatim'].split(' — ')[1] for r in terms['rows']], ['Lamination', 'Bearing', 'Washer'])
+
+    # 2022: a moved ring or a swapped number or word is refused, as on the other years.
+    def test_2022_an_answer_the_scheme_does_not_mark_is_refused(self):
+        def ring(sit):
+            card(sit, 2, ['c-i'])['tick']['says'] = ['Lead']
+        def metal(sit):
+            card(sit, 2, ['d-i'])['tick']['says'] = ['Ferrous metal']
+        def numbers(sit):
+            card(sit, 3, ['e-i'])['tick']['says'] = ['1', '6', '2', '4', '3', '5']
+        def words(sit):
+            card(sit, 4, ['a'])['tick']['says'] = ['Bearing', 'Lamination', 'Washer']
+        for tamper in (ring, metal, numbers, words):
+            self.assertTrue(build_tampered(2022, tamper), tamper.__name__)
+
 if __name__ == '__main__':
     unittest.main()

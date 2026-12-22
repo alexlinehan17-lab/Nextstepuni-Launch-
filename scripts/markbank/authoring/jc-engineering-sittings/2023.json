@@ -796,21 +796,19 @@
       ],
       "rows": [
         {
-          "kind": "anyN",
+          "kind": "criterion",
           "verbatim": "Two properties",
-          "group": {
-            "claimMax": 2,
-            "perOption": 2,
-            "options": [
-              "Stainless steel has good resistance to Corrosion.",
-              "Stainless is a very strong, durable material With good resistance to wear."
-            ],
-            "perOptionSteps": [
-              2,
-              1
-            ]
-          },
-          "openList": true
+          "marks": 3,
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "contextNote": [
+            "Stainless steel has good resistance to Corrosion.",
+            "Stainless is a very strong, durable material With good resistance to wear."
+          ]
         }
       ],
       "schemePages": [

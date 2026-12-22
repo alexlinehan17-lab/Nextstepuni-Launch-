@@ -24,7 +24,7 @@ type Authored = {
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; questionFigureKey?: string;
   stem?: string; questionText: string; partChoices?: { part: string; options: string[] }[]; practiceNotes?: string[];
   sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
-  rows?: { id: string; kind: string; marks: number; permittedMarks?: number[] }[];
+  rows?: { id: string; kind: string; marks: number; permittedMarks?: number[]; contextNote?: string }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, `scripts/markbank/authored/${SUBJECT}.json`), 'utf8'));
@@ -40,6 +40,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2025: { cards: 51, questions: [29, 29, 35, 27] },
   2024: { cards: 48, questions: [29, 32, 31, 28] },
   2023: { cards: 51, questions: [30, 35, 25, 30] },
+  2022: { cards: 45, questions: [25, 32, 37, 26] },
 };
 
 describe('Junior Cycle Engineering deck', () => {
@@ -69,7 +70,9 @@ describe('Junior Cycle Engineering deck', () => {
   // processes", other than the one (c)(ii) gives (desk, 17 Dec 2026). 2023 Q2(d)(ii) names the material of "the base"
   // (d)(i) designs, Q4(a)(iv) gives an application of "the mechanism selected" in (a)(iii), Q4(b)(iii) draws "this
   // logic gate", named in (b)(ii), and Q4(e)(iv) works out a speed with "the correct gear ratio" ticked in (e)(iii).
+  // 2022 Q3(b)(iii) draws the symbol for "this logic gate", named in (b)(ii).
   const JOINED: Record<string, string> = {
+    'jc-engineering-2022-cl-q3-b-ii-iii': '2022 CL Q3(b)(ii)–(iii)',
     'jc-engineering-2023-cl-q2-d-i-ii': '2023 CL Q2(d)(i)–(ii)',
     'jc-engineering-2023-cl-q4-a-iii-iv': '2023 CL Q4(a)(iii)–(iv)',
     'jc-engineering-2023-cl-q4-b-ii-iii': '2023 CL Q4(b)(ii)–(iii)',
@@ -97,6 +100,8 @@ describe('Junior Cycle Engineering deck', () => {
   it('a printed choice is offered as printed', () => {
     const choices = Object.fromEntries(authored.filter(card => card.questionChoices).map(card => [card.id, card.questionChoices]));
     expect(choices).toEqual({
+      'jc-engineering-2022-cl-q2-c-i': ['Aluminium', 'Silicone', 'Carbon', 'Lead'],
+      'jc-engineering-2022-cl-q2-d-i': ['Ferrous metal', 'Non-ferrous metal'],
       'jc-engineering-2023-cl-q1-e-i': ['Load', 'Fulcrum', 'Effort'],
       'jc-engineering-2023-cl-q2-c-iii': ['Iron and carbon', 'Copper and zinc', 'Iron and chromium'],
       'jc-engineering-2023-cl-q2-e-ii': ['Ferrous metal', 'Non-ferrous metal'],
@@ -118,6 +123,8 @@ describe('Junior Cycle Engineering deck', () => {
   // 2025 Q2(e)(i) ticks one of three printed polymers and is joined to (ii).
   it('a table the scheme fills in a picture is answered by that picture', () => {
     const said: Record<string, RegExp> = {
+      '2022-cl-q3-e-i': /On\/Off Switch: 6\. Capacitor: 1\. LED: 2\. Transistor: 4\. Resistor: 3\. Printed Circuit Board: 5\.$/,
+      '2022-cl-q4-a': /properties: Lamination\..*friction: Bearing\..*nut is applied: Washer\.$/,
       '2023-cl-q3-a': /power: Hybrid vehicle\..*vehicle: Cargo\..*period: Carbon footprint\..*electrical power: Solar power\.$/,
       '2024-cl-q2-a': /Hawk-Eye camera: Input\. Viewing screen: Output\. Triangulation metric software: Process\.$/,
       '2024-cl-q4-a-i': /Kinetic Energy to Electrical Energy: 1\) Wind Turbines\..*Light Energy to Electrical Energy: 3\) Solar Panels\..*Chemical Energy to Electrical Energy: 2\) Battery operated devices\.$/,
@@ -126,6 +133,8 @@ describe('Junior Cycle Engineering deck', () => {
       '2026-cl-q4-b-iii': /headlight: Output\. Push-button ignition: Input\. Anti-theft alarm: Output\.$/,
     };
     const heads: Record<string, string[]> = {
+      '2022-cl-q3-e-i': ['1', '2', '3', '4', '5', '6'],
+      '2022-cl-q4-a': ['Washer', 'Lamination', 'Bearing'],
       '2023-cl-q3-a': ['Solar power', 'Cargo', 'Hybrid vehicle', 'Carbon footprint'],
       '2024-cl-q2-a': ['Input', 'Process', 'Output'],
       '2024-cl-q4-a-i': ['1) Wind Turbines', '2) Battery operated devices', '3) Solar Panels'],
@@ -172,6 +181,8 @@ describe('Junior Cycle Engineering deck', () => {
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
     expect(keyed.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2022-cl-q1-b-ii', '2022-cl-q2-a', '2022-cl-q3-b-ii-iii', '2022-cl-q3-d', '2022-cl-q3-e-i', '2022-cl-q3-e-ii',
+      '2022-cl-q4-a', '2022-cl-q4-d-ii', '2022-cl-q4-e',
       '2023-cl-q2-c-iv', '2023-cl-q2-d-i-ii', '2023-cl-q2-e-iv', '2023-cl-q3-a', '2023-cl-q3-c-ii', '2023-cl-q3-e',
       '2023-cl-q4-b-ii-iii', '2023-cl-q4-c-i',
       '2024-cl-q1-e-iv', '2024-cl-q2-a', '2024-cl-q2-d-ii', '2024-cl-q2-e-i-ii-iii', '2024-cl-q3-c-i', '2024-cl-q3-d-ii',
@@ -198,6 +209,9 @@ describe('Junior Cycle Engineering deck', () => {
     expect(figures[byId('2025-cl-q3-g-iii').figureKey!].alt).toMatch(/Input 0: Output 1\. Input 1: Output 0\.$/);
     expect(figures[byId('2023-cl-q3-e').figureKey!].alt).toMatch(/Wind energy: 4,.*Geothermal energy: 3,.*Hydro energy: 2,.*Biomass energy: 1,/);
     expect(figures[byId('2023-cl-q4-b-ii-iii').figureKey!].alt).toMatch(/Input 1 0 and Input 2 1: Output 0\. Input 1 1 and Input 2 1: Output 1\.$/);
+    expect(figures[byId('2022-cl-q3-b-ii-iii').figureKey!].alt).toMatch(/Input 1 0 and Input 2 1: Output 1\. Input 1 1 and Input 2 1: Output 1\. Input 1 0 and Input 2 0: Output 0\.$/);
+    expect(figures[byId('2022-cl-q2-a').figureKey!].alt).toMatch(/Henry Ford: an Irish-American.*Steve Jobs: an American inventor/);
+    expect(figures[byId('2022-cl-q4-d-ii').figureKey!].alt).toMatch(/rings the first product, the electric socket, and the fourth, the saucepan handle/);
     expect(figures[byId('2024-cl-q3-d-ii').figureKey!].alt).toMatch(/Input A 1, Input B 0, Input C 1: Output 1\..*Input A 1, Input B 1, Input C 1: Output 1\.$/);
   });
 
@@ -225,9 +239,22 @@ describe('Junior Cycle Engineering deck', () => {
     expect(steps('2023-cl-q4-c-i')).toEqual([[0, 1, 2, 3]]);           // "Design & sketch @ 3 marks"
     expect(steps('2024-cl-q2-e-i-ii-iii')[0]).toEqual([0, 1, 2, 3]);   // "Design and Sketch @ 3 marks"
     expect(steps('2024-cl-q3-c-i')).toEqual([[0, 1, 2, 3]]);           // "Rendered sketch @ 3 marks"
+    // A sum printed once for two answers is one row, the answers shown under it as guidance (desk, 22 Dec 2026).
+    expect(steps('2023-cl-q1-b-ii')).toEqual([[0, 1, 2, 3]]);          // "Two properties @ 3 marks"
+    expect(byId('2023-cl-q1-b-ii').rows![0].contextNote).toBe(
+      'Stainless steel has good resistance to Corrosion.\nStainless is a very strong, durable material With good resistance to wear.');
+    expect(steps('2022-cl-q1-b-ii')).toEqual([[0, 1, 2, 3]]);          // "Draw @ 3 marks"
+    expect(steps('2022-cl-q2-a')).toEqual([[0, 1, 2]]);                // "Match @ 1 mark + 1 mark"
+    expect(steps('2022-cl-q3-b-ii-iii').filter(Boolean)).toEqual([[0, 1, 2, 3]]);  // "Complete table @ 3 marks", three rows
+    expect(steps('2022-cl-q3-d')).toEqual([[0, 1, 2, 3], [0, 1, 2, 3]]);  // "Design @ 3 marks, Rendered sketch @ 3 marks"
+    expect(steps('2022-cl-q3-e-ii')).toEqual([[0, 1, 2]]);             // "Symbol @ 2 marks"
+    expect(steps('2022-cl-q4-d-ii')).toEqual([[0, 1, 2]]);             // two products, "1 mark" each
+    expect(steps('2022-cl-q4-e').filter(Boolean)).toEqual([[0, 1, 2, 3]]);  // "Diagram @ 3 marks"
     expect(steps('2024-cl-q3-d-ii')).toEqual([[0, 1, 2, 3, 4]]);       // "Complete truth table @ 4 marks", four rows
     const stepped = authored.flatMap(card => (card.rows ?? []).filter(row => row.permittedMarks).map(() => card.id));
     expect(stepped.sort()).toEqual([
+      '2022-cl-q1-b-ii', '2022-cl-q2-a', '2022-cl-q3-b-ii-iii', '2022-cl-q3-d', '2022-cl-q3-d', '2022-cl-q3-e-ii',
+      '2022-cl-q4-d-ii', '2022-cl-q4-e', '2023-cl-q1-b-ii',
       '2023-cl-q2-c-iv', '2023-cl-q2-d-i-ii', '2023-cl-q2-e-iv', '2023-cl-q3-c-ii', '2023-cl-q3-e',
       '2023-cl-q4-b-ii-iii', '2023-cl-q4-c-i',
       '2024-cl-q1-e-iv', '2024-cl-q2-e-i-ii-iii', '2024-cl-q3-c-i', '2024-cl-q3-d-ii',
@@ -253,14 +280,25 @@ describe('Junior Cycle Engineering deck', () => {
     }
   });
 
-  // No specification is on the Mac (engineering.md): every card waits under the one placeholder strand until the
-  // specification's strands are read.
-  it('every built card is the authored card, filed under the placeholder strand in the Topic Atlas', async () => {
+  // The specification's 36 learning outcomes are the topics (desk, 22 Dec 2026): jc-engineering-<strand>-<outcome>,
+  // numbered as printed. 2022 is filed under them; 2023 to 2026 wait under the placeholder until the desk refiles them.
+  it('every built card is the authored card, 2022 filed under a printed learning outcome in the Topic Atlas', async () => {
     const built = await loadCards(SUBJECT, 'common');
     expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
+    const printed = new Set([
+      ...Array.from({ length: 13 }, (_, i) => `jc-engineering-1-${i + 1}`),
+      ...Array.from({ length: 12 }, (_, i) => `jc-engineering-2-${i + 1}`),
+      ...Array.from({ length: 11 }, (_, i) => `jc-engineering-3-${i + 1}`),
+    ]);
+    expect([...filings.groups[0].topics].sort()).toEqual(['jc-engineering-0-0', ...printed].sort());
     for (const card of authored) {
       const topics = [card.topicId, ...(card.additionalTopicIds ?? [])];
-      expect(topics, card.id).toEqual(['jc-engineering-0-0']);
+      if (card.year === 2022) {
+        expect(topics.length, card.id).toBe(1);
+        expect(printed.has(topics[0]), card.id).toBe(true);
+      } else {
+        expect(topics, card.id).toEqual(['jc-engineering-0-0']);
+      }
       expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
     }
   });
