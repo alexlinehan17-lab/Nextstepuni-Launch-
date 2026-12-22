@@ -20,6 +20,7 @@ import { Container, Display, Eyebrow, Lede } from '../landing/primitives';
 import PublicHeader from '../landing/sections/PublicHeader';
 import { FONT } from '../landing/theme';
 import { RESEARCH_ENTRIES } from './entries';
+import { presentReport } from './corner';
 import { ReportCover } from './ReportCover';
 
 declare global {
@@ -95,6 +96,8 @@ const AroundTheCorner: React.FC<{ dark: boolean }> = ({ dark }) => {
       const go = (id: string, smooth: boolean) => {
         const to = id ? root.getElementById(id) : null;
         if (!to) return false;
+        to.closest('details')?.setAttribute('open', '');
+        if (id === 'method') to.querySelector('details')?.setAttribute('open', '');
         const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         to.scrollIntoView({ behavior: smooth && !still ? 'smooth' : 'auto', block: 'start' });
         return true;
@@ -110,7 +113,11 @@ const AroundTheCorner: React.FC<{ dark: boolean }> = ({ dark }) => {
       window.DESERT_ROOT = root;
       const code = document.createElement('script');
       code.src = `${PIECE}/piece.js`;
-      code.onload = () => { go(decodeURIComponent(window.location.hash.slice(1)), false); };
+      code.onload = () => {
+        if (off) return;
+        presentReport(root, PIECE);
+        go(decodeURIComponent(window.location.hash.slice(1)), false);
+      };
       code.onerror = () => setFailed(true);
       document.head.appendChild(code);
     }).catch(() => { if (!off) setFailed(true); });
