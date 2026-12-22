@@ -1301,7 +1301,8 @@ function practiceNotesFault(card) {
 
 /** Where each named part of a partChoices card starts: components/MarkBank/partChoices.ts (partStarts), the
  *  screen's own rule, repeated here. A letter, or the first sub-part named under a new letter ("b-i"), starts at
- *  its `(b) ` line; a later sub-part of the same letter at its `(ii) ` line. */
+ *  its `(b) ` line; a later sub-part of the same letter at its `(ii) ` line. A card that holds only the later
+ *  sub-parts of a letter ("a-iii", "a-iv") prints no `(a) ` line: its first part starts at its own `(iii) ` line. */
 function partStarts(lines, names) {
   const starts = [];
   let from = 0;
@@ -1309,7 +1310,8 @@ function partStarts(lines, names) {
   for (const name of names) {
     const [own, sub] = name.split('-');
     const mark = sub && own === letter ? `(${sub}) ` : `(${own}) `;
-    const at = lines.findIndex((line, index) => index >= from && line.startsWith(mark));
+    let at = lines.findIndex((line, index) => index >= from && line.startsWith(mark));
+    if (at < 0 && sub && letter === null) at = lines.findIndex(line => line.startsWith(`(${sub}) `));
     starts.push(at);
     from = at + 1;
     letter = own;
@@ -1319,11 +1321,13 @@ function partStarts(lines, names) {
 
 /** The parts a question's lines print, in order: `(a) `, `(a) (i) `, and a `(ii) ` under a letter whose
  *  sub-parts the card names. A letter line above its named sub-parts is their lead-in, not a part. Lines that
- *  begin `(ii) ` under a letter the card does not split are words, as before sub-parts were named. */
+ *  begin `(ii) ` under a letter the card does not split are words, as before sub-parts were named. A card whose
+ *  first named part is a sub-part with no `(a) ` line printed (partStarts) opens inside that letter. */
 function printedParts(lines, names) {
   const split = new Set(names.filter(name => name.includes('-')).map(name => name.split('-')[0]));
   const printed = [];
-  let letter = null;
+  const [first, firstSub] = String(names[0] ?? '').split('-');
+  let letter = firstSub && !lines.some(line => line.startsWith(`(${first}) `)) ? first : null;
   for (const line of lines) {
     const m = /^\(([a-z]+)\) (?:\(([ivx]+)\) )?/.exec(line);
     if (!m) continue;
