@@ -1,0 +1,619 @@
+{
+ "year": 2026,
+ "about": "Every printed part of the 2026 paper is on a card below or waits in the lane's LISTENING.md: a part waits when it is answered from a recorded excerpt (a score the student follows while it plays included).",
+ "sources": {
+  "ignite": {
+   "kind": "source-illustration",
+   "label": "Ignite",
+   "ownTitle": true,
+   "title": "Ignite: the score with its six empty chord boxes, and the chord bank grid, printed with Question 2(c)",
+   "p": 10,
+   "box": [
+    55,
+    180,
+    540,
+    728
+   ],
+   "more": [
+    {
+     "p": 11,
+     "box": [
+      125,
+      78,
+      467,
+      352
+     ]
+    }
+   ]
+  },
+  "phrase": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The given opening, bars 1–4, and the empty bars 5–8, printed with Question 5(c)",
+   "p": 26,
+   "box": [
+    55,
+    150,
+    545,
+    610
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 7,
+   "about": "Music property rights: what a musician must consider before recording a cover version.",
+   "question": [
+    "Describe one principle of music property rights that a musician must consider before making a cover version of another artist’s original music."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Music Property Principle",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "openList": true,
+     "v": "Ask the original composer’s permission. Give credit to the original composer. Give a % of royalties to the original composer. Apply for a copyright license from the relevant collective agent/organisation. Music in the public domain",
+     "schemeNote": [
+      "Up to 4 marks for accurate description",
+      "Any other valid answer",
+      "Fully correct = 4 marks",
+      "Not fully correct = 3 marks",
+      "General statement= 2 marks",
+      "Some merit = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "topic": "0-0",
+   "marks": 30,
+   "schemePage": 9,
+   "source": "ignite",
+   "about": "Composing: chord symbols for six empty boxes under a melody in F major, with the chord bank grid.",
+   "question": [
+    "Composing Task",
+    "Insert suitable chord symbols in the six empty boxes provided.",
+    "Do not repeat the same chord in adjacent boxes.",
+    "Do not use Roman numerals."
+   ],
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     40,
+     178,
+     566,
+     738
+    ],
+    "alt": "The scheme's chords for the six boxes of Ignite, with the chords it gives 2 marks."
+   },
+   "practice": [
+    "Box 1 to Box 6 are the six empty boxes in the order the score prints them, numbered as the scheme's picture of the answer numbers them."
+   ],
+   "rows": [
+    {
+     "t": "point",
+     "box": "Box 1",
+     "v": "C",
+     "m": 5,
+     "schemeNote": [
+      "Award 5 marks per suitable chord.",
+      "Where a chord is repeated in adjacent boxes award the higher scoring chord.",
+      "Where the root of a chord is correct but the suffix is missing: 0 marks",
+      "Roman Numerals",
+      "Allow 2 marks for each chord awarded 5 that is notated in Roman Numerals.",
+      "Allow 1 mark for each chord awarded 2 that is notated in Roman Numerals.",
+      "Chords must be fully correct to be awarded this mark. Roman numeral notation must be completely accurate: Upper case for major chords (i.e. no dots on the “I”s); Lower case for minor chords (i.e. dots on the “i”s)."
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Box 2",
+     "options": [
+      "F",
+      "Dm",
+      "Am"
+     ],
+     "optionMarks": [
+      5,
+      5,
+      2
+     ],
+     "claim": 1,
+     "per": 5,
+     "schemeNote": [
+      "F or Dm",
+      "Am=2m"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Box 3",
+     "options": [
+      "B♭",
+      "Gm",
+      "Dm"
+     ],
+     "optionMarks": [
+      5,
+      2,
+      2
+     ],
+     "claim": 1,
+     "per": 5,
+     "schemeNote": [
+      "B♭",
+      "Gm =2m, Dm=2m"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Box 4",
+     "options": [
+      "F",
+      "Am",
+      "Dm"
+     ],
+     "claim": 1,
+     "per": 5,
+     "schemeNote": [
+      "F or Am or Dm"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Box 5",
+     "options": [
+      "C",
+      "C7"
+     ],
+     "claim": 1,
+     "per": 5,
+     "schemeNote": [
+      "C or C7",
+      "The last two chords must be C or C7 and F.",
+      "These chords are still marked independently, therefore 5m each."
+     ]
+    },
+    {
+     "t": "point",
+     "box": "Box 6",
+     "v": "F",
+     "m": 5,
+     "schemeNote": [
+      "The last two chords must be C or C7 and F.",
+      "These chords are still marked independently, therefore 5m each."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "kind": "rubric",
+   "topic": "0-0",
+   "marks": 32,
+   "schemePage": 24,
+   "source": "phrase",
+   "about": "Composing: a four-bar answering phrase in B flat major, then the brass instrument that suits its range.",
+   "joinReason": "(ii) asks which brass instrument suits the range of the melody the student composed in (i): it cannot be answered without (i).",
+   "question": [
+    "Composing Task",
+    "(i) Compose your own phrase in the key of B flat major in bars 5–8. End on the keynote/doh.",
+    "(ii) Which brass instrument is best suited to the range of this melody?"
+   ],
+   "criteria": [
+    {
+     "id": "melody",
+     "label": "Quality of melody and rhythm",
+     "max": 28,
+     "guidance": [
+      "Melody Clarifications",
+      "1. Melodies must be excellent in all respects (shape, flow, sense of direction) to be considered in the top band.",
+      "2. A minor error in rhythm does not imply a melody cannot be in the excellent band.",
+      "Following on from this:",
+      "a. Melodies that do not end on doh cannot be considered as excellent (sense of direction not excellent) and cannot be in the top band.",
+      "b. Composed phrase that has a limited range (less than a 5th) cannot be considered as excellent (sense of shape and sense of direction not excellent) and so cannot be in the top band.",
+      "Descriptors must be married to find the correct band and the correct place in the band."
+     ],
+     "bands": [
+      {
+       "label": "Excellent direction, shape and sense of key in melody.",
+       "range": "25—28",
+       "guidance": [
+        "Excellent rhythm and flow."
+       ]
+      },
+      {
+       "label": "Very good direction, shape and sense of key in melody.",
+       "range": "20—24",
+       "guidance": [
+        "Very good rhythm and flow."
+       ]
+      },
+      {
+       "label": "Good direction, shape and sense of key in melody.",
+       "range": "15—19",
+       "guidance": [
+        "Good rhythm and flow."
+       ]
+      },
+      {
+       "label": "Fair direction, shape and sense of key in melody.",
+       "range": "10—14",
+       "guidance": [
+        "Fair rhythm and flow."
+       ]
+      },
+      {
+       "label": "Poor direction, shape and sense of key in melody.",
+       "range": "5—9",
+       "guidance": [
+        "Poor rhythm and flow."
+       ]
+      },
+      {
+       "label": "Very poor direction, shape and sense of key in melody.",
+       "range": "0—4",
+       "guidance": [
+        "Very poor rhythm and flow.",
+        "Little or no attempt, erratic melodic shape."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "instrument",
+     "label": "Which brass instrument is best suited to the range of this melody?",
+     "labelFrom": "paper",
+     "max": 4,
+     "guidance": [
+      "Answer: Trumpet/French Horn",
+      "Any valid answer"
+     ]
+    }
+   ],
+   "notes": [],
+   "practice": [
+    "Play or sing your bars 5–8 after the given opening, then place them in the band whose descriptions fit them, and at a mark inside it."
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c-ii"
+   ],
+   "kind": "question",
+   "topic": "0-0",
+   "marks": 4,
+   "schemePage": 28,
+   "about": "Adapting music: one way the student adapted an existing piece in class.",
+   "question": [
+    "Describe one way you adapted an existing piece of music."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "openList": true,
+     "v": "Up to 4 marks for accurate description of how a piece of music was adapted.",
+     "schemeNote": [
+      "Any valid answers"
+     ]
+    }
+   ]
+  }
+ ],
+ "waiting": [
+  {
+   "parts": [
+    "Q1(a)(i)",
+    "Q1(a)(ii)",
+    "Q1(a)(iii)"
+   ],
+   "marks": 6,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times; each sentence completed from the printed choice A. in harmony, B. a repeated note, C. a cappella"
+  },
+  {
+   "parts": [
+    "Q1(b)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times; one way the texture changes, written"
+  },
+  {
+   "parts": [
+    "Q1(c)"
+   ],
+   "marks": 9,
+   "why": "listening",
+   "needs": "Excerpt 2, played twice; three motifs printed as notation, numbered 1, 2, 3 in the order heard"
+  },
+  {
+   "parts": [
+    "Q1(d)(i)",
+    "Q1(d)(ii)",
+    "Q1(d)(iii)"
+   ],
+   "marks": 12,
+   "why": "listening",
+   "needs": "Excerpt 3, played twice; one instrument named for each of three musical ideas printed as notation"
+  },
+  {
+   "parts": [
+    "Q1(e)(i)"
+   ],
+   "marks": 2,
+   "why": "listening",
+   "needs": "Excerpt 4, played three times; the change identified from the printed choice Tempo, Dynamics, Metre"
+  },
+  {
+   "parts": [
+    "Q1(e)(ii)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 4, played three times; the change described, written"
+  },
+  {
+   "parts": [
+    "Q2(a)(i)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 1, played twice; a printed choice of three voice pairings"
+  },
+  {
+   "parts": [
+    "Q2(a)(ii)"
+   ],
+   "marks": 3,
+   "why": "listening",
+   "needs": "Excerpt 1, played twice; a printed choice of sustained notes, canon, call and answer"
+  },
+  {
+   "parts": [
+    "Q2(b)(i)"
+   ],
+   "marks": 3,
+   "why": "listening",
+   "needs": "Excerpt 2, played three times; a printed choice of sustained notes, canon, call and answer"
+  },
+  {
+   "parts": [
+    "Q2(b)(ii)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 2, played three times; one feature of a named voice type, written"
+  },
+  {
+   "parts": [
+    "Q3(a)"
+   ],
+   "marks": 32,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times, with the printed score (p12); eight melody notes written into bars 3 and 4"
+  },
+  {
+   "parts": [
+    "Q3(c)(i)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 2, played three times; one musical feature, written"
+  },
+  {
+   "parts": [
+    "Q3(d)(i)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 3, played three times; a feature that suggests a rainstorm ending, written"
+  },
+  {
+   "parts": [
+    "Q3(d)(ii)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 3, played three times; a second such feature, written"
+  },
+  {
+   "parts": [
+    "Q3(e)(i)"
+   ],
+   "marks": 12,
+   "why": "listening",
+   "needs": "Excerpt 4, played three times, with the printed score (p16); four ticks where the chord changes"
+  },
+  {
+   "parts": [
+    "Q3(e)(ii)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 4, played three times, with the score (p16) and chord bank grid (p17); the cadence at X"
+  },
+  {
+   "parts": [
+    "Q4(a)(i)",
+    "Q4(a)(ii)",
+    "Q4(a)(iii)",
+    "Q4(a)(iv)"
+   ],
+   "marks": 12,
+   "why": "listening",
+   "needs": "Excerpts 1 to 4, each played once only; the type of instrument from the printed choice Strings, Wind, Reed, Percussion"
+  },
+  {
+   "parts": [
+    "Q4(b)(i)"
+   ],
+   "marks": 3,
+   "why": "listening",
+   "needs": "Excerpt 5, played three times; the pulse from the printed choice 3 or 4"
+  },
+  {
+   "parts": [
+    "Q4(b)(ii)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 5, played three times; the singer’s entry from the printed choice upbeat, downbeat, backbeat"
+  },
+  {
+   "parts": [
+    "Q4(c)(i)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 6, played three times, with the printed graphic score; one way the music reflects it, written"
+  },
+  {
+   "parts": [
+    "Q4(d)(i)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 7 and Excerpt 8, played twice; a difference between them, written"
+  },
+  {
+   "parts": [
+    "Q4(d)(ii)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 7 and Excerpt 8, played twice; a second difference, written"
+  },
+  {
+   "parts": [
+    "Q5(a)(i)"
+   ],
+   "marks": 3,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times; the form from the printed choice AABB, ABAB, AABA"
+  },
+  {
+   "parts": [
+    "Q5(a)(ii)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times; its name from the printed choice unitary, ternary, binary"
+  },
+  {
+   "parts": [
+    "Q5(b)(i)"
+   ],
+   "marks": 6,
+   "why": "listening",
+   "needs": "Excerpt 2, played twice; two rhythmic features, written"
+  },
+  {
+   "parts": [
+    "Q6(a)(i)"
+   ],
+   "marks": 3,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times; the tonality of the introduction, major or minor"
+  },
+  {
+   "parts": [
+    "Q6(a)(ii)"
+   ],
+   "marks": 3,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times; the bar of rhythm chosen from the printed options"
+  },
+  {
+   "parts": [
+    "Q6(b)(i)",
+    "Q6(b)(ii)",
+    "Q6(b)(iii)",
+    "Q6(b)(iv)"
+   ],
+   "marks": 12,
+   "why": "listening",
+   "needs": "Excerpt 2, played three times, with the printed lyrics; four statements ticked true or false"
+  },
+  {
+   "parts": [
+    "Q3(b)(i)",
+    "Q3(b)(ii)",
+    "Q3(b)(iii)"
+   ],
+   "marks": 9,
+   "why": "doubt",
+   "line": "The notes at X and their triad can be read from the printed score, but the paper plays Excerpt 1 once more for them."
+  },
+  {
+   "parts": [
+    "Q3(f)"
+   ],
+   "marks": 12,
+   "why": "doubt",
+   "line": "The three missing time signatures can be worked out from the printed score, but the paper says to listen while following it."
+  },
+  {
+   "parts": [
+    "Q3(g)(ii)",
+    "Q3(g)(iii)",
+    "Q3(g)(iv)",
+    "Q3(g)(v)"
+   ],
+   "marks": 8,
+   "why": "doubt",
+   "line": "Terms and symbols matched to definitions using the printed score, set while the excerpt is played."
+  },
+  {
+   "parts": [
+    "Q3(h)(i)",
+    "Q3(h)(ii)"
+   ],
+   "marks": 4,
+   "why": "doubt",
+   "line": "A rehearsal challenge in this piece and how to meet it: the score is printed, and Excerpt 5 is played once more for it."
+  },
+  {
+   "parts": [
+    "Q6(c)(i)"
+   ],
+   "marks": 4,
+   "why": "doubt",
+   "line": "A processing effect \"that you have studied\", asked of Excerpt 3, which is played twice and uses processing effects."
+  }
+ ]
+}

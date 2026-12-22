@@ -42,6 +42,7 @@
   "jc-home-economics": [],
   "jc-irish": [],
   "jc-mathematics": [],
+  "jc-music": [],
   "jc-science": [],
   "latin": [],
   "latvian": [],
@@ -591,6 +592,16 @@
   "jc-home-economics": [],
   "jc-irish": [],
   "jc-mathematics": [],
+  "jc-music": [
+   "2023|common|JC046CLP000EV.pdf|1",
+   "2023|common|JC046CLP000EV.pdf|2",
+   "2023|common|JC046CLP000EV.pdf|3",
+   "2023|common|JC046CLP000EV.pdf|4",
+   "2023|common|JC046CLP000EV.pdf|5",
+   "2023|common|JC046CLP000EV.pdf|6",
+   "2026|common|JC046CLP000EV.pdf|3",
+   "2026|common|JC046CLP000EV.pdf|4"
+  ],
   "jc-science": [],
   "latin": [
    "2010|higher|LC006ALP000EV.pdf|1",

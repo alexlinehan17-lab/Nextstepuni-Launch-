@@ -617,6 +617,21 @@
     },
     "refsHash": "4eb3afd95de2f819"
   },
+  "jc-music": {
+    "cards": 4,
+    "contentHash": "1efc069ad17e4e8f",
+    "coveragePct": 9.3,
+    "covered": 5,
+    "excluded": 0,
+    "leaves": 54,
+    "open": 49,
+    "orphans": 0,
+    "papers": {
+      "count": 1,
+      "hash": "527625c2db57a788"
+    },
+    "refsHash": "ed6f1d0dd9dcf3c7"
+  },
   "jc-science": {
     "cards": 369,
     "contentHash": "31919749c3268bdd",

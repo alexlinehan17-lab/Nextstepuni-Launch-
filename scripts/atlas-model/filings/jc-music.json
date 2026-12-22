@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "subject": "jc-music",
+ "headingSource": "curriculum.ts jc-music outline (Junior Cycle Music: one placeholder heading until the specification is read)",
+ "groups": [
+  {
+   "id": "jc-music-common",
+   "level": "common",
+   "label": "Common Level",
+   "topics": [
+    "jc-music-0-0"
+   ]
+  }
+ ],
+ "asks": {
+  "jc-music-2026-cl-q1-f": [
+   [
+    "jc-music-0-0"
+   ],
+   "r1"
+  ],
+  "jc-music-2026-cl-q2-c": [
+   [
+    "jc-music-0-0"
+   ],
+   "r1"
+  ],
+  "jc-music-2026-cl-q5-c-i-ii": [
+   [
+    "jc-music-0-0"
+   ],
+   "r1"
+  ],
+  "jc-music-2026-cl-q6-c-ii": [
+   [
+    "jc-music-0-0"
+   ],
+   "r1"
+  ]
+ }
+}

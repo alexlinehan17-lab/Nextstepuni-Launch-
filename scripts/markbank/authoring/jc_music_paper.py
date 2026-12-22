@@ -1,0 +1,209 @@
+"""Junior Cycle Music: the paper reader for the Music lane.
+
+One Common Level paper a sitting (SEC code 046, JC046CLP000EV), six questions,
+all answered; the cover prints the total ("280 marks"). The paper prints no
+marks on the parts: they come from the scheme. Most parts are answered from
+recorded excerpts ("Excerpt 1, played three times."), which no card can carry
+yet; the lane's LISTENING.md names those parts one by one.
+
+The reader keys each printed ask as (n, letter, roman): (1, 'f', None) for a
+lettered part with no romans and (1, 'd', 'i') for a roman under a letter. A
+letter or question that has parts under it is not an ask of its own: its lines
+are the introduction ("stem") of the parts beneath it.
+
+Printed layout (2026, 595 x 842 pt pages): heads "Question N" bold at x 57
+(some with a trailing space), part letters "(a)" bold at x 54-57, romans "(i)"
+bold at x 84-90; a roman that starts a page sits at the letter margin (2026
+Q3(e)(ii), x 57). Romans set further in are not asks but labels inside a
+printed figure or table: the three motifs to put in order (2026 Q1(c), x 137)
+and the three time signatures X, Y and Z (2026 Q3(f), x 119); their letter is
+one ask. A table whose first row "has been completed for you as an example"
+(2026 Q3(g)) prints that row's roman too: it is the example, not an ask.
+Excerpt headings ("Excerpt 2, played twice.") introduce the letter after them.
+The roughwork pages after the last question and the acknowledgements hold no
+ask. Every line is folded: the SEC sets non-breaking spaces between words.
+"""
+import os
+import re
+import sys
+
+import fitz
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
+SUBJECT = 'jc-music'
+LEVEL = 'common'
+LEVEL_TOKEN = {'common': 'cl'}
+HEAD = re.compile(r'^Question (\d{1,2})$')
+LETTER = re.compile(r'^\(([a-h])\)\s*(.*)$')
+ROMAN = re.compile(r'^\((i|ii|iii|iv|v|vi)\)\s*(.*)$')
+EXCERPT = re.compile(r'^Excerpts? \d.*\b(played|heard)\b')
+EXAMPLE = re.compile(r'completed for you as an example')
+# A bullet over a part's material introduces it (2026 p18, before Q3(f): "• Listen to the excerpt while following
+# the score below.").
+INSTRUCTION = re.compile(r'^• (You have \w+ minutes to answer|Listen to the excerpt|Answer the questions on the next page)')
+COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
+LEFT = 70             # heads and part letters sit at x 54-57
+ROMAN_X = (76, 95)    # romans at x 84-90
+ASK_MAX_X = 150       # ask text at x 83-90; staff notation, labels and answer boxes sit further in or are glyphs
+FOOTER_Y = 750
+# The answer boxes' "Roughwork" labels sit inside questions (2026 p11, p17): only these end the asks.
+END = ('Acknowledgements', 'Copyright notice', 'Space for extra work', 'You have two minutes to complete')
+
+
+def paper_path(year, level=LEVEL):
+    return os.path.join(ROOT, f'examiner-reports/{SUBJECT}/papers/{year}-{LEVEL_TOKEN[level]}-paper.pdf')
+
+
+def scheme_path(year, level=LEVEL):
+    return os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-{LEVEL_TOKEN[level]}.pdf')
+
+
+def fileid(year, level=LEVEL):
+    return 'JC046CLP000EV'
+
+
+def fold(text):
+    # 2026 sets a stray control character after some heads ("Question 2\x08"): it prints nothing.
+    text = re.sub(r'[\x00-\x08\x0b-\x1f]', '', text)
+    return re.sub(r'[\s\u00a0]+', ' ', text.replace('Ɵ', 'ti')).strip()
+
+
+def lines(year, level=LEVEL):
+    """Every text line of the paper: (page, x, y, bold, text), in reading order."""
+    out = []
+    with fitz.open(paper_path(year, level)) as doc:
+        for pno, page in enumerate(doc, start=1):
+            for block in page.get_text('dict')['blocks']:
+                for line in block.get('lines', []):
+                    spans = [s for s in line['spans'] if s['text'].strip()]
+                    if not spans:
+                        continue
+                    x, y = line['bbox'][0], line['bbox'][1]
+                    if y > FOOTER_Y:
+                        continue
+                    text = fold(''.join(s['text'] for s in line['spans']))
+                    bold = bool(spans[0]['flags'] & 16 or 'Bold' in spans[0]['font'])
+                    out.append((pno, round(x), round(y), bold, text))
+    out.sort(key=lambda t: (t[0], t[2], t[1]))
+    return out
+
+
+def cover_total(year, level=LEVEL):
+    with fitz.open(paper_path(year, level)) as doc:
+        m = COVER_TOTAL.search(fold(doc[0].get_text()))
+    return int(m.group(1)) if m else None
+
+
+def is_ask(x, text):
+    """A line of an ask or introduction: words at the ask margin, not notation glyphs, labels or page notes."""
+    if x > ASK_MAX_X or text.startswith('This question continues'):
+        return False
+    return len(re.findall(r'[A-Za-z]{2,}', text)) >= 3
+
+
+def summary(year, level=LEVEL):
+    """{'questions': [{'n', 'page'}], 'leaves': [{'q', 'label', 'roman', 'page', 'text', 'stem'}], 'total'}."""
+    nodes, order = {}, []
+    q = letter = roman = None
+    questions, pending = [], []
+    last = None          # (page, y, key) of the part marker read last
+    example = set()       # letters whose first roman is a printed example
+
+    def node(key, pno, y=None):
+        if key not in nodes:
+            nodes[key] = {'page': pno, 'y': y, 'text': []}
+            order.append(key)
+        return nodes[key]
+
+    printed = lines(year, level)
+    for pno, x, y, bold, text in printed:
+        if q is not None and text.startswith(END):
+            break
+        if bold and x < LEFT and HEAD.match(text):
+            n = int(HEAD.match(text).group(1))
+            if n != (q or 0) + 1:
+                raise AssertionError(f'{SUBJECT} {year}: Question {n} follows Question {q}')
+            q, letter, roman, pending = n, None, None, []
+            questions.append({'n': n, 'page': pno})
+            node((q, None, None), pno)
+            continue
+        if q is None:
+            continue
+        if bold and EXCERPT.match(text) and x < ASK_MAX_X:
+            if last and last[:2] == (pno, y):
+                nodes[last[2]]['text'].append(text)   # set on its roman's own line (2026 Q4(a), x 114)
+            else:
+                pending.append(text)   # introduces the letter (or roman) printed after it
+            continue
+        if INSTRUCTION.match(text) or pending and is_ask(x, text):
+            pending.append(text)       # "• You have eight minutes to answer (c)." and an excerpt's own lines
+            continue
+        m = LETTER.match(text)
+        if bold and x < LEFT and m:
+            if m.group(1) != letter:
+                letter, roman = m.group(1), None
+                node((q, letter, None), pno)['text'].extend(pending)
+                pending = []
+                last = (pno, y, (q, letter, None))
+            rest = m.group(2)
+            if rest:
+                if EXCERPT.match(rest):
+                    nodes[(q, letter, None)]['text'].append(rest)
+                else:
+                    nodes[(q, letter, roman)]['text'].append(rest)
+            continue
+        m = ROMAN.match(text)
+        if bold and m and (ROMAN_X[0] <= x <= ROMAN_X[1] or x < LEFT):
+            if letter and (q, letter) in example and not any(k[:2] == (q, letter) and k[2] for k in order) \
+                    and m.group(1) == 'i' and (q, letter, 'example') not in nodes:
+                nodes[(q, letter, 'example')] = {'page': pno, 'text': []}   # the completed example row
+                roman = 'example'
+                continue
+            roman = m.group(1)
+            node((q, letter, roman), pno, y)['text'].extend(pending)
+            pending = []
+            last = (pno, y, (q, letter, roman))
+            if m.group(2):
+                nodes[(q, letter, roman)]['text'].append(m.group(2))
+            continue
+        if is_ask(x, text):
+            if roman == 'example':
+                continue
+            nodes[(q, letter, roman)]['text'].append(text)
+            if letter and roman is None and EXAMPLE.search(text):
+                example.add((q, letter))
+    leaves = []
+    for key in order:
+        q, letter, roman = key
+        if roman is None and any(k[0] == q and ((k[1] or k[2]) if letter is None else k[1] == letter and k[2]) for k in order):
+            continue          # a question or letter with parts under it: an introduction, not an ask
+        stem = nodes[(q, None, None)]['text'] if letter else []
+        if roman:
+            stem = stem + nodes[(q, letter, None)]['text']
+        text = nodes[key]['text']
+        if roman and not text:
+            # A roman that labels a row of a printed table, its words set in the table's own column (2026 Q3(g)
+            # "(ii)" at x 90 with "A tempo marking." at x 380 on the same line): the row's words are its text. A row
+            # that prints only notation (2026 Q1(d)) stays empty.
+            text = [t for p, x, y, _, t in printed if p == nodes[key]['page'] and abs(y - nodes[key]['y']) <= 3
+                    and x > ASK_MAX_X and len(re.findall(r'[A-Za-z]{2,}', t)) >= 2]
+        leaves.append({'q': q, 'label': letter, 'roman': roman, 'page': nodes[key]['page'],
+                       'text': ' '.join(text), 'stem': stem})
+    return {'questions': questions, 'leaves': leaves, 'total': cover_total(year, level)}
+
+
+def key(leaf):
+    return (leaf['q'], leaf['label'], leaf['roman'])
+
+
+def ref(leaf):
+    return f"Q{leaf['q']}" + (f"({leaf['label']})" if leaf['label'] else '') + (f"({leaf['roman']})" if leaf['roman'] else '')
+
+
+if __name__ == '__main__':
+    s = summary(int(sys.argv[1]))
+    print(len(s['questions']), 'questions,', len(s['leaves']), 'parts, cover total', s['total'])
+    for leaf in s['leaves']:
+        print(f"{ref(leaf)} p{leaf['page']}: {leaf['text'][:110]}")
+        if '--stems' in sys.argv and leaf['stem']:
+            print('    stem:', ' / '.join(leaf['stem'])[:160])
