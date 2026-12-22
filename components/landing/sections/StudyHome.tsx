@@ -1,5 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 
+import { canonicalGuide, publicHref } from '../publicRoutes';
 import { markAppPhoneDesign } from '../../../hooks/useMobileAppDesign';
 import { COPY, type PlaygroundTabId } from '../copy';
 import { DemoStudentContext, useDemoStudent } from '../glass/demoProfile';
@@ -71,6 +72,8 @@ const guides = [
   'See which subjects make a difference to your total. Try changing a grade, then compare the results before deciding where to put your study time.',
   'Start with what you enjoy doing. Future Finder uses your interests and values to suggest options, then lets you check course requirements and compare your favourites.',
 ];
+const guide = canonicalGuide(new URL(location.href));
+if (guide) history.replaceState(history.state, '', guide);
 const schools = /^\/tools\/school-dashboards\/?$/.test(location.pathname);
 const page = slugs.findIndex(slug => slug === location.pathname.split('/')[2]);
 const detail = page !== -1;
@@ -80,13 +83,13 @@ if (app) markAppPhoneDesign();
 const demoRoute = () => location.hash.slice(1) || 'home';
 document.title = (app ? 'Student demo' : faq ? 'Frequently asked questions' : schools ? 'School dashboards' : detail ? tabs[page].label : 'Take on your Leaving Cert') + ' | Nextstepuni';
 
-function Introduction({ waitlist, suffix }: { suffix: string; waitlist: React.Ref<HTMLButtonElement> }) {
+function Introduction({ waitlist, dark }: { dark: boolean; waitlist: React.Ref<HTMLButtonElement> }) {
   return (
     <StarRings>
       <div>
         <div className="introActions">
           <Waitlist triggerRef={waitlist} />
-          <a className="exploreTools" href={'/research' + suffix}>
+          <a className="exploreTools" href={publicHref('/research', dark)}>
             Research <ArrowUpRight size={17} aria-hidden="true" />
           </a>
         </div>
@@ -112,7 +115,7 @@ export default function StudyHome() {
     [dark, theme] = usePublicTheme(),
     [full, expand] = useState(false);
   const suffix = dark ? '' : '?light';
-  const toolUrl = (i: number) => '/tools/' + slugs[i] + suffix;
+  const toolUrl = (i: number) => publicHref('/tools/' + slugs[i], dark);
   const home = '/landing' + suffix;
   const n = current ? slugs.findIndex(slug => current.slug === slug) : preview;
   useEffect(() => {
@@ -224,7 +227,7 @@ export default function StudyHome() {
     <div className={'concept ' + (detail ? 'guide' : 'home') + (full ? ' expanded' : '')}>
       <IllustrationTheme />
       <PublicHeader dark={dark} onTheme={() => theme(!dark)} page={page} full={full} />
-      {faq ? <FrequentlyAskedQuestions home={home} /> : schools ? <SchoolGuide home={home} suffix={suffix} /> : (
+      {faq ? <FrequentlyAskedQuestions home={home} /> : schools ? <SchoolGuide home={home} dark={dark} /> : (
       <main className="layout">
         <div inert={full} className="opening">
           {detail ? (
@@ -239,7 +242,7 @@ export default function StudyHome() {
               </div>
             </section>
           ) : (
-            <Introduction waitlist={waitlist} suffix={suffix} />
+            <Introduction waitlist={waitlist} dark={dark} />
           )}
         </div>
         <section id="try" className={full ? 'frame-takeover' : undefined} aria-label={detail ? tabs[page].label : 'Try the tools'} tabIndex={-1}>
@@ -289,7 +292,7 @@ export default function StudyHome() {
         </section>
         {detail ? <ToolExample id={id} full={full} /> : (
           <div className="productEvidence" inert={full}>
-            <OurStory />
+            <OurStory dark={dark} />
           </div>
         )}
       </main>

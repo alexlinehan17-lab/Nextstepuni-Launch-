@@ -1,4 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
+import { publicHref } from '../publicRoutes';
 import { ArrowLeft, ArrowRight, ArrowUpRight } from 'lucide-react';
 import CrewIllustration from '../../CrewIllustration';
 import { DustRing } from './DustRing';
@@ -136,7 +137,7 @@ function DialDrawing({ active }: { active: number }) {
   );
 }
 
-export default function OurStory() {
+export default function OurStory({ dark }: { dark: boolean }) {
   const [active, select] = useState(now);
   const section = useRef<HTMLElement>(null);
   const stage = stages[active];
@@ -226,7 +227,7 @@ export default function OurStory() {
               <ArrowRight />
             </button>
           </div>
-          <a className="storyResearch" href="/research">
+          <a className="storyResearch" href={publicHref('/research', dark)}>
             Explore our research <ArrowUpRight size={18} />
           </a>
         </div>

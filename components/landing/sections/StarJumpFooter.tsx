@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from 'react';
+import { publicHref } from '../publicRoutes';
 import { ArrowRight, ArrowUp, ArrowUpRight } from 'lucide-react';
 import { betaMonth } from '../Waitlist';
 import trick from '../star-jump.png';
@@ -190,13 +191,13 @@ function Navigation({ dark }: { dark: boolean }) {
           Explore App <ArrowUpRight size={16} aria-hidden="true" />
         </a>
         <a href="#try">Study tools</a>
-        <a href={'/certle' + (dark ? '' : '?light')}>Certle</a>
+        <a href={publicHref('/certle', dark)}>Certle</a>
       </div>
       <div>
         <h3>Nextstepuni</h3>
-        <a href={'/tools/school-dashboards' + (dark ? '' : '?light')}>For schools</a>
-        <a href={'/research' + (dark ? '' : '?light')}>Research</a>
-        <a href={'/faq' + (dark ? '' : '?light')}>FAQ</a>
+        <a href={publicHref('/tools/school-dashboards', dark)}>For schools</a>
+        <a href={publicHref('/research', dark)}>Research</a>
+        <a href={publicHref('/faq', dark)}>FAQ</a>
       </div>
     </nav>
   );
