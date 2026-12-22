@@ -671,7 +671,7 @@
       "parts": [
         "a-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "dash-cam-advantage",
       "about": "An advantage of a dash cam in a car.",
       "stem": [
@@ -706,7 +706,7 @@
       "parts": [
         "a-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "dash-cam-disadvantage",
       "about": "A disadvantage of a dash cam in a car.",
       "stem": [
@@ -741,7 +741,7 @@
       "parts": [
         "b-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-2",
       "concept": "drinking-straw-environment",
       "about": "How a drinking straw can harm the environment.",
       "text": [
@@ -785,7 +785,7 @@
       "parts": [
         "b-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-4",
       "concept": "stainless-steel-properties",
       "about": "Two properties of stainless steel.",
       "text": [
@@ -820,7 +820,7 @@
       "parts": [
         "c-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-1",
       "concept": "compression",
       "about": "What compression means.",
       "stem": [
@@ -855,7 +855,7 @@
       "parts": [
         "c-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "compression-spring-application",
       "about": "Another use for a compression spring.",
       "stem": [
@@ -890,7 +890,7 @@
       "parts": [
         "c-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "separator-mechanism",
       "about": "What the separator mechanism in the project does.",
       "stem": [
@@ -925,7 +925,7 @@
       "parts": [
         "d-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "drones-in-farming",
       "about": "Two uses for a drone on a farm.",
       "text": [
@@ -959,7 +959,7 @@
       "parts": [
         "d-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-2",
       "concept": "3d-printing-drone-parts",
       "about": "Why 3D printing suits drone parts.",
       "text": [
@@ -991,7 +991,7 @@
       "parts": [
         "e-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "pulley-as-fulcrum",
       "about": "What the pulley wheel in a gym machine acts as.",
       "text": [
@@ -1032,7 +1032,7 @@
       "parts": [
         "e-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "pulley-wheel-purpose",
       "about": "Why a gym machine uses a pulley wheel.",
       "text": [
@@ -1064,7 +1064,7 @@
       "parts": [
         "e-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-2",
       "concept": "lathe-processes",
       "about": "Two lathe processes for a dumbbell bar.",
       "text": [
@@ -1097,7 +1097,7 @@
       "parts": [
         "a-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-4",
       "concept": "adjustable-design-feature",
       "about": "Why the lamp has adjustable parts.",
       "stem": [
@@ -1133,7 +1133,7 @@
       "parts": [
         "a-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-9",
       "concept": "wing-nut",
       "about": "Naming a wing nut and why it suits the lamp.",
       "stem": [
@@ -1174,7 +1174,7 @@
       "parts": [
         "b-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-12",
       "concept": "overall-dimensions",
       "about": "Overall length and width from a dimensioned drawing.",
       "stem": [
@@ -1208,7 +1208,7 @@
       "parts": [
         "b-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-8",
       "concept": "marking-out-profile",
       "about": "Marking out a profile with arcs and tangents.",
       "stem": [
@@ -1244,7 +1244,7 @@
       "parts": [
         "c-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-3",
       "concept": "drilling-acrylic-safety",
       "about": "Safety precautions when drilling acrylic.",
       "stem": [
@@ -1280,7 +1280,7 @@
       "parts": [
         "c-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-7",
       "concept": "cast-iron-drill-base",
       "about": "Why a drill table and base are cast iron.",
       "text": [
@@ -1312,7 +1312,7 @@
       "parts": [
         "c-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-4",
       "concept": "cast-iron-alloy",
       "about": "What cast iron is made of.",
       "text": [
@@ -1349,7 +1349,7 @@
       "parts": [
         "c-iv"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-3",
       "concept": "safety-sign-categories",
       "about": "Matching safety signs to their categories.",
       "text": [
@@ -1387,7 +1387,7 @@
         "d-i",
         "d-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-11",
       "concept": "lamp-base-design",
       "about": "Designing a base for the lamp, and a material for it.",
       "text": [
@@ -1456,7 +1456,7 @@
       "parts": [
         "e-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-7",
       "concept": "copper-wire",
       "about": "Why electrical wire is made of copper.",
       "text": [
@@ -1488,7 +1488,7 @@
       "parts": [
         "e-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-4",
       "concept": "copper-non-ferrous",
       "about": "Classifying copper.",
       "text": [
@@ -1525,7 +1525,7 @@
       "parts": [
         "e-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-4",
       "concept": "copper-other-use",
       "about": "Another use for copper.",
       "text": [
@@ -1557,7 +1557,7 @@
       "parts": [
         "e-iv"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-3",
       "concept": "plug-wire-colours",
       "about": "The wire colour at each plug terminal.",
       "text": [
@@ -1608,7 +1608,7 @@
       "parts": [
         "f"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-9",
       "concept": "upcycling-advantages",
       "about": "Advantages of upcycling.",
       "text": [
@@ -1641,7 +1641,7 @@
       "parts": [
         "a"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-13",
       "concept": "e-trike-terms",
       "about": "Terms used in the design of E-Trikes.",
       "stem": [
@@ -1716,7 +1716,7 @@
       "parts": [
         "b"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "e-trike-urban-advantages",
       "about": "Why an E-Trike suits urban travel.",
       "stem": [
@@ -1752,7 +1752,7 @@
       "parts": [
         "c-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-13",
       "concept": "led-meaning",
       "about": "What LED stands for and what it is.",
       "text": [
@@ -1784,7 +1784,7 @@
       "parts": [
         "c-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-8",
       "concept": "led-legs",
       "about": "The positive and negative legs of an LED.",
       "text": [
@@ -1829,7 +1829,7 @@
       "parts": [
         "c-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "led-advantages",
       "about": "Advantages of LED lights over traditional bulbs.",
       "text": [
@@ -1862,7 +1862,7 @@
       "parts": [
         "c-iv"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-2-4",
       "concept": "brake-disc-holes",
       "about": "Why a brake disc has holes.",
       "text": [
@@ -1895,7 +1895,7 @@
       "parts": [
         "c-v"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-9",
       "concept": "allen-screws",
       "about": "An advantage of Allen screws.",
       "text": [
@@ -1927,7 +1927,7 @@
       "parts": [
         "c-vi"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-9",
       "concept": "thread-adhesive",
       "about": "Why adhesive goes on an Allen screw.",
       "text": [
@@ -1959,7 +1959,7 @@
       "parts": [
         "d"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-13",
       "concept": "pneumatic",
       "about": "What pneumatic means.",
       "text": [
@@ -1992,7 +1992,7 @@
       "parts": [
         "e"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-5",
       "concept": "renewable-energy-sources",
       "about": "Matching renewable energy sources to pictures.",
       "text": [
@@ -2038,7 +2038,7 @@
       "parts": [
         "a-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-4",
       "concept": "automated-gate-advantages",
       "about": "Advantages of an automated electric gate.",
       "stem": [
@@ -2074,7 +2074,7 @@
       "parts": [
         "a-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-10",
       "concept": "steel-gate-finish",
       "about": "A finish that stops a steel gate corroding.",
       "stem": [
@@ -2111,7 +2111,7 @@
         "a-iii",
         "a-iv"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "rack-and-pinion",
       "about": "Naming a rack and pinion, and another use for one.",
       "stem": [
@@ -2177,7 +2177,7 @@
       "parts": [
         "a-v"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-4",
       "concept": "heat-treating-wearing-parts",
       "about": "Why a roller wheel and guide rail are heat treated.",
       "text": [
@@ -2209,7 +2209,7 @@
       "parts": [
         "b-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-2",
       "concept": "keypad-input-device",
       "about": "What kind of device a keypad is.",
       "stem": [
@@ -2255,7 +2255,7 @@
         "b-ii",
         "b-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-2",
       "concept": "and-gate-barrier",
       "about": "The logic gate for the barrier, its symbol and truth table.",
       "stem": [
@@ -2308,7 +2308,7 @@
       "parts": [
         "c-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-11",
       "concept": "keypad-bracket-design",
       "about": "Designing a bracket for a keypad.",
       "text": [
@@ -2353,7 +2353,7 @@
       "parts": [
         "c-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-4",
       "concept": "keypad-applications",
       "about": "Other places a keypad is used.",
       "stem": [
@@ -2390,7 +2390,7 @@
       "parts": [
         "d-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-8",
       "concept": "resistor-colour-code",
       "about": "Reading resistor values from colour bands.",
       "stem": [
@@ -2431,7 +2431,7 @@
       "parts": [
         "d-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-5",
       "concept": "robotic-soldering",
       "about": "For and against robotic soldering.",
       "text": [
@@ -2475,7 +2475,7 @@
       "parts": [
         "d-iii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-1-4",
       "concept": "soft-solder-alloy",
       "about": "What soft solder is made of.",
       "text": [
@@ -2514,7 +2514,7 @@
       "parts": [
         "d-iv"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-8",
       "concept": "ribbon-cable",
       "about": "An advantage of ribbon cable.",
       "text": [
@@ -2546,7 +2546,7 @@
       "parts": [
         "e-i"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-11",
       "concept": "servo-motor",
       "about": "Why a servo motor suits a barrier boom.",
       "text": [
@@ -2578,7 +2578,7 @@
       "parts": [
         "e-ii"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "worm-and-wormwheel",
       "about": "Naming the drive in a servo gearbox.",
       "text": [
@@ -2604,7 +2604,7 @@
         "e-iii",
         "e-iv"
       ],
-      "topic": "jc-engineering-0-0",
+      "topic": "jc-engineering-3-3",
       "concept": "gear-ratio-and-speed",
       "about": "A gear ratio and the driven gear's speed.",
       "text": [

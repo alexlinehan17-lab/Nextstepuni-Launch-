@@ -62,7 +62,8 @@ def topics():
     """The strands' topics, read from curriculum.ts."""
     src = open(os.path.join(ROOT, 'curriculum.ts')).read()
     ids = set(re.findall(rf'"id": "({SUBJECT}-\d+-\d+)"', src))
-    return sorted(ids, key=lambda t: [int(x) for x in t.split('-')[3:]])
+    # Strand, then outcome: the subject id itself has a hyphen, so the numbers are the last two pieces.
+    return sorted(ids, key=lambda t: [int(x) for x in t.split('-')[2:]])
 
 
 def paper_forms(year, column_x=None):
@@ -474,7 +475,7 @@ def update_filings(year, cards):
         fil = json.load(open(FILINGS))
     else:
         fil = {'v': 1, 'subject': SUBJECT,
-               'headingSource': f'curriculum.ts {SUBJECT} outline (Junior Cycle Engineering: one placeholder until the specification is here)',
+               'headingSource': f'curriculum.ts {SUBJECT} outline (Junior Cycle Engineering: the printed learning outcomes of the specification)',
                'groups': [{'id': f'{SUBJECT}-common', 'level': 'common', 'label': 'Common Level', 'topics': topics()}],
                'asks': {}}
     for group in fil['groups']:
