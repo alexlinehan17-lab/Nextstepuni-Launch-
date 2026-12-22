@@ -35,6 +35,34 @@
    "The image on the right shows a wooden egg cup which has been turned on a lathe."
   ]
  },
+ "stemPictures": {
+  "q1": [
+   "1"
+  ],
+  "q1b": [
+   "1b"
+  ],
+  "q1c": [
+   "1c"
+  ],
+  "q2": [
+   "2"
+  ],
+  "q2b": [
+   "2b",
+   "2b-3d",
+   "2b"
+  ],
+  "q3": [
+   "3"
+  ],
+  "q4c": [
+   "4c"
+  ],
+  "q5": [
+   "5"
+  ]
+ },
  "tickGrids": {
   "5": {
    "rows": [

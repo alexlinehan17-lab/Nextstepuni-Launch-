@@ -49,6 +49,52 @@
    "The image on the right shows a woodwork joint being considered to join the base of the stand."
   ]
  },
+ "stemPictures": {
+  "q1": [
+   "1"
+  ],
+  "q1b": [
+   "1b"
+  ],
+  "q1d": [
+   "1d",
+   "1d"
+  ],
+  "q2": [
+   "2"
+  ],
+  "q2d": [
+   "2d",
+   [
+    "2d-tool",
+    "2d"
+   ]
+  ],
+  "q2g": [
+   "2g"
+  ],
+  "q3": [
+   "3"
+  ],
+  "q3di": [
+   "3d"
+  ],
+  "q4": [
+   "4"
+  ],
+  "q4a": [
+   "4"
+  ],
+  "q4b": [
+   "4"
+  ],
+  "q4c": [
+   "4c"
+  ],
+  "q4d": [
+   "4d"
+  ]
+ },
  "tickGrids": {
   "5": {
    "rows": [

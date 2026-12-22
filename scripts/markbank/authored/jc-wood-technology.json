@@ -3102,7 +3102,7 @@
   "topicId": "jc-wood-technology-1-7",
   "conceptId": "jc-wood-technology-pillar-drill-advantage",
   "questionText": "Give one advantage of using the pillar drill to drill the holes.",
-  "stem": "The image shows a toy boat which is made from scots pine.\n\nThe toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
+  "stem": "The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -3182,7 +3182,6 @@
   "topicId": "jc-wood-technology-1-7",
   "conceptId": "jc-wood-technology-parts-of-a-pillar-drill",
   "questionText": "Name the parts of the pillar drill labelled A, B, and C.",
-  "stem": "The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
   "questionFigureKey": "jc-wood-technology-2025-CL-paper-q1-d-ii",
   "questionFigureIncludesPrompt": false,
   "labelKey": [
@@ -3250,7 +3249,6 @@
   "topicId": "jc-wood-technology-1-7",
   "conceptId": "jc-wood-technology-pillar-drill-chuck",
   "questionText": "State the function of the part labelled B on the pillar drill.",
-  "stem": "The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
   "questionFigureKey": "jc-wood-technology-2025-CL-paper-q1-d-iii",
   "questionFigureIncludesPrompt": false,
   "labelKey": [
@@ -3663,7 +3661,6 @@
   "topicId": "jc-wood-technology-1-7",
   "conceptId": "jc-wood-technology-battery-powered-tools",
   "questionText": "Give one advantage of using battery powered tools.",
-  "stem": "The image on the right shows the former used to shape the laminate.\nThe battery powered tool below was used to shape this former.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -3952,7 +3949,6 @@
   "topicId": "jc-wood-technology-1-7",
   "conceptId": "jc-wood-technology-pozidriv-screws",
   "questionText": "Give one advantage of using a pozidriv screw to assemble the clock.",
-  "stem": "The image on the right shows the assembly of the laminated frame to the base using screws.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -4193,7 +4189,7 @@
   "topicId": "jc-wood-technology-3-7",
   "conceptId": "jc-wood-technology-native-irish-hardwoods",
   "questionText": "Suggest a suitable native Irish hardwood for the napkin holder.\nGive one reason for your choice of hardwood.",
-  "stem": "The image shows a napkin holder which is made from a native Irish hardwood.\nThe front includes an owl logo which has been carved into the wood.",
+  "stem": "The front includes an owl logo which has been carved into the wood.",
   "kind": "question",
   "totalMarks": 3,
   "tariffModel": {
@@ -4774,7 +4770,6 @@
   "topicId": "jc-wood-technology-1-7",
   "conceptId": "jc-wood-technology-shaping-a-chamfer",
   "questionText": "State the correct name for each of the tools below and give one advantage of using each tool to make the edge moulding.",
-  "stem": "A tool must be selected to make the edge moulding above.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",
@@ -10378,7 +10373,7 @@
   "topicId": "jc-wood-technology-1-7",
   "conceptId": "jc-wood-technology-back-of-a-tenon-saw",
   "questionText": "State the function of part labelled A on the saw.",
-  "stem": "The image on the right shows the base of the watch stand after it has been cut.\nThe image below shows the saw which has been used to cut the front corners of the base.",
+  "stem": "The image below shows the saw which has been used to cut the front corners of the base.",
   "questionFigureKey": "jc-wood-technology-2022-CL-paper-q1-c-ii",
   "questionFigureIncludesPrompt": false,
   "labelKey": [
@@ -12044,7 +12039,6 @@
    "Rotary cut",
    "Flat slicing"
   ],
-  "stem": "The image shows a table coaster.  The top is decorated with veneers cut in the design of a coffee cup.",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Image",

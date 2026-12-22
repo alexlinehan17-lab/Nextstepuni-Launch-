@@ -33,6 +33,32 @@
    "The image shows a table coaster.  The top is decorated with veneers cut in the design of a coffee cup."
   ]
  },
+ "stemPictures": {
+  "q1": [
+   "1"
+  ],
+  "q1c": [
+   "1c-base",
+   "1c"
+  ],
+  "q1d": [
+   "1d"
+  ],
+  "q2": [
+   "2"
+  ],
+  "q2b": [
+   "2b",
+   "2b-3d",
+   "2b"
+  ],
+  "q3b": [
+   "3b"
+  ],
+  "q4": [
+   "4"
+  ]
+ },
  "tickGrids": {
   "5": {
    "rows": [

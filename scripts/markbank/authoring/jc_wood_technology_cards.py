@@ -43,6 +43,14 @@ NOTE = 'The picture as the examination printed it, with its labels.'
 DPI = 200          # an answer picture's resolution: the scheme sketches in fine lines
 DARK = 120         # a tick pixel: every channel below this (the scheme's ticks are black)
 ASKS = re.compile(r'(Name|State|Give|List|Describe|Draw|Complete|Indicate|Use|Using|With)\b')
+# A sentence of a question's introduction that points at a picture ("The image shows a watch stand ...", "... as
+# shown.") or leans on one ("A pillar drill is to be used to drill these holes."). The sitting's stemPictures names,
+# for each such sentence of an introduction in order, the picture it is about, a list when it is about more than one
+# ("The battery powered tool below was used to shape this former.": the tool and the former), or null when it is
+# about none. A card that does not carry every picture a sentence names leaves the sentence out and keeps the
+# introduction's other printed sentences (the desk's rule, 22 Dec 2026: an introduction never points at a picture
+# the card does not show). Graphics' form, with the leaning sentence and the list added.
+POINTS = re.compile(r'\bshown\b|\bshows?\b|\bopposite\b|\bbelow\b|\babove\b|\bacross\b|\bth(?:is|ese)\b', re.I)
 
 
 def norm(text):
@@ -81,6 +89,29 @@ def scheme_forms(year):
 def found(text, forms):
     n = norm(text)
     return bool(n) and any(n in f for f in forms)
+
+
+def named(pic):
+    return [] if pic is None else [pic] if isinstance(pic, str) else list(pic)
+
+
+def carries(qs, spec, pic):
+    """The card shows the named picture: it carries it, or the same printed picture (same page and box) under
+    another name."""
+    one = qs['sources'][pic]
+    return any(s == pic or (qs['sources'][s]['p'], qs['sources'][s]['box']) == (one['p'], one['box'])
+               for s in spec.get('sources', []))
+
+
+def intro_lines(sit, qs, spec, key):
+    """The introduction's printed lines this card shows: each pointing sentence only where the card carries every
+    picture it names."""
+    lines, pics = sit['stems'][key], sit.get('stemPictures', {}).get(key, [])
+    pointing = [line for line in lines if POINTS.search(line)]
+    if len(pics) != len(pointing):
+        return lines
+    keep = {line for line, pic in zip(pointing, pics) if all(carries(qs, spec, one) for one in named(pic))}
+    return [line for line in lines if line not in pointing or line in keep]
 
 
 def fractions(box, w, h):
@@ -213,7 +244,18 @@ def build(year):
         qtext = '\n'.join(spec['text'])
         # The question's introduction first, then the part's own lead-in, each printed line kept (Wood is in
         # stemText.ts's stemKeepsPrintedBreaks since release 5).
-        stem = [line for key in spec.get('stem', []) for line in sit['stems'][key]]
+        for key in spec.get('stem', []):
+            pointing = [line for line in sit['stems'][key] if POINTS.search(line)]
+            pics = sit.get('stemPictures', {}).get(key, [])
+            if len(pics) != len(pointing):
+                refusals.append(f'{cid}: the introduction {key} has {len(pointing)} sentence(s) pointing at a picture; '
+                                f'name each in stemPictures ({len(pics)} named)')
+            for one in (one for pic in pics for one in named(pic)):
+                if one not in qs['sources']:
+                    refusals.append(f'{cid}: stemPictures names {one}, not a picture of Q{q}')
+        intro = {key: intro_lines(sit, qs, spec, key) for key in spec.get('stem', [])}
+        groups = [key for key in spec.get('stem', []) if intro[key]]
+        stem = [line for key in groups for line in intro[key]]
         for line in spec['text'] + stem:
             if not found(line.lstrip('• '), pforms):
                 refusals.append(f'{cid}: not in the paper: {line[:90]}')
@@ -286,8 +328,8 @@ def build(year):
                 'topicId': spec['topic'], 'conceptId': f'{SUBJECT}-{spec["concept"]}', 'questionText': qtext}
         if spec.get('choices'):
             card['questionChoices'] = spec['choices']
-        if spec.get('stem'):
-            card['stem'] = '\n\n'.join('\n'.join(sit['stems'][key]) for key in spec['stem'])
+        if groups:
+            card['stem'] = '\n\n'.join('\n'.join(intro[key]) for key in groups)
         if table:
             card['questionText'] = '\n'.join(line for row in spec['text'][lead:] for line in [row, *table])
             card['stem'] = '\n\n'.join(x for x in [card.get('stem'), '\n'.join(spec['text'][:lead])] if x)

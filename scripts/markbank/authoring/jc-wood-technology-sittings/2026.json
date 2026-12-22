@@ -46,6 +46,44 @@
    "The image shows a method of seasoning wood."
   ]
  },
+ "stemPictures": {
+  "q1": [
+   "1"
+  ],
+  "q1b": [
+   "1b"
+  ],
+  "q1c": [
+   "1c"
+  ],
+  "q1d": [
+   "1d"
+  ],
+  "q2": [
+   "2"
+  ],
+  "q2b": [
+   "2b"
+  ],
+  "q2c": [
+   "2c"
+  ],
+  "q2d": [
+   "2d"
+  ],
+  "q3": [
+   "3"
+  ],
+  "q3c": [
+   "3c"
+  ],
+  "q4": [
+   "4"
+  ],
+  "q4di": [
+   "4d-i"
+  ]
+ },
  "tickGrids": {
   "5": {
    "rows": [

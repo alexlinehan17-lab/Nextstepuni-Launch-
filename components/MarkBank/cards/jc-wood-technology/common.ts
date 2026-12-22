@@ -1718,7 +1718,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2025-cl-q1-d-i", topicId: "jc-wood-technology-1-7", conceptId: "jc-wood-technology-pillar-drill-advantage",
     section: "Q1", questionRef: "2025 CL Q1(d)(i)",
-    stem: "The image shows a toy boat which is made from scots pine.\n\nThe toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
+    stem: "The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
     questionText: "Give one advantage of using the pillar drill to drill the holes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -1761,7 +1761,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2025-cl-q1-d-ii", topicId: "jc-wood-technology-1-7", conceptId: "jc-wood-technology-parts-of-a-pillar-drill",
     section: "Q1", questionRef: "2025 CL Q1(d)(ii)",
-    stem: "The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
     questionText: "Name the parts of the pillar drill labelled A, B, and C.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -1786,7 +1785,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2025-cl-q1-d-iii", topicId: "jc-wood-technology-1-7", conceptId: "jc-wood-technology-pillar-drill-chuck",
     section: "Q1", questionRef: "2025 CL Q1(d)(iii)",
-    stem: "The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.",
     questionText: "State the function of the part labelled B on the pillar drill.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -2014,7 +2012,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2025-cl-q2-d-ii", topicId: "jc-wood-technology-1-7", conceptId: "jc-wood-technology-battery-powered-tools",
     section: "Q2", questionRef: "2025 CL Q2(d)(ii)",
-    stem: "The image on the right shows the former used to shape the laminate.\nThe battery powered tool below was used to shape this former.",
     questionText: "Give one advantage of using battery powered tools.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -2201,7 +2198,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2025-cl-q2-g-ii", topicId: "jc-wood-technology-1-7", conceptId: "jc-wood-technology-pozidriv-screws",
     section: "Q2", questionRef: "2025 CL Q2(g)(ii)",
-    stem: "The image on the right shows the assembly of the laminated frame to the base using screws.",
     questionText: "Give one advantage of using a pozidriv screw to assemble the clock.",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
@@ -2319,7 +2315,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2025-cl-q3-b", topicId: "jc-wood-technology-3-7", conceptId: "jc-wood-technology-native-irish-hardwoods",
     section: "Q3", questionRef: "2025 CL Q3(b)",
-    stem: "The image shows a napkin holder which is made from a native Irish hardwood.\nThe front includes an owl logo which has been carved into the wood.",
+    stem: "The front includes an owl logo which has been carved into the wood.",
     questionText: "Suggest a suitable native Irish hardwood for the napkin holder.\nGive one reason for your choice of hardwood.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -2626,7 +2622,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2025 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2025-cl-q4-b", topicId: "jc-wood-technology-1-7", conceptId: "jc-wood-technology-shaping-a-chamfer",
     section: "Q4", questionRef: "2025 CL Q4(b)",
-    stem: "A tool must be selected to make the edge moulding above.",
     questionText: "State the correct name for each of the tools below and give one advantage of using each tool to make the edge moulding.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -5679,7 +5674,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2022 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2022-cl-q1-c-ii", topicId: "jc-wood-technology-1-7", conceptId: "jc-wood-technology-back-of-a-tenon-saw",
     section: "Q1", questionRef: "2022 CL Q1(c)(ii)",
-    stem: "The image on the right shows the base of the watch stand after it has been cut.\nThe image below shows the saw which has been used to cut the front corners of the base.",
+    stem: "The image below shows the saw which has been used to cut the front corners of the base.",
     questionText: "State the function of part labelled A on the saw.",
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
@@ -6486,7 +6481,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Wood Technology 2022 Common Level — © State Examinations Commission.",
     id: "jc-wood-technology-2022-cl-q4-a-ii", topicId: "jc-wood-technology-3-11", conceptId: "jc-wood-technology-cutting-veneers",
     section: "Q4", questionRef: "2022 CL Q4(a)(ii)",
-    stem: "The image shows a table coaster.  The top is decorated with veneers cut in the design of a coffee cup.",
     questionText: "Veneer is cut from a tree log as shown.\nIdentify the cutting method shown using a tick (✓).\nRotary cut\nFlat slicing",
     questionChoices: ["Rotary cut","Flat slicing"],
     tariffModel: {"kind":"fixed"}, totalMarks: 1,

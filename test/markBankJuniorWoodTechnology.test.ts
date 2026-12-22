@@ -24,7 +24,7 @@ type Authored = {
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; questionFigureKey?: string;
   stem?: string; questionText: string; partChoices?: { part: string; options: string[] }[]; practiceNotes?: string[];
   labelKey?: { letter: string; meaning: string }[];
-  sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
+  sourceMaterial?: { title?: string; regions?: Region[] }; additionalSourceMaterials?: { title?: string; regions?: Region[] }[];
   rows?: { id: string; kind: string; marks: number; permittedMarks?: number[] }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string; lettersVisible?: string[] };
@@ -233,6 +233,60 @@ describe('Junior Cycle Wood Technology deck', () => {
       expect(edges[key], `${key}: run scripts/markbank/authoring/jc_wood_technology_edges.py`).toBeDefined();
       expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
     }
+  });
+
+  // An introduction never points at a picture the card does not show (the desk's rule, 22 Dec 2026). Each sitting's
+  // stemPictures names, for every sentence of an introduction that points at a picture or leans on one ("A pillar drill
+  // is to be used to drill these holes."), the picture it is about, or a list when it is about more than one; a card
+  // keeps the sentence only when it shows every picture named, or the same printed picture under another name. Nine
+  // cards open without one: none needs the picture to be answered, so no picture was added.
+  it('an introduction points only at a picture the card shows', () => {
+    type Src = { p: number; box: number[]; title: string };
+    type Spec = { q: number; parts: string[]; stem?: string[]; sources?: string[]; labels?: { source: string } };
+    const points = /\bshown\b|\bshows?\b|\bopposite\b|\bbelow\b|\babove\b|\bacross\b|\bth(?:is|ese)\b/i;
+    const byId = new Map(authored.map(card => [card.id, card]));
+    const cardId = (year: number, { q, parts }: Spec) => {
+      const joined = parts.length > 1 && parts.every(p => p.includes('-')) && new Set(parts.map(p => p.split('-')[0])).size === 1;
+      return `${SUBJECT}-${year}-cl-q${q}-${(joined ? [parts[0], ...parts.slice(1).map(p => p.split('-')[1])] : parts).join('-')}`;
+    };
+    let kept = 0;
+    const left = new Set<string>();
+    for (const year of Object.keys(SITTINGS).map(Number)) {
+      const sit = JSON.parse(readFileSync(resolve(ROOT, `scripts/markbank/authoring/${SUBJECT}-sittings/${year}.json`), 'utf8'));
+      for (const [key, lines] of Object.entries(sit.stems) as [string, string[]][]) {
+        const pointing = lines.filter(line => points.test(line));
+        expect((sit.stemPictures?.[key] ?? []).length, `${year} ${key}: name the picture of every pointing sentence`).toBe(pointing.length);
+      }
+      for (const spec of sit.cards as Spec[]) {
+        const card = byId.get(cardId(year, spec));
+        expect(card, cardId(year, spec)).toBeDefined();
+        const sources: Record<string, Src> = sit.questions[String(spec.q)].sources;
+        // What the card shows: every picture its sitting gives it, as a source picture or as its lettered question figure.
+        const titles = [card!.sourceMaterial, ...(card!.additionalSourceMaterials ?? [])].filter(Boolean).map(s => s!.title);
+        expect(titles, card!.id).toEqual((spec.sources ?? []).filter(s => s !== spec.labels?.source).map(s => sources[s].title));
+        if (spec.labels) expect(card!.questionFigureKey, card!.id).toBeTruthy();
+        const shown = (spec.sources ?? []).map(s => sources[s]);
+        const shows = (pic: string) => shown.some(s => s.p === sources[pic].p && String(s.box) === String(sources[pic].box));
+        const opens = (card!.stem ?? '').split('\n');
+        for (const key of spec.stem ?? []) {
+          const pics: (string | string[] | null)[] = sit.stemPictures?.[key] ?? [];
+          (sit.stems[key] as string[]).filter(line => points.test(line)).forEach((line, i) => {
+            const named = pics[i] === null ? [] : typeof pics[i] === 'string' ? [pics[i] as string] : pics[i] as string[];
+            const all = named.every(shows);
+            expect(opens.includes(line), `${card!.id}: "${line}" is about ${named.join(', ')}`).toBe(all);
+            if (all) kept++;
+            else left.add(card!.id.slice(SUBJECT.length + 1));
+          });
+        }
+      }
+    }
+    expect(kept).toBeGreaterThan(80);
+    expect([...left].sort()).toEqual(['2022-cl-q1-c-ii', '2022-cl-q4-a-ii', '2025-cl-q1-d-i', '2025-cl-q1-d-ii', '2025-cl-q1-d-iii',
+      '2025-cl-q2-d-ii', '2025-cl-q2-g-ii', '2025-cl-q3-b', '2025-cl-q4-b']);
+    expect(byId.get(`${SUBJECT}-2025-cl-q1-d-ii`)!.stem).toBeUndefined();
+    expect(byId.get(`${SUBJECT}-2022-cl-q1-c-ii`)!.stem).toBe('The image below shows the saw which has been used to cut the front corners of the base.');
+    expect(byId.get(`${SUBJECT}-2025-cl-q1-d-i`)!.stem)
+      .toBe('The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.');
   });
 
   // The specification's 38 learning outcomes are the topics (desk, 22 Dec 2026): jc-wood-technology-<strand>-<outcome>,

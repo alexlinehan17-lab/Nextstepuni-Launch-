@@ -40,6 +40,41 @@
    "The image on the right shows a woodwork joint being considered to joint the middle support to the top."
   ]
  },
+ "stemPictures": {
+  "q1": [
+   "1"
+  ],
+  "q1b": [
+   "1b"
+  ],
+  "q1c": [
+   "1c"
+  ],
+  "q2": [
+   "2"
+  ],
+  "q2c": [
+   "2c"
+  ],
+  "q3": [
+   "3"
+  ],
+  "q3c": [
+   "3c"
+  ],
+  "q3d": [
+   "3d"
+  ],
+  "q4": [
+   "4"
+  ],
+  "q4b": [
+   "4b"
+  ],
+  "q4c": [
+   "4c"
+  ]
+ },
  "tickGrids": {
   "9": {
    "rows": [
