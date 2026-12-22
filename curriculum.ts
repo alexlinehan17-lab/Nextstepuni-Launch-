@@ -13293,8 +13293,52 @@ export const CURRICULUM: CurriculumSubject[] = [
         "name": "2D Graphics",
         "subtopics": [
           {
-            "id": "jc-graphics-1-0",
-            "name": "2D Graphics"
+            "id": "jc-graphics-1-1",
+            "name": "Visualise the manipulation of 2D shapes"
+          },
+          {
+            "id": "jc-graphics-1-2",
+            "name": "Analyse graphical information for the planning of a 2D solution"
+          },
+          {
+            "id": "jc-graphics-1-3",
+            "name": "Derive 2D solutions using appropriate media"
+          },
+          {
+            "id": "jc-graphics-1-4",
+            "name": "Appreciate the role of 2D graphics in the creation of solutions"
+          },
+          {
+            "id": "jc-graphics-1-5",
+            "name": "Illustrate ideas using free-hand sketches to accurately communicate their thought process"
+          },
+          {
+            "id": "jc-graphics-1-6",
+            "name": "Apply their understanding of geometric principles to solve problems"
+          },
+          {
+            "id": "jc-graphics-1-7",
+            "name": "Interpret and create graphical representations of data/information"
+          },
+          {
+            "id": "jc-graphics-1-8",
+            "name": "Communicate the progression of ideas and thinking during the course of an activity using a variety of media"
+          },
+          {
+            "id": "jc-graphics-1-9",
+            "name": "Represent 3D information using 2D conventions"
+          },
+          {
+            "id": "jc-graphics-1-10",
+            "name": "Understand the properties of geometric shapes"
+          },
+          {
+            "id": "jc-graphics-1-11",
+            "name": "Appreciate the application of geometric constructions in the study of other areas"
+          },
+          {
+            "id": "jc-graphics-1-12",
+            "name": "Construct 2D solutions accurately in accordance with graphical conventions"
           }
         ]
       },
@@ -13303,8 +13347,56 @@ export const CURRICULUM: CurriculumSubject[] = [
         "name": "3D Graphics",
         "subtopics": [
           {
-            "id": "jc-graphics-2-0",
-            "name": "3D Graphics"
+            "id": "jc-graphics-2-1",
+            "name": "Visualise the manipulation of 3D objects"
+          },
+          {
+            "id": "jc-graphics-2-2",
+            "name": "Analyse graphical information for the planning of a 3D solution"
+          },
+          {
+            "id": "jc-graphics-2-3",
+            "name": "Derive 3D solutions using appropriate media"
+          },
+          {
+            "id": "jc-graphics-2-4",
+            "name": "Appreciate the role of 3D graphics in the creation of solutions"
+          },
+          {
+            "id": "jc-graphics-2-5",
+            "name": "Develop ideas using free-hand sketches and other media to accurately communicate the thought process"
+          },
+          {
+            "id": "jc-graphics-2-6",
+            "name": "Apply their understanding of 3D principles to solve problems"
+          },
+          {
+            "id": "jc-graphics-2-7",
+            "name": "Construct solutions to presented and/or defined problems"
+          },
+          {
+            "id": "jc-graphics-2-8",
+            "name": "Construct a 3D representation of an artefact or abstract idea using a variety of media and methods"
+          },
+          {
+            "id": "jc-graphics-2-9",
+            "name": "Communicate the progression of ideas/thinking during the course of an activity using a variety of media"
+          },
+          {
+            "id": "jc-graphics-2-10",
+            "name": "Understand the properties of geometric objects and surfaces"
+          },
+          {
+            "id": "jc-graphics-2-11",
+            "name": "Appreciate the application of geometric principles in the study of other areas"
+          },
+          {
+            "id": "jc-graphics-2-12",
+            "name": "Generate and develop design ideas using appropriate geometric principles and constructions"
+          },
+          {
+            "id": "jc-graphics-2-13",
+            "name": "Apply geometric principles to construct accurate 3D solutions in accordance with graphical conventions"
           }
         ]
       },
@@ -13313,8 +13405,52 @@ export const CURRICULUM: CurriculumSubject[] = [
         "name": "Applied Graphics",
         "subtopics": [
           {
-            "id": "jc-graphics-3-0",
-            "name": "Applied Graphics"
+            "id": "jc-graphics-3-1",
+            "name": "Recognise 2D and 3D features in everyday objects and artefacts"
+          },
+          {
+            "id": "jc-graphics-3-2",
+            "name": "Appreciate the hidden features of an object or an artefact necessary for its representation"
+          },
+          {
+            "id": "jc-graphics-3-3",
+            "name": "Demonstrate their spatial understanding by modelling and/or simulation"
+          },
+          {
+            "id": "jc-graphics-3-4",
+            "name": "Solve real-context and abstract problems using graphical techniques"
+          },
+          {
+            "id": "jc-graphics-3-5",
+            "name": "Analyse and evaluate both their own work, and the work of others"
+          },
+          {
+            "id": "jc-graphics-3-6",
+            "name": "Develop design ideas/solutions through modelling and prototyping using a variety of media"
+          },
+          {
+            "id": "jc-graphics-3-7",
+            "name": "Use computer-aided graphics to communicate design solutions effectively"
+          },
+          {
+            "id": "jc-graphics-3-8",
+            "name": "Represent graphically their approach to a design task"
+          },
+          {
+            "id": "jc-graphics-3-9",
+            "name": "Apply a variety of rendering and presentation techniques to enhance the communication of solutions"
+          },
+          {
+            "id": "jc-graphics-3-10",
+            "name": "Investigate and apply the principles of plane and descriptive geometries to create solutions"
+          },
+          {
+            "id": "jc-graphics-3-11",
+            "name": "Investigate how geometric principles and constructions found in the natural world have provided inspiration for human applications"
+          },
+          {
+            "id": "jc-graphics-3-12",
+            "name": "Develop an appropriate graphical representation of a solution to a contextual problem of their choice"
           }
         ]
       }

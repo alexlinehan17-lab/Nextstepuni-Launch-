@@ -505,7 +505,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "sections-of-a-cone",
    "about": "The sections of a right cone: the parabola, ellipse, circle and triangle, with the generator given.",
    "text": [
@@ -569,7 +569,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "elevation-of-a-right-cone",
    "about": "How a right cone appears in elevation.",
    "text": [
@@ -617,7 +617,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "plan-of-a-right-cone",
    "about": "How a right cone appears in plan.",
    "text": [
@@ -675,7 +675,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "axis-of-a-right-cone",
    "about": "The axis of a right cone and its base.",
    "text": [
@@ -735,7 +735,7 @@
     "q1c",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "centre-of-a-circle-and-arcs",
    "about": "Finding the centre of a circle, then arcs and lines to complete a design.",
    "text": [
@@ -792,7 +792,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-7",
    "concept": "approximate-area-on-a-grid",
    "about": "Estimating an area by counting squares.",
    "text": [
@@ -824,7 +824,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "auxiliary-elevation-true-shape",
    "about": "Projecting an auxiliary elevation to show the true shape of an inclined surface.",
    "text": [
@@ -879,7 +879,7 @@
    "parts": [
     "c"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-1-5",
    "concept": "freehand-sketch-elevation-and-plan",
    "about": "A freehand sketch of an elevation and plan from an isometric view.",
    "text": [
@@ -940,7 +940,7 @@
    "parts": [
     "d"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "matching-a-development-to-its-solid",
    "about": "Matching a surface development to the solid it folds into.",
    "text": [
@@ -978,7 +978,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-2-5",
    "concept": "freehand-pictorial-sketch-and-render",
    "about": "A freehand pictorial sketch from an elevation and plan, coloured or shaded.",
    "text": [
@@ -1024,7 +1024,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "dividing-a-line-into-equal-parts",
    "about": "Dividing a line into equal parts to complete a sign.",
    "text": [
@@ -1078,7 +1078,7 @@
    "stem": [
     "q3c"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "naming-regular-polygons",
    "about": "Naming a regular polygon by its sides.",
    "text": [
@@ -1106,7 +1106,7 @@
    "stem": [
     "q3c"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "angles-in-a-regular-polygon",
    "about": "An angle in a regular polygon.",
    "text": [
@@ -1131,7 +1131,7 @@
    "parts": [
     "d"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-7",
    "concept": "reading-measurements-on-a-tape",
    "about": "Reading measurements off a scale.",
    "text": [
@@ -1175,7 +1175,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "similar-figures-enlargement",
    "about": "Enlarging a figure with radiating lines.",
    "text": [
@@ -1224,7 +1224,7 @@
     "q3f",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "orthographic-views-and-true-shape",
    "about": "An elevation, a plan projected from it and an end view, and finding the surface that is not a true shape.",
    "text": [
@@ -1373,7 +1373,7 @@
    "stem": [
     "q4"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-1-5",
    "concept": "freehand-sketch-elevation",
    "about": "A well proportioned freehand sketch of an elevation from a pictorial view.",
    "text": [
@@ -1413,7 +1413,7 @@
    "stem": [
     "q4"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "counting-blocks-in-a-stack",
    "about": "Counting the blocks in a 3D stack, the hidden ones included.",
    "text": [
@@ -1443,7 +1443,7 @@
    "stem": [
     "q4"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "matching-a-plan-to-a-3d-image",
    "about": "Matching a plan view to a 3D image.",
    "text": [
@@ -1488,7 +1488,7 @@
     "q4d",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "tangents-and-points-of-contact",
    "about": "Points of contact between curves, and a circle drawn in contact with a curve.",
    "text": [
@@ -1542,7 +1542,7 @@
     "q4",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-8",
    "concept": "perspective-drawing",
    "about": "Completing a two-point perspective drawing.",
    "text": [
@@ -1601,7 +1601,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-1",
    "concept": "axial-symmetry",
    "about": "Constructing an axial symmetry in a line.",
    "text": [
@@ -1651,7 +1651,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "parabola-in-a-rectangle",
    "about": "Constructing a parabola in a rectangle.",
    "text": [
@@ -1710,7 +1710,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-1",
    "concept": "rotation-about-a-point",
    "about": "Rotating a figure about a point.",
    "text": [
@@ -1765,7 +1765,7 @@
     "q5d",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "end-view-and-indexing",
    "about": "Completing an end view from an elevation and plan, and indexing it.",
    "text": [
@@ -1816,7 +1816,7 @@
     "q5e",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "ellipse-arc-and-tangent",
    "about": "A semi-ellipse from its half minor axis and focal points, an arc through three points and a tangent from a point, in a logo.",
    "text": [

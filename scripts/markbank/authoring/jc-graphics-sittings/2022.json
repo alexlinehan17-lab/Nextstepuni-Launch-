@@ -508,7 +508,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "circle-terms",
    "about": "The parts of a circle: semicircle, diameter, chord, segment, sector and circumference.",
    "text": [
@@ -554,7 +554,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "bisecting-an-angle",
    "about": "Bisecting an angle to divide a sector into two equal parts.",
    "text": [
@@ -595,7 +595,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "degrees-in-a-circle",
    "about": "How many 60° sectors make a full circle.",
    "text": [
@@ -625,7 +625,7 @@
    "stem": [
     "q1c"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "centre-of-a-circle-and-arcs",
    "about": "Finding the centre of a circle, then the lines and the circle to complete a design.",
    "text": [
@@ -679,7 +679,7 @@
    "stem": [
     "q2a"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "naming-solids",
    "about": "Naming a cylinder, a cone, a pyramid and a hemisphere.",
    "text": [
@@ -719,7 +719,7 @@
    "stem": [
     "q2b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "elevation-of-a-sphere",
    "about": "How a sphere appears in elevation.",
    "text": [
@@ -769,7 +769,7 @@
    "stem": [
     "q2b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "plan-of-a-sphere",
    "about": "How a sphere appears in plan.",
    "text": [
@@ -829,7 +829,7 @@
    "stem": [
     "q2b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "isometric-view-of-a-sphere",
    "about": "How a sphere appears in an isometric view.",
    "text": [
@@ -890,7 +890,7 @@
    "stem": [
     "q2c"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-2-5",
    "concept": "freehand-sketch-of-a-solid-of-revolution",
    "about": "Sketching the solid made by revolving a flat shape about an axis, then shading or rendering it to look 3D.",
    "text": [
@@ -939,7 +939,7 @@
    "stem": [
     "q3"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-7",
    "concept": "shading-a-proportion",
    "about": "Shading a display to show a percentage.",
    "text": [
@@ -981,7 +981,7 @@
    "stem": [
     "q3"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "dividing-a-line-into-equal-parts",
    "about": "Dividing a line into five equal parts and drawing arcs through the divisions to complete a logo.",
    "text": [
@@ -1029,7 +1029,7 @@
    "stem": [
     "q3"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "logo-on-a-regular-hexagon",
    "about": "Constructing a regular hexagon on a line and drawing a symbol on it.",
    "text": [
@@ -1079,7 +1079,7 @@
     "q3",
     "q3d"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "indexing-and-true-length",
    "about": "Indexing an elevation from its plan, then finding the true length of a sloping edge.",
    "text": [
@@ -1132,7 +1132,7 @@
     "q3e",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "orthographic-views-and-true-shape",
    "about": "An elevation, a plan projected from it and an end view of an object, and the true shape of a sloping surface.",
    "text": [
@@ -1274,7 +1274,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-2-5",
    "concept": "freehand-pictorial-sketch-and-render",
    "about": "A freehand pictorial sketch of an object from its elevation and plan, coloured or shaded.",
    "text": [
@@ -1319,7 +1319,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "parts-of-a-cone",
    "about": "The apex, a generator and the base of a cone.",
    "text": [
@@ -1362,7 +1362,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "tangents-and-points-of-contact",
    "about": "Redrawing an outline from its dimensions with arcs joined by tangents, showing the points of contact.",
    "text": [
@@ -1413,7 +1413,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-1-5",
    "concept": "freehand-sketch-end-view",
    "about": "A well proportioned freehand sketch of an end view from a pictorial.",
    "text": [
@@ -1452,7 +1452,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-8",
    "concept": "oblique-drawing",
    "about": "Completing an oblique drawing from a 3D graphic.",
    "text": [
@@ -1495,7 +1495,7 @@
    "stem": [
     "q5c"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "parabola-in-a-rectangle",
    "about": "Constructing a parabola in a rectangle, then tangents from a point to a circle.",
    "text": [
@@ -1574,7 +1574,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-8",
    "concept": "axonometric-projection",
    "about": "Completing an isometric (axonometric) projection from an elevation and end view, with a curve plotted by points.",
    "text": [
@@ -1651,7 +1651,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "matching-orthographic-views-to-a-pictorial",
    "about": "Matching each orthographic view of an object to the arrow it is seen from.",
    "text": [
@@ -1691,7 +1691,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "parts-of-an-ellipse",
    "about": "The normal, a tangent, the minor axis and the minor circle of an ellipse.",
    "text": [
@@ -1732,7 +1732,7 @@
    "parts": [
     "c"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-13",
    "concept": "surface-development-of-a-cylinder",
    "about": "Developing the curved surface of a cylinder by dividing its circle and stepping out the divisions.",
    "text": [
@@ -1788,7 +1788,7 @@
     "q6d",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "tangent-to-an-ellipse",
    "about": "Drawing an ellipse from its axes, then finding its focal points and a tangent at a point on the curve.",
    "text": [

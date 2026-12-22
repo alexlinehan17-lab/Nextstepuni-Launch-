@@ -419,7 +419,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "types-of-triangle",
    "about": "Naming triangles by their sides and angles.",
    "text": [
@@ -477,7 +477,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-7",
    "concept": "measuring-angle-length-radius",
    "about": "Measuring an angle, a length and a radius with drawing instruments.",
    "text": [
@@ -523,7 +523,7 @@
    "stem": [
     "q1c"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "angles-of-a-triangle",
    "about": "The angles of a triangle add to 180°.",
    "text": [
@@ -561,7 +561,7 @@
    "stem": [
     "q1c"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "angle-in-a-semicircle",
    "about": "The angle in a semi-circle is a right angle.",
    "text": [
@@ -599,7 +599,7 @@
    "stem": [
     "q1c"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "area-of-a-triangle",
    "about": "The area of a triangle.",
    "text": [
@@ -637,7 +637,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "constructing-triangles-in-a-logo",
    "about": "Constructing triangles: bisecting an angle and a line, a semi-circle and a right-angled triangle.",
    "text": [
@@ -697,7 +697,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-1-5",
    "concept": "freehand-sketch-end-view",
    "about": "A freehand sketch of an end view from a picture.",
    "text": [
@@ -734,7 +734,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-1",
    "concept": "fitting-shapes-tetris",
    "about": "Seeing which shape completes an arrangement of blocks.",
    "text": [
@@ -776,7 +776,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "similar-figures-enlargement",
    "about": "Drawing a similar figure (an enlargement) from a new height.",
    "text": [
@@ -823,7 +823,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-8",
    "concept": "perspective-drawing",
    "about": "Completing a perspective drawing from its vanishing points.",
    "text": [
@@ -867,7 +867,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-7",
    "concept": "shading-a-proportion",
    "about": "Showing a percentage by shading part of a shape.",
    "text": [
@@ -904,7 +904,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "naming-truncated-solids",
    "about": "Naming truncated solids: prisms, a pyramid and a cylinder.",
    "text": [
@@ -965,7 +965,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-13",
    "concept": "surface-development-semi-cylinder",
    "about": "The surface development of a semi-cylinder.",
    "text": [
@@ -1017,7 +1017,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "projecting-a-curve-into-elevation",
    "about": "Projecting points of a curved surface from plan and end view into the elevation.",
    "text": [
@@ -1072,7 +1072,7 @@
     "q3e",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "orthographic-views-and-true-shape",
    "about": "Orthographic projection: elevation, plan and end view, and the true shape of an inclined surface.",
    "why": "One drawing: the plan is projected from the elevation, the end view from both, and the true shape of S from the views; Presentation is one mark for the whole question.",
@@ -1195,7 +1195,7 @@
    "stem": [
     "q4a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "circle-terms-diameter",
    "about": "Circle terms: the diameter.",
    "text": [
@@ -1234,7 +1234,7 @@
    "stem": [
     "q4a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "circle-terms-sector",
    "about": "Circle terms: a sector and the circumference.",
    "text": [
@@ -1273,7 +1273,7 @@
    "stem": [
     "q4a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "circle-terms-chord-bisector",
    "about": "Circle terms: the bisector of a chord passes through the centre.",
    "text": [
@@ -1312,7 +1312,7 @@
    "stem": [
     "q4a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "circle-terms-touching-circles",
    "about": "Circles touching externally: the distance between their centres.",
    "text": [
@@ -1348,7 +1348,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-2-5",
    "concept": "freehand-pictorial-sketch",
    "about": "A freehand pictorial sketch from an elevation and end view, coloured or shaded.",
    "text": [
@@ -1396,7 +1396,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "tangents-and-points-of-contact",
    "about": "Arcs and circles joined by tangents, with points of contact.",
    "text": [
@@ -1474,7 +1474,7 @@
     "q4d",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "ellipse-parabola-normal",
    "about": "The ellipse from its axes and focal points, a parabola from its vertex, and normals to the ellipse.",
    "why": "(ii)'s parabola, head and normals are drawn on the semi-ellipse that (i) draws; Presentation is one mark for the whole drawing.",
@@ -1620,7 +1620,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-1",
    "concept": "axial-symmetry",
    "about": "Axial symmetry in a line.",
    "text": [
@@ -1675,7 +1675,7 @@
     "q5b",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "dividing-a-line-into-equal-parts",
    "about": "Dividing a line into equal parts, and using the scale.",
    "why": "(ii)'s 400 ml level is read off the scale that (i) divides.",
@@ -1735,7 +1735,7 @@
     "q5c",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "indexing-plan-from-elevation",
    "about": "Indexing the corners of a plan from the elevation.",
    "text": [
@@ -1785,7 +1785,7 @@
    "stem": [
     "q5c"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "true-length-in-elevation",
    "about": "Which line of a pyramid is seen in true length in elevation.",
    "text": [
@@ -1815,7 +1815,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-1",
    "concept": "translation-and-rotation",
    "about": "Moving shapes to a new position: a translation and an arc.",
    "text": [
@@ -1892,7 +1892,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-8",
    "concept": "axonometric-projection",
    "about": "Axonometric (isometric) projection from an elevation and plan.",
    "text": [

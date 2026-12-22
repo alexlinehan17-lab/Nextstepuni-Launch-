@@ -427,7 +427,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "types-of-angle",
    "about": "Naming angles: acute, obtuse, reflex and supplementary.",
    "text": [
@@ -471,7 +471,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "naming-regular-polygons",
    "about": "Naming the regular polygon a design is based on.",
    "text": [
@@ -500,7 +500,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-7",
    "concept": "measuring-angle-length-radius",
    "about": "Measuring an angle, a length and a radius with drawing instruments.",
    "text": [
@@ -546,7 +546,7 @@
     "q1c",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "centre-of-a-circle-and-arcs",
    "about": "Finding the centre of a given circle, then completing a design of circles and lines from a picture.",
    "text": [
@@ -597,7 +597,7 @@
    "parts": [
     "d"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "circle-through-two-points",
    "about": "Placing a circle of a given size so that it passes through two points: the ball resting on its stand at P and Q.",
    "text": [
@@ -643,7 +643,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "matching-a-plan-to-a-3d-image",
    "about": "Picking the plan that matches a 3D arrangement of blocks.",
    "text": [
@@ -682,7 +682,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "counting-blocks-in-a-stack",
    "about": "Counting the blocks needed to complete a wall.",
    "text": [
@@ -710,7 +710,7 @@
    "parts": [
     "c"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-2-5",
    "concept": "freehand-pictorial-sketch-and-render",
    "about": "A freehand pictorial sketch of an object drawn from its elevation and plan, coloured or shaded.",
    "text": [
@@ -753,7 +753,7 @@
    "parts": [
     "d"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "similar-figures-enlargement",
    "about": "Enlarging a figure to a new length by radiating lines from a corner.",
    "text": [
@@ -812,7 +812,7 @@
    "stem": [
     "q3"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "dividing-a-line-into-equal-parts",
    "about": "Dividing a line into five equal parts and completing a panel from it, coloured or shaded.",
    "text": [
@@ -861,7 +861,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "parabola-in-a-rectangle",
    "about": "Drawing a parabola in a rectangle from its vertex.",
    "text": [
@@ -916,7 +916,7 @@
    "parts": [
     "c"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-13",
    "concept": "surface-development-of-a-square-prism",
    "about": "Completing the surface development of an open square-based prism, with its fold lines and the circle in one face.",
    "text": [
@@ -991,7 +991,7 @@
     "q3d",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "orthographic-views-and-true-shape",
    "about": "An elevation, a plan projected from it and an end view, and finding the surface that is a true shape in elevation.",
    "text": [
@@ -1126,7 +1126,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-1-5",
    "concept": "freehand-sketch-elevation",
    "about": "A well proportioned freehand sketch of the elevation of an object, looking in the direction of an arrow.",
    "text": [
@@ -1166,7 +1166,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "tangents-and-points-of-contact",
    "about": "Completing a bulb outline of arcs from its dimensions, finding an arc centre and the points of contact.",
    "text": [
@@ -1227,7 +1227,7 @@
    "parts": [
     "c"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-8",
    "concept": "perspective-drawing",
    "about": "Completing a two-point perspective drawing from its vanishing points.",
    "text": [
@@ -1266,7 +1266,7 @@
     "d-i",
     "d-ii"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "indexing-and-true-length",
    "about": "Indexing an elevation from its plan, then finding the true length of a sloping edge of a pyramid.",
    "text": [
@@ -1313,7 +1313,7 @@
    "parts": [
     "e"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-8",
    "concept": "axonometric-projection",
    "about": "Completing an isometric (axonometric) projection from an elevation and end view, with a curve carried across point by point.",
    "text": [
@@ -1398,7 +1398,7 @@
    "stem": [
     "q5"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "parts-of-an-ellipse",
    "about": "Naming the parts of an ellipse: the focal points, the major and minor axes and the minor circle.",
    "text": [
@@ -1464,7 +1464,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "enlarging-a-design-in-a-square",
    "about": "Enlarging a design drawn in a square by keeping its proportions in a bigger square.",
    "text": [
@@ -1516,7 +1516,7 @@
    "parts": [
     "c"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "circles-on-a-regular-hexagon",
    "about": "Locating circle centres on the corners of a regular hexagon and drawing the circles.",
    "text": [
@@ -1565,7 +1565,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "ellipse-tangent-and-normal",
    "about": "An ellipse from its major and minor axes, its focal points, tangents at two points and a normal, in a drawing of a submarine.",
    "text": [

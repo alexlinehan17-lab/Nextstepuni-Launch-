@@ -464,7 +464,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "circle-terms",
    "about": "Telling concentric from eccentric circles, radius from diameter, a quadrant from a segment and a tangent from a normal.",
    "text": [
@@ -505,7 +505,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "diameter-halves-a-circle",
    "about": "Whether a diameter divides a circle into two equal parts.",
    "text": [
@@ -541,7 +541,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "degrees-in-a-circle",
    "about": "The number of degrees in a full circle.",
    "text": [
@@ -577,7 +577,7 @@
    "stem": [
     "q1b"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "radius-and-diameter",
    "about": "How the radius and the diameter of a circle compare.",
    "text": [
@@ -614,7 +614,7 @@
    "stem": [
     "q1c"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-2-5",
    "concept": "freehand-sketch-of-a-solid-of-revolution",
    "about": "Sketching the solid made by revolving a flat shape about an axis (a hemisphere and a truncated cone), then rendering it to look 3D.",
    "text": [
@@ -659,7 +659,7 @@
    "parts": [
     "a"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-2-5",
    "concept": "freehand-pictorial-sketch-and-render",
    "about": "A freehand pictorial sketch of an object drawn from its elevation and plan, coloured or shaded.",
    "text": [
@@ -705,7 +705,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "similar-figures-enlargement",
    "about": "Enlarging a figure to a new length by radiating lines from a corner.",
    "text": [
@@ -757,7 +757,7 @@
    "stem": [
     "q2c"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "naming-regular-polygons",
    "about": "Naming the regular polygon in a design.",
    "text": [
@@ -786,7 +786,7 @@
     "q2c",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "tangents-and-points-of-contact",
    "about": "Redrawing a design of arcs and a hexagon from its dimensions, finding the arc centres and the points of contact.",
    "text": [
@@ -861,7 +861,7 @@
    "stem": [
     "q3"
    ],
-   "topic": "jc-graphics-3-0",
+   "topic": "jc-graphics-1-5",
    "concept": "freehand-sketch-elevation",
    "about": "A well proportioned freehand sketch of the elevation of an object, looking in the direction of an arrow.",
    "text": [
@@ -902,7 +902,7 @@
     "q3",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-1",
    "concept": "rotation-about-a-point",
    "about": "Rotating a shape about a point until a given point reaches a line.",
    "text": [
@@ -964,7 +964,7 @@
     "q3",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "parabola-in-a-rectangle",
    "about": "Constructing a parabola in a rectangle from its vertex.",
    "text": [
@@ -1018,7 +1018,7 @@
     "q3",
     "q3d"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-10",
    "concept": "naming-truncated-solids",
    "about": "Naming the solid an object is based on.",
    "text": [
@@ -1050,7 +1050,7 @@
     "q3d",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "completing-an-elevation-and-true-shape",
    "about": "Completing an elevation from a plan, then finding the true shape of an inclined surface.",
    "text": [
@@ -1102,7 +1102,7 @@
     "q3e",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-1-9",
    "concept": "orthographic-views-and-indexing",
    "about": "An elevation, a plan projected from it and an end view of an object, with points indexed in all three views.",
    "text": [
@@ -1223,7 +1223,7 @@
    "stem": [
     "q4"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "matching-orthographic-views-to-a-pictorial",
    "about": "Matching each orthographic view of an object to the arrow it is seen from.",
    "text": [
@@ -1268,7 +1268,7 @@
     "q4",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "dividing-a-line-into-equal-parts",
    "about": "Dividing a line into equal parts and completing a design of concentric circles from it.",
    "text": [
@@ -1318,7 +1318,7 @@
     "q4",
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-13",
    "concept": "surface-development-of-a-rectangular-prism",
    "about": "Completing the surface development of a box from its elevation and end view.",
    "text": [
@@ -1373,7 +1373,7 @@
    "stem": [
     "q4"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-10",
    "concept": "focal-radii-of-an-ellipse",
    "about": "What the sum of the focal radii of an ellipse is equal to.",
    "text": [
@@ -1411,7 +1411,7 @@
     "q4",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "tangent-to-an-ellipse",
    "about": "Constructing a tangent to an ellipse at a point on the curve, using its focal points.",
    "text": [
@@ -1462,7 +1462,7 @@
     "q4e",
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-12",
    "concept": "ellipse-from-minor-axis-and-foci",
    "about": "An ellipse from its minor axis and focal points, then a drawing completed around it from its dimensions, with a tangent to a circle.",
    "text": [
@@ -1588,7 +1588,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "plan-and-elevation-of-moved-objects",
    "about": "Showing objects in plan and elevation after they move to a new position.",
    "text": [
@@ -1662,7 +1662,7 @@
    "parts": [
     "b"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "counting-blocks-in-a-stack",
    "about": "Counting the boxes in a pictured stack.",
    "text": [
@@ -1691,7 +1691,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-1",
    "concept": "end-view-of-rotated-parts",
    "about": "Completing an end view to show parts rotated about points in plan.",
    "text": [
@@ -1748,7 +1748,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-1-0",
+   "topic": "jc-graphics-1-1",
    "concept": "axial-symmetry",
    "about": "Completing a design by axial symmetry in a line.",
    "text": [
@@ -1804,7 +1804,7 @@
    "stem": [
     "given"
    ],
-   "topic": "jc-graphics-2-0",
+   "topic": "jc-graphics-2-8",
    "concept": "perspective-drawing",
    "about": "Completing a two-point perspective drawing from its vanishing points and a 3D graphic.",
    "text": [
