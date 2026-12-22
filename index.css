@@ -204,14 +204,12 @@
    through --setup-orange and --setup-bg); the island's map keeps its own paper
    (journey/paper/paper.css). The study receipt is a ticket on --surface-paper since 3 Dec 2026. */
 :root {
-  --surface-room: #252721; /* the study room: the dark olive "ink" timer room and the mini timer */
-  /* What sits on the room's olive, the same in both themes (c-study.css, "the
-     study room": its lines stepped from the olive, the dark theme's inks, and
-     its own light main button). */
-  --room-raised: #2d2f29;
-  --room-sunken: #1c1d19;
-  --room-line: #3a3c35;
-  --room-line-2: #5c5e54;
+  /* The ink room and mini timer match the dark canvas in both themes. */
+  --surface-room: #181818;
+  --room-raised: #2c2c2c;
+  --room-sunken: #101010;
+  --room-line: #3a3a3a;
+  --room-line-2: #505050;
   --room-ink: #f5f5f5;
   --room-ink-2: #bbbbbb;
   --room-ink-3: #9a9a9a;
