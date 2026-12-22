@@ -539,6 +539,9 @@ describe('Journey Points: events in, ledger out', () => {
     await assertFails(deleteDoc(added));
     await assertFails(getDoc(added));
     await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ kind: 'bonus' })));
+    // Gifts and replays come only from the server (functions/src/journeyLedger.ts).
+    await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ kind: 'gift', ref: '', data: { jp: 1000, label: 'A gift' } })));
+    await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ kind: 'replay', ref: '', data: {} })));
     await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ jp: 500 })));
     await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ createdAt: 1 })));
     const bob = environment.authenticatedContext('bob', { auth_time: 1 }).firestore();

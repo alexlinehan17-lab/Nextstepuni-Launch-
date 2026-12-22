@@ -380,6 +380,39 @@ export const JOURNEY_EVENT_KINDS = [
   'shield-buy',
 ] as const;
 
+/**
+ * Kinds only the server may add; firestore.rules refuses them from the app.
+ *  - gift: points from Nextstepuni, one ledger line (data: { jp, label }). It adds to
+ *    the student's earned total and to nothing else: not the streak, not the week's
+ *    tallies, and not `jt`, which counts what the student's own study earned.
+ *  - replay: applies the student's waiting events (ones that failed), as they happened.
+ */
+export const JOURNEY_SERVER_KINDS = ['gift', 'replay'] as const;
+
+/** The most one gift can hold. */
+export const JOURNEY_GIFT_MAX = 5000;
+
+/** A gift as the one ledger line the student sees, or null when its figures cannot be used. */
+export function giftLine(data: Record<string, unknown>): LedgerLine | null {
+  const jp = typeof data.jp === 'number' && Number.isFinite(data.jp) ? Math.floor(data.jp) : 0;
+  const label = typeof data.label === 'string' ? data.label.trim().slice(0, 80) : '';
+  return jp >= 1 && jp <= JOURNEY_GIFT_MAX && label ? { label, jp } : null;
+}
+
+/**
+ * Which waiting events (ones whose trigger failed) can still be applied as they
+ * happened, oldest first. An event is left alone when a later one has already been
+ * applied (`lastAppliedMs`): the streak has moved past its day and the week's tallies
+ * past its week, and applying it would turn both back. It is also left alone when it
+ * is newer than `beforeMs`, because its own trigger may still be running.
+ */
+export function replayOrder(waiting: { id: string; ms: number }[], lastAppliedMs: number, beforeMs: number): string[] {
+  return waiting
+    .filter(event => event.ms > lastAppliedMs && event.ms <= beforeMs)
+    .sort((a, b) => a.ms - b.ms || a.id.localeCompare(b.id))
+    .map(event => event.id);
+}
+
 // ─── The streak ────────────────────────────────────────────────────────────
 
 export type DayStatus = 'kept' | 'rest' | 'covered' | 'missed' | 'pending' | 'open' | 'winback';
@@ -469,7 +502,7 @@ export function foldDay(
     ) {
       next.current = cp.broken.was + next.current;
       next.winBackMonth = monthOf(day);
-      next.broken = undefined;
+      delete next.broken;
       status = 'winback';
     } else if (next.current % shieldEvery === 0 && next.shields < shieldMax) {
       next.shields += 1;
@@ -494,7 +527,8 @@ export function foldDay(
   if (next.broken && status !== 'missed') {
     const since = daysBetween(next.broken.on, day);
     if (since > winBackDays || (since === winBackDays && status !== 'open' && status !== 'pending')) {
-      next.broken = undefined;
+      // Removed, never set to undefined: the database refuses to save undefined.
+      delete next.broken;
     }
   }
   return { cp: next, status, shieldEarned };
@@ -834,7 +868,7 @@ export function applyJourneyEvent(input: {
       const base = studyBlocksJp(num(log.sb), blocks);
       log.sb = num(log.sb) + blocks;
       log.sm = num(log.sm) + allowed;
-      state.ss[ref] = { d: day, s: startedAt, e: endedAt, m: allowed, st: seen?.st, p: 1 };
+      state.ss[ref] = { d: day, s: startedAt, e: endedAt, m: allowed, ...(seen?.st ? { st: seen.st } : {}), p: 1 };
       lines.push(
         base > 0
           ? { label: `${label}: ${allowed} min`, jp: base }
@@ -1184,12 +1218,22 @@ export function applyJourneyEvent(input: {
   const rush = lines.filter(line => line.rush).length;
   if (rush) state.wk.rf = num(state.wk.rf) + rush;
   state.js = num(state.js) + spent;
-  return {
+  // The trigger saves the state, the lines and what has paid exactly as returned,
+  // and the database refuses a document that holds `undefined` anywhere. On 22
+  // December 2026 two such values (a closed win-back window, and a session the
+  // server never saw start) had cost five students 31 events. So nothing leaves
+  // here with one: the copy below drops any key whose value is undefined.
+  return savable({
     state,
     paid: Object.keys(paidUpdates).length ? paidUpdates : undefined,
     lines,
     earned,
     spent,
     day: today,
-  };
+  });
+}
+
+/** A copy with no `undefined` anywhere inside, which the database can save. */
+function savable<T>(value: T): T {
+  return JSON.parse(JSON.stringify(value)) as T;
 }
