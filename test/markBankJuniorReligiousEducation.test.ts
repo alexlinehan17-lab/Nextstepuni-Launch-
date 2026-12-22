@@ -16,6 +16,7 @@ import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 import { CURRICULUM } from '../curriculum';
+import { rubricLanguage } from '../components/MarkBank/frenchRubric';
 
 const ROOT = resolve(__dirname, '..');
 type Band = { label: string; marks: number[]; guidance: string[] };
@@ -139,5 +140,9 @@ describe('Junior Cycle Religious Education deck', () => {
     const ids = new Set((subject?.strands ?? []).flatMap(strand => strand.subtopics.map(topic => topic.id)));
     expect([...ids].some(id => /-\d-0$/.test(id))).toBe(false);
     for (const card of authored) for (const topic of [card.topicId, ...(card.additionalTopicIds ?? [])]) expect(ids.has(topic), `${card.id} ${topic}`).toBe(true);
+  });
+  // The grid panel names the scheme by the card's own subject; without this line it fell back to "French".
+  it('the marking grid is named as the Religious Education scheme, never French', () => {
+    expect(rubricLanguage('jc-religious-education')).toBe('Religious Education');
   });
 });
