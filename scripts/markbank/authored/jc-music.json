@@ -6,7 +6,7 @@
   "level": "common",
   "section": "Q1",
   "questionRef": "2026 CL Q1(f)",
-  "topicId": "jc-music-0-0",
+  "topicId": "jc-music-3-10",
   "conceptId": "jc-music-describe-principle-music-property-rights-musician",
   "questionText": "Describe one principle of music property rights that a musician must consider before making a cover version of another artist’s original music.",
   "kind": "question",
@@ -18,7 +18,7 @@
    {
     "id": "q1-f-1",
     "kind": "criterion",
-    "verbatim": "Music Property Principle — Ask the original composer’s permission. Give credit to the original composer. Give a % of royalties to the original composer. Apply for a copyright license from the relevant collective agent/organisation. Music in the public domain",
+    "verbatim": "Music Property Principle —\nAsk the original composer’s permission.\nGive credit to the original composer.\nGive a % of royalties to the original composer.\nApply for a copyright license from the relevant collective agent/organisation.\nMusic in the public domain",
     "marks": 4,
     "permittedMarks": [
      0,
@@ -50,7 +50,7 @@
   "level": "common",
   "section": "Q2",
   "questionRef": "2026 CL Q2(c)",
-  "topicId": "jc-music-0-0",
+  "topicId": "jc-music-1-4",
   "conceptId": "jc-music-composing-insert-suitable-chord-symbols-six",
   "questionText": "Composing Task\nInsert suitable chord symbols in the six empty boxes provided.\nDo not repeat the same chord in adjacent boxes.\nDo not use Roman numerals.",
   "sourceMaterial": {
@@ -121,8 +121,7 @@
       null,
       null
      ]
-    },
-    "contextNote": "F or Dm\nAm=2m"
+    }
    },
    {
     "id": "q2-c-3",
@@ -147,8 +146,7 @@
       null,
       null
      ]
-    },
-    "contextNote": "B♭\nGm =2m, Dm=2m"
+    }
    },
    {
     "id": "q2-c-4",
@@ -163,8 +161,7 @@
       "Am",
       "Dm"
      ]
-    },
-    "contextNote": "F or Am or Dm"
+    }
    },
    {
     "id": "q2-c-5",
@@ -179,14 +176,13 @@
       "C7"
      ]
     },
-    "contextNote": "C or C7\nThe last two chords must be C or C7 and F.\nThese chords are still marked independently, therefore 5m each."
+    "contextNote": "The last two chords must be C or C7 and F.\nThese chords are still marked independently, therefore 5m each."
    },
    {
     "id": "q2-c-6",
     "kind": "point",
     "verbatim": "Box 6 — F",
-    "marks": 5,
-    "contextNote": "The last two chords must be C or C7 and F.\nThese chords are still marked independently, therefore 5m each."
+    "marks": 5
    }
   ],
   "schemePages": [
@@ -207,13 +203,362 @@
   }
  },
  {
+  "id": "jc-music-2026-cl-q3-b-i-ii-iii",
+  "subjectId": "jc-music",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)(i)–(iii)",
+  "topicId": "jc-music-1-5",
+  "conceptId": "jc-music-name-three-notes-score-page-these",
+  "questionText": "(i) Name the three notes at X on the score on page 12.\n(ii) These notes form the triad of\n(iii) This triad, written on the bass stave, is",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Score",
+   "title": "The score printed with Question 3 (page 12), its first three notes under X, and the choices printed for Question 3(b) (page 13)",
+   "pages": [
+    12,
+    13
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.092,
+      0.178,
+      0.916,
+      0.588
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.092,
+      0.089,
+      0.916,
+      0.715
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-b-i-ii-iii-1",
+    "kind": "point",
+    "verbatim": "Note 1 — F",
+    "marks": 1
+   },
+   {
+    "id": "q3-b-i-ii-iii-2",
+    "kind": "point",
+    "verbatim": "Note 2 — A",
+    "marks": 1
+   },
+   {
+    "id": "q3-b-i-ii-iii-3",
+    "kind": "point",
+    "verbatim": "Note 3 — C",
+    "marks": 1
+   },
+   {
+    "id": "q3-b-i-ii-iii-4",
+    "kind": "point",
+    "verbatim": "F major",
+    "marks": 3
+   },
+   {
+    "id": "q3-b-i-ii-iii-5",
+    "kind": "point",
+    "verbatim": "This triad, written on the bass stave, is",
+    "marks": 3,
+    "ask": true,
+    "contextNote": "The scheme prints its answer as a picture: its print is shown on this card."
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 1 is played once more for this part. The answer here can be read from the printed score."
+  ],
+  "figureKey": "jc-music-2026-CL-scheme-q3-b-i-b-ii-b-iii",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2026-cl-q3-f",
+  "subjectId": "jc-music",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(f)",
+  "topicId": "jc-music-1-5",
+  "conceptId": "jc-music-there-three-missing-time-signatures-score",
+  "questionText": "There are three missing time signatures on the score at X, Y and Z. Insert the top number to complete these time signatures.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Score",
+   "title": "The score printed for Question 3(f) to (h), with its missing time signatures at X, Y and Z (page 18)",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.101,
+      0.214,
+      0.907,
+      0.858
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-f-1",
+    "kind": "point",
+    "verbatim": "X — 4",
+    "marks": 4
+   },
+   {
+    "id": "q3-f-2",
+    "kind": "point",
+    "verbatim": "Y — 6",
+    "marks": 4
+   },
+   {
+    "id": "q3-f-3",
+    "kind": "point",
+    "verbatim": "Z — 5",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 5 is played three times while you follow this score for this part. The answer here can be read from the printed score."
+  ],
+  "figureKey": "jc-music-2026-CL-scheme-q3-f",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2026-cl-q3-g-ii-iii-iv-v",
+  "subjectId": "jc-music",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(g)(ii)–(v)",
+  "topicId": "jc-music-1-5",
+  "conceptId": "jc-music-insert-correct-term-symbol-boxes-below",
+  "questionText": "Insert the correct term or symbol in the boxes below to match the definitions (using the score on page 18). The first has been completed for you as an example.\nA tempo marking.\nGradually speeding up.\nPlay the notes one octave higher.\nGradually getting quieter.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Score",
+   "title": "The score printed for Question 3(f) to (h) (page 18), and the table of definitions printed for Question 3(g) (page 19)",
+   "pages": [
+    18,
+    19
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.101,
+      0.214,
+      0.907,
+      0.858
+     ]
+    },
+    {
+     "p": 19,
+     "r": [
+      0.131,
+      0.499,
+      0.917,
+      0.836
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-g-ii-iii-iv-v-1",
+    "kind": "point",
+    "verbatim": "A tempo marking.",
+    "marks": 2,
+    "ask": true,
+    "contextNote": "The scheme prints its answer as a picture: its print is shown on this card."
+   },
+   {
+    "id": "q3-g-ii-iii-iv-v-2",
+    "kind": "point",
+    "verbatim": "Gradually speeding up.",
+    "marks": 2,
+    "ask": true,
+    "contextNote": "The scheme prints its answer as a picture: its print is shown on this card."
+   },
+   {
+    "id": "q3-g-ii-iii-iv-v-3",
+    "kind": "point",
+    "verbatim": "Play the notes one octave higher.",
+    "marks": 2,
+    "ask": true,
+    "contextNote": "The scheme prints its answer as a picture: its print is shown on this card."
+   },
+   {
+    "id": "q3-g-ii-iii-iv-v-4",
+    "kind": "point",
+    "verbatim": "Gradually getting quieter.",
+    "marks": 2,
+    "ask": true,
+    "contextNote": "The scheme prints its answer as a picture: its print is shown on this card."
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 5 is played three times while you follow this score for this part. The answer here can be read from the printed score."
+  ],
+  "figureKey": "jc-music-2026-CL-scheme-q3-g-ii-g-iii-g-iv-g-v",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2026-cl-q3-h-i-ii",
+  "subjectId": "jc-music",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(h)(i)–(ii)",
+  "topicId": "jc-music-2-5",
+  "conceptId": "jc-music-identify-musical-challenge-musicians-would-have",
+  "questionText": "(i) Identify one musical challenge the musicians would have to consider when rehearsing this piece.\n(ii) Propose one way this challenge can be overcome/refined.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Score",
+   "title": "The score printed for Question 3(f) to (h), with its missing time signatures at X, Y and Z (page 18)",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.101,
+      0.214,
+      0.907,
+      0.858
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-h-i-ii-1",
+    "kind": "criterion",
+    "verbatim": "Musical challenge —\n• Pitch/ Rhythmic Accuracy\n• Technical control\no Intonation (tuning) of notes\no Control of sound production\no Technical security\n• Phrasing/Breathing/Expression/Dynamics/Articulation\n• Balance/blend of music.\n• Negotiating Changing time signatures.\n• Tempo Changes\n• Higher register / Long phrases\n• Maintaining fluency.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Up to 2 marks for accurate identification of a musical challenge.\nAny other valid answer"
+   },
+   {
+    "id": "q3-h-i-ii-2",
+    "kind": "criterion",
+    "verbatim": "One way this challenge can be overcome/refined —\n• Balance between the soloist and accompaniment.\n• Use a metronome for changing time signatures/tempo changes\n• Including the dynamics in the performance\n• Using a tuner/ tuning up before playing - Intonation of notes\n• Using a tuner/ tuning up before playing - Pitch Accuracy (intervals in melody)\n• Consider the articulation/ breathing points",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Refining the Music (saxophone soloist & orchestral accompaniment)\nAny other valid answer"
+   }
+  ],
+  "schemePages": [
+   18
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 5 is played once more for this part. The answer here can be read from the printed score."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
   "id": "jc-music-2026-cl-q5-c-i-ii",
   "subjectId": "jc-music",
   "year": 2026,
   "level": "common",
   "section": "Q5",
   "questionRef": "2026 CL Q5(c)(i)–(ii)",
-  "topicId": "jc-music-0-0",
+  "topicId": "jc-music-1-1",
   "conceptId": "jc-music-composing-compose-phrase-key-flat-major",
   "questionText": "Composing Task\n(i) Compose your own phrase in the key of B flat major in bars 5–8. End on the keynote/doh.\n(ii) Which brass instrument is best suited to the range of this melody?",
   "sourceMaterial": {
@@ -396,13 +741,68 @@
   ]
  },
  {
+  "id": "jc-music-2026-cl-q6-c-i",
+  "subjectId": "jc-music",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(c)(i)",
+  "topicId": "jc-music-3-9",
+  "conceptId": "jc-music-name-processing-effect-have-studied-describe",
+  "questionText": "Name a processing effect that you have studied and describe its effect on the music.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q6-c-i-1",
+    "kind": "criterion",
+    "verbatim": "Processing Effect — Name of Processing effect =1 mark",
+    "marks": 1,
+    "permittedMarks": [
+     0,
+     1
+    ]
+   },
+   {
+    "id": "q6-c-i-2",
+    "kind": "criterion",
+    "verbatim": "Description — Accurate description of the effect the processing has on the music for up to 3 marks.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   28
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 3 is played twice for this part. The scheme gives marks for naming a processing effect you have studied and describing its effect, so the answer here needs no recording."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
   "id": "jc-music-2026-cl-q6-c-ii",
   "subjectId": "jc-music",
   "year": 2026,
   "level": "common",
   "section": "Q6",
   "questionRef": "2026 CL Q6(c)(ii)",
-  "topicId": "jc-music-0-0",
+  "topicId": "jc-music-2-3",
   "conceptId": "jc-music-describe-way-adapted-existing-piece-music",
   "questionText": "Describe one way you adapted an existing piece of music.",
   "kind": "question",
@@ -428,6 +828,836 @@
   ],
   "schemePages": [
    28
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q1-f-i",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2025 CL Q1(f)(i)",
+  "topicId": "jc-music-1-3",
+  "conceptId": "jc-music-explain-term-improvisation",
+  "questionText": "Explain the term improvisation.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-f-i-1",
+    "kind": "criterion",
+    "verbatim": "Answer — Spontaneous musical creation/Playing music often based on an existing melodic or harmonic idea/Making music up on the spot",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Any valid answer\nFully correct explanations of term = 2\nSome merit = 1"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q1-f-ii-iii",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2025 CL Q1(f)(ii)–(iii)",
+  "topicId": "jc-music-1-3",
+  "conceptId": "jc-music-describe-musical-feature-harmonic-rhythmic-accompaniment",
+  "questionText": "(ii) Describe a musical feature of a harmonic or rhythmic accompaniment that you have composed.\n(iii) Describe how you recorded this accompaniment.",
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q1-f-ii-iii-1",
+    "kind": "criterion",
+    "verbatim": "Answer — Up to 4 marks for describing a musical feature that they composed.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "contextNote": "Any valid description.\nFully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1"
+   },
+   {
+    "id": "q1-f-ii-iii-2",
+    "kind": "criterion",
+    "verbatim": "Answer — Up to 2 marks for describing how they recorded their accompaniment.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Any valid description"
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q2-a-i-ii-iii-iv-v",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2025 CL Q2(a)(i)–(v)",
+  "topicId": "jc-music-1-5",
+  "conceptId": "jc-music-insert-missing-time-signature-score-letter",
+  "questionText": "(i) Insert the missing time signature on the score at X.\n(ii) What are the letter names of the three notes at Y (bar 5)?\n(iii) These three notes form the chord of\n(iv) Name one note on the score which is not part of the chord you chose in part (iii).\n(v) The small note before the crotchet is an example of",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Score",
+   "title": "The score printed with Question 2(a), its missing time signature at X and the three notes at Y (page 6), and the choices printed for parts (iv) and (v) (page 7)",
+   "pages": [
+    6,
+    7
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.092,
+      0.19,
+      0.916,
+      0.865
+     ]
+    },
+    {
+     "p": 7,
+     "r": [
+      0.092,
+      0.059,
+      0.916,
+      0.311
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 19,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q2-a-i-ii-iii-iv-v-1",
+    "kind": "criterion",
+    "verbatim": "X —\nIf written as ¾ = 4 marks\nIf only number 3 written = 2 marks",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   },
+   {
+    "id": "q2-a-i-ii-iii-iv-v-2",
+    "kind": "criterion",
+    "verbatim": "Y — Note 1: D Note 2: F# Note 3: A",
+    "marks": 7,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "contextNote": "7 marks (4,2,1)"
+   },
+   {
+    "id": "q2-a-i-ii-iii-iv-v-3",
+    "kind": "point",
+    "verbatim": "D major",
+    "marks": 4
+   },
+   {
+    "id": "q2-a-i-ii-iii-iv-v-4",
+    "kind": "point",
+    "verbatim": "Note name — G",
+    "marks": 2
+   },
+   {
+    "id": "q2-a-i-ii-iii-iv-v-5",
+    "kind": "point",
+    "verbatim": "Ornamentation",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 1 is played once only while you follow this score. The answer here can be read from the printed score."
+  ],
+  "figureKey": "jc-music-2025-CL-scheme-q2-a-i-a-ii-a-iii-a-iv-a-v",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q3-d",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(d)",
+  "topicId": "jc-music-1-14",
+  "conceptId": "jc-music-name-two-pieces-music-have-studied",
+  "questionText": "Name two pieces of music that you have studied that are similar in period and style by different composers from different countries.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-d-1",
+    "kind": "criterion",
+    "verbatim": "Composer 1: — Up to 2",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Must have two accurate composers and pieces of music from different countries for full marks.\nIf a band/artist is listed, the full band must be accredited as composers/songwriters of the piece of music to be awarded full marks."
+   },
+   {
+    "id": "q3-d-2",
+    "kind": "criterion",
+    "verbatim": "Piece of music: — Up to 2",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "q3-d-3",
+    "kind": "criterion",
+    "verbatim": "Composer 2: — Up to 2",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "q3-d-4",
+    "kind": "criterion",
+    "verbatim": "Piece of music: — Up to 2",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q3-e",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(e)",
+  "topicId": "jc-music-1-4",
+  "conceptId": "jc-music-composing-insert-suitable-chord-symbols-boxes",
+  "questionText": "Composing Task\nInsert suitable chord symbols in the boxes provided below to create cadences at X, Y and Z.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Score",
+   "title": "The melody printed for Question 3(e), with its empty chord boxes at X, Y and Z (page 14), and the chord bank grid in G major (page 15)",
+   "pages": [
+    14,
+    15
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.092,
+      0.131,
+      0.916,
+      0.819
+     ]
+    },
+    {
+     "p": 15,
+     "r": [
+      0.101,
+      0.086,
+      0.899,
+      0.398
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "question",
+  "totalMarks": 30,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q3-e-1",
+    "kind": "criterion",
+    "verbatim": "X —\nD or D7 – Em (Interrupted)\nV or V7 – vi (Interrupted)",
+    "marks": 10,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "contextNote": "Two accurate chords that correctly form a cadence.\n5 + 5\nBoth chords harmonise notes correctly but don’t form in a cadence due to one of the chords\n5 + 2 or v versa.\nBoth chords harmonise notes correctly but don’t form a cadence due to both chords\n2 + 2\nOne chord fully accurate and is capable of forming a cadence and other chord fully inaccurate\n5 + 0 or v versa.\nOne chord harmonises note but not capable of forming a cadence and other chord fully inaccurate\n2 + 0 or v versa.\nWhere root of chord is correct but suffix missing: 0 marks\nBm or iii= 1m\nF#o or viio = 0m\nN.B. Use of Roman Numerals\nDue to the nature of the Harmony composition task in 2025, and the strong musical connection between describing cadences using Roman numerals, Roman numerals will be accepted for full marks\nRoman numeral notation must be completely accurate:\nUpper case for major chords (I, IV, V)\nLower case for minor chords (ii, iii, vi)."
+   },
+   {
+    "id": "q3-e-2",
+    "kind": "criterion",
+    "verbatim": "Y —\nC – G (Plagal)\nIV – I (Plagal)\nC, Am or Em – D (Imperfect)\nIV, ii or vi – V (Imperfect)",
+    "marks": 10,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "id": "q3-e-3",
+    "kind": "criterion",
+    "verbatim": "Z —\nD or D7 – G (Perfect)\nV or V7 – I (Perfect)\nD or D7 – Em (Interrupted)\nV or V7 – vi (Interrupted)",
+    "marks": 10,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "practiceNotes": [
+   "X, Y and Z are the three cadences the score marks, two chord boxes each. Mark each cadence out of 10 with the scheme's notes under X, which give marks chord by chord."
+  ],
+  "figureKey": "jc-music-2025-CL-scheme-q3-e",
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q4-a-i",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2025 CL Q4(a)(i)",
+  "topicId": "jc-music-2-7",
+  "conceptId": "jc-music-explain-term-found-sounds",
+  "questionText": "Explain the term ‘found sounds’.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-a-i-1",
+    "kind": "criterion",
+    "verbatim": "Answer —\nFound sounds are everyday sounds used by a composer in a piece of music.\nSounds created from everyday objects and not musical instruments or voices.",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Any valid answer\nFully correct explanations of term = 2\nSome merit = 1"
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 1 is played three times for part (a). The scheme's answer explains the term without the excerpt, so the answer here needs no recording."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q4-c",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2025 CL Q4(c)",
+  "topicId": "jc-music-3-9",
+  "conceptId": "jc-music-name-processing-effect-have-studied-describe",
+  "questionText": "Name a processing effect that you have studied and describe its effect on the music.",
+  "kind": "question",
+  "totalMarks": 7,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q4-c-1",
+    "kind": "criterion",
+    "verbatim": "Processing Effect — Any valid processing effect",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     3
+    ]
+   },
+   {
+    "id": "q4-c-2",
+    "kind": "criterion",
+    "verbatim": "Description — Description must match Processing Effect.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "contextNote": "Fully correct = 4\nNot fully correct = 3\nGeneral statement =2\nSome merit = 1"
+   }
+  ],
+  "schemePages": [
+   19
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 3 is played once only for this part. The scheme gives marks for naming a processing effect you have studied and describing its effect, so the answer here needs no recording."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q4-e",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2025 CL Q4(e)",
+  "topicId": "jc-music-1-1",
+  "conceptId": "jc-music-composing-compose-melody-key-major-end",
+  "questionText": "Composing Task\nCompose a melody in the key of D major. End on the keynote/doh.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Score",
+   "title": "The four empty bars in D major printed for Question 4(e)",
+   "pages": [
+    19
+   ],
+   "regions": [
+    {
+     "p": 19,
+     "r": [
+      0.092,
+      0.22,
+      0.916,
+      0.439
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Music 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The score this question is about, as the examination printed it."
+  },
+  "kind": "rubric",
+  "totalMarks": 28,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "melody",
+     "label": "Quality of melody and rhythm",
+     "maxMarks": 28,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+     ],
+     "guidance": [
+      "Clarifications",
+      "1. Melodies must be excellent in all respects (shape, flow, sense of direction) to be considered in the top band.",
+      "2. A minor error in rhythm does not imply a melody cannot be in the excellent band.",
+      "Following on from this;",
+      "a) Melodies that do not end on doh cannot be considered as excellent (sense of direction not excellent) and cannot be in the top band.",
+      "b) Melodies that have a limited range cannot be considered as excellent (sense of shape and sense of direction not excellent) and so cannot be in the top band.",
+      "c) Descriptors must be married to find the correct band and the correct place in the band."
+     ],
+     "bands": [
+      {
+       "label": "Excellent direction, shape and sense of key in melody.",
+       "marks": [
+        25,
+        26,
+        27,
+        28
+       ],
+       "guidance": [
+        "Excellent rhythm and flow"
+       ]
+      },
+      {
+       "label": "Very good direction, shape and sense of key in melody.",
+       "marks": [
+        20,
+        21,
+        22,
+        23,
+        24
+       ],
+       "guidance": [
+        "Very good rhythm and flow"
+       ]
+      },
+      {
+       "label": "Good direction, shape and sense of key in melody.",
+       "marks": [
+        15,
+        16,
+        17,
+        18,
+        19
+       ],
+       "guidance": [
+        "Good rhythm and flow."
+       ]
+      },
+      {
+       "label": "Fair direction, shape and sense of key in melody.",
+       "marks": [
+        10,
+        11,
+        12,
+        13,
+        14
+       ],
+       "guidance": [
+        "Fair rhythm and flow"
+       ]
+      },
+      {
+       "label": "Poor direction, shape and sense of key in melody.",
+       "marks": [
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "guidance": [
+        "Poor rhythm and flow."
+       ]
+      },
+      {
+       "label": "Very poor direction, shape and sense of key in melody.",
+       "marks": [
+        0,
+        1,
+        2,
+        3,
+        4
+       ],
+       "guidance": [
+        "Very poor rhythm and flow.",
+        "Little or no attempt, erratic melodic shape."
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Play or sing your four bars, then place them in the band whose descriptions fit them, and at a mark inside it."
+   ]
+  },
+  "schemePages": [
+   20
+  ]
+ },
+ {
+  "id": "jc-music-2025-cl-q5-a-i",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2025 CL Q5(a)(i)",
+  "topicId": "jc-music-2-6",
+  "conceptId": "jc-music-accompaniment-song-based-ostinato-explain-term",
+  "questionText": "The accompaniment in this song is based on an ostinato. Explain this term.",
+  "kind": "question",
+  "totalMarks": 2,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-a-i-1",
+    "kind": "criterion",
+    "verbatim": "Answer — A repeated pattern that is maintained continually through a piece of music",
+    "marks": 2,
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ],
+    "contextNote": "Reference to excerpt not needed for full marks\nAny valid answer\nFully correct explanations of term = 2\nSome merit = 1"
+   }
+  ],
+  "schemePages": [
+   21
+  ],
+  "practiceNotes": [
+   "In the exam, Excerpt 1 is played three times for part (a). The scheme says reference to the excerpt is not needed for full marks, so the answer here needs no recording."
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q5-c-i",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2025 CL Q5(c)(i)",
+  "topicId": "jc-music-2-10",
+  "conceptId": "jc-music-all-artists-question-winners-nominees-award",
+  "questionText": "All of the artists in this question were winners or nominees of an award in the RTÉ Choice Music Prize Competition.\nDescribe two musical features that you feel are important in a song to make it worthy of winning this award.",
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-c-i-1",
+    "kind": "criterion",
+    "verbatim": "Feature 1: — Any valid answer",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "contextNote": "Answer could include description of\n• Balance\n• Intonation/tuning\n• Diction\n• Use of pitches/rhythms\n• Use of dynamics\n• Processing effects\n• Structure of the song\nJust stating a feature with no description= 2 marks\nReference to lyrics = 2 marks\nReference to mood = 1 mark"
+   },
+   {
+    "id": "q5-c-i-2",
+    "kind": "criterion",
+    "verbatim": "Feature 2: — Any valid answer",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   23
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-22"
+  }
+ },
+ {
+  "id": "jc-music-2025-cl-q5-c-ii",
+  "subjectId": "jc-music",
+  "year": 2025,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2025 CL Q5(c)(ii)",
+  "topicId": "jc-music-3-11",
+  "conceptId": "jc-music-give-account-time-allocated-irish-artists",
+  "questionText": "Give an account of the time allocated to Irish artists and performers on a variety of local or national media.",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "q5-c-ii-1",
+    "kind": "criterion",
+    "verbatim": "Answer: — Must demonstrate an understanding of research that was undertaken as per L.O. for full marks.",
+    "marks": 4,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "contextNote": "Eg: Less Irish artists than International\nOnly one form of medie needed for full marks\nMedia includes but is not limited to (TV, Radio, Newspapers etc)"
+   }
+  ],
+  "schemePages": [
+   23
   ],
   "qa": {
    "gates": [

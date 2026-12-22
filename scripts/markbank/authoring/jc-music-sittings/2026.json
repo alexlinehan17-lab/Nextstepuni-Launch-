@@ -1,6 +1,6 @@
 {
  "year": 2026,
- "about": "Every printed part of the 2026 paper is on a card below or waits in the lane's LISTENING.md: a part waits when it is answered from a recorded excerpt (a score the student follows while it plays included).",
+ "about": "Every printed part of the 2026 paper is on a card below or waits in the lane's LISTENING.md. A part waits when any of its marks depend on what is heard; a part whose whole scheme answer can be read from what the paper prints (the score, a grid, a picture) is a card (desk ruling, 22 Dec 2026).",
  "sources": {
   "ignite": {
    "kind": "source-illustration",
@@ -38,6 +38,67 @@
     545,
     610
    ]
+  },
+  "triadX": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The score printed with Question 3 (page 12), its first three notes under X, and the choices printed for Question 3(b) (page 13)",
+   "p": 12,
+   "box": [
+    55,
+    150,
+    545,
+    495
+   ],
+   "more": [
+    {
+     "p": 13,
+     "box": [
+      55,
+      75,
+      545,
+      602
+     ]
+    }
+   ]
+  },
+  "excerpt5": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The score printed for Question 3(f) to (h), with its missing time signatures at X, Y and Z (page 18)",
+   "p": 18,
+   "box": [
+    60,
+    180,
+    540,
+    722
+   ]
+  },
+  "excerpt5g": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The score printed for Question 3(f) to (h) (page 18), and the table of definitions printed for Question 3(g) (page 19)",
+   "p": 18,
+   "box": [
+    60,
+    180,
+    540,
+    722
+   ],
+   "more": [
+    {
+     "p": 19,
+     "box": [
+      78,
+      420,
+      546,
+      704
+     ]
+    }
+   ]
   }
  },
  "cards": [
@@ -47,7 +108,7 @@
     "f"
    ],
    "kind": "question",
-   "topic": "0-0",
+   "topic": "3-10",
    "marks": 4,
    "schemePage": 7,
    "about": "Music property rights: what a musician must consider before recording a cover version.",
@@ -67,7 +128,13 @@
       4
      ],
      "openList": true,
-     "v": "Ask the original composer’s permission. Give credit to the original composer. Give a % of royalties to the original composer. Apply for a copyright license from the relevant collective agent/organisation. Music in the public domain",
+     "v": [
+      "Ask the original composer’s permission.",
+      "Give credit to the original composer.",
+      "Give a % of royalties to the original composer.",
+      "Apply for a copyright license from the relevant collective agent/organisation.",
+      "Music in the public domain"
+     ],
      "schemeNote": [
       "Up to 4 marks for accurate description",
       "Any other valid answer",
@@ -85,7 +152,7 @@
     "c"
    ],
    "kind": "question",
-   "topic": "0-0",
+   "topic": "1-4",
    "marks": 30,
    "schemePage": 9,
    "source": "ignite",
@@ -139,11 +206,7 @@
       2
      ],
      "claim": 1,
-     "per": 5,
-     "schemeNote": [
-      "F or Dm",
-      "Am=2m"
-     ]
+     "per": 5
     },
     {
      "t": "anyN",
@@ -159,11 +222,7 @@
       2
      ],
      "claim": 1,
-     "per": 5,
-     "schemeNote": [
-      "B♭",
-      "Gm =2m, Dm=2m"
-     ]
+     "per": 5
     },
     {
      "t": "anyN",
@@ -174,10 +233,7 @@
       "Dm"
      ],
      "claim": 1,
-     "per": 5,
-     "schemeNote": [
-      "F or Am or Dm"
-     ]
+     "per": 5
     },
     {
      "t": "anyN",
@@ -189,7 +245,6 @@
      "claim": 1,
      "per": 5,
      "schemeNote": [
-      "C or C7",
       "The last two chords must be C or C7 and F.",
       "These chords are still marked independently, therefore 5m each."
      ]
@@ -198,10 +253,249 @@
      "t": "point",
      "box": "Box 6",
      "v": "F",
-     "m": 5,
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b-i",
+    "b-ii",
+    "b-iii"
+   ],
+   "kind": "question",
+   "topic": "1-5",
+   "marks": 9,
+   "schemePage": 12,
+   "source": "triadX",
+   "about": "Reading a score: the three notes at X, the triad they form, and that triad on the bass stave.",
+   "joinReason": "(ii) and (iii) ask about the three notes named in (i): they cannot be answered without them.",
+   "question": [
+    "(i) Name the three notes at X on the score on page 12.",
+    "(ii) These notes form the triad of",
+    "(iii) This triad, written on the bass stave, is"
+   ],
+   "answerPicture": {
+    "p": 12,
+    "box": [
+     55,
+     78,
+     580,
+     648
+    ],
+    "alt": "The scheme's answers to Question 3(b): the notes F, A and C, F major ticked, and the second of the three bass-stave triads ticked."
+   },
+   "practice": [
+    "In the exam, Excerpt 1 is played once more for this part. The answer here can be read from the printed score."
+   ],
+   "rows": [
+    {
+     "t": "point",
+     "box": "Note 1",
+     "v": "F",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "box": "Note 2",
+     "v": "A",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "box": "Note 3",
+     "v": "C",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "F major",
+     "m": 3
+    },
+    {
+     "t": "ask",
+     "v": "This triad, written on the bass stave, is",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "topic": "1-5",
+   "marks": 12,
+   "schemePage": 17,
+   "source": "excerpt5",
+   "about": "Reading a score: the top numbers of the three missing time signatures at X, Y and Z.",
+   "question": [
+    "There are three missing time signatures on the score at X, Y and Z. Insert the top number to complete these time signatures."
+   ],
+   "answerPicture": {
+    "p": 17,
+    "box": [
+     45,
+     48,
+     590,
+     360
+    ],
+    "alt": "The scheme's answers to Question 3(f): 4 at X, 6 at Y and 5 at Z, each over 4."
+   },
+   "practice": [
+    "In the exam, Excerpt 5 is played three times while you follow this score for this part. The answer here can be read from the printed score."
+   ],
+   "rows": [
+    {
+     "t": "point",
+     "box": "X",
+     "v": "4",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "box": "Y",
+     "v": "6",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "box": "Z",
+     "v": "5",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "g-ii",
+    "g-iii",
+    "g-iv",
+    "g-v"
+   ],
+   "kind": "question",
+   "topic": "1-5",
+   "marks": 8,
+   "schemePage": 17,
+   "source": "excerpt5g",
+   "about": "Reading a score: the term or symbol it uses for four definitions.",
+   "joinReason": "(ii) to (v) are four rows of one table, answered from one score, under one instruction and one example.",
+   "question": [
+    "Insert the correct term or symbol in the boxes below to match the definitions (using the score on page 18). The first has been completed for you as an example.",
+    "A tempo marking.",
+    "Gradually speeding up.",
+    "Play the notes one octave higher.",
+    "Gradually getting quieter."
+   ],
+   "answerPicture": {
+    "p": 17,
+    "box": [
+     45,
+     365,
+     590,
+     685
+    ],
+    "alt": "The scheme's answers to Question 3(g): a crotchet = 72 or accel. for a tempo marking, accel. for gradually speeding up, 8va for one octave higher, and dim. or a closing hairpin for gradually getting quieter."
+   },
+   "practice": [
+    "In the exam, Excerpt 5 is played three times while you follow this score for this part. The answer here can be read from the printed score."
+   ],
+   "rows": [
+    {
+     "t": "ask",
+     "v": "A tempo marking.",
+     "m": 2
+    },
+    {
+     "t": "ask",
+     "v": "Gradually speeding up.",
+     "m": 2
+    },
+    {
+     "t": "ask",
+     "v": "Play the notes one octave higher.",
+     "m": 2
+    },
+    {
+     "t": "ask",
+     "v": "Gradually getting quieter.",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "h-i",
+    "h-ii"
+   ],
+   "kind": "question",
+   "topic": "2-5",
+   "marks": 4,
+   "schemePage": 18,
+   "source": "excerpt5",
+   "about": "Rehearsing this piece: one musical challenge, and one way to meet it.",
+   "joinReason": "(ii) asks how to overcome the challenge the student named in (i): it cannot be answered without (i).",
+   "question": [
+    "(i) Identify one musical challenge the musicians would have to consider when rehearsing this piece.",
+    "(ii) Propose one way this challenge can be overcome/refined."
+   ],
+   "practice": [
+    "In the exam, Excerpt 5 is played once more for this part. The answer here can be read from the printed score."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Musical challenge",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "openList": true,
+     "v": [
+      "• Pitch/ Rhythmic Accuracy",
+      "• Technical control",
+      "o Intonation (tuning) of notes",
+      "o Control of sound production",
+      "o Technical security",
+      "• Phrasing/Breathing/Expression/Dynamics/Articulation",
+      "• Balance/blend of music.",
+      "• Negotiating Changing time signatures.",
+      "• Tempo Changes",
+      "• Higher register / Long phrases",
+      "• Maintaining fluency."
+     ],
      "schemeNote": [
-      "The last two chords must be C or C7 and F.",
-      "These chords are still marked independently, therefore 5m each."
+      "Up to 2 marks for accurate identification of a musical challenge.",
+      "Any other valid answer"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "One way this challenge can be overcome/refined",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "openList": true,
+     "v": [
+      "• Balance between the soloist and accompaniment.",
+      "• Use a metronome for changing time signatures/tempo changes",
+      "• Including the dynamics in the performance",
+      "• Using a tuner/ tuning up before playing - Intonation of notes",
+      "• Using a tuner/ tuning up before playing - Pitch Accuracy (intervals in melody)",
+      "• Consider the articulation/ breathing points"
+     ],
+     "schemeNote": [
+      "Refining the Music (saxophone soloist & orchestral accompaniment)",
+      "Any other valid answer"
      ]
     }
    ]
@@ -213,7 +507,7 @@
     "c-ii"
    ],
    "kind": "rubric",
-   "topic": "0-0",
+   "topic": "1-1",
    "marks": 32,
    "schemePage": 24,
    "source": "phrase",
@@ -303,10 +597,51 @@
   {
    "q": 6,
    "parts": [
+    "c-i"
+   ],
+   "kind": "question",
+   "topic": "3-9",
+   "marks": 4,
+   "schemePage": 28,
+   "about": "Processing effects: one the student has studied, and what it does to the music.",
+   "question": [
+    "Name a processing effect that you have studied and describe its effect on the music."
+   ],
+   "practice": [
+    "In the exam, Excerpt 3 is played twice for this part. The scheme gives marks for naming a processing effect you have studied and describing its effect, so the answer here needs no recording."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Processing Effect",
+     "m": 1,
+     "steps": [
+      0,
+      1
+     ],
+     "v": "Name of Processing effect =1 mark"
+    },
+    {
+     "t": "criterion",
+     "head": "Description",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "v": "Accurate description of the effect the processing has on the music for up to 3 marks."
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
     "c-ii"
    ],
    "kind": "question",
-   "topic": "0-0",
+   "topic": "2-3",
    "marks": 4,
    "schemePage": 28,
    "about": "Adapting music: one way the student adapted an existing piece in class.",
@@ -343,7 +678,8 @@
    ],
    "marks": 6,
    "why": "listening",
-   "needs": "Excerpt 1, played three times; each sentence completed from the printed choice A. in harmony, B. a repeated note, C. a cappella"
+   "needs": "Excerpt 1, played three times; each sentence completed from the printed choice A. in harmony, B. a repeated note, C. a cappella",
+   "topic": "1-8"
   },
   {
    "parts": [
@@ -351,7 +687,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 1, played three times; one way the texture changes, written"
+   "needs": "Excerpt 1, played three times; one way the texture changes, written",
+   "topic": "1-8"
   },
   {
    "parts": [
@@ -359,7 +696,8 @@
    ],
    "marks": 9,
    "why": "listening",
-   "needs": "Excerpt 2, played twice; three motifs printed as notation, numbered 1, 2, 3 in the order heard"
+   "needs": "Excerpt 2, played twice; three motifs printed as notation, numbered 1, 2, 3 in the order heard",
+   "topic": "1-5"
   },
   {
    "parts": [
@@ -369,7 +707,8 @@
    ],
    "marks": 12,
    "why": "listening",
-   "needs": "Excerpt 3, played twice; one instrument named for each of three musical ideas printed as notation"
+   "needs": "Excerpt 3, played twice; one instrument named for each of three musical ideas printed as notation",
+   "topic": "2-9"
   },
   {
    "parts": [
@@ -377,7 +716,8 @@
    ],
    "marks": 2,
    "why": "listening",
-   "needs": "Excerpt 4, played three times; the change identified from the printed choice Tempo, Dynamics, Metre"
+   "needs": "Excerpt 4, played three times; the change identified from the printed choice Tempo, Dynamics, Metre",
+   "topic": "1-9"
   },
   {
    "parts": [
@@ -385,7 +725,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 4, played three times; the change described, written"
+   "needs": "Excerpt 4, played three times; the change described, written",
+   "topic": "1-9"
   },
   {
    "parts": [
@@ -393,7 +734,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 1, played twice; a printed choice of three voice pairings"
+   "needs": "Excerpt 1, played twice; a printed choice of three voice pairings",
+   "topic": "2-9"
   },
   {
    "parts": [
@@ -401,7 +743,8 @@
    ],
    "marks": 3,
    "why": "listening",
-   "needs": "Excerpt 1, played twice; a printed choice of sustained notes, canon, call and answer"
+   "needs": "Excerpt 1, played twice; a printed choice of sustained notes, canon, call and answer",
+   "topic": "1-8"
   },
   {
    "parts": [
@@ -409,7 +752,8 @@
    ],
    "marks": 3,
    "why": "listening",
-   "needs": "Excerpt 2, played three times; a printed choice of sustained notes, canon, call and answer"
+   "needs": "Excerpt 2, played three times; a printed choice of sustained notes, canon, call and answer",
+   "topic": "1-8"
   },
   {
    "parts": [
@@ -417,7 +761,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 2, played three times; one feature of a named voice type, written"
+   "needs": "Excerpt 2, played three times; one feature of a named voice type, written",
+   "topic": "2-9"
   },
   {
    "parts": [
@@ -425,7 +770,8 @@
    ],
    "marks": 32,
    "why": "listening",
-   "needs": "Excerpt 1, played three times, with the printed score (p12); eight melody notes written into bars 3 and 4"
+   "needs": "Excerpt 1, played three times, with the printed score (p12); eight melody notes written into bars 3 and 4",
+   "topic": "1-6"
   },
   {
    "parts": [
@@ -433,7 +779,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 2, played three times; one musical feature, written"
+   "needs": "Excerpt 2, played three times; one musical feature, written",
+   "topic": "1-8"
   },
   {
    "parts": [
@@ -441,7 +788,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 3, played three times; a feature that suggests a rainstorm ending, written"
+   "needs": "Excerpt 3, played three times; a feature that suggests a rainstorm ending, written",
+   "topic": "3-6"
   },
   {
    "parts": [
@@ -449,7 +797,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 3, played three times; a second such feature, written"
+   "needs": "Excerpt 3, played three times; a second such feature, written",
+   "topic": "3-6"
   },
   {
    "parts": [
@@ -457,7 +806,8 @@
    ],
    "marks": 12,
    "why": "listening",
-   "needs": "Excerpt 4, played three times, with the printed score (p16); four ticks where the chord changes"
+   "needs": "Excerpt 4, played three times, with the printed score (p16); four ticks where the chord changes",
+   "topic": "1-12"
   },
   {
    "parts": [
@@ -465,7 +815,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 4, played three times, with the score (p16) and chord bank grid (p17); the cadence at X"
+   "needs": "Excerpt 4, played three times, with the score (p16) and chord bank grid (p17); the cadence at X",
+   "topic": "2-8"
   },
   {
    "parts": [
@@ -476,7 +827,8 @@
    ],
    "marks": 12,
    "why": "listening",
-   "needs": "Excerpts 1 to 4, each played once only; the type of instrument from the printed choice Strings, Wind, Reed, Percussion"
+   "needs": "Excerpts 1 to 4, each played once only; the type of instrument from the printed choice Strings, Wind, Reed, Percussion",
+   "topic": "2-9"
   },
   {
    "parts": [
@@ -484,7 +836,8 @@
    ],
    "marks": 3,
    "why": "listening",
-   "needs": "Excerpt 5, played three times; the pulse from the printed choice 3 or 4"
+   "needs": "Excerpt 5, played three times; the pulse from the printed choice 3 or 4",
+   "topic": "1-9"
   },
   {
    "parts": [
@@ -492,7 +845,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 5, played three times; the singer’s entry from the printed choice upbeat, downbeat, backbeat"
+   "needs": "Excerpt 5, played three times; the singer’s entry from the printed choice upbeat, downbeat, backbeat",
+   "topic": "1-9"
   },
   {
    "parts": [
@@ -500,7 +854,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 6, played three times, with the printed graphic score; one way the music reflects it, written"
+   "needs": "Excerpt 6, played three times, with the printed graphic score; one way the music reflects it, written",
+   "topic": "1-5"
   },
   {
    "parts": [
@@ -508,7 +863,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 7 and Excerpt 8, played twice; a difference between them, written"
+   "needs": "Excerpt 7 and Excerpt 8, played twice; a difference between them, written",
+   "topic": "1-8"
   },
   {
    "parts": [
@@ -516,7 +872,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 7 and Excerpt 8, played twice; a second difference, written"
+   "needs": "Excerpt 7 and Excerpt 8, played twice; a second difference, written",
+   "topic": "1-8"
   },
   {
    "parts": [
@@ -524,7 +881,8 @@
    ],
    "marks": 3,
    "why": "listening",
-   "needs": "Excerpt 1, played three times; the form from the printed choice AABB, ABAB, AABA"
+   "needs": "Excerpt 1, played three times; the form from the printed choice AABB, ABAB, AABA",
+   "topic": "1-11"
   },
   {
    "parts": [
@@ -532,7 +890,8 @@
    ],
    "marks": 4,
    "why": "listening",
-   "needs": "Excerpt 1, played three times; its name from the printed choice unitary, ternary, binary"
+   "needs": "Excerpt 1, played three times; its name from the printed choice unitary, ternary, binary",
+   "topic": "1-11"
   },
   {
    "parts": [
@@ -540,7 +899,8 @@
    ],
    "marks": 6,
    "why": "listening",
-   "needs": "Excerpt 2, played twice; two rhythmic features, written"
+   "needs": "Excerpt 2, played twice; two rhythmic features, written",
+   "topic": "1-9"
   },
   {
    "parts": [
@@ -548,7 +908,8 @@
    ],
    "marks": 3,
    "why": "listening",
-   "needs": "Excerpt 1, played three times; the tonality of the introduction, major or minor"
+   "needs": "Excerpt 1, played three times; the tonality of the introduction, major or minor",
+   "topic": "2-8"
   },
   {
    "parts": [
@@ -556,7 +917,8 @@
    ],
    "marks": 3,
    "why": "listening",
-   "needs": "Excerpt 1, played three times; the bar of rhythm chosen from the printed options"
+   "needs": "Excerpt 1, played three times; the bar of rhythm chosen from the printed options",
+   "topic": "1-6"
   },
   {
    "parts": [
@@ -567,53 +929,8 @@
    ],
    "marks": 12,
    "why": "listening",
-   "needs": "Excerpt 2, played three times, with the printed lyrics; four statements ticked true or false"
-  },
-  {
-   "parts": [
-    "Q3(b)(i)",
-    "Q3(b)(ii)",
-    "Q3(b)(iii)"
-   ],
-   "marks": 9,
-   "why": "doubt",
-   "line": "The notes at X and their triad can be read from the printed score, but the paper plays Excerpt 1 once more for them."
-  },
-  {
-   "parts": [
-    "Q3(f)"
-   ],
-   "marks": 12,
-   "why": "doubt",
-   "line": "The three missing time signatures can be worked out from the printed score, but the paper says to listen while following it."
-  },
-  {
-   "parts": [
-    "Q3(g)(ii)",
-    "Q3(g)(iii)",
-    "Q3(g)(iv)",
-    "Q3(g)(v)"
-   ],
-   "marks": 8,
-   "why": "doubt",
-   "line": "Terms and symbols matched to definitions using the printed score, set while the excerpt is played."
-  },
-  {
-   "parts": [
-    "Q3(h)(i)",
-    "Q3(h)(ii)"
-   ],
-   "marks": 4,
-   "why": "doubt",
-   "line": "A rehearsal challenge in this piece and how to meet it: the score is printed, and Excerpt 5 is played once more for it."
-  },
-  {
-   "parts": [
-    "Q6(c)(i)"
-   ],
-   "marks": 4,
-   "why": "doubt",
-   "line": "A processing effect \"that you have studied\", asked of Excerpt 3, which is played twice and uses processing effects."
+   "needs": "Excerpt 2, played three times, with the printed lyrics; four statements ticked true or false",
+   "topic": "3-6"
   }
  ]
 }

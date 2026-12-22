@@ -45,7 +45,8 @@ BUILT = os.path.join(ROOT, 'components/MarkBank/cards/jc-music/common.ts')
 SITTINGS = os.path.join(HERE, 'jc-music-sittings')
 REVIEWED_AT = '2026-12-22'
 SEP = ' — '
-MANGLED = re.compile('[ƀ-ɏﬀ-ﬆ-�]')
+ASK_NOTE = 'The scheme prints its answer as a picture: its print is shown on this card.'
+MANGLED = re.compile('[\u0180-\u024f\ufb00-\ufb06\ufffd]')  # Latin Extended-B, ligatures, U+FFFD (a hyphen is not mangled)
 ATTRIBUTION = 'As printed in the SEC Junior Cycle Music {year} Common Level paper — © State Examinations Commission.'
 PRESENT = {
     'source-text': 'The printed material this question is about, exactly as the examination set it, cut where the questions begin.',
@@ -190,11 +191,29 @@ def build(year):
                     # "Fully correct = 4 marks ... Some merit = 1 mark"): the answer line's label is the paper's,
                     # the answers the scheme lists are the scheme's, and the student places themself 0 to the top.
                     head = lifted(r['head'], 'paper', f'{cid} answer label')
-                    v = lifted(r['v'], 'scheme', f'{cid} criterion')
-                    if r['steps'] != list(range(0, r['m'] + 1)):
-                        refusals.append(f'{cid}: steps {r["steps"]} are not 0 to {r["m"]}')
-                    row = {'id': rid, 'kind': 'criterion', 'verbatim': f'{head}{SEP}{v}', 'marks': r['m'],
+                    # The marks a student may claim, rising from 0 to the top: every mark between, or only the
+                    # marks the scheme prints (2025 Q2(a)(i) "If written as ¾ = 4 marks", "If only number 3
+                    # written = 2 marks": 0, 2 or 4). build-deck's tariff check reads them the same way.
+                    s = r['steps']
+                    if not s or s[0] != 0 or s[-1] != r['m'] or any(a >= b for a, b in zip(s, s[1:])):
+                        refusals.append(f'{cid}: steps {s} do not rise from 0 to {r["m"]}')
+                    if isinstance(r['v'], list):
+                        # A list the scheme prints one answer a line (2026 Q1(f), desk 22 Dec): the label on its own
+                        # line, then each answer on its own line; build-deck traces what follows the dash.
+                        v = '\n'.join(lifted(x, 'scheme', f'{cid} criterion') for x in r['v'])
+                        verbatim = f'{head}{SEP.rstrip()}\n{v}'
+                    else:
+                        verbatim = f"{head}{SEP}{lifted(r['v'], 'scheme', f'{cid} criterion')}"
+                    row = {'id': rid, 'kind': 'criterion', 'verbatim': verbatim, 'marks': r['m'],
                            'permittedMarks': r['steps']}
+                elif r['t'] == 'ask':
+                    # A part the scheme answers only in its picture (2026 Q3(g): the symbols it draws; Q3(b)(iii):
+                    # the triad it ticks): the row is the paper's own ask, the answer the scheme's print, shown as
+                    # the card's solution picture. build-deck checks the ask is the card's question text.
+                    if not c.get('answerPicture'):
+                        refusals.append(f'{cid}: an ask row needs the scheme picture that answers it')
+                    row = {'id': rid, 'kind': 'point', 'verbatim': lifted(r['v'], 'paper', f'{cid} ask'),
+                           'marks': r['m'], 'ask': True, 'contextNote': ASK_NOTE}
                 elif r['t'] == 'anyN':
                     opts = [lifted(o, 'scheme', f'{cid} option') for o in r['options']]
                     group = {'claimMax': r['claim'], 'perOption': r['per'], 'options': opts}
@@ -251,6 +270,13 @@ def build(year):
     by_ref = {P.ref(leaf): P.key(leaf) for leaf in census['leaves']}
     waiting, waiting_marks = [], 0
     for w in spec['waiting']:
+        # A waiting part is filed under the learning outcome it examines, as a card is, so Paper Trail tags
+        # every printed question from what it asks (jc/jc-music/learning-outcomes.md; 22 Dec 2026).
+        if not w.get('topic'):
+            refusals.append(f"waiting {w['parts'][0]}: no topic")
+        else:
+            for n in dict.fromkeys(int(re.match(r'Q(\d+)', r).group(1)) for r in w['parts']):
+                qtags.setdefault(n, []).append(f"{SUBJECT}-{w['topic']}")
         for r in w['parts']:
             if r not in by_ref:
                 refusals.append(f'waiting {r}: not a census leaf')
@@ -345,16 +371,20 @@ def update_tags(year, question_tags):
     return tags
 
 
+def curriculum_topics():
+    src = open(os.path.join(ROOT, 'curriculum.ts')).read()
+    return sorted(set(re.findall(r'"id": "(jc-music-\d+-\d+)"', src)), key=lambda t: [int(x) for x in t.split('-')[2:]])
+
+
 def update_filings(cards):
-    if os.path.exists(FILINGS):
-        fil = json.load(open(FILINGS))
-    else:
-        src = open(os.path.join(ROOT, 'curriculum.ts')).read()
-        topics = sorted(set(re.findall(r'"id": "(jc-music-\d+-\d+)"', src)), key=lambda t: [int(x) for x in t.split('-')[2:]])
-        fil = {'v': 1, 'subject': SUBJECT,
-               'headingSource': 'curriculum.ts jc-music outline (Junior Cycle Music: one placeholder heading until the specification is read)',
-               'groups': [{'id': f'{SUBJECT}-common', 'level': 'common', 'label': 'Common Level', 'topics': topics}],
-               'asks': {}}
+    fil = json.load(open(FILINGS)) if os.path.exists(FILINGS) else {'v': 1, 'subject': SUBJECT, 'asks': {}}
+    # The headings are the specification's 36 learning outcomes in its three strands, read into curriculum.ts on
+    # 22 Dec 2026 (jc/jc-music/learning-outcomes.md); the old placeholder heading is gone.
+    fil['headingSource'] = ('curriculum.ts jc-music outline (Junior Cycle Music specification: three strands, '
+                            '36 learning outcomes, as printed)')
+    fil['groups'] = [{'id': f'{SUBJECT}-common', 'level': 'common', 'label': 'Common Level', 'topics': curriculum_topics()}]
+    fil = {'v': fil['v'], 'subject': fil['subject'], 'headingSource': fil['headingSource'], 'groups': fil['groups'],
+           **{k: v for k, v in fil.items() if k not in ('v', 'subject', 'headingSource', 'groups')}}
     # File exactly the cards the deck build kept: run this script again after build-deck.mjs.
     built = set(re.findall(r'\bid: "([^"]+)"', open(BUILT).read())) if os.path.exists(BUILT) else set()
     years = {c['year'] for c in cards}
@@ -375,10 +405,15 @@ def main():
     check = '--check' in sys.argv
     crops = sys.argv[sys.argv.index('--crops') + 1] if '--crops' in sys.argv else None
     spec, cards, refusals, qtags, joins, waiting = build(year)
-    # Paper Trail tags every printed question (the groundwork entries of 2023 to 2025 tag all six); a question whose
-    # parts all wait keeps the subject's one heading, the only one curriculum.ts gives until the specification is read.
+    # Paper Trail tags every printed question from its cards and waiting parts; a question with neither is refused.
+    topics = curriculum_topics()
     for q in P.summary(year)['questions']:
-        qtags.setdefault(q['n'], [f'{SUBJECT}-0-0'])
+        if q['n'] not in qtags:
+            refusals.append(f"Q{q['n']}: no card or waiting part gives it a topic")
+    for n, ids in qtags.items():
+        for t in ids:
+            if t not in topics:
+                refusals.append(f'Q{n}: {t} is not a jc-music learning outcome in curriculum.ts')
     old = json.load(open(DECK)) if os.path.exists(DECK) else []
     keep = [c for c in old if c['year'] != year]
     deck = sorted(keep + cards, key=lambda c: (-c['year'], [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', c['id'])]))

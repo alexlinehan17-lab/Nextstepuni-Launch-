@@ -1,4 +1,30 @@
 {
+ "jc-music-2025-CL-scheme-q2-a-i-a-ii-a-iii-a-iv-a-v": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-CL-scheme-q2-a-i-a-ii-a-iii-a-iv-a-v.png",
+  "md5": "daaf38de058e78506dafe63e86c40023",
+  "alt": "The scheme's answers on the score: the time signature at X, the notes D, F# and A at Y, and D major ticked.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q2(a)(i)–(v)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 8,
+  "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2025-CL-scheme-q3-e": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2025-CL-scheme-q3-e.png",
+  "md5": "6c132cb4488f11f4bfa43613d79064cb",
+  "alt": "The scheme's chords for the cadences at X, Y and Z, with the cadence each pair makes.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2025 CL Q3(e)",
+  "year": 2025,
+  "level": "common",
+  "schemePage": 15,
+  "attribution": "SEC Junior Cycle Music 2025 Common Level marking scheme — © State Examinations Commission"
+ },
  "jc-music-2026-CL-scheme-q2-c": {
   "src": "/exam-figures/jc-music/markbank/jc-music-2026-CL-scheme-q2-c.png",
   "md5": "4a373058cfd8296606130100b8865337",
@@ -10,6 +36,45 @@
   "year": 2026,
   "level": "common",
   "schemePage": 9,
+  "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2026-CL-scheme-q3-b-i-b-ii-b-iii": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-CL-scheme-q3-b-i-b-ii-b-iii.png",
+  "md5": "a06fe142958a099112ee1892d5473af6",
+  "alt": "The scheme's answers to Question 3(b): the notes F, A and C, F major ticked, and the second of the three bass-stave triads ticked.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q3(b)(i)–(iii)",
+  "year": 2026,
+  "level": "common",
+  "schemePage": 12,
+  "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2026-CL-scheme-q3-f": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-CL-scheme-q3-f.png",
+  "md5": "70b57bb39dfc0901a770410c4157ad4c",
+  "alt": "The scheme's answers to Question 3(f): 4 at X, 6 at Y and 5 at Z, each over 4.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q3(f)",
+  "year": 2026,
+  "level": "common",
+  "schemePage": 17,
+  "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
+ },
+ "jc-music-2026-CL-scheme-q3-g-ii-g-iii-g-iv-g-v": {
+  "src": "/exam-figures/jc-music/markbank/jc-music-2026-CL-scheme-q3-g-ii-g-iii-g-iv-g-v.png",
+  "md5": "455803553cb5eb86021de565b0b4c842",
+  "alt": "The scheme's answers to Question 3(g): a crotchet = 72 or accel. for a tempo marking, accel. for gradually speeding up, 8va for one octave higher, and dim. or a closing hairpin for gradually getting quieter.",
+  "solution": true,
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 CL Q3(g)(ii)–(v)",
+  "year": 2026,
+  "level": "common",
+  "schemePage": 17,
   "attribution": "SEC Junior Cycle Music 2026 Common Level marking scheme — © State Examinations Commission"
  }
 }

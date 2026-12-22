@@ -29,6 +29,9 @@ import sys
 
 import fitz
 
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import glyph_ids as G  # noqa: E402
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 SUBJECT = 'jc-music'
 LEVEL = 'common'
@@ -71,26 +74,68 @@ def fold(text):
 def lines(year, level=LEVEL):
     """Every text line of the paper: (page, x, y, bold, text), in reading order."""
     out = []
+    glyphs = None
     with fitz.open(paper_path(year, level)) as doc:
         for pno, page in enumerate(doc, start=1):
-            for block in page.get_text('dict')['blocks']:
+            # 2025 draws its Calibri with no Unicode at all: each such glyph is read by its id (jc_music_glyphs.py),
+            # and an id the map does not name becomes U+FFFD, which every lift gate refuses. Other years: none.
+            unnamed = G.page_unnamed(page)
+            origin = G.page_glyphs(page) if unnamed else {}
+            if unnamed and glyphs is None:
+                import jc_music_glyphs
+                glyphs = jc_music_glyphs.load()
+
+            def char(ch):
+                key = (round(ch['origin'][0], 2), round(ch['origin'][1], 2))
+                hit = origin.get(key) if key in unnamed else None
+                if hit and hit[0] == 'Calibri':
+                    return glyphs.get(hit[1], '\ufffd')
+                return ch['c']
+
+            for block in page.get_text('rawdict')['blocks']:
                 for line in block.get('lines', []):
-                    spans = [s for s in line['spans'] if s['text'].strip()]
+                    texts = [''.join(char(ch) for ch in s['chars']) for s in line['spans']]
+                    spans = [s for s, t in zip(line['spans'], texts) if t.strip()]
                     if not spans:
                         continue
                     x, y = line['bbox'][0], line['bbox'][1]
                     if y > FOOTER_Y:
                         continue
-                    text = fold(''.join(s['text'] for s in line['spans']))
+                    text = fold(''.join(texts))
                     bold = bool(spans[0]['flags'] & 16 or 'Bold' in spans[0]['font'])
                     out.append((pno, round(x), round(y), bold, text))
     out.sort(key=lambda t: (t[0], t[2], t[1]))
     return out
 
 
+def cover_names(level=LEVEL):
+    """Cambria glyph id -> text, read off every cover whose text layer names its glyphs; an id is kept only when
+    every sighting agrees."""
+    folder = os.path.dirname(paper_path(2000, level))
+    seen = {}
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith(f'-{LEVEL_TOKEN[level]}-paper.pdf'):
+            continue
+        with fitz.open(os.path.join(folder, name)) as doc:
+            for sp in doc[0].get_texttrace():
+                if G.family(sp.get('font', '')) != 'Cambria':
+                    continue
+                for c in sp['chars']:
+                    if c[1] >= 0 and 0 <= c[0] < 0xFFFD:
+                        seen.setdefault(c[1], set()).add(chr(c[0]))
+    return {gid: next(iter(texts)) for gid, texts in seen.items() if len(texts) == 1}
+
+
 def cover_total(year, level=LEVEL):
     with fitz.open(paper_path(year, level)) as doc:
         m = COVER_TOTAL.search(fold(doc[0].get_text()))
+        if not m:
+            # 2022's cover draws its Cambria with no Unicode (the trace reads U+FFFD, rawdict "ʹͺͲ"); its glyph ids
+            # are the ones the 2023-2026 covers draw "280 marks" with, so each is read by its id, learnt from them.
+            names = cover_names(level)
+            text = ' '.join(''.join(names.get(c[1], '\ufffd') if c[0] == 0xFFFD else chr(c[0]) for c in sp['chars'])
+                            for sp in doc[0].get_texttrace())
+            m = COVER_TOTAL.search(fold(text))
     return int(m.group(1)) if m else None
 
 

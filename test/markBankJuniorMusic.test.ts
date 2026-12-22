@@ -4,10 +4,10 @@
  *
  * Junior Cycle Music in Mark Bank (jc/terminals/music.md, 22 Dec 2026).
  *
- * One Common Level paper a sitting, 280 marks, most of it answered from recorded excerpts. A part answered from the
- * page (a composing task, a question on the student's own work or knowledge) gets a card; a part that needs the
- * recording, or that mixes the printed score with an excerpt played for it, waits for its recording and is named in
- * the sitting file. The cards are written by scripts/markbank/authoring/jc_music_cards.py, which refuses any card
+ * One Common Level paper a sitting, 280 marks, most of it answered from recorded excerpts. A part whose whole scheme
+ * answer can be reached from what the paper prints (a composing task, a printed score to read, a question on the
+ * student's own work or knowledge) gets a card; a part with any mark that depends on what is heard waits for its
+ * recording and is named in the sitting file (the desk's ruling, 22 Dec 2026). The cards are written by scripts/markbank/authoring/jc_music_cards.py, which refuses any card
  * whose words are not the paper's or whose rows are not the scheme's, and any printed part that is neither carded
  * nor named as waiting; this pins what it wrote.
  */
@@ -30,7 +30,7 @@ type Authored = {
   stem?: string; rows?: AuthoredRow[]; rubric?: { system: string; criteria: Criterion[] }; figureKey?: string;
   sourceMaterial?: { regions?: Region[] };
 };
-type Waiting = { parts: string[]; marks: number; why: 'listening' | 'doubt' };
+type Waiting = { parts: string[]; marks: number; why: 'listening' | 'doubt'; topic: string };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-music.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-music.json'), 'utf8'));
 const sitting = (year: number): { waiting: Waiting[] } => JSON.parse(
@@ -38,7 +38,8 @@ const sitting = (year: number): { waiting: Waiting[] } => JSON.parse(
 
 // Marks carded per printed question (Q1 to Q6), and the marks of the parts that wait.
 const SITTINGS: Record<number, { cards: number; carded: number[]; listening: number; doubt: number }> = {
-  2026: { cards: 4, carded: [4, 30, 0, 0, 32, 4], listening: 173, doubt: 37 },
+  2026: { cards: 9, carded: [4, 30, 33, 0, 32, 8], listening: 173, doubt: 0 },
+  2025: { cards: 11, carded: [8, 19, 38, 37, 14, 0], listening: 164, doubt: 0 },
 };
 
 describe('Junior Cycle Music deck', () => {
@@ -93,13 +94,37 @@ describe('Junior Cycle Music deck', () => {
   });
 
   // A describe part the scheme marks by how full the answer is ("Fully correct = 4 marks ... Some merit = 1 mark")
-  // can be placed on any mark from 0 to its top.
+  // can be placed on any mark from 0 to its top. Two rows print only some marks, and only those can be claimed:
+  // 2025 Q2(a)(i) "If written as ¾ = 4 marks", "If only number 3 written = 2 marks"; 2025 Q4(c) names the
+  // processing effect for its 3 marks, with no part mark.
   it('every graded row carries the marks the scheme permits, and they reach its full marks', () => {
+    const GAPPED: Record<string, number[]> = {
+      'jc-music-2025-cl-q2-a-i-ii-iii-iv-v X': [0, 2, 4],
+      'jc-music-2025-cl-q4-c Processing Effect': [0, 3],
+    };
+    const seen: string[] = [];
     for (const card of authored) {
       for (const row of card.rows ?? []) {
-        if (row.permittedMarks) expect(row.permittedMarks, card.id).toEqual(Array.from({ length: (row.marks ?? 0) + 1 }, (_, i) => i));
+        if (!row.permittedMarks) continue;
+        const key = `${card.id} ${row.verbatim.split(/\s[—-]\s/)[0].trim()}`;
+        if (GAPPED[key]) {
+          seen.push(key);
+          expect(row.permittedMarks, key).toEqual(GAPPED[key]);
+        } else {
+          expect(row.permittedMarks, key).toEqual(Array.from({ length: (row.marks ?? 0) + 1 }, (_, i) => i));
+        }
       }
     }
+    expect(seen.sort()).toEqual(Object.keys(GAPPED).sort());
+  });
+
+  // 2025 Q4(e): the composed melody is placed in the scheme's six bands of 0 to 28.
+  it('2025 Q4(e) places the melody in bands that cover 0 to 28 once', () => {
+    const card = authored.find(c => c.id === 'jc-music-2025-cl-q4-e')!;
+    expect(card.rubric?.system).toBe('french');
+    const [melody] = card.rubric!.criteria;
+    expect(melody.maxMarks).toBe(28);
+    expect(melody.bands!.flatMap(band => band.marks).sort((a, b) => a - b)).toEqual(Array.from({ length: 29 }, (_, i) => i));
   });
 
   // No score is cut through its own print: jc_music_edges.py cuts every region out of the paper page and records what
@@ -120,8 +145,14 @@ describe('Junior Cycle Music deck', () => {
     const built = await loadCards('jc-music', 'common');
     const figures: Record<string, { src: string; md5: string; solution?: boolean }> = JSON.parse(
       readFileSync(resolve(ROOT, 'components/MarkBank/figures-jc-music.json'), 'utf8'));
-    expect(built.filter(card => 'figure' in card && card.figure).map(card => card.id)).toEqual(['jc-music-2026-cl-q2-c']);
-    expect(Object.keys(figures)).toEqual(['jc-music-2026-CL-scheme-q2-c']);
+    expect(built.filter(card => 'figure' in card && card.figure).map(card => card.id).sort()).toEqual([
+      'jc-music-2025-cl-q2-a-i-ii-iii-iv-v', 'jc-music-2025-cl-q3-e', 'jc-music-2026-cl-q2-c', 'jc-music-2026-cl-q3-b-i-ii-iii',
+      'jc-music-2026-cl-q3-f', 'jc-music-2026-cl-q3-g-ii-iii-iv-v',
+    ]);
+    expect(Object.keys(figures).sort()).toEqual([
+      'jc-music-2025-CL-scheme-q2-a-i-a-ii-a-iii-a-iv-a-v', 'jc-music-2025-CL-scheme-q3-e', 'jc-music-2026-CL-scheme-q2-c',
+      'jc-music-2026-CL-scheme-q3-b-i-b-ii-b-iii', 'jc-music-2026-CL-scheme-q3-f', 'jc-music-2026-CL-scheme-q3-g-ii-g-iii-g-iv-g-v',
+    ]);
     for (const [key, figure] of Object.entries(figures)) {
       expect(figure.solution, key).toBe(true);
       const bytes = readFileSync(resolve(ROOT, 'public', figure.src.replace(/^\//, '')));
@@ -129,7 +160,8 @@ describe('Junior Cycle Music deck', () => {
     }
   });
 
-  // curriculum.ts gives Junior Cycle Music one heading until its specification is read; every card files under it.
+  // Every card files under one of the specification's learning outcomes in curriculum.ts (three strands, 36
+  // outcomes), and so does every part that waits for its recording.
   it('every built card is the authored card, filed under a Music topic in the Topic Atlas', async () => {
     const built = await loadCards('jc-music', 'common');
     expect(built.map(card => card.id).sort()).toEqual(authored.map(card => card.id).sort());
@@ -138,6 +170,9 @@ describe('Junior Cycle Music deck', () => {
     for (const card of authored) {
       expect(ids.has(card.topicId), card.id).toBe(true);
       expect(filings.asks[card.id]?.[0], card.id).toEqual([card.topicId]);
+    }
+    for (const year of Object.keys(SITTINGS)) {
+      for (const w of sitting(Number(year)).waiting) expect(ids.has(`jc-music-${w.topic}`), `${year} ${w.parts[0]}`).toBe(true);
     }
   });
 
