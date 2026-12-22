@@ -618,19 +618,19 @@
     "refsHash": "4eb3afd95de2f819"
   },
   "jc-religious-education": {
-    "cards": 89,
-    "contentHash": "33258cb62fe92e86",
-    "coveragePct": 67.7,
-    "covered": 109,
+    "cards": 116,
+    "contentHash": "83d925784f0fa61f",
+    "coveragePct": 85.1,
+    "covered": 137,
     "excluded": 0,
     "leaves": 161,
-    "open": 52,
+    "open": 24,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "5584528b9f32e602"
     },
-    "refsHash": "56a365c57d966ab9"
+    "refsHash": "feea04dc3f060b79"
   },
   "jc-science": {
     "cards": 369,
