@@ -31,14 +31,19 @@ def key(year, region):
     return f"{year} p{region['p']} " + ','.join(f'{v:.3f}' for v in region['r'])
 
 
-def edge_ink(page, r):
+def edge_ink(page, r, holes=()):
     w, h = page.rect.width, page.rect.height
     clip = fitz.Rect(r[0] * w, r[1] * h, r[2] * w, r[3] * h)
-    pix = page.get_pixmap(matrix=fitz.Matrix(WIDTH / w, WIDTH / w), clip=clip, colorspace=fitz.csGRAY)
+    scale = WIDTH / w
+    pix = page.get_pixmap(matrix=fitz.Matrix(scale, scale), clip=clip, colorspace=fitz.csGRAY)
     cw, ch, data = pix.width, pix.height, pix.samples
+    # A hole (`h`) is drawn on the card as blank paper: its pixels are white, whatever the page prints there.
+    blank = [((hx0 * w - clip.x0) * scale, (hy0 * h - clip.y0) * scale, (hx1 * w - clip.x0) * scale,
+              (hy1 * h - clip.y0) * scale) for hx0, hy0, hx1, hy1 in holes]
 
     def count(xs, ys):
-        return sum(1 for x in xs for y in ys if data[y * pix.stride + x] < DARK)
+        return sum(1 for x in xs for y in ys if data[y * pix.stride + x] < DARK
+                   and not any(bx0 - 1 <= x <= bx1 + 1 and by0 - 1 <= y <= by1 + 1 for bx0, by0, bx1, by1 in blank))
     return {'top': count(range(cw), range(STRIP)), 'bottom': count(range(cw), range(ch - STRIP, ch)),
             'left': count(range(STRIP), range(ch)), 'right': count(range(cw - STRIP, cw), range(ch))}
 
@@ -71,7 +76,7 @@ def main():
                 continue
             if card['year'] not in papers:
                 papers[card['year']] = fitz.open(os.path.join(PAPERS, f"{card['year']}-cl-paper.pdf"))
-            ink = edge_ink(papers[card['year']][region['p'] - 1], region['r'])
+            ink = edge_ink(papers[card['year']][region['p'] - 1], region['r'], region.get('h', ()))
             receipt[k] = {'edges': {side: n for side, n in ink.items() if n}, 'fills': k in fills}
     receipt = dict(sorted(receipt.items()))
     with open(RECEIPT, 'w') as f:

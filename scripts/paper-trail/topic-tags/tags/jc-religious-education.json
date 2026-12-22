@@ -317,7 +317,8 @@
    },
    {
     "n": "3",
-    "primary": "jc-religious-education-2-3"
+    "primary": "jc-religious-education-2-3",
+    "secondary": "jc-religious-education-2-8"
    },
    {
     "n": "4",
@@ -326,12 +327,13 @@
    },
    {
     "n": "5",
-    "primary": "jc-religious-education-0-10"
+    "primary": "jc-religious-education-0-10",
+    "secondary": "jc-religious-education-0-1"
    },
    {
     "n": "6",
     "primary": "jc-religious-education-1-1",
-    "secondary": "jc-religious-education-0-5"
+    "secondary": "jc-religious-education-1-2"
    },
    {
     "n": "7",
@@ -348,17 +350,17 @@
    },
    {
     "n": "10",
-    "primary": "jc-religious-education-0-8"
+    "primary": "jc-religious-education-0-8",
+    "secondary": "jc-religious-education-1-2"
    },
    {
     "n": "11",
-    "primary": "jc-religious-education-0-6",
-    "secondary": "jc-religious-education-0-7"
+    "primary": "jc-religious-education-0-7"
    },
    {
     "n": "12",
-    "primary": "jc-religious-education-0-6",
-    "secondary": "jc-religious-education-0-7"
+    "primary": "jc-religious-education-0-7",
+    "secondary": "jc-religious-education-0-6"
    },
    {
     "n": "13",
@@ -371,7 +373,8 @@
    },
    {
     "n": "15",
-    "primary": "jc-religious-education-0-4"
+    "primary": "jc-religious-education-0-4",
+    "secondary": "jc-religious-education-1-8"
    }
   ]
  },
@@ -393,7 +396,8 @@
    },
    {
     "n": "3",
-    "primary": "jc-religious-education-2-3"
+    "primary": "jc-religious-education-2-3",
+    "secondary": "jc-religious-education-2-8"
    },
    {
     "n": "4",
@@ -402,12 +406,13 @@
    },
    {
     "n": "5",
-    "primary": "jc-religious-education-0-10"
+    "primary": "jc-religious-education-0-10",
+    "secondary": "jc-religious-education-0-1"
    },
    {
     "n": "6",
     "primary": "jc-religious-education-1-1",
-    "secondary": "jc-religious-education-0-5"
+    "secondary": "jc-religious-education-1-2"
    },
    {
     "n": "7",
@@ -424,17 +429,17 @@
    },
    {
     "n": "10",
-    "primary": "jc-religious-education-0-8"
+    "primary": "jc-religious-education-0-8",
+    "secondary": "jc-religious-education-1-2"
    },
    {
     "n": "11",
-    "primary": "jc-religious-education-0-6",
-    "secondary": "jc-religious-education-0-7"
+    "primary": "jc-religious-education-0-7"
    },
    {
     "n": "12",
-    "primary": "jc-religious-education-0-6",
-    "secondary": "jc-religious-education-0-7"
+    "primary": "jc-religious-education-0-7",
+    "secondary": "jc-religious-education-0-6"
    },
    {
     "n": "13",
@@ -447,7 +452,8 @@
    },
    {
     "n": "15",
-    "primary": "jc-religious-education-0-4"
+    "primary": "jc-religious-education-0-4",
+    "secondary": "jc-religious-education-1-8"
    }
   ]
  },

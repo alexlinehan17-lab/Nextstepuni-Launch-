@@ -35,6 +35,7 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2026: { cards: 28, questions: [26, 22, 32, 20, 20, 23, 18, 33, 24, 22, 14, 32, 26, 15, 33] },
   2025: { cards: 30, questions: [22, 27, 24, 24, 23, 15, 25, 19, 35, 26, 22, 15, 15, 33, 35] },
+  2024: { cards: 31, questions: [8, 20, 35, 16, 41, 24, 32, 20, 8, 36, 20, 23, 41, 16, 20] },
 };
 
 describe('Junior Cycle Religious Education deck', () => {
@@ -79,7 +80,7 @@ describe('Junior Cycle Religious Education deck', () => {
     const matching = authored.flatMap(card => (card.rows ?? []).filter(row => row.kind === 'anyN').map(row => ({ card, row })));
     expect(matching.map(({ card }) => card.id.replace('jc-religious-education-', ''))).toEqual(
       ['2026-cl-q2-a', '2026-cl-q5-a', '2026-cl-q7-a', '2026-cl-q9-a',
-        '2025-cl-q11-a', '2025-cl-q4-a', '2025-cl-q7-a', '2025-cl-q9-a']);
+        '2025-cl-q11-a', '2025-cl-q4-a', '2025-cl-q7-a', '2025-cl-q9-a', '2024-cl-q8-a']);
     for (const { card, row } of matching) {
       expect(row.group!.claimMax * row.group!.perOption, card.id).toBe(row.marks);
       expect(row.group!.options.length, card.id).toBe(5);
@@ -101,6 +102,25 @@ describe('Junior Cycle Religious Education deck', () => {
     expect(rows('q8-a-i-ii-iii-iv')).toEqual([['point', 3], ['point', 3], ['point', 3]]);
     expect(rows('q10-a-i-ii-iii-iv')).toEqual([['point', 3], ['point', 3], ['point', 3]]);
     expect(rows('q15-a-i-ii-iii-iv-v')).toEqual([['point', 3], ['point', 3], ['point', 3], ['point', 3]]);
+  });
+
+  // 2024 prints two sets of sentences finished from a box. Question 1's scheme lists only the four answers; Question
+  // 4(a)'s lists the paper's worked example first, and it earns nothing.
+  it('2024 Questions 1 and 4(a) are one card each: each answer 2 marks, the printed example none', () => {
+    const card = (id: string) => authored.find(c => c.id === `jc-religious-education-2024-cl-${id}`)!;
+    expect(card('q1').rows!.map(row => [row.kind, row.marks])).toEqual([['point', 2], ['point', 2], ['point', 2], ['point', 2]]);
+    expect(card('q4-a').rows!.map(row => [row.kind, row.marks])).toEqual([['point', 2], ['point', 2], ['point', 2]]);
+    expect(card('q4-a').rows!.some(row => row.verbatim.includes('Stamps'))).toBe(false);
+  });
+
+  // 2024 prints a matching part's answers inside its criteria ("i.e. A − ... to ...; B − ..."), and Question 13(b)'s
+  // run over the page: each answer is still its own line, as the scheme prints it.
+  it("2024 matching parts carry the scheme's five answers, Question 13(b)'s from the top of the next page", () => {
+    const guidance = (id: string) => authored.find(c => c.id === `jc-religious-education-2024-cl-${id}`)!.rubric!.criteria[0].guidance;
+    for (const id of ['q3-a', 'q5-a', 'q7-a', 'q9', 'q13-b']) {
+      expect(guidance(id).filter(line => /^• [A-E] ?[−–-]/.test(line)), id).toHaveLength(5);
+    }
+    expect(guidance('q13-b')).toContain('• A − Church to Christianity');
   });
 
   // A card's introduction never sends the student to a source the card does not show (desk, 15 Dec 2026).
