@@ -8,7 +8,6 @@ const papers = ['english', 'physics', 'maths', 'irish', 'construction-studies', 
   (id) => STACK_PAPERS.find((paper) => paper.id === id)!,
 );
 const pick = (i: number) => papers[i % papers.length];
-const ease = 'cubic-bezier(.23,1,.32,1)';
 const star =
   'M-3 -17Q0-25 4-17L9-8 19-7 Q26-6 21-1L13 7 15 18Q16 24 11 21L0 15-11 20Q-17 23-15 17L-13 6-21-2Q-25-6-19-7L-9-8Z';
 
@@ -73,7 +72,7 @@ function Rings({ front = false }: { front?: boolean }) {
           ]}
         />
       )}
-      <g transform="translate(308 166) rotate(-17)">
+      <g transform={`translate(${ringX} ${ringY}) rotate(${ringTilt})`}>
         <g fill="none" stroke="currentColor">
           {[88, 100].map((r, i) => (
             <path
@@ -85,7 +84,7 @@ function Rings({ front = false }: { front?: boolean }) {
             />
           ))}
         </g>
-        {(front ? [2.36, 0.68] : [3.57, 5.67]).map((a, i) => (
+        {(front ? [nearStar, 0.68] : [3.57, farStar]).map((a, i) => (
           <g key={a} data-angle={a} transform={`translate(${Math.cos(a) * 278} ${Math.sin(a) * 100})`}>
             <Star
               x={0}
@@ -101,117 +100,153 @@ function Rings({ front = false }: { front?: boolean }) {
   );
 }
 
+const riderX = 308, riderY = 147, riderSize = 237;
+const farStar = 5.67, nearStar = 2.36;
+const ringX = 308, ringY = 166, ringTilt = -17;
+
+// The stars live in a tilted SVG group. Keep the rider's handoff points in
+// the same 600 x 500 coordinate system as the paper stack and both rings.
+function starPosition(angle: number) {
+  const x = 278 * Math.cos(angle), y = 100 * Math.sin(angle);
+  const tilt = ringTilt * Math.PI / 180;
+  return {
+    x: ringX + x * Math.cos(tilt) - y * Math.sin(tilt),
+    y: ringY + x * Math.sin(tilt) + y * Math.cos(tilt),
+  };
+}
+
+type Pose = [ms: number, x: number, y: number, tilt: number, scale: number, opacity: number];
+
+function flightFrames() {
+  const far = starPosition(farStar), near = starPosition(nearStar);
+  const poses: Pose[] = [
+    [0, riderX, riderY, 0, 1, 1],
+    [90, 332, 151, 7, .98, 1],
+    [228, 426, 161, 22, .80, 1],
+    [360, 516, 120, 21, .54, 1],
+    [438, 550, 82, 8, .35, 1],
+    [483, 548, 59, -5, .24, 1],
+    [535, far.x + 13, far.y + 2, -15, .105, 1],
+    [569, far.x, far.y, -17, 0, 0],
+    [614, near.x, near.y, -28, 0, 0],
+    [710, near.x + 17, near.y - 29, -28, .195, 1],
+    [853, 201, 194, -19, .655, 1],
+    [1000, 258, 138, -8, .948, 1],
+    [1106, 291, 133, -2, 1.013, 1],
+    [1296, riderX, riderY, 0, 1, 1],
+  ];
+  const duration = poses[poses.length - 1][0];
+  const frames: Keyframe[] = [];
+  // Cubic Hermite interpolation maintains velocity through the bend.
+  // Sample once for the browser to play on the compositor at any width.
+  for (let j = 1; j < poses.length; j++) {
+    const a = poses[j - 1], b = poses[j];
+    const before = poses[j - 2], after = poses[j + 1];
+    const dt = b[0] - a[0], steps = Math.ceil(dt / 9);
+    for (let i = j === 1 ? 0 : 1; i <= steps; i++) {
+      const t = i / steps;
+      const at = (k: number) => {
+        const start = before ? ((b[k] - before[k]) * dt) / (b[0] - before[0]) : 0;
+        const end = after ? ((after[k] - a[k]) * dt) / (after[0] - a[0]) : 0;
+        const delta = b[k] - a[k];
+        return a[k] + t * (start + t * (3 * delta - 2 * start - end + t * (start + end - 2 * delta)));
+      };
+      const dx = (at(1) - riderX) * 100 / riderSize, dy = (at(2) - riderY) * 100 / riderSize;
+      frames.push({
+        offset: (a[0] + t * dt) / duration,
+        transform: `translate(${dx}%, ${dy}%) rotate(${at(3)}deg) scale(${Math.max(0, at(4))})`,
+        opacity: Math.max(0, Math.min(1, at(5))),
+      });
+    }
+  }
+  return { frames, duration };
+}
+
+const flight = flightFrames();
+
+function playJump(root: HTMLElement, replay: boolean) {
+  const delay = replay ? 0 : 280;
+  root.querySelector('.jActor')?.animate(flight.frames, { duration: flight.duration, delay, fill: 'backwards' });
+  root.querySelectorAll<SVGGElement>('[data-angle]').forEach((node) => {
+    const angle = Number(node.dataset.angle);
+    if (angle === farStar || angle === nearStar) {
+      // Pulse the drawing without moving the star off its contact point.
+      node.querySelector('path')?.animate(
+        [
+          { transform: 'scale(1)' },
+          { transform: 'scale(.81)', offset: .15 },
+          { transform: 'scale(1.46)', offset: .38 },
+          { transform: 'scale(.94)', offset: .72 },
+          { transform: 'scale(1)' },
+        ],
+        { duration: 380, delay: delay + (angle === farStar ? 418 : 526), easing: 'ease-in-out' },
+      );
+      return;
+    }
+    node.animate(
+      Array.from({ length: 60 }, (_, i) => {
+        const t = i / 59;
+        const delta = replay ? .19 * Math.sin(Math.PI * t) ** 2 : -.7 * (1 - t) ** 3;
+        const x = 278 * Math.cos(angle + delta), y = 100 * Math.sin(angle + delta);
+        return { transform: `translate(${x}px,${y}px) rotate(${delta * 108}deg)` };
+      }),
+      { duration: replay ? 955 : 749, fill: 'backwards' },
+    );
+  });
+}
+
 function Ride({ turn }: { turn: number }) {
   const scene = useRef<HTMLSpanElement>(null);
-  const { w, h, x, y, size, run, rise } = { w: 600, h: 500, x: 308, y: 147, size: 237, run: 302, rise: 142 };
   useEffect(() => {
-    const root = scene.current!,
-      motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const root = scene.current!;
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
     let dead = false;
-    const play = () => {
-      if (dead) return;
-      root.dataset.ready = 'true';
-      if (motion.matches) return;
-      const delay = turn ? 100 : 0;
-      const follow = run - 134;
-      const height = rise * 0.43;
-      const sample = (count: number, fn: (v: number) => Keyframe) =>
-        Array.from({ length: count }, (_, i) => fn(i / (count - 1)));
-      const position = (dx: number, dy: number, tilt: number, opacity: number) => ({
-        transform: `translate(${(100 * dx) / size}%,${(100 * dy) / size}%) rotate(${tilt}deg)`,
-        opacity,
-      });
-      // Board and rider leave together. The next skater crouches, takes off,
-      // and comes to rest at the apex of a second arc.
-      if (turn)
-        root.querySelector('.jExit')?.animate(
-          sample(22, (t) =>
-            position(361 * t, 158 * t * t, 30 * t, 1 - t ** 3),
-          ),
-          { duration: 345, fill: 'backwards', easing: 'cubic-bezier(.39,.15,.65,.64)' },
-        );
-      root.querySelector('.jRun')?.animate(
-        sample(18, (t) =>
-          position(
-            -follow - 134 * (1 - t),
-            height + rise * 0.57 * (1 - t),
-            -10 - 11 * t,
-            Math.min(1, t * 3),
-          ),
-        ),
-        { duration: 204, delay, easing: 'linear', fill: 'backwards' },
-      );
-      const flight = sample(35, (t) => ({
-        ...position(-follow * (1 - t), height * (1 - t) ** 2, -10 * Math.sin(t * Math.PI), 1),
-        offset: t || 0.001,
-      }));
-      root
-        .querySelector('.jAir')
-        ?.animate([{ ...flight[0], offset: 0, opacity: 0 }, ...flight], {
-          duration: 545,
-          delay: delay + 204,
-          easing: 'cubic-bezier(.18,.48,.29,1)',
-          fill: 'backwards',
-        });
-      const flip = root.parentElement?.querySelector('.jFlip');
-      flip?.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 225, delay: delay + 360, fill: 'backwards' });
-      root.querySelectorAll<SVGGElement>('[data-angle]').forEach((node) => {
-        const finish = Number(node.dataset.angle);
-        node.animate(
-          sample(50, (t) => {
-            const a = finish - (1 - t) * 0.88;
-            return {
-              transform: `translate(${Math.cos(a) * 278}px,${Math.sin(a) * 100}px) rotate(${(t - 1) * 126}deg)`,
-              opacity: Math.min(1, t * 4),
-            };
-          }),
-          { delay: delay + 48, duration: 798, easing: ease, fill: 'backwards' },
-        );
-      });
-    };
-    if (motion.matches || !root.animate) root.dataset.ready = 'true';
-    else
-      root
-        .querySelector('img')!
-        .decode()
-        .catch(() => {})
-        .then(play);
     const stop = () => {
       if (motion.matches) root.getAnimations({ subtree: true }).forEach((a) => a.cancel());
     };
+    if (motion.matches || !root.animate) root.dataset.ready = 'true';
+    else {
+      root.querySelector('img')!.decode().catch(() => {}).then(() => {
+        if (dead) return;
+        root.dataset.ready = 'true';
+        if (!motion.matches) playJump(root, turn > 0);
+      });
+    }
     motion.addEventListener('change', stop);
     return () => {
       dead = true;
       motion.removeEventListener('change', stop);
     };
-  }, [turn, run, rise, size]);
+  }, [turn]);
   return (
-    <span ref={scene} className="jScene" aria-hidden="true">
+    <span ref={scene} className="jScene" data-replay={turn > 0} aria-hidden="true">
       <Rings />
-      {['jRun', 'jExit', 'jAir'].map((frame) => (
-        <span
-          className={'jActor ' + frame}
-          key={frame}
-          style={{
-            left: ((x - size / 2) / w) * 100 + '%',
-            top: ((y - size / 2) / h) * 100 + '%',
-            width: (size / w) * 100 + '%',
-          }}
-        >
-          <img alt="" src={rider} draggable={false} />
-        </span>
-      ))}
+      <span
+        className="jActor"
+        style={{
+          left: ((riderX - riderSize / 2) / 600) * 100 + '%',
+          top: ((riderY - riderSize / 2) / 500) * 100 + '%',
+          width: (riderSize / 600) * 100 + '%',
+        }}
+      >
+        <img alt="" src={rider} draggable={false} />
+      </span>
       <Rings front />
     </span>
   );
 }
 
+function Covers({ turn }: { turn: number }) {
+  return [0, 1, 2].map((n) => (
+    <img key={n} alt="" draggable={false} src={pick(turn + n).src} />
+  ));
+}
+
 function Stack({ turn }: { turn: number }) {
   return (
     <span className="jStack" key={turn} aria-hidden="true">
-      {[0, 1, 2].map((n) => (
-        <img key={n} alt="" draggable={false} src={pick(turn + n).src} />
-      ))}
+      <span className="jCurrent"><Covers turn={turn} /></span>
+      {turn > 0 && <span className="jPrevious"><Covers turn={turn - 1} /></span>}
     </span>
   );
 }
