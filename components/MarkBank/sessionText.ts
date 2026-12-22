@@ -22,6 +22,11 @@ export const marksWord = (n: number) => (n === 1 ? 'mark' : 'marks');
  * each" (1,965 menus on main, Spanish 2010 HL Section L Q2(b) among them) said "each"
  * of a single answer. A menu of one option offers no choice at all ("All 1 of
  * these — 5 marks each", 172 menus), so it states just its marks.
+ *
+ * Steps that hold a 0 are stated as what each number of right answers comes
+ * to (stepTotals): "All 7 of these — 4 then 0 then 0 then 0 then 1 then 1 then
+ * 4 marks" (Junior Cycle Italian 2023 Q14(c)(ii)) read as a sum to work out,
+ * and "0 then 0 then 3 marks" as a typo.
  */
 export function anyNHeading(group: NonNullable<MarkRow['group']>): string {
   const price = (marks: number) => `${marks} ${marksWord(marks)}`;
@@ -43,10 +48,41 @@ export function anyNHeading(group: NonNullable<MarkRow['group']>): string {
   }
   if (group.perOptionSteps) {
     const steps = group.perOptionSteps.slice(0, group.claimMax);
+    if (steps.length > 1 && steps.includes(0) && steps.some(step => step > 0)) {
+      return `${choice} — ${stepTotals(steps, group.claimMax === group.options.length)}`;
+    }
     return `${choice} — ${steps.length === 1 ? price(steps[0]) : `${steps.join(' then ')} marks`}`;
   }
   if (!Number.isFinite(group.perOption)) return choice;
   return one ? `${choice} — ${price(group.perOption)}` : `${choice} — ${price(group.perOption)} each`;
+}
+
+/**
+ * What each number of right answers comes to, for steps that hold a 0:
+ * [4, 0, 0, 0, 1, 1, 4] is "4 marks for 1 to 4, 5 for 5, 6 for 6, 10 for all
+ * 7", and an all-or-nothing [0, 0, 3] is "3 marks for all 3, 0 for fewer".
+ * `all` is whether the menu asks for every option it lists; where it asks for
+ * some of them the last count is the bare number ("3 marks for 3, 0 for
+ * fewer"). The rule behind the numbers is the scheme's own note under the row.
+ */
+function stepTotals(steps: number[], all: boolean): string {
+  const bands: { from: number; to: number; total: number }[] = [];
+  let total = 0;
+  steps.forEach((step, index) => {
+    total += step;
+    const last = bands[bands.length - 1];
+    if (last && last.total === total) last.to = index + 1;
+    else bands.push({ from: index + 1, to: index + 1, total });
+  });
+  const count = (band: { from: number; to: number }) => {
+    if (band.from !== band.to) return `${band.from} ${band.to - band.from === 1 ? 'or' : 'to'} ${band.to}`;
+    if (all && band.to === steps.length) return steps.length === 2 ? 'both' : `all ${steps.length}`;
+    return `${band.from}`;
+  };
+  const said = bands.filter(band => band.total > 0)
+    .map((band, index) => `${band.total}${index === 0 ? ` ${marksWord(band.total)}` : ''} for ${count(band)}`);
+  if (bands[0].total === 0) said.push('0 for fewer');
+  return said.join(', ');
 }
 
 /**
