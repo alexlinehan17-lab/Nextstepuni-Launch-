@@ -1,0 +1,1273 @@
+{
+ "year": 2023,
+ "sources": {
+  "q9": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 9: the jobs, the places of work and the grid",
+   "ownTitle": true,
+   "p": 9,
+   "box": [
+    50,
+    145,
+    545,
+    722
+   ]
+  },
+  "q10": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 10: the pictures and the phrases",
+   "ownTitle": true,
+   "p": 10,
+   "box": [
+    52,
+    110,
+    544,
+    672
+   ]
+  },
+  "q11": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "PISTA DE PATINAJE SOBRE HIELO EN ANTEQUERA",
+   "p": 11,
+   "box": [
+    88,
+    112,
+    542,
+    420
+   ]
+  },
+  "q12": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 12: the advertisement about a zoo in Bolivia",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    74,
+    108,
+    541,
+    360
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 13: the text about Sofía Vergara",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    55,
+    108,
+    548,
+    324
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "CAMPING EN EL NORTE DE ESPAÑA",
+   "p": 14,
+   "box": [
+    54,
+    114,
+    543,
+    726
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Buenos Aires, la capital de Argentina",
+   "p": 16,
+   "box": [
+    52,
+    108,
+    550,
+    374
+   ]
+  },
+  "q16": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Question 16: the example and the phrases to choose from",
+   "ownTitle": true,
+   "p": 17,
+   "box": [
+    50,
+    152,
+    548,
+    356
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 9,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the job to the place of work by filling in the grid."
+   ],
+   "source": "q9",
+   "topic": "0-6",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "match",
+     "key": "A",
+     "s": "Policía",
+     "v": "5",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "B",
+     "s": "Camarero",
+     "v": "4",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "C",
+     "s": "Dependiente",
+     "v": "6",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "D",
+     "s": "Actor",
+     "v": "3",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "E",
+     "s": "Guía",
+     "v": "8",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "F",
+     "s": "Médico",
+     "v": "1",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "G",
+     "s": "Profesor",
+     "v": "2",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "H",
+     "s": "Secretaria",
+     "v": "7",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Look at the images below and match the correct number with the SPANISH phrase."
+   ],
+   "source": "q10",
+   "topic": "0-6",
+   "marks": 12,
+   "schemePage": 7,
+   "pairs": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "Pedir la cuenta",
+     "v": "4",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Ver una película",
+     "v": "2",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Pasar la aspiradora",
+     "v": "1",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Cortar el césped",
+     "v": "6",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Escribir una carta",
+     "v": "3",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Ir de compras",
+     "v": "5",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text about an ice‐skating rink and answer the questions in SPANISH.",
+   "question": [
+    "¿Dónde está Antequera?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(A unos) cien kilómetros de Córdoba",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text about an ice‐skating rink and answer the questions in SPANISH.",
+   "question": [
+    "¿Cuánto cuesta una entrada para estudiantes?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Ocho",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text about an ice‐skating rink and answer the questions in SPANISH.",
+   "question": [
+    "¿A qué hora se abre?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "step",
+     "v": "A las doce (del) mediodía",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "schemeNote": [
+      "[doce (del) mediodía = 2m]",
+      "[doce = 1m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text about an ice‐skating rink and answer the questions in SPANISH.",
+   "question": [
+    "¿Qué instalaciones hay?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 10,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Two of:",
+     "claim": 2,
+     "per": 5,
+     "options": [
+      "tienda de recuerdos",
+      "baños",
+      "aparcamiento"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the advertisement about a zoo in Bolivia and answer the questions in ENGLISH.",
+   "question": [
+    "How many days a year is the zoo open?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "365",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the advertisement about a zoo in Bolivia and answer the questions in ENGLISH.",
+   "question": [
+    "Name the animals mentioned."
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 9,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Three of:",
+     "claim": 3,
+     "per": 7,
+     "steps": [
+      7,
+      1,
+      1
+     ],
+     "options": [
+      "tigers",
+      "parrots",
+      "snakes",
+      "bears"
+     ],
+     "schemeNote": [
+      "[First correct answer = 7m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the advertisement about a zoo in Bolivia and answer the questions in ENGLISH.",
+   "question": [
+    "What is there in Kinderlandia?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "playground",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "rollercoaster",
+     "m": 1,
+     "schemeNote": [
+      "[Russian mountain = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the advertisement about a zoo in Bolivia and answer the questions in ENGLISH.",
+   "question": [
+    "What is recommended to bring to the zoo?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Water",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "suncream",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "hat",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Sofía Vergara and answer the questions in ENGLISH.",
+   "question": [
+    "When was Sofía Vergara born?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "July 10th 1972",
+     "m": 6
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Sofía Vergara and answer the questions in ENGLISH.",
+   "question": [
+    "What does she say about her family?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Big",
+     "m": 2,
+     "schemeNote": [
+      "[numerous = 0m]"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "four older brothers/siblings",
+     "m": 2,
+     "schemeNote": [
+      "[sisters = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Sofía Vergara and answer the questions in ENGLISH.",
+   "question": [
+    "How does she describe herself physically?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Quite tall",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "brown hair",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Sofía Vergara and answer the questions in ENGLISH.",
+   "question": [
+    "What does she say about her house?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Luxurious, on the outskirts of Los Angeles",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Sofía Vergara and answer the questions in ENGLISH.",
+   "question": [
+    "What does she like to do in her free time?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Meet up with friends",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "(go) hiking",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read about Emma’s holidays and answer the questions in ENGLISH.",
+   "question": [
+    "When did Emma and her family go on holidays to Spain?",
+    "(paragraph 1)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Easter / Holy Week",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read about Emma’s holidays and answer the questions in ENGLISH.",
+   "question": [
+    "Where is the campsite situated?",
+    "(paragraph 1)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "beside a huge beach",
+      "north of Spain"
+     ]
+    }
+   ],
+   "extra": [
+    "2-0"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read about Emma’s holidays and answer the questions in ENGLISH.",
+   "question": [
+    "What sports facilities are there in the campsite?",
+    "(paragraph 2)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 9,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Indoor tennis court",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "heated (swimming) pool",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "new bowling alley",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read about Emma’s holidays and answer the questions in ENGLISH.",
+   "question": [
+    "What did Mark do at the beach?",
+    "(paragraph 2)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Made (sand) castles",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read about Emma’s holidays and answer the questions in ENGLISH.",
+   "question": [
+    "What evening entertainment is there in the campsite?",
+    "(paragraph 3)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 9,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 7,
+     "steps": [
+      7,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer = 7m]"
+     ],
+     "options": [
+      "(Children’s) disco",
+      "theatre (for teenagers)",
+      "(outdoor) cinema"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Read about Emma’s holidays and answer the questions in ENGLISH.",
+   "question": [
+    "What food can children bring to feed the animals?",
+    "(paragraph 3)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Bread",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "apples",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "grapes",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "Read about Emma’s holidays and answer the questions in ENGLISH.",
+   "question": [
+    "Name the gifts Emma bought in Santander.",
+    "(paragraph 4)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 9,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 7,
+     "steps": [
+      7,
+      1,
+      1
+     ],
+     "schemeNote": [
+      "[First correct answer = 7m]"
+     ],
+     "options": [
+      "Sunglasses",
+      "scarf",
+      "sweets"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Buenos Aires and answer the questions in ENGLISH.",
+   "question": [
+    "How is Buenos Aires described?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Old",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "lively (city)",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Buenos Aires and answer the questions in ENGLISH.",
+   "question": [
+    "Where did the tango dance originate?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Africa",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "Europe",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Buenos Aires and answer the questions in ENGLISH.",
+   "question": [
+    "How is El Ateneo described by National Geographic magazine?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(One of the) most beautiful bookstores in the world",
+     "m": 3,
+     "schemeNote": [
+      "[libraries = 0m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Buenos Aires and answer the questions in ENGLISH.",
+   "question": [
+    "What is the Casa Rosada?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Big building",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "(the) house of the (Argentine) government",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Buenos Aires and answer the questions in ENGLISH.",
+   "question": [
+    "Why is autumn a good time to visit Buenos Aires?"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Flights are cheaper/direct",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "less tourists",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "kind": "question",
+   "question": [
+    "Complete the following sentences by inserting the correct SPANISH phrase into the space below:",
+    "(a) Lo que más me gusta es _____________________________________________ en Internet.",
+    "(b) Esta noche voy a _______________________________________________ y patatas fritas.",
+    "(c) Estudio mucho porque quiero _______________________________________ en el examen.",
+    "(d) Para ayudar en casa tengo que _________________________________________________.",
+    "(e) Por la mañana voy a ____________________________________________ para ir al colegio."
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 10,
+   "schemePage": 9,
+   "joinReason": "Five sentences share one box of five phrases, each used once, so the parts lean on each other.",
+   "rows": [
+    {
+     "t": "point",
+     "part": "(a)",
+     "v": "chatear con mis amigos",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "part": "(b)",
+     "v": "cenar pescado",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "part": "(c)",
+     "v": "sacar buenas notas",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "part": "(d)",
+     "v": "limpiar mi dormitorio",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "part": "(e)",
+     "v": "coger el autobús",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "kind": "rubric",
+   "question": [
+    "You are staying in a hotel in Barcelona with your family and your friend Alex for a week.",
+    "Write an email in SPANISH giving answers to the following:",
+    "(a) ¿Cómo es Barcelona?",
+    "(b) Describe el hotel.",
+    "(c) Describe a Alex.",
+    "(d) ¿Qué haces todos los días?",
+    "(e) ¿Qué es lo que más te gusta de las vacaciones?"
+   ],
+   "topic": "0-10",
+   "marks": 30,
+   "schemePage": 10,
+   "joinReason": "One email, marked as one: the scheme gives a content mark for each of the five points and one expression mark for the whole.",
+   "notes": [
+    "Candidates are expected to answer all points.",
+    "Content 10 marks + Expression 20 marks = 30 marks",
+    "CONTENT 5 points x 2m = 10 marks",
+    "Mark each point individually using the criteria below:",
+    "Top • Content mostly clear and relevant 2m",
+    "• Point developed",
+    "Bottom • Content partially clear and relevant 1m",
+    "• Point not developed",
+    "• Content unclear/irrelevant 0m",
+    "Award marks for the overall expression the candidate demonstrates across all points answered.",
+    "In order to award marks in the Top category all 5 points must be answered – proceed to Table B.",
+    "If less than 5 points are answered, please refer to Table A and then proceed to Table B to mark.",
+    "Table A",
+    "Points answered: 1 2 3 4",
+    "Maximum marks awarded: 4m 8m 12m 16m"
+   ],
+   "practice": [
+    "One card for the whole email: give each of the five points its content mark first (2 marks each), then place the whole email in one expression category.",
+    "Answered fewer than five points? The scheme caps the expression mark (Table A): one point answered, at most 4 marks; two, 8; three, 12; four, 16. Only an email that answers all five can reach the Top category."
+   ],
+   "criteria": [
+    {
+     "id": "a",
+     "label": "¿Cómo es Barcelona?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "b",
+     "label": "Describe el hotel.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "c",
+     "label": "Describe a Alex.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "d",
+     "label": "¿Qué haces todos los días?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "e",
+     "label": "¿Qué es lo que más te gusta de las vacaciones?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 20,
+     "bands": [
+      {
+       "label": "Top",
+       "range": "17 – 20m",
+       "guidance": [
+        "Vocabulary – possibly rich and idiomatic",
+        "Verbs tenses – correct"
+       ]
+      },
+      {
+       "label": "Middle",
+       "range": "10 – 16m",
+       "guidance": [
+        "Vocabulary – very good",
+        "Verbs and tenses – mostly correct"
+       ]
+      },
+      {
+       "label": "Lower",
+       "range": "5 – 9m",
+       "guidance": [
+        "Vocabulary – reasonably good",
+        "Verbs and tenses – mostly incorrect"
+       ]
+      },
+      {
+       "label": "Bottom",
+       "range": "1 – 4m",
+       "guidance": [
+        "Vocabulary – limited",
+        "Verbs and tenses – limited"
+       ]
+      },
+      {
+       "label": "Incomprehensible / irrelevant",
+       "range": "0m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [],
+   "kind": "rubric",
+   "question": [
+    "A Spanish student, Sara is coming to stay in your house to learn English.",
+    "Write a response in SPANISH to her questions below:",
+    "¿Dónde vives?",
+    "¿Qué hay en tu dormitorio?",
+    "¿Qué te gusta comer?",
+    "¿Cuáles son las asignaturas que estudias?",
+    "¿Cómo es tu profesor favorito?",
+    "¿Cómo celebraste tu cumpleaños el año pasado?",
+    "¿Qué vamos a hacer durante mi visita?",
+    "¿Qué hiciste el verano pasado?"
+   ],
+   "topic": "0-10",
+   "marks": 40,
+   "schemePage": 11,
+   "notes": [
+    "Candidates are expected to answer all points.",
+    "Content 16 marks + Expression 24 marks = 40 marks",
+    "CONTENT 8 points x 2m = 16 marks",
+    "Mark each point individually using the criteria below:",
+    "Top • Content mostly clear and relevant 2m",
+    "• Point developed",
+    "Bottom • Content partially clear and relevant 1m",
+    "• Point not developed",
+    "• Content unclear/irrelevant 0",
+    "Award marks for the overall expression the candidate demonstrates across all points answered.",
+    "In order to award marks in the Top category all 8 points must be answered – proceed to Table B.",
+    "If less than 8 points are answered, please refer to Table A and then proceed to Table B to mark.",
+    "Table A",
+    "Points answered: 1 2 3 4 5 6 7",
+    "Maximum marks awarded: 6m 7m 9m 11m 13m 15m 18m"
+   ],
+   "practice": [
+    "One card for the whole letter: give each of the eight points its content mark first (2 marks each), then place the whole letter in one expression category.",
+    "Answered fewer than eight points? The scheme caps the expression mark (Table A): one point answered, at most 6 marks; two, 7; three, 9; four, 11; five, 13; six, 15; seven, 18. Only a letter that answers all eight can reach the Top category."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "¿Dónde vives?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p2",
+     "label": "¿Qué hay en tu dormitorio?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p3",
+     "label": "¿Qué te gusta comer?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p4",
+     "label": "¿Cuáles son las asignaturas que estudias?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p5",
+     "label": "¿Cómo es tu profesor favorito?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p6",
+     "label": "¿Cómo celebraste tu cumpleaños el año pasado?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p7",
+     "label": "¿Qué vamos a hacer durante mi visita?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p8",
+     "label": "¿Qué hiciste el verano pasado?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 24,
+     "bands": [
+      {
+       "label": "Top",
+       "range": "19 – 24m",
+       "guidance": [
+        "Vocabulary – possibly rich and idiomatic",
+        "Verbs and tenses – correct"
+       ]
+      },
+      {
+       "label": "Middle",
+       "range": "13 – 18m",
+       "guidance": [
+        "Vocabulary – very good",
+        "Verbs and tenses – mostly correct"
+       ]
+      },
+      {
+       "label": "Lower",
+       "range": "7 – 12m",
+       "guidance": [
+        "Vocabulary – reasonably good",
+        "Verbs and tenses – mostly incorrect"
+       ]
+      },
+      {
+       "label": "Bottom",
+       "range": "1 – 6m",
+       "guidance": [
+        "Vocabulary – limited",
+        "Verbs and tenses – limited"
+       ]
+      },
+      {
+       "label": "Incomprehensible / irrelevant",
+       "range": "0m"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
