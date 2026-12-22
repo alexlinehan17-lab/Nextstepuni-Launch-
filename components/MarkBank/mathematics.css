@@ -176,7 +176,8 @@
 .mb-printed-source-attribution,
 .mb-printed-source-transcript { font-family: inherit; font-size: 13px; line-height: 18px; }
 .mb-printed-source-attribution { color: var(--mb-muted); margin: 10px 0; overflow-wrap: anywhere; }
-.mb-printed-source-transcript { margin-top: 8px; }
+/* The page's own text keeps its printed lines; a web address longer than the column still breaks inside it. */
+.mb-printed-source-transcript { margin-top: 8px; overflow-wrap: anywhere; }
 .mb-printed-source-transcript summary { cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 
 .mb-printed-source-enlarge > span {
