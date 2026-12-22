@@ -32,6 +32,13 @@
       "The automated barrier system contains circuits with various resistors."
     ]
   },
+  "stemPictures": {
+    "q1a": "1a",
+    "q1c": "1c-spring",
+    "q2": "2-lamp",
+    "q2b": "2-lamp",
+    "q4b": "4b-barrier"
+  },
   "tickGrids": {
     "7": {
       "rows": [

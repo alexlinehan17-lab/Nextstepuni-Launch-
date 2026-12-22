@@ -41,6 +41,13 @@
       "The skateboard wheel shown is made from the thermosetting polymer polyurethane."
     ]
   },
+  "stemPictures": {
+    "q1b": ["1b", "1b-draw"],
+    "q1d": "1d",
+    "q3c": "3c-solar",
+    "q3e": "3e-components",
+    "q4d": "4d-wheel"
+  },
   "tickGrids": {
     "9": {
       "mark": "circle",

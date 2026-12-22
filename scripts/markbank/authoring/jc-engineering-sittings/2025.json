@@ -61,6 +61,18 @@
       "The vertical axis wind turbine uses a toothed belt and pulley drive mechanism."
     ]
   },
+  "stemPictures": {
+    "q1a": "1a",
+    "q1b": "1b",
+    "q1c": "1c",
+    "q1d": "1d",
+    "q2a": "2",
+    "q2d": "2d",
+    "q3d": "3d",
+    "q3f": "3f",
+    "q4a": "4a",
+    "q4b": "4b"
+  },
   "tickGrids": {
     "6": {
       "rows": [

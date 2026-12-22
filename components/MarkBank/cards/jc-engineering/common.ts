@@ -3569,7 +3569,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2025 Common Level — © State Examinations Commission.",
     id: "jc-engineering-2025-cl-q3-f-iii", topicId: "jc-engineering-1-13", conceptId: "jc-engineering-hydraulic-meaning",
     section: "Q3", questionRef: "2025 CL Q3(f)(iii)",
-    stem: "The forklift lifting mechanism shown uses a hydraulic ram and chain.",
     questionText: "Explain the meaning of the term hydraulic.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -6177,7 +6176,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2023 Common Level — © State Examinations Commission.",
     id: "jc-engineering-2023-cl-q1-c-iii", topicId: "jc-engineering-3-3", conceptId: "jc-engineering-separator-mechanism",
     section: "Q1", questionRef: "2023 CL Q1(c)(iii)",
-    stem: "A compression spring is used in the 2023 Junior Cycle Engineering Project, as shown.",
     questionText: "Describe the function of the separator mechanism shown in the operation of the 2023 Junior Cycle Engineering Project.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -6501,7 +6499,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2023 Common Level — © State Examinations Commission.",
     id: "jc-engineering-2023-cl-q2-b-i", topicId: "jc-engineering-1-12", conceptId: "jc-engineering-overall-dimensions",
     section: "Q2", questionRef: "2023 CL Q2(b)(i)",
-    stem: "Engineering and product design are central to the production of custom made (bespoke) furniture and products, such as the novelty table lamp shown.\n\nThe body parts of the novelty table lamp shown are made from acrylic.",
     questionText: "Calculate, in millimetres, the overall length and overall width of the acrylic body part shown.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -6537,7 +6534,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2023 Common Level — © State Examinations Commission.",
     id: "jc-engineering-2023-cl-q2-b-ii", topicId: "jc-engineering-2-8", conceptId: "jc-engineering-marking-out-profile",
     section: "Q2", questionRef: "2023 CL Q2(b)(ii)",
-    stem: "Engineering and product design are central to the production of custom made (bespoke) furniture and products, such as the novelty table lamp shown.\n\nThe body parts of the novelty table lamp shown are made from acrylic.",
     questionText: "Describe how the profile of the acrylic body part may be accurately marked out.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -6572,7 +6568,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2023 Common Level — © State Examinations Commission.",
     id: "jc-engineering-2023-cl-q2-c-i", topicId: "jc-engineering-1-3", conceptId: "jc-engineering-drilling-acrylic-safety",
     section: "Q2", questionRef: "2023 CL Q2(c)(i)",
-    stem: "Engineering and product design are central to the production of custom made (bespoke) furniture and products, such as the novelty table lamp shown.",
     questionText: "Identify two safety precautions to be taken when drilling the acrylic body parts.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -7533,7 +7528,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2023 Common Level — © State Examinations Commission.",
     id: "jc-engineering-2023-cl-q4-b-ii-iii", topicId: "jc-engineering-3-2", conceptId: "jc-engineering-and-gate-barrier",
     section: "Q4", questionRef: "2023 CL Q4(b)(ii)–(iii)",
-    stem: "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.\n\nThe automated barrier system shown uses a digital logic gate.\nThe barrier will only lift when the vehicle is detected and the keypad is used.",
+    stem: "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.\n\nThe barrier will only lift when the vehicle is detected and the keypad is used.",
     questionText: "(ii) Name the logic gate which is most suitable to activate the automated barrier system.\n(iii) Draw the symbol for this logic gate and complete the Truth Table.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -7645,7 +7640,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2023 Common Level — © State Examinations Commission.",
     id: "jc-engineering-2023-cl-q4-c-ii", topicId: "jc-engineering-3-4", conceptId: "jc-engineering-keypad-applications",
     section: "Q4", questionRef: "2023 CL Q4(c)(ii)",
-    stem: "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.\n\nThe automated barrier system shown uses a digital logic gate.\nThe barrier will only lift when the vehicle is detected and the keypad is used.",
+    stem: "Engineering electronic control systems are frequently used at car parking facilities in towns and cities.\n\nThe barrier will only lift when the vehicle is detected and the keypad is used.",
     questionText: "Identify two other applications where a keypad may be used.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [
@@ -9477,7 +9472,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Engineering 2022 Common Level — © State Examinations Commission.",
     id: "jc-engineering-2022-cl-q4-d-ii", topicId: "jc-engineering-1-4", conceptId: "jc-engineering-thermosetting-products",
     section: "Q4", questionRef: "2022 CL Q4(d)(ii)",
-    stem: "The skateboard wheel shown is made from the thermosetting polymer polyurethane.",
     questionText: "Circle the two plastic products which are made from thermosetting plastics.",
     tariffModel: {"kind":"fixed"}, totalMarks: 2,
     rows: [

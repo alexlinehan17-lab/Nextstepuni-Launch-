@@ -56,6 +56,11 @@
       "Old electrical appliances and unwanted domestic items can be upcycled for use in our gardens and outdoor living spaces."
     ]
   },
+  "stemPictures": {
+    "q1b": "1b",
+    "q3d": ["3d", "3d-table"],
+    "q4c": "4c"
+  },
   "tickGrids": {
     "8": {
       "mark": "words",

@@ -23,7 +23,7 @@ type Authored = {
   id: string; year: number; section: string; questionRef: string; totalMarks: number; topicId: string;
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; questionFigureKey?: string;
   stem?: string; questionText: string; partChoices?: { part: string; options: string[] }[]; practiceNotes?: string[];
-  sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
+  sourceMaterial?: { title?: string; regions?: Region[] }; additionalSourceMaterials?: { title?: string; regions?: Region[] }[];
   rows?: { id: string; kind: string; marks: number; permittedMarks?: number[]; contextNote?: string }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string };
@@ -174,6 +174,42 @@ describe('Junior Cycle Engineering deck', () => {
   // Engineering's stems are the paper's printed lines, one a line, so the card keeps them.
   it("keeps the paper's line breaks in a stem", () => {
     expect(stemKeepsPrintedBreaks(SUBJECT)).toBe(true);
+  });
+
+  // A card never opens with a sentence that points at a picture it does not carry (the desk's ruling, 22 Dec 2026).
+  // The sitting names the picture each pointing sentence is about (or the pictures that each show it: 2022 Q1(b)'s
+  // fork is printed again in (ii)'s drawing box), and the sentence stays only on a card showing one of them. 2023
+  // Q4(b)(ii)-(iii) shows the logic diagram, not the barrier, so it keeps "The barrier will only lift ..." alone.
+  it('an introduction points only at a picture the card shows', () => {
+    const dir = resolve(ROOT, `scripts/markbank/authoring/${SUBJECT}-sittings`);
+    const points = /\bshown\b|\bshows?\b|\bopposite\b|\bbelow\b|\babove\b|\bpictured\b|\bimages?\b|\bphotographs?\b/i;
+    let checked = 0;
+    for (const year of Object.keys(SITTINGS).map(Number)) {
+      const sit = JSON.parse(readFileSync(resolve(dir, `${year}.json`), 'utf8'));
+      for (const [key, lines] of Object.entries(sit.stems) as [string, string[]][]) {
+        const named = sit.stemPictures?.[key] as string | string[] | undefined;
+        const pointing = lines.filter(line => points.test(line));
+        if (!pointing.length) continue;
+        expect(named, `${year} ${key} points at a picture it does not name`).toBeDefined();
+        const sources = sit.questions[key.match(/^q(\d+)/)![1]].sources;
+        const shown = ([] as string[]).concat(named!).map(pic => sources[pic].title as string);
+        for (const line of pointing) {
+          for (const card of authored.filter(c => c.year === year && c.stem?.split('\n').includes(line))) {
+            const titles = [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])].map(source => source?.title);
+            expect(shown.some(title => titles.includes(title)), `${card.id}: "${line}"`).toBe(true);
+            checked++;
+          }
+        }
+      }
+    }
+    expect(checked).toBeGreaterThan(50);
+    expect(byId('2023-cl-q4-b-ii-iii').stem).toBe('Engineering electronic control systems are frequently used at car '
+      + 'parking facilities in towns and cities.\n\nThe barrier will only lift when the vehicle is detected and the keypad is used.');
+    expect(byId('2023-cl-q4-b-i').stem).toContain('The automated barrier system shown uses a digital logic gate.');
+    expect(byId('2022-cl-q1-b-ii').stem).toContain('The fork shown');
+    for (const id of ['2022-cl-q4-d-ii', '2023-cl-q1-c-iii', '2023-cl-q2-b-i', '2023-cl-q2-b-ii', '2023-cl-q2-c-i', '2025-cl-q3-f-iii']) {
+      expect(byId(id).stem, id).toBeUndefined();
+    }
   });
 
   // The scheme's own drawing or table is the answer: it is drawn only after the reveal. Engineering's labelled
