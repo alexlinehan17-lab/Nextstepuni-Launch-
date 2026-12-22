@@ -84,7 +84,7 @@ const CARDS: GuideCard[] = [
     title: 'Make some time.',
     what: 'Choose a subject, how you’ll work and how long you have. Then settle into a study room that feels like yours.',
     bullets: [
-      'Use After hours for a quiet, dark room, or turn on “I want my timer to have more colour!”.',
+      'The timer follows your light or dark mode setting. For a landscape, turn on “I want my timer to have more colour!”.',
       'In Paper Horizon, the landscape opens out when you pause and settles back when you resume.',
       'Completed sessions build your history, streak and Journey Points.',
     ],
