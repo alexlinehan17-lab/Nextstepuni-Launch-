@@ -602,6 +602,21 @@
     },
     "refsHash": "96863bec29f12acf"
   },
+  "jc-italian": {
+    "cards": 137,
+    "contentHash": "3aaedc28880c9b81",
+    "coveragePct": 56.2,
+    "covered": 199,
+    "excluded": 0,
+    "leaves": 354,
+    "open": 155,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "9d241eae3950cb87"
+    },
+    "refsHash": "92eb573f96c365f9"
+  },
   "jc-mathematics": {
     "cards": 308,
     "contentHash": "697e944c399558b4",

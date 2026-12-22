@@ -223,6 +223,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-spanish',
     blocked: new Set(),
   },
+  'jc-italian': {
+    title: 'Junior Cycle Italian',
+    specVersion: 'jc-italian-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Italian specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-italian',
+    blocked: new Set(),
+  },
   'jc-home-economics': {
     title: 'Junior Cycle Home Economics',
     specVersion: 'jc-home-economics-specification',
@@ -928,7 +935,7 @@ function historyEssayFault(c, scheme) {
 // Junior Cycle English joins for the parts its scheme marks by level of
 // answering (bands of marks against printed descriptors); its tick-box and
 // point marks are ordinary point rows. Groundwork lane, 15 Dec 2026.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-german', 'jc-spanish']);
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -939,7 +946,9 @@ const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elec
  * band name also traces where its words stand in that order with nothing but
  * range digits between them. Only band NAMES take this path; descriptors and
  * requirements trace as before. */
-const SPLIT_BAND_NAMES = new Set(['polish']);
+// Junior Cycle Italian: the 2026 scheme p15 prints Question 17's last content band "Point inadequate or
+// incomprehensible" over "to Italian monoglot" with its mark, 0, between the two lines.
+const SPLIT_BAND_NAMES = new Set(['polish', 'jc-italian']);
 const bandNameTraces = (scheme, label) => {
   if (!SPLIT_BAND_NAMES.has(SUBJECT_ID)) return false;
   const words = String(label).split(/\s+/).map(w => normalise(w)).filter(Boolean);
@@ -949,7 +958,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle French, Junior Cycle German or Junior Cycle Spanish marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish or Junior Cycle Italian marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
@@ -986,8 +995,13 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
     // marks ("Good attempt 5 | Reasonable attempt 3 | Poor attempt 2 | Attempt of no merit 0"): there is no 4
     // or 1 to place an answer on. Such a criterion is placed on exactly its printed marks, 0 and the top
     // included, one band per mark. Junior Cycle English only (jc/groundwork/REQUESTS.md, 15 Dec 2026).
-    if (SUBJECT_ID === 'jc-english' && k.bands?.length && k.bands.every(b => b.marks?.length === 1)) {
+    // Junior Cycle Italian too: its 2025 scheme prints a writing point's grid as 4 | 2 | 1 | 0 (Q16, p. 12) and
+    // as 4 | 3 | 0 and 3 | 1 | 0 (Q17, pp. 15-16), with no 3, or 2 and 1, to give.
+    // Its 2022 scheme prints some grids with no 0 at all (Q17: a field "3 marks Nome: Roberto"; expression
+    // "4 Very Good | 2 Good | 1 Poor", p. 12): an answer that earns none of them earns 0, placed unprinted.
+    if ((SUBJECT_ID === 'jc-english' || SUBJECT_ID === 'jc-italian') && k.bands?.length && k.bands.every(b => b.marks?.length === 1)) {
       const printed = k.bands.map(b => b.marks[0]).sort((a, b) => a - b);
+      if (SUBJECT_ID === 'jc-italian' && printed[0] > 0) printed.unshift(0);
       const placed = [...allowed].sort((a, b) => a - b);
       if (new Set(printed).size !== printed.length || printed[0] !== 0 || printed[printed.length - 1] !== k.maxMarks
         || placed.length !== printed.length || placed.some((m, i) => m !== printed[i])) {
@@ -1034,6 +1048,8 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
     const allowed = lower.permittedMarks ?? [];
     if (allowed.length !== lower.maxMarks + 1 || allowed.some((m, i) => m !== i)) return `${k.label}'s lower scale is not placed on every mark from 0 to ${lower.maxMarks}`;
     const marks = (lower.bands ?? []).flatMap(b => b.marks).sort((a, b) => a - b);
+    // Junior Cycle Italian 2022 Q17 prints its lower scale "Good – 2 | Poor – 1" (p. 10): 0 unprinted, as above.
+    if (SUBJECT_ID === 'jc-italian' && marks[0] > 0 && lower.bands.every(b => b.marks?.length === 1)) marks.unshift(0);
     if ((lower.bands ?? []).length && (marks.length !== allowed.length || marks.some((m, i) => m !== i))) return `${k.label}'s lower bands do not cover 0 to ${lower.maxMarks} once`;
     // At least one trigger: content criteria it counts (each another,
     // un-lowered criterion of the card), a word count the student switches,
@@ -1069,6 +1085,13 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
       ...(k.lowerScale ? [k.lowerScale.rule, ...k.lowerScale.bands.flatMap(b => b.guidance)] : [])]),
   ];
   const bandNames = new Set(criteria.flatMap(k => (k.bands ?? []).map(b => b.label)));
+  // Junior Cycle Italian names a content point as the paper prints it when the
+  // scheme misprints it (2025 Q16: the scheme's "Dettaglie personali", the
+  // paper's "Dettagli personali (nome, età, data di nascita)."): such a label
+  // is one whole line of the card's own question, which the authoring step
+  // lifted from the paper.
+  const paperLines = new Set(SUBJECT_ID === 'jc-italian' ? String(c.questionText ?? '').split('\n') : []);
+  const paperLabels = new Set(criteria.filter(k => k.bands && paperLines.has(k.label)).map(k => k.label));
   // A grid line traces in the scheme as compared everywhere, or in one of its
   // two grid-only added forms (schemeText.mjs ADDED FORMS): the marks cells
   // kept (bands named by their printed range, rung prices, penalties printed
@@ -1077,7 +1100,8 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const untraced = lifted.find(text => !String(text).trim()
     || !(claimMatches(scheme, text) || (schemeCells && claimMatches(schemeCells, text))
       || (schemeRanges && claimMatches(schemeRanges, text))
-      || (bandNames.has(text) && bandNameTraces(scheme, text))));
+      || (bandNames.has(text) && bandNameTraces(scheme, text))
+      || paperLabels.has(text)));
   if (untraced !== undefined) return `a marking line not found in the ${c.year} ${c.level} scheme, "${String(untraced).slice(0, 60)}"`;
   return null;
 }
