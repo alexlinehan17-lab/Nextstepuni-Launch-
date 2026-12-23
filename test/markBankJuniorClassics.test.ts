@@ -38,6 +38,15 @@ const SITTINGS: Record<number, { cards: number; sections: Record<string, number[
       D: [20, 20, 20, 6, 18, 12, 40, 44],
     },
   },
+  2025: {
+    cards: 67,
+    sections: {
+      A: [30, 30, 30, 30, 32, 28],
+      B: [30, 30, 30, 30, 30, 30],
+      C: [17, 22, 20, 8, 10, 15, 31, 57],
+      D: [21, 14, 20, 15, 10, 33, 54, 13],
+    },
+  },
 };
 
 describe('Junior Cycle Classics deck', () => {
