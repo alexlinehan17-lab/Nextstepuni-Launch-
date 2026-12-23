@@ -1,0 +1,4225 @@
+{
+ "year": 2023,
+ "reviewedAt": "2026-12-23",
+ "rubric": {
+  "A": [
+   "All candidates must answer Section A: Myth and Daily Life.",
+   "Attempt all questions"
+  ],
+  "B": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section B: The World of Achilles, Rome – Classical Studies",
+   "Attempt all questions"
+  ],
+  "C": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section C*: Latin – Classical Language",
+   "Attempt all questions",
+   "* In Section C, the vocabulary glossaries use the following abbreviations:",
+   "m. = masculine f. = feminine n. = neuter pl. = plural"
+  ],
+  "D": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section D: Ancient Greek – Classical Language",
+   "Attempt all questions"
+  ]
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 30,
+   "intro": [],
+   "sources": {
+    "table1a": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "Role, Greek name, Roman name, number of image",
+     "p": 4,
+     "box": [
+      54,
+      162,
+      542,
+      382
+     ],
+     "inline": true
+    },
+    "gods": {
+     "kind": "source-illustration",
+     "label": "Images 1–6",
+     "title": "Six images of gods and goddesses",
+     "p": 4,
+     "box": [
+      54,
+      382,
+      540,
+      749
+     ]
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 30,
+   "intro": [
+    "Image A and Image B show scenes of sacrifice from ancient Greece and Rome.",
+    "Study the images and answer the following questions."
+   ],
+   "sources": {
+    "images": {
+     "kind": "source-illustration",
+     "label": "Images A and B",
+     "title": "Image A: Greek vase painting; Image B: Roman sculpture",
+     "p": 6,
+     "box": [
+      54,
+      106,
+      546,
+      363
+     ]
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 30,
+   "intro": [
+    "The passage below and Image A are based on Homer’s Odyssey, which tells the story of the Greek hero Odysseus as he journeys home after the Trojan War.",
+    "Read the passage, study Image A and answer the following questions."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "Odysseus, Scylla and Charybdis, Circe and the Sirens",
+     "p": 8,
+     "box": [
+      54,
+      130,
+      542,
+      406
+     ]
+    },
+    "imageA": {
+     "kind": "source-illustration",
+     "label": "Image A",
+     "title": "Image A: Greek vase painting with a scene from the Odyssey",
+     "p": 8,
+     "box": [
+      89,
+      409,
+      507,
+      731
+     ]
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 30,
+   "intro": [
+    "In this text, the Roman poet Virgil describes the female warrior Camilla.",
+    "Read this text from Virgil’s Aeneid and answer the following questions."
+   ],
+   "sources": {
+    "text": {
+     "kind": "source-text",
+     "label": "Text",
+     "title": "Virgil, Aeneid: Camilla",
+     "p": 10,
+     "box": [
+      108,
+      326,
+      402,
+      479
+     ]
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions."
+   ],
+   "sources": {
+    "housing": {
+     "kind": "source-table",
+     "label": "Terms",
+     "title": "Ancient Greek and Latin housing terms, and their definitions",
+     "p": 13,
+     "box": [
+      54,
+      382,
+      545,
+      621
+     ],
+     "inline": true
+    }
+   }
+  },
+  "6": {
+   "schemeTotal": 30,
+   "intro": [
+    "Study these four images of archaeological artefacts from the Roman Empire.",
+    "Answer the questions that follow."
+   ],
+   "sources": {
+    "artefacts": {
+     "kind": "source-illustration",
+     "label": "Images A–D",
+     "title": "Four archaeological artefacts from the Roman Empire",
+     "p": 14,
+     "box": [
+      54,
+      334,
+      541,
+      739
+     ]
+    },
+    "aspects": {
+     "kind": "source-table",
+     "label": "Options",
+     "title": "farming, medicine, politics, games",
+     "p": 15,
+     "box": [
+      80,
+      97,
+      474,
+      124
+     ],
+     "inline": true
+    }
+   }
+  },
+  "7": {
+   "schemeTotal": 10,
+   "intro": [],
+   "sources": {
+    "map": {
+     "kind": "source-illustration",
+     "label": "Map",
+     "title": "Map of Greece and Troy with five place names",
+     "p": 17,
+     "box": [
+      100,
+      202,
+      493,
+      497
+     ]
+    }
+   }
+  },
+  "8": {
+   "schemeTotal": 15,
+   "intro": [
+    "Complete these multiple-choice questions about characters and events in Homer’s Iliad.",
+    "Tick (✓) the box to indicate your answer. You may tick one box only for each question."
+   ],
+   "sources": {}
+  },
+  "9": {
+   "schemeTotal": 20,
+   "intro": [
+    "Answer these questions about the events which led to the Trojan War."
+   ],
+   "sources": {}
+  },
+  "10": {
+   "schemeTotal": 45,
+   "intro": [
+    "Read these two texts from Homer’s Iliad and answer the questions that follow."
+   ],
+   "sources": {
+    "textA": {
+     "kind": "source-text",
+     "label": "Text A",
+     "title": "Text A: Iliad, Book 3",
+     "p": 20,
+     "box": [
+      78,
+      102,
+      388,
+      284
+     ]
+    },
+    "textB": {
+     "kind": "source-text",
+     "label": "Text B",
+     "title": "Text B: Iliad, Book 22",
+     "p": 20,
+     "box": [
+      78,
+      576,
+      394,
+      728
+     ]
+    }
+   }
+  },
+  "11": {
+   "schemeTotal": 25,
+   "intro": [],
+   "sources": {}
+  },
+  "12": {
+   "schemeTotal": 15,
+   "intro": [],
+   "sources": {
+    "labels": {
+     "kind": "source-illustration",
+     "label": "Images",
+     "title": "Cork Courthouse and St. Stephen’s Green, Dublin, with boxes (a) to (g)",
+     "p": 23,
+     "box": [
+      44,
+      144,
+      564,
+      714
+     ]
+    }
+   }
+  },
+  "13": {
+   "schemeTotal": 50,
+   "intro": [
+    "Answer the following questions."
+   ],
+   "sources": {}
+  },
+  "14": {
+   "schemeTotal": 16,
+   "intro": [],
+   "sources": {}
+  },
+  "15": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "table15": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "The table of English word sets, with the first set completed as an example",
+     "p": 27,
+     "box": [
+      55,
+      125,
+      540,
+      287
+     ],
+     "inline": true
+    }
+   }
+  },
+  "16": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "images16": {
+     "kind": "source-illustration",
+     "label": "Images 1–4",
+     "title": "The four numbered images of women in the Roman world",
+     "p": 28,
+     "box": [
+      82,
+      112,
+      538,
+      560
+     ]
+    },
+    "table16": {
+     "kind": "source-table",
+     "label": "Descriptions",
+     "title": "The four descriptions printed with Question 16, with a box beside each",
+     "p": 28,
+     "box": [
+      55,
+      586,
+      541,
+      741
+     ],
+     "inline": true
+    }
+   }
+  },
+  "17": {
+   "schemeTotal": 4,
+   "intro": [
+    "This passage describes a type of marriage in ancient Rome called cum manū (with the hand)."
+   ],
+   "sources": {
+    "passage17": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage with its blanks, its glossary and the word list",
+     "p": 29,
+     "box": [
+      48,
+      358,
+      534,
+      642
+     ],
+     "inline": true
+    }
+   }
+  },
+  "18": {
+   "schemeTotal": 10,
+   "intro": [
+    "The following sentences are based on the story of Pluto and Proserpina."
+   ],
+   "sources": {}
+  },
+  "19": {
+   "schemeTotal": 15,
+   "intro": [
+    "The following sentences are based on the story of Orpheus and Eurydice."
+   ],
+   "sources": {
+    "items19": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The five sentences of Question 19, with the words to translate in bold and the three translations offered for each",
+     "boxes": [
+      [
+       31,
+       [
+        53,
+        135,
+        418,
+        156
+       ]
+      ],
+      [
+       31,
+       [
+        53,
+        160,
+        200,
+        226
+       ]
+      ],
+      [
+       31,
+       [
+        53,
+        245,
+        358,
+        335
+       ]
+      ],
+      [
+       31,
+       [
+        53,
+        359,
+        322,
+        450
+       ]
+      ],
+      [
+       31,
+       [
+        53,
+        483,
+        349,
+        575
+       ]
+      ],
+      [
+       31,
+       [
+        53,
+        621,
+        345,
+        712
+       ]
+      ]
+     ],
+     "inline": true
+    }
+   }
+  },
+  "20": {
+   "schemeTotal": 50,
+   "intro": [
+    "Read the following passage, and answer the questions below in English.",
+    "All underlined words are listed alphabetically in the vocabulary glossary below.",
+    "The passage describes how Psyche is brought to the home of her new husband, Cupid, and how her sisters react to her new life."
+   ],
+   "sources": {
+    "passage20": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage about Psyche and her sisters, with its glossary",
+     "p": 32,
+     "box": [
+      46,
+      308,
+      559,
+      739
+     ]
+    },
+    "sent20b": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The two sentences of part (b), with the words in bold and the three descriptions offered for each",
+     "boxes": [
+      [
+       34,
+       [
+        80,
+        155,
+        472,
+        248
+       ]
+      ],
+      [
+       34,
+       [
+        80,
+        265,
+        386,
+        362
+       ]
+      ]
+     ],
+     "inline": true
+    },
+    "sent20c": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The two sentences of part (b)",
+     "boxes": [
+      [
+       34,
+       [
+        80,
+        152,
+        472,
+        177
+       ]
+      ],
+      [
+       34,
+       [
+        80,
+        262,
+        472,
+        287
+       ]
+      ]
+     ],
+     "inline": true
+    },
+    "gloss20b": {
+     "kind": "source-text",
+     "label": "Glossary",
+     "title": "The vocabulary glossary for part (b)",
+     "p": 34,
+     "box": [
+      69,
+      370,
+      522,
+      429
+     ],
+     "inline": true
+    }
+   }
+  },
+  "21": {
+   "schemeTotal": 30,
+   "intro": [],
+   "sources": {
+    "passage21": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage to translate, with its glossary",
+     "p": 35,
+     "box": [
+      62,
+      287,
+      522,
+      462
+     ]
+    }
+   }
+  },
+  "22": {
+   "schemeTotal": 15,
+   "intro": [],
+   "sources": {
+    "s22a": {
+     "kind": "source-text",
+     "label": "Sentence",
+     "title": "The sentence to translate, with its glossary",
+     "p": 36,
+     "box": [
+      120,
+      104,
+      472,
+      160
+     ],
+     "inline": true
+    },
+    "s22b": {
+     "kind": "source-text",
+     "label": "Sentence",
+     "title": "The sentence to translate, with its glossary",
+     "p": 36,
+     "box": [
+      219,
+      263,
+      373,
+      328
+     ],
+     "inline": true
+    },
+    "motto": {
+     "kind": "source-illustration",
+     "label": "Limerick motto",
+     "title": "Limerick city’s coat of arms with its Latin motto",
+     "p": 36,
+     "box": [
+      226,
+      436,
+      362,
+      573
+     ]
+    },
+    "s22c": {
+     "kind": "source-text",
+     "label": "Motto",
+     "title": "The motto to translate, with its glossary",
+     "p": 36,
+     "box": [
+      56,
+      586,
+      541,
+      668
+     ],
+     "inline": true
+    }
+   }
+  },
+  "23": {
+   "schemeTotal": 18,
+   "intro": [],
+   "sources": {
+    "table23": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "The six English place names and the six Ancient Greek words, with a box beside each Greek word",
+     "p": 37,
+     "box": [
+      55,
+      180,
+      272,
+      332
+     ],
+     "inline": true
+    }
+   }
+  },
+  "24": {
+   "schemeTotal": 17,
+   "intro": [
+    "Sentence A contains English words that derive from Ancient Greek words.",
+    "Read Sentence A, and use the words in Box A to answer the following questions."
+   ],
+   "sources": {
+    "box24": {
+     "kind": "source-text",
+     "label": "Sentence A and Box A",
+     "title": "Sentence A, and the Ancient Greek words of Box A with their meanings",
+     "p": 38,
+     "box": [
+      52,
+      118,
+      556,
+      331
+     ],
+     "inline": true
+    }
+   }
+  },
+  "25": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "images25": {
+     "kind": "source-illustration",
+     "label": "Images 1–5",
+     "title": "The five numbered images of gods and goddesses",
+     "p": 39,
+     "box": [
+      55,
+      106,
+      540,
+      530
+     ]
+    },
+    "table25": {
+     "kind": "source-table",
+     "label": "Descriptions",
+     "title": "The five descriptions printed with Question 25, with a box beside each",
+     "p": 39,
+     "box": [
+      53,
+      537,
+      554,
+      729
+     ],
+     "inline": true
+    }
+   }
+  },
+  "26": {
+   "schemeTotal": 15,
+   "intro": [],
+   "sources": {
+    "items26": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The five sentences of Question 26, with the word or phrase to translate in bold and the three translations offered for each",
+     "boxes": [
+      [
+       40,
+       [
+        53,
+        134,
+        300,
+        228
+       ]
+      ],
+      [
+       40,
+       [
+        53,
+        261,
+        300,
+        350
+       ]
+      ],
+      [
+       40,
+       [
+        53,
+        394,
+        380,
+        484
+       ]
+      ],
+      [
+       40,
+       [
+        53,
+        519,
+        300,
+        608
+       ]
+      ],
+      [
+       40,
+       [
+        53,
+        643,
+        340,
+        734
+       ]
+      ]
+     ],
+     "inline": true
+    }
+   }
+  },
+  "27": {
+   "schemeTotal": 10,
+   "intro": [],
+   "sources": {}
+  },
+  "28": {
+   "schemeTotal": 40,
+   "intro": [
+    "Read the passage and answer the questions in English.",
+    "The passage describes how the day starts for an ancient Athenian slave.",
+    "All underlined words are listed alphabetically in the vocabulary glossary below."
+   ],
+   "sources": {
+    "passage28": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage about an Athenian slave’s morning, with its glossary",
+     "p": 42,
+     "box": [
+      50,
+      132,
+      552,
+      521
+     ]
+    },
+    "sent28i": {
+     "kind": "source-text",
+     "label": "Sentence",
+     "title": "The sentence of part (i), with the two words in bold",
+     "p": 43,
+     "box": [
+      80,
+      655,
+      380,
+      675
+     ],
+     "inline": true
+    }
+   }
+  },
+  "29": {
+   "schemeTotal": 50,
+   "intro": [],
+   "sources": {
+    "passage29": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage to translate, with its glossary",
+     "p": 44,
+     "box": [
+      52,
+      250,
+      543,
+      431
+     ]
+    }
+   }
+  },
+  "30": {
+   "schemeTotal": 10,
+   "intro": [
+    "Complete the following questions based on Text A, which is the writing from this image showing Achilles and Ajax playing a game of dice.",
+    "The underlined words are listed in the vocabulary glossary below."
+   ],
+   "sources": {
+    "image30": {
+     "kind": "source-illustration",
+     "label": "Image",
+     "title": "The vase painting of Achilles and Ajax playing a game of dice",
+     "p": 45,
+     "box": [
+      54,
+      131,
+      542,
+      353
+     ]
+    },
+    "textA30": {
+     "kind": "source-text",
+     "label": "Text A",
+     "title": "Text A, with its glossary",
+     "p": 45,
+     "box": [
+      72,
+      360,
+      522,
+      428
+     ],
+     "inline": true
+    },
+    "table30": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "The table of tense, mood, person and number printed with part (b)",
+     "p": 45,
+     "box": [
+      80,
+      624,
+      502,
+      744
+     ],
+     "inline": true
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "text": [
+    "Write the correct information into the table below for the gods and goddesses shown in these six images. The first row of the table has been completed for you."
+   ],
+   "sources": [
+    "gods",
+    "table1a"
+   ],
+   "schemePages": [
+    3
+   ],
+   "topic": "jc-classics-4-2",
+   "matching": "pairs",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Goddess of wheat and the harvest — Demeter / Ceres / 5",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "15 marks (15 x 1 mark)",
+      "NB: if Greek and Roman names are correct but swapped for a god/goddess, award 1 mark"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Goddess of love and beauty — Aphrodite / Venus / 6",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "God of the sea and horses — Poseidon / Neptune / 4",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "God of wine and theatre — Dionysus / Bacchus / 1",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "God of the sky and weather. — Zeus / Jupiter / 3",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b",
+    "c"
+   ],
+   "text": [
+    "(b) Write a brief summary of a myth that features your favourite god / goddess. In your answer, describe the role that this god / goddess plays in this myth.",
+    "(c) Explain why the god / goddess from part (b) is your favourite. Give reasons for your answer."
+   ],
+   "sources": [],
+   "schemePages": [
+    3
+   ],
+   "topic": "jc-classics-4-4",
+   "also": [
+    "jc-classics-4-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Full summary of myth, including accurate information (e.g. proper names)",
+     "marks": 10,
+     "slide": [
+      10
+     ],
+     "contextNote": [
+      "8-10 marks: Full summary of myth, including accurate information (e.g. proper names)",
+      "Fully describes role/involvement of favourite god/ goddess in myth",
+      "5-7 marks: Somehow lacking in its completeness, such as:",
+      "- summary lacks key detail(s)",
+      "- role of favourite god / goddess is not fully stated",
+      "- some inaccurate/overly generic information, showing incomplete understanding",
+      "1-4 marks: Answer is overly basic or generic, such as:",
+      "- very brief summary",
+      "- short statement of role of favourite god / goddess",
+      "- includes several inaccuracies",
+      "Or only writes the name of the god/goddess"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Full and clear explanation, including at least two developed reasons",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks: Full and clear explanation, including at least two developed reasons, such as:",
+      "- specific actions god / goddess takes",
+      "- importance of domain in ancient Greek / Roman society",
+      "- importance to candidate",
+      "- appearance or symbols",
+      "- personality traits",
+      "- affinity for hero /heroine they support or other myths",
+      "1-3 marks: Explanation lacks clarity, is very brief, or reasons lack development",
+      "- 1-2 reasons given, with some explanation",
+      "- Not very developed, points are more generic or inaccurate"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "images"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Full description of chosen image, drawing attention to specific details (4-6)",
+     "marks": 10,
+     "slide": [
+      10
+     ],
+     "contextNote": [
+      "8-10 marks: Full description of chosen image, drawing attention to specific details (4-6) such as:",
+      "Image A: priestess, in centre, elaborate clothing, pouring libation / vase with liquid, onto altar with flames, incense holder on other side, sense of symmetry / peacefulness / sacred / serious.",
+      "Image B: group of men, each doing different things, one priest with robes over his head, one boy holding vessels, one holding bull and axe, altar in middle, sense of space / movement /focus on middle.",
+      "5-7 marks: Partial description of chosen image (3 points/details), lacking important details or overall sense of image, but describes some observations well.",
+      "1-4 marks: Very basic description, brief statement of what is happening",
+      "Overreliance on information about sacrifice or religion, rather than describing what is in the image."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "images"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-5-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Discusses role/importance of religious rituals, including at least two developed points",
+     "marks": 10,
+     "slide": [
+      10
+     ],
+     "contextNote": [
+      "8-10 marks: Discusses role/importance of religious rituals, including at least two developed points, such as:",
+      "- performing rituals for the gods",
+      "- rituals in times of trouble or celebration",
+      "- religious beliefs about divine wrath or benevolence",
+      "- communal experience /social aspects",
+      "- meat and sacrifice",
+      "- names or description of specific rituals to support point on importance",
+      "5-7 marks: Discusses role/importance of religious rituals, including two points or one developed point",
+      "1-4 marks: Very basic statement(s) about role/importance of religious rituals, including one point"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "images"
+   ],
+   "schemePages": [
+    4,
+    5
+   ],
+   "topic": "jc-classics-5-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Gives a full account of a named religious event",
+     "marks": 10,
+     "slide": [
+      10
+     ],
+     "contextNote": [
+      "8-10 marks: Gives a full account of a named religious event, including specific details or description of accurate information related to at least three different areas of knowledge, such as:",
+      "- location",
+      "- roles of participants",
+      "- name of god / goddess worshipped",
+      "- wider purpose or cultural significance.",
+      "5-7 marks: Gives a clear account of a named religious event, including specific details or description (may include minor inaccuracies) related to two different areas of knowledge",
+      "2-4 marks: Attempts to give an account of a religious event, including generic details or description (may include several inaccuracies) related to one point.",
+      "1 mark: Names an appropriate religious event and does not include an account"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage",
+    "imageA"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-8",
+   "also": [
+    "jc-classics-4-2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)",
+     "marks": 15,
+     "slide": [
+      15
+     ],
+     "contextNote": [
+      "13-15 marks: Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)",
+      "Refers to at least two details from passage and describes how they are shown in the image, such as:",
+      "- Odysseus tied to mast at centre, so he wouldn’t jump overboard",
+      "- Odysseus looking up at sirens, listening because ears aren’t blocked with wax",
+      "- Sirens perched and flying, creatures with wings (and women’s faces)",
+      "- Siren flying at Odysseus and his men, tempting them with song",
+      "- Men rowing undistracted, because of wax in ears",
+      "10-12 marks: Correct identification",
+      "Refers to at least one detail from passage and says how they are shown in the image",
+      "6-9 marks: Correct identification and includes 1-2 details from passage or image",
+      "1-5 marks: Basic statement about passage or image, without clear identification of moment",
+      "May include inaccuracies"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "text": [
+    "Outline three ways in which this passage is similar to the stories of other heroes / heroines that you have studied. Support your answer with evidence from other myths."
+   ],
+   "sources": [
+    "passage",
+    "imageA"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-6",
+   "also": [
+    "jc-classics-4-3"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Similarity clearly explained, including link with Odysseus passage",
+     "marks": 15,
+     "slide": [
+      5,
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "partLabel": "Similarity",
+     "contextNote": [
+      "15 marks (3 x 5marks)",
+      "5 marks: Similarity clearly explained, including link with Odysseus passage",
+      "Detailed example from other myth, including name of hero/heroine or relevant character",
+      "(e.g. Odysseus is leader of crew on voyage, like Jason & the Argonauts sail to Colchis.)",
+      "3 marks: Similarity not clearly explained or link with Odysseus passage is not clear",
+      "Example given from myth, including name of hero/heroine or relevant character",
+      "Or very brief statement of similarity / link, no elaborated",
+      "Or good analysis of Odysseus passage as fitting with hero themes, but no specific example",
+      "1 mark: Hero/heroine named, but example is fully inaccurate or not linked to Odysseus",
+      "Or repetition of same similarity with a different hero",
+      "Or myth doesn’t involve hero/heroine"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-4-7",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Awareness that it was unusual for women to be warriors",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "5-6 marks: Awareness that it was unusual for women to be warriors",
+      "Includes very good analysis of text",
+      "3-4 marks: Awareness that it was unusual for women to be warriors",
+      "Includes good analysis of text",
+      "Or",
+      "Very good analysis of text related to Camilla being impressive, but doesn’t mention that it is unusual for women to be warriors",
+      "1-2 marks: Awareness that it was unusual for women to be warriors, very basic analysis",
+      "Or",
+      "Any attempt (even if very brief or unsuccessful) to engage with analysis of text"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-9",
+   "also": [
+    "jc-classics-5-5"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Discusses life experience of women in ancient Greece or Rome with specific details",
+     "marks": 12,
+     "slide": [
+      12
+     ],
+     "contextNote": [
+      "NB: May include comment on how gender portrayal in myth differs from historical sources",
+      "10-12 marks: Discusses life experience of women in ancient Greece or Rome with specific details",
+      "Demonstrates a very good understanding of difference with at least two developed points",
+      "6-9 marks: Gives an account life experience of women in ancient Greece or Rome, relying more on generic details",
+      "Demonstrates a good understanding of difference with two points or one developed point",
+      "- more scope for development or further explanation that candidate has missed",
+      "1-5 marks: Gives basic information about experience of women in ancient Greece or Rome",
+      "Demonstrates some understanding of difference with one point, generic statement or reference to the text"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "intro": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-5",
+   "also": [
+    "jc-classics-5-1"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Discusses an opinion about female experience in daily life of Greece or Rome",
+     "marks": 12,
+     "slide": [
+      12
+     ],
+     "contextNote": [
+      "10-12 marks: Discusses an opinion about female experience in daily life of Greece or Rome",
+      "Supports opinion with developed points about specific aspects of life for a girl / young woman",
+      "May include comparison between Greece and Rome",
+      "6-9 marks: States an opinion about female experience in daily life of Greece or Rome",
+      "Supports opinion with points about more generic aspects of life for a girl / young woman",
+      "Argues against, rather than explaining preference (7 marks max)",
+      "1-5 marks: Gives some relevant information about daily life in Greece or Rome",
+      "Makes at least one basic point about female experience"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "text": [
+    "Match any five of these Ancient Greek and Latin housing terms with their definitions. Write the number of the term into the box beside its definition."
+   ],
+   "sources": [
+    "housing"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-10",
+   "also": [
+    "jc-classics-5-3"
+   ],
+   "matching": "pairs",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "a house in ancient Greece — 8. oikos / a house in ancient Rome — 4. domus / bedroom — 2. cubiculum / couches — 7. klinai / garden — 6. hortus / kitchen — 3. culina / men’s quarters — 1. andron / women’s quarters — 5. gynaikon",
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [
+       "a house in ancient Greece — 8. oikos",
+       "a house in ancient Rome — 4. domus",
+       "bedroom — 2. cubiculum",
+       "couches — 7. klinai",
+       "garden — 6. hortus",
+       "kitchen — 3. culina",
+       "men’s quarters — 1. andron",
+       "women’s quarters — 5. gynaikon"
+      ]
+     },
+     "contextNote": [
+      "15 marks (5 x 3 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b",
+    "c"
+   ],
+   "text": [
+    "(b) Name a modern word that comes from an Ancient Greek or Latin word related to the house. You may use one of the Ancient Greek or Latin terms above.",
+    "(c) Explain how the meanings of the words chosen for part (b) relate to each other."
+   ],
+   "sources": [
+    "housing"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-10",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Accurate word that is derived from Ancient Greek or Latin related to the house",
+     "marks": 5,
+     "steps": [
+      0,
+      5
+     ],
+     "contextNote": [
+      "5 marks: Accurate word that is derived from Ancient Greek or Latin related to the house",
+      "0 marks: Not attempted or incorrect word (not related to the house)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "meaning of the ancient Greek/Latin word",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "10 marks - meaning of the ancient Greek/Latin word (2 marks)",
+      "- meaning of the modern word (3 marks)",
+      "- explanation of the link between the two words (3 or 5 marks based on quality)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "meaning of the modern word",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "explanation of the link between the two words",
+     "marks": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "artefacts",
+    "aspects"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "text": [
+    "What aspect of daily life do these four artefacts relate to? Tick (✓) one box to indicate your answer."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Games",
+     "marks": 3,
+     "contextNote": [
+      "3 marks Games"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "artefacts"
+   ],
+   "schemePages": [
+    7,
+    8
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-1"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Discusses what we can learn from these artefacts in at least two developed points",
+     "marks": 12,
+     "slide": [
+      12
+     ],
+     "contextNote": [
+      "10-12 marks: Discusses what we can learn from these artefacts in at least two developed points",
+      "Demonstrates very good critical/creative thinking to make link(s) between artefacts and daily life for young people",
+      "Uses specific details from at least two images to support discussion",
+      "6-9 marks: States what we can learn from these artefacts in at least two points",
+      "Demonstrates good critical/creative thinking to make link(s) between artefacts and daily life for young people",
+      "Uses some details from two images to support discussion",
+      "1-5 marks: Briefly states what we can learn from artefacts generally in at least one point",
+      "Attempts to make link between these artefacts and daily life for young people",
+      "Or",
+      "Refers to at least one image"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "text": [
+    "Choose one of the following topics and give an account of how a teenager in ancient Rome or ancient Greece may have experienced it:",
+    "• education; clothing; food."
+   ],
+   "sources": [],
+   "intro": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-5-1",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Comprehensive account of the chosen topic, showing breadth and depth of knowledge",
+     "marks": 15,
+     "slide": [
+      15
+     ],
+     "contextNote": [
+      "13-15 marks: Comprehensive account of the chosen topic, showing breadth and depth of knowledge",
+      "Makes at least five factual points",
+      "Includes and explains relevant key terms (eg. paedagogos, rhetor, toga, stola, prandium, cena.)",
+      "Must refer to teenage experience for the full 15 marks",
+      "10-12 marks: Very good account of the chosen topic, showing breadth or depth of knowledge",
+      "Makes at least three factual points",
+      "Includes relevant key terms",
+      "6-9 marks: Good account of the chosen topic, using mostly generic information",
+      "Makes 1-2 points, which may not be fully accurate",
+      "Or in-depth account of one key point within the topic",
+      "1-5 marks: Brief/ basic account of the chosen topic in general or related to teenager experience",
+      "Or",
+      "An account including mostly inaccurate information"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    ""
+   ],
+   "sources": [
+    "map"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-3",
+   "also": [
+    "jc-classics-6-4"
+   ],
+   "matching": "pairs",
+   "text": [
+    "This map shows the names of the places where five characters in the Iliad are from.",
+    "Write the correct place name next to each character’s name in the box below."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Achilles — Phthia",
+     "marks": 2,
+     "contextNote": [
+      "Question 7: 10 marks (5 x 2 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Agamemnon — Mycenae",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Menelaus — Sparta",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Nestor — Pylos",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hector — Troy",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-4",
+   "also": [
+    "jc-classics-6-9"
+   ],
+   "matching": [
+    "(a) Apollo",
+    "(b) size and strength",
+    "(c) death of Patrocles",
+    "(d) the queen of Troy",
+    "(e) Agamemnon and Menelaus"
+   ],
+   "text": [
+    "(a) Which god / goddess helps the Trojans throughout the war?",
+    "Athena; Apollo; Dionysus.",
+    "(b) Which trait is the Greek hero Ajax known for?",
+    "size and strength; wisdom; speed.",
+    "(c) Which event drove Achilles back into battle?",
+    "Nestor’s speech; the death of Patroclus; Agamemnon taking Briseis.",
+    "(d) Who is Hecuba?",
+    "the mother of Helen; an Amazon warrior; the queen of Troy.",
+    "(e) Who are the sons of Atreus (the Atreidae)?",
+    "Agamemnon and Menelaus; Paris and Hector; Sarpedon and Glaucus."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Which god / goddess helps the Trojans throughout the war? — Apollo",
+     "marks": 3,
+     "contextNote": [
+      "Question 8: 15 marks (5 x 3 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Which trait is the Greek hero Ajax known for? — size and strength",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Which event drove Achilles back into battle? — death of Patrocles",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Who is Hecuba? — the queen of Troy",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Who are the sons of Atreus (the Atreidae)? — Agamemnon and Menelaus",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-6-1",
+   "matching": [
+    "4 Paris and Helen sail to Troy",
+    "5 one thousand ships sail from Greece",
+    "2 the Judgement of Paris",
+    "1 the wedding of Peleus and Thetis",
+    "3 Paris visits Menelaus"
+   ],
+   "text": [
+    "(a) Put these events into chronological order by numbering the boxes, 1-5.",
+    "Paris and Helen sail to Troy",
+    "one thousand ships sail from Greece",
+    "the Judgement of Paris",
+    "the wedding of Peleus and Thetis",
+    "Paris visits Menelaus",
+    "(b) Choose one of the events in part (a).",
+    "Give a brief summary of what took place and explain why this event was significant."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Paris and Helen sail to Troy — 4",
+     "marks": 1,
+     "contextNote": [
+      "5 marks (5 x 1 mark)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "one thousand ships sail from Greece — 5",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "the Judgement of Paris — 2",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "the wedding of Peleus and Thetis — 1",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Paris visits Menelaus — 3",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "An excellent summary of the chosen event, using specific details",
+     "marks": 15,
+     "slide": [
+      15
+     ],
+     "contextNote": [
+      "15 marks (NB: Summary should be weighted more than significance)",
+      "13-15 marks: An excellent summary of the chosen event, using specific details (at least five accurate points)",
+      "Includes proper names of relevant people and places",
+      "Explains significance well",
+      "10-12 marks: Very good summary of the chosen event, using specific details (at least three accurate points)",
+      "Includes proper names of relevant people and places",
+      "Explains significance",
+      "Or",
+      "Excellent summary without any statement of significance (12 marks max)",
+      "6-9 marks: Good summary of the chosen event, using mostly generic details (1-2 points, which may not be fully accurate)",
+      "Only mentions significance, if at all",
+      "1-5 marks: Very brief summary or gives some information relevant to chosen event",
+      "0 marks: Not attempted or not an event from part (a)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "textA"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-6-2",
+   "text": [
+    "(a) Identify two epithets in Text A."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Any two from Text A",
+     "marks": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks: Any two from Text A",
+      "3 marks: Any one from Text A",
+      "0 marks: Not attempted, epithets incorrectly identified"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "textA"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-6-4",
+   "also": [
+    "jc-classics-6-6"
+   ],
+   "text": [
+    "(b) In your own words, describe in detail what Helen is doing in Text A."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Very good description, which accounts for most of the details in Text A",
+     "marks": 8,
+     "steps": [
+      0,
+      3,
+      5,
+      8
+     ],
+     "contextNote": [
+      "8 marks: Very good description, which accounts for most of the details in Text A",
+      "All in own words",
+      "5 marks: Good description, which accounts for many of the details in Text A",
+      "Mostly in own words",
+      "3 marks: Very brief description",
+      "Or a longer description, but overly reliant on quotations from Text A",
+      "0 marks: Not attempted / only relies on quotations"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "textB"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-6-4",
+   "also": [
+    "jc-classics-6-6"
+   ],
+   "text": [
+    "(c) Explain two ways in which Text B shows that Andromache loves her husband, Hector."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Very good explanation, using two developed points supported by evidence from Text B",
+     "marks": 12,
+     "steps": [
+      0,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12
+     ],
+     "contextNote": [
+      "10-12 marks: Very good explanation, using two developed points supported by evidence from Text B",
+      "Includes analysis of text",
+      "6-8 marks: Good explanation, using two points supported by evidence from Text B",
+      "4 marks: Very brief explanation or gives some commentary about Andromache loving Hector, reliant on quotations from Text B"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "textA",
+    "textB"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-6-6",
+   "also": [
+    "jc-classics-6-4"
+   ],
+   "text": [
+    "(d) Do you think Text A and Text B are typical portrayals of female characters in the Iliad?",
+    "Explain your answer with evidence from Text A, Text B and other evidence from the Iliad."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear opinion on typical portrayal of female characters",
+     "marks": 20,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      20
+     ],
+     "contextNote": [
+      "Indicative points",
+      "- Text A: women not involved in the action or decision making; observers rather than participants; weaving as a woman’s role",
+      "- Text B: worry about men at war and their own fate, which depend on the outcome of war",
+      "- treated like objects and subjected to violence: Briseis, Chryseis",
+      "- powerless even though queens/princesses: Hecuba, Cassandra, Andromache",
+      "- powerful female goddesses in contrast to mortal women",
+      "20 marks: Clear opinion on typical portrayal of female characters",
+      "Excellent explanation, with at least two well-developed points",
+      "Discusses relevant evidence from Text A, Text B and another section of Iliad",
+      "Evidence/analysis is contextualised, showing high level of understanding of Iliad",
+      "16 marks: Clear opinion on typical portrayal of female characters",
+      "Very good explanation, with at least two developed points",
+      "Discusses relevant evidence from Text A, Text B and another section of Iliad",
+      "12 marks: Opinion on (typical) portrayal of female characters",
+      "Good explanation, with at least one point",
+      "Includes evidence from at least two: Text A, Text B and another section of Iliad",
+      "Might include inaccuracies or opinion is less clear / lacking evidence",
+      "1-8 marks: Brief or basic explanation / attempt to give opinion on portrayal of female characters",
+      "Refers to any one: Text A, Text B and another section of Iliad",
+      "Or",
+      "Makes any general point about female portrayal in myth / classical literature"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    ""
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-6-10",
+   "also": [
+    "jc-classics-6-8"
+   ],
+   "text": [
+    "In your opinion, which hero in the Iliad most closely follows the code of behaviour for a Homeric hero? Explain your answer with evidence from your reading of the Iliad."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear opinion given about one hero in the Iliad",
+     "marks": 25,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      25
+     ],
+     "contextNote": [
+      "Indicative points",
+      "- definition of timé, kleos, aidós, areté, or pathos",
+      "- connection between Homeric code and life in Homeric society",
+      "- decisions and actions made by the hero",
+      "- candidate’s own values / personal code of honour",
+      "- analysis of Iliad, heroism, specific heroes",
+      "25 marks: Clear opinion given about one hero in the Iliad",
+      "Good explanation, using 2-3 developed points",
+      "Discusses evidence from study of the Iliad",
+      "Demonstrates an understanding of the Homeric code of behaviour",
+      "15 – 20 marks: Opinion given about one hero in the Iliad",
+      "Explains opinion, using at least 2 points",
+      "Includes evidence from study of Iliad",
+      "Demonstrates and understanding of heroics/ implicit reference to Homeric code",
+      "Might include inaccuracies or opinion is less clear / lacking evidence",
+      "1 – 10 marks: Very brief/basic/generic explanation",
+      "Refers to evidence from study of Iliad / Homeric society but is mostly description of events rather than referring to heroic behaviour",
+      "OR",
+      "Makes any general point(s) about decisions/actions/personality of one hero in the Iliad"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "sources": [
+    "labels"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-7-5",
+   "text": [
+    "Use this list of architectural terms to label any five architectural features in the images below.",
+    "You may only write one term in each of the boxes below.",
+    "arch; capital; column; dome; base; pediment; cornice."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "(a) dome, (b) pediment, (c) capital, (d) column, (e) cornice, (f) arch, (g) base.",
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [
+       "(a) dome",
+       "(b) pediment",
+       "(c) capital",
+       "(d) column",
+       "(e) cornice",
+       "(f) arch",
+       "(g) base"
+      ]
+     },
+     "contextNote": [
+      "Question 12: 15 marks (5 x 3 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a",
+    "b",
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-classics-7-7",
+   "also": [
+    "jc-classics-7-4"
+   ],
+   "text": [
+    "(a) Name one ancient Roman building / structure and the person who commissioned it.",
+    "(b) Describe in detail the appearance of the building / structure you named in part (a).",
+    "In your answer, include details related to key points, such as:",
+    "• architectural features; decoration; interior; exterior; design / layout.",
+    "(c) Write about the life of the person who commissioned the building / structure in part (a)."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "correct building",
+     "marks": 2,
+     "contextNote": [
+      "3 marks: 2 marks for correct building, 1 mark for correct person",
+      "(Do not penalise for spelling errors)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "correct person",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Comprehensive description of the building / structure",
+     "marks": 15,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      12,
+      15
+     ],
+     "contextNote": [
+      "In your answer, include details related to key points, such as:",
+      "• architectural features; decoration; interior; exterior; design / layout.",
+      "15 marks: Comprehensive description of the building / structure",
+      "Includes excellent details related to at least four key architectural features",
+      "12 marks: Very good description of the building / structure",
+      "Includes specific details related at least three key architectural features",
+      "9 marks: Good description of the building / structure",
+      "Includes details related to least two architectural features",
+      "1-5 marks: Very brief / basic description of the building / structure",
+      "Or",
+      "A description including mostly generic or inaccurate architectural information"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Very good account, including a range of accurate, specific information about the person",
+     "marks": 12,
+     "slide": [
+      12
+     ],
+     "contextNote": [
+      "Indicative points",
+      "- personal life: family, personality, death",
+      "- public life: political or military career, successes and failures",
+      "10-12 marks: Very good account, including a range of accurate, specific information about the person",
+      "Two (well) developed points or five factual statements, which are detailed and specific",
+      "6-9 marks: Good account, including mostly accurate and specific information about the person",
+      "One developed point or at least three factual statements.",
+      "1-5 marks: Very brief/ basic account or makes some accurate statements",
+      "At least one valid point"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-classics-7-7",
+   "also": [
+    "jc-classics-7-6"
+   ],
+   "text": [
+    "(d) In your opinion, are Roman buildings / structures a good way of commemorating people or events? Explain your reasons with evidence from your study of Roman architecture."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear opinion given about commemorative use of Roman architecture",
+     "marks": 20,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      20
+     ],
+     "contextNote": [
+      "Indicative points",
+      "- material and methods meant they were built to last",
+      "- public architecture, seen by citizens and foreigners alike",
+      "- impressive structures convey a sense of power",
+      "- public benefited from the use of these spaces",
+      "- many people were illiterate, so architecture as a means of communicating messages widely",
+      "- part of propaganda, leaders concerned with legacy and self-image, competitive",
+      "- historical importance",
+      "20 marks: Clear opinion given about commemorative use of Roman architecture",
+      "Excellent explanation, with at least two well-developed points",
+      "Discusses relevant and specific evidence from study of Roman architecture",
+      "Includes analysis",
+      "16 marks: Clear opinion given about commemorative use of Roman architecture",
+      "Very good explanation, with two developed points or one well-developed points",
+      "Discusses relevant and specific evidence from study of Roman architecture",
+      "12 marks: Opinion given about (commemorative use of) Roman architecture",
+      "Good explanation, with at least one point",
+      "Includes evidence from study of Roman architecture",
+      "Might include inaccuracies or opinion is less clear / lacking evidence",
+      "1-8 marks: Very brief explanation / attempt to give opinion about Roman architecture",
+      "Refers to evidence from study of Roman architecture",
+      "Or",
+      "Makes any general point about function/purpose/legacy of Roman architecture"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-classics-8-1",
+   "also": [
+    "jc-classics-8-16"
+   ],
+   "matching": [
+    "(a) to the point of boredom",
+    "(b) something in exchange for something",
+    "(c) and the rest",
+    "(d) that is"
+   ],
+   "text": [
+    "Match the following Latin phrases and abbreviations with their meanings, by placing a tick (✓) in the correct box. Tick one box only in each case.",
+    "(a) ad nauseam",
+    "to the point of boredom; feeling queasy; from nothing.",
+    "(b) quid prō quō",
+    "an unfair deal; something in exchange for something; money.",
+    "(c) etc.",
+    "for example; and the rest; and all.",
+    "(d) i.e.",
+    "in the evening; in the morning; that is."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "ad nauseam — to the point of boredom",
+     "marks": 4,
+     "contextNote": [
+      "Question 14: 16 marks (4 x 4 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "quid prō quō — something in exchange for something",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "etc. — and the rest",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "i.e. — that is",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "table15"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "text": [
+    "(a) In the table below, there are sets of English words that derive from the same Latin word. For each set, give the Latin word (nominative singular, genitive singular, gender) and its meaning. The first one is completed as an example."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "2 marks for nominative (1 stem + 1 ending)",
+     "marks": 4,
+     "slide": [
+      2,
+      2
+     ],
+     "partLabel": "Set",
+     "contextNote": [
+      "(a) 8 marks (2 x 4 marks)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "1 mark for genitive and gender (.5 each)",
+     "marks": 2,
+     "slide": [
+      1,
+      1
+     ],
+     "partLabel": "Set"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "1 mark for meaning",
+     "marks": 2,
+     "slide": [
+      1,
+      1
+     ],
+     "partLabel": "Set"
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b",
+    "c",
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-15"
+   ],
+   "text": [
+    "(b) Write one English word which derives from this Latin verb:",
+    "crēdō, crēdere, crēdidī, crēditum (3) = to believe / to trust",
+    "(c) Write two English words which derive from this Latin adjective:",
+    "magnus, magna, magnum = big / great",
+    "(d) Explain how the meaning of one of the English words which you wrote in parts (b) or (c) relates to the meaning of the Latin word that it derives from."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "3 marks for any English word which derives from crēdō, crēdere, crēdidī, crēditum",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ],
+     "contextNote": [
+      "NB: Do not penalise for spelling error in part (b) or (c)."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "6 marks (4+2) for any two English words which derives from magnus, magna, magnum",
+     "marks": 6,
+     "slide": [
+      4,
+      2
+     ],
+     "steps": [
+      [
+       0,
+       1,
+       4
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "partLabel": "Word",
+     "contextNote": [
+      "NB: only 1 mark if they have given a Latin word used in English, such as magnum or magnum opus"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2 marks for meaning of English word",
+     "marks": 2,
+     "slide": [
+      2
+     ],
+     "contextNote": [
+      "(d) 3 marks for explanation of how one of the English words from parts (b) or (c) relates to the meaning of the credo or magnus",
+      "Do not penalise for incomplete/inaccurate definition of the English word."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "1 mark for connection to Latin word",
+     "marks": 1,
+     "steps": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    ""
+   ],
+   "sources": [
+    "images16",
+    "table16"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-classics-8-2",
+   "also": [
+    "jc-classics-8-9"
+   ],
+   "matching": "1, 4, 2, 3.",
+   "text": [
+    "Match these images to their descriptions below.",
+    "Write the number of each image into the table beside its description."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "ūna fēmina stat dum labōrat. togam praetextam senātōris in textrīnō facit. — 1",
+     "marks": 5,
+     "contextNote": [
+      "Question 16: 20 marks (4 x 5 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "fēmina in hāc pictūrā est poēta, quī stilum et cēram suam tenet. aliquid scrībere parat. — 4",
+     "marks": 5
+    },
+    {
+     "kind": "point",
+     "verbatim": "fēmina prope virum, quī eam in mātrimōnium dūcit, stat. ea stolam longam gerit. — 2",
+     "marks": 5
+    },
+    {
+     "kind": "point",
+     "verbatim": "circum fēminam ancillae stant. ūna crīnēs compōnit; aliae speculum et unguenta tenent. — 3",
+     "marks": 5
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    ""
+   ],
+   "sources": [
+    "passage17"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-classics-8-8",
+   "also": [
+    "jc-classics-8-9"
+   ],
+   "matching": "2, 3, 1, 4.",
+   "text": [
+    "Complete the following passage by writing the number of the correct missing word from the list below into each blank space. The first one has been done as an example.",
+    "All underlined words are listed alphabetically in the vocabulary glossary below."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "ubi fēmina virum cum manū nūpsit, ea in potestātem _____ vēnit — 2",
+     "marks": 1,
+     "contextNote": [
+      "Question 17: 4 marks (4 x 1 mark)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "et _____ potestāte patris vēnit. — 3",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "ubi fēmina virum nūpsit, _____ erat dominus eius — 1",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "et tōtam potestātem fēminae _____ . — 4",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-8",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "matching": [
+    "(a) ager",
+    "(b) amīcīs",
+    "(c) vīdit",
+    "(d) audīvērunt",
+    "(e) altōs"
+   ],
+   "text": [
+    "Choose the correct option to fill in the blank space by putting a tick (✓) in the correct box. Tick one box only in each case. Do not write the answer in the blank space.",
+    "(a) in Siciliā est magnus _______ .",
+    "ager; agrī; agrum.",
+    "(b) Prōserpina cum _______ in agrō ambulābat.",
+    "amīcīs; amīcās; amīcae.",
+    "(c) Plūtō, deus Tartarī, Prōserpinam _______ et rapuit.",
+    "vidēbit; vidēre; vīdit.",
+    "(d) Prōserpina clāmāvit, sed amīcae eam nōn _______.",
+    "audīvit; audīvērunt; audīvistī.",
+    "(e) Plūtō Prōserpinam portāvit et per montēs ______ festīnāvit.",
+    "altum; altōs; altus."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "in Siciliā est magnus _______ . — ager",
+     "marks": 2,
+     "contextNote": [
+      "Question 18: 10 marks (5 x 2 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Prōserpina cum _______ in agrō ambulābat. — amīcīs",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Plūtō, deus Tartarī, Prōserpinam _______ et rapuit. — vīdit",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Prōserpina clāmāvit, sed amīcae eam nōn _______. — audīvērunt",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Plūtō Prōserpinam portāvit et per montēs ______ festīnāvit. — altōs",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [
+    "items19"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "matching": [
+    "(a) braver",
+    "(b) whom he used to love",
+    "(c) quickly",
+    "(d) Eurydice lived with him",
+    "(e) will be able"
+   ],
+   "text": [
+    "Choose the correct translation of the words in bold by placing a tick (✓) in the correct box. Tick one box only in each case."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Orpheus, quī erat fortior quam aliī virī, dē morte uxōris lacrimābat. — braver",
+     "marks": 3,
+     "contextNote": [
+      "Question 19: 15 marks (5 x 3 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "sine uxōre, quam multum amābat, vīvere nōn volēbat. — whom he used to love",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Orpheus iter ad rēgnum Plūtōnis celeriter fēcit. — quickly",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Plūtō Orpheō dīxit nunc Eurydicēm sēcum habitāre. — Eurydice lived with him",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Plūtō tandem dīxit: “Eurydicē tēcum redīre poterit.” — will be able",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a-i"
+   ],
+   "sources": [
+    "passage20"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(i) Where did Psyche’s family abandon her?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "on the top of a mountain",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a-ii"
+   ],
+   "sources": [
+    "passage20"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(ii) To where did the wind Zephyr carry Psyche?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "to the land; to her new home",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a-iii"
+   ],
+   "sources": [
+    "passage20"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "also": [
+    "jc-classics-8-2"
+   ],
+   "text": [
+    "(iii) Why was Psyche happier than any woman? Give two reasons."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Any two of the following",
+     "group": {
+      "claimMax": 2,
+      "perOption": 5,
+      "options": [
+       "she wanted nothing",
+       "didn’t want anything else",
+       "she had a house",
+       "she had slaves",
+       "everything she had was good",
+       "she had all good things"
+      ],
+      "perOptionSteps": [
+       5,
+       4
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(iii) Any two of the following (9 marks: 5 + 4):"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a-iv"
+   ],
+   "sources": [
+    "passage20"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(iv) What did Psyche ask Cupid?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Are my sisters able to visit me?",
+     "marks": 5,
+     "slide": [
+      5
+     ],
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a-v"
+   ],
+   "sources": [
+    "passage20"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(v) What did Cupid order the wind Zephyr to do?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "to carry Psyche’s two sisters to her",
+     "marks": 5,
+     "slide": [
+      5
+     ],
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a-vi"
+   ],
+   "sources": [
+    "passage20"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "also": [
+    "jc-classics-8-2"
+   ],
+   "text": [
+    "(vi) Why were Psyche’s sisters jealous of Psyche? Give two reasons."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Any two of the following",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "they were jealous of her house",
+       "jealous of her slaves",
+       "jealous that she had an easier life than them"
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(vi) Any two of the following (8 marks: 4 + 4):"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a-vii"
+   ],
+   "sources": [
+    "passage20"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(vii) What question do Psyche’s sisters ask her?"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Any one of the following:",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "options": [
+       "“Are you a happy wife?”",
+       "“Who is your husband?”"
+      ]
+     },
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a-viii"
+   ],
+   "sources": [
+    "passage20"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(viii) What does Psyche say about her husband?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "She has not yet seen him",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "b-i",
+    "b-ii"
+   ],
+   "sources": [
+    "sent20b",
+    "gloss20b"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-11",
+   "also": [
+    "jc-classics-8-8"
+   ],
+   "intro": [],
+   "matching": [
+    "(i) relative clause",
+    "(ii) verb in the infinitive"
+   ],
+   "text": [
+    "(b) These sentences describe what happens next in the story of Psyche and her sisters.",
+    "Read the sentences, and choose the correct grammatical description of the words in bold by placing a tick (✓) in the correct box. Tick one box only in each case.",
+    "All underlined words are listed alphabetically in the vocabulary glossary below."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "sorōrēs dīxērunt, “marītus, quem uxor numquam vīdit, nōn est bonus.” — relative clause",
+     "marks": 3,
+     "contextNote": [
+      "(b) 6 marks"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "dīxērunt, “vātēs dīxit tuum marītum esse serpentem.” — verb in the infinitive",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "passage20",
+    "sent20c",
+    "gloss20b"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-classics-8-12",
+   "also": [
+    "jc-classics-8-2"
+   ],
+   "intro": [],
+   "text": [
+    "(c) Based on the passage in part (a) and the sentences in part (b), do you think that Psyche’s sisters are genuinely concerned about her? Give a reason for your answer."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Opinion",
+     "marks": 1,
+     "steps": [
+      0,
+      1
+     ],
+     "contextNote": [
+      "(c) 4 marks: Opinion (1 mark) + any valid reason (2 marks) + evidence (1 mark)."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "any valid reason",
+     "marks": 2,
+     "slide": [
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "evidence",
+     "marks": 1,
+     "steps": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": 21,
+   "parts": [
+    ""
+   ],
+   "sources": [
+    "passage21"
+   ],
+   "schemePages": [
+    16,
+    19
+   ],
+   "topic": "jc-classics-8-5",
+   "text": [
+    "Translate the text below into English. It tells the rest of the story of Cupid and Psyche.",
+    "All underlined words are listed alphabetically in the vocabulary glossary below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "ubi … tenēbat.",
+     "marks": 12,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "contextNote": [
+      "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "Award full marks per sentence when at least synonymous with overall meaning.",
+      "Award 1 mark per word when translation is at least synonymous.",
+      "Award partial marks per word when there is one minor error. (See Appendix)",
+      "Award 0 marks per word for more than two minor errors or one major error. (See Appendix)",
+      "Award 0 marks per significant word that has been omitted from the translation.",
+      "Appendix: Examples of minor and major errors in translation.",
+      "Translation of Latin into English/Irish.",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive or ablative case",
+      "meaning/ definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/ definition of word"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "quid vīdit?",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Psȳchē … cōnspexit,",
+     "marks": 8,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "sed … Veneris.",
+     "marks": 8,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s22a"
+   ],
+   "schemePages": [
+    16,
+    19
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-4"
+   ],
+   "text": [
+    "(a) Translate into English this sentence, which is from the first line of Virgil’s Aeneid."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Award 1 mark per word when translation is at least synonymous.",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "contextNote": [
+      "(a) 4 marks (1 mark for -que)",
+      "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "Award full marks per sentence when at least synonymous with overall meaning.",
+      "Award 1 mark per word when translation is at least synonymous.",
+      "Award partial marks per word when there is one minor error. (See Appendix)",
+      "Award 0 marks per word for more than two minor errors or one major error. (See Appendix)",
+      "Award 0 marks for significant word that has been omitted from the translation.",
+      "Appendix: Examples of minor and major errors in translation.",
+      "Translation of Latin into English/Irish.",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive or ablative case",
+      "meaning/ definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/ definition of word"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s22b"
+   ],
+   "schemePages": [
+    16,
+    19
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-4"
+   ],
+   "text": [
+    "(b) Translate into English this sentence, which is an adapted version of Virgil’s description of Dido, the queen of Carthage."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Award 1 mark per word when translation is at least synonymous.",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "contextNote": [
+      "(b) 4 marks",
+      "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "Award full marks per sentence when at least synonymous with overall meaning.",
+      "Award 1 mark per word when translation is at least synonymous.",
+      "Award partial marks per word when there is one minor error. (See Appendix)",
+      "Award 0 marks per word for more than two minor errors or one major error. (See Appendix)",
+      "Award 0 marks for significant word that has been omitted from the translation.",
+      "Appendix: Examples of minor and major errors in translation.",
+      "Translation of Latin into English/Irish.",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive or ablative case",
+      "meaning/ definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/ definition of word"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "motto",
+    "s22c"
+   ],
+   "schemePages": [
+    16,
+    19
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-4"
+   ],
+   "text": [
+    "(c) This image shows Limerick city’s Latin motto, which is based on a famous line from Virgil’s Aeneid. Translate this Latin motto into English."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Award 1 mark per word when translation is at least synonymous.",
+     "marks": 7,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "contextNote": [
+      "(c) 7 marks (1 mark for -que)",
+      "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "Award full marks per sentence when at least synonymous with overall meaning.",
+      "Award 1 mark per word when translation is at least synonymous.",
+      "Award partial marks per word when there is one minor error. (See Appendix)",
+      "Award 0 marks per word for more than two minor errors or one major error. (See Appendix)",
+      "Award 0 marks for significant word that has been omitted from the translation.",
+      "Appendix: Examples of minor and major errors in translation.",
+      "Translation of Latin into English/Irish.",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive or ablative case",
+      "meaning/ definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/ definition of word"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 23,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "sources": [
+    "table23"
+   ],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-classics-8-6",
+   "also": [
+    "jc-classics-8-16"
+   ],
+   "text": [
+    "The following six English place names are transliterations of Ancient Greek words.",
+    "Match each English word to its original Ancient Greek spelling by writing its letter in the box of the equivalent Ancient Greek word."
+   ],
+   "matching": [
+    "(a) C",
+    "(b) F",
+    "(c) D",
+    "(d) B",
+    "(e) E",
+    "(f) A"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Κολχις — C",
+     "marks": 2,
+     "contextNote": [
+      "Question 23: 18 marks (9 x 2 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Περσεπολις — F",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Εὐρωπη — D",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Αἰθιοπια — B",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Μεσοποταμια — E",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Ἀσια — A",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 23,
+   "parts": [
+    "g-i",
+    "g-ii",
+    "g-iii"
+   ],
+   "sources": [],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-classics-8-6",
+   "also": [
+    "jc-classics-8-16"
+   ],
+   "text": [
+    "(g) Write the name of each of these deities using the Ancient Greek alphabet."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Ouranos — Οὐρανος",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "Question 23: 18 marks (9 x 2 marks)",
+      "Award partial marks when correct other than these spelling mistakes:",
+      "(i) no breathing",
+      "(i), (ii), (ii) incorrect capital",
+      "(iii) x instead of ξ"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Nyx — Νυξ",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Gaia — Γαια",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 24,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "sources": [
+    "box24"
+   ],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-15"
+   ],
+   "text": [
+    "(a) Choose one English word from Sentence A and write down one Ancient Greek word in Box A that it derives from.",
+    "(b) Choose a different English word from Sentence A and write down two Ancient Greek words in Box A that it derives from."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct Greek root for word in sentence A",
+     "marks": 11,
+     "slide": [
+      5,
+      6
+     ],
+     "steps": [
+      [
+       0,
+       5
+      ],
+      [
+       0,
+       1,
+       2,
+       6
+      ]
+     ],
+     "partLabel": "Answer",
+     "contextNote": [
+      "Question 24: 17 marks",
+      "Do not award marks if English words for (a) and (b) are not in Sentence A.",
+      "(a) Correct Greek root for word in sentence A (5 marks)",
+      "(b) Correct Greek root for word in sentence A (6 marks)",
+      "Award 2 marks if only one Greek word is correct",
+      "Award 1 mark if correct and it is same English word from answer (a)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 24,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "box24"
+   ],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-15"
+   ],
+   "text": [
+    "(c) Two Ancient Greek words in Box A, ἀστηρ and λογος, combine to make the English word astrology. What do you think the English word astrology means? Explain your answer with reference to the meaning of both Ancient Greek words."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "4 marks for explanation with meaning of both Ancient Greek words",
+     "marks": 4,
+     "contextNote": [
+      "(c) Explanation (6 marks)",
+      "4 marks for explanation with meaning of both Ancient Greek words",
+      "2 marks for meaning of astrology",
+      "Do not penalise for incomplete/inaccurate definition of astrology ."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "2 marks for meaning of astrology",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 25,
+   "parts": [],
+   "sources": [
+    "images25",
+    "table25"
+   ],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-classics-8-2",
+   "also": [
+    "jc-classics-8-3"
+   ],
+   "text": [
+    "Match these images of gods and goddesses to their descriptions below.",
+    "Write the number of each image into the table beside its description."
+   ],
+   "matching": "4, 5, 2, 3, 1.",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "ὁ Ζευς ἐπι του θρονου καθιζει, ἐπει ἐστιν ὁ των θεων βασιλευς. ὁ θεος τον κεραυνον ἐχει. — 4",
+     "marks": 4,
+     "contextNote": [
+      "Question 25: 20 marks (5 x 4 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ του ἡλιου θεος την μουσικην φιλει και κιθαριζει. ἡ ἀδελφη αὐτου ἐστιν ἡ Ἀρτεμις. — 5",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "ἐν τῳ ἱερῳ τῳ Παρθενωνι ἐστι το μεγιστον ἀγαλμα της Ἀθηνης. ἡ θεα τα ὁπλα χρυσεα φερει. — 2",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "ἡ της σεληνης θεα τα ζῳα φιλει και το τοξον φερει. ὁ ἀδελφος αὐτης ἐστιν ὁ Ἀπολλων. — 3",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ Αἱδης ἐστιν ὁ των νεκρων βασιλευς. ὁ Κερβερος ὁ κυων αὐτου τρεις κεφαλας ἐχει. — 1",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 26,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [
+    "items26"
+   ],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-classics-8-11",
+   "also": [
+    "jc-classics-8-5"
+   ],
+   "text": [
+    "Identify the correct translation of the word or phrase in bold in the following sentences by putting a tick (✓) in the appropriate box. Tick one box only in each case."
+   ],
+   "matching": [
+    "(a) Zeus ruled",
+    "(b) wiser",
+    "(c) of Apollo and Artemis",
+    "(d) on",
+    "(e) who"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "ὁ Ζευς παντων ἠρξεν. — Zeus ruled",
+     "marks": 3,
+     "contextNote": [
+      "Question 26: 15 marks (5 x 3 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "ἡ Ἀθηνη ἐστι σοφωτερα ἠ ὁ Ἀρης. — wiser",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "ἡ Λητω ἐστιν ἡ του Ἀπολλωνος και της Ἀρτεμιδος μητηρ. — of Apollo and Artemis",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "οἱ θεοι πολλακις ἐν Ὀλυμπῳ συλλεγουσιν. — on",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ Αἱδης, ὁς ἐστιν ὁ υἱος του Χρονου, δεινος ἐστιν. — who",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 27,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-classics-8-8",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "text": [
+    "The following sentences are about ancient Sparta. Put a tick (✓) in the box of the correct form needed to complete the sentence. Tick one box in each case.",
+    "Do not write the answers in the blank space.",
+    "(a) οἱ Λακεδαιμονιοι ἠσαν ______ ἀνδρειοτατοι στρατιωται.",
+    "τα; οἱ; αἱ.",
+    "(b) αἱ γυναικες αἱ Λακεδαιμονιαι ἐξεβαινον ἐκ _______ και ἐγυμναζον.",
+    "την οἰκιαν; τῃ οἰκιᾳ; της οἰκιας.",
+    "(c) ἐν Λακεδαιμονι οἱ ________ ἠσαν δυο βασιλεις.",
+    "ἀρχοντες; ἀρχων; ἀρχοντων.",
+    "(d) ἐν τῃ Ἀγωγῃ ἐδει τους παιδας τον σιτον _______.",
+    "κλεπτουσιν; κλεπτω; κλεπτειν.",
+    "(e) τα μεγαλα ὀρεα την μεγαλην πολιν _______.",
+    "ἐφυλασσομεν; ἐφυλασσε; ἐφυλασσες."
+   ],
+   "matching": [
+    "(a) οἱ",
+    "(b) της οἰκιας",
+    "(c) ἀρχοντες",
+    "(d) κλεπτειν",
+    "(e) ἐφυλασσε"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "οἱ Λακεδαιμονιοι ἠσαν ______ ἀνδρειοτατοι στρατιωται. — οἱ",
+     "marks": 2,
+     "contextNote": [
+      "Question 27: 10 marks (5 x 2 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "αἱ γυναικες αἱ Λακεδαιμονιαι ἐξεβαινον ἐκ _______ και ἐγυμναζον. — της οἰκιας",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "ἐν Λακεδαιμονι οἱ ________ ἠσαν δυο βασιλεις. — ἀρχοντες",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "ἐν τῃ Ἀγωγῃ ἐδει τους παιδας τον σιτον _______. — κλεπτειν",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "τα μεγαλα ὀρεα την μεγαλην πολιν _______. — ἐφυλασσε",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage28"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(a) What does the slave do in the morning before the sun rises?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The slave goes to the Agora.",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "contextNote": [
+      "Question 28: 40 marks",
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(a) The slave goes to the Agora. (4 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage28"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(b) What does the master do in the morning before the sun rises?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The master sleeps / does not wake up.",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "Question 28: 40 marks",
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(b) The master sleeps / does not wake up. (3 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "passage28"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(c) According to the passage, where is the Agora located in Athens?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Beside the Acropolis.",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "Question 28: 40 marks",
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(c) Beside the Acropolis. (2 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "passage28"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(d) Why does the slave become angry?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "An expression of: he has a lot to do and when he hears all of the noise in the Agora he is worried it will be too busy in the Agora for him to get home as quickly as possible",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "contextNote": [
+      "Question 28: 40 marks",
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(d) An expression of: he has a lot to do and when he hears all of the noise in the Agora he is worried it will be too busy in the Agora for him to get home as quickly as possible (4 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "passage28"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(e) List the jobs that the slave does while in the Agora."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The slave buys (food from the merchant) - fish, bread and olives.",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "contextNote": [
+      "Question 28: 40 marks",
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(e) The slave buys (food from the merchant) - fish, bread and olives. (6 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "f"
+   ],
+   "sources": [
+    "passage28"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(f) What prevents the slave from completing all his jobs?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The slave does not have enough money (for the cheese or the meat).",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "contextNote": [
+      "Question 28: 40 marks",
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(f) The slave does not have enough money (for the cheese or the meat). (6 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "g"
+   ],
+   "sources": [
+    "passage28"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(g) What does the cook say when the slave returns?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "‘Where is the cheese? Why do you not have the cheese?’",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "contextNote": [
+      "Question 28: 40 marks",
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(g) ‘Where is the cheese? Why do you not have the cheese?’ (4 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "h"
+   ],
+   "sources": [
+    "passage28"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(h) Describe how the master reacts after he looks at the table."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The master is not happy and says ‘Where is my cheese? You are a bad slave.’",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "contextNote": [
+      "Question 28: 40 marks",
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(h) The master is not happy and says ‘Where is my cheese? You are a bad slave.’ (6 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "i"
+   ],
+   "sources": [
+    "passage28",
+    "sent28i"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-11",
+   "text": [
+    "(i) The sentence below is taken from the second paragraph of this passage.",
+    "Write the case, gender and number of one of the words in bold."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "πολυν: accusative, singular, masculine. πολλα: accusative, plural, neuter.",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "contextNote": [
+      "Question 28: 40 marks",
+      "Candidates will not be penalised for including additional incorrect information",
+      "Candidates may be awarded partial credit for answers that include:",
+      "Relevant information based on their understanding of individual words/ phrases",
+      "Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "(i) πολυν: accusative, singular, masculine. πολλα: accusative, plural, neuter. (5 marks: 2+2+1)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 29,
+   "parts": [],
+   "sources": [
+    "passage29"
+   ],
+   "schemePages": [
+    18,
+    19
+   ],
+   "topic": "jc-classics-8-5",
+   "text": [
+    "Translate this passage into English. The passage mentions Achilles, Hector and Patroclus, three famous heroes of the Trojan War. All underlined words are listed in the vocabulary glossary below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 1 - ὁ μεν Ἀχιλλευς ... ἀνθρωπων.",
+     "marks": 14,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "contextNote": [
+      "Question 29: 50 marks",
+      "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "Award full marks per sentence when at least synonymous with overall meaning.",
+      "Award 1 mark per word when translation is at least synonymous.",
+      "Award partial marks per word when there is one minor error. (See Appendix)",
+      "Award 0 marks per word for more than two minor errors or one major error. (See Appendix)",
+      "Award 0 marks per significant word that has been omitted from the translation.",
+      "Appendix: Examples of minor and major errors in translation.",
+      "Translation of Ancient Greek into English/Irish",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative or genitive case",
+      "meaning/ definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/ definition of word",
+      "2 marks for μεγιστος, 2 marks for ἀνδρειοτατος"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 2 - μετα τον θανατον ... εἰχε.",
+     "marks": 9,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "contextNote": [
+      "δι’ ὀργης εἰχε taken together for 1 mark"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 3 - ὁ Ἀχιλλευς ... εἰπεν",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 4 - “ὁ Ἑκτωρ ... ἐφιλησα.",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 5 - ἐγω οὐν ... διωξω.",
+     "marks": 7,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 6 - χρη ... τιμωρειν.”",
+     "marks": 8,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    }
+   ]
+  },
+  {
+   "q": 30,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "image30",
+    "textA30"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-2",
+   "text": [
+    "(a) Tick (✓) the box next to the statement which you think best explains the meaning of Text A.",
+    "Ajax tells Achilles that he has rolled a higher number.",
+    "Achilles and Ajax tell each other to roll the dice again for a second time.",
+    "Achilles and Ajax are telling each other the number on the dice they each rolled."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Achilles and Ajax are telling each other the number on the dice they each rolled.",
+     "marks": 6,
+     "contextNote": [
+      "Question 30: 10 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 30,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "image30",
+    "textA30",
+    "table30"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-classics-8-11",
+   "text": [
+    "(b) Tick (✓) the boxes to indicate the correct tense, mood, person and number of φερω, the verb in Text A. Tick only one box for each item."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Tense — Present",
+     "marks": 1,
+     "steps": [
+      0,
+      1
+     ],
+     "contextNote": [
+      "Question 30: 10 marks",
+      "(b) Present, Indicative, 1st person, singular (4 marks: 4 x 1 mark)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Mood — Indicative",
+     "marks": 1,
+     "steps": [
+      0,
+      1
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Person — 1st person",
+     "marks": 1,
+     "steps": [
+      0,
+      1
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Number — singular",
+     "marks": 1,
+     "steps": [
+      0,
+      1
+     ]
+    }
+   ]
+  }
+ ]
+}

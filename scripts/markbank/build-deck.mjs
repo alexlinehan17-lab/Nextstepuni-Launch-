@@ -252,6 +252,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-home-economics',
     blocked: new Set(),
   },
+  'jc-classics': {
+    title: 'Junior Cycle Classics',
+    specVersion: 'jc-classics-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Classics specification.\n * One Common Level paper a sitting: Section A, and one of Section B, Section C (Latin) and Section D (Ancient Greek); every section is carded.',
+    figureDir: 'public/exam-figures/jc-classics',
+    blocked: new Set(),
+  },
   'jc-engineering': {
     title: 'Junior Cycle Engineering',
     specVersion: 'jc-engineering-specification',
@@ -1539,8 +1546,12 @@ function brokenGlyphs(text) {
   // U+01C3 does. The 2024 Ordinary Irish T1 paper closes 'An caitheamh aimsire is
   // fearr liom' (p13, Q10) with the same character. Junior Cycle Irish (T2 and T1)
   // only; every other deck is checked as before.
+  // The 2023 Junior Cycle Classics scheme marks Q21's third sentence "Psȳchē ...
+  // cōnspexit," with y-macron (U+0233), the long vowel Latin texts mark: printed
+  // so in the scheme and drawn as that letter. Junior Cycle Classics only.
   const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ')
-    && !((SUBJECT_ID === 'jc-irish' || SUBJECT_ID === 'jc-irish-t1') && ch === '\u055A'));
+    && !((SUBJECT_ID === 'jc-irish' || SUBJECT_ID === 'jc-irish-t1') && ch === '\u055A')
+    && !(SUBJECT_ID === 'jc-classics' && ch === '\u0233'));
   if (!hits.length) return null;
   const uniq = [...new Set(hits)];
   return `${hits.length} unreadable glyph(s) from a broken font subset, e.g. `
