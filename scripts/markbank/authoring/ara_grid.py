@@ -46,11 +46,36 @@ from ara_paper import LETTERS                                 # noqa: E402
 GRID_ROWS = ('Communication and Content',
              'Knowledge and Application of Language',
              'Accuracy of Language')
+# The same three rows as some schemes print them (14 Dec 2026): in other capitals ("Communication
+# and content", "Accuracy of language": 2017-2019 and 2021 Ordinary), with a colon ("Communication
+# and Content:", 2019 Ordinary Q9(د)), and the second row renamed for the poetry question,
+# "Application of Language and Literary analysis" (2017-2019 and 2021 Ordinary). Each is one of the
+# three rows by its place and its mark; the card shows the name the scheme prints.
+ROW_IDS = {'communication and content': 'communication',
+           'knowledge and application of language': 'knowledge',
+           'application of language and literary analysis': 'knowledge',
+           'accuracy of language': 'accuracy'}
+# A speck the text layer welds onto a mark: 2019 Higher p9 prints a 4-point "4" after Q9(ب)'s
+# "6 marks" (a dot on the rendered page). Listed, never inferred.
+MARKS_SPECKS = {(2019, 'hl'): {'6 marks4': '6 marks'}}
+
+
+def row_id(text):
+    """Which of the three grid rows a printed line names, or None."""
+    return ROW_IDS.get(re.sub(r'\s+', ' ', text).strip().rstrip(':').strip().lower())
+
+
+def row_name(text):
+    """The row's name as printed, without a closing colon."""
+    return re.sub(r'\s+', ' ', text).strip().rstrip(':').strip()
 GRID_QUESTIONS = (5, 6, 7, 8, 9, 15)
 # The label column's question word. 2019 and 2020 set Q8 in lower case ("eight") and Q9(ج) with no
 # space before its letter ("Nineج"): an Arabic letter is a word character, so a closing \b missed
 # it and the next question's grid ran on into this one's block.
-QWORD = re.compile(r'\*?\b(' + '|'.join(WORDS) + r')(?![A-Za-z])', re.IGNORECASE)
+# 2017 Higher sets the letter BEFORE the word with no space ("اNine", "جNine"): an Arabic letter is a
+# word character on that side too, so the opening \b missed it and Q9(أ) ran on inside Q8's block
+# (14 Dec 2026). The word is delimited by Latin letters only.
+QWORD = re.compile(r'\*?(?<![A-Za-z])(' + '|'.join(WORDS) + r')(?![A-Za-z])', re.IGNORECASE)
 LETTER_CELL = re.compile(r'(?:^|\s)(أ|ا|ب|ج|د|هـ|ه)(?:\s|$)')
 MARKS_LINE = re.compile(r'^(\d{1,3})\s*[Mm]arks?(\s+Total)?$')
 RULE_MIN = 60.0          # a cell edge, not an underline under "5 marks"
@@ -82,11 +107,52 @@ def _cluster(values, tol=2.5):
     return [sum(c) / len(c) for c in out]
 
 
-def table(page):
-    """The table's column edges (x) and row edges (y), in display space."""
+def _split(page):
     segs = _segments(page)
     vert = [(x0, y0, y1) for x0, y0, x1, y1 in segs if x1 - x0 < 2.5 and y1 - y0 >= 8]
     horiz = [(y0, x0, x1) for x0, y0, x1, y1 in segs if y1 - y0 < 2.5 and x1 - x0 >= 8]
+    return vert, horiz
+
+
+def table(page):
+    """The table's column edges (x) and row edges (y), in display space."""
+    return _table(*_split(page))
+
+
+def tables(page):
+    """[(cols, rows)] for each separately ruled table on the page, top to bottom.
+
+    A page can hold two tables whose columns do not line up: 2017 Higher p11 sets Q12-13 in one
+    and Q14 in another whose marks column is 26 points wider, and 2018 Ordinary p9 likewise. Read
+    as one table, the second's marks cell is cut in two ("4 ma" / "rks"). The tables are told apart
+    by their vertical rules, which do not cross the gap between them. Where every table on the
+    page keeps the page's own column edges this is the page read as one table, exactly as before.
+    """
+    vert, horiz = _split(page)
+    whole = _table(vert, horiz)
+    if not whole[0]:
+        return []
+    bands = []
+    for y0, y1 in sorted((a, b) for _x, a, b in vert):
+        if bands and y0 <= bands[-1][1] + 3:
+            bands[-1][1] = max(bands[-1][1], y1)
+        else:
+            bands.append([y0, y1])
+    if len(bands) < 2:
+        return [whole]
+    out = []
+    for a, b in bands:
+        cols, rows = _table([v for v in vert if v[1] >= a - 1 and v[2] <= b + 1],
+                            [h for h in horiz if a - 3 <= h[0] <= b + 3])
+        if cols and len(rows) >= 2:
+            out.append((cols, rows))
+    same = lambda xs, ys: len(xs) == len(ys) and all(abs(x - y) <= 2.5 for x, y in zip(xs, ys))
+    if all(same(cols, whole[0]) for cols, _rows in out):
+        return [whole]
+    return out
+
+
+def _table(vert, horiz):
     # A column edge: rules at one x that together run a good way down the page.
     run = collections.defaultdict(float)
     for x, y0, y1 in vert:
@@ -103,21 +169,97 @@ def table(page):
 
 
 def cells(page):
-    """The table rows of one page: [(y0, y1, {column index: [line, ...]})]."""
-    cols, rows = table(page)
-    if not cols or len(rows) < 2:
-        return []
-    per_col = []
-    for i in range(len(cols) - 1):
-        per_col.append(ara_text.page_lines(page, clip=(cols[i], cols[i + 1])))
+    """The table rows of one page: [(y0, y1, {column index: [line, ...]})].
+
+    A row's columns are the edges whose rules run down THAT row. The parsing question's answer
+    cell holds a small table of its own, and its rules are column edges only inside that row: on
+    2018 Ordinary p9 they stop above Q15's row, whose row names they would otherwise cut in two
+    ("Communica" / "tion and Content"). A row every edge runs down is read exactly as before.
+    """
     out = []
-    for y0, y1 in zip(rows, rows[1:]):
-        cell = {}
-        for i, lines in enumerate(per_col):
-            cell[i] = [l for l in lines
-                       if y0 <= (l['bbox'][1] + l['bbox'][3]) / 2 < y1]
-        out.append((y0, y1, cell))
+    vert, _horiz = _split(page)
+    cache = {}
+
+    def lines(x0, x1):
+        if (x0, x1) not in cache:
+            cache[(x0, x1)] = ara_text.page_lines(page, clip=(x0, x1))
+        return cache[(x0, x1)]
+
+    for cols, rows in tables(page):
+        if not cols or len(rows) < 2:
+            continue
+        for y0, y1 in zip(rows, rows[1:]):
+            def runs_down(x):
+                covered = sum(min(b, y1) - max(a, y0) for vx, a, b in vert
+                              if abs(vx - x) <= 3 and min(b, y1) > max(a, y0))
+                return covered >= 0.5 * (y1 - y0)
+            edges = [x for x in cols if runs_down(x)]
+            if len(edges) < 3:
+                edges = cols
+            cell = {}
+            for i in range(len(edges) - 1):
+                cell[i] = [l for l in lines(edges[i], edges[i + 1])
+                           if y0 <= (l['bbox'][1] + l['bbox'][3]) / 2 < y1]
+            out.append((y0, y1, cell))
     return out
+
+
+# Under a bulleted point, a line that opens with a dash is a point of its own (a sub-list), and a
+# line that closes with a colon is a head for what follows; neither is the bullet above it wrapped
+# (2017 Higher Q9(أ), pp6-7: "• بعث النبي الكريم للناس بعد:" / "- فترة من الفتنة واليأس." ... /
+# "والتاكيد على ما يلي:").
+OWN_LINE = re.compile(r'^\s*[-–—]\s|.*:\s*$')
+QWORD_LINE = re.compile(r'^\*?(' + '|'.join(WORDS) + r')$', re.IGNORECASE)
+LETTER_LINE = re.compile(r'^(أ|ا|ب|ج|د|هـ|ه)$')
+
+
+def _asks_of(rows):
+    """The table's rows, one ask to a row, where a page sets them otherwise (2021 Ordinary).
+
+    - p7 prints the labels of Q8(ب) and Q8(ج) at the head of the MARKS cell ("Eight" / "ب" above
+      "24 marks"), the label cell beside it empty: read where they stand, both asks ran on inside
+      Q8(أ). A marks cell that opens with a bare question word, beside an empty label cell, gives
+      its opening lines to the label.
+    - p9 rules Q9(ب) and Q9(ج) as ONE row with both labels in its label cell. The first ask
+      ends at the total it prints ("35 marks Total"), so the row is cut under each total but the
+      last and each part takes its own label.
+    Every other row is passed on as it is.
+    """
+    mid = lambda l: (l['bbox'][1] + l['bbox'][3]) / 2
+    for y0, y1, cell in rows:
+        n = len(cell)
+        if n < 3:
+            yield y0, y1, cell
+            continue
+        label, marks = cell[n - 1], cell[n - 2]
+        if not label and marks and QWORD_LINE.match(marks[0]['text'].strip()):
+            k = 2 if len(marks) > 1 and LETTER_LINE.match(marks[1]['text'].strip()) else 1
+            cell = {**cell, n - 1: marks[:k], n - 2: marks[k:]}
+            label, marks = cell[n - 1], cell[n - 2]
+        heads = [i for i, l in enumerate(label) if QWORD.search(l['text'])]
+        totals = [l['bbox'][3] for l in marks if re.search(r'\bTotal\b', l['text'])]
+        if len(heads) < 2 or len(totals) < len(heads):
+            yield y0, y1, cell
+            continue
+        cuts = [y0] + [t + 2 for t in totals[:len(heads) - 1]] + [y1]
+        for i, h in enumerate(heads):
+            a, b = cuts[i], cuts[i + 1]
+            part = {c: [l for l in cell[c] if a <= mid(l) < b] for c in range(n - 1)}
+            part[n - 1] = label[h:heads[i + 1] if i + 1 < len(heads) else len(label)]
+            yield a, b, part
+
+
+MIXED_ROW = re.compile(r'^(.*[\u0600-\u06FF])\s*:?\s*([A-Za-z][A-Za-z ]*[A-Za-z])\s*:?$')
+
+
+def _split_row_name(text):
+    """A row name set on the baseline of the list's head is its own line: 2019 Ordinary p8 prints
+    "Communication and Content:" at the left of Q9(د)'s "تجدر الإشارة إلى", and one printed line
+    holds both. Any other line is itself."""
+    m = MIXED_ROW.match(text)
+    if m and row_id(m.group(2)):
+        return [m.group(2), m.group(1).strip()]
+    return [text]
 
 
 class Block:
@@ -129,6 +271,7 @@ class Block:
         self.letter = LETTERS.get(arabic_letter) if arabic_letter else None
         self.pages = [page]
         self.answer = []          # (page, text) answer-column lines, in order
+        self.accept = []          # (page, text) lines of the "Accept" column (2014-2021 layout)
         self.marks = []           # (page, text) marks-column lines, in order
         self.spans = {}           # page -> (y0, y1): where the row sits on it
 
@@ -154,7 +297,7 @@ class Block:
         then the three marks and the total.
         """
         plain = [int(m.group(1)) for m in self._numbers() if not m.group(2)]
-        names = [t for _, t in self.answer if t in GRID_ROWS]
+        names = self._row_names()
         if self.total() is None or not names:
             return None
         if len(plain) == len(names) + 1 and plain[0] == self.total():
@@ -163,11 +306,21 @@ class Block:
             return None
         return list(zip(names, plain))
 
+    def _row_names(self):
+        """The grid rows the answer cell prints, by the name printed. A name printed twice running
+        is one row: 2018 Higher p5 sets "Communication and Content" twice over Q6, in two types,
+        against three marks (18, 8, 4) and the total they make."""
+        names = []
+        for _, t in self.answer:
+            if row_id(t) and not (names and row_id(names[-1]) == row_id(t)):
+                names.append(row_name(t))
+        return names
+
     def tariff(self):
         """The ask's printed tariff: the head of the marks cell, or (Q15)
         the printed total."""
         plain = [int(m.group(1)) for m in self._numbers() if not m.group(2)]
-        names = [t for _, t in self.answer if t in GRID_ROWS]
+        names = self._row_names()
         if len(plain) == len(names) + 1:
             return plain[0]
         return self.total()
@@ -182,10 +335,15 @@ class Block:
         for _, t in self.answer:
             if not any(ara_text.is_arabic(c) for c in t):
                 continue
-            if out and out[-1].startswith('•') and not t.startswith('•'):
+            if out and out[-1].startswith('•') and not t.startswith('•') and not OWN_LINE.match(t):
                 out[-1] = f'{out[-1]} {t}'
             else:
                 out.append(t)
+        # The "Accept" cell is one sentence set in a narrow column (2017 Higher Q7: four lines);
+        # it follows the list as one line.
+        accept = ' '.join(t for _, t in self.accept if any(ara_text.is_arabic(c) for c in t))
+        if accept:
+            out.append(accept)
         return out
 
     def english_notes(self):
@@ -196,7 +354,7 @@ class Block:
         out = []
         lines = [t for _, t in self.marks if not MARKS_LINE.match(t)] + \
             [t for _, t in self.answer
-             if t not in GRID_ROWS and not any(ara_text.is_arabic(c) for c in t)]
+             if not row_id(t) and not any(ara_text.is_arabic(c) for c in t)]
         # 2018 draws the rule over the total as underscores in the text layer ("________"):
         # a rule, not a note, so a run of them at either end of a line is dropped.
         lines = [re.sub(r'^_{3,}\s*|\s*_{3,}$', '', t) for t in lines]
@@ -227,7 +385,7 @@ class AraGrid:
         try:
             for pno, page in enumerate(doc, 1):
                 ncols = None
-                for y0, y1, cell in cells(page):
+                for y0, y1, cell in _asks_of(cells(page)):
                     ncols = len(cell)
                     label = ' '.join(l['text'] for l in cell[ncols - 1])
                     qm = QWORD.search(label)
@@ -245,6 +403,7 @@ class AraGrid:
                     # columns, display left to right: answer ... marks, label
                     for l in cell[ncols - 2]:
                         t = l['text']
+                        t = MARKS_SPECKS.get((self.year, self.level), {}).get(t, t)
                         # 2021 sets the total's word on its own line under its
                         # figure ("30 marks" / "Total"); 2022-2026 print "30
                         # marks Total" on one line. One printed total either way.
@@ -255,7 +414,14 @@ class AraGrid:
                         current.marks.append((pno, t))
                     for i in range(ncols - 2):
                         for l in cell[i]:
-                            current.answer.append((pno, l['text']))
+                            # The 2014-2021 table has a fourth column at the far left, headed
+                            # "Accept": what else the scheme accepts for the question. It is a
+                            # cell of its own, not the opening of the answer.
+                            if ncols == 4 and i == 0:
+                                current.accept.append((pno, l['text']))
+                                continue
+                            for t in _split_row_name(l['text']):
+                                current.answer.append((pno, t))
         finally:
             doc.close()
 
@@ -315,6 +481,133 @@ class AraGrid:
         if len(marks) != len(rows) or sum(marks) != block.total():
             return None
         return [(w, ' '.join(p), m) for (w, p, _pno, _y), m in zip(rows, marks)]
+
+    def parsing_points(self):
+        """Q14's marking points in an older scheme (2017-2020), which parsing_rows cannot read.
+
+        The inner table is the same (word at the right, its parsing at the left) but four things
+        differ from 2021 on, each seen on the page (14 Dec 2026):
+        - it may open with a header row ("الكلمة" / "إعرابها") and a merged row restating the
+          sentence, neither of which is a word (2017-2019 Ordinary);
+        - a row may hold no word, only a parsing of the whole clause (2020 Higher p13, "الجملة
+          الفعلية تخاطبين الأستاذ في محل نصب حال.");
+        - the last word may be set under the table's rules (2019 Ordinary p11, "مكتبه"); and
+        - the marks may be one per parsing LINE, not one per word (2018 Ordinary p9: seven lines,
+          seven marks), or one per parsing point where a point wraps (2018 Higher p13: nine lines,
+          eight marks, the eighth line "حذف النون." closing the seventh).
+        So: a row is a row of the inner table that its word/parsing divider runs down; lines under
+        the table are one more row; and the marks, read in printed order with where they stand,
+        are one per row, or one per line, or (between the two) each on the line it stands beside,
+        a line with no mark closing the point above it. They must add up to the printed total.
+        Returns ([(text, marks)], english note) or None.
+        """
+        block = next((b for b in self.blocks if b.question == 14), None)
+        if block is None or len(block.pages) != 1:
+            return None
+        pno = block.pages[0]
+        doc = pymupdf.open(self.path)
+        try:
+            page = doc[pno - 1]
+            y0, y1 = block.spans[pno]
+            own = [cols for cols, rows in tables(page) if rows[0] - 2 <= y0 and y1 <= rows[-1] + 2]
+            if not own:
+                return None
+            cols = own[0]
+            inner = [(x0, a, b) for x0, a, x1, b in _segments(page)
+                     if x1 - x0 < 2.5 and b - a >= 12
+                     and cols[0] + 3 < x0 < cols[-3] - 3 and y0 - 1 <= a and b <= y1 + 1]
+            edges = _cluster([x for x, _a, _b in inner])
+            if len(edges) < 3:
+                return None
+            pl, wl, wr = edges[-3], edges[-2], edges[-1]
+            mid = lambda l: (l['bbox'][1] + l['bbox'][3]) / 2
+            spans = _cluster_spans([(a, b) for x, a, b in inner if abs(x - wl) <= 3])
+            words = ara_text.page_lines(page, clip=(wl, wr))
+            parse = ara_text.page_lines(page, clip=(pl, wl))
+            rows = []                           # [word, [(y, parsing line)]]
+            for a, b in spans:
+                w = ' '.join(l['text'] for l in words if a <= mid(l) < b).strip()
+                ps = [(mid(l), l['text']) for l in parse if a <= mid(l) < b]
+                if w == 'الكلمة' or not (w or ps):
+                    continue
+                if not ps:
+                    return None
+                rows.append([w, ps])
+            if not rows:
+                return None
+            bottom = max(b for _a, b in spans)
+            under = [l for l in ara_text.page_lines(page, clip=(pl, wr)) if bottom <= mid(l) <= y1]
+            tail = [(mid(l), l['text']) for l in under if any(ara_text.is_arabic(c) for c in l['text'])]
+            if tail:
+                rows.append(['', tail])
+            latin = [l['text'].strip() for l in under
+                     if not any(ara_text.is_arabic(c) for c in l['text'])]
+            marks, total = [], None
+            for l in ara_text.page_lines(page, clip=(cols[-3], cols[-2])):
+                if not y0 <= mid(l) <= y1:
+                    continue
+                m = re.match(r'^(\d{1,3})\s*(?:[Mm]arks?)?(\s+Total)?$', l['text'].strip())
+                if not m:
+                    return None
+                if m.group(2):
+                    total = int(m.group(1))
+                else:
+                    marks.append((mid(l), int(m.group(1))))
+        finally:
+            doc.close()
+        if total is None or sum(m for _y, m in marks) != total:
+            return None
+        # A raised ordinal ("1" with "st" set above the line) is read as a line of its own.
+        raised = [t for t in latin if t in ('st', 'nd', 'rd', 'th')]
+        note = ' '.join(t for t in latin if t not in raised)
+        if raised:
+            if len(raised) != 1 or len(re.findall(r'(?<![\w.])\d(?= )', note)) != 1:
+                return None
+            note = re.sub(r'(?<![\w.])(\d)(?= )', r'\g<1>' + raised[0], note)
+        lines = [(y, t, i, k) for i, (_w, ps) in enumerate(rows) for k, (y, t) in enumerate(ps)]
+        head = lambda i, k, t: f'{rows[i][0]} {t}'.strip() if k == 0 else t
+        # Which row of the table (which word) each point belongs to, for a card that must
+        # group its points by word (ara_all.parsing_table: more than six points).
+        self.parsing_words = [w for w, _ps in rows]
+        self.parsing_point_rows = None
+        if len(marks) == len(rows):
+            points = [(f'{w} {" ".join(t for _y, t in ps)}'.strip(), m)
+                      for (w, ps), (_y, m) in zip(rows, marks)]
+            self.parsing_point_rows = list(range(len(rows)))
+        elif len(marks) == len(lines):
+            points = [(head(i, k, t), m) for (_y, t, i, k), (_my, m) in zip(lines, marks)]
+            self.parsing_point_rows = [i for _y, _t, i, _k in lines]
+        elif len(rows) < len(marks) < len(lines):
+            # Each mark on the line it stands beside, in order: the placing with the least
+            # total distance. A line left without a mark closes the point above it, so the
+            # first line must carry one.
+            import itertools
+            best = min(itertools.combinations(range(len(lines)), len(marks)),
+                       key=lambda pick: sum(abs(lines[j][0] - marks[n][0]) for n, j in enumerate(pick)))
+            if best[0] != 0:
+                return None
+            points = []
+            self.parsing_point_rows = []
+            for j, (_y, t, i, k) in enumerate(lines):
+                if j in best:
+                    points.append([head(i, k, t), marks[best.index(j)][1]])
+                    self.parsing_point_rows.append(i)
+                else:
+                    points[-1][0] = f'{points[-1][0]} {t}'
+            points = [tuple(pt) for pt in points]
+        else:
+            return None
+        return points, note
+
+
+def _cluster_spans(spans, tol=3.0):
+    """Row spans along one rule, a doubled rule's two copies read as one."""
+    out = []
+    for a, b in sorted(spans):
+        if out and abs(a - out[-1][0]) <= tol and abs(b - out[-1][1]) <= tol:
+            continue
+        out.append((a, b))
+    return out
 
 
 def main():

@@ -5,8 +5,11 @@
  * Top bar. Starguy sits left of the wordmark, the way HappyStack seats its
  * mascot. Links are plain text; the active section gets an ink underline.
  * One orange CTA, present at every width so the sticky bar always carries the
- * conversion action. Below 1024px — where three links, sign-in and the CTA no
+ * conversion action. Below 1024px — where the links, sign-in and the CTA no
  * longer fit on one line — the links fold into a text "Menu" toggle.
+ *
+ * CERTLE and Research are documents of their own. On those pages the bar marks
+ * its own link, and the links to parts of the landing page lead back to it.
  *
  * The bar has two states. At rest it is open type on the white canvas; once
  * the hero headline has passed beneath it, `data-condensed` tightens the
@@ -32,13 +35,14 @@ import { APP_SIGNIN_URL, APP_URL, FONT, L } from '../theme';
  */
 const RESTING_HEIGHT = 84;
 
-const Nav: React.FC<{ page?: 'landing' | 'certle' }> = ({ page = 'landing' }) => {
+const Nav: React.FC<{ page?: 'landing' | 'certle' | 'research' }> = ({ page = 'landing' }) => {
+  const away = page !== 'landing';
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string>('');
   const [condensed, setCondensed] = useState(false);
 
   useEffect(() => {
-    if (page === 'certle') return;
+    if (away) return;
     const ids = COPY.nav.links.filter(l => l.href.startsWith('#')).map(l => l.href.slice(1));
     const els = ids.map(id => document.getElementById(id)).filter((e): e is HTMLElement => Boolean(e));
     if (els.length === 0) return;
@@ -48,7 +52,7 @@ const Nav: React.FC<{ page?: 'landing' | 'certle' }> = ({ page = 'landing' }) =>
     }, { rootMargin: '-35% 0px -55% 0px', threshold: [0, 0.2, 0.5] });
     els.forEach(el => io.observe(el));
     return () => io.disconnect();
-  }, [page]);
+  }, [away]);
 
   // Condense once the hero headline is wholly above the resting bar; relax
   // when it comes back. The resting height is the margin on both legs, so the
@@ -69,11 +73,11 @@ const Nav: React.FC<{ page?: 'landing' | 'certle' }> = ({ page = 'landing' }) =>
   }, []);
 
   const link = (l: { label: string; href: string }, big = false) => {
-    const on = page === 'certle' ? l.href === '/certle' : active === l.href;
+    const on = away ? l.href === `/${page}` : active === l.href;
     return (
       <a
         key={l.href}
-        href={page === 'certle' && l.href.startsWith('#') ? `/landing${l.href}` : l.href}
+        href={away && l.href.startsWith('#') ? `/landing${l.href}` : l.href}
         className={`landing-nav-link${big ? ' landing-nav-link--mobile' : ''}${l.href === '/certle' ? ' landing-nav-link--certle' : ''}`}
         aria-label={l.label}
         onClick={() => setOpen(false)}
@@ -92,7 +96,7 @@ const Nav: React.FC<{ page?: 'landing' | 'certle' }> = ({ page = 'landing' }) =>
   return (
     <header className="landing-nav" data-condensed={condensed ? 'true' : 'false'}>
       <Container className="landing-nav-row flex items-center justify-between gap-3">
-        <a href={page === 'certle' ? '/landing' : '#top'} aria-label={`${COPY.brand.name} home`} className="flex items-center gap-2 md:gap-2.5 shrink-0" style={{ textDecoration: 'none' }}>
+        <a href={away ? '/landing' : '#top'} aria-label={`${COPY.brand.name} home`} className="flex items-center gap-2 md:gap-2.5 shrink-0" style={{ textDecoration: 'none' }}>
           {/* Two sizes, one per breakpoint, so the row still fits at 340px without a resize listener. */}
           <Starguy size={30} className="md:hidden landing-nav-guy" />
           <Starguy size={34} className="hidden md:block landing-nav-guy" />

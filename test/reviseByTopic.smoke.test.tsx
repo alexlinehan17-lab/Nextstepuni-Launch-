@@ -112,7 +112,7 @@ describe('Topic Vault — ReviseByTopic', () => {
     expect(screen.getByText(/No topics match/i)).toBeInTheDocument();
   });
 
-  test('explains a retained reference topic whose official source is unavailable', () => {
+  test('says plainly that no paper has asked a topic, such as an oral', () => {
     render(
       <ReviseByTopic
         subjects={[{ id: 'japanese', label: 'Japanese' }]}
@@ -123,8 +123,8 @@ describe('Topic Vault — ReviseByTopic', () => {
         onBack={noop}
       />,
     );
-    expect(screen.getByText(/2 reference entries · official source files pending/i)).toBeInTheDocument();
-    expect(screen.getByText(/official question material is not available in the local SEC corpus yet/i)).toBeInTheDocument();
+    expect(screen.getByText('No past paper questions are filed under this topic.')).toBeInTheDocument();
+    expect(screen.queryByText(/pending|No questions match/i)).not.toBeInTheDocument();
     expect(screen.queryByRole('button', { name: /Show all/i })).not.toBeInTheDocument();
   });
 });

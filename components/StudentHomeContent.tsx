@@ -22,6 +22,7 @@ export interface StudentHomeContentProps {
   userName?: string;
   userAvatarSeed?: string;
   hasUnreadNotifications?: boolean;
+  mobileAccountAction?: ReactNode;
   onOpenMobileProfile?: () => void;
   onOpenFeedback?: () => void;
   allCourses: CourseData[];
@@ -50,7 +51,7 @@ export interface StudentHomeContentProps {
 /** Home's Feedback line on a phone (off: the agreed Home board has none). */
 const SHOW_PHONE_FEEDBACK_LINE = false;
 
-export default function StudentHomeContent({ uid, userName, userAvatarSeed, hasUnreadNotifications, onOpenMobileProfile, onOpenFeedback, allCourses, userProgress, categoryTitles, studySessions = [], pointsBalance = 0, onSelectModule, onGoToStudy, onGoToModules, onGoToDashboard, onGoToLearningPaths, onGoToJourney, onGoToInnovationZone, layout = 'desk', plan, goal }: StudentHomeContentProps) {
+export default function StudentHomeContent({ uid, userName, userAvatarSeed, hasUnreadNotifications, mobileAccountAction, onOpenMobileProfile, onOpenFeedback, allCourses, userProgress, categoryTitles, studySessions = [], pointsBalance = 0, onSelectModule, onGoToStudy, onGoToModules, onGoToDashboard, onGoToLearningPaths, onGoToJourney, onGoToInnovationZone, layout = 'desk', plan, goal }: StudentHomeContentProps) {
   const now = new Date();
   const visit = getLastVisit(uid);
   const recent = visit && Date.now() - visit.at <= 21 * 86400000 ? visit : null;
@@ -84,7 +85,7 @@ export default function StudentHomeContent({ uid, userName, userAvatarSeed, hasU
     ) : undefined;
     const remaining = course ? course.sectionsCount - done : 0;
     return <main className="student-home sh-phone">
-      <TopBar placeLabel={date} action={account} ruled={scrolled} />
+      <TopBar placeLabel={date} action={mobileAccountAction ?? account} ruled={scrolled} />
       <section className="sh-open" aria-label="Welcome home">
         <h1 className="t-display">{greeting}{firstName ? `, ${firstName}.` : '.'}</h1>
         <p className="t-sub">Make a little room for what comes next.</p>

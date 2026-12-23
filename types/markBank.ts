@@ -58,6 +58,7 @@
  * PARSED from the notation printed in the scheme. Never inferred, never defaulted.
  */
 import { isPublishedAllocationRow } from '../utils/markBankPublishedAllocations.mjs';
+import { noAwardFault } from '../utils/markBankNoAward.mjs';
 import { conditionalMarksFault } from '../utils/markBankConditionalMarks.mjs';
 
 export type TariffModel =
@@ -146,7 +147,7 @@ export interface MarkRow {
    */
   parts?: MarkRowPart[];
   /** Reviewed complete-response split, without a price for each example in its
-   * guidance. Parts quote two to five printed maxima; their integer choices are
+   * guidance. Parts quote the source-validated printed maxima; their integer choices are
    * user self-assessments, not invented source-published bands. The complete
    * guidance stays in verbatim, unpriced and above all allocation controls. */
   publishedAllocations?: true;
@@ -244,6 +245,17 @@ export interface MarkRow {
      * reading only that is never wrong by more than the tail.
      */
     perOptionSteps?: number[];
+    /**
+     * Sets of this menu's options that the scheme limits inside the menu: "(e)
+     * Any three" of six differences, pooled with (f) and (g) in one
+     * 4 + 3 + 3 + 3 + 2 ladder (Junior Cycle Science 2026 Q13(e)–(g)). Only the
+     * first `claimMax` options claimed from a set count towards the menu
+     * (withinSubsets); the screen locks the rest of the set once that many are
+     * claimed and prints `label`, the scheme's own words, beside it. Each set is
+     * a run of consecutive options. The build refuses a set that would lower
+     * what the whole menu is worth. Absent: the menu scores exactly as before.
+     */
+    subsets?: { options: number[]; claimMax: number; label: string }[];
     /**
      * Each option's own printed price, where the scheme credits a different
      * answer, or part of the answer, at a price of its own: "A recognised
@@ -539,6 +551,9 @@ export interface SecCardBase extends CardBase {
   // of the paper. So the section is the printed question — the unit a student
   // navigates by, and the unit each of the syllabus's task types belongs to.
   | 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5'
+  // Junior Cycle Business Studies prints eighteen QUESTIONS (2026: Section A
+  // Questions 1-15, Section B 16-18) and files each under its question.
+  | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16' | 'Q17' | 'Q18'
   // Lithuanian, Latvian and Czech print no lettered section a card could be
   // filed under either: "Dalis A" and "Dalis B" divide reading from writing
   // and nothing else, while the unit a student navigates by is the TASK —
@@ -564,6 +579,15 @@ export interface SecCardBase extends CardBase {
   // German's two written-production sections, each a choice of (a) or (b):
   // Äußerung zum Thema and Schriftliche Produktion, cited "Section AT Q(a)".
   | 'AT' | 'SP'
+  // Junior Cycle History prints eight QUESTIONS and no lettered section, so,
+  // as for Latin, the section is the printed question: 'Q1' to 'Q8'.
+  | 'Q6' | 'Q7' | 'Q8'
+  // Junior Cycle Home Economics prints thirteen questions (Section A Q1-Q10,
+  // Section B Q11-Q13), cited by question the same way: 'Q9' to 'Q13'.
+  // Junior Cycle Science prints sixteen QUESTIONS (2026) or seventeen (2024)
+  // and no lettered section, so it files the same way, 'Q1' to 'Q17'.
+  // Junior Cycle Geography prints ten questions, every one answered: 'Q1' to 'Q10'.
+  | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16' | 'Q17'
   | `Topic ${number}(${'i' | 'ii' | 'iii' | 'iv' | 'v'})`;
   /** Real paper numbering, e.g. "2025 HL Q6(a)–(b)". */
   questionRef: string;
@@ -620,6 +644,17 @@ export interface SecCardBase extends CardBase {
   practiceFocus?: string;
   /** Printed MCQ options, in paper order; no answer key is included here. */
   questionChoices?: string[];
+  /** The printed options of each part, for one question whose tick-box parts share one mark
+   *  (Junior Cycle English 2024 Ordinary Q1). In paper order; no answer key is included here.
+   *  Each part's options are also the last lines of that part in `questionText`. A printed tick
+   *  table with no part letters (Business Studies' true-or-false tables) names its rows "1", "2", ...:
+   *  each row is its own words, then the table's column heads (components/MarkBank/partChoices.ts). */
+  partChoices?: { part: string; options: string[] }[];
+  /** NextStepUni's own notes on using a question card, never SEC text: shown apart from the scheme under
+   *  an explicit app label, as a grid card's are (FrenchRubric.practiceNotes). For a part the scheme answers
+   *  with a drawing only: "(c): the scheme's answer is the drawing shown under the question." Junior Cycle
+   *  question cards (build-deck.mjs). */
+  practiceNotes?: string[];
   /** The tariff printed on the paper. Row marks must reconcile against this. */
   totalMarks: number;
   schemeCitation: string;
@@ -755,6 +790,10 @@ export interface SecPointCardBase extends SecCardBase {
    * carries no marks either way.
    */
   noScheme?: true;
+  /** A reviewed, explicit SEC instruction awarding no marks for this question.
+   * Preserve its published answer for reference; no numeric assessment or
+   * accuracy is recorded. Never use for an absent or unsettled allocation. */
+  noAward?: { sourceText: string; schemePages: number[] };
   /**
    * The paper prices only the SECTION this question sits in, never the
    * question (Portuguese 2015 Higher Part I prints "Parte I (30 pontos)" and
@@ -2006,6 +2045,9 @@ export const isPointCard = (c: SecCard): c is SecPointCard => c.kind === 'questi
 export const isRubricCard = (c: SecCard): c is SecRubricCard => c.kind === 'rubric';
 /** A card whose paper has no published marking scheme: shown, never scored. */
 export const isNoSchemeCard = (c: SecCard): boolean => (c.kind === 'question' || c.kind === 'diagram') && c.noScheme === true;
+/** A published instruction explicitly excludes this question from scoring. */
+export const isNoAwardCard = (c: SecCard): c is SecPointCard & { noAward: NonNullable<SecPointCard['noAward']> } =>
+  isPointCard(c) && c.noAward !== undefined;
 /** A card whose paper prices only its section (`unpricedSection`): a self-check, never scored. */
 export const isUnpricedSectionCard = (c: SecCard): c is SecPointCard & { unpricedSection: { label: string; totalMarks: number } } =>
   (c.kind === 'question' || c.kind === 'diagram') && c.unpricedSection !== undefined;
@@ -2026,6 +2068,10 @@ const CONFIDENCE_REVIEW_SUBJECTS = new Set(['russian', 'lcvp']);
 export const isConfidenceReviewCard = (c: SecCard): boolean =>
   isPointCard(c) && c.tariffModel.kind === 'questionTotal' && !c.mathematicsScale
   && CONFIDENCE_REVIEW_SUBJECTS.has(c.subjectId);
+/** Reviewable cards that must never create numerical accuracy or session totals. */
+export const isUnscoredReviewCard = (c: SecCard): boolean =>
+  isConfidenceReviewCard(c) || isUnpricedSectionCard(c) || isNoAwardCard(c)
+  || (isPointCard(c) && c.tariffModel.kind === 'questionTotal' && c.answerPresentation === 'reference');
 export const isDiagramCard = (c: MarkBankCard): c is SecDiagramCard =>
   c.source === 'sec' && c.kind === 'diagram';
 
@@ -2219,15 +2265,35 @@ export function bestClaimedMarks(values: readonly number[], count: number): numb
  * bestClaimedMarks over the claimed prices, as before.
  */
 export function optionGroupMarks(
-  g: { claimMax: number; optionMarks: readonly number[]; optionOf?: readonly (number | null)[] },
+  g: { claimMax: number; optionMarks: readonly number[]; optionOf?: readonly (number | null)[]; subsets?: readonly MenuSubset[] },
   picked: readonly number[],
 ): number {
   const best = new Map<number, number>();
-  for (const i of new Set(picked)) {
+  for (const i of withinSubsets(g, picked)) {
     const answer = g.optionOf?.[i] ?? i;
     best.set(answer, Math.max(best.get(answer) ?? 0, g.optionMarks[i] ?? 0));
   }
   return bestClaimedMarks([...best.values()], g.claimMax);
+}
+
+/** One set of a menu's options limited inside the menu (MarkRow.group.subsets). */
+export type MenuSubset = { readonly options: readonly number[]; readonly claimMax: number; readonly label: string };
+
+/**
+ * The claimed options a menu counts, each once, in the order claimed: past a
+ * set's own limit (MarkRow.group.subsets, "(e) Any three") a further option of
+ * that set counts for nothing. A menu with no sets counts every distinct
+ * option claimed, as before.
+ */
+export function withinSubsets(g: { subsets?: readonly MenuSubset[] }, picked: readonly number[]): number[] {
+  const distinct = [...new Set(picked)];
+  const sets = g.subsets;
+  if (!sets?.length) return distinct;
+  const used = sets.map(() => 0);
+  return distinct.filter(option => {
+    const at = sets.findIndex(set => set.options.includes(option));
+    return at < 0 || used[at]++ < sets[at].claimMax;
+  });
 }
 
 /**
@@ -2245,9 +2311,10 @@ export function optionGroupMarks(
  * as printed, exactly as before (claimedMarks).
  */
 export function ladderGroupMarks(
-  g: { claimMax: number; perOptionSteps: readonly number[]; optionMarks?: readonly number[]; optionOf?: readonly (number | null)[] },
-  picked: readonly number[],
+  g: { claimMax: number; perOptionSteps: readonly number[]; optionMarks?: readonly number[]; optionOf?: readonly (number | null)[]; subsets?: readonly MenuSubset[] },
+  claimed: readonly number[],
 ): number {
+  const picked = withinSubsets(g, claimed);
   if (!g.optionMarks) {
     return g.perOptionSteps.slice(0, Math.min(new Set(picked).size, g.claimMax)).reduce((n, m) => n + m, 0);
   }
@@ -2287,7 +2354,14 @@ export function rowPartsReconcile(row: MarkRow): boolean {
     && part.permittedMarks.every((mark, index, steps) => Number.isInteger(mark) && mark >= 0 && (index === 0 || mark > steps[index - 1])));
 }
 
+/** Subjects whose marking grids may print bands that start above 0: Junior Cycle Irish (2026 Higher Q6 prints
+ * 50 down to 5, its sub-grids Forbairt, Cúis and Míniú start at 1 or 2). Their bands cover every mark once from the
+ * lowest printed band to the maximum; permittedMarks stay 0 to the maximum. Kept equal to BANDS_FROM_LOWEST in
+ * scripts/markbank/gridBands.mjs, the build's same rule (test/markBankGridBands.test.ts). */
+export const BANDS_FROM_LOWEST_SUBJECTS: ReadonlySet<string> = new Set(['jc-irish']);
+
 export function tariffReconciles(card: SecCard): boolean {
+  if ('noAward' in card && card.noAward !== undefined) return isPointCard(card) && noAwardFault(card) === null;
   if (isPointCard(card) && conditionalMarksFault(card)) return false;
   if (card.extraneousMaterialRule && (card.extraneousMaterialRule.multiplier !== 0.5
     || !card.extraneousMaterialRule.sourceText.trim() || !card.extraneousMaterialRule.schemePages.length
@@ -2631,7 +2705,14 @@ export function tariffReconciles(card: SecCard): boolean {
             || allowed.some(mark => (!Number.isInteger(mark) && !(halfTop && mark === criterion.maxMarks)) || mark < 0)) return false;
           if (!criterion.bands) return true;
           const marks = criterion.bands.flatMap(band => band.marks);
-          return marks.length === allowed.length && new Set(marks).size === marks.length
+          // Bands cover every permitted mark once; for a subject in BANDS_FROM_LOWEST_SUBJECTS, every permitted mark
+          // from the lowest printed band up (the marks below stay placeable, with no band made up for them).
+          const from = BANDS_FROM_LOWEST_SUBJECTS.has(card.subjectId) && marks.length ? Math.min(...marks) : 0;
+          // Junior Cycle Italian 2022 prints some single-mark grids with no 0 (Q17 "3 marks Nome: Roberto"; "4 Very
+          // Good | 2 Good | 1 Poor"): 0 stays placeable with no band made up for it, as build-deck.mjs places it.
+          const unprintedZero = card.subjectId === 'jc-italian' && criterion.bands.every(band => band.marks.length === 1)
+            && !marks.includes(0) && allowed.includes(0) ? 1 : 0;
+          return marks.length + unprintedZero === allowed.filter(mark => mark >= from).length && new Set(marks).size === marks.length
             && marks.every(mark => allowed.includes(mark));
         });
     }
@@ -2733,8 +2814,8 @@ export function tariffReconciles(card: SecCard): boolean {
   const { tariffModel: t, rows, totalMarks } = card;
   // The paper prices only the question's section (CARD-STANDARD 10i): the
   // scheme's answer rows with no marks, no total of the card's own, and the
-  // section's printed name and total in `unpricedSection`. A card without
-  // that field never has a total of 0 or less.
+  // section's printed name and total in `unpricedSection`. Apart from the
+  // reviewed explicit no-award above, no other card has a total of 0 or less.
   if (card.unpricedSection !== undefined || totalMarks <= 0) {
     const section = card.unpricedSection;
     return section !== undefined && t.kind === 'questionTotal' && totalMarks === 0 && !card.noScheme

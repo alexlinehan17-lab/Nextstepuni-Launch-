@@ -1,5 +1,6 @@
 import { getBlockId } from './subjectData';
 import { queueTopicStudy, queueTopicPractice } from '../utils/topicLaunch';
+import { toolClosedForCycle } from './MarkBank/juniorRelease';
 import { askToRecordExam } from '../utils/recordExamAsk';
 /**
  * @license
@@ -227,6 +228,7 @@ export interface AppRouterProps {
 
   // Modal setters
   setSettingsOpen: (open: boolean) => void;
+  setYearTransitionOpen: (open: boolean) => void;
   setPassportOpen: (open: boolean) => void;
   setChangeSubjectsOpen: (open: boolean) => void;
   setNorthStarEditOpen: (open: boolean) => void;
@@ -313,7 +315,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
     handleOnboardingComplete, handleOnboardingSkip,
     transitionToSeniorMode, transitionTargetYear,
     handleProgressUpdate,
-    setSettingsOpen, setPassportOpen, setChangeSubjectsOpen, setNorthStarEditOpen,
+    setSettingsOpen, setYearTransitionOpen, setPassportOpen, setChangeSubjectsOpen, setNorthStarEditOpen,
     handleExamDateSave,
     setUnlockedAvatarSeeds,
     unlockedThemes, setUnlockedThemes,
@@ -553,7 +555,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
         <DashboardView
           uid={user.uid}
           onStudyTopic={selection => { queueTopicStudy(user.uid, selection); handleGoToStudy(); }}
-          onPracticeTopic={(subjectId, topicId, level) => { queueTopicPractice(user.uid, subjectId, topicId, level); nav.navigateToInnovationZone('topic-atlas'); }}
+          onPracticeTopic={toolClosedForCycle('topic-atlas', user.curriculumLevel) ? undefined : (subjectId, topicId, level) => { queueTopicPractice(user.uid, subjectId, topicId, level); nav.navigateToInnovationZone('topic-atlas'); }}
           userProgress={userProgress}
           allCourses={studentCourses}
           categoryTitles={categoryTitles}
@@ -640,6 +642,7 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
           onSaveExamDate={handleExamDateSave}
           onEditNorthStar={() => setNorthStarEditOpen(true)}
           onOpenSettings={() => setSettingsOpen(true)}
+          onAdvanceYear={() => setYearTransitionOpen(true)}
           onOpenPlanner={() => nav.navigateToInnovationZone('planner')}
           onSetDarkMode={dark => updateSetting('darkMode', dark)}
         />
@@ -718,8 +721,8 @@ const AppRouterContent: React.FC<AppRouterProps> = (props) => {
           northStar={northStar}
           onBack={handleBack}
           onEditNorthStar={() => setNorthStarEditOpen(true)}
-          onOpenFutureFinder={() => nav.navigateToInnovationZone('future-finder-revamped')}
-          onOpenPointsPassport={() => nav.navigateToInnovationZone('points-passport')}
+          onOpenFutureFinder={toolClosedForCycle('future-finder-revamped', user.curriculumLevel) ? undefined : () => nav.navigateToInnovationZone('future-finder-revamped')}
+          onOpenPointsPassport={toolClosedForCycle('points-passport', user.curriculumLevel) ? undefined : () => nav.navigateToInnovationZone('points-passport')}
         />
       </Suspense>
     );

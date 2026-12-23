@@ -55,10 +55,12 @@ import { AnimatePresence, MotionDiv, useReducedMotion } from '../Motion';
 import {
   optionGroupMarks,
   ladderGroupMarks,
+  withinSubsets,
   MARK_BANK_LEVEL_LABELS,
   MARK_BANK_LEVEL_SHORT_LABELS,
   groupMarks,
   isNoSchemeCard,
+  isNoAwardCard,
   isConfidenceReviewCard,
   isNoticeRow,
   isPointCard,
@@ -129,6 +131,8 @@ import LanguageRubricPanel from './LanguageRubricPanel';
 import { languageMarks, languageCreditAriaLabel, languageCreditCondition, type LanguageScoreId } from './languageScoring';
 import ReligiousEducationRubricPanel, { religiousEducationMarks, type ReligiousEducationScoreId } from './ReligiousEducationRubricPanel';
 import FrenchQuestionChoices from './FrenchQuestionChoices';
+import PartQuestionChoices from './PartQuestionChoices';
+import { choicesAreBareLetters } from './partChoices';
 import { frenchMarks, rubricLanguage, type FrenchScoreId } from './frenchRubric';
 import HistoryEssayPanel from './HistoryEssayPanel';
 import { historyEssayMarks, historyEssayPlacementComplete, type HistoryEssayScoreId } from './historyEssayScoring';
@@ -382,6 +386,19 @@ export const originalPaperHref = (card: Pick<SecCard, 'subjectId' | 'questionRef
 
 /* ------------------------------------------------------------- mark logic ---- */
 
+/** The question as printed, without the tick-box options printed under it: the
+ *  trailing lines that are the card's own `questionChoices`. A Junior Cycle
+ *  question can run over several lines before its options (English 2026 OL
+ *  Q7(a) quotes two lines of the poem; Irish prints "Cuir tic" on a line of its
+ *  own), so the first line alone is not enough. */
+export function textBeforeChoices(text: string, choices: string[]): string {
+  const options = new Set(choices.map(choice => choice.trim()));
+  const lines = text.split('\n');
+  let end = lines.length;
+  while (end > 1 && options.has(lines[end - 1].trim())) end -= 1;
+  return lines.slice(0, end).join('\n');
+}
+
 /** The total a result may report. Where the scheme leaves per-row values
  *  undefined no marks are scored, so no total is reported either: otherwise a
  *  close screen reads "0 of 20 marks" for an answer that may have been perfect. */
@@ -412,6 +429,7 @@ function claimedMarks(g: NonNullable<MarkRow['group']>, n: number): number {
  * who answered a full route perfectly that they left half the marks behind.
  */
 export function claimableTotal(card: SecCard): number {
+  if (isNoAwardCard(card)) return 0;
   if (isRubricCard(card)) return card.totalMarks;
   if (card.mathematicsScale) return card.totalMarks;
   if (card.tariffModel.kind === 'orderedSplit') return card.totalMarks;
@@ -445,10 +463,12 @@ export const showsRowMarks = (card: SecCard) =>
 const otherAnswerSlots = (row?: MarkRow): number => row?.kind === 'anyN' && row.openList
   && !row.exactTermRequired && row.group && !row.group.optionMarks && !row.group.optionOf
   ? row.group.claimMax : 0;
+// Past a set's own limit inside the menu ("(e) Any three", group.subsets) a
+// further option of that set counts for nothing (withinSubsets).
 const validOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = [], row?: MarkRow) =>
-  [...new Set(picks)].filter(option => Number.isInteger(option)
+  withinSubsets(group, [...new Set(picks)].filter(option => Number.isInteger(option)
     && ((option >= 0 && option < group.options.length)
-      || (option < 0 && option >= -otherAnswerSlots(row))));
+      || (option < 0 && option >= -otherAnswerSlots(row)))));
 const selectedOptionIndices = (group: NonNullable<MarkRow['group']>, picks: number[] = [], row?: MarkRow) =>
   validOptionIndices(group, picks, row).slice(0, group.claimMax);
 
@@ -531,6 +551,7 @@ export function marksClaimed(
   claims: Record<string, RowClaim>,
   picks: Record<string, number[]> = {},
 ): number {
+  if (isNoAwardCard(card)) return 0;
   if (!isPointCard(card)) return 0;
   if (!showsRowMarks(card)) return 0;
   const route = committedRoute(card, claims, picks);
@@ -1075,11 +1096,18 @@ const MarkRowView: React.FC<{
             // two of those menus, which banked one answer twice and told the
             // student they had scored marks the examiner never gave.
             const usedAlready = oi >= 0 && !on && takenElsewhere?.has(option);
+            // A set limited inside the menu ("(e) Any three") locks the rest of
+            // itself once that many are claimed: a further one scores nothing.
+            const set = g.subsets?.find(subset => subset.options.includes(oi));
+            const setFull = Boolean(set && picks.filter(pick => set.options.includes(pick)).length >= set.claimMax);
             // A menu on a route the student did not take is locked like a
             // row is: its picks would score nothing (routes.ts).
-            const disabled = blocked || (!on && (atCap || Boolean(usedAlready)));
+            const disabled = blocked || (!on && (atCap || setFull || Boolean(usedAlready)));
             return (
               <React.Fragment key={oi}>
+              {set && set.options[0] === oi && <p dir="auto" className="t-meta mb-anyn-subset" style={{ margin: '8px 0 4px' }}>
+                {set.label}
+              </p>}
               {oi === -1 && <p className="t-meta" style={{ margin: '8px 0 4px' }}>
                 {g.responseSlotsOnly
                   ? 'Compare each point in your answer with the guidance above. Count each different point once.'
@@ -2095,6 +2123,9 @@ const PartLabel: React.FC<{ children: React.ReactNode; nested?: boolean }> = ({ 
     minWidth: 0,
     font: `500 ${nested ? 14.5 : 15}px/1.95 ${MONO}`,
     color: MUTED,
+    // "(iii)" is a little wider than its column: it stays whole, whatever the question text does.
+    whiteSpace: 'nowrap',
+    overflowWrap: 'normal',
   }}>
     {children}
   </span>
@@ -2136,6 +2167,8 @@ const QuestionText: React.FC<{ text: string }> = ({ text }) => {
           // it into one dense paragraph; ordinary wrapping still behaves as
           // normal because `pre-line` collapses runs of spaces.
           whiteSpace: 'pre-line',
+          // A printed answer line ("________") can be wider than a phone.
+          overflowWrap: 'anywhere',
         }}
       >
         <Clause text={text} />
@@ -2143,7 +2176,7 @@ const QuestionText: React.FC<{ text: string }> = ({ text }) => {
     );
   }
   return (
-    <div data-testid="mark-bank-question-text" style={{ margin: '9px 0 0' }}>
+    <div data-testid="mark-bank-question-text" style={{ margin: '9px 0 0', overflowWrap: 'anywhere' }}>
       {parts.map((part, partIndex) => (
         <div
           key={`${part.label}-${partIndex}`}
@@ -2699,6 +2732,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   // A paper that prices only the question's section (CARD-STANDARD 10i): a
   // self-check with the section's printed total, never scored.
   const unpricedSection = assessmentCard && isUnpricedSectionCard(assessmentCard) ? assessmentCard.unpricedSection : null;
+  const noAward = assessmentCard && isNoAwardCard(assessmentCard) ? assessmentCard.noAward : null;
   const mathematicsCard = assessmentCard && isPointCard(assessmentCard) && assessmentCard.mathematicsScale
     ? assessmentCard as MathematicsScaleCard : undefined;
   useEffect(() => {
@@ -3116,6 +3150,10 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const listeningQuestionReaders = sourceReaders.filter((_, index) => questionSources[index].kind === 'source-question');
   const audioMaterial = assessmentCard.audioMaterial;
   const readersSitWithRecording = Boolean(audioMaterial && !printedQuestionReplacesText && assessmentCard.subjectId !== 'french');
+  /* A, B and C mean nothing until the student has read the printed table that
+     names them, so on such a card the table comes before the choices. */
+  const sourceNamesTheChoices = !audioMaterial && !printedQuestionReplacesText && !printedWordsOnCut && onCardSourceReaders.length > 0
+    && choicesAreBareLetters(assessmentCard.partChoices);
   const labelKey = assessmentCard.kind === 'diagram' ? assessmentCard.labelKey : undefined;
 
   const banked = results.reduce((n, r) => n + r.marksClaimed, 0);
@@ -3387,7 +3425,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
         >
           {paperLayout && <div className="mb-p-cite">
             <span className="ui-readout">{assessmentCard.questionRef}</span>
-            <span className="ui-readout mb-p-ink3">{confidenceReview ? 'Confidence review' : unpricedSection ? unpricedSectionChip(unpricedSection) : `${assessmentCard.totalMarks} ${marksWord(assessmentCard.totalMarks)}`}</span>
+            <span className="ui-readout mb-p-ink3">{noAward ? 'No marks awarded' : confidenceReview ? 'Confidence review' : unpricedSection ? unpricedSectionChip(unpricedSection) : `${assessmentCard.totalMarks} ${marksWord(assessmentCard.totalMarks)}`}</span>
           </div>}
           <div style={{ padding: '16px 18px 18px' }}>
             {!paperLayout && <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 10 }}>
@@ -3404,7 +3442,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 font: `700 11.5px/1 ${MONO}`, background: INK, color: 'var(--mb-paper)',
                 borderRadius: 6, padding: '5px 8px', fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap',
               }}>
-                {confidenceReview ? 'Confidence review' : unpricedSection ? unpricedSectionChip(unpricedSection) : `${assessmentCard.totalMarks}m`}
+                {noAward ? 'No marks awarded' : confidenceReview ? 'Confidence review' : unpricedSection ? unpricedSectionChip(unpricedSection) : `${assessmentCard.totalMarks}m`}
               </span>
             </div>}
 
@@ -3475,8 +3513,15 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                 {sourceReaders}
                 <ListeningQuestionSet cards={listeningCards} />
               </>
-            ) : assessmentCard.subjectId === 'french' && assessmentCard.questionChoices ? <>
-              <QuestionText text={assessmentCard.questionText.split('\n')[0]} />
+            ) : assessmentCard.partChoices ? (
+              <>
+                {sourceNamesTheChoices && <div style={{ marginBottom: 20 }}>{onCardSourceReaders}</div>}
+                <PartQuestionChoices key={assessmentCard.id} text={assessmentCard.questionText} parts={assessmentCard.partChoices}
+                  renderText={text => <QuestionText text={text} />} />
+              </>
+            ) : (assessmentCard.subjectId === 'french' || assessmentCard.subjectId.startsWith('jc-')) && assessmentCard.questionChoices ? <>
+              <QuestionText text={assessmentCard.subjectId === 'french' ? assessmentCard.questionText.split('\n')[0]
+                : textBeforeChoices(assessmentCard.questionText, assessmentCard.questionChoices)} />
               <FrenchQuestionChoices key={assessmentCard.id} options={assessmentCard.questionChoices} />
             </> : <QuestionText text={assessmentCard.questionText} />)}
 
@@ -3485,7 +3530,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             </p>}
 
             {/* Listening cards place their readers beside the recording, above. */}
-            {!readersSitWithRecording && !printedWordsOnCut && onCardSourceReaders}
+            {!readersSitWithRecording && !printedWordsOnCut && !sourceNamesTheChoices && onCardSourceReaders}
 
             {figure && !(mathematicsCard && figure.solution) && (revealed || !figure.solution) && (
               /* The crop sits directly on the sheet — no third box competing
@@ -3849,7 +3894,15 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           ({assessmentCard.tariffModel.notation}) — so what these are worth depends on how many you got.
                         </p>
                       )}
-                      {unpricedSection ? (
+                      {noAward ? (
+                        <section aria-label="Published no-award instruction" data-testid="mark-bank-no-award">
+                          <p className="mb-scheme-sub">{noAward.sourceText}</p>
+                          <p className="mb-scheme-sub">
+                            The scheme awards no marks for this question. You can practise it and compare
+                            your answer with the published answer above. It is excluded from mark totals and accuracy.
+                          </p>
+                        </section>
+                      ) : unpricedSection ? (
                         /* The paper prices the section, not this question
                            (CARD-STANDARD 10i): the fixed line, filled from the
                            card, and nothing scored. */
@@ -3886,6 +3939,15 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
                           Answer any {assessmentCard.tariffModel.answer} of these {assessmentCard.tariffModel.ofParts} —
                           {' '}{assessmentCard.tariffModel.perPart} {marksWord(assessmentCard.tariffModel.perPart)} each.
                         </p>
+                      )}
+                      {/* NextStepUni's own notes on using the card, never the scheme's, under
+                          the same app label a grid card's carry (FrenchRubricPanel). */}
+                      {assessmentCard.practiceNotes && assessmentCard.practiceNotes.length > 0 && (
+                        <section className="mb-french-practice" aria-label="NextStepUni practice notes">
+                          <p className="mb-french-eyebrow">NextStepUni practice notes</p>
+                          <p className="mb-french-practice-source">Our guidance for using this card. Not part of the SEC marking scheme.</p>
+                          <ul>{assessmentCard.practiceNotes.map((text, index) => <li key={index}>{text}</li>)}</ul>
+                        </section>
                       )}
                     </>
                   ) : (
@@ -4061,7 +4123,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               {(
                 <MotionDiv key="grades" className="mb-grade-motion" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.18 }}>
                   <p id="mark-bank-grade-guidance" style={{ margin: '0 0 9px', font: `400 12px/1.45 ${SANS}`, color: INK_2 }}>
-                    {isNoSchemeCard(assessmentCard) || unpricedSection
+                    {isNoSchemeCard(assessmentCard) || unpricedSection || noAward
                       ? <>Nothing on this card can be scored, so there is no suggestion. Choose how it went yourself.</>
                       : referenceAnswer
                       ? <>Compare your complete response with the published guidance, then choose how securely you answered. Marks are not calculated for this task.</>

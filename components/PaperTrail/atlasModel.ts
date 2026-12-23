@@ -90,6 +90,10 @@ export function archiveSubjectId(subjectId: string, document: { questionRef?: st
   return ids[0];
 }
 
+/** The Storage cycle folder (papers/<cycle>/…) of a Mark Bank card's documents: a Junior Cycle deck's papers are
+ *  filed under papers/jc/<jc-subject>/, every other deck's under papers/lc/. */
+export const archiveCycle = (subjectId: string): 'lc' | 'jc' => (subjectId.startsWith('jc-') ? 'jc' : 'lc');
+
 /** The model subject (Mark Bank id) behind a Mark Bank or Atlas subject id. */
 const modelSubjectOf = (id: string): string | undefined => (bySubject.has(id) ? id : subjectOfAtlas.get(id));
 

@@ -14,6 +14,8 @@ import ThemeArtwork from './ThemeArtwork';
 import './my-direction.css';
 import { useProgress } from '../contexts/ProgressContext';
 import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
+import { usePhone } from '../hooks/useNativePhone';
+import PhoneMyDirection from './PhoneMyDirection';
 import { DEMO_STUDENT_UID } from '../data/devStudent';
 
 interface MyDirectionProps {
@@ -21,8 +23,9 @@ interface MyDirectionProps {
   northStar: NorthStar;
   onBack: () => void;
   onEditNorthStar: () => void;
-  onOpenFutureFinder: () => void;
-  onOpenPointsPassport: () => void;
+  /** Left out for a junior student, whose cycle the tool is shut to. */
+  onOpenFutureFinder?: () => void;
+  onOpenPointsPassport?: () => void;
 }
 
 const STATES: Array<{ id: DirectionItemState; label: string }> = [
@@ -40,6 +43,8 @@ const MyDirection: React.FC<MyDirectionProps> = ({
   const isDemo = uid === DEMO_STUDENT_UID;
   // A laptop takes the laptop page (my-direction.css); phones and iPads keep today's column.
   const desk = !useMobileAppDesign();
+  // A phone takes its own page (Alex, 15 Dec 2026); laptops and iPads keep the one below.
+  const phone = usePhone();
   const [profile, setProfile] = useState<DirectionProfile>(() => createDirectionProfile(northStar));
   const [loaded, setLoaded] = useState(false);
 
@@ -75,6 +80,12 @@ const MyDirection: React.FC<MyDirectionProps> = ({
     else saveInBackground(setDoc(doc(db, 'progress', uid), { directionProfile: next }, { merge: true }), 'MyDirection.updateState');
   };
 
+  const quote = hasStudentAuthoredNorthStar(northStar) ? `“${getNorthStarDisplayText(northStar)}”` : getNorthStarDisplayText(northStar);
+  if (phone) {
+    return <PhoneMyDirection quote={quote} loaded={loaded} items={profile.visionItems} labels={cardsById} states={STATES} onState={updateState}
+      onBack={onBack} onEditNorthStar={onEditNorthStar} onOpenFutureFinder={onOpenFutureFinder} onOpenPointsPassport={onOpenPointsPassport} />;
+  }
+
   // The look (r5-my-direction, agreed 26 Nov 2026): the frame's bar with one
   // Back; the compass, the quote and each vision drawing at full size; the
   // vision ideas and next moves on the page between thin rules; "Edit my
@@ -86,7 +97,7 @@ const MyDirection: React.FC<MyDirectionProps> = ({
         <section className="md-north" aria-labelledby="md-quote">
           <ThemeArtwork className="md-compass" src="/assets/training/north-star-compass.png" transparentBackground alt="" />
           <p className="t-label md-label">Your North Star · {category?.label ?? 'Your next chapter'}</p>
-          <h2 id="md-quote" className="t-display md-quote">{hasStudentAuthoredNorthStar(northStar) ? `“${getNorthStarDisplayText(northStar)}”` : getNorthStarDisplayText(northStar)}</h2>
+          <h2 id="md-quote" className="t-display md-quote">{quote}</h2>
           <p className="t-sub">A direction to move towards. And room to change your mind.</p>
           <Button arrow="forward" className="md-edit" onClick={onEditNorthStar}>Edit my direction</Button>
         </section>
@@ -106,13 +117,13 @@ const MyDirection: React.FC<MyDirectionProps> = ({
             </article>;
           })}</div>
         </section>
-        <section className="md-sec" aria-label="Next moves">
+        {(onOpenFutureFinder || onOpenPointsPassport) && <section className="md-sec" aria-label="Next moves">
           <p className="t-label md-label">Next moves</p>
           <div className="md-doors">
-            <PressBox className="md-door" onPress={onOpenFutureFinder}><Search className="md-door-icon" size={20} strokeWidth={1.75} aria-hidden="true" /><span className="md-door-words"><span className="t-row">Explore fitting routes</span><span className="t-meta">Turn interests into courses and pathways.</span></span><ChevronRight className="md-door-chev" size={20} strokeWidth={1.75} aria-hidden="true" /></PressBox>
-            <PressBox className="md-door" onPress={onOpenPointsPassport}><Check className="md-door-icon" size={20} strokeWidth={1.75} aria-hidden="true" /><span className="md-door-words"><span className="t-row">Check what is within reach</span><span className="t-meta">Connect targets to your projected points.</span></span><ChevronRight className="md-door-chev" size={20} strokeWidth={1.75} aria-hidden="true" /></PressBox>
+            {onOpenFutureFinder && <PressBox className="md-door" onPress={onOpenFutureFinder}><Search className="md-door-icon" size={20} strokeWidth={1.75} aria-hidden="true" /><span className="md-door-words"><span className="t-row">Explore fitting routes</span><span className="t-meta">Turn interests into courses and pathways.</span></span><ChevronRight className="md-door-chev" size={20} strokeWidth={1.75} aria-hidden="true" /></PressBox>}
+            {onOpenPointsPassport && <PressBox className="md-door" onPress={onOpenPointsPassport}><Check className="md-door-icon" size={20} strokeWidth={1.75} aria-hidden="true" /><span className="md-door-words"><span className="t-row">Check what is within reach</span><span className="t-meta">Connect targets to your projected points.</span></span><ChevronRight className="md-door-chev" size={20} strokeWidth={1.75} aria-hidden="true" /></PressBox>}
           </div>
-        </section>
+        </section>}
       </div>
     </main>
   );

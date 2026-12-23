@@ -70,7 +70,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(DIR)))
 from ara_paper import (AraPaper, LETTERS, MARKS, PART_HEAD, QHEAD,  # noqa: E402
                        arabic_int)
 from ara_scheme import AraScheme, INDICATIVE                   # noqa: E402
-from ara_grid import AraGrid                                   # noqa: E402
+from ara_grid import AraGrid, row_id                           # noqa: E402
 import ara_text                                                # noqa: E402
 import ara_crops                                               # noqa: E402
 
@@ -98,6 +98,7 @@ LANE_SITTINGS = (
     (2022, 'hl'),
     (2022, 'ol'),
     (2021, 'hl'),
+    (2021, 'ol'),
     (2020, 'hl'),
     (2019, 'hl'),
     (2019, 'ol'),
@@ -142,6 +143,18 @@ PARSING_TABLE_FIXED = frozenset({(2023, 'hl')})
 LITERATURE_PAIRED_BY_READING = {
     (2020, 'hl'): {(7, 'a'): (7, None), (7, 'b'): (8, None), (8, 'a'): (9, 'a'),
                    (8, 'b'): (9, 'b'), (9, 'a'): (9, 'c'), (9, 'b'): (9, 'd')},
+}
+# A grammar question whose scheme rows do not follow its paper's parts, paired by reading both
+# (14 Dec 2026). 2019 Higher Q12: the paper letters five parts (أ) (ب) (ت) (ج) (ه); the scheme
+# (p12) prints six rows lettered أ ب ب ج د هـ against five "3 marks" and "15 marks Total". Read
+# against the questions: أ "من أكبر" is the phrase in the accusative (part 1); ب "المنتجات" the noun
+# whose accusative is a kasra (part 2); the second ب "بعد" the adverb of time (part 3, the paper's
+# (ت)); ج '"ها" في "يقارنها"' the pronoun in the accusative (part 4, the paper's (ج)); هـ "ذلك" the
+# indeclinable noun in the accusative (part 5). The row د "ها في يجمعها" is a second pronoun answer;
+# the passage has no "يجمعها", and the paper sets no sixth part: it is quoted on part 4's card.
+# Keyed (year, level, question) -> (the scheme row index for each paper part, {part index: [rows quoted there]}).
+GRAMMAR_PAIRED_BY_READING = {
+    (2019, 'hl', 12): ((0, 1, 2, 3, 5), {3: (4,)}),
 }
 # Asks whose question text the text layer cannot give as printed, held until a reviewed fix.
 # Empty since 8 Dec 2026: the Ordinary Q10 asks it held (three endings of one word, which the
@@ -217,6 +230,19 @@ def apply_reviewed_source_repairs(card):
             hits[0]['verbatim'] = repair['after']
         else:
             raise ValueError(f"{card['id']}: unknown repair field {field}")
+        # What the student is told about the line, where the page itself is at fault: the 2020
+        # Higher scheme prints a box with a question mark in place of a letter (pp8, 12), and the
+        # card shows the box as printed and says so (14 Dec 2026).
+        if repair.get('note'):
+            if field == 'rows':
+                hits[0]['contextNote'] = f"{hits[0].get('contextNote', '')} {repair['note']}".strip()
+            elif field == 'taskRequirements':
+                # The app's own words: build-deck traces markingGuideNote against the scheme,
+                # so a note about the print goes with the practice notes, which it does not.
+                card['rubric']['practiceNotes'] = [*(card['rubric'].get('practiceNotes') or []),
+                                                   repair['note']]
+            else:
+                raise ValueError(f"{card['id']}: a note needs a scheme line or an answer row")
     boundary = _SOURCE_BOUNDARIES.get(card['id'])
     if boundary:
         if not card.get('sourceMaterial'):
@@ -337,6 +363,16 @@ class Author:
                 continue
             letters = [a.letter for a in asks if a.letter]
             pairs = S.aligned(q, letters)
+            extra = {}
+            by_reading = GRAMMAR_PAIRED_BY_READING.get((year, level, q))
+            if by_reading:
+                rows = [r for r in S.by_question().get(q, []) if r.text or r.letter]
+                order, quoted = by_reading
+                if len(order) == len(letters) and max(order) < len(rows):
+                    pairs = [(letter, rows[i]) for letter, i in zip(letters, order)]
+                    extra = {letters[k]: [rows[i] for i in idx] for k, idx in quoted.items()}
+            if pairs and grid is not None and any(r.marks is None for _l, r in pairs):
+                self._marks_in_order(grid, q, pairs, P.question_marks.get(q))
             if not pairs:
                 self.refuse('the scheme does not state one answer per printed '
                             'part', question_ref(year, level, q),
@@ -351,7 +387,29 @@ class Author:
             elif q == 14:
                 self.parsing(P, S, year, level, asks[0], topic)
             else:
-                self.grammar(P, S, year, level, asks, pairs, topic)
+                self.grammar(P, S, year, level, asks, pairs, topic, extra)
+
+    @staticmethod
+    def _marks_in_order(grid, q, pairs, tariff):
+        """A part whose mark the row reader could not pair takes it from the marks column itself.
+
+        The older schemes set each "3 marks" a line below the answer it belongs to (2019 Higher
+        p11: Q10's five answers stand 15 points above their marks), so a row pairs with the mark
+        of the part before it and the last mark is left over. The marks cell is read on its own
+        (ara_grid): where it prints exactly one mark for each part, in order, adding up to the
+        total it prints and to the paper's tariff, each part takes its own. Nothing is divided:
+        every figure is one the scheme prints."""
+        block = next((b for b in grid.blocks if b.question == q), None)
+        if block is None:
+            return
+        plain = [int(m.group(1)) for m in block._numbers() if not m.group(2)]
+        # The paper's own tariff must agree where the paper prints one (2019 Higher prints none
+        # under Q12: p9 runs from its last part straight to Q13).
+        if (len(plain) == len(pairs) and sum(plain) == block.total()
+                and tariff in (None, block.total())
+                and all(r.marks in (None, m) for (_l, r), m in zip(pairs, plain))):
+            for (_l, r), m in zip(pairs, plain):
+                r.marks = m
 
     # ------------------------------------------------------------- the cards
     def comprehension(self, P, S, year, level, ask, pairs, topic, src):
@@ -423,9 +481,14 @@ class Author:
         })
         self.covered.add(ref)
 
-    def grammar(self, P, S, year, level, asks, pairs, topic):
+    def grammar(self, P, S, year, level, asks, pairs, topic, extra=None):
         stem = next((a.text for a in P.asks
                      if a.question == asks[0].question and a.letter is None), '')
+        # The "Accept" cell beside the question (2014-2021 layout), which names its part by its
+        # letter where it is about one part: 2017 Ordinary Q11, "أ. يُقبل أي اسم ذُكر في النص."
+        accept = ' '.join(S.accept.get(asks[0].question, []))
+        am = re.match(r'^(أ|ا|ب|ج|د|هـ|ه)\s*[.)\-]\s*(.+)$', accept)
+        accept_for, accept = (LETTERS[am.group(1)], am.group(2)) if am else (None, accept)
         # A vowelling ask names an UNDERLINED word, which typed text cannot
         # show: the card keeps its text and gains the printed line as a crop
         # (ara_crops.py; coordinator ruling 29 Nov 2026).
@@ -456,6 +519,13 @@ class Author:
             note = ANSWER_LANGUAGE
             if notes:
                 note += f' The scheme states: "{notes}"'
+            if accept and accept_for in (None, letter):
+                note += (' The scheme’s “Accept” column prints'
+                         + (' for this part' if accept_for else '') + f': "{accept}"')
+            for other in (extra or {}).get(letter, []):
+                note += (f' The scheme prints {len(S.by_question().get(ask.question, []))} rows for the '
+                         f'{len(pairs)} parts the paper sets; under this answer it also prints '
+                         f'"{other.arabic_letter}- {other.text}".')
             self.cards.append({
                 'id': card_id(year, level, ask.question, letter),
                 'subjectId': SUBJECT,
@@ -548,14 +618,47 @@ class Author:
         row is the word then its parsing, as the live cards print them, and,
         as on those, without the line's closing full stop."""
         ref = question_ref(year, level, ask.question)
-        rows = AraGrid(year, level).parsing_rows()
+        grid = AraGrid(year, level)
+        rows = grid.parsing_rows()
         total = ask.marks
-        if not rows or total is None or sum(m for _w, _p, m in rows) != total:
+        english = ''
+        if rows:
+            points = [(f'{w} {p}'.strip().rstrip(' .'), m) for w, p, m in rows]
+        else:
+            # The older table (2017-2020): header rows, a clause with no word, a word under the
+            # rules, a mark for each parsing line (ara_grid.parsing_points). A point that ends
+            # where its sentence runs on to the next loses the comma as it loses a full stop.
+            older = grid.parsing_points()
+            points, english = older if older else ([], '')
+            points = [(t.strip().rstrip(' .،'), m) for t, m in points]
+        if not points or total is None or sum(m for _t, m in points) != total:
             self.refuse('the parsing table does not give one mark per word '
                         'adding up to the tariff', ref,
                         f'{year} {level.upper()} scheme: {rows!r}')
             return
-        points = [(f'{w} {p}'.strip().rstrip(' .'), m) for w, p, m in rows]
+        note = ANSWER_LANGUAGE + (f' The scheme states: "{english}"' if english else '')
+        # A card holds six required rows at most (types/markBank MAX_ROWS). A sentence the scheme
+        # marks at more points than that (2018 Higher p13: eight; 2018 Ordinary p9: seven) keeps
+        # every point, grouped under the word of the table row it is printed in.
+        groups = None
+        if len(points) > 6:
+            of = getattr(grid, 'parsing_point_rows', None)
+            words = getattr(grid, 'parsing_words', None)
+            if rows or not of or len(of) != len(points) or any(not words[i] for i in of):
+                self.refuse('a parsing table of more than six marking points whose points '
+                            'cannot be grouped by its words', ref,
+                            f'{year} {level.upper()} scheme: {points!r}')
+                return
+            groups = []
+            for n, i in enumerate(of, 1):
+                if not groups or groups[-1][0] != i:
+                    groups.append((i, []))
+                groups[-1][1].append(n)
+            if len(groups) < 2 or any(len(ns) > 5 for _i, ns in groups):
+                self.refuse('a parsing table of more than six marking points whose points '
+                            'cannot be grouped by its words', ref,
+                            f'{year} {level.upper()} scheme: {points!r}')
+                return
         self.cards.append({
             'id': card_id(year, level, 14),
             'subjectId': SUBJECT,
@@ -570,13 +673,20 @@ class Author:
             'totalMarks': total,
             'rows': [{'id': f'r-{i}', 'kind': 'point', 'verbatim': t,
                       'marks': m,
-                      'contextNote': ANSWER_LANGUAGE if i == 1 else ''}
+                      'contextNote': note if i == 1 else ''}
                      for i, (t, m) in enumerate(points, 1)],
             'notes': (f'The scheme splits this ask’s {total} marks over '
                       f'{len(points)} marking points, at '
                       f'{"/".join(str(m) for _t, m in points)}. The paper '
                       f'prints it on page {ask.page} of the question booklet.'),
         })
+        if groups:
+            self.cards[-1]['taskGroups'] = [
+                {'sourceCardId': f'{card_id(year, level, 14)}-w{g}',
+                 'label': words[i],
+                 'marks': sum(points[n - 1][1] for n in ns),
+                 'rowIds': [f'r-{n}' for n in ns]}
+                for g, (i, ns) in enumerate(groups, 1)]
         self.covered.add(ref)
 
     # ------------------------------------------------------ the grid asks
@@ -657,10 +767,24 @@ class Author:
             block = blocks.get(paired.get((q, ask.letter), (q, ask.letter)))
             tariff = ask.marks if ask.marks is not None else P.question_marks.get(q)
             criteria = block.criteria() if block else None
+            # A cell that is a picture in the scheme's own file (ara_crops.SCHEME_PICTURES): the
+            # three row names were read on the picture, the marks column beside it is type.
+            picture = ara_crops.SCHEME_PICTURES.get((year, level, q, ask.letter))
+            picture_key = ara_crops.scheme_key(year, level, q, ask.letter)
+            if picture and block and not criteria and not block.answer:
+                plain = [int(m.group(1)) for m in block._numbers() if not m.group(2)]
+                if len(plain) == len(picture['rows']):
+                    criteria = list(zip(picture['rows'], plain))
+                if picture_key not in CROPS:
+                    self.refuse('the scheme sets this ask’s cell as a picture, with no crop of it yet',
+                                ref, f'{picture_key} is not in figures-arabic.json')
+                    continue
+            else:
+                picture = None
             if (block is None or not criteria or tariff is None
                     or block.total() != tariff or block.tariff() != tariff
                     or sum(m for _n, m in criteria) != tariff
-                    or [n for n, _m in criteria] != list(GRID_IDS)):
+                    or [row_id(n) for n, _m in criteria] != list(GRID_IDS.values())):
                 self.refuse('the scheme’s grid for this ask does not read as '
                             'three printed rows adding up to the paper’s tariff',
                             ref, f'{year} {level.upper()} scheme: '
@@ -674,7 +798,16 @@ class Author:
             lines = block.indicative() + [
                 t for t in block.english_notes()
                 if not t.startswith('For any answered essay title')]
-            practice = [GRID_PRACTICE]
+            # The rows by the names this scheme prints (some sittings print one in other capitals,
+            # or rename the second for the poetry question: ara_grid.ROW_IDS).
+            names = [n for n, _m in criteria]
+            practice = [GRID_PRACTICE if names == list(GRID_IDS) else
+                        'Write your answer in Arabic, then place it on the scheme’s three '
+                        f'printed rows: {names[0]}, {names[1]}, {names[2]}.']
+            if picture:
+                practice.append('The scheme sets its list for this question as a picture in its own '
+                                'file, so it is shown as printed, with the marking scheme.')
+                practice.append(INDICATIVE_PRACTICE)
             if block.indicative():
                 practice.append(INDICATIVE_PRACTICE)
             card = {
@@ -716,7 +849,7 @@ class Author:
             card['rubric'] = {
                 'system': 'french',
                 'taskRequirements': lines,
-                'criteria': [{'id': GRID_IDS[name], 'label': name,
+                'criteria': [{'id': row_id(name), 'label': name,
                               'maxMarks': marks,
                               'permittedMarks': list(range(marks + 1)),
                               'guidance': []} for name, marks in criteria],
@@ -724,6 +857,8 @@ class Author:
                 'practiceNotes': practice,
             }
             card['schemePages'] = list(block.pages)
+            if picture:
+                card['figureKey'] = picture_key
             attribution = (f'SEC Arabic {year} {LEVEL_TITLE[level]} Level '
                            f'examination paper — © State Examinations Commission.')
             if q in (5, 6):

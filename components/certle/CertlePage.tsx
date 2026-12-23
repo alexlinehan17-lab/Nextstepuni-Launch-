@@ -1,3 +1,4 @@
+import { usePublicTheme } from '../landing/usePublicTheme';
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowRight,
@@ -8,7 +9,7 @@ import {
   Share2,
   X,
 } from "lucide-react";
-import Nav from "../landing/sections/Nav";
+import PublicHeader from "../landing/sections/PublicHeader";
 import CertleCompanion from "./CertleCompanion";
 import { CertleLogo, MarksBoard } from "./CertleIdentity";
 import ShareResult from "./ShareResult";
@@ -109,6 +110,7 @@ export default function CertlePage() {
   const [game, setGame] = useState<Game | null>(null),
     [answer, setAnswer] = useState("");
   const [stats, setStats] = useState<Stats>(() => loadStats());
+  const [dark, setDark] = usePublicTheme();
   const [dialog, setDialog] = useState<"help" | "stats" | "share" | null>(null),
     [notice, setNotice] = useState(""),
     [localOnly, setLocalOnly] = useState(false);
@@ -249,8 +251,8 @@ export default function CertlePage() {
     }
   };
   return (
-    <div className="landing-page certle-page">
-      <Nav page="certle" />
+    <div className="concept landing-page certle-page">
+      <PublicHeader dark={dark} onTheme={() => setDark(!dark)} />
       <main className="certle-main">
         <header className="certle-heading">
           <p className="certle-eyebrow">The daily Leaving Cert challenge</p>
@@ -594,7 +596,7 @@ export default function CertlePage() {
           </p>
         )}
         <footer className="certle-footer">
-          <a href="/landing">
+          <a href={dark ? "/landing" : "/landing?light"}>
             <span>nextstepuni</span>More ways to practise
             <ArrowRight size={16} />
           </a>

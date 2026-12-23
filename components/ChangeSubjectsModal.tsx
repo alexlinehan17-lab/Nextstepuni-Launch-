@@ -6,6 +6,7 @@
 import React, { useState, useMemo, useRef } from 'react';
 import { Sheet } from './ui/Sheet';
 import { Button, TextButton } from './ui/Button';
+import { usePhone } from '../hooks/useNativePhone';
 import { SubjectCardPicker, SubjectGradeCards } from './shared/SubjectProfileCards';
 import {
   type StudentSubjectProfile,
@@ -87,14 +88,21 @@ const ChangeSubjectsModal: React.FC<ChangeSubjectsModalProps> = ({ isOpen, onClo
   // ─── Grouped subjects ───────────────────────────────────────────────────
 
   const missingLevel = Array.from(selectedSubjects).some(name => !subjectLevels(programme, name).includes(subjectConfigs[name]?.level ?? 'common'));
+  const phone = usePhone();
   const groupedSubjects = useMemo(() => {
     const groups: Record<string, LCSubject[]> = {};
-    for (const subj of catalogueForProgramme(programme)) {
+    const catalogue = catalogueForProgramme(programme);
+    // A phone shows one subject to a row, so the student's own come first (Alex, 15 Dec 2026). They keep their
+    // place while the sheet is open: taking one off does not move it.
+    const own = phone ? currentProfile.subjects.flatMap(({ subjectName }) => catalogue.find(subj => subj.name === subjectName) ?? []) : [];
+    if (own.length) groups['Your subjects'] = own;
+    for (const subj of catalogue) {
+      if (own.includes(subj)) continue;
       if (!groups[subj.group]) groups[subj.group] = [];
       groups[subj.group].push(subj);
     }
     return groups;
-  }, [programme]);
+  }, [programme, phone, currentProfile.subjects]);
 
   // ─── Save handler ───────────────────────────────────────────────────────
 

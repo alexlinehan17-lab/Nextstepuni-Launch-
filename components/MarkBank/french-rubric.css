@@ -23,7 +23,7 @@
 .mb-french-criterion p, .mb-french-band ul { margin: 8px 0; }
 .mb-french-band { margin-top: 12px; }
 .mb-french-band strong { color: var(--ink-primary); font: 400 15px/21px var(--font-ui); }
-.mb-french-criterion-heading > span { color: var(--ink-secondary); font: 400 13px/16px 'Departure Mono', 'Apercu Mono Pro', ui-monospace, monospace; }
+.mb-french-criterion-heading > span { flex: none; white-space: nowrap; color: var(--ink-secondary); font: 400 13px/16px 'Departure Mono', 'Apercu Mono Pro', ui-monospace, monospace; }
 .mb-french-band ul { padding-left: 19px; color: var(--ink-secondary); font: 400 13px/18px var(--font-ui); }
 .mb-french-score { display: grid; gap: 8px; margin-top: 14px; color: var(--ink-primary); font: 400 15px/21px var(--font-ui); }
 .mb-french-slider > div:first-child { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; color: var(--ink-muted); font: 400 13px/18px var(--font-ui); }
@@ -68,6 +68,11 @@
 .mb-french-choice input { flex: 0 0 18px; width: 18px; height: 18px; margin: 0; accent-color: var(--ink-primary); }
 .mb-french-choice[data-selected="true"] { border-color: var(--ink-primary); box-shadow: inset 0 0 0 1px var(--ink-primary); }
 .mb-french-choice:focus-within { outline: 2px solid var(--outline-strong); outline-offset: 2px; }
+/* Tick-box parts that share one mark: one set under each part, hung on the part's own words. */
+.mb-part-choices + .mb-part-choices { margin-top: 22px; }
+.mb-french-choices--compact { margin: 0 0 0 46px; }
+.mb-french-choices--compact legend { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.mb-french-choices--compact .mb-french-choice { min-height: 44px; margin-bottom: 6px; padding: 9px 12px; }
 /* A printed lower scale (German "Lower E"): the rule, the toggle and which scale applies. An even
  * neutral border, no coloured side rail. */
 .mb-french-lower { margin: 12px 0 4px; padding: 12px 0 0; border-top: 1px solid var(--hairline); }

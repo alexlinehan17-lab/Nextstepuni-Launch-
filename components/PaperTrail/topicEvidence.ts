@@ -9,7 +9,8 @@ import type { PaperLevel, PaperLang } from '../../types/paperTrail';
 
 /** Question evidence is counted by question, even when several topic links match. */
 export function evidenceForCurriculumNode(uid: string | undefined, spec: CanonicalCurriculumSpecification, nodeId?: string, level?: string) {
-  const practiceSubjectId = PAPER_TRAIL_SUBJECTS.find(subject => subject.cycle === 'lc' && subject.curriculumId === spec.subjectId)?.id ?? spec.subjectId;
+  // A Junior Cycle specification (jc-…) finds its own Junior Cycle archive subject, never a Leaving Certificate one.
+  const practiceSubjectId = PAPER_TRAIL_SUBJECTS.find(subject => (subject.cycle === 'lc' || subject.cycle === 'jc') && subject.curriculumId === spec.subjectId)?.id ?? spec.subjectId;
   const nodes = nodeId ? new Set(canonicalNodeIds(spec, nodeId)) : undefined;
   const taxonomy = examTopicTaxonomyFor(practiceSubjectId);
   const matches = taxonomy?.topics.filter(topic => (!level || topic.level === level.toLowerCase()) && (!nodes || topic.curriculumNodeIds.some(id => nodes.has(id)))) ?? [];

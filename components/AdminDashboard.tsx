@@ -4,8 +4,9 @@
  */
 
 import './admin/admin-dashboard.css';
-import React, { useEffect, useMemo, useRef, useState } from 'react';
+import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  Calendar,
   ChartNoAxesColumn,
   ChevronLeft,
   ChevronRight,
@@ -14,6 +15,7 @@ import {
   Landmark,
   Lock,
   LogOut,
+  Mail,
   RefreshCw,
   Trash2,
   User,
@@ -39,6 +41,7 @@ import app, { auth, db } from '../firebase';
 import { SCHOOLS, getSchoolName } from '../schoolData';
 import { type StudentSubjectProfile, type YearGroup } from './subjectData';
 import { filterCoursesForStudent } from '../utils/courseVisibility';
+import AdminWaitlist from './AdminWaitlist';
 import AdminFeedbackInbox, { loadNewFeedback } from './AdminFeedbackInbox';
 import AdminFunnelPanel, { funnelSummary, loadFunnelCounts } from './AdminFunnelPanel';
 import AdminGcAccessPanel from './AdminGcAccessPanel';
@@ -57,6 +60,8 @@ import { ErrorState, LoadingShape } from './ui/States';
 import { MessageHost, showMessage } from './ui/Message';
 import { logError } from '../utils/logError';
 import { Fig, Pct, StudentArt, useWide } from './gc/gcView';
+import { headline } from '../utils/keyDateCalendar';
+import { firestoreKeyDateStore } from '../utils/keyDateStore';
 
 type ModuleProgress = {
   unlockedSection: number;
@@ -97,7 +102,9 @@ type AdminView =
   | 'funnel'
   | 'points'
   | 'feedback'
-  | 'gc-access';
+  | 'gc-access'
+  | 'waitlist'
+  | 'key-dates';
 
 interface AdminDashboardProps {
   allCourses: CourseData[];
@@ -130,11 +137,18 @@ const PLACES: TabBarItem<Place>[] = [
   { id: 'programme', label: 'Programme', icon: ChartNoAxesColumn },
   { id: 'feedback', label: 'Feedback', icon: Inbox },
 ];
-/** On a laptop the staff sidebar lists the same five and School access (the agreed laptop board). */
+/** On a laptop the staff sidebar lists the same five, School access (the agreed laptop board) and the
+ *  key date calendar (Alex, 19 Dec 2026). On a phone the calendar opens from Overview's first row. */
 const SIDEBAR: { id: AdminView; label: string; icon: typeof House }[] = [
   ...PLACES.map(place => ({ id: place.id as AdminView, label: place.label, icon: place.icon })),
   { id: 'gc-access', label: 'School access', icon: Lock },
+  { id: 'waitlist', label: 'Waitlist', icon: Mail },
+  { id: 'key-dates', label: 'Key date calendar', icon: Calendar },
 ];
+
+/** The key date calendar is the admin's alone and is fetched only when it is opened: no student
+ *  downloads it, and its dates are not in the app at all (they are read from an admin-only collection). */
+const AdminKeyDateCalendar = React.lazy(() => import('./AdminKeyDateCalendar'));
 
 const YEAR_GROUPS = ['1st', '2nd', '3rd', 'TY', '5th', '6th', 'LCA1', 'LCA2', 'graduated'] as const;
 const NOT_SET = '__not_set__';
@@ -439,6 +453,19 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
   const [accountOpen, setAccountOpen] = useState(false);
   const deleteFieldRef = useRef<HTMLInputElement>(null);
   const wide = useWide();
+
+  // A phone has no sidebar, so Overview's first row is the way in to the key date calendar and says
+  // what is due. Read each time Overview is shown on a phone; if the read fails the row still opens
+  // the calendar, which says what went wrong.
+  const [keyDateHead, setKeyDateHead] = useState<{ week: number; month: number } | null>(null);
+  useEffect(() => {
+    if (wide || activeView !== 'overview') return undefined;
+    let live = true;
+    firestoreKeyDateStore.load()
+      .then(items => { if (live) setKeyDateHead(headline(items, new Date())); })
+      .catch(() => {});
+    return () => { live = false; };
+  }, [wide, activeView]);
   const tables = useWide(1200);
   // The feature table's five columns and four figures across need about a laptop's width.
   const roomy = useWide(1000);
@@ -657,8 +684,8 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
   const openStudent = !wide && openStudentUid ? enrichedData.find(record => record.user.uid === openStudentUid) ?? null : null;
 
   const currentPlace: Place = activeView === 'years' ? 'schools'
-    : activeView === 'funnel' || activeView === 'points' ? 'overview'
-      : activeView === 'gc-access' ? (returnView === 'years' ? 'schools' : returnView === 'funnel' || returnView === 'points' || returnView === 'gc-access' ? 'overview' : returnView as Place)
+    : activeView === 'funnel' || activeView === 'points' || activeView === 'waitlist' || activeView === 'key-dates' ? 'overview'
+      : activeView === 'gc-access' ? (returnView === 'years' ? 'schools' : returnView === 'funnel' || returnView === 'points' || returnView === 'gc-access' || returnView === 'waitlist' || returnView === 'key-dates' ? 'overview' : returnView as Place)
         : activeView as Place;
   const sideCurrent: AdminView = activeView === 'years' ? 'schools' : activeView === 'funnel' || activeView === 'points' ? 'overview' : activeView;
 
@@ -688,6 +715,15 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
   // ── Overview ──
   const attention = (
     <ul className={`ui-list gc8-list adm-attn${wide ? ' adm-attn--wide' : ''}`} aria-label="What needs attention">
+      {/* Phone shortcuts for the additional desktop sidebar pages. */}
+      {!wide && <Row title="Waitlist" meta="Public beta · September 2027" onPress={() => go('waitlist')} />}
+      {!wide ? (
+        <Row
+          title={keyDateHead ? (keyDateHead.week ? `${keyDateHead.week} key date${keyDateHead.week === 1 ? '' : 's'} this week` : 'No key dates this week') : 'Key date calendar'}
+          meta={keyDateHead ? `Key date calendar · ${keyDateHead.month} this month` : undefined}
+          onPress={() => go('key-dates')}
+        />
+      ) : null}
       <Row
         title={isLoading || loadError ? 'Students' : notStarted > 0 ? `${notStarted} student${notStarted === 1 ? ' is' : 's are'} yet to get started` : 'Every student in this view has started learning'}
         meta={isLoading || loadError ? undefined : `Students · across ${schoolRows.length} school${schoolRows.length === 1 ? '' : 's'}`}
@@ -924,7 +960,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
 
   // ── What fills the page ──
   const leaveTo: { view: AdminView; label: string } | null = openStudent ? { view: 'students', label: 'Students' }
-    : activeView === 'funnel' || activeView === 'points' ? { view: 'overview', label: 'Overview' }
+    : activeView === 'funnel' || activeView === 'points' || (!wide && (activeView === 'key-dates' || activeView === 'waitlist')) ? { view: 'overview', label: 'Overview' }
       : activeView === 'gc-access' && !wide ? { view: returnView, label: 'Back' }
         : null;
   const leave = () => {
@@ -932,6 +968,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
     if (leaveTo) go(leaveTo.view);
   };
 
+  const keyDatesLoading = <LoadingShape rows={6} label="Loading the key dates" />;
   const page = openStudent ? studentPage
     : activeView === 'overview' ? overview
       : activeView === 'students' ? students
@@ -958,8 +995,13 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
           )
             : activeView === 'points' ? <AdminPointsCheck weeks={pointsWeeks} loading={isLoading} unavailable={studentsUnavailable} schoolLabel={displaySchool} />
             : activeView === 'funnel' ? <AdminFunnelPanel />
+              : activeView === 'waitlist' ? <AdminWaitlist />
               : activeView === 'feedback' ? <AdminFeedbackInbox />
-                : <AdminGcAccessPanel />;
+                : activeView === 'key-dates' ? <Suspense fallback={keyDatesLoading}><AdminKeyDateCalendar /></Suspense>
+                  : <AdminGcAccessPanel />;
+
+  /* A phone page that draws its own top bar (Back and its name). */
+  const ownBar = !wide && !openStudent && (activeView === 'funnel' || activeView === 'key-dates');
 
   const accountFace = <User className="ui-icon" width={20} height={20} strokeWidth={1.75} aria-hidden="true" />;
 
@@ -1004,17 +1046,17 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
         {/* ─── Laptop: the bar along the top ─── */}
         {wide && <div className="gc8-dbar">
           <p className="gc8-label">{placeLabel}</p>
-          <div className="gc8-dbar-end">
+          {activeView !== 'waitlist' && <div className="gc8-dbar-end">
             {dataAsOf && <span className="gc8-meta">Data as of {dataAsOf}</span>}
             <TextButton tone="quiet" className="gc8-ib" onClick={refreshStudents}>
               <RefreshCw className="ui-icon" width={16} height={16} strokeWidth={2} aria-hidden="true" />Refresh
             </TextButton>
-          </div>
+          </div>}
         </div>}
 
         {/* ─── Phone: a place's bar with your account, or a page's bar with Back ─── */}
         {!wide && (leaveTo ? (
-          activeView === 'funnel' && !openStudent ? null : (
+          ownBar ? null : (
             <TopBar className="gc8-placebar adm-pagebar" ruled={scrolled} leave={{ kind: 'back', onPress: leave, label: openStudent ? 'Back to Students' : 'Back' }} />
           )
         ) : (
@@ -1043,9 +1085,14 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ allCourses, onLo
           />
         ))}
 
-        {/* First run on a phone draws its own bar: Back, and its Refresh at the right. */}
+        {/* First run on a phone draws its own bar: Back, and its Refresh at the right. So does the key
+            date calendar: Back and its name, and Back again from its "Still open" page. */}
         {!wide && activeView === 'funnel' && !openStudent ? (
           <AdminFunnelPanel onBack={() => go('overview')} />
+        ) : !wide && activeView === 'key-dates' && !openStudent ? (
+          <Suspense fallback={<main className="gc8-main adm-main">{keyDatesLoading}</main>}>
+            <AdminKeyDateCalendar onBack={() => go('overview')} />
+          </Suspense>
         ) : (
           <main className="gc8-main adm-main">
             {wide && (activeView === 'funnel' || activeView === 'points') && (

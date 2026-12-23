@@ -63,19 +63,19 @@
     "sourceTaskLinks": 3067
   },
   "arabic": {
-    "cards": 623,
-    "contentHash": "f8217957fef7d96a",
-    "coveragePct": 55.0,
-    "covered": 623,
-    "excluded": 12,
+    "cards": 682,
+    "contentHash": "ff0014520b69d59b",
+    "coveragePct": 59.1,
+    "covered": 682,
+    "excluded": 0,
     "leaves": 1154,
-    "open": 519,
+    "open": 472,
     "orphans": 0,
     "papers": {
       "count": 33,
       "hash": "eb1fc9842013387a"
     },
-    "refsHash": "68aeb735c0e60950"
+    "refsHash": "83e9680d1118bf08"
   },
   "art": {
     "cards": 1870,
@@ -306,14 +306,14 @@
     "cards": 3105,
     "contentHash": "b73aee3467467f8b",
     "coveragePct": 100.0,
-    "covered": 3105,
+    "covered": 3160,
     "excluded": 0,
-    "leaves": 3105,
+    "leaves": 3160,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 20,
-      "hash": "5a9e0ab3f863aa4f"
+      "count": 80,
+      "hash": "bf7ac918463e467b"
     },
     "refsHash": "2b0da202e5b95214"
   },
@@ -497,18 +497,288 @@
     },
     "refsHash": "999ffad1ef9e4b50"
   },
-  "latin": {
-    "cards": 231,
-    "contentHash": "1824b58aa2fa3d6a",
+  "jc-applied-technology": {
+    "cards": 209,
+    "contentHash": "1615e0733a0b882a",
     "coveragePct": 100.0,
-    "covered": 241,
-    "excluded": 87,
-    "leaves": 328,
+    "covered": 229,
+    "excluded": 0,
+    "leaves": 229,
     "open": 0,
     "orphans": 0,
     "papers": {
-      "count": 8,
-      "hash": "eca81927b9c1e198"
+      "count": 5,
+      "hash": "bed3aba85b4955f4"
+    },
+    "refsHash": "131a1d7269c8e30f"
+  },
+  "jc-business-studies": {
+    "cards": 221,
+    "contentHash": "547adbbf2d5aedb6",
+    "coveragePct": 100.0,
+    "covered": 261,
+    "excluded": 0,
+    "leaves": 261,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 6,
+      "hash": "8c19ccfca082ccd8"
+    },
+    "refsHash": "4ffd36c271d2ab8c"
+  },
+  "jc-engineering": {
+    "cards": 252,
+    "contentHash": "889eb46da603c172",
+    "coveragePct": 100.0,
+    "covered": 265,
+    "excluded": 0,
+    "leaves": 265,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "d58cdd8914091300"
+    },
+    "refsHash": "d0f9183341fbc6f2"
+  },
+  "jc-english": {
+    "cards": 277,
+    "contentHash": "17e1b2262c29e1cc",
+    "coveragePct": 100.0,
+    "covered": 372,
+    "excluded": 0,
+    "leaves": 372,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 16,
+      "hash": "69a67393c81599b0"
+    },
+    "refsHash": "ae3370b050edad68"
+  },
+  "jc-french": {
+    "cards": 125,
+    "contentHash": "e8284e14cccc3396",
+    "coveragePct": 59.3,
+    "covered": 204,
+    "excluded": 0,
+    "leaves": 344,
+    "open": 140,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "691bb4312b196700"
+    },
+    "refsHash": "74a2d723d9a2f239"
+  },
+  "jc-geography": {
+    "cards": 342,
+    "contentHash": "954e149873a84011",
+    "coveragePct": 100.0,
+    "covered": 351,
+    "excluded": 0,
+    "leaves": 351,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "805f13d30e3e6755"
+    },
+    "refsHash": "56a6dc773f30772f"
+  },
+  "jc-german": {
+    "cards": 167,
+    "contentHash": "e512a4ed14b343ec",
+    "coveragePct": 56.5,
+    "covered": 214,
+    "excluded": 0,
+    "leaves": 379,
+    "open": 165,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "edc396b315716a48"
+    },
+    "refsHash": "00fde933213351b2"
+  },
+  "jc-graphics": {
+    "cards": 127,
+    "contentHash": "e10203e09b54bb7b",
+    "coveragePct": 100.0,
+    "covered": 160,
+    "excluded": 0,
+    "leaves": 160,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "fb7cf19efbb292c2"
+    },
+    "refsHash": "09558e574279db44"
+  },
+  "jc-history": {
+    "cards": 194,
+    "contentHash": "713d1cc25a0fca90",
+    "coveragePct": 100.0,
+    "covered": 222,
+    "excluded": 0,
+    "leaves": 222,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "1d83118abb4c221d"
+    },
+    "refsHash": "55f65afd07698a5b"
+  },
+  "jc-home-economics": {
+    "cards": 163,
+    "contentHash": "d3294a58368140c1",
+    "coveragePct": 100.0,
+    "covered": 172,
+    "excluded": 0,
+    "leaves": 172,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "d868eaf0b85520e3"
+    },
+    "refsHash": "7435edf9af99d691"
+  },
+  "jc-irish": {
+    "cards": 216,
+    "contentHash": "59b1a264097dc1f3",
+    "coveragePct": 64.3,
+    "covered": 220,
+    "excluded": 0,
+    "leaves": 342,
+    "open": 122,
+    "orphans": 0,
+    "papers": {
+      "count": 10,
+      "hash": "24711a76ddd49c38"
+    },
+    "refsHash": "96863bec29f12acf"
+  },
+  "jc-italian": {
+    "cards": 137,
+    "contentHash": "3aaedc28880c9b81",
+    "coveragePct": 56.2,
+    "covered": 199,
+    "excluded": 0,
+    "leaves": 354,
+    "open": 155,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "9d241eae3950cb87"
+    },
+    "refsHash": "92eb573f96c365f9"
+  },
+  "jc-mathematics": {
+    "cards": 308,
+    "contentHash": "697e944c399558b4",
+    "coveragePct": 100.0,
+    "covered": 497,
+    "excluded": 0,
+    "leaves": 497,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 10,
+      "hash": "0d58d5dae80bb1fb"
+    },
+    "refsHash": "4eb3afd95de2f819"
+  },
+  "jc-music": {
+    "cards": 48,
+    "contentHash": "cf2e35ab9550bdca",
+    "coveragePct": 36.5,
+    "covered": 85,
+    "excluded": 0,
+    "leaves": 233,
+    "open": 148,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "b81de7ae29204de7"
+    },
+    "refsHash": "89605d993ac3b6c2"
+  },
+  "jc-religious-education": {
+    "cards": 140,
+    "contentHash": "39f7f88ab8350c14",
+    "coveragePct": 100.0,
+    "covered": 161,
+    "excluded": 0,
+    "leaves": 161,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "5584528b9f32e602"
+    },
+    "refsHash": "4998fe4509db43bf"
+  },
+  "jc-science": {
+    "cards": 369,
+    "contentHash": "31919749c3268bdd",
+    "coveragePct": 100.0,
+    "covered": 440,
+    "excluded": 0,
+    "leaves": 440,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 6,
+      "hash": "586d147fc8277b39"
+    },
+    "refsHash": "30dd8250bd57560c"
+  },
+  "jc-spanish": {
+    "cards": 159,
+    "contentHash": "c98cd167b2835256",
+    "coveragePct": 57.2,
+    "covered": 215,
+    "excluded": 0,
+    "leaves": 376,
+    "open": 161,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "51f3643f710164cb"
+    },
+    "refsHash": "64a35249e509efb6"
+  },
+  "jc-wood-technology": {
+    "cards": 163,
+    "contentHash": "03d22201eb3db109",
+    "coveragePct": 100.0,
+    "covered": 165,
+    "excluded": 0,
+    "leaves": 165,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "89242f58e99e8227"
+    },
+    "refsHash": "e676a44d8c9193a8"
+  },
+  "latin": {
+    "cards": 231,
+    "contentHash": "1824b58aa2fa3d6a",
+    "coveragePct": 27.0,
+    "covered": 241,
+    "excluded": 87,
+    "leaves": 1213,
+    "open": 885,
+    "orphans": 0,
+    "papers": {
+      "count": 30,
+      "hash": "a0c2528352166fcb"
     },
     "refsHash": "1068c61a33369766"
   },
@@ -573,19 +843,19 @@
     "refsHash": "50136c98e350eaee"
   },
   "mandarin-chinese": {
-    "cards": 201,
-    "contentHash": "82e2ed4c09522481",
+    "cards": 327,
+    "contentHash": "a3a12d328d6f9521",
     "coveragePct": 100.0,
-    "covered": 218,
-    "excluded": 482,
-    "leaves": 700,
+    "covered": 376,
+    "excluded": 327,
+    "leaves": 703,
     "open": 0,
     "orphans": 0,
     "papers": {
       "count": 20,
       "hash": "a831dae7b231e378"
     },
-    "refsHash": "25434d529fd64aae"
+    "refsHash": "42c9bbde2270c3ee"
   },
   "maths": {
     "cards": 5188,
@@ -618,19 +888,19 @@
     "refsHash": "c4e15feb87677895"
   },
   "music": {
-    "cards": 1708,
-    "contentHash": "b74dff2456a3b903",
-    "coveragePct": 95.4,
-    "covered": 1786,
+    "cards": 1795,
+    "contentHash": "a5f8a19292a7fb2f",
+    "coveragePct": 100.0,
+    "covered": 1873,
     "excluded": 0,
     "leaves": 1873,
-    "open": 87,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 90,
       "hash": "19ae47d97a6c3bd4"
     },
-    "refsHash": "b7b0eca0a10423ac"
+    "refsHash": "cc76b721d8d2bb74"
   },
   "physical-education": {
     "cards": 886,
@@ -663,19 +933,19 @@
     "refsHash": "c8412e48ab29b939"
   },
   "physics-and-chemistry": {
-    "cards": 3074,
-    "contentHash": "e376c9f5c50dc7ef",
-    "coveragePct": 73.0,
-    "covered": 2625,
+    "cards": 3647,
+    "contentHash": "c798a36b08670af0",
+    "coveragePct": 82.2,
+    "covered": 2979,
     "excluded": 0,
-    "leaves": 3596,
-    "open": 971,
+    "leaves": 3626,
+    "open": 647,
     "orphans": 0,
     "papers": {
       "count": 33,
       "hash": "ca91ccb9ea534750"
     },
-    "refsHash": "a7fc3c8cf616903f"
+    "refsHash": "eb20dac9e805b36b"
   },
   "polish": {
     "cards": 805,

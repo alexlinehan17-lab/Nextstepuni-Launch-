@@ -64,6 +64,12 @@ PAPERS = os.path.join(ROOT, 'examiner-reports', 'arabic', 'papers')
 # a line and everything before it is furniture.
 PART_HEAD = re.compile(r'^\s*الجزء\s+(الأول|الثاني|الثالث|الرابع)')
 PART_NO = {'الأول': 1, 'الثاني': 2, 'الثالث': 3, 'الرابع': 4}
+# The 2021 and 2022 papers let a candidate answer Part 1 OR Part 3 and say so on a line of its own
+# above each of those two heads ("أجب عن أسئلة الجزء الثالث أو أسئلة الجزء الأول.", top of p10).
+# The line is the part's, printed on the page AFTER Q9(ج): read as a continuation it became the
+# last sentence of Q9(ج)'s question on four cards (14 Dec 2026; a card holds only its own question).
+PART_CHOICE = re.compile(r'^\s*أجب عن أسئلة الجزء\s+(?:الأول|الثالث)\s+أو\s+(?:عن\s+)?أسئلة الجزء\s+'
+                         r'(?:الأول|الثالث)\s*\.?\s*$')
 
 # Arabic-Indic digits, which is what the SEC numbers this paper in — in BOTH
 # of Unicode's two sets. The 2021 papers number their questions with the
@@ -303,6 +309,9 @@ class AraPaper:
                 # subtitle, التعبير, on the line after the head and before the
                 # composition's number, and with the previous ask still open
                 # that word was read as the last word of Q14.
+                current = None
+                continue
+            if PART_CHOICE.match(text):
                 current = None
                 continue
             if part:

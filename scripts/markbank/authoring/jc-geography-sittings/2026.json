@@ -1,0 +1,542 @@
+{
+ "year": 2026,
+ "sheets": {
+  "Map": "JC005CLP003EV",
+  "Source Paper": "JC005CLPC00EV"
+ },
+ "sources": {
+  "legend": {
+   "sheet": "Source Paper",
+   "kind": "source-illustration",
+   "label": "LEGEND",
+   "title": "Ordnance Survey legend, supplied separately to this paper",
+   "box": null
+  },
+  "scale": {
+   "sheet": "Source Paper",
+   "kind": "source-illustration",
+   "label": "SCALE",
+   "title": "The scale bar printed on the Ordnance Survey legend",
+   "box": [
+    15,
+    770,
+    585,
+    841.8
+   ]
+  }
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 35,
+   "intro": {
+    "a": [
+     "Read the article below and answer each of the following questions."
+    ],
+    "b": [
+     "Examine the map extract below showing Navan."
+    ],
+    "c": [
+     "Examine the chart below showing the production of zinc and lead in tonnes from 2018 to 2022 at Tara Mines and answer the questions which follow."
+    ]
+   },
+   "sources": {
+    "article": {
+     "kind": "source-text",
+     "label": "ARTICLE",
+     "title": "Boliden Tara Mines",
+     "p": 3,
+     "box": [
+      80,
+      100,
+      543,
+      315
+     ]
+    },
+    "navan": {
+     "kind": "source-illustration",
+     "label": "MAP EXTRACT",
+     "title": "Map extract showing Navan",
+     "p": 4,
+     "box": [
+      83,
+      79,
+      538,
+      342
+     ]
+    },
+    "chart": {
+     "kind": "source-data",
+     "label": "CHART",
+     "title": "Zinc and Lead Production, 2018 – 2022",
+     "p": 5,
+     "box": [
+      54,
+      88,
+      541,
+      344
+     ]
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 38,
+   "intro": {
+    "a": [
+     "Examine the photographs below and answer each of the following questions."
+    ],
+    "c": [
+     "Examine the Ordnance Survey map and legend accompanying this paper and answer the following questions."
+    ]
+   },
+   "sources": {
+    "photos": {
+     "kind": "source-illustration",
+     "label": "PHOTOGRAPHS",
+     "title": "Photographs A, B, C and D",
+     "p": 6,
+     "box": [
+      111,
+      102,
+      478,
+      370
+     ]
+    },
+    "map-c-i": {
+     "sheet": "Map",
+     "kind": "source-illustration",
+     "label": "OS MAP",
+     "title": "Ordnance Survey map, supplied separately to this paper: the coast north of Arklow",
+     "box": [
+      425,
+      325,
+      596,
+      752
+     ],
+     "fills": true
+    },
+    "map-c-ii": {
+     "sheet": "Map",
+     "kind": "source-illustration",
+     "label": "OS MAP",
+     "title": "Ordnance Survey map, supplied separately to this paper: Arklow town",
+     "box": [
+      330,
+      560,
+      596,
+      752
+     ],
+     "fills": true
+    },
+    "map-c-iii": {
+     "sheet": "Map",
+     "kind": "source-illustration",
+     "label": "OS MAP",
+     "title": "Ordnance Survey map, supplied separately to this paper: the M11 motorway north of Arklow",
+     "box": [
+      270,
+      38,
+      596,
+      565
+     ],
+     "measure": true,
+     "fills": true
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 39,
+   "intro": {
+    "a": [
+     "Read the article below and answer each of the following questions."
+    ]
+   },
+   "sources": {
+    "article": {
+     "kind": "source-text",
+     "label": "ARTICLE",
+     "title": "Lava Flows into an Icelandic Town",
+     "p": 9,
+     "box": [
+      80,
+      94,
+      544,
+      278
+     ]
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 47,
+   "intro": {
+    "a": [
+     "Examine the Ordnance Survey map of Arklow and the legend supplied separately to this paper and answer each of the following questions."
+    ],
+    "b": [
+     "Examine the aerial photograph and information below about the Coolyduff Solar Farm in Cork and answer the following questions."
+    ]
+   },
+   "sources": {
+    "map-a": {
+     "sheet": "Map",
+     "kind": "source-illustration",
+     "label": "OS MAP",
+     "title": "Ordnance Survey map, supplied separately to this paper: Arklow",
+     "box": [
+      29.6,
+      27.8,
+      594.4,
+      760.6
+     ],
+     "fills": true
+    },
+    "solar": {
+     "kind": "source-illustration",
+     "label": "AERIAL PHOTOGRAPH",
+     "title": "The Coolyduff Solar Farm in Cork",
+     "p": 12,
+     "box": [
+      80,
+      88,
+      542,
+      419
+     ]
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 42,
+   "intro": {
+    "a": [
+     "Examine each of the weather charts below and answer the questions that follow."
+    ],
+    "b": [
+     "Examine the table below showing average rainfall levels in Ireland, in millimetres (mm), for January to December 2023 and answer the following questions."
+    ],
+    "c": [
+     "Rainfall plays a major role in the formation of a mudflow like the one pictured below."
+    ]
+   },
+   "sources": {
+    "charts": {
+     "kind": "source-illustration",
+     "label": "WEATHER CHARTS",
+     "title": "Weather charts A, B and C",
+     "p": 14,
+     "box": [
+      54,
+      115,
+      535,
+      268
+     ]
+    },
+    "rainfall": {
+     "kind": "source-data",
+     "label": "TABLE AND GRAPH",
+     "title": "Ireland Monthly Average Rainfall (mm) Jan-Dec 2023",
+     "p": 15,
+     "box": [
+      56,
+      90,
+      547,
+      457
+     ]
+    },
+    "mudflow": {
+     "kind": "source-illustration",
+     "label": "PHOTOGRAPH",
+     "title": "A mudflow",
+     "p": 16,
+     "box": [
+      107,
+      75,
+      428,
+      258
+     ]
+    }
+   }
+  },
+  "6": {
+   "schemeTotal": 32,
+   "intro": {
+    "a": [
+     "Examine the Demographic Transition Model below and answer the questions that follow."
+    ],
+    "c": [
+     "Study the table below which shows data relating to birth and death rates and life expectancy for Ireland, Mali and Mexico, and answer each of the following questions."
+    ]
+   },
+   "sources": {
+    "dtm": {
+     "kind": "source-data",
+     "label": "MODEL",
+     "title": "The Demographic Transition Model",
+     "p": 17,
+     "box": [
+      83,
+      101,
+      539,
+      348
+     ]
+    },
+    "table": {
+     "kind": "source-data",
+     "label": "TABLE",
+     "title": "Birth and death rates and life expectancy 2024: Ireland, Mali and Mexico",
+     "p": 18,
+     "box": [
+      75,
+      382,
+      540,
+      514
+     ]
+    }
+   }
+  },
+  "7": {
+   "schemeTotal": 42,
+   "stem": [
+    "Examine the map extract below showing Strandhill and the legend accompanying this paper and answer each of the following questions."
+   ],
+   "intro": {
+    "a": [
+     "The Strandhill area shown above has a long history of rural settlement."
+    ],
+    "b": [
+     "Indicate whether each of the statements below is true or false by ticking (✓) the correct box."
+    ],
+    "c": [
+     "A new hotel development is proposed for the tourist town of Strandhill and the surrounding area."
+    ]
+   },
+   "sources": {
+    "map": {
+     "kind": "source-illustration",
+     "label": "MAP EXTRACT",
+     "title": "Map extract showing Strandhill",
+     "p": 20,
+     "box": [
+      66,
+      118,
+      524,
+      572
+     ]
+    }
+   }
+  },
+  "8": {
+   "schemeTotal": 26,
+   "intro": {
+    "a": [
+     "The aerial photograph below shows an area of Arklow town."
+    ],
+    "b": [
+     "Migration is the movement of people from one place to another."
+    ]
+   },
+   "sources": {
+    "aerial": {
+     "kind": "source-illustration",
+     "label": "AERIAL PHOTOGRAPH",
+     "title": "An area of Arklow town",
+     "p": 23,
+     "box": [
+      56,
+      106,
+      542,
+      422
+     ]
+    },
+    "match": {
+     "kind": "source-data",
+     "label": "TABLE",
+     "title": "Migration terms and descriptions",
+     "p": 24,
+     "box": [
+      74,
+      144,
+      544,
+      316
+     ]
+    }
+   }
+  },
+  "9": {
+   "schemeTotal": 28,
+   "intro": {
+    "a": [
+     "Development assistance is given to a developing country with the aim of helping it to develop economically and socially.",
+     "The United Nations (UN) recommends that 0.70% of gross national income (GNI) should be spent on development assistance.",
+     "Examine the graph below and answer the questions which follow."
+    ],
+    "c": [
+     "Study the pie chart below showing the percentage of Ireland’s aid spend, for selected organisations, in 2023. Answer the questions that follow."
+    ]
+   },
+   "sources": {
+    "graph": {
+     "kind": "source-data",
+     "label": "GRAPH",
+     "title": "Development Assistance Levels 2023",
+     "p": 25,
+     "box": [
+      103,
+      147,
+      497,
+      373
+     ]
+    },
+    "pie": {
+     "kind": "source-data",
+     "label": "PIE CHART",
+     "title": "Percentage of Ireland's Aid Spend 2023",
+     "p": 26,
+     "box": [
+      124,
+      394,
+      498,
+      614
+     ]
+    }
+   }
+  },
+  "10": {
+   "schemeTotal": 31,
+   "intro": {
+    "a": [
+     "Seasonal lakes can be found across Irish landscapes, especially in karst areas. These lakes fill with water in the winter and dry up during the summer.",
+     "Study the aerial photographs below showing the same location at different times of the year and answer each of the following questions."
+    ]
+   },
+   "sources": {
+    "photos": {
+     "kind": "source-illustration",
+     "label": "AERIAL PHOTOGRAPHS",
+     "title": "Aerial photographs A and B: the same location at different times of the year",
+     "p": 27,
+     "box": [
+      84,
+      167,
+      532,
+      313
+     ]
+    }
+   }
+  }
+ },
+ "sequences": [
+  {
+   "q": 7,
+   "letter": "b",
+   "answers": [
+    "True",
+    "True",
+    "False",
+    "True",
+    "False"
+   ],
+   "romans": [
+    "i",
+    "ii",
+    "iii",
+    "iv",
+    "v"
+   ]
+  }
+ ],
+ "ticked": {
+  "development": {
+   "page": 9,
+   "columns": {
+    "Developed": 382,
+    "Developing": 443
+   },
+   "statements": [
+    "Access to advanced healthcare.",
+    "Poverty, malnutrition and famine are present.",
+    "A large percentage of the population is employed in tertiary economic activities.",
+    "Unfair working conditions and child labour are commonplace, with no signs of improvement."
+   ]
+  }
+ },
+ "cards": [
+  {"q": 1, "parts": ["a-i"], "sources": ["article"], "schemePages": [4], "topic": "jc-geography-2-1", "text": ["In what year did production begin in Tara mines?"], "rows": [{"kind": "point", "verbatim": "1977", "marks": 2}]},
+  {"q": 1, "parts": ["a-ii"], "sources": ["article"], "schemePages": [4], "topic": "jc-geography-2-1", "text": ["How many tonnes of ore can be extracted every year?"], "rows": [{"kind": "point", "verbatim": "2.6 (million tonnes)", "marks": 2}]},
+  {"q": 1, "parts": ["a-iii"], "sources": ["article"], "schemePages": [4], "topic": "jc-geography-2-1", "text": ["State one reason why the mine temporarily closed in July 2023 mentioned in the article above."], "rows": [{"kind": "anyN", "verbatim": "One example mentioned in the article", "group": {"claimMax": 1, "perOption": 2, "options": ["Fall in zinc prices", "increase in its energy costs"]}}]},
+  {"q": 1, "parts": ["a-iv"], "sources": [], "schemePages": [4], "topic": "jc-geography-2-2", "stem": [], "text": ["Mining is an example of which of the following economic sectors?", "Tick (✓) the correct box.", "Primary", "Secondary", "Tertiary"], "rows": [{"kind": "point", "verbatim": "Primary", "marks": 2}]},
+  {"q": 1, "parts": ["a-v"], "sources": [], "schemePages": [4], "topic": "jc-geography-2-3", "stem": [], "text": ["Rocks are an example of a natural resource.", "Define the term natural resource."], "rows": [{"kind": "anyN", "verbatim": "Valid definition", "openList": true, "group": {"claimMax": 1, "perOption": 3, "options": [], "unlistedAnswersOnly": true}}]},
+  {"q": 1, "parts": ["b-i"], "sources": ["navan"], "schemePages": [4], "topic": "jc-geography-2-2", "also": ["jc-geography-2-1"], "text": ["Briefly explain one factor that influenced the location of the mine, circled at A on the map extract."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["One factor named with two valid points of explanation", "N2 + VP2 + VP2", "Naming must be qualified"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 1, "parts": ["b-ii"], "sources": [], "schemePages": [4], "topic": "jc-geography-2-1", "stem": [], "text": ["Explain one environmental or one social impact of exploiting rocks."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["One impact named with two valid points of explanation", "N2 + VP2 + VP2", "One environmental or one social impact of exploiting rocks", "Naming must be qualified"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 1, "parts": ["c-i"], "sources": ["chart"], "schemePages": [4], "topic": "jc-geography-0-4", "also": ["jc-geography-2-1"], "text": ["How many tonnes of lead were mined in 2018?"], "rows": [{"kind": "point", "verbatim": "29,299", "marks": 3}]},
+  {"q": 1, "parts": ["c-ii"], "sources": ["chart"], "schemePages": [4], "topic": "jc-geography-0-4", "also": ["jc-geography-2-1"], "text": ["Identify the trend for zinc production from 2018 to 2022.", "Tick (✓) the correct box.", "Increasing", "Decreasing"], "rows": [{"kind": "point", "verbatim": "Decreasing", "marks": 3}]},
+  {"q": 1, "parts": ["c-iii"], "sources": ["chart"], "schemePages": [4], "topic": "jc-geography-0-4", "also": ["jc-geography-2-1"], "text": ["Calculate the difference in tonnes of lead mined between 2018 and 2022."], "rows": [{"kind": "point", "verbatim": "1,945 (tonnes)", "marks": 3}]},
+  {"q": 1, "parts": ["c-iv"], "sources": ["chart"], "schemePages": [4], "topic": "jc-geography-0-4", "also": ["jc-geography-2-1"], "text": ["The total amount of lead and zinc mined in 2022 was greater than 250,000 tonnes.", "Tick (✓) the correct box.", "True", "False"], "rows": [{"kind": "point", "verbatim": "False", "marks": 3}]},
+  {"q": 2, "parts": ["a-i"], "sources": ["photos"], "schemePages": [5], "topic": "jc-geography-1-4", "text": ["Match each of the photographs A, B, C and D with the feature that best matches it in the table below.", "U-shaped valley", "Sea arch", "Tombolo", "Delta"], "rows": [{"kind": "point", "verbatim": "D – U Shaped Valley", "marks": 2}, {"kind": "point", "verbatim": "C – Sea Arch", "marks": 2}, {"kind": "point", "verbatim": "A – Tombolo", "marks": 2}, {"kind": "point", "verbatim": "B – Delta", "marks": 2}]},
+  {"q": 2, "parts": ["a-ii"], "sources": [], "schemePages": [5], "topic": "jc-geography-1-4", "stem": [], "text": ["A waterfall is formed by the processes of deposition.", "Tick (✓) the correct box.", "True", "False"], "rows": [{"kind": "point", "verbatim": "False", "marks": 3}]},
+  {"q": 2, "parts": ["a-iii"], "sources": [], "schemePages": [5], "topic": "jc-geography-1-4", "stem": [], "text": ["A levee is found in the lower course of a river.", "Tick (✓) the correct box.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 3}]},
+  {"q": 2, "parts": ["b"], "sources": [], "schemePages": [5], "topic": "jc-geography-1-4", "stem": [], "text": ["Explain how the processes of erosion form one coastal feature that you have studied.", "Use a labelled diagram(s) in your answer."], "rows": [{"kind": "criterion", "verbatim": "Labelled diagram", "marks": 2, "contextNote": ["Diagram must be labelled"]}, {"kind": "anyN", "verbatim": "Explanation: five valid points", "openList": true, "group": {"claimMax": 5, "perOption": 2, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["VP2 + VP2 + VP2 + VP2 + VP2 + DG"]}]},
+  {"q": 2, "parts": ["c-i"], "sources": ["map-c-i", "legend"], "schemePages": [5], "topic": "jc-geography-0-0", "also": ["jc-geography-1-4"], "text": ["Which of the following coastal landforms is found at T 27 76?", "Tick (✓) the correct box.", "Beach", "Sea stack"], "rows": [{"kind": "point", "verbatim": "Beach", "marks": 3}]},
+  {"q": 2, "parts": ["c-ii"], "sources": ["map-c-ii", "legend"], "schemePages": [5], "topic": "jc-geography-0-0", "text": ["Give a six-figure grid reference for the golf course in Arklow town."], "rows": [{"kind": "point", "verbatim": "T 249 723", "marks": 4, "contextNote": ["Do not award marks for four figure grid references", "Do not award marks for grid references where the subzone letter is missing", "Grid references must be accurate"]}]},
+  {"q": 2, "parts": ["c-iii"], "sources": ["map-c-iii", "scale", "legend"], "schemePages": [5], "topic": "jc-geography-0-0", "text": ["Measure the straight line distance of the M11 motorway, in kilometres, from T 279 830 to where it meets the train line at T 231 743.", "Tick (✓) the correct box.", "10 kilometres", "11 kilometres", "12 kilometres"], "rows": [{"kind": "point", "verbatim": "10 kilometres", "marks": 5}]},
+  {"q": 3, "parts": ["a-i"], "sources": ["article"], "schemePages": [6], "topic": "jc-geography-2-0", "also": ["jc-geography-1-0"], "text": ["Name the nearest town to the eruption."], "rows": [{"kind": "point", "verbatim": "Grindavik", "marks": 2}]},
+  {"q": 3, "parts": ["a-ii"], "sources": ["article"], "schemePages": [6], "topic": "jc-geography-2-0", "also": ["jc-geography-1-0"], "text": ["Name two things that were released into the air from this eruption."], "rows": [{"kind": "anyN", "verbatim": "Any two things", "openList": true, "group": {"claimMax": 2, "perOption": 2, "options": [], "unlistedAnswersOnly": true}}]},
+  {"q": 3, "parts": ["a-iii"], "sources": ["article"], "schemePages": [6], "topic": "jc-geography-2-0", "text": ["State one way emergency crews tried to protect the town from the eruption."], "rows": [{"kind": "point", "verbatim": "Emergency crews worked to build a protective wall of dirt and rock.", "marks": 2}]},
+  {"q": 3, "parts": ["a-iv"], "sources": [], "schemePages": [6], "topic": "jc-geography-2-0", "also": ["jc-geography-1-0"], "stem": [], "text": ["Volcanic activity can have positive and negative impacts. Describe one positive impact of volcanic activity, with reference to an example you have studied."], "rows": [{"kind": "criterion", "verbatim": "Impact of volcanic activity named", "marks": 2, "contextNote": ["N2 + VP2 + VP2 + VP2 + EX", "Valid positive impact only"]}, {"kind": "anyN", "verbatim": "Discussion with three valid points", "openList": true, "group": {"claimMax": 3, "perOption": 2, "options": [], "unlistedAnswersOnly": true}}, {"kind": "criterion", "verbatim": "Example", "marks": 2}]},
+  {"q": 3, "parts": ["b"], "sources": [], "schemePages": [6], "topic": "jc-geography-1-1", "text": ["Name and describe the formation of one igneous rock that you have studied."], "rows": [{"kind": "criterion", "verbatim": "Valid Example", "marks": 2, "contextNote": ["Accept any valid igneous rock"]}, {"kind": "anyN", "verbatim": "Description with four valid points", "openList": true, "group": {"claimMax": 4, "perOption": 2, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["VP2 + VP2 + VP2 + VP2", "Award marks for valid points linked to formation"]}]},
+  {"q": 3, "parts": ["c-i"], "sources": [], "schemePages": [6], "topic": "jc-geography-1-0", "stem": [], "text": ["Use the terms in the box to complete the paragraph below.", "Pacific", "convection currents", "destructive", "volcanic", "The earth’s crust is broken into sections called plates. These plates move due to ____________. Boundaries where plates move towards each other are known as ____________ plate boundaries. The ____________ Ring of Fire is an area that experiences regular earthquake and ____________ activity."], "rows": [{"kind": "point", "verbatim": "convection currents", "marks": 2}, {"kind": "point", "verbatim": "destructive", "marks": 2}, {"kind": "point", "verbatim": "Pacific", "marks": 2}, {"kind": "point", "verbatim": "volcanic", "marks": 2}]},
+  {"q": 3, "parts": ["c-ii"], "sources": [], "schemePages": [6], "topic": "jc-geography-1-0", "stem": [], "text": ["What is the name given to the layer of the earth where magma is found?", "Tick (✓) the correct box.", "Mantle", "Core", "Crust"], "rows": [{"kind": "point", "verbatim": "Mantle", "marks": 3}]},
+  {"q": 4, "parts": ["a"], "sources": ["map-a", "legend"], "schemePages": [7], "topic": "jc-geography-0-2", "text": ["Draw a sketch map of the Arklow area in the space below by showing and labelling each of the following:", "The coastline", "The M11 Motorway", "A post office", "The Avoca River", "The built up area of Arklow south of the Avoca River"], "rows": [{"kind": "criterion", "verbatim": "Shown @ 2 marks each [Graded: 2/1/0]", "marks": 10, "contextNote": ["3 marks for each of the five items", "Accept reasonable accuracy for showing"], "parts": [{"name": "The coastline", "marks": 2, "permitted": [0, 1, 2]}, {"name": "The M11 Motorway", "marks": 2, "permitted": [0, 1, 2]}, {"name": "A post office", "marks": 2, "permitted": [0, 1, 2]}, {"name": "The Avoca River", "marks": 2, "permitted": [0, 1, 2]}, {"name": "The built up area of Arklow south of the Avoca River", "marks": 2, "permitted": [0, 1, 2]}]}, {"kind": "criterion", "verbatim": "Labelled @ 1 mark each", "marks": 5, "contextNote": ["If item shown incorrectly but labelled correctly, labelling mark can be awarded", "If item not shown, no marks for labelling"], "parts": [{"name": "The coastline", "marks": 1, "permitted": [0, 1]}, {"name": "The M11 Motorway", "marks": 1, "permitted": [0, 1]}, {"name": "A post office", "marks": 1, "permitted": [0, 1]}, {"name": "The Avoca River", "marks": 1, "permitted": [0, 1]}, {"name": "The built up area of Arklow south of the Avoca River", "marks": 1, "permitted": [0, 1]}]}]},
+  {"q": 4, "parts": ["b-i"], "sources": ["solar"], "schemePages": [7], "topic": "jc-geography-0-3", "also": ["jc-geography-1-6"], "text": ["The largest area of the solar farm can be found in which of the following locations on the aerial photograph above? Tick (✓) the correct box.", "Centre middleground", "Right foreground", "Left background"], "rows": [{"kind": "point", "verbatim": "Centre middleground", "marks": 3}]},
+  {"q": 4, "parts": ["b-ii"], "sources": ["solar"], "schemePages": [7], "topic": "jc-geography-1-6", "text": ["How many homes are powered by the solar farms mentioned above?"], "rows": [{"kind": "point", "verbatim": "3,000 (homes)", "marks": 3}]},
+  {"q": 4, "parts": ["b-iii"], "sources": ["solar"], "schemePages": [7], "topic": "jc-geography-1-6", "also": ["jc-geography-0-3"], "text": ["Briefly explain one factor that influenced the location of the solar farm on the aerial photograph."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["Factor named with two valid points of explanation", "N2 + VP3 + VP2", "Factor must be linked to solar farm shown in the photograph"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 3, "perOptionSteps": [3, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 4, "parts": ["b-iv"], "sources": [], "schemePages": [7], "topic": "jc-geography-1-6", "stem": [], "text": ["State one benefit of using solar energy."], "rows": [{"kind": "anyN", "verbatim": "One benefit stated", "openList": true, "group": {"claimMax": 1, "perOption": 3, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["Accept valid benefit"]}]},
+  {"q": 4, "parts": ["b-v"], "sources": [], "schemePages": [7], "topic": "jc-geography-1-6", "stem": [], "text": ["Solar energy is one example of renewable energy.", "List two examples of non-renewable energy sources."], "rows": [{"kind": "anyN", "verbatim": "Two valid examples", "openList": true, "group": {"claimMax": 2, "perOption": 2, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["Accept valid examples"]}]},
+  {"q": 4, "parts": ["c"], "sources": [], "schemePages": [7], "topic": "jc-geography-2-1", "also": ["jc-geography-1-6"], "text": ["Large scale energy projects can be met with opposition as well as support.", "Explain in detail one argument for and one argument against the development of a solar farm that local people may have."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["One valid argument for stated and two valid points of explanation", "N2 + VP2 + VP2"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}, {"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["One valid argument against stated and two valid points of explanation", "N2 + VP2 + VP2"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 5, "parts": ["a-i"], "sources": ["charts"], "schemePages": [8], "topic": "jc-geography-1-5", "also": ["jc-geography-0-4"], "text": ["Match each of the weather charts above A, B and C with the term that best matches it in the table below.", "Temperature", "Cloud", "Pressure"], "rows": [{"kind": "point", "verbatim": "B – Temperature", "marks": 2}, {"kind": "point", "verbatim": "C – Cloud", "marks": 2}, {"kind": "point", "verbatim": "A – Pressure", "marks": 2}]},
+  {"q": 5, "parts": ["a-ii"], "sources": [], "schemePages": [8], "topic": "jc-geography-1-5", "stem": [], "text": ["What is the name given to the lines on a weather map that join places of equal precipitation?", "Tick (✓) the correct box.", "Isobars", "Isohyets"], "rows": [{"kind": "point", "verbatim": "Isohyets", "marks": 3}]},
+  {"q": 5, "parts": ["a-iii"], "sources": [], "schemePages": [8], "topic": "jc-geography-1-5", "stem": [], "text": ["Isohels are the lines on a weather map that join places that experience the same amount of sunshine.", "Tick (✓) the correct box.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 3}]},
+  {"q": 5, "parts": ["b-i"], "sources": ["rainfall"], "schemePages": [8], "topic": "jc-geography-0-4", "also": ["jc-geography-1-5"], "text": ["Complete the graph above by drawing in the missing bars for February, May and August, using information from the table."], "rows": [{"kind": "criterion", "verbatim": "Three bars accurately drawn on the chart @ 2 marks each [Graded: 2/1/0]", "marks": 6, "contextNote": ["Reasonable accuracy required", "If slightly above or below the line, award 1 mark"], "parts": [{"name": "February", "marks": 2, "permitted": [0, 1, 2]}, {"name": "May", "marks": 2, "permitted": [0, 1, 2]}, {"name": "August", "marks": 2, "permitted": [0, 1, 2]}]}]},
+  {"q": 5, "parts": ["b-ii"], "sources": ["rainfall"], "schemePages": [8], "topic": "jc-geography-0-4", "also": ["jc-geography-1-5"], "text": ["In which month during 2023 was the highest average rainfall?"], "rows": [{"kind": "point", "verbatim": "December", "marks": 3}]},
+  {"q": 5, "parts": ["b-iii"], "sources": ["rainfall"], "schemePages": [8], "topic": "jc-geography-0-4", "also": ["jc-geography-1-5"], "text": ["Calculate the total rainfall (mm) for September, October and November."], "rows": [{"kind": "point", "verbatim": "456 (mm)", "marks": 4}]},
+  {"q": 5, "parts": ["b-iv"], "sources": [], "schemePages": [8], "topic": "jc-geography-1-5", "stem": [], "text": ["Name one instrument used to measure rainfall."], "rows": [{"kind": "anyN", "verbatim": "Rain gauge", "group": {"claimMax": 1, "perOption": 3, "options": ["Rain gauge"]}, "openList": true, "contextNote": ["Accept any valid measuring instrument"]}]},
+  {"q": 5, "parts": ["c-i"], "sources": ["mudflow"], "schemePages": [8], "topic": "jc-geography-1-2", "text": ["A mudflow is an example of which type of mass movement?", "Tick (✓) the correct box.", "Fast", "Slow"], "rows": [{"kind": "point", "verbatim": "Fast", "marks": 3}]},
+  {"q": 5, "parts": ["c-ii"], "sources": [], "schemePages": [8], "topic": "jc-geography-1-2", "stem": [], "text": ["Which of the following is the loose weathered material that moves downslope as a result of mass movement. Tick (✓) the correct box.", "Regolith", "Moraine"], "rows": [{"kind": "point", "verbatim": "Regolith", "marks": 3}]},
+  {"q": 5, "parts": ["c-iii"], "sources": [], "schemePages": [8], "topic": "jc-geography-1-2", "stem": [], "text": ["What is the name given to the ridges or steps which are evidence of soil creep?", "Tick (✓) the correct box.", "Lahars", "Terracettes"], "rows": [{"kind": "point", "verbatim": "Terracettes", "marks": 3}]},
+  {"q": 5, "parts": ["d"], "sources": [], "schemePages": [8], "topic": "jc-geography-1-2", "text": ["Briefly explain how one of the following factors influences mass movement.", "Water", "Slope", "Vegetation"], "rows": [{"kind": "anyN", "verbatim": "Two valid points of description", "openList": true, "group": {"claimMax": 2, "perOption": 3, "options": [], "unlistedAnswersOnly": true, "perOptionSteps": [3, 2]}, "contextNote": ["Explanation of one chosen factor", "VP3 + VP2", "Explanation of chosen factor must relate to its influence on mass movement"]}]},
+  {"q": 6, "parts": ["a-i"], "sources": ["dtm"], "schemePages": [9], "topic": "jc-geography-3-0", "concept": "jc-geography-demographic-transition-model-stages", "text": ["Choose the correct term from the word box below to complete each of the sentences.", "high", "low", "five", "decrease", "increase", "The Demographic Transition Model shows how a country's population changes over time. It has _____________ stages."], "rows": [{"kind": "point", "verbatim": "five", "marks": 2}]},
+  {"q": 6, "parts": ["a-ii"], "sources": ["dtm"], "schemePages": [9], "topic": "jc-geography-3-0", "concept": "jc-geography-demographic-transition-stage-one-rates", "text": ["Choose the correct term from the word box below to complete each of the sentences.", "high", "low", "five", "decrease", "increase", "In stage one of the model, the birth and death rates are _____________."], "rows": [{"kind": "point", "verbatim": "high", "marks": 2}]},
+  {"q": 6, "parts": ["a-iii"], "sources": ["dtm"], "schemePages": [9], "topic": "jc-geography-3-0", "concept": "jc-geography-demographic-transition-stage-two-growth", "text": ["Choose the correct term from the word box below to complete each of the sentences.", "high", "low", "five", "decrease", "increase", "In the second stage the birth rate remains high, while the death rate falls. This leads to a rapid population _____________."], "rows": [{"kind": "point", "verbatim": "increase", "marks": 2}]},
+  {"q": 6, "parts": ["a-v"], "sources": ["dtm"], "schemePages": [9], "topic": "jc-geography-3-0", "concept": "jc-geography-demographic-transition-natural-decrease", "text": ["Choose the correct term from the word box below to complete each of the sentences.", "high", "low", "five", "decrease", "increase", "If the birth rate falls below the death rate, the population will _____________."], "rows": [{"kind": "point", "verbatim": "decrease", "marks": 2}]},
+  {"q": 6, "parts": ["b"], "sources": [], "schemePages": [9], "topic": "jc-geography-3-4", "also": ["jc-geography-3-0"], "ticked": "development", "text": ["Population change is influenced by the level of economic development in a country.", "Read the statements below that relate to levels of development.", "Indicate whether each statement relates to a developed or developing country by ticking (✓) the correct box.", "Access to advanced healthcare.", "Poverty, malnutrition and famine are present.", "A large percentage of the population is employed in tertiary economic activities.", "Unfair working conditions and child labour are commonplace, with no signs of improvement."], "rows": [{"kind": "point", "verbatim": "Access to advanced healthcare. — Developed", "marks": 2}, {"kind": "point", "verbatim": "Poverty, malnutrition and famine are present. — Developing", "marks": 2}, {"kind": "point", "verbatim": "A large percentage of the population is employed in tertiary economic activities. — Developed", "marks": 2}, {"kind": "point", "verbatim": "Unfair working conditions and child labour are commonplace, with no signs of improvement. — Developing", "marks": 2}]},
+  {"q": 6, "parts": ["c-i"], "sources": ["table"], "schemePages": [9], "topic": "jc-geography-0-4", "also": ["jc-geography-3-0"], "text": ["Which country from the table has the highest female life expectancy in 2024?"], "rows": [{"kind": "point", "verbatim": "Ireland", "marks": 3}]},
+  {"q": 6, "parts": ["c-ii"], "sources": ["table"], "schemePages": [9], "topic": "jc-geography-0-4", "also": ["jc-geography-3-0"], "text": ["Calculate the natural increase in population (per 1,000) in Mali for 2024."], "rows": [{"kind": "point", "verbatim": "29.6 (per 1,000)", "marks": 4}]},
+  {"q": 6, "parts": ["c-iii"], "sources": [], "schemePages": [9], "topic": "jc-geography-3-5", "stem": [], "text": ["Explain the differences between the life chances of a young person in relation to education opportunities in a developed and developing country."], "rows": [{"kind": "criterion", "verbatim": "Banded descriptor @ 0/3/6/9marks", "marks": 9, "contextNote": ["Read entire answer first, then award the most accurate descriptor", "Do not accept direct opposites"], "permitted": [0, 3, 6, 9], "bands": {"page": 9, "x": [160, 445], "rows": [["N/A", 0, "Answer does not address the question in any way."], ["Weak", 3, "Answer may have limited detail on education opportunities in either developing or developed countries but fails to link to life chances."], ["Good", 6, "Refers to both a developed and developing country, with some description of education opportunities and life chances."], ["Excellent", 9, "Clear reference and description of education opportunities linked to life chances in both developed and developing countries, with minimum one country named."]]}}]},
+  {"q": 7, "parts": ["a-i"], "sources": ["map", "legend"], "schemePages": [10], "topic": "jc-geography-0-2", "also": ["jc-geography-3-2"], "text": ["Name two antiquities that can be seen on the map extract."], "rows": [{"kind": "anyN", "verbatim": "Two valid antiquities named", "group": {"claimMax": 2, "perOption": 2, "options": ["Ringfort", "Barrow"]}, "openList": true, "contextNote": ["Question is linked to map extract shown", "Accept shown antiquities only. For example: Ringfort, Barrow, etc."]}]},
+  {"q": 7, "parts": ["a-ii"], "sources": ["map", "legend"], "schemePages": [10], "topic": "jc-geography-0-0", "text": ["Look at the map extract of the Strandhill area on the previous page. Give a six figure grid reference for the three features named below.", "A post office", "A caravan site", "Sligo Airport"], "rows": [{"kind": "point", "verbatim": "A post office: G 621 360 or G 593 304", "marks": 3, "contextNote": ["Accept reasonable accuracy", "Do not award marks for four figure grid references", "Do not award marks for grid references where subzone letter is missing", "Note there are two post offices, either location is valid"]}, {"kind": "point", "verbatim": "A caravan site: G 606 361", "marks": 3}, {"kind": "point", "verbatim": "Sligo Airport: G 608 369", "marks": 3}]},
+  {"q": 7, "parts": ["a-iii"], "sources": ["map", "legend"], "schemePages": [10], "topic": "jc-geography-0-0", "text": ["Calculate the area (in km²) of Ballysadare Bay, south of Culleenamore Strand, shown on the map."], "rows": [{"kind": "point", "verbatim": "15km² / 16km²", "marks": 4, "contextNote": ["Km² not required for full marks"]}]},
+  {"q": 7, "parts": ["b-i"], "sources": ["map", "legend"], "schemePages": [10], "topic": "jc-geography-1-4", "also": ["jc-geography-0-2"], "choices": 2, "text": ["Coastal deposition has formed the Culleenamore Strand area.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 2}]},
+  {"q": 7, "parts": ["b-ii"], "sources": ["map", "legend"], "schemePages": [10], "topic": "jc-geography-0-1", "choices": 2, "text": ["The highest point on the map is 327m at Knocknarea / Cnoc na Riabh.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 2}]},
+  {"q": 7, "parts": ["b-iii"], "sources": ["map", "legend"], "schemePages": [10], "topic": "jc-geography-0-1", "choices": 2, "text": ["Ballysadare Bay is located north of Strandhill.", "True", "False"], "rows": [{"kind": "point", "verbatim": "False", "marks": 2}]},
+  {"q": 7, "parts": ["b-iv"], "sources": ["map", "legend"], "schemePages": [10], "topic": "jc-geography-0-2", "also": ["jc-geography-3-2"], "choices": 2, "text": ["An example of linear settlement can be seen in the rectangle labelled X.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 2}]},
+  {"q": 7, "parts": ["b-v"], "sources": ["map", "legend"], "schemePages": [10], "topic": "jc-geography-0-2", "choices": 2, "text": ["A national primary road runs through the village of Strandhill.", "True", "False"], "rows": [{"kind": "point", "verbatim": "False", "marks": 2}]},
+  {"q": 7, "parts": ["c-i", "c-ii"], "sources": ["map", "legend"], "schemePages": [10], "topic": "jc-geography-2-7", "also": ["jc-geography-0-0"], "text": ["(i) Give a six figure grid reference for a suitable location for the hotel.", "(ii) Explain two reasons why the location you named in part (i) is suitable for the hotel."], "rows": [{"kind": "anyN", "verbatim": "Valid six figure grid reference", "openList": true, "group": {"claimMax": 1, "perOption": 3, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["Accept reasonable accuracy", "Do not award marks for four figure grid references", "Do not award marks for grid references where subzone letter is missing", "Check all grid references to ensure location identified is suitable"]}, {"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["Two reasons explained", "(N2 + VP2 + VP2) + (N2 + VP2 + VP2)", "Naming marks must be qualified", "Do not accept vague supporting map evidence", "If grid reference is incorrect in (i), award naming marks only in (ii)"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}, {"kind": "point", "verbatim": "Naming", "marks": 2}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 8, "parts": ["a-i"], "sources": ["aerial"], "schemePages": [11], "topic": "jc-geography-0-3", "text": ["What type of aerial photograph is shown above?", "Tick (✓) the correct box.", "Oblique", "Vertical"], "rows": [{"kind": "point", "verbatim": "Vertical", "marks": 3}]},
+  {"q": 8, "parts": ["a-ii"], "sources": ["aerial"], "schemePages": [11], "topic": "jc-geography-0-3", "text": ["The housing estate at X is located in which of the following locations?", "Tick (✓) the correct box.", "South West", "North East", "Right Background"], "rows": [{"kind": "point", "verbatim": "North East", "marks": 3, "contextNote": ["Vertical photograph. Do not award marks for right background"]}]},
+  {"q": 8, "parts": ["a-iii"], "sources": [], "schemePages": [11], "topic": "jc-geography-3-3", "stem": [], "text": ["Housing belongs to which of the following land use categories?", "Tick (✓) the correct box.", "Industrial", "Residential", "Commercial"], "rows": [{"kind": "point", "verbatim": "Residential", "marks": 3}]},
+  {"q": 8, "parts": ["b-i"], "sources": ["match"], "schemePages": [11], "topic": "jc-geography-3-1", "sequence": ["Family", "Emigrant", "Donor region", "Push factors"], "example": ["Donor region"], "text": ["Match each of the terms in the box below with the description that best matches it in the table. One has been completed for you."], "rows": [{"kind": "point", "verbatim": "Barrier to migration. — Family", "marks": 2}, {"kind": "point", "verbatim": "A person who leaves an area. — Emigrant", "marks": 2}, {"kind": "point", "verbatim": "Persecution, war, famine. — Push factors", "marks": 2}]},
+  {"q": 8, "parts": ["b-ii"], "sources": [], "schemePages": [11], "topic": "jc-geography-3-1", "text": ["Commuter towns around Dublin, such as Arklow, are receiver regions because they experience high levels of inward migration.", "State one pull factor that encourages inward migration."], "rows": [{"kind": "anyN", "verbatim": "One valid pull factor", "openList": true, "group": {"claimMax": 1, "perOption": 3, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["Accept one valid pull factor", "Do not accept vague pull factors"]}]},
+  {"q": 8, "parts": ["b-iii"], "sources": [], "schemePages": [11], "topic": "jc-geography-3-1", "text": ["A receiver region is the place that a person moves to when they migrate.", "Discuss one impact of migration on receiver regions."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["One impact named and three valid points of discussion", "N2 + VP2 + VP2 + VP2", "Focus of question is the impact of migration on receiver regions", "Impact can be positive or negative"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 3, "perOption": 2, "perOptionSteps": [2, 2, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 9, "parts": ["a-i"], "sources": ["graph"], "schemePages": [12], "topic": "jc-geography-0-4", "also": ["jc-geography-3-6"], "text": ["How many countries listed above did not reach the recommended UN target of 0.70%?"], "rows": [{"kind": "point", "verbatim": "3 / Three", "marks": 3}]},
+  {"q": 9, "parts": ["a-ii"], "sources": ["graph"], "schemePages": [12], "topic": "jc-geography-0-4", "also": ["jc-geography-3-6"], "text": ["Luxembourg gave 0.29% more than the recommended UN target.", "Tick (✓) the correct box.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 3}]},
+  {"q": 9, "parts": ["a-iii"], "sources": [], "schemePages": [12], "topic": "jc-geography-3-6", "stem": [], "text": ["Bilateral aid is aid given directly from one government to another.", "Tick (✓) the correct box.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 3}]},
+  {"q": 9, "parts": ["a-iv"], "sources": [], "schemePages": [12], "topic": "jc-geography-3-6", "stem": ["Development assistance is given to a developing country with the aim of helping it to develop economically and socially."], "text": ["Briefly explain the difference between emergency aid and development aid."], "rows": [{"kind": "criterion", "verbatim": "Valid explanation @ 4 marks [Graded: 4/2/0]", "marks": 4, "permitted": [0, 2, 4]}]},
+  {"q": 9, "parts": ["b"], "sources": [], "schemePages": [12], "topic": "jc-geography-3-6", "text": ["Discuss one positive and one negative impact of giving aid to developing countries."], "rows": [{"kind": "anyN", "verbatim": "One positive impact discussed", "openList": true, "group": {"claimMax": 2, "perOption": 2, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["VP2 + VP2", "Focus of question is the impact of giving aid", "Named impacts must be qualified", "Accept positive and negative impacts", "Impacts could relate to developed and/or developing countries."]}, {"kind": "anyN", "verbatim": "One negative impact discussed", "openList": true, "group": {"claimMax": 2, "perOption": 2, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["VP2 + VP2"]}]},
+  {"q": 9, "parts": ["c-i"], "sources": ["pie"], "schemePages": [12], "topic": "jc-geography-0-4", "also": ["jc-geography-3-6"], "text": ["Which organisation received the largest percentage of Ireland’s aid spend in 2023?"], "rows": [{"kind": "point", "verbatim": "Trócaire", "marks": 3}]},
+  {"q": 9, "parts": ["c-ii"], "sources": ["pie"], "schemePages": [12], "topic": "jc-geography-0-4", "also": ["jc-geography-3-6"], "text": ["Calculate X, the percentage of aid given to World Vision Ireland."], "rows": [{"kind": "point", "verbatim": "9 (%)", "marks": 4}]},
+  {"q": 10, "parts": ["a-i"], "sources": ["photos"], "schemePages": [13], "topic": "jc-geography-0-3", "also": ["jc-geography-1-2"], "text": ["Which of the above images best matches a winter landscape? Tick (✓) the correct box.", "A", "B"], "rows": [{"kind": "point", "verbatim": "B", "marks": 3}]},
+  {"q": 10, "parts": ["a-ii"], "sources": [], "schemePages": [13], "topic": "jc-geography-1-1", "also": ["jc-geography-1-2"], "stem": [], "text": ["Name the sedimentary rock most associated with karst landscapes."], "rows": [{"kind": "point", "verbatim": "Limestone", "marks": 3}]},
+  {"q": 10, "parts": ["a-iii"], "sources": [], "schemePages": [13], "topic": "jc-geography-1-2", "stem": [], "text": ["Name one example of a karst landscape you have studied."], "rows": [{"kind": "anyN", "verbatim": "The Burren", "group": {"claimMax": 1, "perOption": 3, "options": ["The Burren"]}, "openList": true, "contextNote": ["Accept any valid example"]}]},
+  {"q": 10, "parts": ["a-iv"], "sources": [], "schemePages": [13], "topic": "jc-geography-1-2", "stem": [], "text": ["State one type of weathering associated with karst landscapes."], "rows": [{"kind": "anyN", "verbatim": "Valid type of weathering", "openList": true, "group": {"claimMax": 1, "perOption": 3, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["Accept any valid type of weathering"]}]},
+  {"q": 10, "parts": ["a-v"], "sources": [], "schemePages": [13], "topic": "jc-geography-1-2", "stem": [], "text": ["Circle three features in the box below that form underground in a karst landscape.", "Limestone Pavement", "Stalactite", "Pillar", "Swallow Hole", "Grike", "Stalagmite"], "rows": [{"kind": "point", "verbatim": "Stalactite", "marks": 3}, {"kind": "point", "verbatim": "Pillar", "marks": 3}, {"kind": "point", "verbatim": "Stalagmite", "marks": 3}]},
+  {"q": 10, "parts": ["b"], "sources": [], "schemePages": [13], "topic": "jc-geography-1-2", "text": ["Explain the formation of one underground feature found in a karst landscape. Use a labelled diagram to support your answer."], "rows": [{"kind": "criterion", "verbatim": "Labelled diagram", "marks": 2, "contextNote": ["Diagram must be labelled to receive marks"]}, {"kind": "anyN", "verbatim": "Explanation: four valid points", "openList": true, "group": {"claimMax": 4, "perOption": 2, "options": [], "unlistedAnswersOnly": true}, "contextNote": ["VP2 + VP2 + VP2 + VP2 + DG", "Do not award marks for surface features.", "Focus of question is formation"]}]}
+ ]
+}

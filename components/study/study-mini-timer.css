@@ -1,24 +1,23 @@
 /* Minimised study timer: the ink study room in miniature (2026-10-14). */
 .study-mini {
-  --mini-paper: var(--surface-room); --mini-ink: var(--room-ink); --mini-muted: var(--room-ink-2); --mini-rule: var(--room-line); --mini-orange: var(--nsu-orange);
+  --mini-paper: var(--surface-canvas); --mini-ink: var(--ink-primary); --mini-muted: var(--ink-secondary); --mini-rule: var(--hairline); --mini-orange: var(--nsu-orange);
   /* frame-float (components/ui/frame.css): placed from the derived bottom edge, which clears the tab bar. */
   right: 16px; bottom: calc(16px + var(--edge-bottom)); z-index: var(--z-float);
   display: flex; align-items: stretch; gap: 6px;
   max-width: calc(100vw - 32px); padding: 6px; overflow: hidden;
-  border: 1px solid transparent; border-radius: var(--r-box);
+  border: 1px solid var(--mini-rule); border-radius: var(--r-box);
   background: var(--mini-paper); color: var(--mini-ink);
   box-shadow: var(--float);
   font-family: var(--font-ui);
   animation: study-mini-in .22s ease-out;
 }
-.dark .study-mini { border-color: #ffffff2c; }
 .study-mini button { cursor: pointer; font: inherit; color: inherit; }
 .study-mini button:focus-visible { outline: 2px solid var(--mini-ink); outline-offset: 2px; }
 .study-mini-open {
   display: flex; align-items: center; gap: 10px; min-width: 0; min-height: 44px;
   padding: 4px 10px 4px 8px; border: 0; border-radius: 6px; background: transparent; text-align: left;
 }
-.study-mini-open:hover { background: #ffffff12; }
+.study-mini-open:hover { background: var(--hover-tint); }
 .study-mini-dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--mini-orange); }
 .study-mini[data-state='paused'] .study-mini-dot { background: var(--mini-muted); }
 .study-mini-label { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }

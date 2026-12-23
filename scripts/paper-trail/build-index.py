@@ -84,6 +84,13 @@ JC_CANCELLED_REASON = "Junior Cycle exams were cancelled in 2020 and 2021"
 LCA_CANCELLED_REASON = ("No 2020 LCA written examinations — COVID-19 calculated grades "
                         "replaced them; nothing in the SEC archive")
 
+# Subjects taken out of the app (Alex, 18 November and 14 December 2026): no student can sit either.
+# Agricultural Economics was discontinued by Circular 0083/2018 (last paper 2019); Design and
+# Communication Graphics replaced Technical Drawing from the 2009 exams. Their rows stay in the
+# harvest and their PDFs stay in Storage; the index simply never lists them (no subject row, no
+# entries, no gap rows), so nothing downstream (Past Papers, the Topic Atlas, the landing list) can.
+REMOVED_SUBJECT_IDS = {"agricultural-economics", "technical-drawing"}
+
 # SEC renamed subjects mid-archive; merge so one subject spans its full run.
 NAME_MERGES = {
     ("lb", "Intro. to Information & Comm. Technology"): "Information & Communication Tech.",
@@ -145,6 +152,13 @@ HOSTED_ANSWER_FLAGS = {
 #    English scheme and say so on the entry. (exam, year, paper) -> (scheme, note)
 CROSS_LANG_SCHEMES = {
     ("lc", 2011, "LC020GLP000IV.pdf"): ("LC020GLP000EV.pdf",
+                                        "Irish paper with the matching English marking scheme."),
+    # Junior Cycle Religious Education 2026: the SEC published no Irish scheme
+    # (Alex, 15 Dec 2026: answer it from the English scheme).
+    ("jc", 2026, "JC223CLP000IV.pdf"): ("JC223CLP000EV.pdf",
+                                        "Irish paper with the matching English marking scheme."),
+    # Junior Cycle Jewish Studies 2023: no Irish scheme either (same ruling).
+    ("jc", 2023, "JC565CLP000IV.pdf"): ("JC565CLP000EV.pdf",
                                         "Irish paper with the matching English marking scheme."),
 }
 
@@ -1320,6 +1334,8 @@ def main():
     # Subject levels = union over surviving entries; drop empty groups.
     index = {}
     for sid in sorted(entries):
+        if sid in REMOVED_SUBJECT_IDS:
+            continue
         subj = next(s for s in registry.values() if s["id"] == sid)
         out = []
         for (year, level, lang, sitting), items in entries[sid].items():

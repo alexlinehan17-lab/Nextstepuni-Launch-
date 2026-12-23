@@ -77,7 +77,7 @@ APPENDIX = re.compile(r'^APPENDIX\b|^CD\s+SCRIPT\b|^Audio\s+Script', re.I)
 Q_HEAD = re.compile(r'^Question\s*(\d{1,2})\s*[-–—]\s*(\d{1,3})\s*marks?\b',
                     re.I)
 Q_BARE = re.compile(r'^Question\s*(\d{1,2})\b')
-SECTION_HEAD = re.compile(r'^Section\s+([A-F])\s*[:\-–—]?\s*(\d{1,3})?\s*marks?',
+SECTION_HEAD = re.compile(r'^Section\s+([A-F])\s*[:\-‐–—(]?\s*(\d{1,3})?\s*marks?',
                           re.I)
 LETTER = re.compile(r'^\(\s*([a-l])\s*\)\s*(.*)$')
 ROMAN = re.compile(r'^\(\s*(i{1,3}|iv|vi{0,3}|ix|x)\s*\)\s*(.*)$')
@@ -214,7 +214,7 @@ class ManScheme:
         out = []
         with pymupdf.open(self.path) as doc:
             for pno in range(doc.page_count):
-                for row in man_text.page_rows(doc[pno]):
+                for row in man_text.page_rows(doc[pno], ignore_actualtext=(self.year, self.level) == (2023, 'hl')):
                     out.append({'page': pno + 1, 'groups': row['groups'],
                                 'y': row['y']})
         return out

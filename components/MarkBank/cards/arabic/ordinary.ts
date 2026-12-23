@@ -263,6 +263,87 @@ export const CARDS: SecCard[] = [
     year: 2017, level: "ordinary",
     paperFileid: "LC059GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2017 Ordinary Level, p.5 — © State Examinations Commission.",
+    id: "ara-2017-ol-q7", topicId: "arabic-6-0", conceptId: "ara-literature-7",
+    section: "2", questionRef: "2017 OL Q7",
+    questionText: "اشرح ما أوصانا الله تعالى به في الآيات الكريمة أعلاه.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• عدم الشرك بالله سبحانه وتعالى.",
+                "• البر والإحسان للوالدين.",
+                "• أنّ الله هو الرحمن الرحيم.",
+                "• عدم قتل النفس التي حرم الله قتلها بدون حق.",
+                "• الابتعاد عن الفواحش وحماية المجتمع منها.",
+                "• المساواة والعدل.",
+                "• الاعتناء باليتيم، وبما له من حقوق مالية."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 18,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 11,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Arabic 2017 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.082611,
+                            1,
+                            0.731022
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.739003,
+                            1,
+                            0.800601
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2017 Ordinary Level, p.5 — © State Examinations Commission.",
     id: "ara-2017-ol-q8", topicId: "arabic-6-0", conceptId: "ara-literature-8",
     section: "2", questionRef: "2017 OL Q8",
     questionText: "ذكرت الكلمات التالية في النص. علل سبب ذكرها: \"أولادكم\"، \"الفواحش\"، \"اليتيم\"، \"الميزان\"، \"ذا القربى\".",
@@ -379,6 +460,243 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
+    ...base, kind: "rubric",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2017 Ordinary Level, p.6 — © State Examinations Commission.",
+    id: "ara-2017-ol-q9-b", topicId: "arabic-6-1", conceptId: "ara-literature-9-b",
+    section: "2", questionRef: "2017 OL Q9(b)",
+    questionText: "اشرح مميزات هذا النوع من الشعر وخصائصه في حوالي ٨۰ كلمة.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "- أنّ هذه الأبيات لعمر بن ابي ربيعة وهو أحد شعراء الدولة الأموية.",
+                "- فن الغزل في الشعر.",
+                "- لغة الشعر التي تتميز بالعذوبة.",
+                "- الطابع الموسيقي للقصيدة."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Application of Language and Literary analysis",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Application of Language and Literary analysis, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Arabic 2017 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.163319,
+                            1,
+                            0.63063
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.752387,
+                            1,
+                            0.828238
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2017 Ordinary Level, p.7 — © State Examinations Commission.",
+    id: "ara-2017-ol-q9-c", topicId: "arabic-6-2", conceptId: "ara-literature-9-c",
+    section: "2", questionRef: "2017 OL Q9(c)",
+    questionText: "يبدو التألّم على الشيخ محجوب في قصة الطيب صالح. ما سبب هذا الألم وكيف يصفه الكاتب في قصته؟",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "- معاناة الشيخ من الفقر.",
+                "- ثقل وهم العيد على الشيخ.",
+                "- عدم مقدرته على توفير ملابس جديدة لزوجته وابنته.",
+                "- الضغط الذي كان يعاني منه الشيخ لتوفير احتياجات عائلته استقبالاً للعيد.",
+                "- همه وتفكيره في تدبير أموره المالية.",
+                "- انشغاله بالتفكير في كيفية مواجهة الناس صباح العيد بملابسه القديمة."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Arabic 2017 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.082611,
+                            1,
+                            0.550233
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.557668,
+                            1,
+                            0.65744
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2017 Ordinary Level, p.7 — © State Examinations Commission.",
+    id: "ara-2017-ol-q9-d", topicId: "arabic-6-2", conceptId: "ara-literature-9-d",
+    section: "2", questionRef: "2017 OL Q9(d)",
+    questionText: "صف المجتمع الذي يتحدث عنه الطيب صالح في قصته.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "- تقاليد المجتمع السوداني الذي يتكلم عنه الكاتب.",
+                "للمجتمع",
+                "- وصف الكاتب من حيث كونه مجتمعا بدائيا.",
+                "- جو العلاقات العائلية في المجتمع.",
+                "- دور وأهمية التقاليد الدينية في المجتمع."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Arabic 2017 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.082611,
+                            1,
+                            0.550233
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.661751,
+                            1,
+                            0.735298
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
     ...base, kind: "question",
     year: 2017, level: "ordinary",
     paperFileid: "LC059GLP000EV",
@@ -466,6 +784,181 @@ export const CARDS: SecCard[] = [
     year: 2017, level: "ordinary",
     paperFileid: "LC059GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q11-a", topicId: "arabic-5-0", conceptId: "ara-grammar-11-a",
+    section: "3", questionRef: "2017 OL Q11(a)",
+    questionText: "اقرأ النص التالي وأجب عن ما هو مطلوب منك فيما يليه: إنّ العمر الذي نعيشه محدود لا يمكن أن نمدّ فيه أو نقصّر لذا يجب علينا أن نحافظ عليه باستغلاله أحسن استغلال. وللمحافظة على الوقت طريق واحد، وذلك أن يكون لنا غرض شريف في الحياة. ننفق وقتنا فيما يفيد فإذا قضينا وقت فراغنا لهوا ولعبا لم نستفد منه شيئا، لذا علينا أن نتمتع بالقراءة والرياضة المفيدة لكي نخدم عقلنا وأجسامنا. استخرج من النص أعلاه ما يلي:\n(أ) اسم إنَّ مرفوعا بالضمة.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "العمر", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme’s “Accept” column prints for this part: \"يُقبل أي اسم ذُكر في النص.\"" },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q11-b", topicId: "arabic-5-0", conceptId: "ara-grammar-11-b",
+    section: "3", questionRef: "2017 OL Q11(b)",
+    questionText: "اقرأ النص التالي وأجب عن ما هو مطلوب منك فيما يليه: إنّ العمر الذي نعيشه محدود لا يمكن أن نمدّ فيه أو نقصّر لذا يجب علينا أن نحافظ عليه باستغلاله أحسن استغلال. وللمحافظة على الوقت طريق واحد، وذلك أن يكون لنا غرض شريف في الحياة. ننفق وقتنا فيما يفيد فإذا قضينا وقت فراغنا لهوا ولعبا لم نستفد منه شيئا، لذا علينا أن نتمتع بالقراءة والرياضة المفيدة لكي نخدم عقلنا وأجسامنا. استخرج من النص أعلاه ما يلي:\n(ب) ضميرا جاء في محل نصب مفعولا به.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "الهاء في نعيشه", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q11-c", topicId: "arabic-5-0", conceptId: "ara-grammar-11-c",
+    section: "3", questionRef: "2017 OL Q11(c)",
+    questionText: "اقرأ النص التالي وأجب عن ما هو مطلوب منك فيما يليه: إنّ العمر الذي نعيشه محدود لا يمكن أن نمدّ فيه أو نقصّر لذا يجب علينا أن نحافظ عليه باستغلاله أحسن استغلال. وللمحافظة على الوقت طريق واحد، وذلك أن يكون لنا غرض شريف في الحياة. ننفق وقتنا فيما يفيد فإذا قضينا وقت فراغنا لهوا ولعبا لم نستفد منه شيئا، لذا علينا أن نتمتع بالقراءة والرياضة المفيدة لكي نخدم عقلنا وأجسامنا. استخرج من النص أعلاه ما يلي:\n(ج) اسم تفضيل.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "أحسن", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q11-d", topicId: "arabic-5-0", conceptId: "ara-grammar-11-d",
+    section: "3", questionRef: "2017 OL Q11(d)",
+    questionText: "اقرأ النص التالي وأجب عن ما هو مطلوب منك فيما يليه: إنّ العمر الذي نعيشه محدود لا يمكن أن نمدّ فيه أو نقصّر لذا يجب علينا أن نحافظ عليه باستغلاله أحسن استغلال. وللمحافظة على الوقت طريق واحد، وذلك أن يكون لنا غرض شريف في الحياة. ننفق وقتنا فيما يفيد فإذا قضينا وقت فراغنا لهوا ولعبا لم نستفد منه شيئا، لذا علينا أن نتمتع بالقراءة والرياضة المفيدة لكي نخدم عقلنا وأجسامنا. استخرج من النص أعلاه ما يلي:\n(د) فعلا مضارعا مجزوما.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "نستفد", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q11-e", topicId: "arabic-5-0", conceptId: "ara-grammar-11-e",
+    section: "3", questionRef: "2017 OL Q11(e)",
+    questionText: "اقرأ النص التالي وأجب عن ما هو مطلوب منك فيما يليه: إنّ العمر الذي نعيشه محدود لا يمكن أن نمدّ فيه أو نقصّر لذا يجب علينا أن نحافظ عليه باستغلاله أحسن استغلال. وللمحافظة على الوقت طريق واحد، وذلك أن يكون لنا غرض شريف في الحياة. ننفق وقتنا فيما يفيد فإذا قضينا وقت فراغنا لهوا ولعبا لم نستفد منه شيئا، لذا علينا أن نتمتع بالقراءة والرياضة المفيدة لكي نخدم عقلنا وأجسامنا. استخرج من النص أعلاه ما يلي:\n(ه) صفة مجرورة.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "المفيدة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q12-a", topicId: "arabic-5-0", conceptId: "ara-grammar-12-a",
+    section: "3", questionRef: "2017 OL Q12(a)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(أ) أريد من الخادم أن يحضر.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "يحضر فعل مضارع منصوب وعلامة نصبه الفتحة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2017-ol-q12-a-line",
+          "src": "/exam-figures/arabic/ara-2017-ol-q12-a-line.png",
+          "srcHash": "3e0b56c75047368ed76a2bfa3c7a9e93",
+          "alt": "The printed line of 2017 OL Q12(a), exactly as the examination set it: \"(أ) أريد من الخادم أن يحضر.\". The paper underlines \"يحضر\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q12-b", topicId: "arabic-5-0", conceptId: "ara-grammar-12-b",
+    section: "3", questionRef: "2017 OL Q12(b)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(ب) صار العنب زبيبا.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "زبيباً خبر صار منصوب وعلامة نصبه الفتحة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2017-ol-q12-b-line",
+          "src": "/exam-figures/arabic/ara-2017-ol-q12-b-line.png",
+          "srcHash": "0e2f1fec6f36ce8dc0de364cdcdce4f2",
+          "alt": "The printed line of 2017 OL Q12(b), exactly as the examination set it: \"(ب) صار العنب زبيبا.\". The paper underlines \"زبيبا\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q12-c", topicId: "arabic-5-0", conceptId: "ara-grammar-12-c",
+    section: "3", questionRef: "2017 OL Q12(c)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(ج) الرجل المُجِد محبوبٌ.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "المُجِدُّ صفة مرفوعة وعلامة رفعها الضمة الظاهرة على آخرها", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2017-ol-q12-c-line",
+          "src": "/exam-figures/arabic/ara-2017-ol-q12-c-line.png",
+          "srcHash": "2793852eb43bd48bc3e9a395411be216",
+          "alt": "The printed line of 2017 OL Q12(c), exactly as the examination set it: \"(ج) الرجل المُجِد محبوبٌ.\". The paper underlines \"المُجِد\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q12-d", topicId: "arabic-5-0", conceptId: "ara-grammar-12-d",
+    section: "3", questionRef: "2017 OL Q12(d)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(د) شُربنا الحساء ساخنا.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "الحساءَ مفعول به منصوب وعلامة نصبه الفتحة الظاهرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2017-ol-q12-d-line",
+          "src": "/exam-figures/arabic/ara-2017-ol-q12-d-line.png",
+          "srcHash": "c94338120a3a528bc9b738ad4ec161c0",
+          "alt": "The printed line of 2017 OL Q12(d), exactly as the examination set it: \"(د) شُربنا الحساء ساخنا.\". The paper underlines \"الحساء\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q12-e", topicId: "arabic-5-0", conceptId: "ara-grammar-12-e",
+    section: "3", questionRef: "2017 OL Q12(e)",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(ه) فضَّلت السيارة البيضاء.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "البيضاءَ صفة منصوبة وعلامة نصبها الفتحة الظاهرة على آخرها", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    ],
+    questionFigure: {
+          "candId": "ara-2017-ol-q12-e-line",
+          "src": "/exam-figures/arabic/ara-2017-ol-q12-e-line.png",
+          "srcHash": "abffe669de3e1a5d0b6a20c24f34ed37",
+          "alt": "The printed line of 2017 OL Q12(e), exactly as the examination set it: \"(ه) فضَّلت السيارة البيضاء.\". The paper underlines \"البيضاء\".",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Arabic 2017 Ordinary Level examination paper — © State Examinations Commission",
+          "includesPrompt": false
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
     id: "ara-2017-ol-q13-a", topicId: "arabic-5-4", conceptId: "ara-grammar-13-a",
     section: "3", questionRef: "2017 OL Q13(a)",
     questionText: "هات جملة مفيدة لكل مما يلي:\n(أ) اسم علم مرفوع.",
@@ -527,13 +1020,30 @@ export const CARDS: SecCard[] = [
     ],
   } as SecCard,
   {
+    ...base, kind: "question",
+    year: 2017, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2017 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2017-ol-q14", topicId: "arabic-5-0", conceptId: "ara-parsing-2017-ol",
+    section: "3", questionRef: "2017 OL Q14",
+    questionText: "أعرب الجملة التالية: جاء الطلاب إلا الطالب الجديد.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "جاء فعل ماض مبني على الفتح", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-2", kind: "point", verbatim: "الطلاب فاعل مرفوع وعلامة رفعه الضمة الظاهرة على آخره", marks: 5 },
+    { id: "r-3", kind: "point", verbatim: "إلا أداة استثناء", marks: 2 },
+    { id: "r-4", kind: "point", verbatim: "الطالب مستثنى منصوب وعلامة نصبه الفتحة الظاهرة", marks: 3 },
+    { id: "r-5", kind: "point", verbatim: "الجديد صفة منصوبة وعلامة نصبها الفتحة الظاهرة على آخرها", marks: 5 },
+    ],
+  } as SecCard,
+  {
     ...base, kind: "rubric",
     year: 2017, level: "ordinary",
     paperFileid: "LC059GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2017 Ordinary Level, p.10 — © State Examinations Commission.",
     id: "ara-2017-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
     section: "4", questionRef: "2017 OL Q15",
-    questionText: "اكتب ما بين ٣۰۰ -٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"الحياة جميلة\". أكتب مقالاً تحت هذا العنوان لتنشره في مجلة المدرسة.\n٢. يلعب الأكل دورا مهما في التقريب بين الثقافات المختلفة وتعزيز التفاهم بين الشعوب. إلى أي مدى تتفق مع هذا الرأي؟\n٣. ممارسة الرياضة ضرورية للصغار والكبار. بين رأيك في ذلك.\n٤. تخيل أنك مخترع بارع. اكتب رسالة إلى معلمك تشرح فيها اختراعك وبين وتُبينِّ فوائدهُ للعالم.\n٥. اكتب قصة تبدأ بالعبارة التالية: \"في ذات يوم مشمس على شاطئ البحر....\".\n٦. أكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا المشهد وموضا الحدث الذي تراه، وكذلك المشاعر المحتملة الكامنة في الشخصيات. المصدر: shenfield.essex.sch.uk",
+    questionText: "اكتب ما بين ٣۰۰ -٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"الحياة جميلة\". أكتب مقالاً تحت هذا العنوان لتنشره في مجلة المدرسة.\n٢. يلعب الأكل دورا مهما في التقريب بين الثقافات المختلفة وتعزيز التفاهم بين الشعوب. إلى أي مدى تتفق مع هذا الرأي؟\n٣. ممارسة الرياضة ضرورية للصغار والكبار. بين رأيك في ذلك.\n٤. تخيل أنك مخترع بارع. اكتب رسالة إلى معلمك تشرح فيها اختراعك وبين وتُبيّنِ فوائدهُ للعالم.\n٥. اكتب قصة تبدأ بالعبارة التالية: \"في ذات يوم مشمس على شاطئ البحر....\".\n٦. أكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا المشهد وموضا الحدث الذي تراه، وكذلك المشاعر المحتملة الكامنة في الشخصيات. المصدر: shenfield.essex.sch.uk",
     totalMarks: 100,
     rubric: {
           "system": "french",
@@ -572,11 +1082,30 @@ export const CARDS: SecCard[] = [
           "title": "Question 15 — answer in Arabic",
           "pages": [
                 10,
-                11,
-                12
+                11
           ],
           "attribution": "SEC Arabic 2017 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.082896,
+                            1,
+                            0.730438
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0,
+                            0.165633,
+                            1,
+                            0.568463
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -979,6 +1508,240 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2018 Ordinary Level, p.6 — © State Examinations Commission.",
+    id: "ara-2018-ol-q9-b", topicId: "arabic-6-1", conceptId: "ara-literature-9-b",
+    section: "2", questionRef: "2018 OL Q9(b)",
+    questionText: "وضح كيف وصفت الخنساء أخاها في الأبيات أعلاه.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• شجاعة صخر.",
+                "• معنى الأبيات من البيت السابع الى البيت الحادي عشر.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Application of Language and Literary analysis",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Application of Language and Literary analysis, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Arabic 2018 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.162112,
+                            1,
+                            0.695207
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.786774,
+                            1,
+                            0.862523
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2018 Ordinary Level, p.7 — © State Examinations Commission.",
+    id: "ara-2018-ol-q9-c", topicId: "arabic-6-2", conceptId: "ara-literature-9-c",
+    section: "2", questionRef: "2018 OL Q9(c)",
+    questionText: "وردت في القصة العبارة \"يفتح الله\" ثلاث مرات. بيِّن أهمية هذه العبارة ووضح دور الإسلام في قصة \"نخلة على الجدول\".",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• وضوح دور الدين في القصة.",
+                "• تكرار العبارة \"يفتح الله\" عدة مرات تعبيرا عن إيمان الشيخ وتيسير أموره لرب العالمين الذي فتح له بالمال في آخر القصة.",
+                "• بيان القصة لواقع المجتمع السوداني الذي لم يخلُ من العادات والتقاليد والأفكار الدينية والعبادات الإسلامية.",
+                "• أن من طبع المجتمع السوداني وصفاته إجمالا هو التوكل على الله سبحانه وتعالى والاستعانة به في كل مجالات الحياة.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Arabic 2018 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.083728,
+                            1,
+                            0.644399
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.652303,
+                            1,
+                            0.751918
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2018 Ordinary Level, p.7 — © State Examinations Commission.",
+    id: "ara-2018-ol-q9-d", topicId: "arabic-6-2", conceptId: "ara-literature-9-d",
+    section: "2", questionRef: "2018 OL Q9(d)",
+    questionText: "تتميز قصة \"نخلة على الجدول\" بلغة أدبية مميزة. ما هي هذه اللغة وعلى ماذا تدل؟",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• اللغة السردية والوصفية والشاعرية العاطفية والرومانسية.",
+                "• اللغة الدينية التي تمثلت بذكر بعض الآيات القرآنية الكريمة والأدعية الدينية.",
+                "• اللغة العامية المحلية التي عكست واقعية المجتمع العربي.",
+                "(Responses require appropriate development or elaboration beyond mere textual transcription)"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Arabic 2018 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.083728,
+                            1,
+                            0.644399
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.75634,
+                            1,
+                            0.829665
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
     ...base, kind: "question",
     year: 2018, level: "ordinary",
     paperFileid: "LC059GLP000EV",
@@ -1160,7 +1923,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
     id: "ara-2018-ol-q12-a", topicId: "arabic-5-0", conceptId: "ara-grammar-12-a",
     section: "3", questionRef: "2018 OL Q12(a)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينَ السبب:\n(أ) ليست الثلاجة معطلة.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(أ) ليست الثلاجة معطلة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "معطلةً: خبر ليس منصوب وعلامة نصبه الفتحة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -1182,7 +1945,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
     id: "ara-2018-ol-q12-b", topicId: "arabic-5-0", conceptId: "ara-grammar-12-b",
     section: "3", questionRef: "2018 OL Q12(b)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينَ السبب:\n(ب) بالعلم يسود المرء.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(ب) بالعلم يسود المرء.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "المرءُ: فاعل مرفوع وعلامة رفعه الضمة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -1204,7 +1967,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
     id: "ara-2018-ol-q12-c", topicId: "arabic-5-0", conceptId: "ara-grammar-12-c",
     section: "3", questionRef: "2018 OL Q12(c)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينَ السبب:\n(ج) يرضى الله عن فاعل الخير.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(ج) يرضى الله عن فاعل الخير.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "فاعلِ: اسم مجرور بحرف جر، وعلامة جره الكسرة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -1226,7 +1989,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
     id: "ara-2018-ol-q12-d", topicId: "arabic-5-0", conceptId: "ara-grammar-12-d",
     section: "3", questionRef: "2018 OL Q12(d)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينَ السبب:\n(د) إنَّ تعليم الفتيات أساس سعادة الأُمة.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(د) إنَّ تعليم الفتيات أساس سعادة الأُمة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "سعادةِ: مضاف اليه مجرور وعلامة جره الكسرة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -1248,7 +2011,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
     id: "ara-2018-ol-q12-e", topicId: "arabic-5-0", conceptId: "ara-grammar-12-e",
     section: "3", questionRef: "2018 OL Q12(e)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينَ السبب:\n(ه) أخو أحمد رجل فاضل.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيَن السبب:\n(ه) أخو أحمد رجل فاضل.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "فاضلٌ: نعت مرفوع وعلامة رفعه الضمة الظاهرة على آخره", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -1327,6 +2090,98 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "r-1", kind: "point", verbatim: "إن أخاك مجتهدٌ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2018 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2018-ol-q14", topicId: "arabic-5-0", conceptId: "ara-parsing-2018-ol",
+    section: "3", questionRef: "2018 OL Q14",
+    questionText: "أعرب الجملة التالية: \"نحن نسبح في النهر دائما\"",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "نحن ضمير في محل رفع مبتدأ", marks: 4, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-2", kind: "point", verbatim: "نسبح فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة على آخره", marks: 4 },
+    { id: "r-3", kind: "point", verbatim: "والفاعل ضمير مستتر تقديره نحن", marks: 2 },
+    { id: "r-4", kind: "point", verbatim: "والجملة من الفعل والفاعل في محل رفع خبر", marks: 2 },
+    { id: "r-5", kind: "point", verbatim: "في حرف جر", marks: 3 },
+    { id: "r-6", kind: "point", verbatim: "النهرِ اسم مجرور بحرف الجر وعلامة جره الكسرة الظاهرة على آخره", marks: 3 },
+    { id: "r-7", kind: "point", verbatim: "دائماً ظرف زمان منصوب وعلامة نصبه الفتحة الظاهرة على آخره", marks: 2 },
+    ],
+    taskGroups: [{"sourceCardId":"ara-2018-ol-q14-w1","label":"نحن","marks":4,"rowIds":["r-1"]},{"sourceCardId":"ara-2018-ol-q14-w2","label":"نسبح","marks":8,"rowIds":["r-2","r-3","r-4"]},{"sourceCardId":"ara-2018-ol-q14-w3","label":"في","marks":3,"rowIds":["r-5"]},{"sourceCardId":"ara-2018-ol-q14-w4","label":"النهرِ","marks":3,"rowIds":["r-6"]},{"sourceCardId":"ara-2018-ol-q14-w5","label":"دائماً","marks":2,"rowIds":["r-7"]}],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2018, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2018 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "ara-2018-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
+    section: "4", questionRef: "2018 OL Q15",
+    questionText: "اكتب ما بين ٣۰۰ -٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"عندما علمت أن صديقتي ستتخرج من الجامعة، قررت أن أحضر حفل تخرجها...\". أكمل القصة.\n٢. المشروبات الغازية مُضرة بالصحة. ما رأيك في ذلك؟\n٣. يُعجَب الأطفال بآبائهم وأمهاتهم ويتخذونهم مثلا في حياتهم. بين رأيك في ذلك.\n٤. تخيل أنك واقف على شاطئ البحر وقت غروب الشمس. اكتب مقالا لتنشره في مجلة مدرستك واصفا فيه مشاعرك والمنظر الذي أنت فيه.\n٥. اكتب رسالة إلى صديق لك تبين فيها فضل الأجهزة الإلكترونية على الطلاب وضرورة الاعتدال في استخدامها.\n٦. اكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا المشهد وموضحا الحدث الذي تراه، وكذلك المشاعر المحتملة الكامنة فيها. المصدر: arhu.umd.ed",
+    totalMarks: 100,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 70,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الرابع — PART 4",
+          "title": "Question 15 — answer in Arabic",
+          "pages": [
+                10,
+                11
+          ],
+          "attribution": "SEC Arabic 2018 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0,
+                            0.084156,
+                            1,
+                            0.754567
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0,
+                            0.165677,
+                            1,
+                            0.503982
+                      ]
+                }
+          ]
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -1740,6 +2595,240 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
+    ...base, kind: "rubric",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, pp.6-7 — © State Examinations Commission.",
+    id: "ara-2019-ol-q9-b", topicId: "arabic-6-1", conceptId: "ara-literature-9-b",
+    section: "2", questionRef: "2019 OL Q9(b)",
+    questionText: "أكتب بما يقارب ٨٠ كلمة عن نوع هذا الشعر وبيّن مميزاته وخصائصه.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى أن:",
+                "• القصيدة عبارة عن قصيدة غزل صريح.",
+                "• السهولة تغلب على لغة شعره ويمتاز أسلوبه بالسلاسة والعذوبة والطابع الموسيقي ويكثر فيه اللهو.",
+                "• عمر يعطي الشعر الغزلي سمات فنية مثل الحوار والأسلوب القصصي والوحدة الموضوعية.",
+                "• ويتميز شعره بوصف صفات ومشاعر النساء وحركاتهن وأسلوبهن في الحديث ويعبر عن تجربة شخصية يصف فيها معاناته.",
+                "• الشاعر يعلم بأحوال الجل والمرأة مدرك لأسرار العلاقات الوجدانية بينهما يعرف أغوار النفس البشرية."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Application of Language and Literary analysis",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Application of Language and Literary analysis, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.162112,
+                            1,
+                            0.544986
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.678596,
+                            1,
+                            0.786274
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.8 — © State Examinations Commission.",
+    id: "ara-2019-ol-q9-c", topicId: "arabic-6-2", conceptId: "ara-literature-9-c",
+    section: "2", questionRef: "2019 OL Q9(c)",
+    questionText: "كيف وصف الكاتب استقبال اهله له الآن؟ وهل صحيح أن المبالغة في الترحيب قد تكون دليلاً على فتور الإحساس الطبيعي؟ اشرح ذلك بأسلوبك الخاص.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى أن:",
+                "• الان احتضنه أبوه بقوة وذرفت أمه الدموع وبقية أهله بالغوا في الترحيب به.",
+                "• من الممكن ان تكون المبالغة في الترحيب دليلا على فتور الإحساس الطبيعي. لل ففي بعض الحالات يقضي البعد على المشاعر فيلجأ الناس تمثيل والمبالغة في اظهار مشاعر زائفة ولكن المبالغة في الترحيب لا تعني دائما فتور الإحساس.",
+                "• القصة تعكس واقعية المجتمع السوداني والعائلة العربية. هناك عادات وتقاليد وتصرفات تتميز بها العائلات في العالم العربي ومنها المبالغة في الترحيب وحسن الضيافة والكرم. هي من طبع وصفات المجتمع العربي إجمالا وليست دليلا على فتور الإحساس الطبيعي بل قد تكون دليلا على الشوق والحب."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.083728,
+                            1,
+                            0.655229
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.704821,
+                            1,
+                            0.804581
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.8 — © State Examinations Commission.",
+    id: "ara-2019-ol-q9-d", topicId: "arabic-6-2", conceptId: "ara-literature-9-d",
+    section: "2", questionRef: "2019 OL Q9(d)",
+    questionText: "من هي إيلين؟ وما دورها في قصة الطيب صالح؟",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى",
+                "• كون ايلين زوجة الكاتب.",
+                "• كون علاقته معها تمثل علاقة الشرق بالغرب.",
+                "• عدم التفات ايلين للون بشرة الكاتب أو دينه او مكان ولادته.",
+                "• قوة الحب وتغلبه على الاختلافات الثقافية والدينية."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 7,
+                      "permittedMarks": [0,1,2,3,4,5,6,7],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.083728,
+                            1,
+                            0.655229
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.812208,
+                            1,
+                            0.907481
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
     ...base, kind: "question",
     year: 2019, level: "ordinary",
     paperFileid: "LC059GLP000EV",
@@ -1921,7 +3010,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
     id: "ara-2019-ol-q12-a", topicId: "arabic-5-0", conceptId: "ara-grammar-12-a",
     section: "3", questionRef: "2019 OL Q12(a)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(أ) ليست الزجاجة مكسورة.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(أ) ليست الزجاجة مكسورة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "مكسورةً: خبر ليس مرفوع", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -1943,7 +3032,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
     id: "ara-2019-ol-q12-b", topicId: "arabic-5-0", conceptId: "ara-grammar-12-b",
     section: "3", questionRef: "2019 OL Q12(b)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ب) بالمثابرة ينجح الطالب.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(ب) بالمثابرة ينجح الطالب.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ب_ الطالبُ: فاعل مرفوع بالضمة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -1965,7 +3054,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
     id: "ara-2019-ol-q12-c", topicId: "arabic-5-0", conceptId: "ara-grammar-12-c",
     section: "3", questionRef: "2019 OL Q12(c)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ج) يرضى الله عن فاعل الخير.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(ج) يرضى الله عن فاعل الخير.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "فاعلِ: اسم مجرور وعلامة جره الكسرة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -1987,7 +3076,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
     id: "ara-2019-ol-q12-d", topicId: "arabic-5-0", conceptId: "ara-grammar-12-d",
     section: "3", questionRef: "2019 OL Q12(d)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(د) إنَّ الجهد سبب نجاح الإنسان.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(د) إنَّ الجهد سبب نجاح الإنسان.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "الجهدَ: اسم انّ منصوب بالفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2009,7 +3098,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
     id: "ara-2019-ol-q12-e", topicId: "arabic-5-0", conceptId: "ara-grammar-12-e",
     section: "3", questionRef: "2019 OL Q12(e)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ه) أبوه إنسان كريم.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(ه) أبوه إنسان كريم.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "كريمٌ: خبر مرفوع بالضمة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2090,13 +3179,29 @@ export const CARDS: SecCard[] = [
     ],
   } as SecCard,
   {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2019 Ordinary Level — © State Examinations Commission.",
+    id: "ara-2019-ol-q14", topicId: "arabic-5-0", conceptId: "ara-parsing-2019-ol",
+    section: "3", questionRef: "2019 OL Q14",
+    questionText: "أعرب الجملة التالية: \"قابلنا المدير في مكتبه\"",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "قابلنا فعل ماضي مبني على السكون لاتصاله بنا المتكلمين. نا: ضمير رفع متصل مبني في محل رفع فاعل", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
+    { id: "r-2", kind: "point", verbatim: "المدير مفعول به منصوب وعلامة نصبه الفتحة الظاهرة على اخره", marks: 5 },
+    { id: "r-3", kind: "point", verbatim: "في حرف جر", marks: 5 },
+    { id: "r-4", kind: "point", verbatim: "مكتبه اسم مجرور وعلامة جره الكسرة الظاهرة على اخره. الهاء ضمير متصل مبني في محل جر بالإضافة", marks: 5 },
+    ],
+  } as SecCard,
+  {
     ...base, kind: "rubric",
     year: 2019, level: "ordinary",
     paperFileid: "LC059GLP000EV",
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2019 Ordinary Level, p.11 — © State Examinations Commission.",
     id: "ara-2019-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
     section: "4", questionRef: "2019 OL Q15",
-    questionText: "أكتب ما بين ٣۰۰ -٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"فاجأني أصدقائي بحفلة يوم عيد ميلادي...\". أكمل القصة.\n٢. الحلويات مُضرّة بالصحة. ما رأيك في ذلك؟\n٣. شاركت في مسابقة علمية أو فنية وحققت فوزا كبيرا. صف الأحداث ومشاعرك قبل الفوز وبعده.\n٤. \"كلام الرجل ميزان عقله\". أكتب قصة تحت هذا العنوان.\n٥. للتعلمّ من خلال استخدام شبكات الإنترنت الحديثة فوائد وسيئات. وضح ذلك.\n٦. أكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا الشخص الذي تراه، والعمل الذي يقوم به. المصدر:pexels.com",
+    questionText: "أكتب ما بين ٣۰۰ -٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"فاجأني أصدقائي بحفلة يوم عيد ميلادي...\". أكمل القصة.\n٢. الحلويات مُضرّة بالصحة. ما رأيك في ذلك؟\n٣. شاركت في مسابقة علمية أو فنية وحققت فوزا كبيرا. صف الأحداث ومشاعرك قبل الفوز وبعده.\n٤. \"كلام الرجل ميزان عقله\". أكتب قصة تحت هذا العنوان.\n٥. للتعلّم من خلال استخدام شبكات الإنترنت الحديثة فوائد وسيئات. وضح ذلك.\n٦. أكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا الشخص الذي تراه، والعمل الذي يقوم به. المصدر:pexels.com",
     totalMarks: 100,
     rubric: {
           "system": "french",
@@ -2138,7 +3243,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Arabic 2019 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0,
+                            0.084156,
+                            1,
+                            0.687513
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0,
+                            0.029691,
+                            1,
+                            0.915705
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2239,6 +3364,890 @@ export const CARDS: SecCard[] = [
           ],
           "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.3 — © State Examinations Commission.",
+    id: "ara-2021-ol-q5", topicId: "arabic-3-6", conceptId: "ara-directed-writing-5",
+    section: "1", questionRef: "2021 OL Q5",
+    questionText: "ماذا كان يفعل المسحراتي؟ الأطفال؟ النساء؟ وماذا يفعل الرجال في رأيكم؟ اكتب حوالي أربعين كلمة في ذلك.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "• ينطلق المسحراتي فيطرق الأبواب، أو يضرب على طبلته، وينادي على الناس بأسمائهم، ويتبعه الأطفال أحياناً.",
+                "• يتبع الأطفال المسحراتي ويتجمّعون في ساحات الأحياء، ينتظرون دوي المدفع، لينقلوا بشارة الإفطار للأهل.",
+                "• تحضّر النساء المشروبات والأكلات والحلويات.",
+                "• يذهب الرجال إلى المساجد أو يتجمعون في المقاهي مع أصدقاءهم."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and content",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                3,
+                4,
+                5
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.127927,
+                            1,
+                            0.912559
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.080184,
+                            1,
+                            0.395148
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.510804,
+                            1,
+                            0.608999
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.4 — © State Examinations Commission.",
+    id: "ara-2021-ol-q6", topicId: "arabic-3-6", conceptId: "ara-directed-writing-6",
+    section: "1", questionRef: "2021 OL Q6",
+    questionText: "أكتب بما يُقارب أربعين كلمة عن الاختلافات بين رمضان في الماضي ورمضان الآن.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• أهمية شهر رمضان الكريم في جمع العائلة والأقارب وروح الصداقة والمشاركة بين الناس.",
+                "• كونه شهر صلاة وصوم والفة بين أهل الحي.",
+                "• ابقاء التقاليد القديمة حيّة في المدن والقرى.",
+                "• رمضان اليوم شهر تجاري.",
+                "• التركيز على الحفلات والملابس والمأكولات أكثر من الصلاة."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الأول — PART 1",
+          "title": "Part 1 reading passage — answer in Arabic",
+          "pages": [
+                3,
+                4,
+                5
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.127927,
+                            1,
+                            0.912559
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.080184,
+                            1,
+                            0.395148
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.639568,
+                            1,
+                            0.705339
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.5 — © State Examinations Commission.",
+    id: "ara-2021-ol-q7-a", topicId: "arabic-6-0", conceptId: "ara-literature-7-a",
+    section: "2", questionRef: "2021 OL Q7(a)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عليها. ممكن أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "لخّص القصة التي نزلت بها هذه الآيات الكريمة بما يقارب سبعين كلمة.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• الجلوس بجانب الصخرة.",
+                "• عدم الانتباه إلى السمكة.",
+                "• دور الشيطان في نسيانه للسمكة.",
+                "• عودة السمكة إلى النهر."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                6,
+                7
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.083599,
+                            1,
+                            0.853397
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.083748,
+                            1,
+                            0.163841
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.5 — © State Examinations Commission.",
+    id: "ara-2021-ol-q7-b", topicId: "arabic-6-0", conceptId: "ara-literature-7-b",
+    section: "2", questionRef: "2021 OL Q7(b)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عليها. ممكن أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "كيف يعرض القرآن الكريم قضية القضاء والقدر في هذه الآيات ؟ أكتب حوالي سبعين كلمة عن ذلك.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The scheme sets its list for this question as a picture in its own file, so it is shown as printed, with the marking scheme.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                6,
+                7
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.083599,
+                            1,
+                            0.853397
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.222913,
+                            1,
+                            0.332868
+                      ]
+                }
+          ]
+    },
+    figure: {"candId":"ara-2021-ol-q7-b-scheme","src":"/exam-figures/arabic/ara-2021-ol-q7-b-scheme.png","srcHash":"0df4a31342b80e1e94655b206610e17d","alt":"The marking scheme’s printed cell for 2021 OL Q7(b): its list in Arabic, headed \"تجدر الإشارة إلى:\", over the three rows it marks on, Communication and Content, Knowledge and Application of Language, Accuracy of Language, cropped from page 5 of the scheme as the State Examinations Commission set it.","attribution":"SEC Leaving Certificate Arabic 2021 Ordinary Level marking scheme — © State Examinations Commission","solution":true,"lettersVisible":[]},
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.6 — © State Examinations Commission.",
+    id: "ara-2021-ol-q7-c", topicId: "arabic-6-0", conceptId: "ara-literature-7-c",
+    section: "2", questionRef: "2021 OL Q7(c)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عليها. ممكن أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "مع من يتكلم موسى في الآية ٦٦ ولماذا يطلب منه العلم والرشد؟ أكتب حوالي سبعين كلمة عن ذلك.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language.",
+                "The scheme sets its list for this question as a picture in its own file, so it is shown as printed, with the marking scheme.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 7 — answer in Arabic",
+          "pages": [
+                6,
+                7
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0,
+                            0.083599,
+                            1,
+                            0.853397
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0,
+                            0.391941,
+                            1,
+                            0.501821
+                      ]
+                }
+          ]
+    },
+    figure: {"candId":"ara-2021-ol-q7-c-scheme","src":"/exam-figures/arabic/ara-2021-ol-q7-c-scheme.png","srcHash":"3fa8f9f799255ecd9d75cc8fd2d89114","alt":"The marking scheme’s printed cell for 2021 OL Q7(c): its list in Arabic, headed \"تجدر الإشارة إلى:\", over the three rows it marks on, Communication and Content, Knowledge and Application of Language, Accuracy of Language, cropped from page 6 of the scheme as the State Examinations Commission set it.","attribution":"SEC Leaving Certificate Arabic 2021 Ordinary Level marking scheme — © State Examinations Commission","solution":true,"lettersVisible":[]},
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.6 — © State Examinations Commission.",
+    id: "ara-2021-ol-q8-a", topicId: "arabic-6-1", conceptId: "ara-literature-8-a",
+    section: "2", questionRef: "2021 OL Q8(a)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عليها. ممكن أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "اُكتب بما يُقارب سبعين كلمة عن وصف الشاعر لهند كما جاء في الأبيات أعلاه.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة الى:",
+                "• عدم وفي هند بوعدها وتكلمها مع جاراتها",
+                "• عدم استبدادها",
+                "• جمالها الخلاب وحسد صديقاتها",
+                "• معاناة الشاعر المستمرة"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Application of Language and Literary analysis",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Application of Language and Literary analysis, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 8 — answer in Arabic",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.083748,
+                            1,
+                            0.397288
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.422943,
+                            1,
+                            0.486645
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.7 — © State Examinations Commission.",
+    id: "ara-2021-ol-q8-b", topicId: "arabic-6-1", conceptId: "ara-literature-8-b",
+    section: "2", questionRef: "2021 OL Q8(b)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عليها. ممكن أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "ما موقف هند من الشاعر حسب ما جاء في الأبيات أعلاه؟ أكتب بما يُقارب سبعين كلمة في ذلك.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة الى:",
+                "• معرفة هند بمغالاة المحبين ومبالغة الشعراء",
+                "• شكها في نعت عمر لها",
+                "• شكها في حبه لها",
+                "• عدم ثقتها بنفسها ولجؤها الى جاراتها"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Application of Language and Literary analysis",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Application of Language and Literary analysis, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 8 — answer in Arabic",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.083748,
+                            1,
+                            0.397288
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.496979,
+                            1,
+                            0.562824
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.7 — © State Examinations Commission.",
+    id: "ara-2021-ol-q8-c", topicId: "arabic-6-1", conceptId: "ara-literature-8-c",
+    section: "2", questionRef: "2021 OL Q8(c)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عليها. ممكن أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "أكتب حوالي سبعين كلمة عن نوع هذا الشعر واذكر خصائصه ومميزاته.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة الى:",
+                "عذوبة لغة الشعر في فن الغزل الصريح",
+                "الطابع الموسيقي بسط المعاني والأوزان الخفيفة",
+                "ادخال القصة والحوار في الشعر"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Application of Language and Literary analysis",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Application of Language and Literary analysis, Accuracy of Language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 8 — answer in Arabic",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.083748,
+                            1,
+                            0.397288
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.570732,
+                            1,
+                            0.636573
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.8 — © State Examinations Commission.",
+    id: "ara-2021-ol-q9-a", topicId: "arabic-6-2", conceptId: "ara-literature-9-a",
+    section: "2", questionRef: "2021 OL Q9(a)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عليها. ممكن أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "ما سبب ألم وحزن محجوب وزوجته؟ أكتب حوالي سبعين كلمة شارحاً ذلك بأسلوبك واصفاً مشاعر محجوب.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى أن:",
+                "• زواج امنة ورحيلها إلى الصعيد مع زوجها.",
+                "• سفر الابن الوحيد حسن الى مصر وعدم ارساله بأي خطاب.",
+                "• محاولة محجوب أن يمحوه من ذاكرته وينساه.",
+                "• بكاء الزوجة لألم محجوب.",
+                "• ذكرى طفولة حسن."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.084174,
+                            1,
+                            0.553373
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.559971,
+                            1,
+                            0.625814
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "ara-2021-ol-q9-b", topicId: "arabic-6-2", conceptId: "ara-literature-9-b",
+    section: "2", questionRef: "2021 OL Q9(b)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عليها. ممكن أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "حلّل أسلوب الكاتب ولغته الأدبية من خلال النص السابق بما يقارب سبعين كلمة.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة إلى:",
+                "• تأليف أدبي متكامل يعنى بالشكل والمضمون.",
+                "• فيض زاخر من الأفكار المبتكرة المتجددة.",
+                "• عذوبة لغته الشاعرة الباهرة في التشكيل اللغوي الموحي والنسيج الشعري المرهف.",
+                "• أثر البيئة ظاهر في أسلوب الطيب صالح وهو نبع لتشبيهات مبدعة وتصوير بارع مفعم بالشفافية والقدرة على تجسيد الاستعارة.",
+                "• بناء الأفق الشعري للنثر وما يصحب ذلك من التعبير الروائي في لغة مشبعة بالحركة والخيال."
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.084174,
+                            1,
+                            0.553373
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.633725,
+                            1,
+                            0.693299
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.9 — © State Examinations Commission.",
+    id: "ara-2021-ol-q9-c", topicId: "arabic-6-2", conceptId: "ara-literature-9-c",
+    section: "2", questionRef: "2021 OL Q9(c)",
+    stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عليها. ممكن أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
+    questionText: "اشرح دور الإسلام في قصة \"نخلة على الجدول\" بحوالي سبعين كلمة.",
+    totalMarks: 35,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [
+                "تجدر الإشارة الى:",
+                "• أهمية الإسلام في قصة نخلة على الجدول",
+                "• كون المجتمع في القصة ريفي بسيط وتقليدي",
+                "• لعب الدين دوراً هاماً في حياة الناس اليومية"
+          ],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of language",
+                      "maxMarks": 5,
+                      "permittedMarks": [0,1,2,3,4,5],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of language.",
+                "The points the scheme lists under “تجدر الإشارة إلى” (“it should be noted”) are its examples of what an answer may cover. They are not a checklist and earn no marks of their own."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الثاني — PART 2",
+          "title": "Question 9 — answer in Arabic",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.084174,
+                            1,
+                            0.553373
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.693299,
+                            1,
+                            0.75679
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -2371,7 +4380,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q11-a", topicId: "arabic-5-0", conceptId: "ara-grammar-11-a",
     section: "3", questionRef: "2021 OL Q11(a)",
-    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلاّجات. أريده أن يتعلمّ كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(أ) ضميراً في محل نصب.",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلّاجات. أريده أن يتعلّم كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(أ) ضميراً في محل نصب.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ه في يعلموه", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2384,7 +4393,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q11-b", topicId: "arabic-5-0", conceptId: "ara-grammar-11-b",
     section: "3", questionRef: "2021 OL Q11(b)",
-    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلاّجات. أريده أن يتعلمّ كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(ب) نائب فاعل.",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلّاجات. أريده أن يتعلّم كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(ب) نائب فاعل.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "الغسالات", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2397,7 +4406,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q11-c", topicId: "arabic-5-0", conceptId: "ara-grammar-11-c",
     section: "3", questionRef: "2021 OL Q11(c)",
-    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلاّجات. أريده أن يتعلمّ كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(ج) ظرف مكان.",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلّاجات. أريده أن يتعلّم كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(ج) ظرف مكان.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "هناك", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2410,7 +4419,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q11-d", topicId: "arabic-5-0", conceptId: "ara-grammar-11-d",
     section: "3", questionRef: "2021 OL Q11(d)",
-    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلاّجات. أريده أن يتعلمّ كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(د) فعلاً منصوباً بحذف النون.",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلّاجات. أريده أن يتعلّم كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(د) فعلاً منصوباً بحذف النون.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "يعلموه", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2423,7 +4432,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q11-e", topicId: "arabic-5-0", conceptId: "ara-grammar-11-e",
     section: "3", questionRef: "2021 OL Q11(e)",
-    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلاّجات. أريده أن يتعلمّ كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(ه) اسم مجرور بحرف جر.",
+    questionText: "اقرأ النص التالي وأجب عما هو مطلوب منك فيما يليه: أريد أن أسجّل ابني فارس ليدرس في كلية الهندسة بجامعة لندن. أريد من الأساتذة هناك أن يعلّموه كيف تُصنَع الغسّالات أو الثلّاجات. أريده أن يتعلّم كيف تعمل المصاعد ومكيفات الهواء في الأبنية الكبيرة. استخرج من النص أعلاه ما يلي:\n(ه) اسم مجرور بحرف جر.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "الأساتذة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2436,7 +4445,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q12-a", topicId: "arabic-5-0", conceptId: "ara-grammar-12-a",
     section: "3", questionRef: "2021 OL Q12(a)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(أ) لستُ تعبانة.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(أ) لستُ تعبانة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "تعبانةٌ: خبر ليس مرفوع وعلامة رفعه الضمة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2458,7 +4467,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q12-b", topicId: "arabic-5-0", conceptId: "ara-grammar-12-b",
     section: "3", questionRef: "2021 OL Q12(b)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ب) لم ينجح صديقي في الامتحان.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(ب) لم ينجح صديقي في الامتحان.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ينجح: فعل مضارع مجزوم وعلامة جزمه السكون", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2480,7 +4489,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q12-c", topicId: "arabic-5-0", conceptId: "ara-grammar-12-c",
     section: "3", questionRef: "2021 OL Q12(c)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ج) أعطاني الكتاب.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(ج) أعطاني الكتاب.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "الكتابَ: مفعول به ثاني منصوب بالفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2502,7 +4511,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q12-d", topicId: "arabic-5-0", conceptId: "ara-grammar-12-d",
     section: "3", questionRef: "2021 OL Q12(d)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(د) من جدّ وجد.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(د) من جدّ وجد.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "وجدَ: فعل ماضي مبني على الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2511,7 +4520,7 @@ export const CARDS: SecCard[] = [
           "candId": "ara-2021-ol-q12-d-line",
           "src": "/exam-figures/arabic/ara-2021-ol-q12-d-line.png",
           "srcHash": "5421d0e91566bc5cc302a5c9a20728b8",
-          "alt": "The printed line of 2021 OL Q12(d), exactly as the examination set it: \"(د) من جد وجد.\". The paper underlines \"وجد\".",
+          "alt": "The printed line of 2021 OL Q12(d), exactly as the examination set it: \"(د) من جدّ وجد.\". The paper underlines \"وجد\".",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Arabic 2021 Ordinary Level examination paper — © State Examinations Commission",
           "includesPrompt": false
@@ -2524,7 +4533,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2021 Ordinary Level — © State Examinations Commission.",
     id: "ara-2021-ol-q12-e", topicId: "arabic-5-0", conceptId: "ara-grammar-12-e",
     section: "3", questionRef: "2021 OL Q12(e)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبينّ السبب:\n(ه) لن يسافر أبي هذا الأسبوع.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل، وبيّن السبب:\n(ه) لن يسافر أبي هذا الأسبوع.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "يسافرَ: فعل مضارع منصوب وعلامة نصبه الفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -2619,6 +4628,78 @@ export const CARDS: SecCard[] = [
     { id: "r-3", kind: "point", verbatim: "أمام ظرف مكان منصوب على الظرفية", marks: 5 },
     { id: "r-4", kind: "point", verbatim: "المدرسة مضاف اليه مجرور وعلامة جره الكسرة الظاهرة على اخره", marks: 5 },
     ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2021, level: "ordinary",
+    paperFileid: "LC059GLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2021 Ordinary Level, p.12 — © State Examinations Commission.",
+    id: "ara-2021-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
+    section: "4", questionRef: "2021 OL Q15",
+    questionText: "أكتب ما بين ٣۰۰ -٤۰۰ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"ذهبت إلى بيت صديقي للاحتفال بعيد ميلاده...\". أكمل القصة.\n٢. أكتب مقالا تتحدث فيه عن فوائد الجري لنصف ساعة يوميا.\n٣. كنت راجعا من المدرسة إلى البيت وشاهدت كلبا جريحا في الشارع. أكتب مقالا لتنشره في جريدة المدرسة عن مساعدتك للكلب.\n٤. \"لا تهزأ بجرح لم تذقه\". أكتب قصة تحت هذا العنوان.\n٥. إن كنت وزيرا للتعليم والثقافة ما الذي تقوم بتوفيره؟ وما الخطوات التي تقوم بها لتحسين أسلوب التعليم في بلدك؟\n٦. أكتب بالطريقة التي ترغب فيها مستخدما عناصر الصورة في الصفحة التالية، واصفا المشهد وموضحا الحدث الذي تراه، وكذلك المشاعر المحتملة الكامنة في الشخصيات. المصدر: pexels.com",
+    totalMarks: 100,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "communication",
+                      "label": "Communication and Content",
+                      "maxMarks": 70,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70],
+                      "guidance": []
+                },
+                {
+                      "id": "knowledge",
+                      "label": "Knowledge and Application of Language",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": []
+                },
+                {
+                      "id": "accuracy",
+                      "label": "Accuracy of Language",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": []
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Write your answer in Arabic, then place it on the scheme’s three printed rows: Communication and Content, Knowledge and Application of Language, Accuracy of Language."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "الجزء الرابع — PART 4",
+          "title": "Question 15 — answer in Arabic",
+          "pages": [
+                12,
+                13
+          ],
+          "attribution": "SEC Arabic 2021 Ordinary Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0,
+                            0.084026,
+                            1,
+                            0.68532
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0,
+                            0.123278,
+                            1,
+                            0.798242
+                      ]
+                }
+          ]
+    },
   } as SecCard,
   {
     ...base, kind: "question",
@@ -3105,7 +5186,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2022-ol-q8-b", topicId: "arabic-6-1", conceptId: "ara-literature-8-b",
     section: "2", questionRef: "2022 OL Q8(b)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "ما الوسائل اللغوية التي استخدمها الشاعر في التعبير عن ذكرياته بالأندلس؟ بينّ ذلك بما يقارب سبعين كلمة.",
+    questionText: "ما الوسائل اللغوية التي استخدمها الشاعر في التعبير عن ذكرياته بالأندلس؟ بيّن ذلك بما يقارب سبعين كلمة.",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -3155,7 +5236,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.126093,
+                            1,
+                            0.620506
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.744204,
+                            1,
+                            0.810883
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3166,7 +5267,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2022-ol-q8-c", topicId: "arabic-6-1", conceptId: "ara-literature-8-c",
     section: "2", questionRef: "2022 OL Q8(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "تتميز لغة الموشحات بخصائص لغوية وأدبية. بينّ تلك الخصائص. اكتب حوالي سبعين كلمة عن ذلك.",
+    questionText: "تتميز لغة الموشحات بخصائص لغوية وأدبية. بيّن تلك الخصائص. اكتب حوالي سبعين كلمة عن ذلك.",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -3216,7 +5317,27 @@ export const CARDS: SecCard[] = [
                 8
           ],
           "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.126093,
+                            1,
+                            0.620506
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0,
+                            0.815443,
+                            1,
+                            0.885134
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3345,7 +5466,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2022-ol-q9-c", topicId: "arabic-6-2", conceptId: "ara-literature-9-c",
     section: "2", questionRef: "2022 OL Q9(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر.",
-    questionText: "تتميز لغة \"نخلة على الجدول\" بطابع ديني اشرح دور الإسلام في القصة بما يقارب سبعين كلمة. أجب عن أسئلة الجزء الثالث أو أسئلة الجزء الأول.",
+    questionText: "تتميز لغة \"نخلة على الجدول\" بطابع ديني اشرح دور الإسلام في القصة بما يقارب سبعين كلمة.",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -3353,7 +5474,7 @@ export const CARDS: SecCard[] = [
                 "تجدر الإشارة الى:",
                 "• وضوح دور الدين في القصة من خلال ذكر الكاتب لبعض الآيات القرآنية الكريمة والأدعية الدينية مثل \"بسم الله ما شاء الله ولا حول ولا قوة إلا بالله.\"",
                 "• بيان استعداد الناس للعيد وذبح الأضحية والتوجه للصلاة وإيمانهم بالقضاء والقدر.",
-                "• أن القصة تعكس واقع المجتمع السوداني الذي لا يخلو من العادات والتقاليد والأفكار الدينية والعبادات الإسلامية. لمج فالتوكل على الله سبحانه وتعالى والاستعانة به في كل مجالات الحياة هي من طبع وصفات ا تمع السوداني إجمالاً.",
+                "• أن القصة تعكس واقع المجتمع السوداني الذي لا يخلو من العادات والتقاليد والأفكار الدينية والعبادات الإسلامية. لمج فالتوكل على الله سبحانه وتعالى والاستعانة به في كل مجالات الحياة هي من طبع وصفات ا تمع السوداني إجمالًا.",
                 "(Responses require appropriate development or elaboration beyond mere textual transcription)"
           ],
           "criteria": [
@@ -3393,7 +5514,27 @@ export const CARDS: SecCard[] = [
                 9
           ],
           "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left."
+          "presentationNote": "Read the printed text exactly as the examination set it, then answer. It is printed in Arabic and reads right to left.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.084193,
+                            1,
+                            0.649976
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0,
+                            0.810884,
+                            1,
+                            0.880574
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -3578,7 +5719,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Ordinary Level — © State Examinations Commission.",
     id: "ara-2022-ol-q12-a", topicId: "arabic-5-0", conceptId: "ara-grammar-12-a",
     section: "3", questionRef: "2022 OL Q12(a)",
-    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيرّ ما يلزم:\n(أ) الموظفون في الشركة اليوم. (رأيتُ)",
+    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيّر ما يلزم:\n(أ) الموظفون في الشركة اليوم. (رأيتُ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "رأيت الموظفين", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -3591,7 +5732,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Ordinary Level — © State Examinations Commission.",
     id: "ara-2022-ol-q12-b", topicId: "arabic-5-0", conceptId: "ara-grammar-12-b",
     section: "3", questionRef: "2022 OL Q12(b)",
-    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيرّ ما يلزم:\n(ب) نجحت البنت في الامتحانات. (لم)",
+    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيّر ما يلزم:\n(ب) نجحت البنت في الامتحانات. (لم)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "لم تنجحْ البنت", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -3604,7 +5745,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Ordinary Level — © State Examinations Commission.",
     id: "ara-2022-ol-q12-c", topicId: "arabic-5-0", conceptId: "ara-grammar-12-c",
     section: "3", questionRef: "2022 OL Q12(c)",
-    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيرّ ما يلزم:\n(ج) أبوك صبورٌ. (ليت)",
+    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيّر ما يلزم:\n(ج) أبوك صبورٌ. (ليت)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ليت أباك صبورٌ", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -3617,7 +5758,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Ordinary Level — © State Examinations Commission.",
     id: "ara-2022-ol-q12-d", topicId: "arabic-5-0", conceptId: "ara-grammar-12-d",
     section: "3", questionRef: "2022 OL Q12(d)",
-    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيرّ ما يلزم:\n(د) الشعر في الأدب العربي شائعٌ. (كان)",
+    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيّر ما يلزم:\n(د) الشعر في الأدب العربي شائعٌ. (كان)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "كان الشعر شائعًا", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -3630,7 +5771,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Ordinary Level — © State Examinations Commission.",
     id: "ara-2022-ol-q12-e", topicId: "arabic-5-0", conceptId: "ara-grammar-12-e",
     section: "3", questionRef: "2022 OL Q12(e)",
-    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيرّ ما يلزم:\n(ه) يذهب الطلاب إلى الجامعة كل يوم. (لن)",
+    questionText: "ضع الكلمات التي بين الأقواس أمام الجمل التابعة لها وغيّر ما يلزم:\n(ه) يذهب الطلاب إلى الجامعة كل يوم. (لن)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "لن يذهبَ الطلاب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -3669,7 +5810,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2022 Ordinary Level — © State Examinations Commission.",
     id: "ara-2022-ol-q13-c", topicId: "arabic-5-4", conceptId: "ara-grammar-13-c",
     section: "3", questionRef: "2022 OL Q13(c)",
-    questionText: "هات جملة مفيدة لكل ما يلي:\n(ج) فعل من الأفعال الخمسة يكون منصوباً.",
+    questionText: "هات جملة مفيدة لكل ما يلي:\n(ج) فعل من الأفعال الخمسة يكون منصوبًا.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "لن يذهبوا إلى السوق", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -3724,7 +5865,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2022 Ordinary Level, p.17 — © State Examinations Commission.",
     id: "ara-2022-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
     section: "4", questionRef: "2022 OL Q15",
-    questionText: "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"القراءة مفيدة\". اكتب مقالة تحت هذا العنوان لنشره في مجلة المدرسة.\n٢. يلعب الفن دورًا مهمًا في التقريب بين الثقافات المختلفة وتعزيز التفاهم بين الشعوب إلى أي مدى تتفق مع هذا الرأي؟\n٣. التطوع في المنظمات الخيرية ضروري في الحياة. بّين رأيك في ذلك.\n٤. تخيّل أنّك مخترع بارع في مجال العلوم. اكتب رسالة إلى مدير مدرستك تشرح فيها اختراعك وبينّ فوائده.\n٥. اكتب قصة تبدأ بالعبارة: \"قررنا السفر إلى أمريكا\".\n٦. اكتب قصة بالطريقة التي ترغب فيها مستخدمًا عناصر الصورة في الصفحة التالية.",
+    questionText: "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"القراءة مفيدة\". اكتب مقالة تحت هذا العنوان لنشره في مجلة المدرسة.\n٢. يلعب الفن دورًا مهمًا في التقريب بين الثقافات المختلفة وتعزيز التفاهم بين الشعوب إلى أي مدى تتفق مع هذا الرأي؟\n٣. التطوع في المنظمات الخيرية ضروري في الحياة. بّين رأيك في ذلك.\n٤. تخيّل أنّك مخترع بارع في مجال العلوم. اكتب رسالة إلى مدير مدرستك تشرح فيها اختراعك وبيّن فوائده.\n٥. اكتب قصة تبدأ بالعبارة: \"قررنا السفر إلى أمريكا\".\n٦. اكتب قصة بالطريقة التي ترغب فيها مستخدمًا عناصر الصورة في الصفحة التالية.",
     totalMarks: 100,
     rubric: {
           "system": "french",
@@ -3766,7 +5907,27 @@ export const CARDS: SecCard[] = [
                 13
           ],
           "attribution": "SEC Arabic 2022 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0,
+                            0.168411,
+                            1,
+                            0.745635
+                      ]
+                },
+                {
+                      "p": 13,
+                      "r": [
+                            0,
+                            0.207095,
+                            1,
+                            0.579081
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -4918,8 +7079,7 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "جابة حرة",
-                "إ"
+                "إجابة حرة"
           ],
           "criteria": [
                 {
@@ -4959,7 +7119,27 @@ export const CARDS: SecCard[] = [
                 12
           ],
           "attribution": "SEC Arabic 2023 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left."
+          "presentationNote": "The composition titles exactly as the examination printed them, with the picture the sixth title is written from. Arabic reads right to left.",
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0,
+                            0.084322,
+                            1,
+                            0.558549
+                      ]
+                },
+                {
+                      "p": 12,
+                      "r": [
+                            0,
+                            0.079485,
+                            1,
+                            0.715572
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -5156,7 +7336,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Ordinary Level, p.5 — © State Examinations Commission.",
     id: "ara-2024-ol-q6", topicId: "arabic-3-6", conceptId: "ara-directed-writing-6",
     section: "1", questionRef: "2024 OL Q6",
-    questionText: "بينّ من خلال النص أعلاه عن أهمية الصداقة في حياة الإنسان في حوالي ٤٠ كلمة واعط أمثلة من حياتك اليومية.",
+    questionText: "بيّن من خلال النص أعلاه عن أهمية الصداقة في حياة الإنسان في حوالي ٤٠ كلمة واعط أمثلة من حياتك اليومية.",
     totalMarks: 30,
     rubric: {
           "system": "french",
@@ -5253,7 +7433,7 @@ export const CARDS: SecCard[] = [
                 "تجدر الإشارة إلى:",
                 "• لا تقربوا مال اليتيم.",
                 "• اوفوا الكيل والميزان.",
-                "• لا تشركوا بالله شيئًا بالوالدين احساناً.",
+                "• لا تشركوا بالله شيئًا بالوالدين احسانًا.",
                 "(Responses require appropriate development or elaboration beyond mere textual transcription)"
           ],
           "criteria": [
@@ -6255,13 +8435,13 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2024 Ordinary Level — © State Examinations Commission.",
     id: "ara-2024-ol-q14", topicId: "arabic-5-0", conceptId: "ara-parsing-2024-ol",
     section: "3", questionRef: "2024 OL Q14",
-    questionText: "أعرب الجملة التالية: \" نأكل في المطعم أحياناً\".",
+    questionText: "أعرب الجملة التالية: \" نأكل في المطعم أحيانًا\".",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
     { id: "r-1", kind: "point", verbatim: "نأكل فعل مضارع مرفوع وعلامة رفعه الضمة الظاهرة. والفاعل ضمير مستتر تقديره نحن", marks: 8, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
     { id: "r-2", kind: "point", verbatim: "في حرف جر", marks: 4 },
     { id: "r-3", kind: "point", verbatim: "المطعم اسم مجرور بالكسرة الظاهرة", marks: 4 },
-    { id: "r-4", kind: "point", verbatim: "أحياناً ظرف زمان منصوب بالفتحة", marks: 4 },
+    { id: "r-4", kind: "point", verbatim: "أحيانًا ظرف زمان منصوب بالفتحة", marks: 4 },
     ],
   } as SecCard,
   {
@@ -6271,7 +8451,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2024 Ordinary Level, p.16 — © State Examinations Commission.",
     id: "ara-2024-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
     section: "4", questionRef: "2024 OL Q15",
-    questionText: "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"إن غاب القط العب يا فار!\". اكتب قصة يتناسب مضمونها مع فكرة هذا المثل.\n٢. اكتب عن أجمل برنامج أو مسلسل تلفزيوني شاهدته وصف مشاعرك.\n٣. اكتب ملخصًا لقصة قرأتها ووضح رأيك فيها.\n٤. اكتب موضوعًا تشرح فيه كيف يمكن أن تتطور الفنون في بلدك موضحًا تأثيرها الإيجابي على الفرد والمجتمع.\n٥. تعلمّ اللغات أساس النجاح في الحياة. ناقش هذا الموضوع.\n٦.اكتب بالطريقة التي ترغب فيها مستخدماً عناصر الصورة في الصفحة التالية واصفاً الشخص الذي تراه والنشاط الذي يقوم به.",
+    questionText: "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. \"إن غاب القط العب يا فار!\". اكتب قصة يتناسب مضمونها مع فكرة هذا المثل.\n٢. اكتب عن أجمل برنامج أو مسلسل تلفزيوني شاهدته وصف مشاعرك.\n٣. اكتب ملخصًا لقصة قرأتها ووضح رأيك فيها.\n٤. اكتب موضوعًا تشرح فيه كيف يمكن أن تتطور الفنون في بلدك موضحًا تأثيرها الإيجابي على الفرد والمجتمع.\n٥. تعلّم اللغات أساس النجاح في الحياة. ناقش هذا الموضوع.\n٦.اكتب بالطريقة التي ترغب فيها مستخدماً عناصر الصورة في الصفحة التالية واصفاً الشخص الذي تراه والنشاط الذي يقوم به.",
     totalMarks: 100,
     rubric: {
           "system": "french",
@@ -6418,7 +8598,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q4", topicId: "arabic-3-2", conceptId: "ara-comprehension-4",
     section: "1", questionRef: "2025 OL Q4",
-    questionText: "الشباب هم أكثر الفئات...\n(أ) نشاطًا.\n(ب) كسلاً.\n(ج) منافسةً.\n(د) صدقًا.",
+    questionText: "الشباب هم أكثر الفئات...\n(أ) نشاطًا.\n(ب) كسلًا.\n(ج) منافسةً.\n(د) صدقًا.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "r-1", kind: "point", verbatim: "(أ) نشاطًا", marks: 5, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states the answer as the option letter (أ); the words are the paper’s own." },
@@ -6433,7 +8613,36 @@ export const CARDS: SecCard[] = [
                 5
           ],
           "attribution": "SEC Arabic 2025 Ordinary Level examination paper — © State Examinations Commission.",
-          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left."
+          "presentationNote": "Read the printed passage exactly as the examination set it, then answer. The passage and the question are printed in Arabic and read right to left.",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0,
+                            0.084388,
+                            1,
+                            0.915571
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0,
+                            0.083133,
+                            1,
+                            0.398564
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0,
+                            0.376689,
+                            1,
+                            0.57836
+                      ]
+                }
+          ]
     },
   } as SecCard,
   {
@@ -7024,7 +9233,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2025-ol-q8-c", topicId: "arabic-6-1", conceptId: "ara-literature-8-c",
     section: "2", questionRef: "2025 OL Q8(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر. قال تعالى:",
-    questionText: "بينّ بما يقارب ٥٠ كلمة خصائص لغة الموشحات اللغوية والأدبية.",
+    questionText: "بيّن بما يقارب ٥٠ كلمة خصائص لغة الموشحات اللغوية والأدبية.",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -7259,7 +9468,7 @@ export const CARDS: SecCard[] = [
     id: "ara-2025-ol-q9-c", topicId: "arabic-6-2", conceptId: "ara-literature-9-c",
     section: "2", questionRef: "2025 OL Q9(c)",
     stem: "هناك ٩ أسئلة في هذا الجزء (الجزء الثاني). اختر ٤ أسئلة فقط وأجب عنها. يمكنك أن تختار الأسئلة الأربعة من أي قسم من الأقسام التالية: القرآن الكريم، الشعر، الأدب المعاصر. قال تعالى:",
-    questionText: "تتميزّ لغة \"نخلة على الجدول\" بطابع ديني. اشرح في حوالي ٥٠ كلمة دور الإسلام في القصة.",
+    questionText: "تتميّز لغة \"نخلة على الجدول\" بطابع ديني. اشرح في حوالي ٥٠ كلمة دور الإسلام في القصة.",
     totalMarks: 35,
     rubric: {
           "system": "french",
@@ -7360,10 +9569,10 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q10-c", topicId: "arabic-5-0", conceptId: "ara-grammar-10-c",
     section: "3", questionRef: "2025 OL Q10(c)",
-    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ج) كم..............معك اليوم؟ (كتاباً- كتابٍ- كتابٌ)",
+    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ج) كم..............معك اليوم؟ (كتابًا- كتابٍ- كتابٌ)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "r-1", kind: "point", verbatim: "كتاباً", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
+    { id: "r-1", kind: "point", verbatim: "كتابًا", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
     ],
   } as SecCard,
   {
@@ -7386,7 +9595,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q10-e", topicId: "arabic-5-0", conceptId: "ara-grammar-10-e",
     section: "3", questionRef: "2025 OL Q10(e)",
-    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ه) غنىّ المغني......................جميلة. (أغنيةٍ- أغنيةٌ- أغنيةً)",
+    questionText: "املأ كل فراغ بما هو مطلوب منك بين الأقواس:\n(ه) غنّى المغني......................جميلة. (أغنيةٍ- أغنيةٌ- أغنيةً)",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "اغنيةً", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"Other words that answered the question were accepted if grammatically correct\"" },
@@ -7399,7 +9608,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q11-a", topicId: "arabic-5-0", conceptId: "ara-grammar-11-a",
     section: "3", questionRef: "2025 OL Q11(a)",
-    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(أ) صديقه شاب لطيف.",
+    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(أ) صديقه شاب لطيف.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "لطيفٌ- صفة مرفوعة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
@@ -7421,7 +9630,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q11-b", topicId: "arabic-5-0", conceptId: "ara-grammar-11-b",
     section: "3", questionRef: "2025 OL Q11(b)",
-    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(ب) زار جميع المدارس في المدينة.",
+    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(ب) زار جميع المدارس في المدينة.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "المدارسِ- مضاف إليه", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
@@ -7443,7 +9652,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q11-c", topicId: "arabic-5-0", conceptId: "ara-grammar-11-c",
     section: "3", questionRef: "2025 OL Q11(c)",
-    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(ج) لن ينجح المكارون.",
+    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(ج) لن ينجح المكارون.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ينجحَ- مضارع منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
@@ -7465,7 +9674,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q11-d", topicId: "arabic-5-0", conceptId: "ara-grammar-11-d",
     section: "3", questionRef: "2025 OL Q11(d)",
-    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(د) هل هذه نحلة أم ذبابة؟",
+    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(د) هل هذه نحلة أم ذبابة؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "ذبابةٌ- معطوف", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
@@ -7487,7 +9696,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2025 Ordinary Level — © State Examinations Commission.",
     id: "ara-2025-ol-q11-e", topicId: "arabic-5-0", conceptId: "ara-grammar-11-e",
     section: "3", questionRef: "2025 OL Q11(e)",
-    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبينّ السبب:\n(ه) يا محمد أين كتابك؟",
+    questionText: "اضبط بالشكل آخر ما تحته خط في الجمل التالية وبيّن السبب:\n(ه) يا محمد أين كتابك؟",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "محمدُ- منادى", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left. The scheme states: \"allocated for each ending accent and for the justification\"" },
@@ -7660,8 +9869,7 @@ export const CARDS: SecCard[] = [
     rubric: {
           "system": "french",
           "taskRequirements": [
-                "جابة حرة",
-                "إ"
+                "إجابة حرة"
           ],
           "criteria": [
                 {
@@ -8957,7 +11165,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2026 Ordinary Level — © State Examinations Commission.",
     id: "ara-2026-ol-q12-a", topicId: "arabic-5-0", conceptId: "ara-grammar-12-a",
     section: "3", questionRef: "2026 OL Q12(a)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبينّ السبب:\n(أ) لا نلعب على الشاطئ لأن الطقس حار.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبيّن السبب:\n(أ) لا نلعب على الشاطئ لأن الطقس حار.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "الطقسَ: اسم أنّ منصوب بعد حرف مشبه بالفعل", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -8979,7 +11187,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2026 Ordinary Level — © State Examinations Commission.",
     id: "ara-2026-ol-q12-b", topicId: "arabic-5-0", conceptId: "ara-grammar-12-b",
     section: "3", questionRef: "2026 OL Q12(b)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبينّ السبب:\n(ب) لم نزر باريس السنة الماضية.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبيّن السبب:\n(ب) لم نزر باريس السنة الماضية.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "نزرْ: فعل مجزوم بعد لم الجازمة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -9001,7 +11209,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2026 Ordinary Level — © State Examinations Commission.",
     id: "ara-2026-ol-q12-c", topicId: "arabic-5-0", conceptId: "ara-grammar-12-c",
     section: "3", questionRef: "2026 OL Q12(c)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبينّ السبب:\n(ج) أتى الولد تعيس.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبيّن السبب:\n(ج) أتى الولد تعيس.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "تعيساً: حال منصوب", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -9023,7 +11231,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2026 Ordinary Level — © State Examinations Commission.",
     id: "ara-2026-ol-q12-d", topicId: "arabic-5-0", conceptId: "ara-grammar-12-d",
     section: "3", questionRef: "2026 OL Q12(d)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبينّ السبب:\n(د) يتكلم وليد اللغة العربية.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبيّن السبب:\n(د) يتكلم وليد اللغة العربية.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "العربيةَ: صفة منصوبة بالفتحة", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -9045,7 +11253,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Arabic 2026 Ordinary Level — © State Examinations Commission.",
     id: "ara-2026-ol-q12-e", topicId: "arabic-5-0", conceptId: "ara-grammar-12-e",
     section: "3", questionRef: "2026 OL Q12(e)",
-    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبينّ السبب:\n(ه) لن يذهب الأولاد إلى المدرسة غدًا.",
+    questionText: "اضبط أواخر الكلمات التي تحتها خط بالشكل وبيّن السبب:\n(ه) لن يذهب الأولاد إلى المدرسة غدًا.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
     { id: "r-1", kind: "point", verbatim: "يذهبَ: فعل منصوب بلن", marks: 3, contextNote: "The paper is set in Arabic and the scheme answers in Arabic; this ask is answered in Arabic. Arabic reads right to left." },
@@ -9148,7 +11356,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking grid quoted from the SEC marking scheme, Arabic 2026 Ordinary Level, p.15 — © State Examinations Commission.",
     id: "ara-2026-ol-q15", topicId: "arabic-4-0", conceptId: "ara-composition",
     section: "4", questionRef: "2026 OL Q15",
-    questionText: "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. هل تعتبر نفسك صديقًا للبيئة؟ تكلم عن الوسائل التي تعتمدها في حياتك اليومية للمحافظة على البيئة.\n٢. اكتب موضوعًا عن رواياتك العربية المفضلة.\n٣. \"ذهبت إلى حفلة عيد ميلادها ولكني نسيت الهدية\". أكمل القصة.\n٤. اكتب مقالاً بعنوان \"من ثابر نجح\" لنشره في جريدة مدرستك.\n٥. ما رأيك في الدراسة الجامعية خارج بلدك؟ اكتب رسالة إلى صديقك تبينّ فيها حسنات وسيئات الدراسة في الخارج.\n٦. اكتب بالطريقة التي ترغب فيها مستخدماً عناصر الصورة في الصفحة التالية واصفاً الأشخاص والنشاط الذي يقومون به.",
+    questionText: "اكتب ما بين ٣٠٠- ٤٠٠ كلمة في أحد الموضوعات التالية مع مراعاة الاستخدام السليم لعلامات الترقيم، والإملاء، والخط:\n١. هل تعتبر نفسك صديقًا للبيئة؟ تكلم عن الوسائل التي تعتمدها في حياتك اليومية للمحافظة على البيئة.\n٢. اكتب موضوعًا عن رواياتك العربية المفضلة.\n٣. \"ذهبت إلى حفلة عيد ميلادها ولكني نسيت الهدية\". أكمل القصة.\n٤. اكتب مقالًا بعنوان \"من ثابر نجح\" لنشره في جريدة مدرستك.\n٥. ما رأيك في الدراسة الجامعية خارج بلدك؟ اكتب رسالة إلى صديقك تبيّن فيها حسنات وسيئات الدراسة في الخارج.\n٦. اكتب بالطريقة التي ترغب فيها مستخدماً عناصر الصورة في الصفحة التالية واصفاً الأشخاص والنشاط الذي يقومون به.",
     totalMarks: 100,
     rubric: {
           "system": "french",

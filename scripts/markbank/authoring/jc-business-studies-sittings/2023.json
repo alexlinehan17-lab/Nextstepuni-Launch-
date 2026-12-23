@@ -1,0 +1,1982 @@
+{
+ "year": 2023,
+ "questions": {
+  "1": {
+   "schemeTotal": 6,
+   "sources": {
+    "c": {
+     "kind": "source-illustration",
+     "label": "Pie chart",
+     "title": "Question 1: the Maher Family Budget pie chart",
+     "p": 3,
+     "box": [
+      183.2,
+      218.0,
+      386.5,
+      375.0
+     ]
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 6
+  },
+  "3": {
+   "schemeTotal": 6,
+   "sources": {
+    "f": {
+     "kind": "source-text",
+     "label": "Credit note",
+     "title": "Question 3: the credit note extract to complete",
+     "p": 4,
+     "box": [
+      58.7,
+      295.6,
+      547.1,
+      529.6
+     ],
+     "note": "form"
+    },
+    "s": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 3: the marking scheme's completed credit note extract",
+     "p": 5,
+     "box": [
+      58.7,
+      295.6,
+      550.2,
+      529.6
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 6
+  },
+  "5": {
+   "schemeTotal": 6
+  },
+  "6": {
+   "schemeTotal": 6
+  },
+  "7": {
+   "schemeTotal": 6,
+   "sources": {
+    "f": {
+     "kind": "source-text",
+     "label": "Bank account",
+     "title": "Question 7: the bank account to balance",
+     "p": 6,
+     "box": [
+      52.7,
+      100.9,
+      542.8,
+      310.4
+     ],
+     "note": "form"
+    },
+    "s": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 7: the marking scheme's balanced bank account",
+     "p": 7,
+     "box": [
+      51.7,
+      98.9,
+      558.3,
+      352.8
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  },
+  "8": {
+   "schemeTotal": 6
+  },
+  "9": {
+   "schemeTotal": 6,
+   "sources": {
+    "d": {
+     "kind": "source-illustration",
+     "label": "Diagram",
+     "title": "Question 9(i): the marketing mix to complete",
+     "p": 7,
+     "box": [
+      56.3,
+      91.9,
+      530.5,
+      231.9
+     ],
+     "note": "form"
+    }
+   }
+  },
+  "10": {
+   "schemeTotal": 6
+  },
+  "11": {
+   "schemeTotal": 6
+  },
+  "12": {
+   "schemeTotal": 6
+  },
+  "13": {
+   "schemeTotal": 6
+  },
+  "14": {
+   "schemeTotal": 6
+  },
+  "15": {
+   "schemeTotal": 6,
+   "sources": {
+    "i": {
+     "kind": "source-illustration",
+     "label": "Loan information",
+     "title": "Question 15: the bank loan information from www.ccpc.ie",
+     "p": 9,
+     "box": [
+      175.8,
+      120.4,
+      419.9,
+      240.6
+     ]
+    }
+   }
+  },
+  "16": {
+   "schemeTotal": 60,
+   "sources": {
+    "opt": {
+     "kind": "source-text",
+     "label": "Options",
+     "title": "Question 16(a)(ii): Martin's two options",
+     "p": 11,
+     "box": [
+      51.2,
+      100.8,
+      537.1,
+      158.7
+     ]
+    },
+    "info": {
+     "kind": "source-text",
+     "label": "Wage information",
+     "title": "Question 16(b): the information on Martin's wages",
+     "p": 11,
+     "box": [
+      51.7,
+      298,
+      543.6,
+      366
+     ]
+    },
+    "slip": {
+     "kind": "source-text",
+     "label": "Wage slip",
+     "title": "Question 16(b)(i): the wage slip to complete",
+     "p": 11,
+     "box": [
+      80.6,
+      395.4,
+      536.1,
+      587.0
+     ],
+     "note": "form"
+    },
+    "sslip": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 16(b)(i): the marking scheme's completed wage slip and workings",
+     "p": 12,
+     "box": [
+      79.6,
+      395.4,
+      558.3,
+      747.7
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    },
+    "cf": {
+     "kind": "source-text",
+     "label": "Cash flow budget",
+     "title": "Question 16(c)(i): the cash flow budget to complete",
+     "p": 13,
+     "box": [
+      94.4,
+      187.2,
+      518.3,
+      579.5
+     ],
+     "note": "form"
+    },
+    "scf": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 16(c)(i): the marking scheme's completed cash flow budget",
+     "p": 14,
+     "box": [
+      93.4,
+      173.7,
+      519.7,
+      568.9
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  },
+  "17": {
+   "schemeTotal": 60,
+   "sources": {
+    "tb": {
+     "kind": "source-text",
+     "label": "Trial balance",
+     "title": "Question 17: the trial balance of Cupán Eco Ltd",
+     "p": 14,
+     "box": [
+      85.3,
+      115.7,
+      500.5,
+      591.9
+     ],
+     "note": "table"
+    },
+    "is": {
+     "kind": "source-text",
+     "label": "Income Statement",
+     "title": "Question 17(a): the Income Statement to complete",
+     "p": 15,
+     "box": [
+      85.3,
+      72.3,
+      528.6,
+      737.5
+     ],
+     "note": "form"
+    },
+    "sfp": {
+     "kind": "source-text",
+     "label": "Statement of Financial Position",
+     "title": "Question 17(b): the Statement of Financial Position to prepare",
+     "p": 16,
+     "box": [
+      81.9,
+      71.6,
+      524.8,
+      746.1
+     ],
+     "note": "form"
+    },
+    "w": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 17: the marking scheme's depreciation workings",
+     "p": 15,
+     "box": [
+      86.0,
+      595.0,
+      516.0,
+      730.0
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    },
+    "s16": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 17(a): the marking scheme's Income Statement",
+     "p": 16,
+     "box": [
+      85.3,
+      88.7,
+      529.2,
+      711.9
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    },
+    "s17": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 17(b): the marking scheme's Statement of Financial Position",
+     "p": 17,
+     "box": [
+      81.9,
+      71.6,
+      524.8,
+      597.6
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  },
+  "18": {
+   "schemeTotal": 60,
+   "sources": {
+    "bar": {
+     "kind": "source-illustration",
+     "label": "Bar chart",
+     "title": "Question 18(a): the CSO bar chart of price changes",
+     "p": 18,
+     "box": [
+      54.5,
+      136.3,
+      537.3,
+      375.6
+     ]
+    },
+    "graph": {
+     "kind": "source-illustration",
+     "label": "Graph",
+     "title": "Question 18(b): the supply and demand graph for the Apple iPhone 14",
+     "p": 19,
+     "box": [
+      101.4,
+      95.2,
+      522.6,
+      335.0
+     ]
+    },
+    "pie": {
+     "kind": "source-illustration",
+     "label": "Pie chart",
+     "title": "Question 18(c): the National Budget Planned Expenditure pie chart",
+     "p": 21,
+     "box": [
+      90.0,
+      124.6,
+      539.9,
+      327.8
+     ]
+    },
+    "bud": {
+     "kind": "source-text",
+     "label": "National Budget",
+     "title": "Question 18(c)(i): the National Budget to prepare",
+     "p": 21,
+     "box": [
+      107.9,
+      368.5,
+      530.0,
+      733.1
+     ],
+     "note": "form"
+    },
+    "sbud": {
+     "kind": "marking-scheme",
+     "label": "ORIGINAL MARKING GUIDANCE",
+     "title": "Question 18(c)(i): the marking scheme's completed National Budget",
+     "p": 22,
+     "box": [
+      107.9,
+      368.5,
+      530.0,
+      746.3
+     ],
+     "scheme": true,
+     "note": "scheme-form"
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "i",
+    "ii"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-business-studies-0-1",
+   "text": [
+    "The pie chart below shows the expenditure and savings for the Maher family for the month of September.",
+    "(i) If total income for the month of September is €5,400 calculate how much money the Maher family save. Write your answer in the space provided.",
+    "(ii) List three typical sources of household income."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "€ 1,512.00",
+     "contextNote": [
+      "5,400 x .28 = €1,512"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Wages/ Salary/ Overtime"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Jobseekers Benefit/Social Protection Payments"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Child Benefit"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Pension"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Commission"
+    }
+   ],
+   "sources": [
+    "c"
+   ],
+   "total": 6,
+   "also": [
+    "jc-business-studies-0-0"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-business-studies-1-7",
+   "text": [
+    "Conducting a door‐to‐door survey",
+    "Primary (Field)",
+    "Secondary (Desk)",
+    "Reading reports and statistics online",
+    "Primary (Field)",
+    "Secondary (Desk)",
+    "Focus Group",
+    "Primary (Field)",
+    "Secondary (Desk)"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Conducting a door‐to‐door survey — Primary (Field)"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Reading reports and statistics online — Secondary (Desk)"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Focus Group — Primary (Field)"
+    }
+   ],
+   "ticks": {
+    "page": 5,
+    "columns": [
+     "Primary (Field)",
+     "Secondary (Desk)"
+    ]
+   },
+   "total": 6,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "Primary (Field)",
+      "Secondary (Desk)"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "Primary (Field)",
+      "Secondary (Desk)"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "Primary (Field)",
+      "Secondary (Desk)"
+     ]
+    }
+   ],
+   "stem": [
+    "Use a tick (✓) to identify whether each of the following is an example of Primary (Field) or Secondary (Desk) Research."
+   ],
+   "concept": "jc-business-studies-whether-each-example-primary-field-secondary"
+  },
+  {
+   "q": 3,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-business-studies-1-10",
+   "text": [
+    "Complete the following extract from a Credit Note issued by Monty Petcare Ltd."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Trade discount @ 10% — 200",
+     "marks": 2,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Subtotal — 1,800 O.F",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "VAT @ 23% — 414 O.F",
+     "marks": 2,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Total (including VAT) — 2,214 O.F",
+     "marks": 1
+    }
+   ],
+   "sources": [
+    "f",
+    "s"
+   ],
+   "beside": {
+    "paper": 4,
+    "page": 5
+   },
+   "practiceNotes": [
+    "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-business-studies-1-1",
+   "text": [
+    "Ed O’Donnell is an entrepreneur from Tipperary.",
+    "Since 2007 he makes crisps from potatoes grown on his farm.",
+    "Explain the term entrepreneur."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A person who takes the initiative, sets up a business, sees a gap in a market and exploits it, taking a personal and financial risk in the hope of making a profit.\ne.g., Ed O Donnell is an entrepreneur making crisps in Tipperary."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 5,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-business-studies-0-7",
+   "text": [
+    "Outline two rights of consumers when shopping online."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Right to redress/refund/replacement/repair for faulty goods."
+    },
+    {
+     "kind": "point",
+     "verbatim": "The right to change your mind/ cancel / 14 days cooling off period."
+    },
+    {
+     "kind": "point",
+     "verbatim": "The right that all personal data used online be secure/safe."
+    },
+    {
+     "kind": "point",
+     "verbatim": "The right to a refund for delayed or non‐delivery of goods."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Information after buying. You must get a copy of the signed contract/receipt or confirmation/ authorisation/ order number of your purchase."
+    }
+   ],
+   "total": 6,
+   "also": [
+    "jc-business-studies-0-10"
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-business-studies-0-9",
+   "text": [
+    "Fyffes Fairtrade €1.99 per kg",
+    "Fyffes Non Fairtrade €1.39 per kg",
+    "Outline two reasons a consumer would purchase Fairtrade products, considering Fairtrade products are more expensive."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Fairtrade promotes fair pay which enhances/increases the standard of living for farmers/producers/workers"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Fairtrade promotes fair working conditions which enhances/increases standard of living for farmers/producers/workers"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Quality/Higher quality goods which consumers feel is value for money/ achieves more consumer satisfaction"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Fair trade is better for the environment because it promotes the production of sustainable goods/agriculture."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 7,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-business-studies-1-12",
+   "text": [
+    "Balance the following bank account and bring down the balance at the end of the month."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "31 Balance c/d 280 O.F",
+     "marks": 2,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "1,090 1,090",
+     "marks": 2,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "1/6 Balance b/d 280 O.F",
+     "marks": 2,
+     "each": true
+    }
+   ],
+   "sources": [
+    "f",
+    "s"
+   ],
+   "practiceNotes": [
+    "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-business-studies-1-0",
+   "text": [
+    "The Galway Arts Festival is an example of a cultural enterprise and is held in July. The festival programme includes Irish and international work of the highest quality, featuring theatre, music, comedy, visual arts, opera, street spectacle, dance, discussion and comedy.",
+    "Outline two reasons why cultural enterprise is important in society."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Sense of community pride which enhances/increases wellbeing"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Attract tourists to local area which increases cash flow"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Create employment to local area which increases the standard of living of locals."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Provides entertainment in local area which increases community spirit"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Helps promote culture/traditions (past)/sponsor local event i.e., Galway Arts Festival"
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 9,
+   "parts": [
+    "i",
+    "ii"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-business-studies-1-8",
+   "text": [
+    "(i) Complete the missing elements of the marketing mix below.",
+    "(ii) Outline one factor that a business should consider when deciding on the place to sell their product / service."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "1. Product"
+    },
+    {
+     "kind": "point",
+     "verbatim": "2. Price"
+    },
+    {
+     "kind": "point",
+     "verbatim": "3. Promotion"
+    },
+    {
+     "kind": "point",
+     "verbatim": "The nature of the product/ type of product, i.e., is the good perishable?"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Target market/Location or nature of target market e.g. demographics/ age/income/interests"
+    },
+    {
+     "kind": "point",
+     "verbatim": "The cost of transport of the product."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Choosing the proper distribution channel to use i.e., online."
+    }
+   ],
+   "sources": [
+    "d"
+   ],
+   "total": 6
+  },
+  {
+   "q": 10,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-business-studies-0-4",
+   "text": [
+    "Identify three types of insurance a family might purchase."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Motor/Car/Van/Vehicle"
+    },
+    {
+     "kind": "point",
+     "verbatim": "House/Home/Buildings/Property"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Health"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Pet"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Travel"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Dental"
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 11,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-business-studies-1-5",
+   "text": [
+    "Explain two advantages to a business of recycling."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Reduces raw material costs which maximizes profitability."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Can help create a positive workplace culture which leads to better staff morale."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Get/access to grants off the Government for having a recycling/eco‐friendly policy."
+    },
+    {
+     "kind": "point",
+     "verbatim": "The company could reuse their recycled products which will reduce business costs."
+    }
+   ],
+   "total": 6,
+   "also": [
+    "jc-business-studies-2-5"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-business-studies-2-6",
+   "text": [
+    "Explain two reasons why Ireland trades with other countries."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "To generate funds to pay for imports"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Small domestic market, international trade gives Irish businesses access to a large market."
+    },
+    {
+     "kind": "point",
+     "verbatim": "To acquire goods/services that are not available domestically/ more choice for consumers for example oil, coffee, bananas."
+    },
+    {
+     "kind": "point",
+     "verbatim": "To improve Balance of Payments/Trade."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Access to cheaper goods rather than producing them domestically."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Brings revenue into Ireland through trading relationship with other countries and boosts the economy."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Creates Employment which directly benefits the Government through taxation."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 13,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-business-studies-1-9",
+   "text": [
+    "A Business Plan should include the aims and objectives of the company.",
+    "True",
+    "False",
+    "The government requires all companies to produce a Business Plan.",
+    "True",
+    "False",
+    "A Business Plan should include details of the company’s competitors.",
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A Business Plan should include the aims and objectives of the company. — True"
+    },
+    {
+     "kind": "point",
+     "verbatim": "The government requires all companies to produce a Business Plan. — False"
+    },
+    {
+     "kind": "point",
+     "verbatim": "A Business Plan should include details of the company’s competitors. — True"
+    }
+   ],
+   "ticks": {
+    "page": 9,
+    "columns": [
+     "True",
+     "False"
+    ]
+   },
+   "total": 6,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "True",
+      "False"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "stem": [
+    "Indicate which of the following statements are true or false by placing a tick (✓) in the correct box."
+   ],
+   "concept": "jc-business-studies-indicate-statements-true-false-placing-correct"
+  },
+  {
+   "q": 14,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-business-studies-2-7",
+   "text": [
+    "2023 is the 50th anniversary of Ireland joining the European Union.",
+    "Outline one economic benefit and one social benefit of Ireland’s membership of the European Union.",
+    "Economic benefit:",
+    "Social benefit:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Economic benefit: Access to the Single Market/ The largest Trading Bloc in the world/ provides for the free movement of goods/services/capital/ labour/ makes Ireland more attractive to Foreign Direct Investment (FDI)."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Social benefit: Greater Consumer Protection for Irish Citizens/Irish citizens have no roaming charges EU regulation with paternity leave/Minimum wage/ Irish citizens can live/ work/ study in any EU Country with no visas/ European Health International Card which helps people in EU countries with hospital/medical visits."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 15,
+   "parts": [
+    ""
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-business-studies-0-3",
+   "text": [
+    "Mary would like to buy a smart TV. The TV she wants to purchase is priced at €1,000.",
+    "She has seen the following information on www.ccpc.ie.",
+    "Mary has decided to get the loan from the bank.",
+    "Calculate the interest and the total cost of the TV for Mary using the information provided above."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "How much will Mary pay for the television in total? € 1,046.88",
+     "contextNote": [
+      "12 x 87.24 = 1,046.88"
+     ],
+     "marks": 3,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "How much interest will Mary pay? € 46.88 O.F.",
+     "contextNote": [
+      "1,046.88 – 1,000 = 46.88"
+     ],
+     "marks": 3,
+     "each": true
+    }
+   ],
+   "sources": [
+    "i"
+   ],
+   "practiceNotes": [
+    "Where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a-i"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-business-studies-1-4",
+   "text": [
+    "Martin Ryan is 18 years old and has just completed his Leaving Certificate. In September he hopes to go to college to study Accounting.",
+    "He has a part time job in his local supermarket. He wants to save money to help with college expenses.",
+    "(i) Explain two rights and one responsibility Martin has as an employee."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Rights\nRight to a contract of employment.\nRight to receive a fair day’s pay for a fair day’s work.\nTo receive at least the minimum wage.\nRight to work in a safe and healthy environment.\nTo join a trade union.\nTo be treated equally, with respect and dignity.\nBreaks during work hours/leave entitlements.\nUnder GDPR‐ Martin has the right for his personal data to be secure."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Responsibility\nTo be honest when applying for a job.\nTo cooperate with fellow employees.\nTo comply with company policies and follow agreed procedures before taking industrial action.\nTo respect the employer’s property.\nTo do a fair day’s work for a fair day’s pay.\nNot to disclose confidential information."
+    }
+   ],
+   "total": 9
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a-ii"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-business-studies-2-0",
+   "text": [
+    "Martin would like to go on holiday with his friends at the end of the summer. He is also interested in buying a laptop which would be useful when he goes to college in September. His two options are shown below:",
+    "Martin has decided to go ahead and purchase the laptop.",
+    "(ii) Identify the financial cost and the opportunity cost of Martin’s choice:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Financial Cost: €450",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Opportunity Cost: Holiday in Spain",
+     "marks": 3
+    }
+   ],
+   "sources": [
+    "opt"
+   ],
+   "also": [
+    "jc-business-studies-0-0"
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b-i"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-business-studies-0-6",
+   "text": [
+    "(b) Martin has been working in his local supermarket.",
+    "You have been given the following information regarding his wages:",
+    "(i) Using the above information complete Martin’s wage slip below."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Basic € 390",
+     "contextNote": [
+      "39x€10=€390"
+     ],
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Overtime € 90",
+     "contextNote": [
+      "6 x €15 = €90"
+     ],
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Gross Pay € 480 O.F",
+     "contextNote": [
+      "€390 + €90 = €480 O.F"
+     ],
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "PAYE € 62.00 O.F",
+     "contextNote": [
+      "€480 x .20 = €96 O.F",
+      "€96 ‐ €34 = €62 O.F"
+     ],
+     "marks": 2,
+     "each": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "PRSI € 19.20 O.F",
+     "contextNote": [
+      "€480 x .04= €19.20 O.F"
+     ],
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "USC € 9.60 O.F",
+     "contextNote": [
+      "€480 x .02 =\n€9.60 O.F"
+     ],
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Total Deductions € 90.80 O.F",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Net Pay € 389.20 O.F",
+     "marks": 1
+    }
+   ],
+   "sources": [
+    "info",
+    "slip",
+    "sslip"
+   ],
+   "practiceNotes": [
+    "(b)(i): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ],
+   "also": [
+    "jc-business-studies-0-5"
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b-ii"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-business-studies-1-3",
+   "text": [
+    "Martin volunteers for his local GAA club for the summer months.",
+    "(ii) Identify three benefits to Martin of volunteering with his local GAA Club Mount Rangers."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Helps to integrate him into the community and potentially make friends."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Helps Martin to develop new skills/experience."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Something he can include in his CV."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Gives a sense of personal/wellbeing satisfaction."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Strengthen his ties in the community."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b-iii"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-business-studies-1-3",
+   "text": [
+    "Martin volunteers for his local GAA club for the summer months.",
+    "(iii) Differentiate between employment and volunteerism for Martin."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Employment involves getting paid for work done."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Volunteers do not receive payment."
+    },
+    {
+     "kind": "point",
+     "verbatim": "There are differences also with regard to Time/Contract/Motivation/Profit."
+    }
+   ],
+   "total": 2
+  },
+  {
+   "q": 16,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-business-studies-1-11",
+   "text": [
+    "(c) Mount Rangers GAA Club prepare a cash flow budget each year.",
+    "(i) Using the following information complete the cash flow budget below:",
+    "Estimated Expenditure:",
+    "Purchases; June €172, July €58, August €135",
+    "New equipment; June €450",
+    "Administration costs; June €20, July €26, August €18",
+    "(ii) Based on your above cash flow budget, what advice would you give to the club regarding their closing cash position in June?"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Mount Rangers Cash Flow Budget",
+     "parts": [
+      {
+       "verbatim": "Purchases 172 58 135 365",
+       "marks": 4
+      },
+      {
+       "verbatim": "New equipment 450 450",
+       "marks": 2
+      },
+      {
+       "verbatim": "Administration 20 26 18 64",
+       "marks": 4
+      },
+      {
+       "verbatim": "Total payments 642 84 153 879",
+       "marks": 4
+      },
+      {
+       "verbatim": "Net cash (242) O.F 516 O.F 347 O.F 621 O.F",
+       "marks": 4
+      },
+      {
+       "verbatim": "Opening cash 175 (67) O.F 449 O.F 175",
+       "marks": 3
+      },
+      {
+       "verbatim": "Closing cash (67) O.F 449 O.F 796 O.F 796",
+       "marks": 4
+      }
+     ],
+     "contextNote": [
+      "Details June July August Total (June‐August)"
+     ]
+    },
+    {
+     "kind": "anyN",
+     "group": {
+      "claimMax": 1,
+      "perOption": 3,
+      "options": [
+       "Avoid a deficit at the end of June by staggering the payments for the new equipment over a number of months/ Get a bank overdraft",
+       "Plan an additional fundraising initiative for June/ Apply for new grants/ shop around for better deals",
+       "Delay/ Reduce/ Postpone payment for purchases in June/ Seek an appropriate credit period."
+      ]
+     },
+     "verbatim": "Advice:"
+    }
+   ],
+   "sources": [
+    "cf",
+    "scf"
+   ],
+   "practiceNotes": [
+    "(c)(i): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "schemePages": [
+    15,
+    16,
+    17
+   ],
+   "topic": "jc-business-studies-1-13",
+   "text": [
+    "The following trial balance was taken from the books of Cupán Eco Ltd, on 31/12/2022, the end of its financial year. The authorised share capital is 600,000 €1 ordinary shares.",
+    "The following information is also provided:",
+    "Stock 31/12/2022: €25,000",
+    "Depreciation: Buildings 2%",
+    "Equipment 20%",
+    "(a) Complete the Income Statement for Cupán Eco Ltd for year ended 31/12/2022.",
+    "(b) Prepare the Statement of Financial Position for Cupán Eco Ltd as at 31/12/2022."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Income Statement of Cupán Eco Ltd for the year ended 31/12/2022",
+     "parts": [
+      {
+       "verbatim": "Less Expenses:",
+       "marks": 1
+      },
+      {
+       "verbatim": "Insurance 6,600",
+       "marks": 1
+      },
+      {
+       "verbatim": "Advertising 42,400",
+       "marks": 1
+      },
+      {
+       "verbatim": "Wages 52,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Light and Heat 15,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Depreciation on Buildings 5,480 O.F",
+       "marks": 3
+      },
+      {
+       "verbatim": "Depreciation on Equipment 18,560 O.F 24,040",
+       "marks": 3
+      },
+      {
+       "verbatim": "Net Profit 9,560 OF",
+       "marks": 3
+      },
+      {
+       "verbatim": "Less Dividend Paid 9,200",
+       "marks": 1
+      },
+      {
+       "verbatim": "Add Profit and Loss Balance 01/01/22 / Opening reserves 48,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "P&L balance 31/12/22 / Closing reserves/retained profit/earnings 48,360 OF",
+       "marks": 2
+      }
+     ],
+     "contextNote": [
+      "€274,000 x .02 = €5,480",
+      "€92,800 x .20 = €18,560"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Statement of Financial Position of Cupán Eco Ltd as at 31/12/2022",
+     "parts": [
+      {
+       "verbatim": "Fixed Assets",
+       "marks": 1
+      },
+      {
+       "verbatim": "Buildings 274,000 5,480 OF 268,520 OF",
+       "marks": 3
+      },
+      {
+       "verbatim": "Equipment 92,800 18,560 OF 74,240 OF",
+       "marks": 3
+      },
+      {
+       "verbatim": "Current Assets",
+       "marks": 1
+      },
+      {
+       "verbatim": "Cash 21,600",
+       "marks": 1
+      },
+      {
+       "verbatim": "Debtors 20,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Closing Stock 31/12/22 25,000 66,600",
+       "marks": 1
+      },
+      {
+       "verbatim": "Current Liabilities/Creditors amounts falling due within 1 year",
+       "marks": 1
+      },
+      {
+       "verbatim": "Creditors 14,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Bank Overdraft 7,000 21,000",
+       "marks": 1
+      },
+      {
+       "verbatim": "Working Capital 45,600 OF",
+       "marks": 2
+      },
+      {
+       "verbatim": "Total Net Assets 388,360 OF",
+       "marks": 2
+      },
+      {
+       "verbatim": "Financed by:",
+       "marks": 1
+      },
+      {
+       "verbatim": "Share Capital €1 Ordinary Shares 600,000 340,000",
+       "marks": 2
+      },
+      {
+       "verbatim": "Profit & Loss Balance 31/12/22 / Closing reserves / Retained profit 48,360 OF",
+       "marks": 1
+      },
+      {
+       "verbatim": "Capital Employed 388,360 OF",
+       "marks": 2
+      }
+     ],
+     "contextNote": [
+      "Cost Dep N.B.V.",
+      "Authorised Issued"
+     ]
+    }
+   ],
+   "sources": [
+    "tb",
+    "is",
+    "sfp",
+    "w",
+    "s16",
+    "s17"
+   ],
+   "practiceNotes": [
+    "(a): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "c-i"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-business-studies-1-11",
+   "text": [
+    "Cupán Eco Ltd want to build a large extension to their premises.",
+    "(i) Recommend a suitable source of finance that Cupán Eco Ltd could use to fund the expansion. Give a reason for your answer."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Suitable source of finance: Long Term loan/ Grant / Shares/ Reserves",
+     "marks": 2
+    },
+    {
+     "kind": "anyN",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "options": [
+       "Long‐term Loan must have collateral/security and is over 5 years or no dilution of control.",
+       "Apply for a Grant, this is a source of finance that doesn’t have to be repaid but comes with conditions.",
+       "Cupán Eco Ltd can raise €260,000 by issuing further shares. They would not have to pay interest on this source of finance.",
+       "Cupán Eco could use its own reserves/retained earnings to help fund the expansion project. No collateral/security needed & they do not have to get a loan to fund expansion."
+      ]
+     },
+     "verbatim": "Reason:"
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "c-ii"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-business-studies-2-4",
+   "text": [
+    "(ii) Outline two economic benefits for the Irish government of the success of companies like ‘Cupán Eco Ltd’."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Generates more employment which leads to less Social Protection Payments and more income tax collected from workers."
+    },
+    {
+     "kind": "point",
+     "verbatim": "More Corporation Tax/ V.A.T collected which increases Government Revenue."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Creates a culture of enterprise in the Irish Economy which increases start‐up companies. This will lead to increased government revenue."
+    },
+    {
+     "kind": "point",
+     "verbatim": "More Spin off benefits which generates employment that leads to increased revenue."
+    }
+   ],
+   "total": 6,
+   "also": [
+    "jc-business-studies-2-3"
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "c-iii"
+   ],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-business-studies-1-5",
+   "text": [
+    "(iii) ‘’Corporate Social Responsibility is a concept whereby businesses and other organisations integrate their social and environmental responsibilities into their mainstream business operations, and business decisions are made with reference to wider sustainability issues.’’ ‐ The Department of Enterprise, Trade and Employment, January 2023.",
+    "Outline two social responsibilities Cupán Eco Ltd has to the local community."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Support local charities with financial contributions/Support charities which may have been chosen by the company’s employees."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Sponsor a local event/community group."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Employ locally where possible or use local suppliers."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Not to pollute/ congestion / Play a part for the climate in local area."
+    }
+   ],
+   "total": 6
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a-i"
+   ],
+   "schemePages": [
+    19
+   ],
+   "topic": "jc-business-studies-2-8",
+   "text": [
+    "The Central Statistics Office (CSO) conducts inflation measurement in Ireland.",
+    "(a) Using the information given below answer the questions that follow.",
+    "(i) Identify which category of goods and services shows the largest increase in price."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Housing, Water, Electricity, Gas and Other Fuels",
+     "marks": 5
+    }
+   ],
+   "sources": [
+    "bar"
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a-ii"
+   ],
+   "schemePages": [
+    19
+   ],
+   "topic": "jc-business-studies-2-8",
+   "text": [
+    "(ii) State the official measure of inflation in Ireland.",
+    "C_______________ P_____________ I______________"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Consumer Price Index",
+     "marks": 3,
+     "each": true
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a-iii"
+   ],
+   "schemePages": [
+    19
+   ],
+   "topic": "jc-business-studies-2-8",
+   "text": [
+    "(iii) Explain one impact a rising level of inflation can have on an individual and a business in your local area.",
+    "An individual:",
+    "A business in your local area:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "An individual:\nIt reduces an individual’s spending power/ less disposable income/ struggle to pay bills\nIncreased cost of living which would reduce a person’s standard of living\nIt can make changes to an individual’s budget/Increase personal stress/ affect wellbeing."
+    },
+    {
+     "kind": "point",
+     "verbatim": "A business in your local area\nPrices may have to be raised on goods and services/It may lead to a business becoming less competitive as prices go up/ It can impact on a business budgets.\nIncreased costs which result in businesses having to increase their prices e.g. A local bus company faced with higher fuel costs will have to increase consumer fares\nUncertainty, volitivity leads to lower capital investment."
+    }
+   ],
+   "total": 4
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b-i"
+   ],
+   "schemePages": [
+    20
+   ],
+   "topic": "jc-business-studies-2-2",
+   "text": [
+    "(b) Apple iPhone 14",
+    "(i) Use the above diagram to answer each of the following questions.",
+    "Write your answers in the spaces provided.",
+    "Indicate the equilibrium quantity demanded of the ‘Apple iPhone 14’.",
+    "Indicate the equilibrium price of the ‘Apple iPhone 14’.",
+    "Indicate the quantity demanded of the ‘Apple iPhone 14’ at €1,600."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Indicate the equilibrium quantity demanded of the ‘Apple iPhone 14’. 80 m Units"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Indicate the equilibrium price of the ‘Apple iPhone 14’. € 1,000"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Indicate the quantity demanded of the ‘Apple iPhone 14’ at €1,600. 20 m Units"
+    }
+   ],
+   "sources": [
+    "graph"
+   ],
+   "total": 9
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b-ii"
+   ],
+   "schemePages": [
+    20
+   ],
+   "topic": "jc-business-studies-2-2",
+   "text": [
+    "(ii) Explain the term substitute good and give an example of a substitute good for the ‘Apple iPhone 14’."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Explanation:\nA Substitute good is an alternative/similar/replacement good that could be used for the same purpose.",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Example:\nSamsung Galaxy, Google Pixel 7, Google Pixel 6a, Android, iPhone 13, iPad, laptop",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b-iii"
+   ],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-business-studies-2-2",
+   "text": [
+    "(iii) If there was a reduction in supply of Apple iPhones, what impact would this have on the price of Apple iPhones? Give a reason for your answer."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Impact: Prices would increase."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Reason: Due to the reduction in supply, prices will increase due to scarcity/rarity/ less goods available."
+    }
+   ],
+   "total": 5
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b-iv"
+   ],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-business-studies-2-2",
+   "text": [
+    "Decrease in the cost of producing an Apple iPhone 14",
+    "Increased supply of Apple iPhone 14",
+    "Decreased supply of Apple iPhone 14",
+    "Industrial action by Apple employees",
+    "Increased supply of Apple iPhone 14",
+    "Decreased supply of Apple iPhone 14",
+    "A storm blew the roof off a factory producing the Apple iPhone 14",
+    "Increased supply of Apple iPhone 14",
+    "Decreased supply of Apple iPhone 14"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Decrease in the cost of producing an Apple iPhone 14 — Increased supply of Apple iPhone 14"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Industrial action by Apple employees — Decreased supply of Apple iPhone 14"
+    },
+    {
+     "kind": "point",
+     "verbatim": "A storm blew the roof off a factory producing the Apple iPhone 14 — Decreased supply of Apple iPhone 14"
+    }
+   ],
+   "ticks": {
+    "page": 21,
+    "columns": [
+     "Increased supply of Apple iPhone 14",
+     "Decreased supply of Apple iPhone 14"
+    ]
+   },
+   "total": 9,
+   "partChoices": [
+    {
+     "part": "1",
+     "options": [
+      "Increased supply of Apple iPhone 14",
+      "Decreased supply of Apple iPhone 14"
+     ]
+    },
+    {
+     "part": "2",
+     "options": [
+      "Increased supply of Apple iPhone 14",
+      "Decreased supply of Apple iPhone 14"
+     ]
+    },
+    {
+     "part": "3",
+     "options": [
+      "Increased supply of Apple iPhone 14",
+      "Decreased supply of Apple iPhone 14"
+     ]
+    }
+   ],
+   "stem": [
+    "(iv) What impact would the following have on the supply of the Apple iPhone 14?",
+    "Place a tick (✓) in the correct box."
+   ],
+   "concept": "jc-business-studies-iv-impact-would-have-supply-apple"
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c-i"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-business-studies-2-3",
+   "text": [
+    "(c) The figures below were presented on budget day for a country as projections for the following year.",
+    "(i) Using the information from the pie chart above prepare the National Budget for the following year.",
+    "Is the government budget for the year a deficit or surplus?"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Expenditure",
+     "parts": [
+      {
+       "verbatim": "Health 24",
+       "marks": 1
+      },
+      {
+       "verbatim": "Transport 4",
+       "marks": 1
+      },
+      {
+       "verbatim": "Other 17",
+       "marks": 1
+      },
+      {
+       "verbatim": "Social Protection 23",
+       "marks": 1
+      },
+      {
+       "verbatim": "Education 10",
+       "marks": 1
+      },
+      {
+       "verbatim": "Justice 3",
+       "marks": 1
+      },
+      {
+       "verbatim": "Debt Servicing & EU Payments 14",
+       "marks": 1
+      },
+      {
+       "verbatim": "Total Expenditure 95",
+       "marks": 1
+      }
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Answer: € 10 O.F",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Is the government budget for the year a deficit or surplus? Surplus O.F",
+     "marks": 2,
+     "each": true
+    }
+   ],
+   "sources": [
+    "pie",
+    "bud",
+    "sbud"
+   ],
+   "practiceNotes": [
+    "(c)(i): where a line is marked O.F (own figure), the scheme still gives its marks if the figure is right for an earlier figure you worked out, even if that earlier figure was wrong."
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c-ii"
+   ],
+   "schemePages": [
+    23
+   ],
+   "topic": "jc-business-studies-2-3",
+   "text": [
+    "(c) The figures below were presented on budget day for a country as projections for the following year.",
+    "(ii) Using the pie chart of National Budget Planned Expenditure, on the previous page, identify the sector the government plans to spend most money on next year."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Health",
+     "marks": 4
+    }
+   ],
+   "sources": [
+    "pie"
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c-iii"
+   ],
+   "schemePages": [
+    23
+   ],
+   "topic": "jc-business-studies-2-3",
+   "text": [
+    "(iii) In the event of a surplus in the National Budget, advise the Minister for Finance what to do with the surplus money?"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Repay some of the National Debt."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Increase Government spending on any Government Dept. e.g., Education."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Use some of the surplus to improve public services e.g., build more hospitals and employ more doctors"
+    },
+    {
+     "kind": "point",
+     "verbatim": "Invest the surplus money."
+    }
+   ],
+   "total": 2
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c-iv"
+   ],
+   "schemePages": [
+    23
+   ],
+   "topic": "jc-business-studies-2-3",
+   "text": [
+    "(iv) Identify one example of capital expenditure and one example of current expenditure for the Department of Education.",
+    "Capital expenditure:",
+    "Current expenditure:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Capital expenditure: Building schools/colleges/buying school equipment, school chairs/school tables."
+    },
+    {
+     "kind": "point",
+     "verbatim": "Current expenditure: Paying teachers/ staff/ lecturers/SNA’s wages."
+    }
+   ],
+   "total": 4
+  }
+ ]
+}

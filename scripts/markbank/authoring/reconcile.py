@@ -41,7 +41,7 @@ import sys
 import subprocess
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from paper_census import SUBJECTS, census_subject, irish_manifest_files, key_label, maths_booklet_label  # noqa: E402
+from paper_census import SUBJECTS, JUNIOR_SUBJECTS, census_subject, irish_manifest_files, key_label, maths_booklet_label  # noqa: E402
 from ja_review_refs import reviewed_japanese_refs, bind_japanese_ref  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(
@@ -306,6 +306,12 @@ def reconcile_manifest(subject, census):
     manifest = (json.load(open(manifest_path, encoding='utf-8'))
                 if subject != 'music' else {})
     aliases = manifest.get('withdrawnAliases', manifest.get('aliases', {}))
+    if subject == 'english':
+        # The same task may be printed under several texts on one paper. Each
+        # printed address counts, but only while its canonical card is live.
+        path = os.path.join(ROOT, 'scripts', 'markbank', 'authored', 'english-printed-duplicates.json')
+        duplicates = json.load(open(path, encoding='utf-8'))['duplicates']
+        aliases = {**aliases, **{cid: entry['canonical'] for cid, entry in duplicates.items()}}
     shipped_ids = {cid for cid, _ in cards}
     covered = set()
     orphans = []
@@ -365,7 +371,7 @@ def reconcile_manifest(subject, census):
             'open': [expected[cid] for cid in open_ids],
         })
     leaves = len(expected)
-    return {
+    result = {
         'subject': subject, 'mode': census['mode'],
         'cards': len(cards), 'leaves': leaves,
         'covered': len(covered), 'excluded': 0,
@@ -374,6 +380,9 @@ def reconcile_manifest(subject, census):
         'orphans': orphans, 'unparsed': [], 'staleExclusions': [],
         'papers': papers, 'censusFlags': 0,
     }
+    if subject == 'english':
+        result['unreadPapers'] = [paper for paper in census['papers'] if paper.get('error')]
+    return result
 
 
 def reconcile_geography(census):
@@ -999,6 +1008,11 @@ def papers_inventory(subject):
     only (gitignored), so a deleted or swapped paper would silently shrink
     the census — this pins their names and sizes."""
     import hashlib
+    if subject == 'english':
+        path = os.path.join(ROOT, 'scripts', 'markbank', 'authored', 'english-paper-inventory.json')
+        papers = json.load(open(path, encoding='utf-8'))['papers']
+        rows = sorted(f"{paper['id']}:{paper['questionPaper']['sha256']}" for paper in papers)
+        return {'count': len(rows), 'hash': hashlib.sha256('\n'.join(rows).encode()).hexdigest()[:16]}
     if subject == 'accounting':
         folder = os.path.join(ROOT, 'scripts', 'markbank', 'accounting')
         rows = []
@@ -1077,7 +1091,11 @@ def main():
     ap.add_argument('--accept-regression', action='store_true',
                     help='record a baseline even though coverage fell')
     args = ap.parse_args()
-    targets = sorted(SUBJECTS) if args.all else [args.subject]
+    # A Junior Cycle subject joins --all once it ships a deck, the point at
+    # which the coverage ratchet (test/markBankCoverage.test.ts) requires its
+    # baseline entry; until then --all reads only what it read before.
+    targets = (sorted(SUBJECTS) + sorted(s for s in JUNIOR_SUBJECTS if os.path.isdir(os.path.join(DECKS, s)))
+               if args.all else [args.subject])
     if not targets or targets == [None]:
         ap.error('name a subject or pass --all')
     results = []
@@ -1088,12 +1106,16 @@ def main():
         results.append(r)
         problems += r['open'] + len(r['orphans']) + len(r['unparsed']) \
             + len(r['staleExclusions'])
+        if r['subject'] == 'english':
+            problems += len(r['unreadPapers'])
     if args.json:
         with open(args.json, 'w', encoding='utf-8') as fh:
             json.dump(results if args.all else results[0], fh,
                       ensure_ascii=False, indent=1)
         print(f'wrote {args.json}')
     if args.baseline == 'write':
+        if any(r['subject'] == 'english' and r['unreadPapers'] for r in results):
+            raise SystemExit('REFUSED: English baseline requires every inventoried paper to be read')
         if any(r['subject'] == 'applied-maths' for r in results) and any(
                 r['subject'] == 'applied-maths' and (r['open'] or r['orphans'] or r['staleExclusions']) for r in results):
             raise SystemExit('REFUSED: Applied Mathematics baseline requires zero open tasks, orphans and exclusions')

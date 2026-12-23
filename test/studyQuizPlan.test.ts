@@ -6,11 +6,15 @@
  * was studied, and scores a tick exactly as Mark Bank does.
  */
 
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { describe, expect, test } from 'vitest';
 import { QUIZ_SIZE, isQuizCard, planQuiz, quizPool, quizTopicLabel, resolveQuizDeck, loadQuiz, preferShortQuestions } from '@/components/study/quiz/studyQuizPlan';
-import { SUBJECTS, builtDecks, loadCards } from '@/components/MarkBank/deck';
+import { JUNIOR_SUBJECTS, SUBJECTS, builtDecks, loadCards } from '@/components/MarkBank/deck';
+import { studyQuizOpenForCycle } from '@/components/MarkBank/juniorRelease';
+import { isJuniorDeck } from '@/utils/markBankSubjectFamily.mjs';
 import { cardsForCurriculumNode } from '@/components/MarkBank/curriculumMenu';
-import { CURRICULUM_SPECIFICATIONS, type CanonicalCurriculumSpecification } from '@/curriculumRegistry';
+import { CURRICULUM_SPECIFICATIONS, resolveSubjectId, type CanonicalCurriculumSpecification } from '@/curriculumRegistry';
 import type { SecCard, SecQuestionCard } from '@/types/markBank';
 
 const base = {
@@ -116,16 +120,38 @@ describe('which deck', () => {
   });
 
   test('every built level remains available to a student studying that level', () => {
-    for (const { subjectId, level } of builtDecks()) {
+    // Junior Cycle decks are built too, but the quiz reads the Leaving Certificate list only (next test).
+    for (const { subjectId, level } of builtDecks().filter(deck => !isJuniorDeck(deck.subjectId))) {
       const subjectName = SUBJECTS.find(subject => subject.id === subjectId)!.title;
       expect(resolveQuizDeck(subjectName, undefined, [{ subjectName, level }]), `${subjectName}/${level}`)
         .toMatchObject({ subjectId, level, deckId: `${subjectId}-${level}` });
     }
   });
 
+  test('a Junior Cycle deck never serves the quiz, and a junior student is not offered one', () => {
+    for (const { subjectId, level } of builtDecks().filter(deck => isJuniorDeck(deck.subjectId))) {
+      const subjectName = JUNIOR_SUBJECTS.find(subject => subject.id === subjectId)!.title;
+      const deck = resolveQuizDeck(subjectName, undefined, [{ subjectName, level }]);
+      // Null where no Leaving Certificate subject shares the name (Science): no deck is served at all.
+      expect(Boolean(deck && isJuniorDeck(deck.subjectId)), subjectId).toBe(false);
+    }
+    expect(studyQuizOpenForCycle('junior')).toBe(false);
+    expect(studyQuizOpenForCycle('senior')).toBe(true);
+    expect(studyQuizOpenForCycle(undefined)).toBe(true);
+    for (const view of ['StudySessionView.tsx', 'StudySessionView.mobile.tsx']) {
+      const source = readFileSync(resolve(process.cwd(), 'components/study', view), 'utf8');
+      expect(source, view).toContain('const quizEnabled = quizOffered &&');
+      expect(source, view).toContain('onQuizAtEndChange={settingsContext && quizOffered ?');
+    }
+  });
+
   test('a subject with no deck gets no quiz', () => {
-    // Agricultural Economics: a real subject (it is in the curriculum) that will never have a deck, because it is
-    // no longer examined. Hebrew Studies served here until it was carded (8 Dec 2026).
+    // Climate Action and Sustainable Development: a real subject (onboarding offers it, the curriculum resolves it)
+    // with no deck yet, because it is first examined in 2027. Hebrew Studies served here until it was carded
+    // (8 Dec 2026), then Agricultural Economics until it was taken out of the app (14 Dec 2026).
+    expect(resolveSubjectId('Climate Action and Sustainable Development')).toBeTruthy();
+    expect(resolveQuizDeck('Climate Action and Sustainable Development', undefined, [])).toBeNull();
+    // A subject taken out of the app reads as any unknown name does.
     expect(resolveQuizDeck('Agricultural Economics', undefined, [])).toBeNull();
     expect(resolveQuizDeck('Not a subject', undefined, [])).toBeNull();
   });

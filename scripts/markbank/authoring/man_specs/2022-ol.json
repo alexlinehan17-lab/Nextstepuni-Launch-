@@ -1,0 +1,1002 @@
+{
+ "year": 2022,
+ "level": "ol",
+ "listeningRule": "Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.",
+ "listeningInstruction": "Questions to be answered in English, not necessarily in complete sentences.",
+ "cards": [
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    1,
+    null,
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear Lili introduce herself.",
+   "question": "How many people are there in Lili’s family?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "4/four",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    2,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear Lili introduce herself.",
+   "question": "What does Lili’s father do?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "teacher",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    2,
+    "b",
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear Lili introduce herself.",
+   "question": "What does Lili’s mother do?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "nurse",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    3,
+    null,
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear Lili introduce herself.",
+   "question": "What hobbies do the family members have? Tick (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "text": "singing"
+    },
+    {
+     "text": "drawing"
+    },
+    {
+     "text": "playing computer games",
+     "schemeText": "playing computer game"
+    },
+    {
+     "text": "jogging"
+    },
+    {
+     "text": "playing basketball"
+    }
+   ],
+   "rows": [
+    {
+     "answer": "father",
+     "marks": 3
+    },
+    {
+     "answer": "mother",
+     "marks": 3
+    },
+    {
+     "answer": "older brother",
+     "marks": 3
+    },
+    {
+     "answer": "Lili",
+     "marks": 3
+    },
+    {
+     "answer": "Lili",
+     "marks": 3
+    }
+   ],
+   "marks": 15
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "a",
+    null
+   ],
+   "page": 5,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between a lady and a travel agent.",
+   "question": "What ticket does she want to buy?",
+   "choices": [
+    "Bus ticket",
+    "Train ticket",
+    "Airplane ticket"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Airplane ticket",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "b",
+    null
+   ],
+   "page": 5,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between a lady and a travel agent.",
+   "question": "Where does she want to go?",
+   "choices": [
+    "Beijing",
+    "Shanghai",
+    "Dublin"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Shanghai",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    2,
+    "a",
+    null
+   ],
+   "page": 5,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between a lady and a travel agent.",
+   "question": "When will she go?",
+   "choices": [
+    "18th July",
+    "18th January",
+    "17th August"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "18th July",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    2,
+    "b",
+    null
+   ],
+   "page": 5,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between a lady and a travel agent.",
+   "question": "What is her family name?",
+   "choices": [
+    "Wang Ming",
+    "Wang",
+    "Ming"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Wang",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    3,
+    null,
+    null
+   ],
+   "page": 5,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between a lady and a travel agent.",
+   "question": "What is her mobile number? Indicate your answers in each case by inserting the missing numbers.",
+   "shape": "grid",
+   "gridHead": "1",
+   "marks": 8,
+   "gridNoHead": true
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    1,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Jason and Lisa.",
+   "question": "What do they want to do tomorrow?",
+   "choices": [
+    "watch a movie",
+    "buy a TV",
+    "go to a concert"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "watch a movie/film/go to the cinema",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    1,
+    "b",
+    null
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Jason and Lisa.",
+   "question": "What is the relationship between the two people?",
+   "choices": [
+    "classmates",
+    "best friends",
+    "daughter and father"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "daughter and father",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    2,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LC",
+     2,
+     "a",
+     null
+    ],
+    [
+     "LC",
+     2,
+     "b",
+     null
+    ],
+    [
+     "LC",
+     2,
+     "c",
+     null
+    ]
+   ],
+   "page": 6,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Jason and Lisa.",
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(a)",
+     "text": "Lisa likes sports."
+    },
+    {
+     "label": "(b)",
+     "text": "They will leave home after lunch."
+    },
+    {
+     "label": "(c)",
+     "text": "They will take a taxi."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 3
+    },
+    {
+     "answer": "False",
+     "marks": 3
+    },
+    {
+     "answer": "False",
+     "marks": 3
+    }
+   ],
+   "marks": 9
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    null,
+    null,
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear an announcement made by a tour guide.",
+   "question": "Match the corresponding activities with the time. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "text": "have breakfast"
+    },
+    {
+     "text": "have lunch"
+    },
+    {
+     "text": "have dinner"
+    },
+    {
+     "text": "visit Dublin Zoo"
+    },
+    {
+     "text": "go shopping"
+    },
+    {
+     "text": "watch the dance"
+    }
+   ],
+   "rows": [
+    {
+     "answer": "9:30 a.m.",
+     "marks": 3
+    },
+    {
+     "answer": "1:00 p.m.",
+     "marks": 3
+    },
+    {
+     "answer": "6:00 p.m.",
+     "marks": 3
+    },
+    {
+     "answer": "10:00 a.m.",
+     "marks": 3
+    },
+    {
+     "answer": "5:00 p.m.",
+     "marks": 3
+    },
+    {
+     "answer": "2:00 p.m.",
+     "marks": 3
+    }
+   ],
+   "marks": 18
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    1,
+    "a",
+    null
+   ],
+   "page": 8,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between a man and a customer.",
+   "question": "Where does this conversation take place?",
+   "choices": [
+    "at a market",
+    "at a coffee shop",
+    "at a restaurant"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "at a restaurant",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    1,
+    "b",
+    null
+   ],
+   "page": 8,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between a man and a customer.",
+   "question": "What food is NOT available?",
+   "choices": [
+    "chicken",
+    "rice",
+    "noodles"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "rice",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    2,
+    null,
+    null
+   ],
+   "page": 8,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between a man and a customer.",
+   "question": "What drinks does the customer order?",
+   "choices": [
+    "water and tea",
+    "coffee and tea",
+    "water and coffee"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "water and coffee",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    3,
+    null,
+    null
+   ],
+   "page": 8,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between a man and a customer.",
+   "question": "What is the total cost?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "37/37Yuan/37 Kuai",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    null,
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
+   "question": "How long will it take to reach Beijing?",
+   "choices": [
+    "6.5 hours",
+    "2.5 hours",
+    "half an hour"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "2.5 hours",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    2,
+    null,
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
+   "question": "What is the weather like in the evening in Beijing?",
+   "choices": [
+    "neither cold nor hot",
+    "very hot",
+    "very cold"
+   ],
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "very cold",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    3,
+    null,
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
+   "question": "What does Zhang Qiu want to do before they arrive in Beijing?",
+   "shape": "points",
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "Listen to the music",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    4,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LF",
+     4,
+     "a",
+     null
+    ],
+    [
+     "LF",
+     4,
+     "b",
+     null
+    ]
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(a)",
+     "text": "The conversation happens in the afternoon."
+    },
+    {
+     "label": "(b)",
+     "text": "Li Ming wants to have a rest before they arrive in Beijing."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 3
+    },
+    {
+     "answer": "False",
+     "marks": 3
+    }
+   ],
+   "marks": 6
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    3,
+    "d",
+    null
+   ],
+   "page": 6,
+   "schemePage": 5,
+   "question": "When the parents hear that 张秋 is coming home, how do they feel?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "They miss her.",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    3,
+    "g",
+    null
+   ],
+   "covers": [
+    [
+     "A",
+     3,
+     "g",
+     "i"
+    ],
+    [
+     "A",
+     3,
+     "g",
+     "ii"
+    ]
+   ],
+   "page": 6,
+   "schemePage": 5,
+   "question": "Answer one of the following questions, (i) or (ii). (i) Do you know any other festival that shares similar traditions to 中秋节? What is the festival and its tradition? (ii) Do you know any other tradition of 中秋节？What is it?",
+   "shape": "unprinted",
+   "marks": 8,
+   "directive": "(Any reasonable explanation gets full marks.)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "e",
+    "ii"
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "marks": 3,
+   "items": [
+    {
+     "label": "(ii)",
+     "text": "This is the first time the author comes to China."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 3
+    }
+   ],
+   "conceptId": "man-author-before-box",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "e",
+    "iii"
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "marks": 3,
+   "items": [
+    {
+     "label": "(iii)",
+     "text": "The author never tried Chinese food before coming to China."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "False",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "f",
+    "i"
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "stem": "Translate the following sentences.",
+   "question": "我在爱尔兰吃了中国的面条。",
+   "shape": "points",
+   "marks": 1,
+   "rows": [
+    {
+     "answer": "I ate Chinese noodles in Ireland.",
+     "marks": 1
+    }
+   ],
+   "directive": "(Any correct translation = 1 mark)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "f",
+    "ii"
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "stem": "Translate the following sentences.",
+   "question": "我明天去学校吃一吃面条。",
+   "shape": "points",
+   "marks": 1,
+   "rows": [
+    {
+     "answer": "Tomorrow I will go to school to eat noodles.",
+     "marks": 1
+    }
+   ],
+   "directive": "(Any correct translation = 1 mark)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "h",
+    null
+   ],
+   "page": 9,
+   "schemePage": 7,
+   "question": "Write down the radicals of the following characters and the meaning of the radicals.",
+   "shape": "grid",
+   "gridHead": "Radical of the character (Answer in Chinese)",
+   "marks": 6,
+   "schemeGridHead": "Radical of the character (Answer in Chinese)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "b",
+    null
+   ],
+   "page": 4,
+   "schemePage": 4,
+   "question": "When will the competition take place?",
+   "conceptId": "man-competition-place-take",
+   "shape": "points",
+   "marks": 16,
+   "note": "(8 marks each. Partial marks for each box = 4 marks)",
+   "rows": [
+    {
+     "answer": "1st of May",
+     "marks": 8,
+     "permittedMarks": [
+      0,
+      4,
+      8
+     ],
+     "for": "Month and date:"
+    },
+    {
+     "answer": "10:00 a.m.",
+     "marks": 8,
+     "permittedMarks": [
+      0,
+      4,
+      8
+     ],
+     "for": "Time:"
+    }
+   ],
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "i",
+    null
+   ],
+   "page": 9,
+   "schemePage": 7,
+   "question": "There are four words in the text which include the character ‘study’. Find three of them, write the word in Chinese and provide the meaning in English.",
+   "conceptId": "man-find-include-meaning",
+   "shape": "mixed",
+   "marks": 6,
+   "rows": [
+    {
+     "options": [
+      "大学",
+      "同学",
+      "学习",
+      "学校"
+     ],
+     "pick": 3,
+     "per": 1,
+     "note": "(Any three Chinese words = 1 mark each)"
+    },
+    {
+     "options": [
+      "大学 – college/university",
+      "同学 – classmate",
+      "学习 – study/learn",
+      "学校 – school"
+     ],
+     "pick": 3,
+     "per": 1,
+     "note": "(Any three English meanings of the Chinese words = 1 mark each)"
+    }
+   ],
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "c",
+    null
+   ],
+   "page": 7,
+   "schemePage": 6,
+   "question": "List two cards mentioned in the diary entry.",
+   "conceptId": "man-cards-diary-entry",
+   "shape": "pick",
+   "pick": 2,
+   "per": 1,
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Phone card (SIM card)"
+    },
+    {
+     "answer": "bank card"
+    },
+    {
+     "answer": "bus card (leap card/transport card)"
+    }
+   ],
+   "directive": "(Any two of the above three types of cards = 1 mark each)",
+   "topicId": "mandarin-chinese-3-3"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "g",
+    null
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "question": "In your opinion, would the two types of 面条 mentioned in the diary taste the same? Please give one reason.",
+   "conceptId": "man-diary-opinion-please",
+   "shape": "unprinted",
+   "marks": 1,
+   "directive": "Open question: Any reasonable explanation gets full marks.",
+   "topicId": "mandarin-chinese-3-3"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    null,
+    null
+   ],
+   "page": 3,
+   "schemePage": 4,
+   "question": "Match the pictures with the corresponding words. Indicate your answers in each case by inserting the letter which corresponds in the boxes.",
+   "shape": "points",
+   "marks": 10,
+   "rows": [
+    {
+     "answer": "B",
+     "marks": 1,
+     "for": "书包"
+    },
+    {
+     "answer": "D",
+     "marks": 1,
+     "for": "面包"
+    },
+    {
+     "answer": "H",
+     "marks": 1,
+     "for": "火车"
+    },
+    {
+     "answer": "A",
+     "marks": 1,
+     "for": "汽车"
+    },
+    {
+     "answer": "F",
+     "marks": 1,
+     "for": "电脑"
+    },
+    {
+     "answer": "I",
+     "marks": 1,
+     "for": "电灯"
+    },
+    {
+     "answer": "G",
+     "marks": 1,
+     "for": "米饭"
+    },
+    {
+     "answer": "C",
+     "marks": 1,
+     "for": "饭店"
+    },
+    {
+     "answer": "J",
+     "marks": 1,
+     "for": "手机"
+    },
+    {
+     "answer": "E",
+     "marks": 1,
+     "for": "飞机"
+    }
+   ],
+   "matchGrid": true,
+   "conceptId": "man-case-corresponding-corresponds",
+   "topicId": "mandarin-chinese-3-3"
+  }
+ ]
+}

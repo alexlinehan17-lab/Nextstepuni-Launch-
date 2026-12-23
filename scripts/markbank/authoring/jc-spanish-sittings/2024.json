@@ -1,0 +1,1314 @@
+{
+ "year": 2024,
+ "sources": {
+  "q9": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 9: the activities, the pictures and the grid",
+   "ownTitle": true,
+   "p": 10,
+   "box": [
+    50,
+    140,
+    545,
+    735
+   ]
+  },
+  "q10": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 10: the pictures and the phrases",
+   "ownTitle": true,
+   "p": 11,
+   "box": [
+    55,
+    112,
+    545,
+    622
+   ]
+  },
+  "q11": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Mad Cool",
+   "p": 12,
+   "box": [
+    80,
+    108,
+    540,
+    378
+   ]
+  },
+  "q12": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 12: the text about Luis Fonsi",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    50,
+    108,
+    545,
+    306
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 13: the dialogue between Rosa and Carlos",
+   "ownTitle": true,
+   "p": 14,
+   "box": [
+    75,
+    99,
+    540,
+    298
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Primark en España",
+   "p": 15,
+   "box": [
+    52,
+    94,
+    543,
+    328
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Málaga",
+   "p": 16,
+   "box": [
+    50,
+    104,
+    543,
+    756
+   ]
+  },
+  "q16": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Question 16: the information Juan gives",
+   "ownTitle": true,
+   "p": 18,
+   "box": [
+    52,
+    185,
+    545,
+    366
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 9,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the following activities and images by filling in the grid."
+   ],
+   "source": "q9",
+   "topic": "0-6",
+   "marks": 8,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "match",
+     "key": "A",
+     "s": "Bailar",
+     "v": "3",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "B",
+     "s": "Ver arte",
+     "v": "7",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "C",
+     "s": "Ir de vacaciones",
+     "v": "1",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "D",
+     "s": "Ir en bicicleta",
+     "v": "6",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "E",
+     "s": "Sacar un libro",
+     "v": "8",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "G",
+     "s": "Esquiar",
+     "v": "5",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "H",
+     "s": "Hacer piragüismo",
+     "v": "2",
+     "m": 1
+    },
+    {
+     "t": "match",
+     "key": "I",
+     "s": "Jugar al fútbol",
+     "v": "4",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Look at the images below and match the correct number with the Spanish phrase."
+   ],
+   "source": "q10",
+   "topic": "0-6",
+   "marks": 12,
+   "schemePage": 7,
+   "matching": "5 3 1 6 2 4",
+   "rows": [
+    {
+     "t": "match",
+     "s": "Tener sueño",
+     "v": "5",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Cortarse el pelo",
+     "v": "3",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Tocar el piano",
+     "v": "1",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Hacer equitación",
+     "v": "6",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Dar un paseo con el perro",
+     "v": "2",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Ir al gimnasio",
+     "v": "4",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text about a festival and answer the questions in Spanish.",
+   "question": [
+    "¿Cuáles son las fechas del festival?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "del 6 al 8 de julio",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text about a festival and answer the questions in Spanish.",
+   "question": [
+    "¿En qué calle tiene lugar?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Laguna Dalga",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text about a festival and answer the questions in Spanish.",
+   "question": [
+    "¿Cómo se puede llegar?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 3,
+     "steps": [
+      3,
+      1,
+      1
+     ],
+     "options": [
+      "en metro",
+      "en autobús",
+      "en taxi"
+     ],
+     "schemeNote": [
+      "[First correct answer = 3m]"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text about a festival and answer the questions in Spanish.",
+   "question": [
+    "¿Cuánto cuesta la entrada?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "75 euro",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the text about a festival and answer the questions in Spanish.",
+   "question": [
+    "¿Dónde se pueden comprar las entradas?"
+   ],
+   "source": "q11",
+   "topic": "0-5",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 5,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "en línea/www.madcoolfestival.es",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in English.",
+   "question": [
+    "When was Fonsi born?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "15 April 1978",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in English.",
+   "question": [
+    "Describe Fonsi physically."
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 9,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "short",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "thin",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "dark hair",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in English.",
+   "question": [
+    "What nationality is Fonsi and what nationality is Águeda?",
+    "(i) Fonsi:",
+    "(ii) Águeda:"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "part": "(i)",
+     "head": "Fonsi:",
+     "v": "Puerto Rican",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "part": "(ii)",
+     "head": "Águeda:",
+     "v": "Spanish",
+     "m": 3
+    }
+   ],
+   "extra": [
+    "2-0"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in English.",
+   "question": [
+    "What does Águeda work as?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Model",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "TV Presenter",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the text and answer the questions in English.",
+   "question": [
+    "What is said about the Despacito video?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "One of:",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "most viewed on YouTube",
+      "filmed in Puerto Rico"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text below and answer the questions in English.",
+   "question": [
+    "What does Rosa want to do after work?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "cinema",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text below and answer the questions in English.",
+   "question": [
+    "Who is visiting Carlos?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 5,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(his) favourite uncle, identical twin daughters",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text below and answer the questions in English.",
+   "question": [
+    "How long will Carlos’ visitors stay?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "all weekend",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text below and answer the questions in English.",
+   "question": [
+    "What is Carlos doing tomorrow afternoon?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "washing his father’s car",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the text below and answer the questions in English.",
+   "question": [
+    "What does Rosa suggest they can do?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "have dinner in the new Colombian restaurant",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Read the text below and answer the questions in English.",
+   "question": [
+    "What time will Rosa and Carlos meet?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "around 9:15",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "Read the text below and answer the questions in English.",
+   "question": [
+    "Where does Rosa suggest they meet?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "beside the town hall",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Primark in Spain and answer the questions in English.",
+   "question": [
+    "What did Primark do in 2006?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 5,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Opened its first European shop in Spain",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Primark in Spain and answer the questions in English.",
+   "question": [
+    "Besides clothes, what else does Primark sell?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "cheap shoes",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "children’s toys",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "household articles",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Primark in Spain and answer the questions in English.",
+   "question": [
+    "In which Spanish cities did Primark open shops last year?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Bilbao",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Seville",
+     "m": 1
+    }
+   ],
+   "extra": [
+    "2-0"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Primark in Spain and answer the questions in English.",
+   "question": [
+    "How is the Primark in Gran Vía, Madrid described?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Two of:",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "enormous",
+      "5 floors",
+      "more than 500 employees"
+     ]
+    }
+   ],
+   "extra": [
+    "2-0"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Malaga and answer the questions in English.",
+   "question": [
+    "How many days of sunshine per year in Malaga?",
+    "(paragraph 1)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "330",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Malaga and answer the questions in English.",
+   "question": [
+    "When can you do water sports in Malaga?",
+    "(paragraph 1)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "all year",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Malaga and answer the questions in English.",
+   "question": [
+    "What can you see from the Gibralfaro castle?",
+    "(paragraph 2)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Two of:",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "panoramic views",
+      "commercial port",
+      "old cathedral",
+      "bull ring",
+      "African coast"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Malaga and answer the questions in English.",
+   "question": [
+    "Malaga is a good city for eating out. Tick (✓) one box only:",
+    "(paragraph 3)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "0-7",
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "true",
+     "m": 3
+    }
+   ],
+   "choices": [
+    "true",
+    "false"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Malaga and answer the questions in English.",
+   "question": [
+    "What is said about going out for tapas?",
+    "(paragraph 3)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "fun (way of eating out)",
+     "m": 3
+    },
+    {
+     "t": "point",
+     "v": "(you can) try typical dishes",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Malaga and answer the questions in English.",
+   "question": [
+    "When does the festival Feria de Málaga take place?",
+    "(paragraph 4)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "2nd half of August",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Malaga and answer the questions in English.",
+   "question": [
+    "What do people do during the festival week?",
+    "(paragraph 4)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "dress in traditional clothes",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "sing",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "dance",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "h"
+   ],
+   "kind": "question",
+   "stem": "Read the text about Malaga and answer the questions in English.",
+   "question": [
+    "What activities are there for families in the Port of Malaga?",
+    "(paragraph 5)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "theme park",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "concerts",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "expositions",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Juan Ramos is applying for a place in a summer camp.",
+    "Complete his application form below in Spanish with the information given.",
+    "Nombre y Apellido:",
+    "Dirección:",
+    "Edad:",
+    "Fecha de nacimiento:",
+    "Tiempo Libre:"
+   ],
+   "source": "q16",
+   "topic": "0-11",
+   "marks": 10,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "head": "Nombre y Apellido:",
+     "v": "Juan Ramos",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "Dirección:",
+     "v": "(La) Calle San Andrés 15, 4(º) B, Zamora",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "Edad:",
+     "v": "catorce",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "Fecha de nacimiento:",
+     "v": "25 de marzo de 2009",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "Tiempo Libre:",
+     "v": "jugar al balonmano",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "kind": "rubric",
+   "question": [
+    "Write a blog about your school in Spanish including the following:",
+    "(a) Describe el colegio",
+    "(b) El uniforme",
+    "(c) Las asignaturas",
+    "(d) Los recreos",
+    "(e) Describe a un profesor"
+   ],
+   "topic": "0-10",
+   "marks": 30,
+   "schemePage": 10,
+   "joinReason": "One blog, marked as one: the scheme gives a content mark for each of the five points and one expression mark for the whole.",
+   "notes": [
+    "Candidates are expected to develop all points.",
+    "Mark each point individually first for Content and then mark globally for Expression using the criteria below.",
+    "Content 10 marks + Expression 20 marks = 30 marks",
+    "CONTENT 5 points x maximum 2m = 10 marks",
+    "Mark each point individually using the criteria below:",
+    "Top • Content mostly clear and relevant 2m",
+    "• Point developed",
+    "Bottom • Content partly clear and relevant 1m",
+    "• Point not developed",
+    "• Content unclear/irrelevant 0m",
+    "Award marks for the overall expression the candidate demonstrates across all points answered.",
+    "In order to award marks in the Top category all 5 points must be answered – proceed to Table B.",
+    "If less than 5 points are answered, please refer to Table A and then proceed to Table B to mark.",
+    "Table A",
+    "Points answered 1 2 3 4",
+    "Maximum marks awarded: 4m 8m 12m 15m"
+   ],
+   "practice": [
+    "One card for the whole blog: give each of the five points its content mark first (2 marks each), then place the whole blog in one expression category.",
+    "Answered fewer than five points? The scheme caps the expression mark (Table A): one point answered, at most 4 marks; two, 8; three, 12; four, 15. Only a blog that answers all five can reach the Top category."
+   ],
+   "criteria": [
+    {
+     "id": "a",
+     "label": "Describe el colegio",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "b",
+     "label": "El uniforme",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "c",
+     "label": "Las asignaturas",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "d",
+     "label": "Los recreos",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "e",
+     "label": "Describe a un profesor",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 20,
+     "bands": [
+      {
+       "label": "Top",
+       "range": "16 – 20m",
+       "guidance": [
+        "Vocabulary – possibly rich and idiomatic",
+        "Verbs and tenses – correct"
+       ]
+      },
+      {
+       "label": "Middle",
+       "range": "9 – 15m",
+       "guidance": [
+        "Vocabulary – good/very good",
+        "Verbs and tenses – mostly correct"
+       ]
+      },
+      {
+       "label": "Bottom",
+       "range": "1 – 8m",
+       "guidance": [
+        "Vocabulary – adequate/limited",
+        "Verbs and tenses – limited/mostly incorrect"
+       ]
+      },
+      {
+       "label": "Incomprehensible / irrelevant",
+       "range": "0m"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [],
+   "kind": "rubric",
+   "question": [
+    "Write to your new friend in Spanish using the points below. (Write approximately 200 words)",
+    "Tú y tu familia.",
+    "Una descripción de tu casa.",
+    "Lo que haces los fines de semana.",
+    "Tus pasatiempos.",
+    "Tu mejor amigo/a.",
+    "¿Qué hiciste durante las vacaciones de Navidad?",
+    "Tus planes para el verano.",
+    "Tus planes para el próximo año escolar."
+   ],
+   "topic": "0-10",
+   "marks": 40,
+   "schemePage": 11,
+   "notes": [
+    "Candidates are expected to develop all points.",
+    "Mark each point individually first for Content and then mark globally for Expression using the criteria below.",
+    "Content 16 marks + Expression 24 marks = 40 marks",
+    "CONTENT 8 points x maximum 2m = 16 marks",
+    "Mark each point individually using the criteria below:",
+    "Top • Content mostly clear and relevant 2m",
+    "• Point developed",
+    "Bottom • Content partly clear and relevant 1m",
+    "• Point not developed",
+    "• Content unclear/irrelevant 0",
+    "Award marks for the overall expression the candidate demonstrates across all points answered.",
+    "In order to award marks in the Top category all 8 points must be answered – proceed to Table B.",
+    "If less than 8 points are answered, please refer to Table A and then proceed to Table B to mark.",
+    "Table A",
+    "Points answered 1 2 3 4 5 6 7",
+    "Maximum marks awarded: 4m 6m 9m 10m 12m 14m 17m"
+   ],
+   "practice": [
+    "One card for the whole letter: give each of the eight points its content mark first (2 marks each), then place the whole letter in one expression category.",
+    "Answered fewer than eight points? The scheme caps the expression mark (Table A): one point answered, at most 4 marks; two, 6; three, 9; four, 10; five, 12; six, 14; seven, 17. Only a letter that answers all eight can reach the Top category."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "Tú y tu familia.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p2",
+     "label": "Una descripción de tu casa.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p3",
+     "label": "Lo que haces los fines de semana.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p4",
+     "label": "Tus pasatiempos.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p5",
+     "label": "Tu mejor amigo/a.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p6",
+     "label": "¿Qué hiciste durante las vacaciones de Navidad?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p7",
+     "label": "Tus planes para el verano.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "p8",
+     "label": "Tus planes para el próximo año escolar.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 24,
+     "bands": [
+      {
+       "label": "Top",
+       "range": "18 – 24m",
+       "guidance": [
+        "Vocabulary – possibly rich and idiomatic",
+        "Verbs and tenses – correct"
+       ]
+      },
+      {
+       "label": "Middle",
+       "range": "10 – 17m",
+       "guidance": [
+        "Vocabulary – good/very good",
+        "Verbs and tenses – mostly correct"
+       ]
+      },
+      {
+       "label": "Bottom",
+       "range": "1 - 9m",
+       "guidance": [
+        "Vocabulary – adequate/limited",
+        "Verbs and tenses – limited/mostly incorrect"
+       ]
+      },
+      {
+       "label": "Incomprehensible / irrelevant",
+       "range": "0m"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

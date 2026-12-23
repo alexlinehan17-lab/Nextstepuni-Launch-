@@ -1,5 +1,6 @@
 import { beforeAll, expect, it } from 'vitest';
 import { builtDecks, deckSize, levelsFor, loadCards } from '../components/MarkBank/deck';
+import { isShownDeck } from '../components/MarkBank/juniorRelease';
 import { askRecord, atlasLinkForCard, loadAtlasModel, modelHeadingGroups } from '../components/PaperTrail/atlasModel';
 import { markBankCurriculumMenu, menuTopicIds } from '../components/MarkBank/curriculumMenu';
 import { LISTENING_SUBJECT_IDS, listeningSittings } from '../components/ListeningStudio/model';
@@ -29,7 +30,9 @@ it('every shipped card has a route through its actual Mark Bank menu or Listenin
     await loadAtlasModel(subjectId);
     const written = cards.filter(card => !card.audioMaterial);
     const menu = markBankCurriculumMenu(subjectId, level, '2027-06-09', written);
-    if (!menu.model) fallback.push(`${subjectId}/${level}`);
+    // A Junior Cycle deck is served once its subject is released, and must be on the single model by then; until
+    // then (juniorRelease.ts) its cards are still routed below but it may read its curriculum list.
+    if (!menu.model && isShownDeck(subjectId)) fallback.push(`${subjectId}/${level}`);
     const topics = new Set(menu.strands.flatMap(group => group.topics.map(topic => topic.id)));
     for (const card of written) {
       if (!menuTopicIds(card, menu).some(id => topics.has(id))) missing.push(`${subjectId}/${level}: ${card.id}`);

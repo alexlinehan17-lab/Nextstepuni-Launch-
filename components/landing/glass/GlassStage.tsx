@@ -13,6 +13,7 @@
 
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { MotionDiv, useReducedMotion } from '../../Motion';
+import { CompactPreview } from '../../../hooks/useMobileAppDesign';
 import { L } from '../theme';
 import { useLogicalWidth } from './useLogicalWidth';
 import { getLenis } from '../scroll';
@@ -20,7 +21,7 @@ import { SubjectAccessContext } from '../../launchpad/SubjectAccess';
 import { shakeLockedControl } from '../../ui/LockedButton';
 
 export interface AutoStep {
-  /** Button label to look for (substring match on textContent). */
+  /** Part of the button's words, or of its spoken name (aria-label) where its words do not match. */
   text: string;
   /** Wait after pressing, ms. */
   hold: number;
@@ -57,7 +58,10 @@ const norm = (s: string) => s.replace(/\s+/g, ' ').trim();
 const defaultName = (el: HTMLElement) => norm((el.getAttribute('aria-label') ?? el.textContent ?? '').split(',')[0]);
 const findButton = (root: HTMLElement, text: string): HTMLElement | null => {
   const all = Array.from(root.querySelectorAll<HTMLElement>('button, a[role="button"]'));
-  return all.find(el => (el.textContent ?? '').trim().toLowerCase().includes(text.toLowerCase())) ?? null;
+  const wanted = text.toLowerCase();
+  // By the words on the button first, then by its spoken name ("Marking scheme" is read out as "Show the marking scheme").
+  return all.find(el => (el.textContent ?? '').toLowerCase().includes(wanted))
+    ?? all.find(el => (el.getAttribute('aria-label') ?? '').toLowerCase().includes(wanted)) ?? null;
 };
 
 export const GlassStage: React.FC<{
@@ -71,16 +75,19 @@ export const GlassStage: React.FC<{
   className?: string;
   /** Override the width the surface is laid out at (default: the app's own breakpoint logic). */
   logicalWidth?: number;
+  compactBelow?: number;
   /** Controls to show locked. */
   locks?: GlassLocks;
   canSelectSubject?: (subject: string) => boolean;
-}> = ({ children, height = 680, auto, active, className = '', logicalWidth, locks, canSelectSubject }) => {
+}> = ({ children, height = 680, auto, active, className = '', logicalWidth, compactBelow = 0, locks, canSelectSubject }) => {
   const reduce = useReducedMotion();
+  // In the design previews the visitor controls the demo and can scroll past it.
+  const handsOn = document.documentElement.hasAttribute('data-hands-on');
   const hostRef = useRef<HTMLDivElement>(null);
   const innerRef = useRef<HTMLDivElement>(null);
   const [hostWidth, setHostWidth] = useState(0);
   const autoLogical = useLogicalWidth(hostWidth);
-  const logical = logicalWidth ?? autoLogical;
+  const logical = logicalWidth ?? (handsOn && hostWidth ? hostWidth : autoLogical);
   const scale = hostWidth > 0 ? Math.min(1, hostWidth / logical) : 1;
 
   useEffect(() => {
@@ -123,6 +130,7 @@ export const GlassStage: React.FC<{
   useEffect(() => {
     const root = innerRef.current;
     if (!root) return;
+    if (handsOn) return;
     const onWheel = (e: WheelEvent) => {
       // A nested app pane may still have room even when this outer frame does not.
       let node = e.target instanceof Element ? e.target : null;
@@ -193,7 +201,7 @@ export const GlassStage: React.FC<{
     return () => { mo.disconnect(); if (raf) cancelAnimationFrame(raf); root.removeEventListener('click', onClick, true); };
   }, [locks, active]);
   useEffect(() => {
-    if (!auto || !active || interacted || reduce) { setCursor(null); return; }
+    if (handsOn || !auto || !active || interacted || reduce) { setCursor(null); return; }
     let cancelled = false;
     const timers: number[] = [];
     const later = (fn: () => void, ms: number) => { const id = window.setTimeout(() => { if (!cancelled) fn(); }, ms); timers.push(id); };
@@ -222,13 +230,13 @@ export const GlassStage: React.FC<{
     };
     run(0);
     return () => { cancelled = true; timers.forEach(clearTimeout); };
-  }, [auto, active, interacted, reduce, scale, height]);
+  }, [auto, active, handsOn, interacted, reduce, scale, height]);
 
   return (
     <div
       ref={hostRef}
       className={`landing-glass-host ${className}`}
-      style={{ position: 'relative', width: '100%', height: Math.round(height * scale), overflow: 'hidden', background: L.paper }}
+      style={{ position: 'relative', width: '100%', height: Math.round(height * scale), overflow: 'hidden', background: handsOn ? 'inherit' : L.paper }}
       onPointerDownCapture={stop}
       onKeyDownCapture={stop}
       onWheelCapture={stop}
@@ -237,9 +245,11 @@ export const GlassStage: React.FC<{
       <div
         ref={innerRef}
         className="landing-glass"
-        style={{ position: 'absolute', top: 0, left: 0, width: logical, height, overflowY: 'auto', overflowX: 'hidden', transform: `scale(${scale})`, transformOrigin: '0 0', overscrollBehavior: 'contain' }}
+        style={{ position: 'absolute', top: 0, left: 0, width: logical, height, overflowY: 'auto', overflowX: 'hidden', transform: `scale(${scale})`, transformOrigin: '0 0', overscrollBehavior: handsOn ? 'auto' : 'contain' }}
       >
-        <SubjectAccessContext.Provider value={canSelectSubject}>{children}</SubjectAccessContext.Provider>
+        <CompactPreview.Provider value={handsOn && logical < compactBelow}>
+          <SubjectAccessContext.Provider value={canSelectSubject}>{children}</SubjectAccessContext.Provider>
+        </CompactPreview.Provider>
         {cursor && (
           <MotionDiv
             aria-hidden="true"

@@ -1,0 +1,1028 @@
+{
+ "year": 2024,
+ "level": "hl",
+ "listeningRule": "When the answer should be English/Irish: award 50% of marks for using language other than English/Irish. When the answer should be Mandarin Chinese: award 50% of marks for using language other than Mandarin Chinese.",
+ "listeningInstruction": "Questions to be answered in English, not necessarily in complete sentences.",
+ "cards": [
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    1,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 9,
+   "intro": "You will hear a conversation between Sean and Lisa.",
+   "question": "Where is the conversation taking place?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "a (Chinese) restaurant",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    1,
+    "b",
+    null
+   ],
+   "page": 4,
+   "schemePage": 9,
+   "intro": "You will hear a conversation between Sean and Lisa.",
+   "question": "What is Sean’s favorite food?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "dumplings",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    2,
+    "a",
+    null
+   ],
+   "page": 4,
+   "schemePage": 9,
+   "intro": "You will hear a conversation between Sean and Lisa.",
+   "question": "How much money does Lisa have?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "55 (kuai/yuan) / (¥) 55",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    2,
+    "b",
+    null
+   ],
+   "page": 4,
+   "schemePage": 9,
+   "intro": "You will hear a conversation between Sean and Lisa.",
+   "question": "What does Sean think of the food?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "not expensive / cheap / delicious",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    2,
+    "c",
+    null
+   ],
+   "page": 4,
+   "schemePage": 9,
+   "intro": "You will hear a conversation between Sean and Lisa.",
+   "question": "Which food mentioned by Sean is the cheapest?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "noodles",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LA",
+    3,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LA",
+     3,
+     null,
+     "i"
+    ],
+    [
+     "LA",
+     3,
+     null,
+     "ii"
+    ]
+   ],
+   "page": 4,
+   "schemePage": 9,
+   "intro": "You will hear a conversation between Sean and Lisa.",
+   "question": "Indicate whether the following sentences are True or False by ticking (✓) the boxes.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(i)",
+     "text": "Lisa ordered two portions of food."
+    },
+    {
+     "label": "(ii)",
+     "text": "Lisa ordered roast duck."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "False",
+     "marks": 3
+    },
+    {
+     "answer": "True",
+     "marks": 3
+    }
+   ],
+   "marks": 6
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "a",
+    null
+   ],
+   "page": 5,
+   "schemePage": 9,
+   "intro": "You will hear Jessica introducing her home.",
+   "question": "Where does Jessica come from?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "US / USA / America / The United States",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    1,
+    "b",
+    null
+   ],
+   "page": 5,
+   "schemePage": 9,
+   "intro": "You will hear Jessica introducing her home.",
+   "question": "How many rooms are there in Jessica’s house?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "8 / eight",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    2,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LB",
+     2,
+     null,
+     "i"
+    ],
+    [
+     "LB",
+     2,
+     null,
+     "ii"
+    ],
+    [
+     "LB",
+     2,
+     null,
+     "iii"
+    ],
+    [
+     "LB",
+     2,
+     null,
+     "iv"
+    ]
+   ],
+   "page": 5,
+   "schemePage": 10,
+   "intro": "You will hear Jessica introducing her home.",
+   "question": "Indicate whether the following sentences are True or False by ticking (✓) the boxes.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(i)",
+     "text": "There is a small kitchen downstairs."
+    },
+    {
+     "label": "(ii)",
+     "text": "Jessica’s brother lives downstairs."
+    },
+    {
+     "label": "(iii)",
+     "text": "There are two bathrooms upstairs."
+    },
+    {
+     "label": "(iv)",
+     "text": "Jessica’s mother often works in the study."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "False",
+     "marks": 3
+    },
+    {
+     "answer": "True",
+     "marks": 3
+    },
+    {
+     "answer": "False",
+     "marks": 3
+    },
+    {
+     "answer": "True",
+     "marks": 3
+    }
+   ],
+   "marks": 12
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    3,
+    null,
+    null
+   ],
+   "page": 5,
+   "schemePage": 10,
+   "intro": "You will hear Jessica introducing her home.",
+   "question": "What kind of house does Jessica want to buy in the future?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "a small house with a garden",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    1,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between Lucy and David.",
+   "question": "How did David get here?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "by bus",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    1,
+    "b",
+    null
+   ],
+   "page": 6,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between Lucy and David.",
+   "question": "How long did it take for David to get here?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "30 minutes",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    2,
+    null,
+    null
+   ],
+   "page": 6,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between Lucy and David.",
+   "question": "Lucy mentioned three types of tea. Name two of them.",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "directive": "(Answer any two of the three)",
+   "rows": [
+    {
+     "answer": "green tea"
+    },
+    {
+     "answer": "black (red) tea"
+    },
+    {
+     "answer": "white tea"
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    3,
+    "a",
+    null
+   ],
+   "page": 6,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between Lucy and David.",
+   "question": "What food can be ordered? Name one food.",
+   "shape": "pick",
+   "pick": 1,
+   "per": 3,
+   "marks": 3,
+   "directive": "(Answer any one of the three)",
+   "rows": [
+    {
+     "answer": "fruit"
+    },
+    {
+     "answer": "cake"
+    },
+    {
+     "answer": "sandwich"
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LC",
+    3,
+    "b",
+    null
+   ],
+   "page": 6,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between Lucy and David.",
+   "question": "Why did Lucy NOT order food?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "She already had breakfast and is not hungry.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    1,
+    "a",
+    null
+   ],
+   "page": 7,
+   "schemePage": 10,
+   "intro": "You will hear a conversation between Jack and Fiona.",
+   "question": "What is the name of the book?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Chinese Geography / Geography of China",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    1,
+    "b",
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Jack and Fiona.",
+   "question": "Who first mentioned this book to Fiona?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "her Chinese teacher",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    2,
+    "a",
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Jack and Fiona.",
+   "question": "Why does Jack think this book is difficult?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "He does not know many Chinese characters on the book.",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    2,
+    "b",
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Jack and Fiona.",
+   "question": "On what day does Fiona have an examination?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Thursday",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    3,
+    "a",
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Jack and Fiona.",
+   "question": "What nationality is Jack?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "French",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    3,
+    "b",
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Jack and Fiona.",
+   "question": "What can Fiona teach Jack?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Chinese characters",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    3,
+    "c",
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between Jack and Fiona.",
+   "question": "Where are they going to meet?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "classroom",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    1,
+    "a",
+    null
+   ],
+   "page": 8,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between John and Aoife.",
+   "question": "What is Aoife’s comment about Spain?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "It is close to Ireland. / It is not far from Ireland.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    1,
+    "b",
+    null
+   ],
+   "page": 8,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between John and Aoife.",
+   "question": "Why does John want to go to Spain?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "He likes the weather in Spain. / Hot summer",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    2,
+    "a",
+    null
+   ],
+   "page": 8,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between John and Aoife.",
+   "question": "On what date in July does John plan to depart?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "12th",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    2,
+    "b",
+    null
+   ],
+   "page": 8,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between John and Aoife.",
+   "question": "Why is Aoife available to go with John in July?",
+   "shape": "points",
+   "marks": 3,
+   "rows": [
+    {
+     "answer": "She does not have class in July.",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LE",
+    3,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LE",
+     3,
+     null,
+     "i"
+    ],
+    [
+     "LE",
+     3,
+     null,
+     "ii"
+    ],
+    [
+     "LE",
+     3,
+     null,
+     "iii"
+    ]
+   ],
+   "page": 8,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between John and Aoife.",
+   "question": "Indicate whether the following sentences are True or False by ticking (✓) the boxes.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(i)",
+     "text": "John wants to go to the art gallery."
+    },
+    {
+     "label": "(ii)",
+     "text": "Both of them can swim."
+    },
+    {
+     "label": "(iii)",
+     "text": "They are planning to go by boat."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 3
+    },
+    {
+     "answer": "False",
+     "marks": 3
+    },
+    {
+     "answer": "False",
+     "marks": 3
+    }
+   ],
+   "marks": 9
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Cheng Chao and Ms Zhang.",
+   "question": "What is the relationship between Cheng Chao and Ms Zhang?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "teacher and student",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Cheng Chao and Ms Zhang.",
+   "question": "When did Cheng Chao visit the doctor?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "morning",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    1,
+    "c",
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Cheng Chao and Ms Zhang.",
+   "question": "The doctor made two suggestions. Name one of them.",
+   "shape": "pick",
+   "pick": 1,
+   "per": 3,
+   "marks": 3,
+   "directive": "(Answer any one of the two)",
+   "rows": [
+    {
+     "answer": "take medicine"
+    },
+    {
+     "answer": "drink more water"
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    2,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Cheng Chao and Ms Zhang.",
+   "question": "On which day are they planning to go to the cinema?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Friday",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    2,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Cheng Chao and Ms Zhang.",
+   "question": "How long is the movie?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "2 hours and half / 2.5 hours / from 3 p.m. to 5:30 p.m.",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    3,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Cheng Chao and Ms Zhang.",
+   "question": "What is Cheng Chao going to do after school on Friday?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "by airplane / go to Shanghai to visit his father",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LF",
+    3,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between Cheng Chao and Ms Zhang.",
+   "question": "Whose birthday is it on Sunday?",
+   "shape": "points",
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Cheng Chao’s father / his father",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "c",
+    null
+   ],
+   "page": 5,
+   "schemePage": 3,
+   "question": "The first paragraph mentioned an animal with four black body parts. Name three of the body parts.",
+   "shape": "pick",
+   "pick": 3,
+   "per": 1,
+   "rows": [
+    {
+     "answer": "eyes"
+    },
+    {
+     "answer": "ears"
+    },
+    {
+     "answer": "hands"
+    },
+    {
+     "answer": "feet (paws)"
+    }
+   ],
+   "marks": 3,
+   "directive": "(Answer any three of the four)",
+   "conceptId": "man-animal-black-body",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "e",
+    null
+   ],
+   "page": 6,
+   "schemePage": 4,
+   "question": "Fill in the blanks in the table below. You will find the characters for the first column in the previous text.",
+   "shape": "grid",
+   "gridHead": "Radical of the character (Answer in Chinese)",
+   "marks": 12
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "f",
+    null
+   ],
+   "page": 10,
+   "schemePage": 6,
+   "question": "Mention one similarity or one difference between the format of an email in Mandarin Chinese and English.",
+   "shape": "unprinted",
+   "marks": 4,
+   "directive": "(Any reasonable answer)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    3,
+    "e",
+    null
+   ],
+   "page": 8,
+   "schemePage": 5,
+   "question": "Chinese people like Ai Fukuhara for a few reasons. Give two of them.",
+   "conceptId": "man-few-fukuhara-like",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "She was the youngest Japanese Olympic athlete of the table tennis."
+    },
+    {
+     "answer": "She learnt table tennis in China."
+    },
+    {
+     "answer": "She plays table tennis very well."
+    },
+    {
+     "answer": "She is friendly."
+    }
+   ],
+   "directive": "(Answer any two of the four)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "a",
+    null
+   ],
+   "page": 9,
+   "schemePage": 5,
+   "question": "At the calligraphy camp, one can learn through four types of activities. Name two of them.",
+   "conceptId": "man-activities-calligraphy-camp",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "To learn the history of Chinese language and the Chinese characters."
+    },
+    {
+     "answer": "To use calligraphy writing Chinese characters."
+    },
+    {
+     "answer": "To write your Chinese name."
+    },
+    {
+     "answer": "To draw/paint with Chinese characters."
+    }
+   ],
+   "directive": "(Answer any two of the four)",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "b",
+    null
+   ],
+   "page": 9,
+   "schemePage": 5,
+   "question": "At the food camp, one can learn three different types of skills. Name two of them.",
+   "conceptId": "man-camp-different-food",
+   "shape": "pick",
+   "pick": 2,
+   "per": 2,
+   "marks": 4,
+   "rows": [
+    {
+     "answer": "To buy tasty dishes in the Chinese restaurant."
+    },
+    {
+     "answer": "To chat with the waiters or waitress."
+    },
+    {
+     "answer": "To cook Chinese dishes home."
+    }
+   ],
+   "directive": "(Answer any two of the three)",
+   "topicId": "mandarin-chinese-3-2"
+  }
+ ]
+}

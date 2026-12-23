@@ -40,9 +40,20 @@ describe('solution figures in Listening Studio', () => {
     expect(grade).not.toHaveBeenCalled();
   });
 
-  it('covers the 132 affected listening cards without changing their source bindings', () => {
-    expect(affected).toHaveLength(132);
-    expect(new Set(affected.map(card => card.id)).size).toBe(132);
+  it('covers the 132 existing and eight deferred listening solution figures', () => {
+    const deferred = affected.filter(card => card.id.includes('-deferred-'));
+    expect(affected.filter(card => !card.id.includes('-deferred-'))).toHaveLength(132);
+    expect(deferred.map(card => card.id).sort()).toEqual([
+      'mus-2022-hl-deferred-l-q1-c',
+      'mus-2022-hl-deferred-l-q5-a-c',
+      'mus-2022-hl-deferred-l-q6-a',
+      'mus-2023-hl-deferred-l-q1-j',
+      'mus-2023-hl-deferred-l-q2-a',
+      'mus-2023-hl-deferred-l-q4-d',
+      'mus-2023-hl-deferred-l-q5-a-a',
+      'mus-2023-hl-deferred-l-q6-c',
+    ]);
+    expect(new Set(affected.map(card => card.id)).size).toBe(140);
   });
 
   it.each(affected)('$id exposes its own complete solution crop once in embedded marking', card => {

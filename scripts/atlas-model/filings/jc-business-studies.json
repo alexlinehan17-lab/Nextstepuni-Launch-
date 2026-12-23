@@ -1,0 +1,1430 @@
+{
+ "v": 1,
+ "subject": "jc-business-studies",
+ "headingSource": "curriculum.ts jc-business-studies outline (Junior Cycle Business Studies: strands of the specification)",
+ "groups": [
+  {
+   "id": "jc-business-studies-common",
+   "level": "common",
+   "label": "Common Level",
+   "topics": [
+    "jc-business-studies-0-0",
+    "jc-business-studies-0-1",
+    "jc-business-studies-0-2",
+    "jc-business-studies-0-3",
+    "jc-business-studies-0-4",
+    "jc-business-studies-0-5",
+    "jc-business-studies-0-6",
+    "jc-business-studies-0-7",
+    "jc-business-studies-0-8",
+    "jc-business-studies-0-9",
+    "jc-business-studies-0-10",
+    "jc-business-studies-1-0",
+    "jc-business-studies-1-1",
+    "jc-business-studies-1-2",
+    "jc-business-studies-1-3",
+    "jc-business-studies-1-4",
+    "jc-business-studies-1-5",
+    "jc-business-studies-1-6",
+    "jc-business-studies-1-7",
+    "jc-business-studies-1-8",
+    "jc-business-studies-1-9",
+    "jc-business-studies-1-10",
+    "jc-business-studies-1-11",
+    "jc-business-studies-1-12",
+    "jc-business-studies-1-13",
+    "jc-business-studies-1-14",
+    "jc-business-studies-2-0",
+    "jc-business-studies-2-1",
+    "jc-business-studies-2-2",
+    "jc-business-studies-2-3",
+    "jc-business-studies-2-4",
+    "jc-business-studies-2-5",
+    "jc-business-studies-2-6",
+    "jc-business-studies-2-7",
+    "jc-business-studies-2-8",
+    "jc-business-studies-2-9"
+   ]
+  }
+ ],
+ "asks": {
+  "jc-business-studies-2019-cl-q1-i-ii": [
+   [
+    "jc-business-studies-0-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q10-i-ii": [
+   [
+    "jc-business-studies-2-0",
+    "jc-business-studies-1-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q11": [
+   [
+    "jc-business-studies-1-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q12": [
+   [
+    "jc-business-studies-0-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q13": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q14": [
+   [
+    "jc-business-studies-1-13"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q15": [
+   [
+    "jc-business-studies-0-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-a-i": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-a-ii": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-a-iii": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-a-iv": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-a-v": [
+   [
+    "jc-business-studies-1-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-a-vi": [
+   [
+    "jc-business-studies-1-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-b-i": [
+   [
+    "jc-business-studies-0-7",
+    "jc-business-studies-0-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-b-ii": [
+   [
+    "jc-business-studies-0-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-c-i": [
+   [
+    "jc-business-studies-2-4",
+    "jc-business-studies-0-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-c-ii": [
+   [
+    "jc-business-studies-0-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q16-c-iii": [
+   [
+    "jc-business-studies-0-10",
+    "jc-business-studies-0-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q17-a-i-a-ii-a-iii": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q17-b-i": [
+   [
+    "jc-business-studies-1-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q17-b-ii": [
+   [
+    "jc-business-studies-2-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q17-b-iii": [
+   [
+    "jc-business-studies-2-4",
+    "jc-business-studies-2-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q18-a-i": [
+   [
+    "jc-business-studies-1-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q18-a-ii": [
+   [
+    "jc-business-studies-1-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q18-a-iii": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q18-b": [
+   [
+    "jc-business-studies-0-6",
+    "jc-business-studies-0-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q18-c-i": [
+   [
+    "jc-business-studies-2-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q18-c-ii": [
+   [
+    "jc-business-studies-2-8",
+    "jc-business-studies-2-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q2-i-ii-iii": [
+   [
+    "jc-business-studies-2-6",
+    "jc-business-studies-0-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q3": [
+   [
+    "jc-business-studies-1-11",
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q4": [
+   [
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q5": [
+   [
+    "jc-business-studies-1-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q6": [
+   [
+    "jc-business-studies-1-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q7": [
+   [
+    "jc-business-studies-1-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q8": [
+   [
+    "jc-business-studies-2-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2019-cl-q9-i-ii": [
+   [
+    "jc-business-studies-2-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q1-i-ii": [
+   [
+    "jc-business-studies-0-1",
+    "jc-business-studies-0-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q10": [
+   [
+    "jc-business-studies-0-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q11-i-ii": [
+   [
+    "jc-business-studies-2-4",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q12": [
+   [
+    "jc-business-studies-1-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q13": [
+   [
+    "jc-business-studies-0-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q14": [
+   [
+    "jc-business-studies-2-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q15-i-ii": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q16-a-i": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q16-a-ii": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q16-a-iii": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q16-b-i": [
+   [
+    "jc-business-studies-1-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q16-b-ii": [
+   [
+    "jc-business-studies-0-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q16-b-iii": [
+   [
+    "jc-business-studies-0-7",
+    "jc-business-studies-1-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q16-c-i-c-ii": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q16-c-iii": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q16-c-iv": [
+   [
+    "jc-business-studies-2-2",
+    "jc-business-studies-2-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q17-a-b": [
+   [
+    "jc-business-studies-1-13"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q17-c-i": [
+   [
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q17-c-ii": [
+   [
+    "jc-business-studies-1-11"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q17-c-iii": [
+   [
+    "jc-business-studies-2-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-a-i": [
+   [
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-a-ii-a-iii": [
+   [
+    "jc-business-studies-1-7",
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-a-iv": [
+   [
+    "jc-business-studies-0-7",
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-a-v": [
+   [
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-a-vi": [
+   [
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-b-i": [
+   [
+    "jc-business-studies-0-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-b-ii": [
+   [
+    "jc-business-studies-0-8",
+    "jc-business-studies-0-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-b-iii": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-c-i": [
+   [
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-c-ii": [
+   [
+    "jc-business-studies-0-5",
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q18-c-iii": [
+   [
+    "jc-business-studies-0-3",
+    "jc-business-studies-0-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q2": [
+   [
+    "jc-business-studies-1-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q3": [
+   [
+    "jc-business-studies-1-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q4": [
+   [
+    "jc-business-studies-2-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q5": [
+   [
+    "jc-business-studies-1-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q6": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q7-i-ii": [
+   [
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q8-i-ii": [
+   [
+    "jc-business-studies-0-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2022-cl-q9": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q1-i-ii": [
+   [
+    "jc-business-studies-0-1",
+    "jc-business-studies-0-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q10": [
+   [
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q11": [
+   [
+    "jc-business-studies-1-5",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q12": [
+   [
+    "jc-business-studies-2-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q13": [
+   [
+    "jc-business-studies-1-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q14": [
+   [
+    "jc-business-studies-2-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q15": [
+   [
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q16-a-i": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q16-a-ii": [
+   [
+    "jc-business-studies-2-0",
+    "jc-business-studies-0-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q16-b-i": [
+   [
+    "jc-business-studies-0-6",
+    "jc-business-studies-0-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q16-b-ii": [
+   [
+    "jc-business-studies-1-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q16-b-iii": [
+   [
+    "jc-business-studies-1-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q16-c-i-c-ii": [
+   [
+    "jc-business-studies-1-11"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q17-a-b": [
+   [
+    "jc-business-studies-1-13"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q17-c-i": [
+   [
+    "jc-business-studies-1-11"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q17-c-ii": [
+   [
+    "jc-business-studies-2-4",
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q17-c-iii": [
+   [
+    "jc-business-studies-1-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-a-i": [
+   [
+    "jc-business-studies-2-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-a-ii": [
+   [
+    "jc-business-studies-2-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-a-iii": [
+   [
+    "jc-business-studies-2-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-b-i": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-b-ii": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-b-iii": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-b-iv": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-c-i": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-c-ii": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-c-iii": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q18-c-iv": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q2": [
+   [
+    "jc-business-studies-1-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q3": [
+   [
+    "jc-business-studies-1-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q4": [
+   [
+    "jc-business-studies-1-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q5": [
+   [
+    "jc-business-studies-0-7",
+    "jc-business-studies-0-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q6": [
+   [
+    "jc-business-studies-0-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q7": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q8": [
+   [
+    "jc-business-studies-1-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2023-cl-q9-i-ii": [
+   [
+    "jc-business-studies-1-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q1": [
+   [
+    "jc-business-studies-1-3",
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q10": [
+   [
+    "jc-business-studies-1-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q11": [
+   [
+    "jc-business-studies-1-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q12": [
+   [
+    "jc-business-studies-0-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q13-i-ii": [
+   [
+    "jc-business-studies-2-8",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q14": [
+   [
+    "jc-business-studies-0-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q15-i-ii": [
+   [
+    "jc-business-studies-0-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q16-a-i": [
+   [
+    "jc-business-studies-2-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q16-a-ii": [
+   [
+    "jc-business-studies-2-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q16-a-iii": [
+   [
+    "jc-business-studies-2-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q16-b-i": [
+   [
+    "jc-business-studies-1-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q16-b-ii": [
+   [
+    "jc-business-studies-1-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q16-b-iii": [
+   [
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q16-b-iv": [
+   [
+    "jc-business-studies-1-5",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q16-c-i-c-ii": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q16-c-iii": [
+   [
+    "jc-business-studies-1-8",
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q17-a": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q17-b": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q17-c-i": [
+   [
+    "jc-business-studies-1-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q17-c-ii": [
+   [
+    "jc-business-studies-1-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q17-c-iii": [
+   [
+    "jc-business-studies-1-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q18-a-b-ii": [
+   [
+    "jc-business-studies-0-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q18-b-i": [
+   [
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q18-b-iii": [
+   [
+    "jc-business-studies-0-1",
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q18-b-iv": [
+   [
+    "jc-business-studies-0-1",
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q18-c-i": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q18-c-ii": [
+   [
+    "jc-business-studies-0-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q2": [
+   [
+    "jc-business-studies-2-4",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q3-i-ii": [
+   [
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q4": [
+   [
+    "jc-business-studies-2-3",
+    "jc-business-studies-2-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q5": [
+   [
+    "jc-business-studies-2-8",
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q6-i-ii-iii": [
+   [
+    "jc-business-studies-1-13"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q7-i-ii": [
+   [
+    "jc-business-studies-2-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q8": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2024-cl-q9-i-ii": [
+   [
+    "jc-business-studies-0-5",
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q1": [
+   [
+    "jc-business-studies-1-13"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q10-i-ii": [
+   [
+    "jc-business-studies-0-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q11-i-ii": [
+   [
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q12": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q13": [
+   [
+    "jc-business-studies-0-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q14": [
+   [
+    "jc-business-studies-1-13"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q15-i-ii": [
+   [
+    "jc-business-studies-1-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q16-a-i": [
+   [
+    "jc-business-studies-0-8",
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q16-a-ii": [
+   [
+    "jc-business-studies-0-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q16-b-i": [
+   [
+    "jc-business-studies-0-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q16-b-ii": [
+   [
+    "jc-business-studies-0-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q16-b-iii": [
+   [
+    "jc-business-studies-0-1",
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q16-c-i": [
+   [
+    "jc-business-studies-0-5",
+    "jc-business-studies-2-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q16-c-ii": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q16-c-iii": [
+   [
+    "jc-business-studies-2-8",
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q17-a-i": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q17-a-ii": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q17-a-iii": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q17-b-i": [
+   [
+    "jc-business-studies-1-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q17-b-ii": [
+   [
+    "jc-business-studies-1-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q17-b-iii": [
+   [
+    "jc-business-studies-1-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-a-i": [
+   [
+    "jc-business-studies-1-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-a-ii": [
+   [
+    "jc-business-studies-0-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-a-iii": [
+   [
+    "jc-business-studies-0-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-b-i": [
+   [
+    "jc-business-studies-2-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-b-ii": [
+   [
+    "jc-business-studies-2-6",
+    "jc-business-studies-2-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-b-iii": [
+   [
+    "jc-business-studies-2-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-c-i": [
+   [
+    "jc-business-studies-2-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-c-ii": [
+   [
+    "jc-business-studies-2-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-c-iii": [
+   [
+    "jc-business-studies-0-9",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-c-iv": [
+   [
+    "jc-business-studies-1-5",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q18-c-v": [
+   [
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q2": [
+   [
+    "jc-business-studies-2-4",
+    "jc-business-studies-0-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q3-i-ii": [
+   [
+    "jc-business-studies-2-8",
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q4": [
+   [
+    "jc-business-studies-1-6",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q5": [
+   [
+    "jc-business-studies-1-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q6": [
+   [
+    "jc-business-studies-0-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q7": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q8-i-ii": [
+   [
+    "jc-business-studies-1-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2025-cl-q9": [
+   [
+    "jc-business-studies-1-3",
+    "jc-business-studies-2-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q1-i-ii": [
+   [
+    "jc-business-studies-0-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q10": [
+   [
+    "jc-business-studies-1-12"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q11": [
+   [
+    "jc-business-studies-2-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q12": [
+   [
+    "jc-business-studies-1-8"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q13": [
+   [
+    "jc-business-studies-1-3",
+    "jc-business-studies-1-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q14": [
+   [
+    "jc-business-studies-0-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q15-i-ii": [
+   [
+    "jc-business-studies-2-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q16-a-i": [
+   [
+    "jc-business-studies-0-9",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q16-a-ii": [
+   [
+    "jc-business-studies-2-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q16-a-iii": [
+   [
+    "jc-business-studies-1-5",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q16-b-i": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q16-b-ii": [
+   [
+    "jc-business-studies-2-2",
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q16-b-iii-b-iv": [
+   [
+    "jc-business-studies-2-2"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q16-c-i": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q16-c-ii-c-iii": [
+   [
+    "jc-business-studies-2-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q17-a-i": [
+   [
+    "jc-business-studies-1-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q17-a-ii": [
+   [
+    "jc-business-studies-1-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q17-a-iii": [
+   [
+    "jc-business-studies-1-6"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q17-b-i-b-ii": [
+   [
+    "jc-business-studies-1-13"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q18-a-i": [
+   [
+    "jc-business-studies-0-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q18-a-ii": [
+   [
+    "jc-business-studies-0-1"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q18-b-i": [
+   [
+    "jc-business-studies-0-6",
+    "jc-business-studies-0-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q18-b-ii": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q18-b-iii": [
+   [
+    "jc-business-studies-1-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q18-b-iv": [
+   [
+    "jc-business-studies-1-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q18-c-i": [
+   [
+    "jc-business-studies-0-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q18-c-ii": [
+   [
+    "jc-business-studies-0-9"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q2": [
+   [
+    "jc-business-studies-1-10"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q3": [
+   [
+    "jc-business-studies-1-7"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q4": [
+   [
+    "jc-business-studies-0-4"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q5": [
+   [
+    "jc-business-studies-0-3"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q6-i-ii": [
+   [
+    "jc-business-studies-2-6",
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q7": [
+   [
+    "jc-business-studies-1-0"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q8": [
+   [
+    "jc-business-studies-2-5"
+   ],
+   "r1"
+  ],
+  "jc-business-studies-2026-cl-q9-i-ii": [
+   [
+    "jc-business-studies-2-0",
+    "jc-business-studies-2-9"
+   ],
+   "r1"
+  ]
+ }
+}

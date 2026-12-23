@@ -275,6 +275,32 @@ describe('Firestore ownership and staff boundaries', () => {
   });
 });
 
+describe('Public beta waitlist', () => {
+  it('reserves sign-up reads for the verified admin and all writes for the callable', async () => {
+    const entry = { email: 'student@example.com', createdAt: serverTimestamp() };
+    await environment.withSecurityRulesDisabled(async context => {
+      await setDoc(doc(context.firestore(), 'waitlist/signup'), entry);
+    });
+    const claims = { email: ADMIN_EMAIL, email_verified: true, admin: true, auth_time: 1 };
+    for (const db of [
+      environment.unauthenticatedContext().firestore(),
+      environment.authenticatedContext('alice', { auth_time: 1 }).firestore(),
+      environment.authenticatedContext('gc-a', { auth_time: 1 }).firestore(),
+      environment.authenticatedContext('admin', { ...claims, email_verified: false }).firestore(),
+      environment.authenticatedContext('admin', { ...claims, admin: false }).firestore(),
+    ]) {
+      await assertFails(getDoc(doc(db, 'waitlist/signup')));
+      await assertFails(getDocs(collection(db, 'waitlist')));
+      await assertFails(setDoc(doc(db, 'waitlist/another'), entry));
+    }
+    const adminDb = environment.authenticatedContext('admin', claims).firestore();
+    await assertSucceeds(getDocs(collection(adminDb, 'waitlist')));
+    await assertFails(deleteDoc(doc(adminDb, 'waitlist/signup')));
+    await assertFails(updateDoc(doc(adminDb, 'waitlist/signup'), { email: 'other@example.com' }));
+    await assertFails(getDocs(collection(adminDb, 'waitlistRateLimits')));
+  });
+});
+
 describe('Anonymous feedback boundary', () => {
   beforeEach(async () => {
     await environment.withSecurityRulesDisabled(async context => {
@@ -513,6 +539,9 @@ describe('Journey Points: events in, ledger out', () => {
     await assertFails(deleteDoc(added));
     await assertFails(getDoc(added));
     await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ kind: 'bonus' })));
+    // Gifts and replays come only from the server (functions/src/journeyLedger.ts).
+    await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ kind: 'gift', ref: '', data: { jp: 1000, label: 'A gift' } })));
+    await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ kind: 'replay', ref: '', data: {} })));
     await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ jp: 500 })));
     await assertFails(addDoc(collection(alice, 'progress/alice/journeyEvents'), event({ createdAt: 1 })));
     const bob = environment.authenticatedContext('bob', { auth_time: 1 }).firestore();
@@ -541,6 +570,49 @@ describe('Journey Points: events in, ledger out', () => {
       ]) {
         await assertFails(getDoc(doc(other, path)));
       }
+    }
+  });
+});
+
+describe("The admin's key date calendar", () => {
+  beforeEach(async () => {
+    await environment.withSecurityRulesDisabled(async context => {
+      const db = context.firestore();
+      await setDoc(doc(db, 'adminCalendar/kd-001'), { month: '2027-01', title: 'A made-up key date', category: 'Schools', source: 'p1' });
+      await setDoc(doc(db, 'users/teacher-a'), { role: 'teacher', school: 'school-a' });
+      await setDoc(doc(db, 'users/pretender'), { role: 'admin', isAdmin: true });
+    });
+  });
+
+  it('lets the admin read the dates, tick one, add one and take one away', async () => {
+    const admin = environment.authenticatedContext('admin', { email: ADMIN_EMAIL, email_verified: true, admin: true, auth_time: 1 }).firestore();
+    await assertSucceeds(getDocs(collection(admin, 'adminCalendar')));
+    await assertSucceeds(getDoc(doc(admin, 'adminCalendar/kd-001')));
+    await assertSucceeds(setDoc(doc(admin, 'adminCalendar/kd-001'), { done: true, doneAt: '2027-01-04T09:00:00.000Z' }, { merge: true }));
+    await assertSucceeds(setDoc(doc(admin, 'adminCalendar/own-1'), { month: '2027-01', title: 'Added by the admin', category: 'Schools', source: 'Added by you', added: true }));
+    await assertSucceeds(deleteDoc(doc(admin, 'adminCalendar/own-1')));
+  });
+
+  it('keeps everyone else out: students, counsellors, teachers, signed-out visitors and look-alike admins', async () => {
+    const others = [
+      environment.authenticatedContext('alice', { auth_time: 1 }).firestore(),
+      environment.authenticatedContext('gc-a', { auth_time: 1 }).firestore(),
+      environment.authenticatedContext('teacher-a', { auth_time: 1 }).firestore(),
+      // A profile that calls itself an admin, without the admin sign-in.
+      environment.authenticatedContext('pretender', { auth_time: 1 }).firestore(),
+      // The admin flag on somebody else's email address.
+      environment.authenticatedContext('bob', { email: 'bob@example.com', email_verified: true, admin: true, auth_time: 1 }).firestore(),
+      // The admin's email address, unverified.
+      environment.authenticatedContext('admin', { email: ADMIN_EMAIL, email_verified: false, admin: true, auth_time: 1 }).firestore(),
+      environment.unauthenticatedContext().firestore(),
+    ];
+    for (const other of others) {
+      await assertFails(getDocs(collection(other, 'adminCalendar')));
+      await assertFails(getDoc(doc(other, 'adminCalendar/kd-001')));
+      await assertFails(getDoc(doc(other, 'adminCalendar/not-there')));
+      await assertFails(setDoc(doc(other, 'adminCalendar/kd-001'), { done: true }, { merge: true }));
+      await assertFails(setDoc(doc(other, 'adminCalendar/own-2'), { month: '2027-01', title: 'Not allowed' }));
+      await assertFails(deleteDoc(doc(other, 'adminCalendar/kd-001')));
     }
   });
 });

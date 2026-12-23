@@ -83,6 +83,12 @@ sign-in (Alex, 7 Dec 2026): on the phone `AccountCard` drops the card for the sh
 main button in that footer, tied to its form by `form="auth-…-form"`, instead of beside Back. The words, checks and
 handlers are the same on both; `test/signInPhone.test.tsx` holds the phone frame and that the iPad and web keep the card.
 
+**`usePhone`** (the same file) is a phone in the app or in its browser: the phone design, less iPads and other tablets.
+The Launchpad's list asks it (Alex, 15 Dec 2026, "B is the best"): `components/launchpad/PhoneLaunchpad.tsx` sorts the
+tools under three headings (`PHONE_TOOL_SECTIONS`) with Mark Bank leading, and the search sits in the bar and opens full
+screen. **A new tool needs** a heading and short words there, and its drawing's edges in `DRAWING_EDGES`
+(`ToolMasthead.tsx`) so `ToolArtwork fit` sizes it like its neighbours. An iPad and a laptop keep `LaunchpadToolCard`.
+
 ---
 
 ## 2. The frame of a screen — bars, pages, tools, things that come up over
@@ -250,6 +256,21 @@ EmptyState / LoadingShape / ErrorState. A hand-made one in screen code is a defe
 (`test/sharedParts.guard.test.ts`); positioning against the raw screen edge instead of the frame is caught
 by `test/frameEdges.guard.test.ts`. Both baselines only go down (`*_UPDATE=1`). Targets are at least 44 x 44.
 
+**Four things the shared parts do that a screen's own CSS must allow for** (found building the Key date calendar,
+Dec 2026; measure in the browser before patching): the tick mark (`.ui-mark`) has `margin-left: auto`, so in a row
+where the tick comes first set it to 0; `TextButton` wraps its children in one `<span>`, so lay out an icon beside the
+words on that span, not on the button; a panel menu is 380px wide through `.ui-menu.ui-menu--panel`, so a screen's
+own width needs that selector plus its own class; and `KobraScope` paints the page colour, which shows as a block on
+a sheet in dark mode unless the scope is made transparent there.
+
+**A long screen on a phone** (Your setup, My Direction, Topic Atlas, Planner, Milestones; Alex, 15 Dec 2026) is a short
+page whose parts open on their own page or in a sheet. The screen keeps its data and its saving; when `usePhone()` is
+true it returns a presentational `Phone*.tsx` with its own CSS, so an iPad and a laptop keep theirs untouched. Shared
+pieces: `components/ui/PhonePage.tsx` (`PhonePage` with its own Back, `PhoneHead`, `PartBox` for a part that opens,
+`RowWords`, `useInnerPage`) and `components/ui/Drawing.tsx` (`Drawing` and `SubjectDrawing`, sized by the ink itself
+from `data/drawingEdges.ts`, so drawings line up whatever space their file has round them; `StepMarks`). A new drawing:
+run `scripts/measure-drawing-edges.py`. Tests: `test/phoneScreens.test.tsx`. Names wrap; they are never cut short.
+
 **Tailwind is a PostCSS build** (`postcss.config.js` + `tailwind.config.ts`; **no CDN** in `index.html`). JIT
 class-literal constraint: never build `bg-${color}-500` in component code. `moduleThemes.ts` *can* construct theme class
 strings dynamically **only** because `tailwind.config.ts` exhaustively **safelists** every shade it emits. For any value
@@ -278,6 +299,20 @@ curriculumLevel, needsPasswordChange), `progress/{uid}` (the big shared gamifica
 and per-tool namespaces), `responses/{uid}` (module free-text), `settings/{uid}` (UI prefs). Study sessions live in the
 **subcollection** `progress/{uid}/sessions/{sessionId}`. A new gamified feature **owns one named field** on
 `progress/{uid}` — do **not** add a new top-level collection.
+
+**The admin's key date calendar is the one exception:** `adminCalendar/{itemId}`, one document per key date, read and
+written by the admin alone (`isAdmin()` in `firestore.rules`; `test/rules/firebaseRules.test.ts`). Its items are
+private plans: they are never in this repository or in the app's code. They are loaded from a file on the admin's
+computer by `scripts/load-key-dates.mjs` (dry run unless `--apply`; it merges, so ticks and removals survive a
+reload). The screen (`components/AdminKeyDateCalendar.tsx`) is lazy-loaded from `AdminDashboard`, with its sums in
+`utils/keyDateCalendar.ts` and its storage in `utils/keyDateStore.ts`. Its tests and its dev page
+(`key-dates-dev.html`, dev server only) use made-up items. Its month grid is the purchased Kobra calendar, compiled
+on its own (`npm run build:kobra-calendar`) so only the admin downloads it. Two things the full test run taught
+here: a store hands back its write and never awaits it (`saveInBackground`, `test/offlineWriteSafety.test.ts`), and
+a new stylesheet may not add a width rule for a laptop layout (`test/phoneDesignScope.guard.test.ts`), so the
+calendar's laptop styles hang on classes the screen sets from the dashboard's own `useWide()`. The loader's
+decisions are one function with no database in it (`planLoad`, `test/loadKeyDates.test.ts`).
+`test/keyDateCalendarAdminOnly.guard.test.ts` holds the screen behind the admin dashboard and out of the precache.
 
 **ModuleProgress is stored flat** at the `progress/{uid}` root, keyed by moduleId (not under a `progress` field).
 Discriminant: a field is a `ModuleProgress` iff `typeof val==='object' && 'unlockedSection' in val`. `ProgressContext`
