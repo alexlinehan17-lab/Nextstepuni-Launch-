@@ -1,0 +1,114 @@
+{
+  "year": 2024,
+  "about": "Every printed part of the 2024 paper is on a card below or waits in the lane's LISTENING.md. A part waits when any of its marks depend on what is heard; a part whose whole scheme answer can be read from what the paper prints (the score, a grid, a picture) is a card (desk ruling, 22 Dec 2026).",
+  "sources": {
+    "terms": {"kind": "source-illustration", "label": "Terms and symbols", "ownTitle": true, "title": "The term and the three symbols printed for Question 2(a)(i)–(iv), each with its three choices", "p": 7, "box": [55, 75, 545, 510]},
+    "mirror": {"kind": "source-illustration", "label": "Score", "ownTitle": true, "title": "Man in the Mirror, bars 1–4, with the four notes under X, printed with Question 3(c)", "p": 12, "box": [55, 110, 545, 340]},
+    "taxi": {"kind": "source-illustration", "label": "Big Yellow Taxi", "ownTitle": true, "title": "Big Yellow Taxi: the score with its six empty chord boxes, and the chord bank grid, printed with Question 3(f)", "p": 14, "box": [55, 205, 545, 612], "more": [{"p": 15, "box": [55, 85, 545, 356]}]},
+    "theme": {"kind": "source-illustration", "label": "Score", "ownTitle": true, "title": "The given first bar in D major, and the empty bars 2–4, printed with Question 5(c)", "p": 20, "box": [55, 225, 545, 450]}
+  },
+  "cards": [
+    {"q": 2, "parts": ["a-i", "a-ii", "a-iii", "a-iv"], "kind": "question", "topic": "1-5", "marks": 16, "schemePage": 7, "source": "terms",
+     "about": "Reading the score's markings: a tempo term, a repeat sign, a dot above a note and a line below a note.",
+     "joinReason": "The four parts are one printed grid under one instruction, each the meaning of a marking on the same score.",
+     "question": ["Identify the meaning of the following terms and symbols:"],
+     "practice": ["In the exam, Excerpt 1 is played three times for part (a). Each answer is the meaning of a printed term or symbol, so it needs no recording."],
+     "rows": [
+       {"t": "point", "box": "(i)", "v": "walking pace", "m": 4},
+       {"t": "point", "box": "(ii)", "v": "repeat this section", "m": 4},
+       {"t": "point", "box": "(iii)", "v": "short and detached", "m": 4},
+       {"t": "anyN", "label": "(iv)", "options": ["hold for the full value of the note", "strong and accented"], "optionMarks": [4, 2], "claim": 1, "per": 4, "schemeNote": ["Allow 2 marks for Strong and accented."]}
+     ]},
+    {"q": 3, "parts": ["c-i", "c-ii", "c-iii"], "kind": "question", "topic": "1-5", "marks": 11, "schemePage": 12, "source": "mirror",
+     "about": "Reading a score: the four notes at X, the chord three of them form, and the note outside it.",
+     "joinReason": "(ii) asks which chord three of the notes named in (i) form, and (iii) asks for the note at X outside that chord.",
+     "question": ["(i) Name the four notes at X on the score.", "(ii) Three of these notes form the chord of:", "A minor", "D major", "G major", "(iii) Name one note at X which is not part of this chord."],
+     "practice": ["In the exam, Excerpt 2 is played once only for part (c). The answer here can be read from the printed score."],
+     "rows": [
+       {"t": "point", "box": "Note 1", "v": "B", "m": 1},
+       {"t": "point", "box": "Note 2", "v": "D", "m": 1},
+       {"t": "point", "box": "Note 3", "v": "E", "m": 1},
+       {"t": "point", "box": "Note 4", "v": "G", "m": 1},
+       {"t": "point", "v": "G major", "m": 4},
+       {"t": "point", "box": "Note name", "v": "E", "m": 3}
+     ]},
+    {"q": 3, "parts": ["f"], "kind": "question", "topic": "1-4", "marks": 30, "schemePage": 14, "source": "taxi",
+     "about": "Composing: chord symbols for six empty boxes under a melody in C major, with the chord bank grid.",
+     "question": ["Composing Task", "Insert suitable chord symbols in the six empty boxes provided.", "Do not repeat the same chord in adjacent boxes.", "Do not use Roman numerals."],
+     "answerPicture": {"p": 14, "box": [40, 80, 580, 785], "alt": "The scheme's chords for the six boxes of Big Yellow Taxi, with the marks it gives each chord."},
+     "practice": ["Box 1 to Box 6 are the six empty boxes in the order the score prints them, numbered as the scheme's picture of the answer numbers them."],
+     "rows": [
+       {"t": "anyN", "label": "Box 1", "options": ["F", "Dm", "Am", "B °"], "optionMarks": [5, 3, 3, 3], "claim": 1, "per": 5,
+        "schemeNote": ["5 marks per suitable chord", "Where a chord is repeated in adjacent boxes award the higher scoring chord.", "Where the root of a chord is correct but the suffix is missing: 0 marks", "Allow 2 marks for each chord awarded 5 that is notated in Roman Numerals.", "Allow 1 mark for each chord awarded 3 or 1 that is notated in Roman Numerals.", "Chords must be fully correct to be awarded this mark. Roman numeral notation must be completely accurate: Upper case for major chords (i.e. no dots on the “I”s);Lower case for minor chords (i.e. dots on the “i”s)."]},
+       {"t": "anyN", "label": "Box 2", "options": ["C", "Em", "Am", "G"], "optionMarks": [5, 5, 1, 1], "claim": 1, "per": 5},
+       {"t": "anyN", "label": "Box 3", "options": ["F", "Am", "C", "Dm"], "optionMarks": [5, 5, 1, 1], "claim": 1, "per": 5},
+       {"t": "anyN", "label": "Box 4", "options": ["Dm", "F", "Am", "G"], "optionMarks": [5, 1, 1, 1], "claim": 1, "per": 5},
+       {"t": "anyN", "label": "Box 5", "options": ["G", "G7"], "claim": 1, "per": 5, "schemeNote": ["The last two chords must be G or G7 and C.", "These chords are marked independently, therefore 5m each."]},
+       {"t": "point", "box": "Box 6", "v": "C", "m": 5}
+     ]},
+    {"q": 5, "parts": ["a"], "kind": "question", "topic": "2-6", "marks": 4, "schemePage": 19,
+     "about": "Ostinato: the term explained.",
+     "question": ["Explain the term ostinato."],
+     "practice": ["In the exam, Excerpt 1 is played three times for part (a). The scheme's answer explains the term without the excerpt, so the answer here needs no recording."],
+     "rows": [
+       {"t": "criterion", "head": "Answer", "m": 4, "steps": [0, 1, 2, 3, 4], "openList": true,
+        "v": ["a repeated [accompaniment] pattern (that can be rhythmic/harmonic/or melodic) that is maintained continually throughout a piece of music", "a continuous/repeated musical idea/pattern/motif"],
+        "schemeNote": ["Up to 4 marks for correct explanation of the term ostinato.", "Any other valid answer"]}
+     ]},
+    {"q": 5, "parts": ["c-i", "c-ii"], "kind": "rubric", "topic": "1-1", "marks": 28, "schemePage": 20, "morePages": [21], "source": "theme",
+     "about": "Composing: a four-bar theme in D major from a given first bar, ending on the keynote.",
+     "joinReason": "(ii) is the ending of the melody composed in (i): the scheme marks both as one melody, up to 28.",
+     "stem": ["Composing Task", "You have been asked to compose a theme for a school sports event. Your music teacher has provided you with the first bar to get you started."], "question": ["(i) Compose your own melody in the key of D major to complete a four-bar theme.", "(ii) End on the keynote/doh."],
+     "criteria": [{"id": "melody", "label": "Quality of melody and rhythm.", "max": 28,
+       "guidance": ["Clarifications", "1. Melodies must be excellent in all respects (shape, flow, sense of direction) to be considered in the top band.", "2. A minor error in rhythm does not imply a melody cannot be in the excellent band.", "Following on from this:", "a. Melodies that do not end on doh cannot be considered as excellent (sense of direction not excellent) and cannot be in the top band.", "b. Melodies that have a limited range cannot be considered as excellent (sense of shape and sense of direction not excellent) and so cannot be in the top band."],
+       "bands": [
+         {"label": "Excellent shape, flow, sense of key and sense of direction in melody", "range": "25—28", "guidance": ["Excellent rhythm."]},
+         {"label": "Very good shape, flow, sense of key and sense of direction in melody", "range": "20—24", "guidance": ["Very good rhythm."]},
+         {"label": "Good shape, flow, sense of key and sense of direction in melody", "range": "15—19", "guidance": ["Good rhythm."]},
+         {"label": "Fair shape, flow, sense of key and sense of direction in melody.", "range": "10—14", "guidance": ["Fair rhythm."]},
+         {"label": "Poor shape, flow and sense of direction, poor sense of key.", "range": "5—9", "guidance": ["Poor rhythm."]},
+         {"label": "Little or no attempt, erratic melodic shape", "range": "0—4", "guidance": ["Very poor rhythm."]}
+       ]}],
+     "notes": [],
+     "practice": ["Play or sing the given first bar and your three bars, then place them in the band whose descriptions fit them, and at a mark inside it."]},
+    {"q": 5, "parts": ["c-iii"], "kind": "question", "topic": "3-10", "marks": 4, "schemePage": 20,
+     "about": "Music property rights: one way to copyright a composition.",
+     "stem": "You have been asked to compose a theme for a school sports event.", "question": ["(iii) Describe one way that you could copyright your composition."],
+     "rows": [
+       {"t": "criterion", "head": "Answer", "m": 4, "steps": [0, 1, 2, 3, 4], "openList": true,
+        "v": ["Document your work (tangible form)", "Register with a third party", "Use the © symbol, year of creation, name", "Consider legal counsel"],
+        "schemeNote": ["Up to 4 marks for correct identification of one way you could copyright your composition.", "Allow 2 marks for IMRO"]}
+     ]},
+    {"q": 6, "parts": ["b-i", "b-ii"], "kind": "question", "topic": "2-8", "marks": 8, "schemePage": 23,
+     "about": "Cadences: the cadence a printed chord progression forms, twice.",
+     "joinReason": "The two parts ask the same question of two printed progressions, under one excerpt and one set of lyrics.",
+     "question": ["(i) Line 1 ends with the chord progression V–I. The cadence this forms is", "perfect", "plagal", "imperfect", "interrupted", "(ii) Line 2 ends with the chord progression I–V. The cadence this forms is", "perfect", "plagal", "imperfect", "interrupted"],
+     "practice": ["In the exam, Excerpt 2 is played three times for part (b). Each answer names the cadence the printed chord progression forms, so it needs no recording."],
+     "rows": [
+       {"t": "point", "box": "(i)", "v": "perfect", "m": 4},
+       {"t": "point", "box": "(ii)", "v": "imperfect", "m": 4}
+     ]}
+  ],
+  "waiting": [
+    {"parts": ["Q1(a)(i)", "Q1(a)(ii)", "Q1(a)(iii)"], "marks": 15, "why": "listening", "needs": "Excerpt 1, played three times; three statements about the piano, each ticked true or false", "topic": "2-9"},
+    {"parts": ["Q1(b)(i)", "Q1(b)(ii)", "Q1(b)(iii)"], "marks": 6, "why": "listening", "needs": "Excerpt 2, played three times; where each of three printed motifs is heard, identified", "topic": "1-5"},
+    {"parts": ["Q1(c)"], "marks": 3, "why": "listening", "needs": "Excerpt 3, played twice; what the backing singers sing, chosen from the printed statements", "topic": "1-8"},
+    {"parts": ["Q1(d)(i)", "Q1(d)(ii)", "Q1(d)(iii)"], "marks": 12, "why": "listening", "needs": "Excerpts 4, 5 and 6, each played twice; the bar where the lead singer, the backing singers and the trumpets are first heard, ticked", "topic": "2-9"},
+    {"parts": ["Q2(a)(v)"], "marks": 4, "why": "listening", "needs": "Excerpt 1, played three times; one feature of the music that creates a feeling of surprise, described", "topic": "3-2"},
+    {"parts": ["Q2(b)(i)"], "marks": 8, "why": "listening", "needs": "Excerpt 1, played once more, and Excerpt 2, played twice; two ways the music in Excerpt 2 differs from Excerpt 1, described with reference to both", "topic": "2-3"},
+    {"parts": ["Q2(c)(i)", "Q2(c)(ii)"], "marks": 5, "why": "listening", "needs": "Excerpt 3, played three times; the texture described, then the term that matches the description, chosen", "topic": "1-8"},
+    {"parts": ["Q2(d)(i)", "Q2(d)(ii)", "Q2(d)(iii)"], "marks": 12, "why": "listening", "needs": "three variations on the theme from Excerpt 3, each played once only; how the theme has been adapted in each, identified", "topic": "2-3"},
+    {"parts": ["Q2(e)(i)"], "marks": 4, "why": "listening", "needs": "Excerpt 7, played three times; the missing time signature at X, which the printed noteheads without stems cannot show", "topic": "1-9"},
+    {"parts": ["Q2(e)(ii)"], "marks": 19, "why": "listening", "needs": "Excerpt 7, played three times; stems and beams added to the printed noteheads to complete the rhythm", "topic": "1-6"},
+    {"parts": ["Q3(a)(i)", "Q3(a)(ii)", "Q3(a)(iii)"], "marks": 12, "why": "listening", "needs": "Excerpt 1, played three times; the instrument that performs each printed rhythm, selected", "topic": "2-9"},
+    {"parts": ["Q3(b)"], "marks": 4, "why": "listening", "needs": "Excerpt 1, played once more; one feature of the accompaniment, described", "topic": "1-8"},
+    {"parts": ["Q3(d)"], "marks": 4, "why": "listening", "needs": "Excerpt 3, played twice; what happens in the music at the underlined word in line 3, described", "topic": "1-8"},
+    {"parts": ["Q3(e)"], "marks": 4, "why": "listening", "needs": "Excerpt 4, played twice; one way the music (not the lyrics) supports the message of the advertisement, described", "topic": "3-8"},
+    {"parts": ["Q4(a)(i)", "Q4(a)(ii)", "Q4(a)(iii)", "Q4(a)(iv)"], "marks": 14, "why": "listening", "needs": "Excerpt 1, played three times; the tonality and the pulse, chosen, and one instrument playing the melody and one playing the accompaniment, identified", "topic": "2-9"},
+    {"parts": ["Q4(b)(i)", "Q4(b)(ii)", "Q4(b)(iii)"], "marks": 14, "why": "listening", "needs": "Excerpt 2, played three times and once more for (iii); one feature of the singer's performance and one of the accompaniment, described, and what changes at the end, chosen", "topic": "2-9"},
+    {"parts": ["Q4(c)"], "marks": 10, "why": "listening", "needs": "Excerpt 3 and Excerpt 4, played twice; one similarity and one difference between them, with reference to musical features", "topic": "1-14"},
+    {"parts": ["Q5(b)"], "marks": 8, "why": "listening", "needs": "Excerpt 2, played three times; two other layers of sound added to the ostinato, described", "topic": "2-6"},
+    {"parts": ["Q6(a)(i)", "Q6(a)(ii)", "Q6(a)(iii)"], "marks": 12, "why": "listening", "needs": "Excerpt 1, played three times; which lines share a melody, chosen, then the form of the song and the name of that form", "topic": "1-8"},
+    {"parts": ["Q6(b)(iii)"], "marks": 9, "why": "listening", "needs": "Excerpt 2, played three times; a box put around the three words in line 3 where a chord change is heard", "topic": "1-12"}
+  ]
+}

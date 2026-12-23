@@ -248,6 +248,21 @@
  "jc-italian": {
   "common": 137
  },
+ "jc-geography": {
+  "common": 342
+ },
+ "jc-graphics": {
+  "common": 127
+ },
+ "jc-engineering": {
+  "common": 252
+ },
+ "jc-music": {
+  "common": 48
+ },
+ "jc-religious-education": {
+  "common": 140
+ },
  "jc-classics": {
   "common": 214
  }

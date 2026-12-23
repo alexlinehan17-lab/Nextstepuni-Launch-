@@ -1,0 +1,2009 @@
+{
+ "year": 2026,
+ "_note": "Boxes are in the page's points as displayed: the paper is A3 landscape (1191 x 842, stored rotated 90), the scheme A4 portrait (595 x 842). A hole (h) blanks print inside a box that belongs to another part or to a picture shown on its own. Every line of a card's words is looked for in the paper's own text, every row in the scheme's; nothing here is trusted.",
+ "stems": {
+  "given": [
+   "All measurements are in millimetres",
+   "The graphics presented are not necessarily drawn to scale"
+  ],
+  "q1c": [
+   "Shown on the right is a triangle inscribed in a semi-circle.",
+   "Using a ✔ indicate whether each of the following statements is true or false."
+  ],
+  "q3e": [
+   "The images below show the design of the docking station for a robot hoover.",
+   "Note: The top truncated semi-cylinder has been omitted.",
+   "Draw:"
+  ],
+  "q4a": [
+   "Shown across is the design of a logo for an astronomy club.",
+   "The design is based on circles.",
+   "Using the following circle terms, complete the sentences below."
+  ],
+  "q4d": [
+   "Shown below is a dimensioned drawing of the spaceship and an alien.",
+   "The curve ABC is a semi-ellipse. AC is the major axis and OB is half the minor axis of the ellipse.",
+   "F₁ and F₂ are focal points of the ellipse. Point P is a point on the ellipse.",
+   "PT is a normal to the ellipse at point P.",
+   "The curve F₁DE is a parabola with vertex at D."
+  ],
+  "q5b": [
+   "Shown opposite is a drawing of a science beaker.",
+   "The outline of a similar beaker is shown below."
+  ],
+  "q5c": [
+   "The image below shows a tripod stand.",
+   "Shown across is the elevation and plan of a similar tripod stand.",
+   "The tripod is based on a truncated triangular based pyramid."
+  ]
+ },
+ "_stemPictures": "For each sentence of an introduction that points at a picture, in order, the picture it is about (null: it points at none). A card that does not carry that picture leaves the sentence out (desk ruling, 22 Dec 2026).",
+ "stemPictures": {
+  "q1c": [
+   "1c"
+  ],
+  "q3e": [
+   "3e"
+  ],
+  "q4a": [
+   "4a",
+   null
+  ],
+  "q4d": [
+   "4d-left"
+  ],
+  "q5b": [
+   "5b-pic",
+   "5b"
+  ],
+  "q5c": [
+   "5c-photo",
+   "5c"
+  ]
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 36,
+   "sources": {
+    "1a": {
+     "p": 3,
+     "box": [
+      50,
+      186,
+      580,
+      333
+     ],
+     "title": "The four triangles to label"
+    },
+    "1b-draw": {
+     "p": 3,
+     "box": [
+      122,
+      560,
+      418,
+      776
+     ],
+     "title": "The logo drawing to measure (angle A, length L, radius R)",
+     "measure": true
+    },
+    "1b-logo": {
+     "p": 3,
+     "box": [
+      384,
+      384,
+      548,
+      522
+     ],
+     "title": "The birdseed company logo"
+    },
+    "1c": {
+     "p": 3,
+     "box": [
+      955,
+      33,
+      1157,
+      140
+     ],
+     "h": [
+      [
+       955,
+       58,
+       970,
+       75
+      ]
+     ],
+     "title": "The triangle ABC inscribed in a semi-circle"
+    },
+    "1d": {
+     "p": 3,
+     "box": [
+      586,
+      452,
+      1140,
+      780
+     ],
+     "title": "The logo and the incomplete drawing of it"
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 26,
+   "sources": {
+    "2a": {
+     "p": 4,
+     "box": [
+      76,
+      166,
+      252,
+      392
+     ],
+     "title": "The arcade gaming machine, with arrow A"
+    },
+    "2b-puzzle": {
+     "p": 4,
+     "box": [
+      424,
+      497,
+      574,
+      702
+     ],
+     "title": "The arrangement of Tetris blocks"
+    },
+    "2b-blocks": {
+     "p": 4,
+     "box": [
+      54,
+      636,
+      422,
+      746
+     ],
+     "title": "The three Tetris blocks to choose from"
+    },
+    "2c-pic": {
+     "p": 4,
+     "box": [
+      978,
+      58,
+      1132,
+      165
+     ],
+     "title": "The Tetris block"
+    },
+    "2c-outline": {
+     "p": 4,
+     "box": [
+      694,
+      270,
+      840,
+      388
+     ],
+     "title": "The outline of the similar block, with AB and AB₁"
+    },
+    "2d": {
+     "p": 4,
+     "box": [
+      650,
+      488,
+      1152,
+      772
+     ],
+     "title": "The incomplete perspective drawing and the 3D graphic"
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 65,
+   "sources": {
+    "3a": {
+     "p": 5,
+     "box": [
+      84,
+      324,
+      586,
+      450
+     ],
+     "title": "The power display and the outline display to shade"
+    },
+    "3b": {
+     "p": 5,
+     "box": [
+      56,
+      571,
+      583,
+      779
+     ],
+     "title": "The four truncated solids to label"
+    },
+    "3c": {
+     "p": 5,
+     "box": [
+      618,
+      134,
+      1092,
+      392
+     ],
+     "title": "The robot vacuum cleaner, and the elevation, plan and incomplete development of surface A"
+    },
+    "3d": {
+     "p": 5,
+     "box": [
+      684,
+      466,
+      1114,
+      780
+     ],
+     "title": "The docking station top: image, plan, end view and incomplete elevation"
+    },
+    "3e": {
+     "p": 6,
+     "box": [
+      40,
+      222,
+      382,
+      775
+     ],
+     "title": "The docking station, with arrows A and B and surface S"
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 97,
+   "sources": {
+    "4a": {
+     "p": 7,
+     "box": [
+      477,
+      50,
+      579,
+      166
+     ],
+     "title": "The astronomy club logo"
+    },
+    "4b-pic": {
+     "p": 7,
+     "box": [
+      460,
+      406,
+      606,
+      546
+     ],
+     "title": "The alien spaceship"
+    },
+    "4b-views": {
+     "p": 7,
+     "box": [
+      52,
+      580,
+      312,
+      690
+     ],
+     "title": "The elevation and end view of the steps"
+    },
+    "4c-pic": {
+     "p": 7,
+     "box": [
+      945,
+      45,
+      1145,
+      272
+     ],
+     "title": "The alien character, dimensioned"
+    },
+    "4c-draw": {
+     "p": 7,
+     "box": [
+      740,
+      190,
+      1045,
+      775
+     ],
+     "h": [
+      [
+       955,
+       188,
+       1046,
+       277
+      ]
+     ],
+     "title": "The incomplete drawing of the alien"
+    },
+    "4d-left": {
+     "p": 8,
+     "box": [
+      72,
+      294,
+      436,
+      616
+     ],
+     "title": "The dimensioned drawing of the spaceship and the alien"
+    },
+    "4d-right": {
+     "p": 8,
+     "box": [
+      586,
+      166,
+      1104,
+      644
+     ],
+     "title": "The incomplete drawing: AC, F₁, F₂, D, E and O"
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 56,
+   "sources": {
+    "5a": {
+     "p": 9,
+     "box": [
+      58,
+      200,
+      370,
+      392
+     ],
+     "title": "The safety glasses and the incomplete drawing, with A and A₁"
+    },
+    "5b-pic": {
+     "p": 9,
+     "box": [
+      447,
+      394,
+      566,
+      552
+     ],
+     "title": "The science beaker"
+    },
+    "5b": {
+     "p": 9,
+     "box": [
+      228,
+      560,
+      388,
+      764
+     ],
+     "title": "The outline of the similar beaker, with line AB"
+    },
+    "5c": {
+     "p": 9,
+     "box": [
+      918,
+      46,
+      1145,
+      362
+     ],
+     "h": [
+      [
+       918,
+       66,
+       929,
+       82
+      ],
+      [
+       918,
+       107,
+       934,
+       123
+      ]
+     ],
+     "title": "The elevation and plan of the tripod stand"
+    },
+    "5c-photo": {
+     "p": 9,
+     "box": [
+      747,
+      251,
+      846,
+      369
+     ],
+     "title": "The tripod stand"
+    },
+    "5d": {
+     "p": 9,
+     "box": [
+      714,
+      458,
+      1070,
+      774
+     ],
+     "title": "The retort stand, flask B, arm A and the hot plate, with line LL₁"
+    },
+    "5e-pic": {
+     "p": 10,
+     "box": [
+      134,
+      557,
+      337,
+      715
+     ],
+     "title": "The 3D graphic of the hotplate"
+    },
+    "5e": {
+     "p": 10,
+     "box": [
+      405,
+      66,
+      926,
+      748
+     ],
+     "h": [
+      [
+       405,
+       58,
+       514,
+       106
+      ]
+     ],
+     "title": "The axonometric axes, the elevation and plan, and the incomplete projection of the hotplate"
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "types-of-triangle",
+   "about": "Naming triangles by their sides and angles.",
+   "text": [
+    "Using the list given below, label each triangle in the space provided.",
+    "• Scalene",
+    "• Right angled",
+    "• Equilateral",
+    "• Isosceles"
+   ],
+   "sources": [
+    "1a"
+   ],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Equilateral",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Scalene",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Isosceles",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Right Angled",
+     "marks": 3,
+     "single": true
+    }
+   ],
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     181,
+     157,
+     558,
+     280
+    ],
+    "alt": "The scheme's four triangles, each labelled with its type."
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-graphics-1-7",
+   "concept": "measuring-angle-length-radius",
+   "about": "Measuring an angle, a length and a radius with drawing instruments.",
+   "text": [
+    "The image on the right shows the design of a logo for a birdseed company.",
+    "Use your drawing instruments to measure the following:",
+    "Angle A =",
+    "Length L =",
+    "Radius R ="
+   ],
+   "sources": [
+    "1b-draw",
+    "1b-logo"
+   ],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Angle A = 47°",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Length L = 29mm",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Radius R = 14mm",
+     "marks": 3,
+     "single": true
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-i"
+   ],
+   "stem": [
+    "q1c"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "angles-of-a-triangle",
+   "about": "The angles of a triangle add to 180°.",
+   "text": [
+    "(i) The sum of A, B, and C equals 180°.",
+    "True",
+    "False"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "sources": [
+    "1c"
+   ],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "True",
+     "marks": 2
+    }
+   ],
+   "tick": {
+    "p": 4,
+    "row": 0
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-ii"
+   ],
+   "stem": [
+    "q1c"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "angle-in-a-semicircle",
+   "about": "The angle in a semi-circle is a right angle.",
+   "text": [
+    "(ii) The angle at B equals 90°.",
+    "True",
+    "False"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "sources": [
+    "1c"
+   ],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "True",
+     "marks": 2
+    }
+   ],
+   "tick": {
+    "p": 4,
+    "row": 1
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-iii"
+   ],
+   "stem": [
+    "q1c"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "area-of-a-triangle",
+   "about": "The area of a triangle.",
+   "text": [
+    "(iii) The area of a triangle is calculated by multiplying the length of the base by the perpendicular height.",
+    "True",
+    "False"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "sources": [
+    "1c"
+   ],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "False",
+     "marks": 2
+    }
+   ],
+   "tick": {
+    "p": 4,
+    "row": 2
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "constructing-triangles-in-a-logo",
+   "about": "Constructing triangles: bisecting an angle and a line, a semi-circle and a right-angled triangle.",
+   "text": [
+    "The image on the left below shows the birdseed company logo.",
+    "The design of the logo includes three triangles.",
+    "Also shown is an incomplete drawing of the logo.",
+    "Using the information provided in the image, complete the drawing of the logo.",
+    "Show all constructions clearly."
+   ],
+   "sources": [
+    "1d"
+   ],
+   "schemePages": [
+    4
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Triangle outline",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Angle bisection",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Bisect Line AB",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Semi-Circle",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Right angle triangle",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     376,
+     620,
+     560,
+     775
+    ],
+    "alt": "The scheme's completed drawing of the logo, with its constructions."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-1-5",
+   "concept": "freehand-sketch-end-view",
+   "about": "A freehand sketch of an end view from a picture.",
+   "text": [
+    "Shown below is an arcade gaming machine.",
+    "In the space provided, draw a well proportioned freehand sketch of the end view of the gaming machine looking in the direction of arrow A."
+   ],
+   "sources": [
+    "2a"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch",
+     "marks": 6
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     349,
+     95,
+     451,
+     245
+    ],
+    "alt": "The scheme's sketch of the end view of the gaming machine."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-graphics-1-1",
+   "concept": "fitting-shapes-tetris",
+   "about": "Seeing which shape completes an arrangement of blocks.",
+   "text": [
+    "The image across shows an arrangement of blocks from the Tetris arcade game.",
+    "Shown below are three Tetris blocks.",
+    "Using a ✔ indicate which one of the blocks below would complete the puzzle."
+   ],
+   "sources": [
+    "2b-puzzle",
+    "2b-blocks"
+   ],
+   "schemePages": [
+    5
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Using a ✔ indicate which one of the blocks below would complete the puzzle.",
+     "marks": 2,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     180,
+     267,
+     549,
+     377
+    ],
+    "alt": "The scheme's three blocks, with the block that completes the puzzle ticked."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "similar-figures-enlargement",
+   "about": "Drawing a similar figure (an enlargement) from a new height.",
+   "text": [
+    "The image across shows a Tetris block.",
+    "Shown below is the outline of a similar block.",
+    "Draw a new block similar to the given block with height AB increased to AB₁."
+   ],
+   "sources": [
+    "2c-pic",
+    "2c-outline"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Construction",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion",
+     "marks": 6
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     370,
+     406,
+     557,
+     531
+    ],
+    "alt": "The scheme's construction of the similar block with height AB₁."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-2-8",
+   "concept": "perspective-drawing",
+   "about": "Completing a perspective drawing from its vanishing points.",
+   "text": [
+    "Shown below is an incomplete perspective drawing of the gaming machine.",
+    "A 3D graphic is also shown.",
+    "Complete the perspective drawing of the machine."
+   ],
+   "sources": [
+    "2d"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Location of corner",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "8 lines (8 x 1 mark)",
+     "marks": 8,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     205,
+     595,
+     538,
+     778
+    ],
+    "alt": "The scheme's completed perspective drawing of the gaming machine."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-1-7",
+   "concept": "shading-a-proportion",
+   "about": "Showing a percentage by shading part of a shape.",
+   "text": [
+    "The image on the left below shows the power display for the vacuum cleaner.",
+    "Shade the outline display on the right to show the power level at 75% charged."
+   ],
+   "sources": [
+    "3a"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Shading",
+     "marks": 4
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     289,
+     91,
+     552,
+     209
+    ],
+    "alt": "The scheme's outline display shaded to 75%."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-graphics-2-10",
+   "concept": "naming-truncated-solids",
+   "about": "Naming truncated solids: prisms, a pyramid and a cylinder.",
+   "text": [
+    "Using the list given below, label each truncated solid in the space provided.",
+    "• Triangular based prism",
+    "• Square based pyramid",
+    "• Hexagonal based prism",
+    "• Cylinder"
+   ],
+   "sources": [
+    "3b"
+   ],
+   "schemePages": [
+    6
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Hexagonal based prism",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Cylinder",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Triangular based prism",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "Square based pyramid",
+     "marks": 3,
+     "single": true
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     178,
+     270,
+     530,
+     408
+    ],
+    "alt": "The scheme's four truncated solids, each labelled."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-2-13",
+   "concept": "surface-development-semi-cylinder",
+   "about": "The surface development of a semi-cylinder.",
+   "text": [
+    "The image on the right below shows the robot vacuum cleaner.",
+    "The front surface A is a semi-cylinder.",
+    "Shown below is the elevation, plan, and incomplete surface development of semi-cylinder A.",
+    "Complete the development of surface A."
+   ],
+   "sources": [
+    "3c"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Divide circle",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Step out increments",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Complete – 3 lines",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     337,
+     433,
+     560,
+     547
+    ],
+    "alt": "The scheme's completed development of surface A."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-9",
+   "concept": "projecting-a-curve-into-elevation",
+   "about": "Projecting points of a curved surface from plan and end view into the elevation.",
+   "text": [
+    "Shown on the right below is an image of the top portion of the docking station.",
+    "Also shown is a plan, end view, and incomplete elevation of the top of the docking station.",
+    "Complete the elevation."
+   ],
+   "sources": [
+    "3d"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Divide circle",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Projection and Locate points in elevation",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Complete curve in elevation",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     432,
+     605,
+     557,
+     726
+    ],
+    "alt": "The scheme's completed elevation of the docking station top."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e-i",
+    "e-ii",
+    "e-iii",
+    "e-iv"
+   ],
+   "stem": [
+    "q3e",
+    "given"
+   ],
+   "topic": "jc-graphics-1-9",
+   "concept": "orthographic-views-and-true-shape",
+   "about": "Orthographic projection: elevation, plan and end view, and the true shape of an inclined surface.",
+   "why": "One drawing: the plan is projected from the elevation, the end view from both, and the true shape of S from the views; Presentation is one mark for the whole question.",
+   "text": [
+    "(i) An elevation in the direction of arrow A.",
+    "(ii) A plan projected from the elevation.",
+    "(iii) An end view in the direction of arrow B.",
+    "(iv) Determine the true shape of surface S."
+   ],
+   "sources": [
+    "3e"
+   ],
+   "schemePages": [
+    7
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: 5 horizontal lines (5 x 1 mark)",
+     "claim": "5 horizontal lines (5 x 1 mark)",
+     "marks": 5,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: 4 vertical lines (4 x 1 mark)",
+     "claim": "4 vertical lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: 2 sloping lines (2 x 1 marks)",
+     "claim": "2 sloping lines (2 x 1 marks)",
+     "marks": 2,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: 3 horizontal lines (3 x 1 mark)",
+     "claim": "3 horizontal lines (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: 2 vertical lines (2 x 1 mark)",
+     "claim": "2 vertical lines (2 x 1 mark)",
+     "marks": 2,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: 2 sloping lines (2 x 1 marks)",
+     "claim": "2 sloping lines (2 x 1 marks)",
+     "marks": 2,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Hidden detail",
+     "claim": "Hidden detail",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: 4 horizontal lines (4 x 1 mark)",
+     "claim": "4 horizontal lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: 3 vertical lines (3 x 1 mark)",
+     "claim": "3 vertical lines (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: Sloped line",
+     "claim": "Sloped line",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: Hidden detail – 2 lines",
+     "claim": "Hidden detail – 2 lines",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "True shape",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     414,
+     626,
+     514,
+     748
+    ],
+    "dpi": 400,
+    "alt": "The scheme's finished drawing: the elevation, plan and end view of the docking station, with the true shape of surface S."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-i"
+   ],
+   "stem": [
+    "q4a"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "circle-terms-diameter",
+   "about": "Circle terms: the diameter.",
+   "text": [
+    "(i) The line which passes through the centre of the circle is called the _______________.",
+    "Centres",
+    "Diameter",
+    "Circumference",
+    "Chord"
+   ],
+   "choices": [
+    "Centres",
+    "Diameter",
+    "Circumference",
+    "Chord"
+   ],
+   "sources": [
+    "4a"
+   ],
+   "schemePages": [
+    8
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Diameter",
+     "marks": 3,
+     "single": true
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-ii"
+   ],
+   "stem": [
+    "q4a"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "circle-terms-sector",
+   "about": "Circle terms: a sector and the circumference.",
+   "text": [
+    "(ii) A sector is the area enclosed by two radial lines and the _______________.",
+    "Centres",
+    "Diameter",
+    "Circumference",
+    "Chord"
+   ],
+   "choices": [
+    "Centres",
+    "Diameter",
+    "Circumference",
+    "Chord"
+   ],
+   "sources": [
+    "4a"
+   ],
+   "schemePages": [
+    8
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Circumference",
+     "marks": 3,
+     "single": true
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-iii"
+   ],
+   "stem": [
+    "q4a"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "circle-terms-chord-bisector",
+   "about": "Circle terms: the bisector of a chord passes through the centre.",
+   "text": [
+    "(iii) The bisector of any _______________ will pass through the centre of the circle.",
+    "Centres",
+    "Diameter",
+    "Circumference",
+    "Chord"
+   ],
+   "choices": [
+    "Centres",
+    "Diameter",
+    "Circumference",
+    "Chord"
+   ],
+   "sources": [
+    "4a"
+   ],
+   "schemePages": [
+    8
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Chord",
+     "marks": 3,
+     "single": true
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-iv"
+   ],
+   "stem": [
+    "q4a"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "circle-terms-touching-circles",
+   "about": "Circles touching externally: the distance between their centres.",
+   "text": [
+    "(iv) When two circles are touching externally you add their radii to find the distance between their _______________.",
+    "Centres",
+    "Diameter",
+    "Circumference",
+    "Chord"
+   ],
+   "choices": [
+    "Centres",
+    "Diameter",
+    "Circumference",
+    "Chord"
+   ],
+   "sources": [
+    "4a"
+   ],
+   "schemePages": [
+    8
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Centres",
+     "marks": 3,
+     "single": true
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-graphics-2-5",
+   "concept": "freehand-pictorial-sketch",
+   "about": "A freehand pictorial sketch from an elevation and end view, coloured or shaded.",
+   "text": [
+    "The image shows a design for an alien spaceship.",
+    "The elevation and end view of the steps for the spaceship are shown below.",
+    "In the space provided, draw a freehand pictorial sketch of the steps.",
+    "Colour or shade the sketch."
+   ],
+   "sources": [
+    "4b-pic",
+    "4b-views"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch",
+     "marks": 6
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Colour or shade",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     357,
+     288,
+     496,
+     450
+    ],
+    "alt": "The scheme's shaded pictorial sketch of the steps."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "tangents-and-points-of-contact",
+   "about": "Arcs and circles joined by tangents, with points of contact.",
+   "text": [
+    "The image on the right shows an alien character.",
+    "Shown below is an incomplete drawing of the alien.",
+    "Using the information provided in the image, complete the drawing of the alien.",
+    "Show all construction lines, tangents, and points of contact."
+   ],
+   "sources": [
+    "4c-pic",
+    "4c-draw"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "R20 arcs (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Semi-circle",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "R100 arc",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "R22 & R12 circles & R35 arc (3 x 2 marks)",
+     "marks": 6,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tangent construction",
+     "marks": 5
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tangents (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion lines & Points of contact",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     339,
+     464,
+     554,
+     755
+    ],
+    "alt": "The scheme's completed drawing of the alien, with its tangents and points of contact."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-i",
+    "d-ii"
+   ],
+   "stem": [
+    "q4d",
+    "given"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "ellipse-parabola-normal",
+   "about": "The ellipse from its axes and focal points, a parabola from its vertex, and normals to the ellipse.",
+   "why": "(ii)'s parabola, head and normals are drawn on the semi-ellipse that (i) draws; Presentation is one mark for the whole drawing.",
+   "text": [
+    "(i) The length of the major axis AC, the focal points F₁ and F₂ and position of the minor axis are given across. Find the length of half the minor axis and draw the semi-ellipse.",
+    "(ii) Using the dimensions given, complete the drawing."
+   ],
+   "sources": [
+    "4d-left",
+    "4d-right"
+   ],
+   "schemePages": [
+    9
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Draw major circle",
+     "claim": "Draw major circle",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Establish length of minor axis",
+     "claim": "Establish length of minor axis",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: draw minor circle",
+     "claim": "draw minor circle",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Locating additional points on the curve (2, 2, 2)",
+     "claim": "Locating additional points on the curve (2, 2, 2)",
+     "marks": 6,
+     "list": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Draw Curve",
+     "claim": "Draw Curve",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Draw AC",
+     "claim": "Draw AC",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Head: Head",
+     "claim": "Head",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Head: Eyes R12 (2 x 2marks)",
+     "claim": "Eyes R12 (2 x 2marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Parabola: Parabola construction (2,1,1,2,2)",
+     "claim": "Parabola construction (2,1,1,2,2)",
+     "marks": 8,
+     "list": [
+      2,
+      1,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Parabola: Draw curve",
+     "claim": "Draw curve",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Parabola: R12 circle",
+     "claim": "R12 circle",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Normals: Normal construction (1,1,3)",
+     "claim": "Normal construction (1,1,3)",
+     "marks": 5,
+     "list": [
+      1,
+      1,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Normals: Draw normals (2 x 1 mark)",
+     "claim": "Draw normals (2 x 1 mark)",
+     "marks": 2,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Normals: Feet (2 x 2marks)",
+     "claim": "Feet (2 x 2marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     182,
+     72.5,
+     432,
+     299
+    ],
+    "alt": "The scheme's completed drawing: the semi-ellipse, the parabola, the head and the normals."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-1",
+   "concept": "axial-symmetry",
+   "about": "Axial symmetry in a line.",
+   "text": [
+    "Shown below is an outline drawing of a pair of safety glasses.",
+    "Also shown is an incomplete drawing of a similar pair of safety glasses.",
+    "Complete the glasses by constructing an axial symmetry in the line A-A₁."
+   ],
+   "sources": [
+    "5a"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Location of key points (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "4 lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Arc",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     304,
+     110,
+     546,
+     226
+    ],
+    "alt": "The scheme's completed safety glasses, constructed by axial symmetry in A-A₁."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b-i",
+    "b-ii"
+   ],
+   "stem": [
+    "q5b",
+    "given"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "dividing-a-line-into-equal-parts",
+   "about": "Dividing a line into equal parts, and using the scale.",
+   "why": "(ii)'s 400 ml level is read off the scale that (i) divides.",
+   "text": [
+    "(i) Divide the line AB into 5 equal parts to complete the measuring scale on the beaker.",
+    "(ii) Draw a horizontal line to indicate a level of 400 ml of liquid in the beaker. Colour or shade the liquid.",
+    "Show all constructions clearly."
+   ],
+   "sources": [
+    "5b-pic",
+    "5b"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Division of line",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion – 4 lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Horizontal line",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Colour or shade",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     389,
+     246,
+     493,
+     380
+    ],
+    "alt": "The scheme's beaker: AB divided into five, the 400 ml line and the shaded liquid."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c-i"
+   ],
+   "stem": [
+    "q5c",
+    "given"
+   ],
+   "topic": "jc-graphics-1-9",
+   "concept": "indexing-plan-from-elevation",
+   "about": "Indexing the corners of a plan from the elevation.",
+   "text": [
+    "(i) Complete the indexing of the plan from the given elevation."
+   ],
+   "sources": [
+    "5c",
+    "5c-photo"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct indexing (6 x 1 mark)",
+     "marks": 6,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     400,
+     404,
+     515,
+     559
+    ],
+    "alt": "The scheme's elevation and plan of the tripod stand, with the plan indexed.",
+    "h": [
+     [
+      400,
+      404,
+      515,
+      408.4
+     ]
+    ],
+    "hNote": "The table rule above sits 1.2 pt over the drawing's \"f\"; it is blanked, not cut through."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c-ii"
+   ],
+   "stem": [
+    "q5c"
+   ],
+   "topic": "jc-graphics-1-9",
+   "concept": "true-length-in-elevation",
+   "about": "Which line of a pyramid is seen in true length in elevation.",
+   "text": [
+    "(ii) In elevation, which leg of the tripod stand is seen as a true length?",
+    "Leg ="
+   ],
+   "sources": [
+    "5c",
+    "5c-photo"
+   ],
+   "schemePages": [
+    10
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Leg = f,c",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-1",
+   "concept": "translation-and-rotation",
+   "about": "Moving shapes to a new position: a translation and an arc.",
+   "text": [
+    "Shown below is a drawing of a retort stand, round bottomed flask, and a hot plate.",
+    "The arm A moves down along the stand S until point P on the flask B reaches the top of the hot plate, and touches line LL₁.",
+    "Redraw the arm A, and flask B, in their new positions."
+   ],
+   "sources": [
+    "5d"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Establish translation distance",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw arc",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion of flask B",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion of arm A",
+     "marks": 5
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     325,
+     567,
+     548,
+     762
+    ],
+    "alt": "The scheme's arm A and flask B redrawn in their new positions.",
+    "h": [
+     [
+      325,
+      576,
+      377.5,
+      600
+     ],
+     [
+      300,
+      621,
+      344,
+      643
+     ],
+     [
+      300,
+      650,
+      342,
+      672
+     ]
+    ],
+    "hNote": "The scheme's marks column (\"(1 mark)\", \"marks)\") runs into the drawing's blank left side; it is blanked, the drawing is not touched."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-2-8",
+   "concept": "axonometric-projection",
+   "about": "Axonometric (isometric) projection from an elevation and plan.",
+   "text": [
+    "The axonometric axes required for the isometric projection of the science laboratory hotplate are shown.",
+    "The elevation, plan, and incomplete axonometric projection of the hotplate are given.",
+    "A 3D graphic of the hotplate is also shown.",
+    "Complete the axonometric projection of the hotplate."
+   ],
+   "sources": [
+    "5e",
+    "5e-pic"
+   ],
+   "schemePages": [
+    11
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Outline: 1 vertical line",
+     "claim": "1 vertical line",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Outline: Complete top surface (4 x 1 mark)",
+     "claim": "Complete top surface (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Outline: Sloped line",
+     "claim": "Sloped line",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Screen: Screen (2, 1, 1)",
+     "claim": "Screen (2, 1, 1)",
+     "marks": 4,
+     "list": [
+      2,
+      1,
+      1
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Hotplate: Additional points in plan",
+     "claim": "Additional points in plan",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Hotplate: Project points to axonometric",
+     "claim": "Project points to axonometric",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Hotplate: Locate points for curve in axonometric",
+     "claim": "Locate points for curve in axonometric",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Hotplate: Draw curve",
+     "claim": "Draw curve",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     196,
+     73,
+     432,
+     407
+    ],
+    "alt": "The scheme's completed axonometric projection of the hotplate, projected from its elevation and plan."
+   }
+  }
+ ]
+}

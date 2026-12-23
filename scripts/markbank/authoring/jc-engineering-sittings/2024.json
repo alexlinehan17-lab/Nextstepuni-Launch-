@@ -1,0 +1,2356 @@
+{
+  "year": 2024,
+  "_note": "JC Engineering 2024, Common Level (JC027CLP000EV), 120 marks, all four questions compulsory. Boxes in page points. Scheme pages are the PDF's (printed page + 2).",
+  "stems": {
+    "q1a": [
+      "Bronze is an alloy commonly used to make trophies."
+    ],
+    "q1b": [
+      "The baby feeding spoons shown are made from a thermochromic smart material, which changes colour when hot."
+    ],
+    "q2": [
+      "Engineering has been instrumental in progressing the standards achieved within sports and plays a crucial role in assisting in the fairest outcome of sporting results."
+    ],
+    "q2c": [
+      "Tennis racket strings are made from nylon."
+    ],
+    "q2d": [
+      "LED’s, often used to indicate serve speeds, have polarity (positive and negative leg)."
+    ],
+    "q3": [
+      "With the help of Engineering over the past century, cars have been transformed in terms of appearance, materials and drive systems."
+    ],
+    "q3b": [
+      "Prior to the introduction of electric vehicles, society depended on the internal combustion engine."
+    ],
+    "q3c": [
+      "A dash cam may be placed in a car to monitor car journeys."
+    ],
+    "q3d": [
+      "A car windscreen wiper system shown opposite, has three inputs:",
+      "• Input A - Car Ignition",
+      "• Input B - Wiper Switch",
+      "• Input C - Rain Sensor.",
+      "Once the Car Ignition is turned on, either of the other two inputs can activate the wiper system."
+    ],
+    "q4": [
+      "Engineers can help to tackle climate change, manage the environment and create a more sustainable way of living."
+    ],
+    "q4a": [
+      "Many types of renewable energies and technologies have been promoted in Ireland in recent years."
+    ],
+    "q4a-technologies": [
+      "1) Wind Turbines",
+      "2) Battery operated devices",
+      "3) Solar Panels."
+    ],
+    "q4b": [
+      "Battery operated equipment is frequently used by engineers and construction workers."
+    ],
+    "q4c": [
+      "The cutting disc shown is made from hardened steel with diamond particles bonded to the cutting surface.",
+      "Heat treatment plays an important role in the manufacture of the cutting disc."
+    ],
+    "q4d": [
+      "Upcycling is a process by which old products are modified and get a second life as a new product.",
+      "Old electrical appliances and unwanted domestic items can be upcycled for use in our gardens and outdoor living spaces."
+    ]
+  },
+  "stemPictures": {
+    "q1b": "1b",
+    "q3d": ["3d", "3d-table"],
+    "q4c": "4c"
+  },
+  "tickGrids": {
+    "8": {
+      "mark": "words",
+      "rows": [
+        [
+          261,
+          314
+        ],
+        [
+          314,
+          366
+        ],
+        [
+          366,
+          419
+        ]
+      ],
+      "cols": {
+        "Answer": [
+          278,
+          415
+        ]
+      },
+      "options": [
+        "Input",
+        "Process",
+        "Output"
+      ]
+    },
+    "16": {
+      "mark": "words",
+      "rows": [
+        [
+          340,
+          365
+        ],
+        [
+          365,
+          391
+        ],
+        [
+          391,
+          415
+        ]
+      ],
+      "cols": {
+        "Renewable Technology": [
+          293,
+          524
+        ]
+      },
+      "options": [
+        "1) Wind Turbines",
+        "2) Battery operated devices",
+        "3) Solar Panels"
+      ]
+    }
+  },
+  "questions": {
+    "1": {
+      "schemeTotal": 29,
+      "sources": {
+        "1a": {
+          "p": 3,
+          "box": [
+            398,
+            70,
+            534,
+            316
+          ],
+          "title": "All-Star Award Trophy"
+        },
+        "1b": {
+          "p": 3,
+          "box": [
+            363,
+            460,
+            543,
+            712
+          ],
+          "title": "Baby feeding spoon"
+        },
+        "1c": {
+          "p": 4,
+          "box": [
+            388,
+            96,
+            527,
+            278
+          ],
+          "title": "Fitbit Smart Watch and Silicone Infinity Band"
+        },
+        "1d": {
+          "p": 4,
+          "box": [
+            337,
+            434,
+            538,
+            556
+          ],
+          "title": "The Cruise Autonomous Car"
+        },
+        "1e": {
+          "p": 5,
+          "box": [
+            342,
+            89.5,
+            530,
+            279
+          ],
+          "title": "Adjustable mobile phone holder, Part X and Part Y"
+        },
+        "1e-iii": {
+          "p": 5,
+          "box": [
+            413,
+            437,
+            539,
+            540
+          ],
+          "title": "Part Y",
+          "h": [
+            [
+              413,
+              437,
+              421.5,
+              448
+            ]
+          ]
+        },
+        "1e-iv": {
+          "p": 5,
+          "box": [
+            66,
+            585,
+            525,
+            743
+          ],
+          "title": "Part Y, arrow A and the grid"
+        }
+      }
+    },
+    "2": {
+      "schemeTotal": 32,
+      "sources": {
+        "2": {
+          "p": 6,
+          "box": [
+            80,
+            81,
+            231,
+            179
+          ],
+          "title": "Tennis"
+        },
+        "2a": {
+          "p": 6,
+          "box": [
+            82,
+            249,
+            419,
+            439
+          ],
+          "title": "The Hawk-Eye components"
+        },
+        "2b": {
+          "p": 6,
+          "box": [
+            400,
+            455,
+            526,
+            740
+          ],
+          "title": "Tennis Net and Mechanism"
+        },
+        "2c": {
+          "p": 7,
+          "box": [
+            366,
+            62,
+            537,
+            186
+          ],
+          "title": "Tennis racket strings at X",
+          "h": [
+            [
+              366,
+              103.5,
+              398,
+              156
+            ],
+            [
+              366,
+              179.5,
+              393.5,
+              186
+            ]
+          ]
+        },
+        "2c-racket": {
+          "p": 7,
+          "box": [
+            398.5,
+            224,
+            521,
+            513
+          ],
+          "title": "Wilson Pro Staff Precision Tennis Racket"
+        },
+        "2d": {
+          "p": 8,
+          "box": [
+            369,
+            66,
+            525,
+            175
+          ],
+          "title": "LED Serve Speed Board"
+        },
+        "2d-led": {
+          "p": 8,
+          "box": [
+            431,
+            359,
+            500,
+            600
+          ],
+          "title": "LED"
+        },
+        "2e": {
+          "p": 9,
+          "box": [
+            391,
+            59,
+            528,
+            174
+          ],
+          "title": "Tennis racket, water bottle and tennis balls"
+        }
+      }
+    },
+    "3": {
+      "schemeTotal": 31,
+      "sources": {
+        "3": {
+          "p": 10,
+          "box": [
+            81,
+            82,
+            231,
+            185
+          ],
+          "title": "Cars"
+        },
+        "3a-ford": {
+          "p": 10,
+          "box": [
+            382,
+            215,
+            538,
+            356
+          ],
+          "title": "Ford Model T"
+        },
+        "3a-lotus": {
+          "p": 10,
+          "box": [
+            383,
+            452,
+            538,
+            559
+          ],
+          "title": "Lotus Evija electric hypercar"
+        },
+        "3b": {
+          "p": 11,
+          "box": [
+            371,
+            61,
+            531,
+            517
+          ],
+          "title": "Four stroke engine and Mechanism A"
+        },
+        "3c": {
+          "p": 12,
+          "box": [
+            63,
+            175,
+            240,
+            331
+          ],
+          "title": "HD dash cam"
+        },
+        "3d": {
+          "p": 13,
+          "box": [
+            80,
+            66,
+            284,
+            281
+          ],
+          "title": "Car Ignition, Windscreen wiper switch and Rain Sensor"
+        },
+        "3d-circuit": {
+          "p": 13,
+          "box": [
+            81,
+            405,
+            422,
+            535
+          ],
+          "title": "Logic gates X and Y and the Wiper Motor"
+        },
+        "3d-table": {
+          "p": 13,
+          "box": [
+            80,
+            553,
+            511,
+            745
+          ],
+          "title": "The truth table"
+        }
+      }
+    },
+    "4": {
+      "schemeTotal": 28,
+      "sources": {
+        "4": {
+          "p": 14,
+          "box": [
+            329,
+            68,
+            519,
+            187
+          ],
+          "title": "Renewable energy"
+        },
+        "4b": {
+          "p": 15,
+          "box": [
+            343,
+            136,
+            534,
+            271
+          ],
+          "title": "Husqvarna k535i battery powered disc cutter"
+        },
+        "4b-ohm": {
+          "p": 15,
+          "box": [
+            144,
+            378,
+            437,
+            592
+          ],
+          "title": "Ohm's law triangle"
+        },
+        "4c": {
+          "p": 16,
+          "box": [
+            405,
+            57,
+            519,
+            178
+          ],
+          "title": "Cutting Disc"
+        },
+        "4d": {
+          "p": 17,
+          "box": [
+            56,
+            159,
+            183,
+            446
+          ],
+          "title": "Washing Machine Drum"
+        },
+        "4d-belt": {
+          "p": 17,
+          "box": [
+            378,
+            502,
+            541,
+            634
+          ],
+          "title": "Vee belt and pulley"
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q": 1,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "alloy-meaning",
+      "about": "The meaning of an alloy.",
+      "stem": [
+        "q1a"
+      ],
+      "text": [
+        "Explain the term alloy."
+      ],
+      "sources": [
+        "1a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "The term alloy",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "An alloy is a metal made by combining two or more metallic elements to create a new metal with new properties."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "metals-in-bronze",
+      "about": "The two metals in bronze.",
+      "stem": [
+        "q1a"
+      ],
+      "text": [
+        "Name two metals present in the alloy bronze."
+      ],
+      "sources": [
+        "1a"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Copper",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Tin",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "a-iii"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "bronze-application",
+      "about": "Another use of bronze.",
+      "stem": [
+        "q1a"
+      ],
+      "text": [
+        "State one other application of bronze."
+      ],
+      "sources": [
+        "1a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other application of bronze",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Money coins"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "thermochromic-baby-spoons",
+      "about": "Why thermochromic material suits a baby's spoon.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "State one reason why thermochromic materials are suitable for the manufacture of baby feeding spoons."
+      ],
+      "sources": [
+        "1b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Reason why thermochromic materials are suitable for the manufacture of baby feeding spoons",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "The use of a thermochromic material ensures that excessively hot food will not be fed to a baby or young child."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "thermochromic-applications",
+      "about": "Another use of thermochromic materials.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "Suggest one other application for thermochromic smart materials."
+      ],
+      "sources": [
+        "1b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other application for thermochromic smart materials",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Drinking cups",
+              "Clothing dye",
+              "Smart glass used in windows"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "smart-watch-advantages",
+      "about": "Advantages of a smart watch for fitness.",
+      "stem": [],
+      "text": [
+        "The Fitbit Smart Watch has changed the way we think about fitness.",
+        "Outline two advantages for its use."
+      ],
+      "sources": [
+        "1c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Advantages for its use",
+          "group": {
+            "claimMax": 2,
+            "perOption": 2,
+            "options": [
+              "Portability, the smart watch is worn by the user and can track the movements and actions of the user.",
+              "A smart watch can store large amounts of data so a user can identify trends and patterns over a long period of time."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "silicone-watch-strap",
+      "about": "Why silicone suits a watch strap.",
+      "stem": [],
+      "text": [
+        "The Fitbit strap, called an Infinity Band, is made from a plastic called silicone.",
+        "State one reason why silicone is a suitable material for the infinity band."
+      ],
+      "sources": [
+        "1c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Reason why silicone is a suitable material for the infinity band",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Silicone is a strong material which makes it suitable for use as a Fitbit strap",
+              "Light material",
+              "Water and heat resistant material"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "autonomous-meaning",
+      "about": "The meaning of autonomous.",
+      "stem": [],
+      "text": [
+        "Self-Driving cars depend on autonomous technology.",
+        "Explain the meaning of the word autonomous."
+      ],
+      "sources": [
+        "1d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "The meaning of the word autonomous",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Autonomous means that a combination of sensors, cameras, radar and AI are used to replace the human operator."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-3-5",
+      "concept": "autonomous-vehicle-disadvantages",
+      "about": "Disadvantages of self-driving cars.",
+      "stem": [],
+      "text": [
+        "Identify two possible disadvantages associated with autonomous vehicles."
+      ],
+      "sources": [
+        "1d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Possible disadvantages associated with autonomous vehicles",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Potential for machine error leading to the possibility of a traffic accident causing serious injury or loss of life.",
+              "Potential for security issues due to the possibility of hacking of the software used in autonomous vehicles."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "e-i",
+        "e-ii"
+      ],
+      "topic": "jc-engineering-2-3",
+      "concept": "phone-holder-material-and-bending",
+      "about": "A material for a phone holder, why, and how to bend it.",
+      "stem": [],
+      "text": [
+        "(i) An adjustable mobile phone holder is shown. Name a suitable material to make Part X and give a reason for your choice.",
+        "(ii) Describe how you would bend Part X to shape."
+      ],
+      "sources": [
+        "1e"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Suitable material to make Part X",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Acrylic"
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Reason for your choice",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Acrylic is a light material",
+              "Attractive",
+              "Cheap",
+              "Easy to cut and bend to shape",
+              "Comes in a variety of different colours"
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "How you would bend Part X to shape",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "The material is bent to shape using a hot wire strip heater. The material is placed over the wire where it is to be bent. The hot wire softens the acrylic which is then bent to the required shape and checked using an engineers protractor."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "e-iii"
+      ],
+      "topic": "jc-engineering-1-2",
+      "concept": "centre-lathe-steps",
+      "about": "Steps in turning a part on a centre lathe.",
+      "stem": [],
+      "text": [
+        "List three steps involved in machining Part Y on a centre lathe."
+      ],
+      "sources": [
+        "1e-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Steps involved in machining Part Y on a centre lathe",
+          "group": {
+            "claimMax": 3,
+            "perOption": 1,
+            "options": [
+              "Face the end of the material.",
+              "Marking out (50mm using a callipers).",
+              "Parallel Turn (50mm length to diameter 20mm)."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "e-iv"
+      ],
+      "topic": "jc-engineering-1-11",
+      "concept": "elevation-on-grid",
+      "about": "Drawing an elevation of a turned part on a grid.",
+      "stem": [],
+      "text": [
+        "In the grid provided draw an elevation of Part Y when viewed from arrow ‘A’."
+      ],
+      "sources": [
+        "1e-iv"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "In the grid provided draw an elevation of Part Y when viewed from arrow ‘A’.",
+          "marks": 3,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "schemePages": [
+        7
+      ],
+      "answerPicture": {
+        "p": 7,
+        "box": [
+          275,
+          573.5,
+          524,
+          701.5
+        ],
+        "alt": "The scheme’s elevation of Part Y viewed from arrow A, drawn on the grid."
+      }
+    },
+    {
+      "q": 2,
+      "parts": [
+        "a"
+      ],
+      "topic": "jc-engineering-3-2",
+      "concept": "input-process-output",
+      "about": "Input, process and output in a tennis line-calling system.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Hawk-Eye was introduced in tennis to track the trajectory of a tennis ball by using cameras to triangulate the ball position.",
+        "The system is made up of three main components listed in the table below.",
+        "Identify the components as either input, process or output.",
+        "Hawk-Eye camera",
+        "Viewing screen",
+        "Triangulation metric software"
+      ],
+      "sources": [
+        "2",
+        "2a"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Hawk-Eye camera — Input",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Viewing screen — Output",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Triangulation metric software — Process",
+          "marks": 1,
+          "table": true
+        }
+      ],
+      "schemePages": [
+        8
+      ],
+      "tick": {
+        "p": 8,
+        "says": [
+          "Input",
+          "Output",
+          "Process"
+        ]
+      },
+      "answerPicture": {
+        "p": 8,
+        "box": [
+          83.5,
+          235,
+          417.5,
+          421.5
+        ],
+        "alt": "The scheme’s completed table. Hawk-Eye camera: Input. Viewing screen: Output. Triangulation metric software: Process."
+      }
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "worm-and-wormwheel",
+      "about": "Naming the mechanism that tensions a tennis net.",
+      "stem": [],
+      "text": [
+        "Name the mechanism shown opposite used to tension the tennis net."
+      ],
+      "sources": [
+        "2b"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Worm and wormwheel",
+          "marks": 2
+        }
+      ],
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "tennis-net-tensioner",
+      "about": "How the net mechanism puts the net in tension.",
+      "stem": [],
+      "text": [
+        "Explain how this mechanism is used to tension a tennis net."
+      ],
+      "sources": [
+        "2b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "How this mechanism is used to tension a tennis net",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "The operator turns the handle which is connected to the worm. The worm engages the wormwheel Which pulls the net from the opposite post, placing it in tension."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "worm-wheel-applications",
+      "about": "Another use of the net mechanism.",
+      "stem": [],
+      "text": [
+        "Identify one other application of this mechanism."
+      ],
+      "sources": [
+        "2b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other application of this mechanism",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Lifts",
+              "Elevators",
+              "Presses and rolling mills",
+              "Clothes lines",
+              "Fencing wire"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-1-1",
+      "concept": "force-on-racket-strings",
+      "about": "The force in a tennis racket's strings.",
+      "stem": [],
+      "text": [
+        "Tennis racket strings are made from nylon.",
+        "Identify the force acting on the string at X."
+      ],
+      "sources": [
+        "2c"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Tension",
+          "marks": 2
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "thermoplastic-meaning",
+      "about": "The meaning of thermoplastic.",
+      "stem": [],
+      "text": [
+        "Nylon is a thermoplastic.",
+        "Explain the term thermoplastic."
+      ],
+      "sources": [
+        "2c-racket"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "The term thermoplastic",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Thermoplastic polymers can be softened by heating before being processed or shaped after which they are then left to cool and harden to their final shape."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "nylon-applications",
+      "about": "Other uses of nylon.",
+      "stem": [
+        "q2c"
+      ],
+      "text": [
+        "Identify two other applications of Nylon."
+      ],
+      "sources": [
+        "2c-racket"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other applications of Nylon",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Guitar strings.",
+              "Clothing such as Nylon socks."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-iv"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "thermoplastic-over-thermoset",
+      "about": "Why choose a thermoplastic over a thermosetting plastic.",
+      "stem": [],
+      "text": [
+        "Explain one reason for using a thermoplastic over a thermosetting plastic."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Reason for using a thermoplastic over a thermosetting plastic",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Thermoplastic materials are more suitable for use in situations where it is desirable to be able to recycle or reuse the material."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-3-8",
+      "concept": "led-polarity",
+      "about": "Telling an LED's legs apart.",
+      "stem": [],
+      "text": [
+        "LED’s, often used to indicate serve speeds, have polarity (positive and negative leg).",
+        "Identify two suitable methods used to determine the polarity of an LED."
+      ],
+      "sources": [
+        "2d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Suitable methods used to determine the polarity of an LED",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "The shorter leg of an LED is the cathode or negative (-) leg.",
+              "The flat edge on the bottom rim of the LED is closest to the the cathode or negative (-) leg."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "led-symbol",
+      "about": "The circuit symbol for an LED.",
+      "stem": [],
+      "text": [
+        "Sketch the electronic symbol used to represent an LED."
+      ],
+      "sources": [
+        "2d-led"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Sketch the electronic symbol used to represent an LED.",
+          "marks": 2,
+          "ask": true
+        }
+      ],
+      "schemePages": [
+        10
+      ],
+      "answerPicture": {
+        "p": 10,
+        "box": [
+          87,
+          373,
+          360.5,
+          563.5
+        ],
+        "alt": "The scheme’s sketch of the electronic symbol for an LED."
+      }
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-iii"
+      ],
+      "topic": "jc-engineering-3-4",
+      "concept": "led-applications",
+      "about": "Other uses of LEDs.",
+      "stem": [
+        "q2d"
+      ],
+      "text": [
+        "Outline two other applications of an LED."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other applications of an LED",
+          "group": {
+            "claimMax": 2,
+            "perOption": 2,
+            "options": [
+              "Television screens as in a ULED Television or a QLED Television.",
+              "Car headlights."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-i",
+        "e-ii",
+        "e-iii"
+      ],
+      "topic": "jc-engineering-1-11",
+      "concept": "rendered-sketch-racket-storage",
+      "about": "Designing a storage unit in a rendered sketch, with its material and finish.",
+      "stem": [],
+      "text": [
+        "(i) Using rendered sketching, design a storage unit which will:",
+        "• hold a single tennis racket",
+        "• have a place to store a water bottle",
+        "• hold three tennis balls.",
+        "(ii) Identify the material(s) used to make this storage unit.",
+        "(iii) Indicate your choice of finish for the materials used in your design."
+      ],
+      "sources": [
+        "2e"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Using rendered sketching, design a storage unit",
+          "marks": 3,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Material(s) used to make this storage unit",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Aluminium is a suitable material for the manufacture of the storage unit."
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Choice of finish for the materials used in your design",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Painting is a suitable finish to apply to aluminium."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        11
+      ],
+      "answerPicture": {
+        "p": 11,
+        "box": [
+          87,
+          178,
+          508,
+          467.5
+        ],
+        "alt": "The scheme’s rendered sketch: a wall-mounted rack, then the same rack holding a tennis racket and tennis balls."
+      }
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-engineering-2-2",
+      "concept": "car-design-then-and-now",
+      "about": "How car design has changed.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Identify two differences between the design features of the Lotus Evija compared to the Ford Model T."
+      ],
+      "sources": [
+        "3a-ford",
+        "3a-lotus"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Differences between the design features of the Lotus Evija compared to the Ford Model T",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Spoke wheels with solid tyres on the Model T while alloy wheels and pneumatic tyres on the Lotus.",
+              "Model T is open to the elements while the lotus is enclosed."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-engineering-2-2",
+      "concept": "car-safety-features",
+      "about": "Safety features in modern cars.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Identify two safety features in modern cars."
+      ],
+      "sources": [
+        "3"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Safety features in modern cars",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Seatbelts",
+              "Airbag"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a-iii"
+      ],
+      "topic": "jc-engineering-2-3",
+      "concept": "hypercar-material",
+      "about": "A material for an electric hypercar, and why.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Select one material which is suitable for use in the manufacture of the Lotus Evija and give a reason for your choice."
+      ],
+      "sources": [
+        "3a-lotus"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Material which is suitable for use in the manufacture of the Lotus Evija",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Carbon fibre"
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Reason for your choice",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Carbon fibre is a strong material",
+              "Can be easily shaped",
+              "Lightweight",
+              "Attractive finish"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a-iv"
+      ],
+      "topic": "jc-engineering-2-2",
+      "concept": "cars-environmental-impact",
+      "about": "The environmental impact of a petrol car and an electric car.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Describe the environmental impact of each of the cars shown above."
+      ],
+      "sources": [
+        "3a-ford",
+        "3a-lotus"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Ford Model T",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Uses an internal combustion engine which produces exhaust fumes from the burning of fossil fuel and causing environmental pollution."
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Lotus Evija",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Electric vehicles are considered good for the environment as they use renewable energy instead of fossil fuels."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-engineering-1-6",
+      "concept": "four-stroke-applications",
+      "about": "A use of a four stroke engine.",
+      "stem": [
+        "q3b"
+      ],
+      "text": [
+        "Give one application of a four stroke engine."
+      ],
+      "sources": [
+        "3b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Application of a four stroke engine",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Automobiles",
+              "Trucks",
+              "Trains",
+              "Light aircraft",
+              "Motorcycles"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "exhaust-stroke",
+      "about": "Naming a stroke of a four stroke engine.",
+      "stem": [
+        "q3b"
+      ],
+      "text": [
+        "Name the engine stroke shown opposite."
+      ],
+      "sources": [
+        "3b"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Exhaust stroke",
+          "marks": 2
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "engine-lubrication",
+      "about": "How a four stroke engine is lubricated.",
+      "stem": [
+        "q3b"
+      ],
+      "text": [
+        "Explain how a four stroke engine is lubricated."
+      ],
+      "sources": [
+        "3b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "How a four stroke engine is lubricated",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Four-stroke engines are lubricated by oil which is held in an oil sump. The oil is distributed around the engine when it is operating."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-iv"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "camshaft-and-valve",
+      "about": "How a camshaft opens and closes a valve.",
+      "stem": [
+        "q3b"
+      ],
+      "text": [
+        "Describe the operation of mechanism A, shown above, in the engine."
+      ],
+      "sources": [
+        "3b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "The operation of mechanism A, shown above, in the engine",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Mechanism A is the camshaft and inlet valve. As the camshaft rotates it presses against and pushes the valve open. As the camshaft continues to rotate the spring ensures that the valve will return to close the inlet valve."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-1-11",
+      "concept": "rendered-sketch-dash-cam",
+      "about": "A rendered sketch of a dash cam.",
+      "stem": [
+        "q3c"
+      ],
+      "text": [
+        "Complete a rendered sketch of the HD dash cam shown."
+      ],
+      "sources": [
+        "3c"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Complete a rendered sketch of the HD dash cam shown.",
+          "marks": 3,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "schemePages": [
+        14
+      ],
+      "answerPicture": {
+        "p": 14,
+        "box": [
+          254.5,
+          105,
+          536.5,
+          346.5
+        ],
+        "alt": "The scheme’s rendered sketch of the HD dash cam."
+      }
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "hd-meaning",
+      "about": "The meaning of HD.",
+      "stem": [
+        "q3c"
+      ],
+      "text": [
+        "Explain the term HD."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "The term HD",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "HD stands for High-definition. This means that this type of video is of a higher resolution and quality than a standard-definition video."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "dash-cam-mounting",
+      "about": "Securing a dash cam in a car.",
+      "stem": [
+        "q3c"
+      ],
+      "text": [
+        "Describe a method of securing a dash cam in a car."
+      ],
+      "sources": [
+        "3c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "A method of securing a dash cam in a car",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "A dash cam can be attached in a car using a mounting having a connection that fits the camera housing at one end with a suction cup at the other end. The suction cup is capable of providing a firm attachment of the camera to the car windscreen."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-3-2",
+      "concept": "or-and-gates",
+      "about": "Naming the logic gates in a wiper circuit.",
+      "stem": [
+        "q3d"
+      ],
+      "text": [
+        "Identify the logic gates at X and Y below:"
+      ],
+      "sources": [
+        "3d",
+        "3d-circuit"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Logic Gate at X: Or gate.",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Logic Gate at Y: And gate.",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        15
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-3-2",
+      "concept": "wiper-truth-table",
+      "about": "A truth table for an OR gate feeding an AND gate.",
+      "stem": [
+        "q3d"
+      ],
+      "text": [
+        "Complete the truth table below for the logic gates shown at X and Y."
+      ],
+      "sources": [
+        "3d-circuit",
+        "3d-table"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Complete the truth table below for the logic gates shown at X and Y.",
+          "marks": 4,
+          "ask": true,
+          "each": 1
+        }
+      ],
+      "schemePages": [
+        15
+      ],
+      "answerPicture": {
+        "p": 15,
+        "box": [
+          264,
+          552.5,
+          509,
+          725
+        ],
+        "alt": "The scheme’s completed truth table. Input A 0, Input B 0, Input C 0: Output 0. Input A 0, Input B 0, Input C 1: Output 0. Input A 0, Input B 1, Input C 0: Output 0. Input A 0, Input B 1, Input C 1: Output 0. Input A 1, Input B 0, Input C 0: Output 0. Input A 1, Input B 0, Input C 1: Output 1. Input A 1, Input B 1, Input C 0: Output 1. Input A 1, Input B 1, Input C 1: Output 1."
+      }
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "renewable-energy-conversions",
+      "about": "Matching renewable technologies to their energy conversions.",
+      "stem": [
+        "q4",
+        "q4a"
+      ],
+      "text": [
+        "Match the following renewable technologies with the corresponding energy conversion:",
+        "1) Wind Turbines",
+        "2) Battery operated devices",
+        "3) Solar Panels.",
+        "Kinetic Energy to Electrical Energy",
+        "Light Energy to Electrical Energy",
+        "Chemical Energy to Electrical Energy"
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Kinetic Energy to Electrical Energy — 1) Wind Turbines",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Light Energy to Electrical Energy — 3) Solar Panels",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Chemical Energy to Electrical Energy — 2) Battery operated devices",
+          "marks": 1,
+          "table": true
+        }
+      ],
+      "schemePages": [
+        16
+      ],
+      "tick": {
+        "p": 16,
+        "says": [
+          "1) Wind Turbines",
+          "3) Solar Panels",
+          "2) Battery operated devices"
+        ]
+      },
+      "answerPicture": {
+        "p": 16,
+        "box": [
+          84,
+          317,
+          526,
+          417.5
+        ],
+        "alt": "The scheme’s completed table. Kinetic Energy to Electrical Energy: 1) Wind Turbines. Light Energy to Electrical Energy: 3) Solar Panels. Chemical Energy to Electrical Energy: 2) Battery operated devices."
+      }
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "renewable-energy-pros-cons",
+      "about": "An advantage and a disadvantage of renewable energy.",
+      "stem": [
+        "q4",
+        "q4a"
+      ],
+      "text": [
+        "List one advantage and one disadvantage of renewable energy."
+      ],
+      "sources": [
+        "4"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Advantage of renewable energy",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Using renewable energy helps to reduce greenhouse gas emissions",
+              "Helps to reduce some types of air pollution"
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Disadvantage of renewable energy",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Renewable energy systems can be very expensive to install and may not always be a commercially viable option."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-iii"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "other-renewable-energy",
+      "about": "Another renewable energy and a use of it.",
+      "stem": [
+        "q4",
+        "q4a",
+        "q4a-technologies"
+      ],
+      "text": [
+        "Name one other type of renewal energy and give an example of its use."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other type of renewal energy",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Biomass energy"
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Example of its use",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Burning organic fuels such as plant material can be used to produce electrical energy."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "battery-equipment-pros-cons",
+      "about": "An advantage and a disadvantage of battery tools.",
+      "stem": [
+        "q4b"
+      ],
+      "text": [
+        "State one advantage and one disadvantage of using battery operated equipment."
+      ],
+      "sources": [
+        "4b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Advantage of using battery operated equipment",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Battery operated equipment is very portable so can be used in places without an electrical supply."
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Disadvantage of using battery operated equipment",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Batteries can run out quickly",
+              "Can take a while to be recharged"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-engineering-3-8",
+      "concept": "ohms-law-resistance",
+      "about": "Resistance from voltage and current by Ohm's law.",
+      "stem": [
+        "q4b"
+      ],
+      "text": [
+        "The Husqvarna disc cutter uses a 36V Lithium-ion battery.",
+        "The battery has 9A capacity.",
+        "Using the formula for Ohms law, calculate the resistance in this battery."
+      ],
+      "sources": [
+        "4b",
+        "4b-ohm"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Resistance is 4 Ohms",
+          "marks": 2,
+          "contextNote": [
+            "Voltage (V) = 36V",
+            "Current (I) = 9A",
+            "V / I = R",
+            "36 / 9 = 4"
+          ]
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-1-2",
+      "concept": "hardening-steel",
+      "about": "How steel is hardened.",
+      "stem": [
+        "q4c"
+      ],
+      "text": [
+        "Explain how the heat treatment process of hardening is carried out."
+      ],
+      "sources": [
+        "4c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "How the heat treatment process of hardening is carried out",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Hardening is a heat treatment process that involves heating the steel to a high temperature (cherry red). The heated steel is then quenched in oil or water making the steel hard but also brittle."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-ii",
+        "c-iii"
+      ],
+      "topic": "jc-engineering-1-2",
+      "concept": "tempering-and-heat-treatments",
+      "about": "Reducing the brittleness of hardened steel, and other heat treatment processes.",
+      "stem": [
+        "q4c"
+      ],
+      "text": [
+        "(ii) Hardened steel can be very brittle.",
+        "Identify and explain one process that could be used to reduce some of the brittleness caused by the hardening process.",
+        "(iii) Name two other heat treatment processes."
+      ],
+      "sources": [
+        "4c"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Tempering",
+          "marks": 1
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "The hardened steel is gradually heated until a desired temper colour is achieved to strike the correct balance between hardness and toughness. The steel is then re-quenched at the desired tempered colour / temperature."
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Other heat treatment processes",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Annealing.",
+              "Stress relieving."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-iv"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "diamond-cutting-disc",
+      "about": "Why a cutting disc carries diamond particles.",
+      "stem": [
+        "q4c"
+      ],
+      "text": [
+        "State one reason why the cutting surface has diamond particles bonded to it."
+      ],
+      "sources": [
+        "4c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Reason why the cutting surface has diamond particles bonded to it",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Diamond particles are very hard and they ensure that the cutting disc will maintain an ability to cut for a long period of time."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-2-9",
+      "concept": "upcycling-washing-machine-drum",
+      "about": "Upcycling a washing machine drum.",
+      "stem": [
+        "q4d"
+      ],
+      "text": [
+        "Explain how the washing machine drum shown, may be upcycled for a different purpose."
+      ],
+      "sources": [
+        "4d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "How the washing machine drum shown, may be upcycled for a different purpose",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "In order for the washing machine drum to be upcycled it will firstly have to be removed from the washing machine. The drum Will then need to be modified to turn it into a new usable product. Washing machine drums may may be engineered for a new use (upcycled) such as a light shade (seating, tables, bins etc.)"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        19
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "vee-belt-advantage",
+      "about": "Why a vee belt grips.",
+      "stem": [
+        "q4d"
+      ],
+      "text": [
+        "The drum of a washing machine is rotated using a vee belt and pulley mechanism.",
+        "Describe one advantage of using a vee belt."
+      ],
+      "sources": [
+        "4d-belt"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Advantage of using a vee belt",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "The vee belt makes greater surface area contact with the pulley meaning it is less lightly to slip."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        19
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "d-iii"
+      ],
+      "topic": "jc-engineering-2-4",
+      "concept": "pulley-drilled-holes",
+      "about": "Why a pulley has drilled holes.",
+      "stem": [
+        "q4d"
+      ],
+      "text": [
+        "Give one reason for the drilled holes in the pulleys shown."
+      ],
+      "sources": [
+        "4d-belt"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Reason for the drilled holes in the pulleys shown",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "The drilled holes are used to mount the pulley wheel",
+              "Ensure the movement of air through the pulley wheel ensuring that the pulley does not overheat"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        19
+      ]
+    }
+  ]
+}
