@@ -1,0 +1,662 @@
+{
+ "year": 2026,
+ "reviewed": "2026-12-22",
+ "questions": {
+  "1": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "International Day of Peace",
+     "title": "International Day of Peace: the pictures and account printed with Question 1",
+     "p": 3,
+     "box": [
+      55,
+      139,
+      540,
+      312
+     ]
+    }
+   }
+  },
+  "3": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Communities of faith",
+     "title": "Picture Number 1 and Picture Number 2: the photographs printed with Question 3",
+     "p": 5,
+     "box": [
+      66,
+      506,
+      512,
+      585
+     ]
+    }
+   }
+  },
+  "4": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph printed with Question 4",
+     "p": 6,
+     "box": [
+      362,
+      600,
+      520,
+      724
+     ]
+    }
+   }
+  },
+  "6": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "Angels",
+     "title": "The film description printed with Question 6",
+     "p": 11,
+     "box": [
+      118,
+      136,
+      458,
+      230
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 6(a)",
+     "p": 11,
+     "box": [
+      103,
+      270,
+      514,
+      307
+     ],
+     "inline": true
+    }
+   }
+  },
+  "7": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Religious objects",
+     "title": "Religious objects A to E: the pictures printed with Question 7",
+     "p": 12,
+     "box": [
+      78,
+      78,
+      540,
+      291
+     ]
+    }
+   }
+  },
+  "8": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Praying",
+     "title": "The photograph printed with Question 8",
+     "p": 13,
+     "box": [
+      280,
+      95,
+      536,
+      257
+     ]
+    }
+   }
+  },
+  "9": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Religious ceremonies",
+     "title": "Religious ceremonies A to E: the pictures printed with Question 9",
+     "p": 14,
+     "boxes": [
+      [
+       70,
+       388,
+       535,
+       410
+      ],
+      [
+       58,
+       410,
+       535,
+       602
+      ]
+     ]
+    }
+   }
+  },
+  "10": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "A humanist funeral",
+     "title": "The account of a funeral printed with Question 10",
+     "p": 15,
+     "box": [
+      48,
+      529,
+      533,
+      737
+     ]
+    }
+   }
+  },
+  "13": {
+   "sources": {
+    "a": {
+     "kind": "source-text",
+     "label": "School debate",
+     "title": "The item from the school newsletter printed with Question 13(a)",
+     "p": 21,
+     "box": [
+      116,
+      323,
+      480,
+      461
+     ]
+    },
+    "b": {
+     "kind": "source-text",
+     "label": "The moral issue",
+     "title": "The moral issue printed with Question 13(b)",
+     "p": 22,
+     "box": [
+      56,
+      296,
+      540,
+      420
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "1a"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "text": [
+    "Read the account below and answer the question that follows.",
+    "From your reading of the above account state two ways that people celebrate the ‘International Day of Peace’."
+   ],
+   "also": [
+    "jc-religious-education-0-11"
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "1b"
+   ],
+   "topic": "jc-religious-education-0-11",
+   "text": [
+    "Describe an example of how the founding story of one organisation encourages its members to work for peace and reconciliation in the world today."
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "2a"
+   ],
+   "topic": "jc-religious-education-1-5",
+   "text": [
+    "Match two of the people listed below to the religion with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism.",
+    "A. Abraham",
+    "B. Jesus",
+    "C. Muhammad",
+    "D. Siddhartha Gautama",
+    "E. Ved Vyasa"
+   ],
+   "match": {
+    "verbatim": "Match two of the people listed below to the religion with which they are most associated"
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "2b"
+   ],
+   "topic": "jc-religious-education-1-5",
+   "text": [
+    "Describe an example of how trust in God/gods/the Divine was shown by the founder/earliest followers of one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "also": [
+    "jc-religious-education-1-4"
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "3a"
+   ],
+   "topic": "jc-religious-education-0-2",
+   "text": [
+    "Suggest one reason why the people in either of the above photographs can be described as a community of faith."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "3b"
+   ],
+   "topic": "jc-religious-education-0-2",
+   "text": [
+    "Name two communities of faith found in Ireland today."
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "3c"
+   ],
+   "topic": "jc-religious-education-0-3",
+   "text": [
+    "Explain how the beliefs of a community of faith are expressed in one example of the activities in which its members engage today."
+   ],
+   "also": [
+    "jc-religious-education-0-2"
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "scheme": [
+    "4a",
+    "4b"
+   ],
+   "topic": "jc-religious-education-2-1",
+   "text": [
+    "(a) State one way the photograph opposite suggests that the people pictured value the wellbeing of others.",
+    "(b) Describe another example of how people today value the wellbeing of others."
+   ],
+   "also": [
+    "jc-religious-education-2-7"
+   ],
+   "sources": [
+    "p"
+   ],
+   "join": "Part (b) asks for \"another example\" than the one given in part (a): the scheme marks (b) as different to the one explained in 4(a).",
+   "practice": [
+    "Part (b) asks for another example: one that is different from the one you gave in part (a)."
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "5a"
+   ],
+   "topic": "jc-religious-education-0-9",
+   "text": [
+    "A. The Bible",
+    "B. The Koran/Qur’an",
+    "C. The Torah",
+    "D. The Tipitaka/Tripitaka",
+    "E. The Vedas",
+    "Match one of the above sacred texts to the religion that it is most associated with from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "match": {
+    "verbatim": "Match one of the above sacred texts to the religion that it is most associated with"
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "5b"
+   ],
+   "topic": "jc-religious-education-0-9",
+   "text": [
+    "Examine two ways that valuing the wellbeing of others is encouraged in the teaching of a sacred text associated with one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "also": [
+    "jc-religious-education-2-1"
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii",
+    "a-iv"
+   ],
+   "scheme": [
+    "6a"
+   ],
+   "topic": "jc-religious-education-0-5",
+   "text": [
+    "Read the description of a film given below and answer the question that follows.",
+    "From your reading of the above film description complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "(i) The film 'Angels' is inspired by the ... true story",
+    "(ii) Gathered an entire …",
+    "(iii) Helped a widowed …",
+    "(iv) Saved the life of his critically ill young …"
+   ],
+   "sources": [
+    "t",
+    "w"
+   ],
+   "points": {
+    "skip": 1
+   },
+   "join": "The four sentences are one printed question marked as one: sentence (i) is the printed example and earns nothing; the scheme gives 3 marks for each of (ii) to (iv)."
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "6b"
+   ],
+   "topic": "jc-religious-education-0-5",
+   "text": [
+    "Describe an example of how the teaching of a religion has been expressed in one of the following ways: Art Literature Music"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "7a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Match one of the above religious objects to the religion with which it is most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ],
+   "match": {
+    "verbatim": "Match one of the above religious objects to the religion with which it is most associated"
+   }
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "7b"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Explain how religious belief is being expressed in the way a religious object is treated by believers in one of the following religions: Buddhism, Christianity, Hinduism, Islam, Judaism."
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "8a"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "text": [
+    "State how one thing from this photograph opposite suggests that these people are praying."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "8b"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "text": [
+    "Explain two reasons why communal prayer is practised by the members of a community of faith."
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "8c"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "text": [
+    "Describe one example of what is involved in daily or weekly prayer for believers in one the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "9a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Match one of the above religious ceremonies to the religion with which it is most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ],
+   "match": {
+    "verbatim": "Match one of the above religious ceremonies to the religion with which it is most associated"
+   }
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "9b"
+   ],
+   "topic": "jc-religious-education-1-9",
+   "text": [
+    "Outline two ways that the growth of a person’s faith is marked in a ceremony associated with one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "also": [
+    "jc-religious-education-0-6"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "10a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Read the account of a funeral given below and answer the question that follows.",
+    "Outline the meaning of one of the actions described in the above funeral account for the family involved."
+   ],
+   "also": [
+    "jc-religious-education-0-7"
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "10b"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Explain two reasons why rituals play an important part in the lives of people today."
+   ],
+   "also": [
+    "jc-religious-education-0-7"
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [],
+   "scheme": [
+    "11"
+   ],
+   "topic": "jc-religious-education-0-4",
+   "text": [
+    "Using examples, explain why two particular places in Ireland have been associated with Christianity for centuries."
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "scheme": [
+    "12a",
+    "12b"
+   ],
+   "topic": "jc-religious-education-2-4",
+   "text": [
+    "(a) Describe examples of what it means to live a morally good life according to the teaching in two of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism.",
+    "(b) Explain how one understanding of living a morally good life, outlined in part (a) above, is similar and different to how it is seen from a non‐religious point of view."
+   ],
+   "join": "Part (b) asks about one understanding \"outlined in part (a) above\": it cannot be answered without part (a).",
+   "practice": [
+    "Part (b) builds on part (a): take one of the understandings you described in part (a) and compare it with a non-religious point of view."
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "13a"
+   ],
+   "topic": "jc-religious-education-2-6",
+   "text": [
+    "Read the item from the school newsletter below and answer the question that follows.",
+    "Suggest the arguments you could make for and against the introduction of a school's phone policy as described above."
+   ],
+   "sources": [
+    "a"
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "13b"
+   ],
+   "topic": "jc-religious-education-2-5",
+   "text": [
+    "Read the moral issue below and answer the question that follows.",
+    "Outline what steps a person could take to help them decide what is the right way to behave in this situation."
+   ],
+   "sources": [
+    "b"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [],
+   "scheme": [
+    "14"
+   ],
+   "topic": "jc-religious-education-2-2",
+   "text": [
+    "Family Friends Media",
+    "Tick (✓) one of the above and explain how it could influence a person’s idea of what is the right way to behave in a moral situation."
+   ],
+   "also": [
+    "jc-religious-education-2-1"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "15a"
+   ],
+   "topic": "jc-religious-education-1-2",
+   "text": [
+    "Tick (✓) one of the questions about the meaning of life listed below and outline how it could be answered from a religious and a non‐religious point of view.",
+    "Why are we here?",
+    "How should we live?",
+    "What happens when we die?"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "15b"
+   ],
+   "topic": "jc-religious-education-1-2",
+   "text": [
+    "Describe an example of how the teaching of one of the following religions could help believers in their search for the meaning of life: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "also": [
+    "jc-religious-education-1-10"
+   ]
+  }
+ ]
+}

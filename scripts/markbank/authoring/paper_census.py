@@ -579,6 +579,9 @@ JUNIOR_SUBJECTS = {
     # One Common Level paper of drawing questions, Questions 1-5, printed on A3
     # pages stored turned a quarter; its own reader (jc_graphics_paper.py).
     'jc-graphics': {'mode': 'merged', 'walker': 'jcgr'},
+    # One Common Level paper in Sections A, B and C, Questions 1-15 numbered
+    # straight through, with lettered parts (2026 Q6(a) has romans).
+    'jc-religious-education': {'mode': 'merged'},
 }
 
 

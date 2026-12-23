@@ -57,6 +57,9 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-music': {
     common: () => import('./jc-music/common'),
   },
+  'jc-religious-education': {
+    common: () => import('./jc-religious-education/common'),
+  },
   'jc-science': {
     common: () => import('./jc-science/common'),
   },
