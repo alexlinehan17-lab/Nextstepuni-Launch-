@@ -1933,6 +1933,1204 @@ export const CARDS: SecCard[] = [
   {
     ...base, kind: "question",
     year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-la-1", topicId: "mandarin-chinese-2-1", conceptId: "man-family-lili-people",
+    section: "LA", questionRef: "2022 OL Section LA Q1",
+    stem: "You will hear Lili introduce herself. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How many people are there in Lili’s family?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "4/four", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.145772
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.149667,
+                            0.915997,
+                            0.180546
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-la-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-father-lili",
+    section: "LA", questionRef: "2022 OL Section LA Q2(a)",
+    stem: "You will hear Lili introduce herself. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Lili’s father do?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "teacher", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.145772
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.223705,
+                            0.915997,
+                            0.254584
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-la-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-lili-mother",
+    section: "LA", questionRef: "2022 OL Section LA Q2(b)",
+    stem: "You will hear Lili introduce herself. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Lili’s mother do?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "nurse", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.145772
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.297672,
+                            0.915997,
+                            0.328551
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-la-3", topicId: "mandarin-chinese-2-1", conceptId: "man-basketball-box-computer",
+    section: "LA", questionRef: "2022 OL Section LA Q3",
+    stem: "You will hear Lili introduce herself. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What hobbies do the family members have? Tick (✓) the correct box. singing drawing playing computer games jogging playing basketball\nLili | father | mother | older brother",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "father", marks: 3, contextNote: "For “singing”." },
+    { id: "r-2", kind: "point", verbatim: "mother", marks: 3, contextNote: "For “drawing”." },
+    { id: "r-3", kind: "point", verbatim: "older brother", marks: 3, contextNote: "For “playing computer games”." },
+    { id: "r-4", kind: "point", verbatim: "Lili", marks: 3, contextNote: "For “jogging”." },
+    { id: "r-5", kind: "point", verbatim: "Lili", marks: 3, contextNote: "For “playing basketball”." },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.145772
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.374418,
+                            0.915997,
+                            0.594751
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lb-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-buy-she-ticket",
+    section: "LB", questionRef: "2022 OL Section LB Q1(a)",
+    stem: "You will hear a conversation between a lady and a travel agent. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What ticket does she want to buy?",
+    questionChoices: ["Bus ticket","Train ticket","Airplane ticket"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Airplane ticket", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.180546
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.198765,
+                            0.915997,
+                            0.32456
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lb-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-she-want",
+    section: "LB", questionRef: "2022 OL Section LB Q1(b)",
+    stem: "You will hear a conversation between a lady and a travel agent. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where does she want to go?",
+    questionChoices: ["Beijing","Shanghai","Dublin"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Shanghai", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.180546
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.328456,
+                            0.915997,
+                            0.454323
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lb-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-she",
+    section: "LB", questionRef: "2022 OL Section LB Q2(a)",
+    stem: "You will hear a conversation between a lady and a travel agent. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "When will she go?",
+    questionChoices: ["18th July","18th January","17th August"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "18th July", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.180546
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.458218,
+                            0.915997,
+                            0.584085
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lb-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-family-her",
+    section: "LB", questionRef: "2022 OL Section LB Q2(b)",
+    stem: "You will hear a conversation between a lady and a travel agent. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is her family name?",
+    questionChoices: ["Wang Ming","Wang","Ming"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Wang", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.180546
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.587981,
+                            0.915997,
+                            0.713776
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lb-3", topicId: "mandarin-chinese-2-1", conceptId: "man-case-each-her",
+    section: "LB", questionRef: "2022 OL Section LB Q3",
+    stem: "You will hear a conversation between a lady and a travel agent. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is her mobile number? Indicate your answers in each case by inserting the missing numbers.\n1 | 8 | 8 | 6 | 3 | 4 | 5 | □ | □ | □ | □",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "6", marks: 2, contextNote: "In the row where the paper prints “1 · 8 · 8 · 6 · 3 · 4 · 5”, the box under “”." },
+    { id: "r-2", kind: "point", verbatim: "9", marks: 2, contextNote: "In the row where the paper prints “1 · 8 · 8 · 6 · 3 · 4 · 5”, the box under “”." },
+    { id: "r-3", kind: "point", verbatim: "2", marks: 2, contextNote: "In the row where the paper prints “1 · 8 · 8 · 6 · 3 · 4 · 5”, the box under “”." },
+    { id: "r-4", kind: "point", verbatim: "0", marks: 2, contextNote: "In the row where the paper prints “1 · 8 · 8 · 6 · 3 · 4 · 5”, the box under “”." },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.180546
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.717743,
+                            0.915997,
+                            0.822043
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lc-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-they-tomorrow-want",
+    section: "LC", questionRef: "2022 OL Section LC Q1(a)",
+    stem: "You will hear a conversation between Jason and Lisa. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What do they want to do tomorrow?",
+    questionChoices: ["watch a movie","buy a TV","go to a concert"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "watch a movie/film/go to the cinema", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.180332
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.189928,
+                            0.915997,
+                            0.31494
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lc-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-between-people-relationship",
+    section: "LC", questionRef: "2022 OL Section LC Q1(b)",
+    stem: "You will hear a conversation between Jason and Lisa. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is the relationship between the two people?",
+    questionChoices: ["classmates","best friends","daughter and father"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "daughter and father", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.180332
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.325962,
+                            0.915997,
+                            0.450974
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lc-2", topicId: "mandarin-chinese-2-1", conceptId: "man-after-box-correct",
+    section: "LC", questionRef: "2022 OL Section LC Q2",
+    stem: "You will hear a conversation between Jason and Lisa. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Write whether the following sentences are True or False. Tick (✓) the correct box. (a) Lisa likes sports. (b) They will leave home after lunch. (c) They will take a taxi.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "For “Lisa likes sports.”" },
+    { id: "r-2", kind: "point", verbatim: "False", marks: 3, contextNote: "For “They will leave home after lunch.”" },
+    { id: "r-3", kind: "point", verbatim: "False", marks: 3, contextNote: "For “They will take a taxi.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.180332
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.454869,
+                            0.915997,
+                            0.613501
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-ld", topicId: "mandarin-chinese-2-1", conceptId: "man-activities-box-breakfast",
+    section: "LD", questionRef: "2022 OL Section LD",
+    stem: "You will hear an announcement made by a tour guide. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Match the corresponding activities with the time. Tick (✓) the correct box. have breakfast have lunch have dinner visit Dublin Zoo go shopping watch the dance\n9:30 a.m. | 10:00 a.m. | 1:00 p.m. | 2:00 p.m. | 5:00 p.m. | 6:00 p.m.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "9:30 a.m.", marks: 3, contextNote: "For “have breakfast”." },
+    { id: "r-2", kind: "point", verbatim: "1:00 p.m.", marks: 3, contextNote: "For “have lunch”." },
+    { id: "r-3", kind: "point", verbatim: "6:00 p.m.", marks: 3, contextNote: "For “have dinner”." },
+    { id: "r-4", kind: "point", verbatim: "10:00 a.m.", marks: 3, contextNote: "For “visit Dublin Zoo”." },
+    { id: "r-5", kind: "point", verbatim: "5:00 p.m.", marks: 3, contextNote: "For “go shopping”." },
+    { id: "r-6", kind: "point", verbatim: "2:00 p.m.", marks: 3, contextNote: "For “watch the dance”." },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.421508
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-le-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-conversation-place-take",
+    section: "LE", questionRef: "2022 OL Section LE Q1(a)",
+    stem: "You will hear a conversation between a man and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where does this conversation take place?",
+    questionChoices: ["at a market","at a coffee shop","at a restaurant"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "at a restaurant", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.180546
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.184513,
+                            0.915997,
+                            0.308028
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-le-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-available-food-not",
+    section: "LE", questionRef: "2022 OL Section LE Q1(b)",
+    stem: "You will hear a conversation between a man and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What food is NOT available?",
+    questionChoices: ["chicken","rice","noodles"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "rice", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.180546
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.311924,
+                            0.915997,
+                            0.439715
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-le-2", topicId: "mandarin-chinese-2-1", conceptId: "man-customer-drinks-order",
+    section: "LE", questionRef: "2022 OL Section LE Q2",
+    stem: "You will hear a conversation between a man and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What drinks does the customer order?",
+    questionChoices: ["water and tea","coffee and tea","water and coffee"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "water and coffee", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.180546
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.44361,
+                            0.915997,
+                            0.57133
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-le-3", topicId: "mandarin-chinese-2-1", conceptId: "man-cost-total",
+    section: "LE", questionRef: "2022 OL Section LE Q3",
+    stem: "You will hear a conversation between a man and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is the total cost?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "37/37Yuan/37 Kuai", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 3",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.180546
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.575297,
+                            0.915997,
+                            0.606175
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lf-1", topicId: "mandarin-chinese-2-1", conceptId: "man-beijing-long-reach",
+    section: "LF", questionRef: "2022 OL Section LF Q1",
+    stem: "You will hear a conversation between two passengers, Li Ming and Zhang Qiu. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How long will it take to reach Beijing?",
+    questionChoices: ["6.5 hours","2.5 hours","half an hour"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "2.5 hours", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 1",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.18019
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.184014,
+                            0.915997,
+                            0.308955
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lf-2", topicId: "mandarin-chinese-2-1", conceptId: "man-beijing-evening-like",
+    section: "LF", questionRef: "2022 OL Section LF Q2",
+    stem: "You will hear a conversation between two passengers, Li Ming and Zhang Qiu. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is the weather like in the evening in Beijing?",
+    questionChoices: ["neither cold nor hot","very hot","very cold"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "very cold", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 2",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.18019
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.312922,
+                            0.915997,
+                            0.437862
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lf-3", topicId: "mandarin-chinese-2-1", conceptId: "man-arrive-before-beijing",
+    section: "LF", questionRef: "2022 OL Section LF Q3",
+    stem: "You will hear a conversation between two passengers, Li Ming and Zhang Qiu. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Zhang Qiu want to do before they arrive in Beijing?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Listen to the music", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 3",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.18019
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.441829,
+                            0.915997,
+                            0.472708
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
+    id: "man-2022-ol-lf-4", topicId: "mandarin-chinese-2-1", conceptId: "man-afternoon-arrive-before",
+    section: "LF", questionRef: "2022 OL Section LF Q4",
+    stem: "You will hear a conversation between two passengers, Li Ming and Zhang Qiu. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Write whether the following sentences are True or False. Tick (✓) the correct box. (a) The conversation happens in the afternoon. (b) Li Ming wants to have a rest before they arrive in Beijing.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "For “The conversation happens in the afternoon.”" },
+    { id: "r-2", kind: "point", verbatim: "False", marks: 3, contextNote: "For “Li Ming wants to have a rest before they arrive in Beijing.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 4",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2022 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070414,
+                            0.915997,
+                            0.18019
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.515796,
+                            0.915997,
+                            0.673943
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2022 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2022/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2022, level: "ordinary",
     paperFileid: "LC566GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2022 Ordinary Level — © State Examinations Commission.",
     id: "man-2022-ol-a-3-d", topicId: "mandarin-chinese-3-3", conceptId: "man-coming-feel-hear",
@@ -4005,6 +5203,1631 @@ export const CARDS: SecCard[] = [
                       ]
                 }
           ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-la-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-buy-customer-first",
+    section: "LA", questionRef: "2023 OL Section LA Q1(a)",
+    stem: "You will hear a conversation between a shopkeeper and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What was the first fruit the customer wanted to buy?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Apple", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.205914
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-la-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-buy-she-want",
+    section: "LA", questionRef: "2023 OL Section LA Q1(b)",
+    stem: "You will hear a conversation between a shopkeeper and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How many did she want to buy?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "4/four", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.252993,
+                            0.915997,
+                            0.283871
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-la-2", topicId: "mandarin-chinese-2-1", conceptId: "man-likes-oranges-sweet",
+    section: "LA", questionRef: "2023 OL Section LA Q2",
+    stem: "You will hear a conversation between a shopkeeper and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Who likes sweet oranges?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Her daughter", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.331021,
+                            0.915997,
+                            0.3619
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-la-3-a", topicId: "mandarin-chinese-2-1", conceptId: "man-oranges-price",
+    section: "LA", questionRef: "2023 OL Section LA Q3(a)",
+    stem: "You will hear a conversation between a shopkeeper and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is the price of the oranges?",
+    questionChoices: ["3 yuan","7 yuan","10 yuan"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "3 yuan", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.408978,
+                            0.915997,
+                            0.534774
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-la-3-b", topicId: "mandarin-chinese-2-1", conceptId: "man-conversation-place-take",
+    section: "LA", questionRef: "2023 OL Section LA Q3(b)",
+    stem: "You will hear a conversation between a shopkeeper and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where did this conversation take place?",
+    questionChoices: ["fruit shop","pharmacy","clothing store"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "fruit shop", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.535534,
+                            0.915997,
+                            0.661401
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lb-1", topicId: "mandarin-chinese-2-1", conceptId: "man-country-live-ming",
+    section: "LB", questionRef: "2023 OL Section LB Q1",
+    stem: "You will hear a conversation between Lili and Wang Ming. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "In which country did Wang Ming live?",
+    questionChoices: ["China","Ireland","United Kingdom"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "China", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.300902
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lb-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-home-ming-now",
+    section: "LB", questionRef: "2023 OL Section LB Q2(a)",
+    stem: "You will hear a conversation between Lili and Wang Ming. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where is Wang Ming’s home now?",
+    questionChoices: ["beside the library","beside the park","beside the school"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "beside the park", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.301662,
+                            0.915997,
+                            0.427458
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lb-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-ming-school-wang",
+    section: "LB", questionRef: "2023 OL Section LB Q2(b)",
+    stem: "You will hear a conversation between Lili and Wang Ming. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How does Wang Ming go to school?",
+    questionChoices: ["by bus","by bike","on foot"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "on foot", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.428218,
+                            0.915997,
+                            0.554085
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lb-3-a", topicId: "mandarin-chinese-2-1", conceptId: "man-class-finish-ming",
+    section: "LB", questionRef: "2023 OL Section LB Q3(a)",
+    stem: "You will hear a conversation between Lili and Wang Ming. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "At what time does Wang Ming finish class tomorrow?",
+    questionChoices: ["3:20 pm","2:30 pm","3:30 pm"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "3:20 pm", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.554846,
+                            0.915997,
+                            0.680641
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lb-3-b", topicId: "mandarin-chinese-2-1", conceptId: "man-after-class-lili",
+    section: "LB", questionRef: "2023 OL Section LB Q3(b)",
+    stem: "You will hear a conversation between Lili and Wang Ming. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where will Lili and Wang Ming meet after class?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "library", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.681473,
+                            0.915997,
+                            0.712352
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lc-1", topicId: "mandarin-chinese-2-1", conceptId: "man-chen-feel-moment",
+    section: "LC", questionRef: "2023 OL Section LC Q1",
+    stem: "You will hear a conversation between Chen Xing and Jean. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How does Chen Xing feel at the moment?",
+    questionChoices: ["too hot","too cold","neither hot nor cold"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "too hot", marks: 2 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.177696
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.178527,
+                            0.915997,
+                            0.302042
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lc-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-afternoon-like-weather",
+    section: "LC", questionRef: "2023 OL Section LC Q2(a)",
+    stem: "You will hear a conversation between Chen Xing and Jean. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What will the weather be like in the afternoon?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "rainy", marks: 2 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.177696
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.302803,
+                            0.915997,
+                            0.333681
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lc-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-bring-chen-didn",
+    section: "LC", questionRef: "2023 OL Section LC Q2(b)",
+    stem: "You will hear a conversation between Chen Xing and Jean. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Why didn’t Chen Xing bring his raincoat?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It didn’t rain in the morning.", marks: 2 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.177696
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.409049,
+                            0.915997,
+                            0.439928
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lc-3", topicId: "mandarin-chinese-2-1", conceptId: "man-bigger-blue-box",
+    section: "LC", questionRef: "2023 OL Section LC Q3",
+    stem: "You will hear a conversation between Chen Xing and Jean. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Write whether the following sentences are True or False. Tick (✓) the correct box. (a) Jean brought a blue raincoat today. (b) The red raincoat is bigger.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 2, contextNote: "For “Jean brought a blue raincoat today.”" },
+    { id: "r-2", kind: "point", verbatim: "False", marks: 2, contextNote: "For “The red raincoat is bigger.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 3",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.177696
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.488432,
+                            0.915997,
+                            0.623264
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-ld-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-bus-now-time",
+    section: "LD", questionRef: "2023 OL Section LD Q1(a)",
+    stem: "You will hear three public transport announcements. Answer the questions about the first announcement. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What time is it on the bus now?",
+    questionChoices: ["10:35","10:53","10:30"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "10:35", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.205914
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.206674,
+                            0.915997,
+                            0.337387
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-ld-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-connects-next-not",
+    section: "LD", questionRef: "2023 OL Section LD Q1(b)",
+    stem: "You will hear three public transport announcements. Answer the questions about the first announcement. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "The next stop connects two places. Which one of these is NOT mentioned?",
+    questionChoices: ["post office","playground","shopping mall"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Playground", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.205914
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.338147,
+                            0.915997,
+                            0.472993
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-ld-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-after-dinner-served",
+    section: "LD", questionRef: "2023 OL Section LD Q2(a)",
+    stem: "You will hear three public transport announcements. Answer the questions about the second announcement. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What will be served after dinner?",
+    questionChoices: ["fruit and a snack","tea and fruit","coffee and a snack"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "fruit and a snack", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.473753,
+                            0.915997,
+                            0.504632
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.505463,
+                            0.915997,
+                            0.636104
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-ld-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-destination-flight",
+    section: "LD", questionRef: "2023 OL Section LD Q2(b)",
+    stem: "You will hear three public transport announcements. Answer the questions about the second announcement. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is the destination of this flight?",
+    questionChoices: ["Shanghai","Beijing","Guangzhou"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Beijing", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.473753,
+                            0.915997,
+                            0.504632
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.636864,
+                            0.915997,
+                            0.77171
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-ld-3", topicId: "mandarin-chinese-2-1", conceptId: "man-about-announcement-minutes",
+    section: "LD", questionRef: "2023 OL Section LD Q3",
+    stem: "You will hear three public transport announcements. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Answer the question about the third announcement. What should the passengers prepare in the next 15 minutes?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "(Train) tickets", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 3",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.772541,
+                            0.915997,
+                            0.835059
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-le-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-last-mark-month",
+    section: "LE", questionRef: "2023 OL Section LE Q1(a)",
+    stem: "You will hear a conversation between Lin Yi and her friend Mark. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where did Mark go last month?",
+    questionChoices: ["Cork","Galway","Dublin"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Dublin", marks: 6 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.305748
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-le-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-dublin-family-live",
+    section: "LE", questionRef: "2023 OL Section LE Q1(b)",
+    stem: "You will hear a conversation between Lin Yi and her friend Mark. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Which of Mark’s family members live in Dublin?",
+    questionChoices: ["grandmother and older brother","grandmother and parents","parents and older brother"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "grandmother and older brother", marks: 6 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.308738,
+                            0.915997,
+                            0.444204
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-le-2", topicId: "mandarin-chinese-2-1", conceptId: "man-box-correct-interesting",
+    section: "LE", questionRef: "2023 OL Section LE Q2",
+    stem: "You will hear a conversation between Lin Yi and her friend Mark. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Write whether the following sentences are True or False. Tick (✓) the correct box. (a) Mark thought the movie was interesting. (b) Mark likes the university he went to last month.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 6, contextNote: "For “Mark thought the movie was interesting.”" },
+    { id: "r-2", kind: "point", verbatim: "True", marks: 6, contextNote: "For “Mark likes the university he went to last month.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.462351,
+                            0.915997,
+                            0.597254
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-le-3", topicId: "mandarin-chinese-2-1", conceptId: "man-dublin-lin-mark",
+    section: "LE", questionRef: "2023 OL Section LE Q3",
+    stem: "You will hear a conversation between Lin Yi and her friend Mark. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What did Mark plan to do with Lin Yi the next time they go to Dublin?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Eat Chinese food.", marks: 6 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 3",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.618907,
+                            0.915997,
+                            0.649786
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lf-1", topicId: "mandarin-chinese-2-1", conceptId: "man-come-luke",
+    section: "LF", questionRef: "2023 OL Section LF Q1",
+    stem: "You will hear Luke introduce himself. He is interviewing to be an interpreter. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where does Luke come from?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Ireland", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 1",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.205914
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lf-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-available-luke-months",
+    section: "LF", questionRef: "2023 OL Section LF Q2(a)",
+    stem: "You will hear Luke introduce himself. He is interviewing to be an interpreter. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Which months will Luke be available to work?",
+    questionChoices: ["June to August","June to September","June to October"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "June to August", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 2(a)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.260118,
+                            0.915997,
+                            0.395035
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lf-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-applying-job-luke",
+    section: "LF", questionRef: "2023 OL Section LF Q2(b)",
+    stem: "You will hear Luke introduce himself. He is interviewing to be an interpreter. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where is the job that Luke is applying for?",
+    questionChoices: ["university","bookstore","hospital"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Hospital", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 2(b)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.395796,
+                            0.915997,
+                            0.530641
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lf-3-a", topicId: "mandarin-chinese-2-1", conceptId: "man-luke-saturdays",
+    section: "LF", questionRef: "2023 OL Section LF Q3(a)",
+    stem: "You will hear Luke introduce himself. He is interviewing to be an interpreter. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Luke do on Saturdays?",
+    questionChoices: ["takes a break","teaches Chinese","teaches English"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "teaches English", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 3(a)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.54886,
+                            0.915997,
+                            0.685059
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2023 Ordinary Level — © State Examinations Commission.",
+    id: "man-2023-ol-lf-3-b", topicId: "mandarin-chinese-2-1", conceptId: "man-available-interpreter-luke",
+    section: "LF", questionRef: "2023 OL Section LF Q3(b)",
+    stem: "You will hear Luke introduce himself. He is interviewing to be an interpreter. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "When is Luke available to work as an interpreter?",
+    questionChoices: ["2-5 pm on weekdays","2-5 pm on Sundays","full day on Sundays"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "2‐5 pm on weekdays", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[10]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 3(b)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2023 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.685819,
+                            0.915997,
+                            0.817957
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2023 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2023/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
     },
   } as SecCard,
   {
@@ -6295,6 +9118,1656 @@ export const CARDS: SecCard[] = [
   {
     ...base, kind: "question",
     year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-la-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-comes-first-restaurant",
+    section: "LA", questionRef: "2024 OL Section LA Q1(a)",
+    stem: "You will hear a conversation between Sean and Lisa． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Who comes to the restaurant for the first time?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Lisa/the girl", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.175344
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.176175,
+                            0.915997,
+                            0.207054
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-la-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-favorite-food-restaurant",
+    section: "LA", questionRef: "2024 OL Section LA Q1(b)",
+    stem: "You will hear a conversation between Sean and Lisa． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is Sean’s favorite food in this restaurant?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "dumplings", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.175344
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.28,
+                            0.915997,
+                            0.310879
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-la-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-have-lisa",
+    section: "LA", questionRef: "2024 OL Section LA Q2(a)",
+    stem: "You will hear a conversation between Sean and Lisa． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How much does Lisa have?",
+    questionChoices: ["¥ 50","¥ 15","¥ 55"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "¥ 55", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.175344
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.375629,
+                            0.915997,
+                            0.501496
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-la-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-cost-noodles",
+    section: "LA", questionRef: "2024 OL Section LA Q2(b)",
+    stem: "You will hear a conversation between Sean and Lisa． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How much do the noodles cost?",
+    questionChoices: ["¥ 25","¥ 30","¥ 18"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "¥ 18", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.175344
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.502256,
+                            0.915997,
+                            0.628052
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-la-3", topicId: "mandarin-chinese-2-1", conceptId: "man-lisa-order",
+    section: "LA", questionRef: "2024 OL Section LA Q3",
+    stem: "You will hear a conversation between Sean and Lisa． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Lisa order?",
+    questionChoices: ["Dumpling","Roast duck","Noodles"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Roast duck", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.175344
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.660522,
+                            0.915997,
+                            0.786318
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lb-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-come-jessica",
+    section: "LB", questionRef: "2024 OL Section LB Q1(a)",
+    stem: "You will hear Jessica introducing her home. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where does Jessica come from?",
+    questionChoices: ["America","Ireland","Canada"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "America", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.300902
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lb-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-house-jessica-rooms",
+    section: "LB", questionRef: "2024 OL Section LB Q1(b)",
+    stem: "You will hear Jessica introducing her home. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How many rooms are in Jessica’s house?",
+    questionChoices: ["9","8","7"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "8", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.301662,
+                            0.915997,
+                            0.332541
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lb-2", topicId: "mandarin-chinese-2-1", conceptId: "man-activity-jessica-mother",
+    section: "LB", questionRef: "2024 OL Section LB Q2",
+    stem: "You will hear Jessica introducing her home. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Name one activity that Jessica’s mother often does in the study.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Answer any one of the two)”.", group: {"claimMax":1,"perOption":3,"options":["reading","working"]} },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.459929,
+                            0.915997,
+                            0.490807
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lb-3", topicId: "mandarin-chinese-2-1", conceptId: "man-big-box-buy",
+    section: "LB", questionRef: "2024 OL Section LB Q3",
+    stem: "You will hear Jessica introducing her home. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Indicate whether the following sentences are True or False. Tick (✓) the correct box. (a) Jessica wants to buy a big house. (b) In future Jessica would like to have a garden in her house. (c) Jessica likes flowers very much.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 3, contextNote: "For “Jessica wants to buy a big house.”" },
+    { id: "r-2", kind: "point", verbatim: "True", marks: 3, contextNote: "For “In future Jessica would like to have a garden in her house.”" },
+    { id: "r-3", kind: "point", verbatim: "True", marks: 3, contextNote: "For “Jessica likes flowers very much.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.566389,
+                            0.915997,
+                            0.735297
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lc-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-david-location-travel",
+    section: "LC", questionRef: "2024 OL Section LC Q1(a)",
+    stem: "You will hear a conversation between Lucy and David. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How did David travel to the location?",
+    questionChoices: ["by taxi","by train","by bus"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "by bus", marks: 3 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.299406
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lc-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-david-location-long",
+    section: "LC", questionRef: "2024 OL Section LC Q1(b)",
+    stem: "You will hear a conversation between Lucy and David. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How long did it take David to travel to the location?",
+    questionChoices: ["25 minutes","30 minutes","35 minutes"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "30 minutes", marks: 3 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.300166,
+                            0.915997,
+                            0.426033
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lc-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-conversation-kinds-tea",
+    section: "LC", questionRef: "2024 OL Section LC Q2(a)",
+    stem: "You will hear a conversation between Lucy and David. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Name any two kinds of tea mentioned in the conversation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Answer any two of the three)”.", group: {"claimMax":2,"perOption":2,"options":["green tea","black (red) tea","white tea"]} },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.458432,
+                            0.915997,
+                            0.560356
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lc-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-drink-lucy-want",
+    section: "LC", questionRef: "2024 OL Section LC Q2(b)",
+    stem: "You will hear a conversation between Lucy and David. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What did Lucy want to drink?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "green tea", marks: 1 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.586271,
+                            0.915997,
+                            0.617149
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lc-3", topicId: "mandarin-chinese-2-1", conceptId: "man-already-breakfast-david",
+    section: "LC", questionRef: "2024 OL Section LC Q3",
+    stem: "You will hear a conversation between Lucy and David. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Indicate whether the following sentences are True or False by ticking (✓) the boxes. (a) David was hungry. (b) David wanted to have some fruit. (c) Lucy had breakfast already.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "For “David was hungry.”" },
+    { id: "r-2", kind: "point", verbatim: "False", marks: 3, contextNote: "For “David wanted to have some fruit.”" },
+    { id: "r-3", kind: "point", verbatim: "True", marks: 3, contextNote: "For “Lucy had breakfast already.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 3",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.687031,
+                            0.915997,
+                            0.852732
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-ld-1", topicId: "mandarin-chinese-2-1", conceptId: "man-book",
+    section: "LD", questionRef: "2024 OL Section LD Q1",
+    stem: "You will hear a conversation between Jack and Fiona. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is the name of this book?",
+    questionChoices: ["Chinese geography","Irish geography","American geography"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Chinese geography", marks: 3 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.300902
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-ld-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-about-book-comment",
+    section: "LD", questionRef: "2024 OL Section LD Q2(a)",
+    stem: "You will hear a conversation between Jack and Fiona. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is Jack’s comment about the book?",
+    questionChoices: ["Easy","Hard","Interesting"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Hard", marks: 3 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.333301,
+                            0.915997,
+                            0.459097
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-ld-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-day-examination-fiona",
+    section: "LD", questionRef: "2024 OL Section LD Q2(b)",
+    stem: "You will hear a conversation between Jack and Fiona. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "On what day will Fiona have a French examination?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Thursday", marks: 5 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.479952,
+                            0.915997,
+                            0.510831
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-ld-3", topicId: "mandarin-chinese-2-1", conceptId: "man-french-friday-jack",
+    section: "LD", questionRef: "2024 OL Section LD Q3",
+    stem: "You will hear a conversation between Jack and Fiona. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Indicate whether the following sentences are True or False by ticking (✓) the boxes. (a) Jack is French. (b) They will study together on Friday. (c) They will meet at the library.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 3, contextNote: "For “Jack is French.”" },
+    { id: "r-2", kind: "point", verbatim: "False", marks: 3, contextNote: "For “They will study together on Friday.”" },
+    { id: "r-3", kind: "point", verbatim: "False", marks: 3, contextNote: "For “They will meet at the library.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 3",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.585843,
+                            0.937516,
+                            0.751615
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-le-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-john-want",
+    section: "LE", questionRef: "2024 OL Section LE Q1(a)",
+    stem: "You will hear a conversation between John and Aoife． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where does John want to go?",
+    questionChoices: ["Italy","Spain","France"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Spain", marks: 3 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.18133
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.18209,
+                            0.915997,
+                            0.307957
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-le-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-about-destination-john",
+    section: "LE", questionRef: "2024 OL Section LE Q1(b)",
+    stem: "You will hear a conversation between John and Aoife． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does John like about the destination?",
+    questionChoices: ["Weather","Food","Arts"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Weather", marks: 3 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.18133
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.308717,
+                            0.915997,
+                            0.434513
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-le-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-days-john-plan",
+    section: "LE", questionRef: "2024 OL Section LE Q2(a)",
+    stem: "You will hear a conversation between John and Aoife． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "For how many days does John plan to go?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "5 / five", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(a)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.18133
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.466912,
+                            0.915997,
+                            0.497791
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-le-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-day-depart",
+    section: "LE", questionRef: "2024 OL Section LE Q2(b)",
+    stem: "You will hear a conversation between John and Aoife． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "On which day will he depart?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "12th July", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2(b)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.18133
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.563396,
+                            0.915997,
+                            0.594275
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-le-3-a", topicId: "mandarin-chinese-2-1", conceptId: "man-activity-arrive-doing",
+    section: "LE", questionRef: "2024 OL Section LE Q3(a)",
+    stem: "You will hear a conversation between John and Aoife． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Name one activity that John suggests doing when they arrive.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Answer any one of the three)”.", group: {"claimMax":1,"perOption":3,"options":["(go to the seaside) to swim","go to the Art Gallery","to eat tasty food"]} },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 3(a)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.18133
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.65924,
+                            0.915997,
+                            0.690119
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-le-3-b", topicId: "mandarin-chinese-2-1", conceptId: "man-aoife-going-there",
+    section: "LE", questionRef: "2024 OL Section LE Q3(b)",
+    stem: "You will hear a conversation between John and Aoife． Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is Aoife going to do there?",
+    questionChoices: ["Swim","Run","Walk"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Run", marks: 3 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 3(b)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.18133
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.743111,
+                            0.915997,
+                            0.868978
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lf-1", topicId: "mandarin-chinese-2-1", conceptId: "man-chao-cheng-morning",
+    section: "LF", questionRef: "2024 OL Section LF Q1",
+    stem: "You will hear a conversation between Cheng Chao and Ms Zhang. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What did Cheng Chao do this morning?",
+    questionChoices: ["He went to school.","He went to the doctor.","He slept."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "He went to the doctor.", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 1",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.300902
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lf-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-activity-friday-upcoming",
+    section: "LF", questionRef: "2024 OL Section LF Q2(a)",
+    stem: "You will hear a conversation between Cheng Chao and Ms Zhang. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What activity is mentioned by Ms Zhang for the upcoming Friday?",
+    questionChoices: ["Ride a bicycle.","Go to the cinema.","Go hiking."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Go to the cinema.", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 2(a)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.301662,
+                            0.915997,
+                            0.427458
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lf-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-activity-friday-last",
+    section: "LF", questionRef: "2024 OL Section LF Q2(b)",
+    stem: "You will hear a conversation between Cheng Chao and Ms Zhang. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How long will the activity last on Friday?",
+    questionChoices: ["From 3 p.m. to 5 p.m.","From 3.30 p.m. to 5 p.m.","From 3 p.m. to 5.30 p.m."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "From 3 p.m. to 5.30 p.m.", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 2(b)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.428218,
+                            0.915997,
+                            0.554085
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lf-3-a", topicId: "mandarin-chinese-2-1", conceptId: "man-afternoon-chao-cheng",
+    section: "LF", questionRef: "2024 OL Section LF Q3(a)",
+    stem: "You will hear a conversation between Cheng Chao and Ms Zhang. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where will Cheng Chao and his mother go on Friday afternoon?",
+    questionChoices: ["Shanghai","Shenzhen","Nanjing"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Shanghai", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 3(a)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.554846,
+                            0.915997,
+                            0.680641
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
+    id: "man-2024-ol-lf-3-b", topicId: "mandarin-chinese-2-1", conceptId: "man-birthday-sunday-whose",
+    section: "LF", questionRef: "2024 OL Section LF Q3(b)",
+    stem: "You will hear a conversation between Cheng Chao and Ms Zhang. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Whose birthday is it this Sunday?",
+    questionChoices: ["Cheng Chao","Cheng Chao’s mother","Cheng Chao’s father"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Cheng Chao’s father", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 3(b)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2024 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.681473,
+                            0.915997,
+                            0.807268
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2024 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2024/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "ordinary",
     paperFileid: "LC566GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2024 Ordinary Level — © State Examinations Commission.",
     id: "man-2024-ol-a-3-g", topicId: "mandarin-chinese-3-3", conceptId: "man-down-meaning-radicals",
@@ -8157,6 +12630,1489 @@ export const CARDS: SecCard[] = [
   } as SecCard,
   {
     ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-la-1", topicId: "mandarin-chinese-2-1", conceptId: "man-get-lily-park",
+    section: "LA", questionRef: "2025 OL Section LA Q1",
+    stem: "You will hear a conversation between Lily and Adam. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How does Lily get to the park?",
+    questionChoices: ["by bike","by bus","by train"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "by bus", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.296912
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-la-2", topicId: "mandarin-chinese-2-1", conceptId: "man-day-today",
+    section: "LA", questionRef: "2025 OL Section LA Q2",
+    stem: "You will hear a conversation between Lily and Adam. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What day is it today?",
+    questionChoices: ["Monday","Saturday","Sunday"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Sunday", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.323753,
+                            0.915997,
+                            0.445629
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-la-3", topicId: "mandarin-chinese-2-1", conceptId: "man-adam-box-brother",
+    section: "LA", questionRef: "2025 OL Section LA Q3",
+    stem: "You will hear a conversation between Lily and Adam. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Write whether the following sentences are True or False. Tick (✓) the correct box. (a) Adam’s younger brother is wearing a yellow T-shirt. (b) Adam’s younger brother is 17 years old. (c) Adam’s younger brother is as tall as Adam.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Adam’s younger brother is wearing a yellow T-shirt.”" },
+    { id: "r-2", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Adam’s younger brother is 17 years old.”" },
+    { id: "r-3", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Adam’s younger brother is as tall as Adam.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.47247,
+                            0.915997,
+                            0.631102
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lb-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-get-leo-morning",
+    section: "LB", questionRef: "2025 OL Section LB Q1(a)",
+    stem: "You will hear Leo describing a day during his summer holidays. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What time did Leo get up in the morning?",
+    questionChoices: ["6:30 a.m.","8:40 a.m.","10:30 a.m."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "8:40 a.m.", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.296912
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lb-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-his-leo-puppy",
+    section: "LB", questionRef: "2025 OL Section LB Q1(b)",
+    stem: "You will hear Leo describing a day during his summer holidays. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where did Leo go with his puppy?",
+    questionChoices: ["hospital","school","park"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "park", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.323753,
+                            0.915997,
+                            0.445629
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lb-2", topicId: "mandarin-chinese-2-1", conceptId: "man-leo",
+    section: "LB", questionRef: "2025 OL Section LB Q2",
+    stem: "You will hear Leo describing a day during his summer holidays. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What did Leo do at 5:30 p.m.?",
+    questionChoices: ["played basketball","played the piano","played computer games"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "played computer games", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.465344,
+                            0.915997,
+                            0.587221
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lb-3-a", topicId: "mandarin-chinese-2-1", conceptId: "man-dinner-have-leo",
+    section: "LB", questionRef: "2025 OL Section LB Q3(a)",
+    stem: "You will hear Leo describing a day during his summer holidays. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Who did Leo have dinner with?",
+    questionChoices: ["parents","friends","siblings"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "friends", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.606936,
+                            0.915997,
+                            0.728812
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lb-3-b", topicId: "mandarin-chinese-2-1", conceptId: "man-bed-leo-time",
+    section: "LB", questionRef: "2025 OL Section LB Q3(b)",
+    stem: "You will hear Leo describing a day during his summer holidays. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What time did Leo go to bed?",
+    questionChoices: ["8 p.m.","9 p.m.","11 p.m."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "11 p.m.", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.755653,
+                            0.915997,
+                            0.877458
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lc-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-buy-customer-dumplings",
+    section: "LC", questionRef: "2025 OL Section LC Q1(a)",
+    stem: "You will hear a conversation between a shop assistant and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What kind of dumplings does the customer want to buy?",
+    questionChoices: ["beef dumplings","lamb dumplings","chicken dumplings"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "beef dumplings", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.296912
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lc-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-buns-have-shop",
+    section: "LC", questionRef: "2025 OL Section LC Q1(b)",
+    stem: "You will hear a conversation between a shop assistant and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Does the shop have steamed buns?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "no", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.323753,
+                            0.915997,
+                            0.354632
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lc-2", topicId: "mandarin-chinese-2-1", conceptId: "man-tofu",
+    section: "LC", questionRef: "2025 OL Section LC Q2",
+    stem: "You will hear a conversation between a shop assistant and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where is the tofu?",
+    questionChoices: ["next to the vegetables","next to the noodles","next to the snacks"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "next to the noodles", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.422304,
+                            0.915997,
+                            0.544109
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lc-3-a", topicId: "mandarin-chinese-2-1", conceptId: "man-festival-next-place",
+    section: "LC", questionRef: "2025 OL Section LC Q3(a)",
+    stem: "You will hear a conversation between a shop assistant and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What festival is taking place next week?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Answer any one of the three)”.", group: {"claimMax":1,"perOption":4,"options":["Chinese New Year","Lunar New Year","Spring Festival"]} },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 3(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.588408,
+                            0.915997,
+                            0.619287
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lc-3-b", topicId: "mandarin-chinese-2-1", conceptId: "man-located-products-sale",
+    section: "LC", questionRef: "2025 OL Section LC Q3(b)",
+    stem: "You will hear a conversation between a shop assistant and a customer. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where are the on-sale products located?",
+    questionChoices: ["on the white table","on the black table","on the red table"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "on the red table", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 3(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.676627,
+                            0.915997,
+                            0.798503
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-ld-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-classes-have-today",
+    section: "LD", questionRef: "2025 OL Section LD Q1(a)",
+    stem: "You will hear a conversation between two teachers, Mr. Wang and Ms. Li. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "How many classes does Ms. Li have today?",
+    questionChoices: ["4 classes","5 classes","6 classes"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "6 classes", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.296912
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-ld-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-class-have-not",
+    section: "LD", questionRef: "2025 OL Section LD Q1(b)",
+    stem: "You will hear a conversation between two teachers, Mr. Wang and Ms. Li. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "When does Mr. Wang NOT have class today?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "in the afternoon", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.316627,
+                            0.915997,
+                            0.347506
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-ld-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-afternoon-wang",
+    section: "LD", questionRef: "2025 OL Section LD Q2(a)",
+    stem: "You will hear a conversation between two teachers, Mr. Wang and Ms. Li. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What will Mr. Wang do in the afternoon?",
+    questionChoices: ["have classes","take a break","check students’ homework"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "check students’ homework", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.415178,
+                            0.915997,
+                            0.536983
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-ld-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-dinner-have-they",
+    section: "LD", questionRef: "2025 OL Section LD Q2(b)",
+    stem: "You will hear a conversation between two teachers, Mr. Wang and Ms. Li. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Why will they have dinner together tonight?",
+    questionChoices: ["to celebrate Ms. Li’s birthday","to celebrate Mr. Wang’s birthday","to try out the new restaurant"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "to celebrate Ms. Li’s birthday", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.556769,
+                            0.915997,
+                            0.678574
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-ld-3", topicId: "mandarin-chinese-2-1", conceptId: "man-eat-today-want",
+    section: "LD", questionRef: "2025 OL Section LD Q3",
+    stem: "You will hear a conversation between two teachers, Mr. Wang and Ms. Li. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Ms. Li want to eat today?",
+    questionChoices: ["pasta","pizza","burgers"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Pizza", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 3",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.698289,
+                            0.915997,
+                            0.820166
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-le-1", topicId: "mandarin-chinese-2-1", conceptId: "man-before-dublin-year",
+    section: "LE", questionRef: "2025 OL Section LE Q1",
+    stem: "You will hear a conversation between a taxi driver and a passenger in the airport. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "In which year was Ms. Zhang in Dublin before?",
+    questionChoices: ["2008","2014","2019"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "2014", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.296912
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-le-2", topicId: "mandarin-chinese-2-1", conceptId: "man-afternoon-box-cold",
+    section: "LE", questionRef: "2025 OL Section LE Q2",
+    stem: "You will hear a conversation between a taxi driver and a passenger in the airport. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Write whether the following sentences are True or False. Tick (✓) the correct box. (a) It’s a little cold today. (b) It will be raining this afternoon. (c) It will be raining every day this week.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “It’s a little cold today.”" },
+    { id: "r-2", kind: "point", verbatim: "False", marks: 4, contextNote: "For “It will be raining this afternoon.”" },
+    { id: "r-3", kind: "point", verbatim: "True", marks: 4, contextNote: "For “It will be raining every day this week.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.334014,
+                            0.915997,
+                            0.492646
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-le-3", topicId: "mandarin-chinese-2-1", conceptId: "man-now-want-zhang",
+    section: "LE", questionRef: "2025 OL Section LE Q3",
+    stem: "You will hear a conversation between a taxi driver and a passenger in the airport. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Ms. Zhang want to do now?",
+    questionChoices: ["go to the hotel","go to the restaurant","go shopping"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "go shopping", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 3",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.517434,
+                            0.915997,
+                            0.639311
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lf-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-jack-nationality",
+    section: "LF", questionRef: "2025 OL Section LF Q1(a)",
+    stem: "You will hear Jack’s travel Vlog. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is Jack’s nationality?",
+    questionChoices: ["British","Spanish","Irish"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Irish", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 1(a)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.175035,
+                            0.915997,
+                            0.296912
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lf-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-classes-likes-walking",
+    section: "LF", questionRef: "2025 OL Section LF Q1(b)",
+    stem: "You will hear Jack’s travel Vlog. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Who likes walking to classes?",
+    questionChoices: ["Jack","Emma","Jack and Emma"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Emma", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 1(b)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.323753,
+                            0.915997,
+                            0.445629
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lf-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-beside-bookstore",
+    section: "LF", questionRef: "2025 OL Section LF Q2(a)",
+    stem: "You will hear Jack’s travel Vlog. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is beside the bookstore?",
+    questionChoices: ["a coffee shop","a flower shop","a gym"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "a coffee shop", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 2(a)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.482731,
+                            0.915997,
+                            0.604608
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lf-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-drink-emma-like",
+    section: "LF", questionRef: "2025 OL Section LF Q2(b)",
+    stem: "You will hear Jack’s travel Vlog. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Emma like to drink?",
+    questionChoices: ["coffee","cola","green tea"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "green tea", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 2(b)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.624323,
+                            0.915997,
+                            0.746199
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2025 Ordinary Level — © State Examinations Commission.",
+    id: "man-2025-ol-lf-3", topicId: "mandarin-chinese-2-1", conceptId: "man-going-jack-month",
+    section: "LF", questionRef: "2025 OL Section LF Q3",
+    stem: "You will hear Jack’s travel Vlog. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where is Jack going next month?",
+    questionChoices: ["Shenzhen","Chengdu","Shanghai"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Chengdu", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 3",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2025 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.174275
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.765914,
+                            0.915997,
+                            0.887791
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2025 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2025/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
     year: 2026, level: "ordinary",
     paperFileid: "LC566GLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
@@ -9983,5 +15939,1599 @@ export const CARDS: SecCard[] = [
                 ]
           }
     ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-la-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-doing-mark-mother",
+    section: "LA", questionRef: "2026 OL Section LA Q1(a)",
+    stem: "You will hear a video call between Mark and his mother. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is Mark’s mother doing?",
+    questionChoices: ["having breakfast","having lunch","having dinner"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "having breakfast", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.167909,
+                            0.915997,
+                            0.289786
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-la-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-china-now-time",
+    section: "LA", questionRef: "2026 OL Section LA Q1(b)",
+    stem: "You will hear a video call between Mark and his mother. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is the time in China now?",
+    questionChoices: ["10 a.m.","6 p.m.","10 p.m."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "6 p.m.", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 1(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.292114,
+                            0.915997,
+                            0.41399
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-la-2", topicId: "mandarin-chinese-2-1", conceptId: "man-city-mark-now",
+    section: "LA", questionRef: "2026 OL Section LA Q2",
+    stem: "You will hear a video call between Mark and his mother. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "In which Chinese city is Mark now?",
+    questionChoices: ["Shanghai","Beijing","Guangzhou"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Beijing", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 2",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.416318,
+                            0.915997,
+                            0.538123
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-la-3-a", topicId: "mandarin-chinese-2-1", conceptId: "man-friend-his-mark",
+    section: "LA", questionRef: "2026 OL Section LA Q3(a)",
+    stem: "You will hear a video call between Mark and his mother. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where did Mark go with his friend in the morning?",
+    questionChoices: ["supermarket","café","bookstore"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "bookstore", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(a)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.540522,
+                            0.915997,
+                            0.662328
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-la-3-b", topicId: "mandarin-chinese-2-1", conceptId: "man-going-mark-mother",
+    section: "LA", questionRef: "2026 OL Section LA Q3(b)",
+    stem: "You will hear a video call between Mark and his mother. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is Mark’s mother going to do today?",
+    questionChoices: ["go for a walk","go shopping","go for a sleep"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "go shopping", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section A — Question 3(b)",
+          "pages": [
+                4
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 4,
+                      "r": [
+                            0.084003,
+                            0.664655,
+                            0.915997,
+                            0.786532
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section A · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lb-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-buy-need-new",
+    section: "LB", questionRef: "2026 OL Section LB Q1(a)",
+    stem: "You will hear a conversation between Ma Yan and the check-in staff at Beijing airport. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Why does Ma Yan need to buy a new ticket?",
+    questionChoices: ["She missed the train.","She missed the shuttle bus.","She missed the flight."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "She missed the flight.", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.167909,
+                            0.915997,
+                            0.293776
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lb-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-gate-should-yan",
+    section: "LB", questionRef: "2026 OL Section LB Q1(b)",
+    stem: "You will hear a conversation between Ma Yan and the check-in staff at Beijing airport. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Which gate should Ma Yan go to?",
+    questionChoices: ["Gate 77","Gate 17","Gate 70"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Gate 17", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 1(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.294537,
+                            0.915997,
+                            0.420332
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lb-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-country-going-yan",
+    section: "LB", questionRef: "2026 OL Section LB Q2(a)",
+    stem: "You will hear a conversation between Ma Yan and the check-in staff at Beijing airport. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What country is Ma Yan going to?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Ireland", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(a)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.421092,
+                            0.915997,
+                            0.451971
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lb-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-occupation-yan",
+    section: "LB", questionRef: "2026 OL Section LB Q2(b)",
+    stem: "You will hear a conversation between Ma Yan and the check-in staff at Beijing airport. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is Ma Yan’s occupation?",
+    questionChoices: ["teacher","doctor","student"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "student", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 2(b)",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.484869,
+                            0.915997,
+                            0.610665
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lb-3", topicId: "mandarin-chinese-2-1", conceptId: "man-buy-slot-ticket",
+    section: "LB", questionRef: "2026 OL Section LB Q3",
+    stem: "You will hear a conversation between Ma Yan and the check-in staff at Beijing airport. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "For which time slot does Ma Yan want to buy a ticket?",
+    questionChoices: ["morning","afternoon","midnight"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "afternoon", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section B — Question 3",
+          "pages": [
+                5
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 5,
+                      "r": [
+                            0.084003,
+                            0.611425,
+                            0.915997,
+                            0.737292
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section B · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lc-1", topicId: "mandarin-chinese-2-1", conceptId: "man-maria-study",
+    section: "LC", questionRef: "2026 OL Section LC Q1",
+    stem: "You will hear Maria introducing herself. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Maria study?",
+    questionChoices: ["maths and Chinese","business and Chinese","business and maths"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "business and Chinese", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 1",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.167909,
+                            0.915997,
+                            0.293776
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lc-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-maria-nationality",
+    section: "LC", questionRef: "2026 OL Section LC Q2(a)",
+    stem: "You will hear Maria introducing herself. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is Maria’s nationality?",
+    questionChoices: ["Irish","Italian","Spanish"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Spanish", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(a)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.294537,
+                            0.915997,
+                            0.420332
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lc-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-activities-friends-her",
+    section: "LC", questionRef: "2026 OL Section LC Q2(b)",
+    stem: "You will hear Maria introducing herself. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Maria mentions three activities she does with her friends to learn Chinese. Name one of them.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Answer any one of the three)”.", group: {"claimMax":1,"perOption":4,"options":["chatting in Chinese","singing Chinese songs","watching Chinese films"]} },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 2(b)",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.421092,
+                            0.915997,
+                            0.46943
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lc-3", topicId: "mandarin-chinese-2-1", conceptId: "man-box-china-correct",
+    section: "LC", questionRef: "2026 OL Section LC Q3",
+    stem: "You will hear Maria introducing herself. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Indicate whether the following sentences are True or False by ticking (✓) the correct box. (i) Maria went to China for the first time in 2023. (ii) Maria went to China with her friends in 2025.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Maria went to China for the first time in 2023.”" },
+    { id: "r-2", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Maria went to China with her friends in 2025.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section C — Question 3",
+          "pages": [
+                6
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.068062,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 6,
+                      "r": [
+                            0.084003,
+                            0.502256,
+                            0.915997,
+                            0.641235
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section C · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-ld-1", topicId: "mandarin-chinese-2-1", conceptId: "man-beverages-christian-make",
+    section: "LD", questionRef: "2026 OL Section LD Q1",
+    stem: "You will hear a part-time job interview between Christian and a bubble tea shop manager. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What beverages can Christian make?",
+    questionChoices: ["bubble tea and coffee","coffee and fruit tea","fruit tea and bubble tea"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "fruit tea and bubble tea", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 1",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.167909,
+                            0.915997,
+                            0.293776
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-ld-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-christian-languages-speak",
+    section: "LD", questionRef: "2026 OL Section LD Q2(a)",
+    stem: "You will hear a part-time job interview between Christian and a bubble tea shop manager. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Christian can speak three languages. Name one of them.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "The answers the scheme accepts", marks: null, contextNote: "The scheme prints “(Answer any one of the three)”.", group: {"claimMax":1,"perOption":4,"options":["Irish","English","Chinese"]} },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(a)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.294537,
+                            0.915997,
+                            0.325415
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-ld-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-christian-going-tomorrow",
+    section: "LD", questionRef: "2026 OL Section LD Q2(b)",
+    stem: "You will hear a part-time job interview between Christian and a bubble tea shop manager. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Where is Christian going tomorrow?",
+    questionChoices: ["to school","to a hospital","to a bank"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "to a hospital", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 2(b)",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.358242,
+                            0.915997,
+                            0.484038
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-ld-3", topicId: "mandarin-chinese-2-1", conceptId: "man-both-box-bubble",
+    section: "LD", questionRef: "2026 OL Section LD Q3",
+    stem: "You will hear a part-time job interview between Christian and a bubble tea shop manager. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Indicate whether the following sentences are True or False by ticking (✓) the correct box. (i) Christian can work at a bubble tea shop on both Saturdays and Sundays. (ii) Christian can drive.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "False", marks: 4, contextNote: "For “Christian can work at a bubble tea shop on both Saturdays and Sundays.”" },
+    { id: "r-2", kind: "point", verbatim: "True", marks: 4, contextNote: "For “Christian can drive.”" },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-question",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section D — Question 3",
+          "pages": [
+                7
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 7,
+                      "r": [
+                            0.084003,
+                            0.484869,
+                            0.915997,
+                            0.621639
+                      ]
+                }
+          ],
+          "displayInline": true,
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section D · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-le-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-finn-now-season",
+    section: "LE", questionRef: "2026 OL Section LE Q1(a)",
+    stem: "You will hear a podcast from Finn. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "According to Finn, which season is it now?",
+    questionChoices: ["summer","autumn","winter"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "summer", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(a)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.167909,
+                            0.915997,
+                            0.293776
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-le-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-doing-now-people",
+    section: "LE", questionRef: "2026 OL Section LE Q1(b)",
+    stem: "You will hear a podcast from Finn. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What are many people doing by the sea now?",
+    questionChoices: ["running","walking","swimming"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "swimming", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 1(b)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.294537,
+                            0.915997,
+                            0.420332
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-le-2", topicId: "mandarin-chinese-2-1", conceptId: "man-finn-means-prefer",
+    section: "LE", questionRef: "2026 OL Section LE Q2",
+    stem: "You will hear a podcast from Finn. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What means of transport does Finn prefer to use for travelling?",
+    questionChoices: ["plane","train","car"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "train", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 2",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.421092,
+                            0.915997,
+                            0.546959
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-le-3-a", topicId: "mandarin-chinese-2-1", conceptId: "man-finn-ireland-like",
+    section: "LE", questionRef: "2026 OL Section LE Q3(a)",
+    stem: "You will hear a podcast from Finn. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "According to Finn, what is the winter like in Ireland?",
+    questionChoices: ["very windy","very wet","very cold"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "very cold", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 3(a)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.54772,
+                            0.915997,
+                            0.673515
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-le-3-b", topicId: "mandarin-chinese-2-1", conceptId: "man-christmas-during-finn",
+    section: "LE", questionRef: "2026 OL Section LE Q3(b)",
+    stem: "You will hear a podcast from Finn. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Finn do during Christmas?",
+    questionChoices: ["travels","stays with family","goes shopping"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "stays with family", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section E — Question 3(b)",
+          "pages": [
+                8
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 8,
+                      "r": [
+                            0.084003,
+                            0.674347,
+                            0.915997,
+                            0.800142
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section E · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lf-1-a", topicId: "mandarin-chinese-2-1", conceptId: "man-chen-have-lunch",
+    section: "LF", questionRef: "2026 OL Section LF Q1(a)",
+    stem: "You will hear a conversation between Emma and Wang Chen during lunch time. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What does Wang Chen have for lunch?",
+    questionChoices: ["rice and noodles","rice and chicken","rice and eggs"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "rice and eggs", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 1(a)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.167909,
+                            0.915997,
+                            0.293776
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lf-1-b", topicId: "mandarin-chinese-2-1", conceptId: "man-chen-cooked-lunch",
+    section: "LF", questionRef: "2026 OL Section LF Q1(b)",
+    stem: "You will hear a conversation between Emma and Wang Chen during lunch time. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "Who cooked the lunch for Wang Chen?",
+    questionChoices: ["Wang Chen’s mother","Wang Chen’s father","Wang Chen himself"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Wang Chen’s father", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 1(b)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.294537,
+                            0.915997,
+                            0.420332
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lf-2-a", topicId: "mandarin-chinese-2-1", conceptId: "man-emma-fruit-have",
+    section: "LF", questionRef: "2026 OL Section LF Q2(a)",
+    stem: "You will hear a conversation between Emma and Wang Chen during lunch time. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What fruit does Emma have for lunch?",
+    questionChoices: ["banana","strawberry","apple"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "apple", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 2(a)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.421092,
+                            0.915997,
+                            0.54696
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lf-2-b", topicId: "mandarin-chinese-2-1", conceptId: "man-afternoon-classes-emma",
+    section: "LF", questionRef: "2026 OL Section LF Q2(b)",
+    stem: "You will hear a conversation between Emma and Wang Chen during lunch time. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What classes does Emma have this afternoon?",
+    questionChoices: ["maths and Chinese","maths and P.E.","maths and chemistry"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "maths and P.E.", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 2(b)",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.54772,
+                            0.915997,
+                            0.673515
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "ordinary",
+    paperFileid: "LC566GLPA00EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Mandarin Chinese 2026 Ordinary Level — © State Examinations Commission.",
+    id: "man-2026-ol-lf-3", topicId: "mandarin-chinese-2-1", conceptId: "man-afternoon-chen-going",
+    section: "LF", questionRef: "2026 OL Section LF Q3",
+    stem: "You will hear a conversation between Emma and Wang Chen during lunch time. Questions to be answered in English, not necessarily in complete sentences.",
+    questionText: "What is Wang Chen going to do this afternoon?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "playing basketball", marks: 4 },
+    ],
+    answerLanguageRule: {"otherLanguageMultiplier":0.5,"sourceText":"Answers given in the wrong language e.g. answers in Irish/English when Mandarin Chinese is required or answers in Mandarin Chinese when Irish/English is required – award 50% of the marks.","schemePages":[7]},
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "LISTENING COMPREHENSION",
+          "title": "Section F — Question 3",
+          "pages": [
+                9
+          ],
+          "attribution": "SEC Mandarin Chinese 2026 Ordinary Level Listening Comprehension — © State Examinations Commission.",
+          "presentationNote": "The question page of the listening booklet. Play the recording, then answer.",
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.070485,
+                            0.915997,
+                            0.167149
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.084003,
+                            0.674347,
+                            0.915997,
+                            0.705226
+                      ]
+                }
+          ],
+          "sourceFileid": "LC566GLPA00EV"
+    },
+    audioMaterial: {
+          "kind": "source-audio",
+          "label": "Section F · listening",
+          "title": "2026 Mandarin Chinese · Listening Comprehension Test",
+          "playbackUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "secFileid": "LC566ZLP017BV.mp3",
+          "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/LC566ZLP017BV.mp3",
+          "attribution": "© State Examinations Commission.",
+          "presentationNote": "Full official recording · Higher and Ordinary Level. Use the player to pause, replay or move through the recording."
+    },
   } as SecCard,
 ];
