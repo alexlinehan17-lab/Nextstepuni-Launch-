@@ -10,6 +10,22 @@ export const choicesAreBareLetters = (parts: readonly PartChoice[] | undefined):
 /** A row of a printed tick table (Business Studies' true-or-false and column tables): it has no printed letter. */
 export const isTableRow = (name: string) => /^[1-9]\d*$/.test(name);
 
+/** How many of the pictures or texts drawn on a card come before its tick parts, counted from the first. What the
+ *  ticks are about is seen before the ticks (Alex, 23 December 2026: "picture first"): it sits straight under the
+ *  card's opening words, ahead of the first part.
+ *  - A printed tick table has no words of its own beyond its rows, so everything drawn on the card comes first.
+ *  - Lettered parts each have their own words. The card's first picture is the one its opening words introduce and
+ *    comes first; a later picture belongs to a later part ("the diagram below") and stays under the parts.
+ *  - Bare letters (A, B, C) mean nothing until the table that names them has been read: it always comes first.
+ *  - A card with no opening words keeps its parts' own words first, and one with nothing to tick is read like any
+ *    other card: words, then picture. */
+export function sourcesBeforeParts(parts: readonly PartChoice[] | undefined, openingWords: string | undefined, drawn: number): number {
+  if (!parts?.length || drawn <= 0) return 0;
+  if (choicesAreBareLetters(parts)) return drawn;
+  if (!openingWords?.trim() || parts.every(({ options }) => options.length === 0)) return 0;
+  return parts.every(({ part }) => isTableRow(part)) ? drawn : 1;
+}
+
 /** Where each row of a printed tick table starts. A row is its own printed words (none where the row is a
  *  picture, such as a logo) followed by its options, the table's column heads; the next row starts where its
  *  options end. -1 where a row's options are not found. build-deck.mjs (rowStarts) repeats this rule: change

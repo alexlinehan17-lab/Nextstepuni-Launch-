@@ -1,9 +1,13 @@
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
-import { afterEach, describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import PartQuestionChoices from '../components/MarkBank/PartQuestionChoices';
-import { choicesAreBareLetters, isTableRow, partStarts, splitPartChoices } from '../components/MarkBank/partChoices';
+import SessionScreen from '../components/MarkBank/SessionScreen';
+import { choicesAreBareLetters, isTableRow, partStarts, sourcesBeforeParts, splitPartChoices } from '../components/MarkBank/partChoices';
 import { builtDecks, loadCards } from '../components/MarkBank/deck';
 import { isJuniorDeck } from '../utils/markBankSubjectFamily.mjs';
+
+// The printed page is never fetched here: the order on the card is what these tests read.
+vi.mock('@/components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
 
 afterEach(cleanup);
 const text = '(a) When was it?\nBefore\nAfter\n(b) During the trip, Bear,\nfell\ngot lost\n(c) What does it mean?\nBefore\nAfter';
@@ -116,5 +120,68 @@ describe('tick-box parts that share one mark', () => {
         expect(splitPartChoices(card.questionText, card.partChoices).flatMap(part => [part.text, ...part.options]).filter(Boolean).join('\n'), card.id).toBe(card.questionText);
       }
     }
+  });
+});
+
+/** Alex, 23 December 2026: "picture first". On a phone a student scrolled past 36 tick buttons before reaching the
+ *  numbered picture they were about (Engineering 2022 Q3(e)(i)). */
+describe('what the ticks are about comes before the ticks', () => {
+  const rows = [{ part: '1', options: ['True', 'False'] }, { part: '2', options: ['True', 'False'] }];
+  const lettered = [{ part: 'a', options: ['Before', 'After'] }, { part: 'b', options: [] }];
+
+  it('puts everything drawn on the card ahead of a printed tick table', () => {
+    expect(sourcesBeforeParts(rows, 'Tick true or false.', 1)).toBe(1);
+    expect(sourcesBeforeParts(rows, 'Tick true or false.', 2)).toBe(2);
+  });
+
+  it('puts only the first picture ahead of lettered parts: a later one belongs to a later part', () => {
+    expect(sourcesBeforeParts(lettered, 'The diagram below shows a circuit.', 1)).toBe(1);
+    expect(sourcesBeforeParts(lettered, 'The diagram below shows a circuit.', 3)).toBe(1);
+  });
+
+  it('always puts the table that names bare letters first', () => {
+    const letters = [{ part: '1', options: ['A', 'B', 'C'] }, { part: '2', options: ['A', 'B', 'C'] }];
+    expect(sourcesBeforeParts(letters, undefined, 2)).toBe(2);
+  });
+
+  it('keeps the words first on a card with no opening words, and on one with nothing to tick', () => {
+    expect(sourcesBeforeParts(lettered, undefined, 1)).toBe(0);
+    expect(sourcesBeforeParts(lettered, '  ', 1)).toBe(0);
+    expect(sourcesBeforeParts([{ part: 'a', options: [] }, { part: 'b', options: [] }], 'The graph below shows it.', 2)).toBe(0);
+    expect(sourcesBeforeParts(undefined, 'Opening words.', 1)).toBe(0);
+    expect(sourcesBeforeParts(rows, 'Opening words.', 0)).toBe(0);
+  });
+
+  const follows = (earlier: Element, later: Element) => Boolean(earlier.compareDocumentPosition(later) & Node.DOCUMENT_POSITION_FOLLOWING);
+  async function drawCard(subjectId: string, id: string) {
+    const card = (await loadCards(subjectId, 'common')).find(one => one.id === id)!;
+    expect(card, id).toBeTruthy();
+    render(<SessionScreen cards={[card]} subjectLabel="Junior Cycle" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);
+    // The card screen is drawn over the page, straight under the body.
+    return {
+      pictures: [...document.body.querySelectorAll('section.mb-printed-source')],
+      parts: [...document.body.querySelectorAll('.mb-part-choices')],
+    };
+  }
+
+  it('Engineering 2022 Q3(e)(i): the words, then the numbered picture, then the 36 tick buttons', async () => {
+    const { pictures, parts } = await drawCard('jc-engineering', 'jc-engineering-2022-cl-q3-e-i');
+    expect(pictures).toHaveLength(1);
+    expect(parts).toHaveLength(6);
+    expect(follows(screen.getByText(/Match the number to the correct electronic component/), pictures[0])).toBe(true);
+    expect(follows(pictures[0], parts[0])).toBe(true);
+  });
+
+  it('Science 2026 Q13: the diagram the opening words introduce comes first, part (d)\'s diagrams stay under the parts', async () => {
+    const { pictures, parts } = await drawCard('jc-science', 'jc-science-2026-cl-q13-a-b-c-d');
+    expect(pictures).toHaveLength(2);
+    expect(follows(pictures[0], parts[0])).toBe(true);
+    expect(follows(parts[parts.length - 1], pictures[1])).toBe(true);
+  });
+
+  it('Engineering 2025 Q2(e)(i)(ii) has no opening words: its own words stay first', async () => {
+    const { pictures, parts } = await drawCard('jc-engineering', 'jc-engineering-2025-cl-q2-e-i-ii');
+    expect(pictures).toHaveLength(1);
+    expect(follows(parts[parts.length - 1], pictures[0])).toBe(true);
   });
 });
