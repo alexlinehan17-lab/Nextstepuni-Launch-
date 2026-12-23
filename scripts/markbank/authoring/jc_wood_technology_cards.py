@@ -260,12 +260,19 @@ def build(year):
             if not found(line.lstrip('• '), pforms):
                 refusals.append(f'{cid}: not in the paper: {line[:90]}')
         ids, rows = set(), []
-        for r in spec['rows']:
+        # A tick the scheme prints only inside its picture (a ticked table, a ticked box): the rows that name it are
+        # read off the picture's own pixels below, not found in the scheme's words (woodTechnologyScheme.mjs).
+        ticked = set()
+        if spec.get('tick') and spec.get('answerPicture'):
+            ticked = {0} if spec.get('choices') else set(range(len(spec['rows'])))
+        for i, r in enumerate(spec['rows']):
             row = make_row(r, ids)
             if r.get('ask'):
-                # The part's own words, answered by the scheme's own picture (a ticked table, a sketch).
+                # The part's own words, answered by the scheme's own picture (a sketch).
                 if norm(r['verbatim']) not in norm(qtext) or not spec.get('answerPicture'):
                     refusals.append(f'{cid}: an ask row must be the card\'s own words, answered by the scheme\'s picture')
+            elif i in ticked:
+                pass
             else:
                 claims = list(r['group']['options']) if r['kind'] == 'anyN' else [r['verbatim']]
                 claims += r.get('contextNote', [])
@@ -294,29 +301,31 @@ def build(year):
                 # A tick against one of the printed options: the ticked line is the card's answer.
                 marked = [i for i, s in enumerate(said) if s]
                 alt = (spec.get('answerPicture') or {}).get('alt', '')
-                if rows[0].get('ask'):
-                    # The scheme ticks its answer inside its picture and prints no words for it (2025 Q2(a)): the
-                    # ask row is answered by that picture, whose description names the ticked line.
-                    ok = len(marked) == 1 and f'ticks {spec["choices"][marked[0]]}.' in alt
-                    if ok and len((spec.get('labels') or {}).get('labelKey', [])) == 1:
-                        read[spec['labels']['labelKey'][0]['letter']] = spec['choices'][marked[0]]
-                else:
-                    ok = len(marked) == 1 and spec['choices'][marked[0]] == rows[0]['verbatim']
+                # The card's first row names the ticked line, and where the tick is only in the scheme's picture
+                # (2022 Q4(a)(ii), 2025 Q2(a)) that picture's description names it too.
+                ok = (len(marked) == 1 and not rows[0].get('ask') and spec['choices'][marked[0]] == rows[0]['verbatim']
+                      and (0 not in ticked or f'ticks {rows[0]["verbatim"]}.' in alt))
+                if ok and len((spec.get('labels') or {}).get('labelKey', [])) == 1:
+                    # The one lettered part is the ticked line (2025 Q2(a): "Identify the wood defect, labelled A").
+                    read[spec['labels']['labelKey'][0]['letter']] = spec['choices'][marked[0]]
                 if not ok:
                     refusals.append(f'{cid}: the scheme ticks line {marked}, the card answers {rows[0]["verbatim"]}')
             else:
-                # One ask row a printed line: the picture's description gives each line's ticked column.
-                asks = [r for r in rows if r.get('ask')]
-                alt = (spec.get('answerPicture') or {}).get('alt', '')
-                if len(asks) != len(said) or any(f'{r["verbatim"]}: {s}.' not in alt for r, s in zip(asks, said)):
-                    refusals.append(f'{cid}: the answer picture\'s description does not give the scheme\'s ticks')
+                # One marking row a printed line of the table, naming the column the scheme ticks against it
+                # ("Manufactured boards grow naturally — False"), and the picture's description gives the same tick.
                 # Each row takes the table's column heads as buttons (partChoices, rows "1", "2", ...: Business
                 # Studies' form, release 5). The heads are the scheme grid's columns, each found in the paper; the
-                # rows are the question's last lines, one ask row each; the lead-in and instruction above the table
-                # join the stem.
-                table, lead = list(sit['tickGrids'][grid]['cols']), len(spec['text']) - len(asks)
-                if lead < 1 or spec['text'][lead:] != [r['verbatim'] for r in asks]:
-                    refusals.append(f'{cid}: a tick table\'s rows must be the question\'s last lines, one ask row each')
+                # rows are the question's last lines; the lead-in and instruction above the table join the stem.
+                alt = (spec.get('answerPicture') or {}).get('alt', '')
+                table, lead = list(sit['tickGrids'][grid]['cols']), len(spec['text']) - len(rows)
+                lines = spec['text'][lead:]
+                if (lead < 1 or len(rows) != len(said) or not spec.get('answerPicture')
+                        or any(r.get('ask') or s not in table or r['verbatim'] != f'{line}{SEP}{s}'
+                               for r, line, s in zip(rows, lines, said))):
+                    refusals.append(f'{cid}: a tick table\'s rows must be the question\'s last lines, '
+                                    'each naming the column the scheme ticks')
+                elif any(f'. {line}: {s}.' not in alt for line, s in zip(lines, said)):
+                    refusals.append(f'{cid}: the answer picture\'s description does not give the scheme\'s ticks')
                 for col in table:
                     if not found(col, pforms):
                         refusals.append(f'{cid}: column head not in the paper: {col}')

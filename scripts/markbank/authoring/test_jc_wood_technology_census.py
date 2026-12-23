@@ -185,14 +185,56 @@ class JcWoodTechnologyCensusTest(unittest.TestCase):
             c = card(sit, 2, ['d-i'])
             c['tick']['says'] = ['Untrue' if s == 'False' else s for s in c['tick']['says']]
             c['answerPicture']['alt'] = c['answerPicture']['alt'].replace(': False.', ': Untrue.')
+            for r in c['rows']:
+                r['verbatim'] = r['verbatim'].replace(' — False', ' — Untrue')
         self.assertEqual([r.split(': ', 1)[1] for r in build_tampered(2026, row_moved)],
-                         ["a tick table's rows must be the question's last lines, one ask row each"])
+                         ["a tick table's rows must be the question's last lines, each naming the column the scheme ticks"])
         self.assertEqual([r.split(': ', 1)[1] for r in build_tampered(2026, head)], ['column head not in the paper: Untrue'])
         sit, cards, refusals = C.build(2026)
         table = next(c for c in cards if c['id'].endswith('q2-d-i'))
         self.assertEqual(table['partChoices'], [{'part': str(i), 'options': ['True', 'False']} for i in (1, 2, 3)])
         self.assertEqual(table['questionText'].split('\n')[:3], ['Acrylic is a thermosetting plastic', 'True', 'False'])
         self.assertTrue(table['stem'].endswith('whether each of the following statements is true or false.'))
+
+    # Refile batch 5 (desk, 23 Dec 2026): a tick the scheme prints only in its picture is named in the card's marking
+    # rows ("Broad leaves — Hardwoods"; a ticked box's one row "Rotary cut"), read off the picture's own pixels, and
+    # traces by woodTechnologyScheme.mjs. A row naming an option that is not among the part's printed choices, a row
+    # naming the option the scheme does not tick, and a card of this kind without the scheme's picture are refused.
+    def test_a_tick_answer_names_the_ticked_option_and_carries_the_schemes_picture(self):
+        def table_unprinted(sit):  # a head neither printed nor ticked, though the picture's description is made to agree
+            c = card(sit, 1, ['a-i'])
+            c['rows'][1]['verbatim'] = 'Broad leaves — Untrue'
+            c['answerPicture']['alt'] = c['answerPicture']['alt'].replace('Broad leaves: Hardwoods.', 'Broad leaves: Untrue.')
+        def table_untrue(sit):  # the other printed head, which the scheme does not tick
+            card(sit, 1, ['a-i'])['rows'][1]['verbatim'] = 'Broad leaves — Softwoods'
+        def table_asked(sit):  # the old form: the row repeats the table's line and names no answer
+            c = card(sit, 1, ['a-i'])
+            c['rows'][1] = {'kind': 'criterion', 'verbatim': 'Broad leaves', 'marks': 1, 'ask': True}
+        def table_no_picture(sit):
+            del card(sit, 1, ['a-i'])['answerPicture']
+        for tamper in (table_unprinted, table_untrue, table_asked, table_no_picture):
+            self.assertTrue(build_tampered(2026, tamper), tamper.__name__)
+        def box_unprinted(sit):
+            card(sit, 4, ['a-ii'])['rows'][0]['verbatim'] = 'Crown cut'
+        def box_untrue(sit):
+            card(sit, 4, ['a-ii'])['rows'][0]['verbatim'] = 'Flat slicing'
+        def box_asked(sit):
+            card(sit, 4, ['a-ii'])['rows'][0] = {'kind': 'criterion', 'verbatim': 'Identify the cutting method shown using a tick (✓).',
+                                                 'marks': 1, 'ask': True}
+        def box_no_picture(sit):
+            del card(sit, 4, ['a-ii'])['answerPicture']
+        def box_description(sit):  # the picture's description names the other line
+            card(sit, 4, ['a-ii'])['answerPicture']['alt'] = 'The scheme ticks Flat slicing.'
+        for tamper in (box_unprinted, box_untrue, box_asked, box_no_picture, box_description):
+            self.assertTrue(build_tampered(2022, tamper), tamper.__name__)
+        _, cards, _ = C.build(2026)
+        table = next(c for c in cards if c['id'].endswith('q1-a-i'))
+        self.assertEqual([r['verbatim'] for r in table['rows']],
+                         ['Generally slow growing — Hardwoods', 'Broad leaves — Hardwoods', 'Seeds are found in pine cones — Softwoods'])
+        self.assertTrue(all(r['kind'] == 'point' and r['marks'] == 1 and not r.get('ask') for r in table['rows']))
+        _, cards, _ = C.build(2022)
+        box = next(c for c in cards if c['id'].endswith('q4-a-ii'))
+        self.assertEqual([(r['kind'], r['verbatim'], r['marks']) for r in box['rows']], [('point', 'Rotary cut', 1)])
 
     def test_a_sketch_note_needs_a_part_that_asks_for_notes_and_sketches(self):
         def no_sketch(sit):

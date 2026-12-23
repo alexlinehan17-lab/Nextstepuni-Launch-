@@ -567,22 +567,19 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Generally slow growing",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Generally slow growing — Hardwoods",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Broad leaves",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Broad leaves — Hardwoods",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Seeds are found in pine cones",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Seeds are found in pine cones — Softwoods",
+     "marks": 1
     }
    ],
    "tick": {
@@ -1281,22 +1278,19 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Acrylic is a thermosetting plastic",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Acrylic is a thermosetting plastic — False",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Thermoplastics can be reheated and reshaped",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Thermoplastics can be reheated and reshaped — True",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Plastics can be harmful to the environment",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Plastics can be harmful to the environment — True",
+     "marks": 1
     }
    ],
    "tick": {

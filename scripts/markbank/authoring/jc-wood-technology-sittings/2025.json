@@ -545,28 +545,24 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Softwoods are normally obtained from coniferous trees",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Softwoods are normally obtained from coniferous trees — True",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Sitka spruce is a softwood",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Sitka spruce is a softwood — True",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Softwoods are slow growing",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Softwoods are slow growing — False",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Softwoods are normally more expensive than hardwoods",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Softwoods are normally more expensive than hardwoods — False",
+     "marks": 1
     }
    ],
    "tick": {
@@ -928,10 +924,9 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Identify the wood defect, labelled A, on the base of the clock as shown.",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Waney edge",
+     "marks": 1
     }
    ],
    "choices": [
@@ -1254,9 +1249,7 @@
    "text": [
     "Give one advantage of using a pozidriv screw to assemble the clock."
    ],
-   "sources": [
-    "2g-screw"
-   ],
+   "sources": [],
    "rows": [
     {
      "kind": "anyN",

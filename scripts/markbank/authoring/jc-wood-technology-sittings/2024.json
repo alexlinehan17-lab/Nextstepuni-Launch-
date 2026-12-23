@@ -509,28 +509,24 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Ash",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Ash — Native",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Mahogany",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Mahogany — Non-Native",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Sycamore",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Sycamore — Native",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Balsa",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Balsa — Non-Native",
+     "marks": 1
     }
    ],
    "tick": {
@@ -978,28 +974,24 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Manufactured boards are normally less expensive than solid wood",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Manufactured boards are normally less expensive than solid wood — True",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Manufactured boards are more sustainable than using solid wood",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Manufactured boards are more sustainable than using solid wood — True",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Manufactured boards grow in all soil types",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Manufactured boards grow in all soil types — False",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Manufactured boards are normally made from waste materials",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Manufactured boards are normally made from waste materials — True",
+     "marks": 1
     }
    ],
    "tick": {
@@ -1720,10 +1712,9 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Use a tick (✓) to identify the defect, labelled A, on the block of wood being considered to make the egg cup.",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Star shake",
+     "marks": 1
     }
    ],
    "choices": [

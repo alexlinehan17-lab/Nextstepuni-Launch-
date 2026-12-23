@@ -15,6 +15,8 @@ import { resolve } from 'node:path';
 import { JUNIOR_DECKS } from '../components/MarkBank/cards/juniorDecks';
 import { JUNIOR_SUBJECTS, loadCards } from '../components/MarkBank/deck';
 import { stemKeepsPrintedBreaks } from '../components/MarkBank/stemText';
+import { woodTechnologyTickRowTraces } from '../scripts/markbank/woodTechnologyScheme.mjs';
+import type { CardFigure, SecPointCard } from '../types/markBank';
 
 const ROOT = resolve(__dirname, '..');
 const SUBJECT = 'jc-wood-technology';
@@ -25,7 +27,7 @@ type Authored = {
   stem?: string; questionText: string; partChoices?: { part: string; options: string[] }[]; practiceNotes?: string[];
   labelKey?: { letter: string; meaning: string }[];
   sourceMaterial?: { title?: string; regions?: Region[] }; additionalSourceMaterials?: { title?: string; regions?: Region[] }[];
-  rows?: { id: string; kind: string; marks: number; permittedMarks?: number[] }[];
+  rows?: { id: string; kind: string; verbatim: string; marks: number; ask?: boolean; permittedMarks?: number[] }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string; lettersVisible?: string[] };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, `scripts/markbank/authored/${SUBJECT}.json`), 'utf8'));
@@ -92,20 +94,25 @@ describe('Junior Cycle Wood Technology deck', () => {
     });
   });
 
-  // 2025 Q2(a) and 2024 Q5(a)(i): the scheme ticks its answer inside its picture and prints no words for it, so the
-  // choices are the paper's buttons and the answer is the scheme's ticked box, whose description names the ticked line.
-  // 2023 Q3(a) also asks for a reason: the ticked name is its first button and the reason follows it, and the scheme's
-  // ticked box is shown after the reveal.
-  it('a choice the scheme ticks in a picture is answered by that picture', () => {
-    for (const [id, ticked] of [['jc-wood-technology-2025-cl-q2-a', /ticks Waney edge\./], ['jc-wood-technology-2024-cl-q5-a-i', /ticks Star shake\./], ['jc-wood-technology-2023-cl-q3-a', /ticks Chamfer\./], ['jc-wood-technology-2022-cl-q4-a-ii', /ticks Rotary cut\./]] as const) {
+  // 2025 Q2(a), 2024 Q5(a)(i) and 2022 Q4(a)(ii): the scheme ticks its answer inside its picture and prints no words
+  // for it, so the choices are the paper's buttons, the card's one row names the ticked line (refile batch 5, 23 Dec
+  // 2026), and the scheme's ticked box, whose description names the same line, is shown after the reveal. 2023 Q3(a)
+  // also asks for a reason: the ticked name is its first button and the reason follows it.
+  it('a choice the scheme ticks in a picture names the ticked line, answered by that picture', () => {
+    for (const [id, ticked] of [['jc-wood-technology-2025-cl-q2-a', 'Waney edge'], ['jc-wood-technology-2024-cl-q5-a-i', 'Star shake'], ['jc-wood-technology-2023-cl-q3-a', 'Chamfer'], ['jc-wood-technology-2022-cl-q4-a-ii', 'Rotary cut']] as const) {
       const card = authored.find(c => c.id === id)!;
-      expect(figures[card.figureKey!]?.alt, id).toMatch(ticked);
+      expect(figures[card.figureKey!]?.alt, id).toContain(`ticks ${ticked}.`);
+      expect(card.questionChoices, id).toContain(ticked);
+      expect(card.rows![0], id).toMatchObject({ kind: 'point', verbatim: ticked, marks: 1 });
+      expect(card.rows!.some(row => row.ask), id).toBe(false);
     }
   });
 
-  // The scheme prints its ticks only in a picture, so the table is the card's ask and the answer is the scheme's own
-  // ticked table, after the reveal; the builder reads each tick and the picture's description names it.
-  it('a tick table the scheme ticks in a picture is answered by that picture', () => {
+  // The scheme prints its ticks only in a picture, so each row of the table names the column the scheme ticks
+  // against it (refile batch 5, 23 Dec 2026: "Manufactured boards grow naturally — False"), and the answer is the
+  // scheme's own ticked table, after the reveal; the builder reads each tick off the picture and its description
+  // names the same one.
+  it('a tick table the scheme ticks in a picture names each row\'s ticked column, answered by that picture', () => {
     const said: Record<string, RegExp> = {
       'jc-wood-technology-2022-cl-q2-a-iii': /sheet sizes: True\..*very stable: True\..*grow naturally: False\..*natural defects: True\.$/,
       'jc-wood-technology-2022-cl-q3-c-i': /leaves: Coniferous\..*timber: Deciduous\..*quickly: Coniferous\..*Autumn: Deciduous\.$/,
@@ -120,7 +127,12 @@ describe('Junior Cycle Wood Technology deck', () => {
     for (const [id, ticks] of Object.entries(said)) {
       const card = authored.find(c => c.id === id)!;
       expect(card.questionChoices, id).toBeUndefined();
-      expect(figures[card.figureKey!]?.alt, id).toMatch(ticks);
+      const alt = figures[card.figureKey!]?.alt ?? '';
+      expect(alt, id).toMatch(ticks);
+      // Each row is the table's printed line, then the column the picture's description ticks against it.
+      const lines = card.questionText.split('\n').filter((_, i) => i % ((card.partChoices?.[0]?.options.length ?? 0) + 1) === 0);
+      expect(card.rows!.map(row => row.verbatim), id).toEqual(lines.map(line => `${line} — ${alt.split(`${line}: `)[1]?.split('.')[0]}`));
+      expect(card.rows!.every(row => row.kind === 'point' && row.marks === 1 && !row.ask), id).toBe(true);
     }
     // Each row takes the table's printed column heads as its buttons, rows "1", "2", ... (release 5), and the
     // instruction above the table is the stem's last line.
@@ -140,6 +152,50 @@ describe('Junior Cycle Wood Technology deck', () => {
         .toEqual(Array.from({ length: rows }, () => options).flat());
       expect(card.stem?.split('\n').at(-1), id).toMatch(/tick \(✓\)/);
     }
+  });
+
+  // Seven tables and three ticked boxes are ticked only in the scheme's picture, so their named answers are in no text
+  // the scheme prints. They trace by Wood Technology's own rule (scripts/markbank/woodTechnologyScheme.mjs), which the
+  // deck builder and the bank's check both read: the answer is one of that row's printed options, exactly as printed,
+  // and the card carries the scheme's ticked picture, held back until the reveal, whose description gives that tick.
+  it('a tick answer the scheme prints only in its picture traces by Wood Technology\'s own rule, and nothing else does', async () => {
+    const built = new Map((await loadCards(SUBJECT, 'common')).map(card => [card.id, card]));
+    type Built = SecPointCard;
+    const figureOf = (card: Built): CardFigure | undefined => ('figure' in card ? card.figure : undefined);
+    const claim = (verbatim: string) => verbatim.split(/\s[—-]\s/).pop()!;
+    // null: no picture at all (an explicit undefined would take the card's own picture by default).
+    const traced = (card: Built, row: { verbatim: string }, figure: CardFigure | null = figureOf(card) ?? null, subject = SUBJECT) =>
+      woodTechnologyTickRowTraces(subject, card, row, claim(row.verbatim), figure);
+    const ids = ['2022-cl-q2-a-iii', '2022-cl-q3-c-i', '2022-cl-q4-a-ii', '2023-cl-q3-c-iv', '2023-cl-q4-a-ii', '2024-cl-q1-a-ii',
+      '2024-cl-q2-a-iii', '2024-cl-q5-a-i', '2025-cl-q1-a-ii', '2025-cl-q2-a', '2026-cl-q1-a-i', '2026-cl-q2-d-i'];
+    for (const short of ids) {
+      const card = built.get(`${SUBJECT}-${short}`) as Built;
+      const figure = figureOf(card)!;
+      expect(figure, short).toMatchObject({ solution: true });
+      expect(figure.attribution, short).toMatch(/marking scheme/);
+      for (const row of card.rows) expect(traced(card, row), `${short}: ${row.verbatim}`).toBe(true);
+      const row = card.rows[0];
+      const words = row.verbatim.includes(' — ') ? `${row.verbatim.split(' — ')[0]} — ` : '';
+      // A row naming an option that is not among the part's printed choices is refused, even where the picture's
+      // description is made to agree with it.
+      const untrue = { ...row, verbatim: `${words}Untrue` };
+      const agreeing = { ...figure, alt: `${figure.alt} ${words ? `${words.slice(0, -3)}: Untrue.` : 'The scheme ticks Untrue.'}` };
+      expect(traced(card, untrue, agreeing), short).toBe(false);
+      // The other printed option is refused: the scheme's picture ticks this one.
+      const options = card.partChoices?.[0]?.options ?? card.questionChoices ?? [];
+      const other = options.find(option => option !== claim(row.verbatim))!;
+      expect(traced(card, { ...row, verbatim: `${words}${other}` }), short).toBe(false);
+      // A card of this kind without the scheme's picture is refused: none, one shown before the reveal, or the paper's.
+      expect(traced(card, row, null), short).toBe(false);
+      expect(traced(card, row, { ...figure, solution: false }), short).toBe(false);
+      expect(traced(card, row, { ...figure, attribution: figure.attribution.replace('marking scheme', 'examination paper') }), short).toBe(false);
+      // No other subject's rows pass through it.
+      expect(traced(card, row, figure, 'jc-business-studies'), short).toBe(false);
+    }
+    // Rows the scheme answers in words are not this rule's: they trace in the scheme's text as they always did.
+    const words = built.get(`${SUBJECT}-2026-cl-q4-a`) as Built;
+    expect(figureOf(words)).toBeUndefined();
+    expect(traced(words, words.rows[0]), 'no picture: 2026 Q4(a)').toBe(false);
   });
 
   // The scheme gives each step or characteristic one sum for its note and its sketch together, and each stays the
@@ -287,6 +343,13 @@ describe('Junior Cycle Wood Technology deck', () => {
     expect(byId.get(`${SUBJECT}-2022-cl-q1-c-ii`)!.stem).toBe('The image below shows the saw which has been used to cut the front corners of the base.');
     expect(byId.get(`${SUBJECT}-2025-cl-q1-d-i`)!.stem)
       .toBe('The toy boat has two holes drilled in it, as shown.\nA pillar drill is to be used to drill these holes.');
+    // The pozidriv screw with three empty label boxes is printed under 2025 Q2(g)(i), "identify each part of the screw":
+    // it is that part's answer space, so it is on (g)(i) and not on (g)(ii), which asks for an advantage of the screw
+    // (desk, 23 Dec 2026).
+    expect(byId.get(`${SUBJECT}-2025-cl-q2-g-i`)!.additionalSourceMaterials?.[0]?.title ?? byId.get(`${SUBJECT}-2025-cl-q2-g-i`)!.sourceMaterial?.title)
+      .toBe('A pozidriv screw with three parts to name');
+    expect(byId.get(`${SUBJECT}-2025-cl-q2-g-ii`)!.sourceMaterial).toBeUndefined();
+    expect(byId.get(`${SUBJECT}-2025-cl-q2-g-ii`)!.additionalSourceMaterials).toBeUndefined();
   });
 
   // "Name one other method of carving." on a card by itself lets a student give the answer the paper has already used

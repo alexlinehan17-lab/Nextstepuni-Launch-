@@ -62,24 +62,21 @@
   "rows": [
    {
     "id": "generally-slow-growing",
-    "kind": "criterion",
-    "verbatim": "Generally slow growing",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Generally slow growing — Hardwoods",
+    "marks": 1
    },
    {
     "id": "broad-leaves",
-    "kind": "criterion",
-    "verbatim": "Broad leaves",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Broad leaves — Hardwoods",
+    "marks": 1
    },
    {
     "id": "seeds-found-pine-cones",
-    "kind": "criterion",
-    "verbatim": "Seeds are found in pine cones",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Seeds are found in pine cones — Softwoods",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -1287,24 +1284,21 @@
   "rows": [
    {
     "id": "acrylic-thermosetting-plastic",
-    "kind": "criterion",
-    "verbatim": "Acrylic is a thermosetting plastic",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Acrylic is a thermosetting plastic — False",
+    "marks": 1
    },
    {
     "id": "thermoplastics-can-be-reheated",
-    "kind": "criterion",
-    "verbatim": "Thermoplastics can be reheated and reshaped",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Thermoplastics can be reheated and reshaped — True",
+    "marks": 1
    },
    {
     "id": "plastics-can-be-harmful",
-    "kind": "criterion",
-    "verbatim": "Plastics can be harmful to the environment",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Plastics can be harmful to the environment — True",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -2933,31 +2927,27 @@
   "rows": [
    {
     "id": "softwoods-normally-obtained-coniferous",
-    "kind": "criterion",
-    "verbatim": "Softwoods are normally obtained from coniferous trees",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Softwoods are normally obtained from coniferous trees — True",
+    "marks": 1
    },
    {
     "id": "sitka-spruce-softwood",
-    "kind": "criterion",
-    "verbatim": "Sitka spruce is a softwood",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Sitka spruce is a softwood — True",
+    "marks": 1
    },
    {
     "id": "softwoods-slow-growing",
-    "kind": "criterion",
-    "verbatim": "Softwoods are slow growing",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Softwoods are slow growing — False",
+    "marks": 1
    },
    {
     "id": "softwoods-normally-more-expensive",
-    "kind": "criterion",
-    "verbatim": "Softwoods are normally more expensive than hardwoods",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Softwoods are normally more expensive than hardwoods — False",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -3407,11 +3397,10 @@
   },
   "rows": [
    {
-    "id": "identify-wood-defect-labelled",
-    "kind": "criterion",
-    "verbatim": "Identify the wood defect, labelled A, on the base of the clock as shown.",
-    "marks": 1,
-    "ask": true
+    "id": "waney-edge",
+    "kind": "point",
+    "verbatim": "Waney edge",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -3949,27 +3938,6 @@
   "topicId": "jc-wood-technology-1-7",
   "conceptId": "jc-wood-technology-pozidriv-screws",
   "questionText": "Give one advantage of using a pozidriv screw to assemble the clock.",
-  "sourceMaterial": {
-   "kind": "source-illustration",
-   "label": "Image",
-   "title": "A pozidriv screw with three parts to name",
-   "pages": [
-    10
-   ],
-   "regions": [
-    {
-     "p": 10,
-     "r": [
-      0.3327,
-      0.3112,
-      0.751,
-      0.4869
-     ]
-    }
-   ],
-   "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
-   "presentationNote": "The picture as the examination printed it, with its labels."
-  },
   "kind": "question",
   "totalMarks": 1,
   "tariffModel": {
@@ -5474,31 +5442,27 @@
   "rows": [
    {
     "id": "ash",
-    "kind": "criterion",
-    "verbatim": "Ash",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Ash — Native",
+    "marks": 1
    },
    {
     "id": "mahogany",
-    "kind": "criterion",
-    "verbatim": "Mahogany",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Mahogany — Non-Native",
+    "marks": 1
    },
    {
     "id": "sycamore",
-    "kind": "criterion",
-    "verbatim": "Sycamore",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Sycamore — Native",
+    "marks": 1
    },
    {
     "id": "balsa",
-    "kind": "criterion",
-    "verbatim": "Balsa",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Balsa — Non-Native",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -6203,31 +6167,27 @@
   "rows": [
    {
     "id": "manufactured-boards-normally-less",
-    "kind": "criterion",
-    "verbatim": "Manufactured boards are normally less expensive than solid wood",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Manufactured boards are normally less expensive than solid wood — True",
+    "marks": 1
    },
    {
     "id": "manufactured-boards-more-sustainable",
-    "kind": "criterion",
-    "verbatim": "Manufactured boards are more sustainable than using solid wood",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Manufactured boards are more sustainable than using solid wood — True",
+    "marks": 1
    },
    {
     "id": "manufactured-boards-grow-all",
-    "kind": "criterion",
-    "verbatim": "Manufactured boards grow in all soil types",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Manufactured boards grow in all soil types — False",
+    "marks": 1
    },
    {
     "id": "manufactured-boards-normally-made",
-    "kind": "criterion",
-    "verbatim": "Manufactured boards are normally made from waste materials",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Manufactured boards are normally made from waste materials — True",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -7362,11 +7322,10 @@
   },
   "rows": [
    {
-    "id": "use-tick-identify-defect",
-    "kind": "criterion",
-    "verbatim": "Use a tick (✓) to identify the defect, labelled A, on the block of wood being considered to make the egg cup.",
-    "marks": 1,
-    "ask": true
+    "id": "star-shake",
+    "kind": "point",
+    "verbatim": "Star shake",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -9282,31 +9241,27 @@
   "rows": [
    {
     "id": "seasoning-reduces-moisture-content",
-    "kind": "criterion",
-    "verbatim": "Seasoning reduces the moisture content in the wood",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Seasoning reduces the moisture content in the wood — True",
+    "marks": 1
    },
    {
     "id": "wood-easier-work-after",
-    "kind": "criterion",
-    "verbatim": "Wood is easier to work after seasoning",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Wood is easier to work after seasoning — True",
+    "marks": 1
    },
    {
     "id": "seasoning-can-cause-insect",
-    "kind": "criterion",
-    "verbatim": "Seasoning can cause insect and fungal attack in wood",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Seasoning can cause insect and fungal attack in wood — False",
+    "marks": 1
    },
    {
     "id": "wood-becomes-heavier-after",
-    "kind": "criterion",
-    "verbatim": "Wood becomes heavier after it has been seasoned",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Wood becomes heavier after it has been seasoned — False",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -9663,31 +9618,27 @@
   "rows": [
    {
     "id": "carrying-out-interview",
-    "kind": "criterion",
-    "verbatim": "Carrying out an interview",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Carrying out an interview — Primary",
+    "marks": 1
    },
    {
     "id": "using-internet-download-images",
-    "kind": "criterion",
-    "verbatim": "Using the Internet to download images",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Using the Internet to download images — Secondary",
+    "marks": 1
    },
    {
     "id": "looking-up-information-wood",
-    "kind": "criterion",
-    "verbatim": "Looking up information in a Wood Technology book",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Looking up information in a Wood Technology book — Secondary",
+    "marks": 1
    },
    {
     "id": "taking-pictures-other-similar",
-    "kind": "criterion",
-    "verbatim": "Taking pictures of other similar objects in a shop",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Taking pictures of other similar objects in a shop — Primary",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -11005,31 +10956,27 @@
   "rows": [
    {
     "id": "manufactured-boards-available-large",
-    "kind": "criterion",
-    "verbatim": "Manufactured boards are available in large sheet sizes",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Manufactured boards are available in large sheet sizes — True",
+    "marks": 1
    },
    {
     "id": "manufactured-boards-very-stable",
-    "kind": "criterion",
-    "verbatim": "Manufactured boards are very stable",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Manufactured boards are very stable — True",
+    "marks": 1
    },
    {
     "id": "manufactured-boards-grow-naturally",
-    "kind": "criterion",
-    "verbatim": "Manufactured boards grow naturally",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Manufactured boards grow naturally — False",
+    "marks": 1
    },
    {
     "id": "manufactured-boards-free-natural",
-    "kind": "criterion",
-    "verbatim": "Manufactured boards are free from natural defects",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Manufactured boards are free from natural defects — True",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -11809,31 +11756,27 @@
   "rows": [
    {
     "id": "needle-shaped-leaves",
-    "kind": "criterion",
-    "verbatim": "Needle shaped leaves",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Needle shaped leaves — Coniferous",
+    "marks": 1
    },
    {
     "id": "produce-hardwood-timber",
-    "kind": "criterion",
-    "verbatim": "Produce hardwood timber",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Produce hardwood timber — Deciduous",
+    "marks": 1
    },
    {
     "id": "trees-grow-quickly",
-    "kind": "criterion",
-    "verbatim": "Trees grow quickly",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Trees grow quickly — Coniferous",
+    "marks": 1
    },
    {
     "id": "lose-leaves-autumn",
-    "kind": "criterion",
-    "verbatim": "Lose leaves in the Autumn",
-    "marks": 1,
-    "ask": true
+    "kind": "point",
+    "verbatim": "Lose leaves in the Autumn — Deciduous",
+    "marks": 1
    }
   ],
   "schemePages": [
@@ -12132,11 +12075,10 @@
   },
   "rows": [
    {
-    "id": "identify-cutting-method-shown",
-    "kind": "criterion",
-    "verbatim": "Identify the cutting method shown using a tick (✓).",
-    "marks": 1,
-    "ask": true
+    "id": "rotary-cut",
+    "kind": "point",
+    "verbatim": "Rotary cut",
+    "marks": 1
    }
   ],
   "schemePages": [

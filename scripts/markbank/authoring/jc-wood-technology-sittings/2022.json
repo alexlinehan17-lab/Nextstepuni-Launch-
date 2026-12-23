@@ -916,28 +916,24 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Manufactured boards are available in large sheet sizes",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Manufactured boards are available in large sheet sizes — True",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Manufactured boards are very stable",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Manufactured boards are very stable — True",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Manufactured boards grow naturally",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Manufactured boards grow naturally — False",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Manufactured boards are free from natural defects",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Manufactured boards are free from natural defects — True",
+     "marks": 1
     }
    ],
    "tick": {
@@ -1498,28 +1494,24 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Needle shaped leaves",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Needle shaped leaves — Coniferous",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Produce hardwood timber",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Produce hardwood timber — Deciduous",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Trees grow quickly",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Trees grow quickly — Coniferous",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Lose leaves in the Autumn",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Lose leaves in the Autumn — Deciduous",
+     "marks": 1
     }
    ],
    "tick": {
@@ -1734,10 +1726,9 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Identify the cutting method shown using a tick (✓).",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Rotary cut",
+     "marks": 1
     }
    ],
    "choices": [

@@ -1363,28 +1363,24 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Seasoning reduces the moisture content in the wood",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Seasoning reduces the moisture content in the wood — True",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Wood is easier to work after seasoning",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Wood is easier to work after seasoning — True",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Seasoning can cause insect and fungal attack in wood",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Seasoning can cause insect and fungal attack in wood — False",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Wood becomes heavier after it has been seasoned",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Wood becomes heavier after it has been seasoned — False",
+     "marks": 1
     }
    ],
    "tick": {
@@ -1635,28 +1631,24 @@
    ],
    "rows": [
     {
-     "kind": "criterion",
-     "verbatim": "Carrying out an interview",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Carrying out an interview — Primary",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Using the Internet to download images",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Using the Internet to download images — Secondary",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Looking up information in a Wood Technology book",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Looking up information in a Wood Technology book — Secondary",
+     "marks": 1
     },
     {
-     "kind": "criterion",
-     "verbatim": "Taking pictures of other similar objects in a shop",
-     "marks": 1,
-     "ask": true
+     "kind": "point",
+     "verbatim": "Taking pictures of other similar objects in a shop — Primary",
+     "marks": 1
     }
    ],
    "tick": {

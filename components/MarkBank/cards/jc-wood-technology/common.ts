@@ -39,9 +39,9 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["Hardwoods","Softwoods"]},{"part":"2","options":["Hardwoods","Softwoods"]},{"part":"3","options":["Hardwoods","Softwoods"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "generally-slow-growing", kind: "criterion", verbatim: "Generally slow growing", marks: 1, ask: true },
-    { id: "broad-leaves", kind: "criterion", verbatim: "Broad leaves", marks: 1, ask: true },
-    { id: "seeds-found-pine-cones", kind: "criterion", verbatim: "Seeds are found in pine cones", marks: 1, ask: true },
+    { id: "generally-slow-growing", kind: "point", verbatim: "Generally slow growing — Hardwoods", marks: 1 },
+    { id: "broad-leaves", kind: "point", verbatim: "Broad leaves — Hardwoods", marks: 1 },
+    { id: "seeds-found-pine-cones", kind: "point", verbatim: "Seeds are found in pine cones — Softwoods", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -681,9 +681,9 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "acrylic-thermosetting-plastic", kind: "criterion", verbatim: "Acrylic is a thermosetting plastic", marks: 1, ask: true },
-    { id: "thermoplastics-can-be-reheated", kind: "criterion", verbatim: "Thermoplastics can be reheated and reshaped", marks: 1, ask: true },
-    { id: "plastics-can-be-harmful", kind: "criterion", verbatim: "Plastics can be harmful to the environment", marks: 1, ask: true },
+    { id: "acrylic-thermosetting-plastic", kind: "point", verbatim: "Acrylic is a thermosetting plastic — False", marks: 1 },
+    { id: "thermoplastics-can-be-reheated", kind: "point", verbatim: "Thermoplastics can be reheated and reshaped — True", marks: 1 },
+    { id: "plastics-can-be-harmful", kind: "point", verbatim: "Plastics can be harmful to the environment — True", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1615,10 +1615,10 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "softwoods-normally-obtained-coniferous", kind: "criterion", verbatim: "Softwoods are normally obtained from coniferous trees", marks: 1, ask: true },
-    { id: "sitka-spruce-softwood", kind: "criterion", verbatim: "Sitka spruce is a softwood", marks: 1, ask: true },
-    { id: "softwoods-slow-growing", kind: "criterion", verbatim: "Softwoods are slow growing", marks: 1, ask: true },
-    { id: "softwoods-normally-more-expensive", kind: "criterion", verbatim: "Softwoods are normally more expensive than hardwoods", marks: 1, ask: true },
+    { id: "softwoods-normally-obtained-coniferous", kind: "point", verbatim: "Softwoods are normally obtained from coniferous trees — True", marks: 1 },
+    { id: "sitka-spruce-softwood", kind: "point", verbatim: "Sitka spruce is a softwood — True", marks: 1 },
+    { id: "softwoods-slow-growing", kind: "point", verbatim: "Softwoods are slow growing — False", marks: 1 },
+    { id: "softwoods-normally-more-expensive", kind: "point", verbatim: "Softwoods are normally more expensive than hardwoods — False", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1846,7 +1846,7 @@ export const CARDS: SecCard[] = [
     questionChoices: ["Waney edge","Broken edge"],
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
-    { id: "identify-wood-defect-labelled", kind: "criterion", verbatim: "Identify the wood defect, labelled A, on the base of the clock as shown.", marks: 1, ask: true },
+    { id: "waney-edge", kind: "point", verbatim: "Waney edge", marks: 1 },
     ],
     questionFigure: {
           "candId": "jc-wood-technology-2025-CL-paper-q2-a",
@@ -2203,27 +2203,6 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "advantage-using-pozidriv-screw", kind: "anyN", verbatim: "Advantage of using a pozidriv screw", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Better grip with screwdriver","Reduced slippage when inserting or removing a screw","Greater torque possible."]} },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "Image",
-          "title": "A pozidriv screw with three parts to name",
-          "pages": [
-                10
-          ],
-          "regions": [
-                {
-                      "p": 10,
-                      "r": [
-                            0.3327,
-                            0.3112,
-                            0.751,
-                            0.4869
-                      ]
-                }
-          ],
-          "attribution": "As printed in the SEC Junior Cycle Wood Technology 2025 Common Level paper — © State Examinations Commission.",
-          "presentationNote": "The picture as the examination printed it, with its labels."
-    },
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-16"}, kind: "question",
@@ -3015,10 +2994,10 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["Native","Non-Native"]},{"part":"2","options":["Native","Non-Native"]},{"part":"3","options":["Native","Non-Native"]},{"part":"4","options":["Native","Non-Native"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "ash", kind: "criterion", verbatim: "Ash", marks: 1, ask: true },
-    { id: "mahogany", kind: "criterion", verbatim: "Mahogany", marks: 1, ask: true },
-    { id: "sycamore", kind: "criterion", verbatim: "Sycamore", marks: 1, ask: true },
-    { id: "balsa", kind: "criterion", verbatim: "Balsa", marks: 1, ask: true },
+    { id: "ash", kind: "point", verbatim: "Ash — Native", marks: 1 },
+    { id: "mahogany", kind: "point", verbatim: "Mahogany — Non-Native", marks: 1 },
+    { id: "sycamore", kind: "point", verbatim: "Sycamore — Native", marks: 1 },
+    { id: "balsa", kind: "point", verbatim: "Balsa — Non-Native", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3357,10 +3336,10 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "manufactured-boards-normally-less", kind: "criterion", verbatim: "Manufactured boards are normally less expensive than solid wood", marks: 1, ask: true },
-    { id: "manufactured-boards-more-sustainable", kind: "criterion", verbatim: "Manufactured boards are more sustainable than using solid wood", marks: 1, ask: true },
-    { id: "manufactured-boards-grow-all", kind: "criterion", verbatim: "Manufactured boards grow in all soil types", marks: 1, ask: true },
-    { id: "manufactured-boards-normally-made", kind: "criterion", verbatim: "Manufactured boards are normally made from waste materials", marks: 1, ask: true },
+    { id: "manufactured-boards-normally-less", kind: "point", verbatim: "Manufactured boards are normally less expensive than solid wood — True", marks: 1 },
+    { id: "manufactured-boards-more-sustainable", kind: "point", verbatim: "Manufactured boards are more sustainable than using solid wood — True", marks: 1 },
+    { id: "manufactured-boards-grow-all", kind: "point", verbatim: "Manufactured boards grow in all soil types — False", marks: 1 },
+    { id: "manufactured-boards-normally-made", kind: "point", verbatim: "Manufactured boards are normally made from waste materials — True", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -3998,7 +3977,7 @@ export const CARDS: SecCard[] = [
     questionChoices: ["Veneer","Star shake"],
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
-    { id: "use-tick-identify-defect", kind: "criterion", verbatim: "Use a tick (✓) to identify the defect, labelled A, on the block of wood being considered to make the egg cup.", marks: 1, ask: true },
+    { id: "star-shake", kind: "point", verbatim: "Star shake", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5099,10 +5078,10 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "seasoning-reduces-moisture-content", kind: "criterion", verbatim: "Seasoning reduces the moisture content in the wood", marks: 1, ask: true },
-    { id: "wood-easier-work-after", kind: "criterion", verbatim: "Wood is easier to work after seasoning", marks: 1, ask: true },
-    { id: "seasoning-can-cause-insect", kind: "criterion", verbatim: "Seasoning can cause insect and fungal attack in wood", marks: 1, ask: true },
-    { id: "wood-becomes-heavier-after", kind: "criterion", verbatim: "Wood becomes heavier after it has been seasoned", marks: 1, ask: true },
+    { id: "seasoning-reduces-moisture-content", kind: "point", verbatim: "Seasoning reduces the moisture content in the wood — True", marks: 1 },
+    { id: "wood-easier-work-after", kind: "point", verbatim: "Wood is easier to work after seasoning — True", marks: 1 },
+    { id: "seasoning-can-cause-insect", kind: "point", verbatim: "Seasoning can cause insect and fungal attack in wood — False", marks: 1 },
+    { id: "wood-becomes-heavier-after", kind: "point", verbatim: "Wood becomes heavier after it has been seasoned — False", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -5273,10 +5252,10 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["Primary","Secondary"]},{"part":"2","options":["Primary","Secondary"]},{"part":"3","options":["Primary","Secondary"]},{"part":"4","options":["Primary","Secondary"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "carrying-out-interview", kind: "criterion", verbatim: "Carrying out an interview", marks: 1, ask: true },
-    { id: "using-internet-download-images", kind: "criterion", verbatim: "Using the Internet to download images", marks: 1, ask: true },
-    { id: "looking-up-information-wood", kind: "criterion", verbatim: "Looking up information in a Wood Technology book", marks: 1, ask: true },
-    { id: "taking-pictures-other-similar", kind: "criterion", verbatim: "Taking pictures of other similar objects in a shop", marks: 1, ask: true },
+    { id: "carrying-out-interview", kind: "point", verbatim: "Carrying out an interview — Primary", marks: 1 },
+    { id: "using-internet-download-images", kind: "point", verbatim: "Using the Internet to download images — Secondary", marks: 1 },
+    { id: "looking-up-information-wood", kind: "point", verbatim: "Looking up information in a Wood Technology book — Secondary", marks: 1 },
+    { id: "taking-pictures-other-similar", kind: "point", verbatim: "Taking pictures of other similar objects in a shop — Primary", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6013,10 +5992,10 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "manufactured-boards-available-large", kind: "criterion", verbatim: "Manufactured boards are available in large sheet sizes", marks: 1, ask: true },
-    { id: "manufactured-boards-very-stable", kind: "criterion", verbatim: "Manufactured boards are very stable", marks: 1, ask: true },
-    { id: "manufactured-boards-grow-naturally", kind: "criterion", verbatim: "Manufactured boards grow naturally", marks: 1, ask: true },
-    { id: "manufactured-boards-free-natural", kind: "criterion", verbatim: "Manufactured boards are free from natural defects", marks: 1, ask: true },
+    { id: "manufactured-boards-available-large", kind: "point", verbatim: "Manufactured boards are available in large sheet sizes — True", marks: 1 },
+    { id: "manufactured-boards-very-stable", kind: "point", verbatim: "Manufactured boards are very stable — True", marks: 1 },
+    { id: "manufactured-boards-grow-naturally", kind: "point", verbatim: "Manufactured boards grow naturally — False", marks: 1 },
+    { id: "manufactured-boards-free-natural", kind: "point", verbatim: "Manufactured boards are free from natural defects — True", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6397,10 +6376,10 @@ export const CARDS: SecCard[] = [
     partChoices: [{"part":"1","options":["Deciduous","Coniferous"]},{"part":"2","options":["Deciduous","Coniferous"]},{"part":"3","options":["Deciduous","Coniferous"]},{"part":"4","options":["Deciduous","Coniferous"]}],
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "needle-shaped-leaves", kind: "criterion", verbatim: "Needle shaped leaves", marks: 1, ask: true },
-    { id: "produce-hardwood-timber", kind: "criterion", verbatim: "Produce hardwood timber", marks: 1, ask: true },
-    { id: "trees-grow-quickly", kind: "criterion", verbatim: "Trees grow quickly", marks: 1, ask: true },
-    { id: "lose-leaves-autumn", kind: "criterion", verbatim: "Lose leaves in the Autumn", marks: 1, ask: true },
+    { id: "needle-shaped-leaves", kind: "point", verbatim: "Needle shaped leaves — Coniferous", marks: 1 },
+    { id: "produce-hardwood-timber", kind: "point", verbatim: "Produce hardwood timber — Deciduous", marks: 1 },
+    { id: "trees-grow-quickly", kind: "point", verbatim: "Trees grow quickly — Coniferous", marks: 1 },
+    { id: "lose-leaves-autumn", kind: "point", verbatim: "Lose leaves in the Autumn — Deciduous", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -6550,7 +6529,7 @@ export const CARDS: SecCard[] = [
     questionChoices: ["Rotary cut","Flat slicing"],
     tariffModel: {"kind":"fixed"}, totalMarks: 1,
     rows: [
-    { id: "identify-cutting-method-shown", kind: "criterion", verbatim: "Identify the cutting method shown using a tick (✓).", marks: 1, ask: true },
+    { id: "rotary-cut", kind: "point", verbatim: "Rotary cut", marks: 1 },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
