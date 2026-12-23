@@ -2328,7 +2328,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-applied-technology-2025-CL-scheme-q1-a-ii",
           "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q1-a-ii.png",
-          "srcHash": "f444220a03c665e72f46923c21399d46",
+          "srcHash": "27224286e51a43daa626255aff9eab05",
           "alt": "The scheme’s ticks. Thermoplastics can be remoulded when heated: True. Acrylic is a thermosetting plastic: False. PVC stands for Polyvinyl Chloride: True. Drinks bottles are generally made from PET type plastic: True.",
           "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -2394,7 +2394,7 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 4,
                       "r": [
-                            0.4032,
+                            0.415,
                             0.0641,
                             0.9375,
                             0.3207
@@ -2431,7 +2431,7 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 4,
                       "r": [
-                            0.6771,
+                            0.6855,
                             0.348,
                             0.9055,
                             0.4667
@@ -2468,7 +2468,7 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 4,
                       "r": [
-                            0.6771,
+                            0.6855,
                             0.348,
                             0.9055,
                             0.4667
@@ -2808,7 +2808,7 @@ export const CARDS: SecCard[] = [
                             0.1478,
                             0.7577,
                             0.9072,
-                            0.8812
+                            0.8872
                       ]
                 }
           ],
@@ -2912,10 +2912,18 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 8,
                       "r": [
-                            0.5544,
+                            0.5611,
                             0.5724,
                             0.919,
                             0.7779
+                      ],
+                      "h": [
+                            [
+                                  0.5611,
+                                  0.734,
+                                  0.6082,
+                                  0.7779
+                            ]
                       ]
                 }
           ],
@@ -2947,10 +2955,18 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 8,
                       "r": [
-                            0.5544,
+                            0.5611,
                             0.5724,
                             0.919,
                             0.7779
+                      ],
+                      "h": [
+                            [
+                                  0.5611,
+                                  0.734,
+                                  0.6082,
+                                  0.7779
+                            ]
                       ]
                 }
           ],
@@ -3018,7 +3034,7 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 9,
                       "r": [
-                            0.4923,
+                            0.499,
                             0.4822,
                             0.9156,
                             0.7114
@@ -3054,7 +3070,7 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 9,
                       "r": [
-                            0.4923,
+                            0.499,
                             0.4822,
                             0.9156,
                             0.7114
@@ -3089,10 +3105,10 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 10,
                       "r": [
-                            0.4167,
-                            0.0665,
-                            0.9072,
-                            0.2589
+                            0.4116,
+                            0.0629,
+                            0.9123,
+                            0.2625
                       ]
                 }
           ],
@@ -3125,10 +3141,10 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 10,
                       "r": [
-                            0.2587,
-                            0.4917,
+                            0.252,
+                            0.4893,
                             0.8299,
-                            0.7458
+                            0.7506
                       ]
                 }
           ],
@@ -3159,10 +3175,10 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 11,
                       "r": [
-                            0.5376,
-                            0.0724,
-                            0.9072,
-                            0.2838
+                            0.5309,
+                            0.0677,
+                            0.9139,
+                            0.2886
                       ]
                 }
           ],
@@ -3172,7 +3188,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-applied-technology-2025-CL-scheme-q2-d-i",
           "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q2-d-i.png",
-          "srcHash": "31fcc23d90d6feef04bf63cd48633a7b",
+          "srcHash": "78daf7baec86b3f463ff5d5d5987e6c2",
           "alt": "The scheme’s wiring: two wires drawn across, one joining the two LEDs’ right-hand legs and one joining their left-hand legs, 1 mark each.",
           "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -3520,7 +3536,7 @@ export const CARDS: SecCard[] = [
     figure: {
           "candId": "jc-applied-technology-2025-CL-scheme-q2-g",
           "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q2-g.png",
-          "srcHash": "62abe7d055b1bbae34561b61fa48a5e1",
+          "srcHash": "0d38f39094ccdfa4e36a847a3c2d39d8",
           "alt": "The scheme’s elevation, looking in the direction of arrow A: a short rectangle on top of a body that tapers to a rounded bottom, with a round opening near the bottom. Its marks: Correct view, Top, Body and Opening, 1 mark each.",
           "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
           "solution": true,
@@ -3551,10 +3567,10 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 14,
                       "r": [
-                            0.5309,
-                            0.0962,
-                            0.9089,
-                            0.3931
+                            0.5259,
+                            0.0926,
+                            0.9139,
+                            0.3967
                       ]
                 }
           ],
@@ -3585,10 +3601,10 @@ export const CARDS: SecCard[] = [
                 {
                       "p": 14,
                       "r": [
-                            0.4469,
-                            0.4477,
-                            0.9072,
-                            0.6829
+                            0.4419,
+                            0.4442,
+                            0.9123,
+                            0.6865
                       ]
                 }
           ],
@@ -3643,10 +3659,10 @@ export const CARDS: SecCard[] = [
                       {
                             "p": 15,
                             "r": [
-                                  0.0857,
+                                  0.0739,
                                   0.405,
-                                  0.9123,
-                                  0.5202
+                                  0.924,
+                                  0.5226
                             ]
                       }
                 ],
@@ -3862,8 +3878,8 @@ export const CARDS: SecCard[] = [
                             [
                                   0.3797,
                                   0.1057,
-                                  0.5763,
-                                  0.285
+                                  0.5645,
+                                  0.323
                             ]
                       ]
                 }
@@ -3904,8 +3920,8 @@ export const CARDS: SecCard[] = [
                             [
                                   0.3797,
                                   0.1057,
-                                  0.5763,
-                                  0.285
+                                  0.5645,
+                                  0.323
                             ]
                       ]
                 }

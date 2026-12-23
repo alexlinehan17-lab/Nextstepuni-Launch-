@@ -222,4 +222,18 @@ describe('Junior Cycle Applied Technology deck', () => {
       expect(filings.asks[card.id]?.[0], card.id).toEqual(topics);
     }
   });
+
+  // The cards script rewrites the authored file; only build-deck rewrites the deck. On 23 Dec 2026 the 2025 crops were
+  // mended after the deck was built, and the photographs showed the old crops (a word and a box beside three pictures).
+  it("the built deck shows the authored file's pictures, crops and holes included", async () => {
+    const built = await loadCards(SUBJECT, 'common');
+    type Source = { title?: string; pages?: number[]; regions?: Region[] };
+    const pictures = (card: { sourceMaterial?: Source; additionalSourceMaterials?: Source[] }) => JSON.stringify(
+      [card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])]
+        .map(source => source && { title: source.title, pages: source.pages, regions: source.regions }));
+    for (const card of authored) {
+      const deck = built.find(each => each.id === card.id)!;
+      expect(pictures(deck as never), card.id).toBe(pictures(card));
+    }
+  });
 });
