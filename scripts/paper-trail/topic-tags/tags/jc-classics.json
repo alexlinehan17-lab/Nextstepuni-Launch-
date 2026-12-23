@@ -655,23 +655,21 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-classics-4-2",
-    "secondary": "jc-classics-5-6"
+    "primary": "jc-classics-4-2"
    },
    {
     "n": "2",
-    "primary": "jc-classics-4-8",
-    "secondary": "jc-classics-4-3"
+    "primary": "jc-classics-4-4",
+    "secondary": "jc-classics-4-8"
    },
    {
     "n": "3",
-    "primary": "jc-classics-4-6",
-    "secondary": "jc-classics-4-3"
+    "primary": "jc-classics-4-6"
    },
    {
     "n": "4",
     "primary": "jc-classics-5-1",
-    "secondary": "jc-classics-5-5"
+    "secondary": "jc-classics-5-2"
    },
    {
     "n": "5",
@@ -681,7 +679,7 @@
    {
     "n": "6",
     "primary": "jc-classics-5-3",
-    "secondary": "jc-classics-5-7"
+    "secondary": "jc-classics-5-10"
    },
    {
     "n": "7",
@@ -690,8 +688,8 @@
    },
    {
     "n": "8",
-    "primary": "jc-classics-6-2",
-    "secondary": "jc-classics-6-4"
+    "primary": "jc-classics-6-4",
+    "secondary": "jc-classics-6-2"
    },
    {
     "n": "9",
@@ -705,12 +703,12 @@
    },
    {
     "n": "11",
-    "primary": "jc-classics-7-1",
-    "secondary": "jc-classics-7-2"
+    "primary": "jc-classics-7-1"
    },
    {
     "n": "12",
-    "primary": "jc-classics-7-5"
+    "primary": "jc-classics-7-5",
+    "secondary": "jc-classics-7-1"
    },
    {
     "n": "13",
@@ -720,7 +718,7 @@
    {
     "n": "14",
     "primary": "jc-classics-7-8",
-    "secondary": "jc-classics-7-5"
+    "secondary": "jc-classics-7-6"
    },
    {
     "n": "15",
@@ -734,13 +732,13 @@
    },
    {
     "n": "17",
-    "primary": "jc-classics-8-2",
-    "secondary": "jc-classics-8-9"
+    "primary": "jc-classics-8-3",
+    "secondary": "jc-classics-5-1"
    },
    {
     "n": "18",
-    "primary": "jc-classics-8-11",
-    "secondary": "jc-classics-8-5"
+    "primary": "jc-classics-8-5",
+    "secondary": "jc-classics-8-11"
    },
    {
     "n": "19",
@@ -754,18 +752,17 @@
    },
    {
     "n": "21",
-    "primary": "jc-classics-8-11",
-    "secondary": "jc-classics-8-5"
+    "primary": "jc-classics-8-5",
+    "secondary": "jc-classics-8-8"
    },
    {
     "n": "22",
-    "primary": "jc-classics-8-11",
-    "secondary": "jc-classics-8-9"
+    "primary": "jc-classics-8-5",
+    "secondary": "jc-classics-8-8"
    },
    {
     "n": "23",
-    "primary": "jc-classics-8-6",
-    "secondary": "jc-classics-8-16"
+    "primary": "jc-classics-8-16"
    },
    {
     "n": "24",
@@ -774,8 +771,8 @@
    },
    {
     "n": "25",
-    "primary": "jc-classics-8-2",
-    "secondary": "jc-classics-8-9"
+    "primary": "jc-classics-8-3",
+    "secondary": "jc-classics-5-2"
    },
    {
     "n": "26",
@@ -784,18 +781,18 @@
    },
    {
     "n": "27",
-    "primary": "jc-classics-8-11",
-    "secondary": "jc-classics-8-5"
+    "primary": "jc-classics-8-5",
+    "secondary": "jc-classics-8-11"
    },
    {
     "n": "28",
-    "primary": "jc-classics-8-3",
-    "secondary": "jc-classics-8-2"
+    "primary": "jc-classics-8-5",
+    "secondary": "jc-classics-8-3"
    },
    {
     "n": "29",
-    "primary": "jc-classics-8-11",
-    "secondary": "jc-classics-8-8"
+    "primary": "jc-classics-8-5",
+    "secondary": "jc-classics-8-11"
    }
   ]
  },

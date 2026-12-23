@@ -59,7 +59,7 @@
      "p": 4,
      "box": [
       54,
-      570,
+      567,
       545,
       726
      ],
@@ -95,7 +95,7 @@
       53,
       104,
       543,
-      414
+      409
      ]
     },
     "imageA": {
@@ -143,9 +143,9 @@
      "title": "Image A: two objects used in education in ancient Rome",
      "p": 12,
      "box": [
-      158,
+      146,
       55,
-      437,
+      443,
       230
      ]
     }
@@ -168,7 +168,7 @@
      "p": 15,
      "box": [
       58,
-      340,
+      329,
       543,
       612
      ]
@@ -239,7 +239,7 @@
       108,
       95,
       420,
-      262
+      292
      ],
      "inline": true
     }
@@ -378,8 +378,8 @@
        [
         53,
         360,
-        300,
-        451
+        302,
+        455
        ]
       ],
       [
@@ -387,8 +387,8 @@
        [
         53,
         478,
-        300,
-        570
+        302,
+        574
        ]
       ],
       [
@@ -1317,17 +1317,22 @@
    ],
    "rows": [
     {
-     "kind": "anyN",
-     "verbatim": "1 mark each: reading, law, gymnastics",
-     "group": {
-      "claimMax": 3,
-      "perOption": 1,
-      "options": [
-       "reading",
-       "law",
-       "gymnastics"
-      ]
-     }
+     "kind": "point",
+     "verbatim": "reading",
+     "marks": 1,
+     "contextNote": [
+      "• 1 mark each: reading, law, gymnastics"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "law",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "gymnastics",
+     "marks": 1
     }
    ]
   },
@@ -1370,6 +1375,7 @@
    "parts": [
     "e"
    ],
+   "intro": [],
    "sources": [
     "imageA"
    ],
@@ -1423,6 +1429,7 @@
    "parts": [
     "f"
    ],
+   "intro": [],
    "sources": [],
    "schemePages": [
     6
@@ -1528,6 +1535,10 @@
       "1 mark: yes/no answer with no reason"
      ]
     }
+   ],
+   "intro": [
+    "Answer the following questions.",
+    "(a) Imagine that you are an adult in ancient Greece or Rome. Write a letter to a friend about your occupation. In your letter, describe at least two activities which you carry out."
    ]
   },
   {
@@ -1741,7 +1752,7 @@
    "rows": [
     {
      "kind": "anyN",
-     "verbatim": "• 2 marks each correct name (Aphrodite, Hera, Athena, Paris Hermes)",
+     "verbatim": "correct name (Aphrodite, Hera, Athena, Paris Hermes)",
      "group": {
       "claimMax": 2,
       "perOption": 2,
@@ -1754,7 +1765,8 @@
       ]
      },
      "contextNote": [
-      "Characters: 4 marks"
+      "Characters: 4 marks",
+      "• 2 marks each correct name (Aphrodite, Hera, Athena, Paris Hermes)"
      ]
     },
     {

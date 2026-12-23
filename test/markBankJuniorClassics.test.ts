@@ -21,14 +21,16 @@ import { ladderGroupMarks } from '../types/markBank';
 const ROOT = resolve(__dirname, '..');
 type AuthoredRow = { kind: string; verbatim: string; group?: { claimMax: number; perOption: number; options: string[]; perOptionSteps?: number[] }; marks: number };
 type Region = { p: number; r: number[] };
-type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[] };
+type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; sourceMaterial?: { kind?: string; regions?: Region[] }; additionalSourceMaterials?: { kind?: string; regions?: Region[] }[] };
 type TagPaper = { year: number; lang: string; q: { n: string; primary: string; secondary?: string }[] };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-classics.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-classics.json'), 'utf8'));
 const tags: TagPaper[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/paper-trail/topic-tags/tags/jc-classics.json'), 'utf8'));
 
-// The scheme's total for each question, as it prints them, section by section (A Q1-6, B Q7-12, C Q13-20, D Q21-28).
-const SITTINGS: Record<number, { cards: number; sections: Record<string, number[]> }> = {
+// The scheme's total for each question, as it prints them, section by section (A Q1-6, B Q7-12, C Q13-20, D Q21-28
+// in 2026; 2024 runs A Q1-6, B Q7-14, C Q15-22, D Q23-29). A part the paper prints as an alternative ("answer
+// (i) or (ii)", 2024 Q6(b)) is carded twice; the second card is named here against its partner and counted once.
+const SITTINGS: Record<number, { cards: number; sections: Record<string, number[]>; alternatives?: Record<string, string> }> = {
   2026: {
     cards: 68,
     sections: {
@@ -47,6 +49,16 @@ const SITTINGS: Record<number, { cards: number; sections: Record<string, number[
       D: [21, 14, 20, 15, 10, 33, 54, 13],
     },
   },
+  2024: {
+    cards: 79,
+    sections: {
+      A: [30, 30, 30, 30, 30, 30],
+      B: [28, 30, 22, 20, 10, 12, 34, 24],
+      C: [8, 18, 20, 20, 15, 33, 50, 16],
+      D: [6, 18, 20, 15, 20, 85, 16],
+    },
+    alternatives: { 'jc-classics-2024-cl-q6-b-ii': 'jc-classics-2024-cl-q6-b-i' },
+  },
 };
 
 describe('Junior Cycle Classics deck', () => {
@@ -59,10 +71,16 @@ describe('Junior Cycle Classics deck', () => {
     it(`${year}: every question carries the scheme's marks, 180 in each of the four sections`, () => {
       const cards = authored.filter(card => card.year === Number(year));
       expect(cards).toHaveLength(sitting.cards);
+      const alternatives = sitting.alternatives ?? {};
+      for (const [alternative, partner] of Object.entries(alternatives)) {
+        const marks = (id: string) => cards.find(card => card.id === id)?.totalMarks;
+        expect(marks(alternative), alternative).toBeDefined();
+        expect(marks(alternative), alternative).toBe(marks(partner));
+      }
       let first = 1;
       for (const [section, questions] of Object.entries(sitting.sections)) {
         const perQuestion = questions.map((_, i) => cards
-          .filter(card => card.section === `Q${first + i}`)
+          .filter(card => card.section === `Q${first + i}` && !(card.id in alternatives))
           .reduce((sum, card) => sum + card.totalMarks, 0));
         expect(perQuestion, `Section ${section}`).toEqual(questions);
         expect(perQuestion.reduce((a, b) => a + b, 0), `Section ${section}`).toBe(180);
@@ -83,16 +101,38 @@ describe('Junior Cycle Classics deck', () => {
     expect(pointing).toEqual([]);
   });
 
+  // The same rule for a card that carries a picture but not the text its opening sends the student to (2024 Q4(e)
+  // carries Image A; the Cato text belongs to Q4(a)-(d)).
+  const POINTS_AT_TEXT = /\b(?:text|passage|extract|account)s? (?:below|above)\b|\bfollowing (?:text|passage|extract|account)\b/i;
+  it('a card whose introduction points at a text carries a text', () => {
+    const missing = authored
+      .filter(card => card.stem && POINTS_AT_TEXT.test(card.stem))
+      .filter(card => ![card.sourceMaterial, ...(card.additionalSourceMaterials ?? [])].some(source => source?.kind === 'source-text'))
+      .map(card => card.id);
+    expect(missing).toEqual([]);
+  });
+
+  // The section a card's question sits in, counted from SITTINGS: the questions run straight through A, B, C and D.
+  const sectionOf = (card: Authored): string | undefined => {
+    const sitting = SITTINGS[card.year];
+    let n = Number(card.section.slice(1));
+    for (const [name, totals] of Object.entries(sitting?.sections ?? {})) {
+      if (n <= totals.length) return name;
+      n -= totals.length;
+    }
+    return undefined;
+  };
+
   // A card holds only its own question (desk, 23 Dec 2026): the instructions printed between a section's heading and
   // its first question are the paper's, not the question's, and never open a stem. Section C's abbreviations line
-  // stays only on a card that shows a glossary using it.
+  // stays only on a Section C card that shows a glossary using it.
   it('no stem carries the section instructions, and only a glossary card carries the abbreviations line', () => {
     const RUBRIC = /This examination paper will be graded|All candidates must answer|Attempt all questions/;
     expect(authored.filter(card => card.stem && RUBRIC.test(card.stem)).map(card => card.id)).toEqual([]);
     const abbreviating = authored.filter(card => card.stem?.includes('m. = masculine'));
     expect(abbreviating.every(card => /glossary/i.test(JSON.stringify([card.sourceMaterial, card.additionalSourceMaterials])))).toBe(true);
     expect(abbreviating.length).toBeGreaterThan(0);
-    expect(abbreviating.every(card => ['Q16', 'Q19', 'Q20'].includes(card.section))).toBe(true);
+    expect(abbreviating.filter(card => sectionOf(card) !== 'C').map(card => card.id)).toEqual([]);
   });
 
   // The paper letters its true-or-false lines itself (2026 Q24), and the scheme pays 2 for the first right and 1 for

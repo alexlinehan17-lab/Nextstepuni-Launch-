@@ -5033,4 +5033,2663 @@ export const CARDS: SecCard[] = [
     { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence, refers to an example", marks: 15, contextNote: "15 marks: banded\n15 marks: developed points, supported by very specific/ detailed evidence, refers to an example\n12 marks: good points, supported by some specific/ detailed evidence, refers to an example\n9 marks: explanation of one point, generic evidence, refers to an example\n5 marks: very basic statement, no reasons", permittedMarks: [0,5,9,12,15] },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q1-a", topicId: "jc-classics-4-2", conceptId: "jc-classics-filling-role-god-goddess-above-images",
+    section: "Q1", questionRef: "2024 CL Q1(a)",
+    stem: "Answer the following questions about ancient Greek/ Roman gods and goddesses.",
+    questionText: "Complete the table by filling in the name and role of each god/ goddess in the above images.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "1", kind: "criterion", verbatim: "1. — Athena / Minerva", marks: 1, contextNote: "12 marks: 1 mark each name, 2 marks each role." },
+    { id: "1-2", kind: "criterion", verbatim: "1. — one valid answer, such as: wisdom, war, weaving.", marks: 2, permittedMarks: [0,2] },
+    { id: "2", kind: "criterion", verbatim: "2. — Hades / Pluto", marks: 1 },
+    { id: "2-2", kind: "criterion", verbatim: "2. — one valid answer, such as: underworld, wealth, metal.", marks: 2, permittedMarks: [0,2] },
+    { id: "3", kind: "criterion", verbatim: "3. — Artemis / Diana", marks: 1 },
+    { id: "3-2", kind: "criterion", verbatim: "3. — one valid answer, such as: wild animals, moon, childbirth.", marks: 2, permittedMarks: [0,2] },
+    { id: "4", kind: "criterion", verbatim: "4. — Apollo", marks: 1 },
+    { id: "4-2", kind: "criterion", verbatim: "4. — one valid answer, such as: poetry, medicine, sun.", marks: 2, permittedMarks: [0,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–4",
+          "title": "Four images of ancient Greek and Roman gods and goddesses",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.176,
+                            0.164,
+                            0.806,
+                            0.649
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Image number, name (Greek or Roman), role (god/ goddess of…)",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.091,
+                                  0.673,
+                                  0.916,
+                                  0.862
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q1-b", topicId: "jc-classics-4-2", conceptId: "jc-classics-able-identify-god-goddess-images-1",
+    section: "Q1", questionRef: "2024 CL Q1(b)",
+    stem: "Answer the following questions about ancient Greek/ Roman gods and goddesses.",
+    questionText: "Explain how you were able to identify each god/ goddess in Images 1-4.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "identifies-2-symbols-features", kind: "criterion", verbatim: "identifies 2 symbols/features, or 1 symbol with expansion/explanation", marks: 8, contextNote: "8 marks: 1 -2 marks each explanation, based on amount of information given.\n2 marks: identifies 2 symbols/features, or 1 symbol with expansion/explanation\n1 mark: identifies 1 symbol/feature", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"image-1","verbatim":"Image 1","marks":2,"permittedMarks":[0,1,2]},{"id":"image-2","verbatim":"Image 2","marks":2,"permittedMarks":[0,1,2]},{"id":"image-3","verbatim":"Image 3","marks":2,"permittedMarks":[0,1,2]},{"id":"image-4","verbatim":"Image 4","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–4",
+          "title": "Four images of ancient Greek and Roman gods and goddesses",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.176,
+                            0.164,
+                            0.806,
+                            0.649
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q1-c", topicId: "jc-classics-4-2", conceptId: "jc-classics-roman-next-greek-god-goddess",
+    section: "Q1", questionRef: "2024 CL Q1(c)",
+    stem: "Answer the following questions about ancient Greek/ Roman gods and goddesses.",
+    questionText: "In the table below, write the Roman name next to the Greek name of each god/ goddess.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "aphrodite", kind: "point", verbatim: "Aphrodite — Venus", marks: 2, contextNote: "10 marks: 2 marks each name." },
+    { id: "demeter", kind: "point", verbatim: "Demeter — Ceres", marks: 2 },
+    { id: "hephaestus", kind: "point", verbatim: "Hephaestus — Vulcan", marks: 2 },
+    { id: "poseidon", kind: "point", verbatim: "Poseidon — Neptune", marks: 2 },
+    { id: "zeus", kind: "point", verbatim: "Zeus — Jupiter", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "Greek name, Roman name",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.155,
+                            0.469,
+                            0.845,
+                            0.755
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q10-a", topicId: "jc-classics-6-6", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-about-character-iliad-who-does-not",
+    section: "Q10", questionRef: "2024 CL Q10(a)",
+    questionText: "Write about one character from the Iliad who does not participate in the fighting. In your answer, refer to least one scene from the Iliad which includes this character.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "very-good-account-description", kind: "criterion", verbatim: "very good account/ description/ discussion, supported by at least 3 facts/ details, refers to scene", marks: 14, contextNote: "14 marks: very good account/ description/ discussion, supported by at least 3 facts/ details, refers to scene\n12 marks: good account/ description/ discussion, includes at least 2 facts/ details, refers to scene though slightly inaccurate\n9 marks: good account/ description/ discussion, includes at least 1 facts/ details\n6 marks: very basic or inaccurate account/ description/ discussion, includes at least 1 fact/detail\n3 marks: very basic or inaccurate statement, no details or facts included\n1 mark: name of character only", permittedMarks: [0,1,3,6,9,12,14] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q10-b", topicId: "jc-classics-6-6", conceptId: "jc-classics-have-sympathy-character-part-answer",
+    section: "Q10", questionRef: "2024 CL Q10(b)",
+    stem: "(a) Write about one character from the Iliad who does not participate in the fighting. In your answer, refer to least one scene from the Iliad which includes this character.",
+    questionText: "Do you have sympathy for this character from part (a)? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "very-good-answer-clear", kind: "criterion", verbatim: "very good answer, clear explanation supported by at least 2 points", marks: 6, contextNote: "6 marks: very good answer, clear explanation supported by at least 2 points\n4 marks: good answer, explanation or at least 1 point, lacks clarity\n2 marks: very basic answer, no explanation or points made", permittedMarks: [0,2,4,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q11", topicId: "jc-classics-7-1", conceptId: "jc-classics-map-shows-ancient-city-pompeii-names",
+    section: "Q11", questionRef: "2024 CL Q11",
+    questionText: "Map A shows the ancient city of Pompeii. Write the names of the three types of Roman public spaces identified by the arrows in the Map A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "1", kind: "anyN", verbatim: "1. — forum / 2. — theatre / 3. — amphitheatre", marks: 10, contextNote: "Question 11: 10 marks, (4+3+3, in any order)", group: {"claimMax":3,"perOption":4,"perOptionSteps":[4,3,3],"options":["1. — forum","2. — theatre","3. — amphitheatre"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Map A",
+          "title": "Map A: the ancient city of Pompeii, with three arrows",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.089,
+                            0.144,
+                            0.889,
+                            0.514
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q12", topicId: "jc-classics-7-5", additionalTopicIds: ["jc-classics-7-1"], conceptId: "jc-classics-match-roman-architectural-term-definition-writing",
+    section: "Q12", questionRef: "2024 CL Q12",
+    questionText: "Match each Roman architectural term with its definition by writing the correct letter in each box.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "commemorative-structure-arched-passage", kind: "point", verbatim: "a commemorative structure with an arched passage way — (c)", marks: 3, contextNote: "Question 12: 12 marks, 4 x 3 marks" },
+    { id: "bathhouse", kind: "point", verbatim: "bathhouse — (a)", marks: 3 },
+    { id: "structure-transporting-water", kind: "point", verbatim: "a structure for transporting water — (d)", marks: 3 },
+    { id: "oblong-shaped-race-track", kind: "point", verbatim: "an oblong shaped race-track — (b)", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Terms and definitions",
+          "title": "The four Roman architectural terms and the four definitions, with a box beside each definition",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.165,
+                            0.758,
+                            0.916,
+                            0.885
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q13-a", topicId: "jc-classics-7-7", conceptId: "jc-classics-person-who-responsible-funding-public-building",
+    section: "Q13", questionRef: "2024 CL Q13(a)",
+    questionText: "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "person", kind: "criterion", verbatim: "Name of person — 3 marks name", marks: 3, contextNote: "• 3 marks name and 3 marks building, structure, or space.", permittedMarks: [0,3] },
+    { id: "public-building-structure-space", kind: "criterion", verbatim: "Name of public building, structure or space — 3 marks building, structure, or space.", marks: 3, permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q13-b", topicId: "jc-classics-7-7", conceptId: "jc-classics-person-decided-fund-building-project-named",
+    section: "Q13", questionRef: "2024 CL Q13(b)",
+    stem: "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.",
+    questionText: "Explain why this person decided to fund this building project named in part (a).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "very good explanation, includes at least 3 reasons with some key facts/ details", marks: 14, contextNote: "14 marks: very good explanation, includes at least 3 reasons with some key facts/ details\n10 marks: good explanation, includes at least 2 reasons with some key facts/ details\n6 marks: basic or inaccurate explanation, includes at least 1 correct fact/ detail\n3 marks: very basic or inaccurate statement, no reference to facts or details", permittedMarks: [0,3,6,10,14] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q13-c", topicId: "jc-classics-7-3", additionalTopicIds: ["jc-classics-7-2"], conceptId: "jc-classics-took-place-public-building-structure-space",
+    section: "Q13", questionRef: "2024 CL Q13(c)",
+    stem: "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome.",
+    questionText: "Describe what took place in the public building, structure or space named in part (a).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "very-good-description-including", kind: "criterion", verbatim: "very good description, including at least 3 correct activities with some facts/ details/ key terms", marks: 14, contextNote: "14 marks: very good description, including at least 3 correct activities with some facts/ details/ key terms\n10 marks: good description, includes at least 2 correct activities with some facts/ details/ key terms\n6 marks: basic or inaccurate description of what took place, includes at least 1 correct fact/ detail\n3 marks: very basic or inaccurate statement, no reference to facts or details", permittedMarks: [0,3,6,10,14] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q14-a", topicId: "jc-classics-7-8", conceptId: "jc-classics-public-building-local-area-has-features",
+    section: "Q14", questionRef: "2024 CL Q14(a)",
+    questionText: "Name a public building in your local area that has features of Roman architecture.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "valid-public-building-ireland", kind: "criterion", verbatim: "Any valid public building in Ireland (i.e. not someone’s home)", marks: 2, permittedMarks: [0,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q14-b", topicId: "jc-classics-7-8", additionalTopicIds: ["jc-classics-7-5"], conceptId: "jc-classics-architectural-features-building-named-part",
+    section: "Q14", questionRef: "2024 CL Q14(b)",
+    stem: "(a) Name a public building in your local area that has features of Roman architecture.",
+    questionText: "(b) Describe two architectural features of the building named in part (a).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "2-correct-architectural-feature", kind: "criterion", verbatim: "2 marks each correct name of architectural feature", marks: 4, contextNote: "Name:", permittedMarks: [0,2,4], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":2,"permittedMarks":[0,2]},{"id":"feature-2","verbatim":"Feature 2","marks":2,"permittedMarks":[0,2]}] },
+    { id: "3-2-accurate-points", kind: "criterion", verbatim: "3 marks – 2 accurate points about the appearance or function of the feature", marks: 6, contextNote: "Description:\n• 3 marks – 2 accurate points about the appearance or function of the feature\n• 1 marks – 1 accurate points about the appearance or function of the feature", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"description-1","verbatim":"Description 1","marks":3,"permittedMarks":[0,1,3]},{"id":"description-2","verbatim":"Description 2","marks":3,"permittedMarks":[0,1,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q14-c", topicId: "jc-classics-7-8", additionalTopicIds: ["jc-classics-7-6"], conceptId: "jc-classics-building-ireland-made-features-roman-architecture",
+    section: "Q14", questionRef: "2024 CL Q14(c)",
+    stem: "(a) Name a public building in your local area that has features of Roman architecture.",
+    questionText: "(c) Why do you think that this building in Ireland was made with features of Roman architecture? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "very-good-analysis-supported", kind: "criterion", verbatim: "very good analysis, supported or developed with at least 2-3 points/ examples which refer to the building from part a.", marks: 12, contextNote: "12 marks: very good analysis, supported or developed with at least 2-3 points/ examples which refer to the building from part a.\n8 marks: good analysis, includes some points/ examples (at least 1-2) which refer to the building from part a.\n5 marks: very basic analysis; no specific reference to a feature from the building in part a; no description of a specific feature; does not provide enough detail about the building in part a.\n1 mark: very basic statement; no specific reference to the building chosen in part a; mostly incorrect", permittedMarks: [0,1,5,8,12] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q15-a-b-c-d", topicId: "jc-classics-8-1", additionalTopicIds: ["jc-classics-8-5"], conceptId: "jc-classics-identify-correct-translation-famous-latin-quotes",
+    section: "Q15", questionRef: "2024 CL Q15(a)–(d)",
+    questionText: "Identify the correct translation of each of these famous Latin quotes, by placing a tick (✓) in the correct box. Tick one box only in each case.\n(a) carpe diem\nseize the day; do it tomorrow; on this day.\n(b) pānem et circēnsēs\nand peace be with you; pain or suffering; bread and circuses.\n(c) omnia mūtantur\nall things change; nothing changes; everyone is a mutant.\n(d) vēnī, vīdī, vīcī\nwe came, we saw, we conquered; he will come, he will see, he will conquer; I came, I saw, I conquered.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "carpe-diem", kind: "point", verbatim: "carpe diem — seize the day", marks: 2, contextNote: "Question 15: 8 marks (4 x 2 marks)" },
+    { id: "p-nem-et-circ", kind: "point", verbatim: "pānem et circēnsēs — bread and circuses", marks: 2 },
+    { id: "omnia-m-tantur", kind: "point", verbatim: "omnia mūtantur — all things change", marks: 2 },
+    { id: "v-n-v-d", kind: "point", verbatim: "vēnī, vīdī, vīcī — I came, I saw, I conquered", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q16-a", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-many-words-sentence-english-words-derive",
+    section: "Q16", questionRef: "2024 CL Q16(a)",
+    questionText: "(a) Many words in Sentence A below are English words which derive from Latin words. Choose two English words from Sentence A and explain how the meaning of each English word relates to its Latin derivative. An example is shown below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "3-correct-latin-word", kind: "criterion", verbatim: "3 marks for a correct Latin word", marks: 6, contextNote: "(a) 14 marks (2 x 7 marks)\n• 3 marks for a correct Latin word\n• No marks awarded if the word does not come from Sentence A", permittedMarks: [0,3,6], parts: [{"id":"latin word-1","verbatim":"Latin word 1","marks":3,"permittedMarks":[0,3]},{"id":"latin word-2","verbatim":"Latin word 2","marks":3,"permittedMarks":[0,3]}] },
+    { id: "2-meaning-english-word", kind: "criterion", verbatim: "2 marks meaning of English word", marks: 4, contextNote: "• 4 marks for explanation: 2 marks meaning of English word + 2 marks meaning of Latin word", permittedMarks: [0,2,4], parts: [{"id":"english meaning-1","verbatim":"English meaning 1","marks":2,"permittedMarks":[0,2]},{"id":"english meaning-2","verbatim":"English meaning 2","marks":2,"permittedMarks":[0,2]}] },
+    { id: "2-meaning-latin-word", kind: "criterion", verbatim: "2 marks meaning of Latin word", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"latin meaning-1","verbatim":"Latin meaning 1","marks":2,"permittedMarks":[0,2]},{"id":"latin meaning-2","verbatim":"Latin meaning 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentence A",
+          "title": "Sentence A and the worked example",
+          "pages": [
+                28
+          ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.916,
+                            0.304
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q16-b", topicId: "jc-classics-8-15", conceptId: "jc-classics-has-study-latin-taught-about-other",
+    section: "Q16", questionRef: "2024 CL Q16(b)",
+    questionText: "What has your study of Latin taught you about any other language you know? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "good-answer-includes-specific", kind: "criterion", verbatim: "good answer which includes a specific detail", marks: 4, contextNote: "(b) 4 marks: good answer which includes a specific detail\n2 marks: answer lacks detail", permittedMarks: [0,2,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q17", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-5-1"], conceptId: "jc-classics-match-images-different-people-roman-world",
+    section: "Q17", questionRef: "2024 CL Q17",
+    questionText: "Match the images of different people in the Roman world to their descriptions below.\nWrite the number of the image in the box beside its description.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "l-d-sunt-puer", kind: "point", verbatim: "in lūdō sunt puerī parvī. magistrum audiunt. magister est Graecus et bene docet. — 3", marks: 4, contextNote: "Question 17: 20 marks (5 x 4 marks)" },
+    { id: "sum-m-les-r", kind: "point", verbatim: "sum mīles Rōmānus. ego scūtum et gladium habeō. necesse erit mihi contrā hostēs pugnāre. — 5", marks: 4 },
+    { id: "templ-sunt-multae-f", kind: "point", verbatim: "in templō sunt multae fēminae. sacrum ignem cūstōdiunt quod eae sunt sacerdōtēs deae Vestae. — 1", marks: 4 },
+    { id: "sum-servus-lab-r", kind: "point", verbatim: "sum servus. labōrō in vīllā. nocte vīnum dominae et amīcīs dō. cēnant dum ego serviō. — 2", marks: 4 },
+    { id: "lab-r-urbe-ego", kind: "point", verbatim: "labōrō in urbe. ego multum pānem cīvibus Rōmānīs parō. necesse est mihi cotidiē ignem facere. — 4", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–5",
+          "title": "The five numbered images of people in the Roman world",
+          "pages": [
+                29
+          ],
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0.074,
+                            0.133,
+                            0.927,
+                            0.463
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Descriptions",
+                "title": "The five descriptions printed with Question 17, with a box beside each",
+                "pages": [
+                      29
+                ],
+                "regions": [
+                      {
+                            "p": 29,
+                            "r": [
+                                  0.089,
+                                  0.485,
+                                  0.9,
+                                  0.858
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q18-a-b-c-d-e", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-choose-correct-translation-words-bold-placing",
+    section: "Q18", questionRef: "2024 CL Q18(a)–(e)",
+    stem: "The following sentences are about the goddess Venus.",
+    questionText: "Choose the correct translation of the words in bold by placing a tick (✓) in the correct box. Tick one box only in each case.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "venus-est-dea-quam", kind: "point", verbatim: "Venus est dea, quam Rōmānī amant. — whom the Romans love", marks: 4, contextNote: "Question 18: 20 marks (5 x 4 marks)" },
+    { id: "venus-erat-pulcherrima-de", kind: "point", verbatim: "Venus erat pulcherrima deārum. — the most beautiful", marks: 4 },
+    { id: "r-m-n-templum", kind: "point", verbatim: "Rōmānī templum deae aedificāvērunt. — a temple for the goddess", marks: 4 },
+    { id: "aedifici-erat-magna-statua", kind: "point", verbatim: "in aedificiō erat magna statua Veneris. — in the building", marks: 4 },
+    { id: "fest-n-t-ad", kind: "point", verbatim: "“festīnātē ad āram,” sacerdōs ante sacrificium iussit. — hurry", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentences",
+          "title": "The five sentences of Question 18, with the words to translate in bold and the three translations offered for each",
+          "pages": [
+                30
+          ],
+          "regions": [
+                {
+                      "p": 30,
+                      "r": [
+                            0.089,
+                            0.148,
+                            0.504,
+                            0.264
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0.089,
+                            0.289,
+                            0.504,
+                            0.397
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0.089,
+                            0.428,
+                            0.507,
+                            0.54
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0.089,
+                            0.568,
+                            0.507,
+                            0.682
+                      ]
+                },
+                {
+                      "p": 30,
+                      "r": [
+                            0.089,
+                            0.702,
+                            0.588,
+                            0.81
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q19-a-b-c-d-e", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-identify-correct-option-fill-blank-space",
+    section: "Q19", questionRef: "2024 CL Q19(a)–(e)",
+    stem: "The following sentences describe a typical day in the Roman Forum.",
+    questionText: "Identify the correct option to fill the blank space by placing a tick (✓) in the correct box. Tick one box only in each case. Do not write in the blank space.\n(a) mercātōrēs in forum celeriter ___________.\nambulābat; ambulābam; ambulābant.\n(b) puella __________ in tabernā emēbat.\nlibrōrum; librum; librīs.\n(c) nūntius prope templum ___________ stābat.\ningēns; ingenti; ingentis.\n(d) dominus pecūniam _________ dedit.\nfīlium; fīlius; fīliō.\n(e) sī imperātor adveniet, magna turba _____________.\nerit; est; erant.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "merc-t-r-s", kind: "point", verbatim: "mercātōrēs in forum celeriter ___________. — ambulābant", marks: 3, contextNote: "Question 19: 15 marks (5 x 3 marks)" },
+    { id: "puella-tabern-em-bat", kind: "point", verbatim: "puella __________ in tabernā emēbat. — librum", marks: 3 },
+    { id: "n-ntius-prope-templum", kind: "point", verbatim: "nūntius prope templum ___________ stābat. — ingēns", marks: 3 },
+    { id: "dominus-pec-niam-dedit", kind: "point", verbatim: "dominus pecūniam _________ dedit. — fīliō", marks: 3 },
+    { id: "s-imper-tor-adveniet", kind: "point", verbatim: "sī imperātor adveniet, magna turba _____________. — erit", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q2-a", topicId: "jc-classics-4-8", conceptId: "jc-classics-based-start-passage-brief-description-echo",
+    section: "Q2", questionRef: "2024 CL Q2(a)",
+    stem: "Read this passage about the myth of Echo and Narcissus and answer the questions below.",
+    questionText: "Based on the start of this passage, give a brief description of Echo.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "3-valid-points-descriptions", kind: "criterion", verbatim: "3 valid points/descriptions based on text", marks: 3, contextNote: "3 marks: 3 valid points/descriptions based on text\n2 marks: 2 valid points/descriptions based on text\n1 mark: 1 valid points/description based on text", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The myth of Echo and Narcissus",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.089,
+                            0.124,
+                            0.912,
+                            0.486
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q2-b", topicId: "jc-classics-4-8", conceptId: "jc-classics-hera-punished-echo",
+    section: "Q2", questionRef: "2024 CL Q2(b)",
+    stem: "Read this passage about the myth of Echo and Narcissus and answer the questions below.",
+    questionText: "Explain how Hera punished Echo.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "2-2", kind: "anyN", verbatim: "2 marks: any 2 of the following:", marks: 2, contextNote: "• 2 marks: any 2 of the following:\n• 1 mark: any 1 of the following:\n• Hera cursed Echo\n• Hera took away Echo’s talents/voice\n• Echo was only able to repeat the words of others", group: {"claimMax":2,"perOption":1,"options":["Hera cursed Echo","Hera took away Echo’s talents/voice","Echo was only able to repeat the words of others","Opinion about why Hera’s actions were bad"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The myth of Echo and Narcissus",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.089,
+                            0.124,
+                            0.912,
+                            0.486
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q2-c", topicId: "jc-classics-4-8", conceptId: "jc-classics-did-echo-run-away-cave-happened",
+    section: "Q2", questionRef: "2024 CL Q2(c)",
+    stem: "Read this passage about the myth of Echo and Narcissus and answer the questions below.",
+    questionText: "Why did Echo run away to the cave and what happened to her there?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "sad-about-narcissus-rejection", kind: "point", verbatim: "sad about Narcissus’ rejection", marks: 2, contextNote: "• 2 marks ‘sad about Narcissus’ rejection’ + 1 mark ‘fades away to only a voice’" },
+    { id: "fades-away-only-voice", kind: "point", verbatim: "fades away to only a voice", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The myth of Echo and Narcissus",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.089,
+                            0.124,
+                            0.912,
+                            0.486
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q2-d", topicId: "jc-classics-4-2", additionalTopicIds: ["jc-classics-4-1"], conceptId: "jc-classics-image-painting-echo-narcissus-cupid-artist",
+    section: "Q2", questionRef: "2024 CL Q2(d)",
+    stem: "Read this passage about the myth of Echo and Narcissus and answer the questions below.",
+    questionText: "Image A is a painting of Echo, Narcissus and Cupid. Do you think that the artist has done a good job of portraying Echo and Narcissus? Explain your answer with reference to details from both the image and the passage. This question continues on the next page.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "discusses-portrayal-echo-narcissus", kind: "criterion", verbatim: "Discusses portrayal of Echo and Narcissus, one detail from image and passage.", marks: 6, contextNote: "6 marks: Discusses portrayal of Echo and Narcissus, one detail from image and passage.\n4 marks: Discusses portrayal of Echo and/or Narcissus, one detail from image and/or passage.\n2 marks: Discusses portrayal of Echo and/or Narcissus", permittedMarks: [0,2,4,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The myth of Echo and Narcissus",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.089,
+                            0.124,
+                            0.912,
+                            0.486
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image A",
+                "title": "Image A: Echo, Narcissus and Cupid",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.176,
+                                  0.489,
+                                  0.823,
+                                  0.867
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q2-e", topicId: "jc-classics-4-10", conceptId: "jc-classics-vanity-narcissus-gives-us-english-word",
+    section: "Q2", questionRef: "2024 CL Q2(e)",
+    stem: "Read this passage about the myth of Echo and Narcissus and answer the questions below.",
+    questionText: "The vanity of Narcissus gives us the English word ‘narcissist’, meaning somebody who is very vain and self-obsessed. Choose two other expressions which come from other myths and explain their meaning.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "1-e-g-achilles", kind: "anyN", verbatim: "1 mark for name of each (e.g. Achilles’ heel; sword of Damocles; Pandora’s box; Herculean strength/effort; Arachnid; Echo; “Don’t fly too close to the sun”)", marks: 2, contextNote: "Expression:", openList: true, group: {"claimMax":2,"perOption":1,"options":["Achilles’ heel","sword of Damocles","Pandora’s box","Herculean strength/effort","Arachnid","Echo","“Don’t fly too close to the sun”"]} },
+    { id: "detailed-description", kind: "criterion", verbatim: "detailed description", marks: 4, contextNote: "Explanation:\n• 2 marks: detailed description\n• 1 mark: basic description\n• No marks awarded for words that do not come from an ancient Greek or Roman myth.", permittedMarks: [0,1,2,3,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q2-f", topicId: "jc-classics-4-4", additionalTopicIds: ["jc-classics-4-6"], conceptId: "jc-classics-myth-echo-narcissus-explains-origin-echo",
+    section: "Q2", questionRef: "2024 CL Q2(f)",
+    stem: "Read this passage about the myth of Echo and Narcissus and answer the questions below.",
+    questionText: "This myth of Echo and Narcissus explains the origin of an echo. Summarise another ancient Greek/ Roman myth which explains how something was first created or got its name.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "very-good-summary-includes", kind: "criterion", verbatim: "very good summary, includes details of how something was first created/ got its name", marks: 10, contextNote: "10 marks: very good summary, includes details of how something was first created/ got its name\n7 marks: good summary, may be lacking in some details\n4 marks: very basic or inaccurate summary, lacking in details\n2 marks: provides name of the myth but no details or an accurate summary of a myth that is not relevant", permittedMarks: [0,2,4,7,10] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q20-a", topicId: "jc-classics-8-3", conceptId: "jc-classics-who-did-octavian-defeat-battle",
+    section: "Q20", questionRef: "2024 CL Q20(a)",
+    stem: "Read the passage below and answer the following questions in English. This passage describes a humorous event in the Forum between a salesman and Octavian, the first emperor of Rome.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "Who did Octavian defeat in battle?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "antony", kind: "point", verbatim: "Antony", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(a) 2 marks: Antony" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Octavian and the crows, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.089,
+                            0.333,
+                            0.916,
+                            0.772
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q20-b", topicId: "jc-classics-8-3", conceptId: "jc-classics-where-old-man-standing-when-octavian",
+    section: "Q20", questionRef: "2024 CL Q20(b)",
+    stem: "Read the passage below and answer the following questions in English. This passage describes a humorous event in the Forum between a salesman and Octavian, the first emperor of Rome.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "Where was the old man standing when Octavian saw him?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "road", kind: "criterion", verbatim: "in the road", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(b) 2 marks: in the road; in the forum (1 mark)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Octavian and the crows, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.089,
+                            0.333,
+                            0.916,
+                            0.772
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q20-c", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-first-crow",
+    section: "Q20", questionRef: "2024 CL Q20(c)",
+    stem: "Read the passage below and answer the following questions in English. This passage describes a humorous event in the Forum between a salesman and Octavian, the first emperor of Rome.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "What did the first crow do?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "crow-greeted-octavian", kind: "point", verbatim: "The crow greeted Octavian", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(c) 4 marks: The crow greeted Octavian (2) as general/emperor (1) and winner (1)." },
+    { id: "as-general-emperor", kind: "point", verbatim: "as general/emperor", marks: 1 },
+    { id: "winner", kind: "point", verbatim: "winner", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Octavian and the crows, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.089,
+                            0.333,
+                            0.916,
+                            0.772
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q20-d", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-octavian-react-first-crow",
+    section: "Q20", questionRef: "2024 CL Q20(d)",
+    stem: "Read the passage below and answer the following questions in English. This passage describes a humorous event in the Forum between a salesman and Octavian, the first emperor of Rome.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "How did Octavian react to the first crow?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "octavian-laughed-smiled", kind: "point", verbatim: "Octavian laughed/smiled", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(d) 3 marks: Octavian laughed/smiled (2) and wanted to buy the crow (1)." },
+    { id: "wanted-buy-crow", kind: "point", verbatim: "wanted to buy the crow", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Octavian and the crows, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.089,
+                            0.333,
+                            0.916,
+                            0.772
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q20-e", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-old-man-reply",
+    section: "Q20", questionRef: "2024 CL Q20(e)",
+    stem: "Read the passage below and answer the following questions in English. This passage describes a humorous event in the Forum between a salesman and Octavian, the first emperor of Rome.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "What did the old man reply?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "i-will-sell-it", kind: "criterion", verbatim: "I will sell it.", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(e) 3 marks: I will sell it. ; the old man agrees with what Octavian says (1 mark)", permittedMarks: [0,1,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Octavian and the crows, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.089,
+                            0.333,
+                            0.916,
+                            0.772
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q20-f", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-slave-tell-octavian",
+    section: "Q20", questionRef: "2024 CL Q20(f)",
+    stem: "Read the passage below and answer the following questions in English. This passage describes a humorous event in the Forum between a salesman and Octavian, the first emperor of Rome.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "What did the slave tell Octavian?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "slave-told-octavian-old", kind: "point", verbatim: "The slave told Octavian that the old man had", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(f) 4 marks: The slave told Octavian that the old man had (2) another crow (2)." },
+    { id: "another-crow", kind: "point", verbatim: "another crow", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Octavian and the crows, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.089,
+                            0.333,
+                            0.916,
+                            0.772
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q20-g", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-old-man-perterritus-answer",
+    section: "Q20", questionRef: "2024 CL Q20(g)",
+    stem: "Read the passage below and answer the following questions in English. This passage describes a humorous event in the Forum between a salesman and Octavian, the first emperor of Rome.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "Why do you think that the old man was ‘perterritus’? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "explains", kind: "anyN", verbatim: "Explains two of the following:", marks: 7, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(g) 7 marks (4 + 3):", group: {"claimMax":2,"perOption":4,"perOptionSteps":[4,3],"options":["Shows understanding of what the second crow says","Octavian would be angry because of what the crow said","Antony was his enemy","Octavian would think that the old man/second crow had just insulted him","Octavian would think that the old man wasn’t genuine before / had swindled him","The old man thought he would be punished"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Octavian and the crows, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.089,
+                            0.333,
+                            0.916,
+                            0.772
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q20-h", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-old-man-laetissimus-when-he-left",
+    section: "Q20", questionRef: "2024 CL Q20(h)",
+    stem: "Read the passage below and answer the following questions in English. This passage describes a humorous event in the Forum between a salesman and Octavian, the first emperor of Rome.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "Why do you think that the old man was ‘laetissimus’ when he left? Give two reasons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "anyN", kind: "anyN", verbatim: "Any two of the following", marks: 8, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(h) 8 marks (4 + 4)", group: {"claimMax":2,"perOption":4,"options":["Octavian laughed at what the second crow said; he had made the emperor happy","Octavian bought the second crow / both of his crows","Octavian gave him a lot of money","The old man thought he would be punished but wasn’t"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Octavian and the crows, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.089,
+                            0.333,
+                            0.916,
+                            0.772
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q21-a-i-iv", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-5"], conceptId: "jc-classics-choose-correct-translation-grammatical-description-words",
+    section: "Q21", questionRef: "2024 CL Q21(a)(i)–(iv)",
+    stem: "Read the sentences and passage below, which tell the fable of a stag and his antlers.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(a) Choose the correct translation or grammatical description of the words in bold below by placing a tick (✓) in the correct box. Tick one box only in each case.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "cervus-ad-fontem-stat", kind: "point", verbatim: "cervus ad fontem stat et aquam bibit. — preposition with accusative", marks: 3, contextNote: "(a) 12 marks (4 x 3 marks)" },
+    { id: "dum-bibit-aqu-effigiem", kind: "point", verbatim: "dum bibit, in aquā effigiem suam videt. — present tense", marks: 3 },
+    { id: "cr-ra-parva-n", kind: "point", verbatim: "crūra parva nōn amat sed magna cornua laudat. — accusative plural", marks: 3 },
+    { id: "subit-vir-adsunt-et", kind: "point", verbatim: "subitō virī adsunt et bēstiam captāre volunt. — they want to capture the wild animal", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentences",
+          "title": "The four sentences of part (a), with the words in bold and the three choices offered for each",
+          "pages": [
+                34,
+                35
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.134,
+                            0.371,
+                            0.655,
+                            0.485
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0.134,
+                            0.508,
+                            0.655,
+                            0.622
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0.134,
+                            0.654,
+                            0.655,
+                            0.77
+                      ]
+                },
+                {
+                      "p": 35,
+                      "r": [
+                            0.134,
+                            0.064,
+                            0.672,
+                            0.188
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Glossary",
+                "title": "The vocabulary glossary for part (a)",
+                "pages": [
+                      34
+                ],
+                "regions": [
+                      {
+                            "p": 34,
+                            "r": [
+                                  0.082,
+                                  0.784,
+                                  0.89,
+                                  0.867
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q21-b", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-continues-story-part",
+    section: "Q21", questionRef: "2024 CL Q21(b)",
+    stem: "Read the sentences and passage below, which tell the fable of a stag and his antlers.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(b) Translate the following passage, which continues the story from part (a).\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 38,
+    rows: [
+    { id: "vir-curr-bant", kind: "criterion", verbatim: "virī … currēbant.", marks: 7, contextNote: "(b) 38 marks\nCandidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks per significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation\nTranslation of Latin into English\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative, genitive or ablative case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "cervus-f-cit", kind: "criterion", verbatim: "cervus … fēcit.", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "subito-retin-bant", kind: "criterion", verbatim: "subito … retinēbant.", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "cervus-sum", kind: "criterion", verbatim: "cervus … sum!", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "lim-serv-v-runt", kind: "criterion", verbatim: "ōlim … servāvērunt.”", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage to translate, with its glossary",
+          "pages": [
+                35
+          ],
+          "regions": [
+                {
+                      "p": 35,
+                      "r": [
+                            0.089,
+                            0.261,
+                            0.912,
+                            0.467
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q22-a-i-iv", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-lepid-nae-noun-dative-singular",
+    section: "Q22", questionRef: "2024 CL Q22(a)(i)–(iv)",
+    stem: "Answer the following questions about Text A, which is from a letter found in the Roman fort of Vindolanda. All underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(a) Read the following grammatical statements about words in Text A. Place a tick (✓) in the box to indicate whether each statement is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "lepid-nae-noun-dative", kind: "point", verbatim: "Lepidīnae is a noun in the dative singular. — True", marks: 2, contextNote: "(a) 8 marks (4 x 2 marks)" },
+    { id: "n-t-lem-meum", kind: "point", verbatim: "nātālem and meum are the same gender, number and case. — True", marks: 2 },
+    { id: "sp-r-b-imperfect", kind: "point", verbatim: "spērābō is in the imperfect tense. — False", marks: 2 },
+    { id: "c-rissima-verb-first", kind: "point", verbatim: "cārissima is a verb in the first-person plural. — False", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A: an invitation written by Claudia Severa to her sister Sulpicia Lepidina, with its glossary",
+          "pages": [
+                36
+          ],
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0.089,
+                            0.157,
+                            0.921,
+                            0.341
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Statements",
+                "title": "The four grammatical statements, with a True and a False box beside each",
+                "pages": [
+                      36
+                ],
+                "regions": [
+                      {
+                            "p": 36,
+                            "r": [
+                                  0.134,
+                                  0.404,
+                                  0.874,
+                                  0.596
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q22-b", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-sentence-taken-text",
+    section: "Q22", questionRef: "2024 CL Q22(b)",
+    stem: "Answer the following questions about Text A, which is from a letter found in the Roman fort of Vindolanda. All underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(b) Translate the following sentence, which is taken from Text A.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "1-iii-d-s", kind: "criterion", verbatim: "1 mark for III Īdūs Septembrēs and diem nātālem, and then 1 mark for every other word.", marks: 8, contextNote: "(b) 8 marks\nCandidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks for significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation\nTranslation of Latin into English\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative, genitive or ablative case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Sentence",
+          "title": "The sentence to translate, with its glossary",
+          "pages": [
+                37
+          ],
+          "regions": [
+                {
+                      "p": 37,
+                      "r": [
+                            0.089,
+                            0.128,
+                            0.924,
+                            0.223
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q23", topicId: "jc-classics-8-16", conceptId: "jc-classics-match-english-dinosaur-corresponding-ancient-greek",
+    section: "Q23", questionRef: "2024 CL Q23",
+    questionText: "Match each English dinosaur name to its corresponding Ancient Greek transliteration by writing the correct letter into each box.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "point", kind: "point", verbatim: "βραχιοσαυρος — (d)", marks: 1, contextNote: "Question 23: 6 marks (6 x 1 marks)" },
+    { id: "point-2", kind: "point", verbatim: "πτεροδακτυλος — (e)", marks: 1 },
+    { id: "point-3", kind: "point", verbatim: "βροντοσαυρος — (f)", marks: 1 },
+    { id: "point-4", kind: "point", verbatim: "στεγοσαυρος — (b)", marks: 1 },
+    { id: "point-5", kind: "point", verbatim: "τυραννοσαυρος — (c)", marks: 1 },
+    { id: "point-6", kind: "point", verbatim: "διπλοδοκος — (a)", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Names",
+          "title": "The six English dinosaur names and the six Ancient Greek words, with a box beside each Greek word",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.16,
+                            0.178,
+                            0.659,
+                            0.375
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q24-a", topicId: "jc-classics-8-16", conceptId: "jc-classics-choose-ancient-greek-word-box-1",
+    section: "Q24", questionRef: "2024 CL Q24(a)",
+    stem: "Complete questions (a), (b) and (c) using the Ancient Greek words in Box 1.",
+    questionText: "Choose one Ancient Greek word from Box 1 and write down one English word that derives from it.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "correct-english-word", kind: "point", verbatim: "correct English word", marks: 4, contextNote: "Question 24: 18 marks\nNo marks awarded if the word is not from Box 1\n(a) 4 marks for correct English word" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Box 1",
+          "title": "Box 1: twelve Ancient Greek words with their meanings, under the line that forbids using an English word twice",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.087,
+                            0.447,
+                            0.902,
+                            0.557
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q24-b", topicId: "jc-classics-8-16", conceptId: "jc-classics-choose-another-ancient-greek-word-box",
+    section: "Q24", questionRef: "2024 CL Q24(b)",
+    stem: "Complete questions (a), (b) and (c) using the Ancient Greek words in Box 1.\n(a) Choose one Ancient Greek word from Box 1 and write down one English word that derives from it.",
+    questionText: "(b) Choose another Ancient Greek word from Box 1 and write down one English word that derives from it.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "correct-english-word", kind: "criterion", verbatim: "correct English word", marks: 4, contextNote: "No marks awarded if the word is not from Box 1\n(b) 4 marks for correct English word\n1 mark if English word is correct and it is same Greek word from answer (a)", permittedMarks: [0,1,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Box 1",
+          "title": "Box 1: twelve Ancient Greek words with their meanings, under the line that forbids using an English word twice",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.087,
+                            0.447,
+                            0.902,
+                            0.557
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q24-c", topicId: "jc-classics-8-16", conceptId: "jc-classics-english-word-derives-combination-ancient-greek",
+    section: "Q24", questionRef: "2024 CL Q24(c)",
+    stem: "Complete questions (a), (b) and (c) using the Ancient Greek words in Box 1.",
+    questionText: "Write down one English word that derives from a combination of two Ancient Greek words in Box 1.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "correct-english-word", kind: "criterion", verbatim: "correct English word", marks: 6, contextNote: "No marks awarded if the word is not from Box 1\n(c) 6 marks for correct English word\n2 marks if only one Greek word is correct.", permittedMarks: [0,2,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Box 1",
+          "title": "Box 1: twelve Ancient Greek words with their meanings, under the line that forbids using an English word twice",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.087,
+                            0.447,
+                            0.902,
+                            0.557
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q24-d", topicId: "jc-classics-8-15", conceptId: "jc-classics-has-study-ancient-greek-taught-about",
+    section: "Q24", questionRef: "2024 CL Q24(d)",
+    questionText: "What has your study of Ancient Greek taught you about any other language you know? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "good-answer-includes-specific", kind: "criterion", verbatim: "good answer which includes a specific detail", marks: 4, contextNote: "(d) 4 marks: good answer which includes a specific detail\n2 marks: answer lacks detail", permittedMarks: [0,2,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q25", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-5-2"], conceptId: "jc-classics-match-scenes-daily-life-athens-their",
+    section: "Q25", questionRef: "2024 CL Q25",
+    questionText: "Match the following scenes from daily life in Athens to their descriptions below.\nWrite the number of the image in the box beside its description.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "point", kind: "point", verbatim: "οἱ πολλοι, οἱ πολιται τε και οἱ δουλοι και αἱ γυναικες, δια της ἀγορας βαινουσιν. — 2", marks: 5, contextNote: "Question 25: 20 marks (4 x 5 marks)" },
+    { id: "point-2", kind: "point", verbatim: "οἱ Ἀθηναιοι νεανιαι την μουσικην του ποιητου ἀκουουσιν. ὁ ποιητης καλλιστως κιθαριζει. — 3", marks: 5 },
+    { id: "point-3", kind: "point", verbatim: "οἱ ναυται πολλα ἐκ του πλοιου λαμβανουσιν. αὐτους δει παντα προς την ἀγοραν φερειν. — 4", marks: 5 },
+    { id: "point-4", kind: "point", verbatim: "πολλαι αἱ γυναικες ἐν τῃ οἰκιᾳ εἰσιν. ἡ δεσποινα μετα τριων καλων θυγατερων την μουσικην του αὐλου ἀκουει. — 1", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–4",
+          "title": "Four numbered scenes from daily life in Athens",
+          "pages": [
+                39
+          ],
+          "regions": [
+                {
+                      "p": 39,
+                      "r": [
+                            0.151,
+                            0.337,
+                            0.867,
+                            0.675
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Descriptions",
+                "title": "The four descriptions printed with Question 25, with a box beside each",
+                "pages": [
+                      39
+                ],
+                "regions": [
+                      {
+                            "p": 39,
+                            "r": [
+                                  0.086,
+                                  0.677,
+                                  0.941,
+                                  0.888
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q26-a-b-c-d-e", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-",
+    section: "Q26", questionRef: "2024 CL Q26(a)–(e)",
+    stem: "The following sentences are based on the myth of Theseus and the Minotaur.",
+    questionText: "Put a tick (✓) in the box of the correct form needed to complete each sentence below. Tick one box in each case. Do not write in the blank space.\n(a) ὁ Θησευς ἐν ______ μετα του πατρος ἐνοικει.\nἈττικην; Ἀττικῃ; Ἀττικη.\n(b) ὁ Θησευς προς την Κρητην _______ μετα ἑπτα κορων και ἑξ νεανιων.\nἠλθεν; ἠλθον; ἠλθομεν.\n(c) ὁ Μινως τον Θησεα ________ ἀποκτεινειν τον Μινωταυρον.\nἐκελευσε; κελευειν; κελευεσει.\n(d) ἡ Ἀριαδνη ἠν ____ θυγατηρ του Μινωος.\nτην; ἡ; ὁ.\n(e) ὁ Θησευς ἐν τῃ νησῳ την ________ και καλην Ἀριαδνην ἐλειψεν.\nἀνδρειον; ἀνδρεια; ἀνδρειαν.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "point", kind: "point", verbatim: "ὁ Θησευς ἐν ______ μετα του πατρος ἐνοικει. — Ἀττικῃ", marks: 3, contextNote: "Question 26: 15 marks (5 x 3 marks)" },
+    { id: "point-2", kind: "point", verbatim: "ὁ Θησευς προς την Κρητην _______ μετα ἑπτα κορων και ἑξ νεανιων. — ἠλθεν", marks: 3 },
+    { id: "point-3", kind: "point", verbatim: "ὁ Μινως τον Θησεα ________ ἀποκτεινειν τον Μινωταυρον. — ἐκελευσε", marks: 3 },
+    { id: "point-4", kind: "point", verbatim: "ἡ Ἀριαδνη ἠν ____ θυγατηρ του Μινωος. — ἡ", marks: 3 },
+    { id: "point-5", kind: "point", verbatim: "ὁ Θησευς ἐν τῃ νησῳ την ________ και καλην Ἀριαδνην ἐλειψεν. — ἀνδρειαν", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q27-a-b-c-d-e", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-identify-correct-translation-word-phrase-bold",
+    section: "Q27", questionRef: "2024 CL Q27(a)–(e)",
+    stem: "These sentences are about heroes from the Trojan War.",
+    questionText: "Identify the correct translation of the word or phrase in bold in the following sentences by putting a tick (✓) in the correct box. Tick one box only in each case.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "point", kind: "point", verbatim: "ὁ Παρις την Ἑλενην ἀπο της οἰκιας και του ἀνδρος ἐλαβεν. — took", marks: 4, contextNote: "Question 27: 20 marks (5 x 4 marks)" },
+    { id: "point-2", kind: "point", verbatim: "ὁ Πατροκλος, ὁ του Ἀχιλλεως ἑταιρος, ἠν ὁ φιλωτατος ἀνηρ. — a very dear man", marks: 4 },
+    { id: "point-3", kind: "point", verbatim: "“ὠ Ἀχιλλευ, τρεχε εἰς την μαχην,” ὁ Πατροκλος εἰπεν. — run", marks: 4 },
+    { id: "point-4", kind: "point", verbatim: "ἡ του Ἑκτορος γυνη ἠν ἡ Ἀνδρομαχη. — of Hector", marks: 4 },
+    { id: "point-5", kind: "point", verbatim: "ἡ Ἀνδρομαχη εἰπε τῳ Ἑκτορι, “τί λεγεις;” — what", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentences",
+          "title": "The five sentences of Question 27, with the words to translate in bold and the three translations offered for each",
+          "pages": [
+                41
+          ],
+          "regions": [
+                {
+                      "p": 41,
+                      "r": [
+                            0.089,
+                            0.157,
+                            0.635,
+                            0.272
+                      ]
+                },
+                {
+                      "p": 41,
+                      "r": [
+                            0.089,
+                            0.304,
+                            0.665,
+                            0.417
+                      ]
+                },
+                {
+                      "p": 41,
+                      "r": [
+                            0.089,
+                            0.45,
+                            0.669,
+                            0.564
+                      ]
+                },
+                {
+                      "p": 41,
+                      "r": [
+                            0.089,
+                            0.599,
+                            0.622,
+                            0.713
+                      ]
+                },
+                {
+                      "p": 41,
+                      "r": [
+                            0.089,
+                            0.738,
+                            0.622,
+                            0.85
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q28-a-i", topicId: "jc-classics-8-3", conceptId: "jc-classics-where-home-circe-located",
+    section: "Q28", questionRef: "2024 CL Q28(a)(i)",
+    stem: "(a) Read the passage below and answer the following questions in English. This passage is based on a scene from Homer’s Odyssey when the comrades of Odysseus meet the goddess Circe.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "Where was the home of Circe located?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "strange", kind: "point", verbatim: "In a strange", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(i) 3 marks: In a strange (2) woods/ forest (1)" },
+    { id: "woods-forest", kind: "point", verbatim: "woods/ forest", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the comrades of Odysseus and Circe, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.392,
+                            0.916,
+                            0.792
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q28-a-ii", topicId: "jc-classics-8-3", conceptId: "jc-classics-odysseus-comrades-saw-near-house",
+    section: "Q28", questionRef: "2024 CL Q28(a)(ii)",
+    stem: "(a) Read the passage below and answer the following questions in English. This passage is based on a scene from Homer’s Odyssey when the comrades of Odysseus meet the goddess Circe.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "Describe what Odysseus’ comrades saw near the house.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "many-wild-animals", kind: "point", verbatim: "Many wild animals", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(ii) 4 marks: Many wild animals (2), wolves (1) and lions (1)." },
+    { id: "wolves", kind: "point", verbatim: "wolves", marks: 1 },
+    { id: "lions", kind: "point", verbatim: "lions", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the comrades of Odysseus and Circe, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.392,
+                            0.916,
+                            0.792
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q28-a-iii", topicId: "jc-classics-8-3", conceptId: "jc-classics-ow-did-men-react-they-saw",
+    section: "Q28", questionRef: "2024 CL Q28(a)(iii)",
+    stem: "(a) Read the passage below and answer the following questions in English. This passage is based on a scene from Homer’s Odyssey when the comrades of Odysseus meet the goddess Circe.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "Ηow did the men react to what they saw?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "they-become-very-afraid", kind: "point", verbatim: "They become very afraid", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(iii) 4 marks: They become very afraid (2) and run to the house (2)." },
+    { id: "run-house", kind: "point", verbatim: "and run to the house", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the comrades of Odysseus and Circe, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.392,
+                            0.916,
+                            0.792
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q28-a-iv", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-comrades-hear",
+    section: "Q28", questionRef: "2024 CL Q28(a)(iv)",
+    stem: "(a) Read the passage below and answer the following questions in English. This passage is based on a scene from Homer’s Odyssey when the comrades of Odysseus meet the goddess Circe.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "What does one of the comrades hear?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "strange-terrible-noise-circe", kind: "point", verbatim: "A strange/terrible noise; Circe singing.", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(iv) 2 marks: A strange/terrible noise; Circe singing." },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the comrades of Odysseus and Circe, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.392,
+                            0.916,
+                            0.792
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q28-a-v", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-circe-when-men-call",
+    section: "Q28", questionRef: "2024 CL Q28(a)(v)",
+    stem: "(a) Read the passage below and answer the following questions in English. This passage is based on a scene from Homer’s Odyssey when the comrades of Odysseus meet the goddess Circe.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "What does Circe do when the men call for her?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "she-comes-out-house", kind: "point", verbatim: "She comes out of the house", marks: 4, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(v) 6 marks: She comes out of the house (4) and greets them/says friendly words/welcomes them (2)." },
+    { id: "greets-them-says-friendly", kind: "point", verbatim: "and greets them/says friendly words/welcomes them", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the comrades of Odysseus and Circe, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.392,
+                            0.916,
+                            0.792
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q28-a-vi", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-circe-tell-men",
+    section: "Q28", questionRef: "2024 CL Q28(a)(vi)",
+    stem: "(a) Read the passage below and answer the following questions in English. This passage is based on a scene from Homer’s Odyssey when the comrades of Odysseus meet the goddess Circe.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "What does Circe tell the men to do?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "she-tells-them-come", kind: "point", verbatim: "She tells them ‘come inside", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(vi) 4 marks: She tells them ‘come inside (2) my house’ (2)." },
+    { id: "my-house", kind: "point", verbatim: "my house’", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the comrades of Odysseus and Circe, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.392,
+                            0.916,
+                            0.792
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q28-a-vii", topicId: "jc-classics-8-12", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-does-circe-odysseus-men-good-condition",
+    section: "Q28", questionRef: "2024 CL Q28(a)(vii)",
+    stem: "(a) Read the passage below and answer the following questions in English. This passage is based on a scene from Homer’s Odyssey when the comrades of Odysseus meet the goddess Circe.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "Does Circe think that Odysseus’ men are in good condition? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "1-opinion", kind: "criterion", verbatim: "1 mark for opinion", marks: 1, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(vii) 6 marks\n1 mark for opinion\nExplanation\n5 marks for 2 points, e.g., they are suffering, she offers them food, she thinks they are hungry\n3 marks for 1 point", permittedMarks: [0,1] },
+    { id: "5-2-points-e", kind: "criterion", verbatim: "5 marks for 2 points, e.g., they are suffering, she offers them food, she thinks they are hungry", marks: 5, permittedMarks: [0,3,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the comrades of Odysseus and Circe, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.392,
+                            0.916,
+                            0.792
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q28-a-viii", topicId: "jc-classics-8-11", conceptId: "jc-classics-choose-noun-verb-words-passage-identify",
+    section: "Q28", questionRef: "2024 CL Q28(a)(viii)",
+    stem: "(a) Read the passage below and answer the following questions in English. This passage is based on a scene from Homer’s Odyssey when the comrades of Odysseus meet the goddess Circe.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "Choose any noun and any verb from the words in this passage. Identify the gender and case of the noun, and the tense and person of the verb.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "gender", kind: "point", verbatim: "gender", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information, provided it is not contradictory.\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(viii) 10 marks, 5 marks each word\nNoun: 2 marks gender, 3 marks case\nVerb: 3 marks tense, 2 marks person" },
+    { id: "case", kind: "point", verbatim: "case", marks: 3 },
+    { id: "tense", kind: "point", verbatim: "tense", marks: 3 },
+    { id: "person", kind: "point", verbatim: "person", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the comrades of Odysseus and Circe, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.392,
+                            0.916,
+                            0.792
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q28-b", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-continues-story-told-part",
+    section: "Q28", questionRef: "2024 CL Q28(b)",
+    questionText: "(b) Translate the following passage, which continues the story told in part (a).\nThis passage describes Odysseus as he tries to find his comrades near Circe’s house.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 46,
+    rows: [
+    { id: "criterion", kind: "criterion", verbatim: "οἱ ἑταιροι... ἐπιστευον.", marks: 3, contextNote: "(b) 46 marks\nCandidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks per significant word that has been omitted from the translation.\nSentence 3 - ὁ μεν Ὀδυσσευς ... οἱος τ’ἠν. (13 marks) *μεν…δε = 1 mark\nAppendix: Examples of minor and major errors in translation\nTranslation of Ancient Greek into English\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative or genitive case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3] },
+    { id: "criterion-2", kind: "criterion", verbatim: "οἱ γαρ ἀνθρωποι ... ἐγιγνωσκον.", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "criterion-3", kind: "criterion", verbatim: "ὁ μεν Ὀδυσσευς ... οἱος τ’ἠν.", marks: 13, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13] },
+    { id: "criterion-4", kind: "criterion", verbatim: "ἐγγυς... ὑες.", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "criterion-5", kind: "criterion", verbatim: "ἐπει ... ἀκουω.", marks: 13, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13] },
+    { id: "criterion-6", kind: "criterion", verbatim: "ποῦ... καμνετε;”", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Odysseus looking for his comrades, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.302,
+                            0.916,
+                            0.507
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q29-a-i-iv", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-8"], conceptId: "jc-classics-verb-imperfect-tense",
+    section: "Q29", questionRef: "2024 CL Q29(a)(i)–(iv)",
+    stem: "Text A is adapted from Aesop’s fable, The Frogs Ask for a King.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(a) The following grammatical statements relate to the words in Text A. Tick (✓) the box to indicate whether each statement is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "verb-imperfect-tense", kind: "point", verbatim: "ἐπεμψαν is a verb in the imperfect tense. — False", marks: 2, contextNote: "(a) 8 marks (4 x 2 marks)" },
+    { id: "noun-feminine-singular", kind: "point", verbatim: "Δια is a noun that is feminine and singular. — False", marks: 2 },
+    { id: "both-plural-pronouns", kind: "point", verbatim: "αὐτοις and αὐτων are both plural pronouns. — True", marks: 2 },
+    { id: "preposition-followed-genitive-case", kind: "point", verbatim: "εἰς is a preposition that is followed by the genitive case. — False", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A, adapted from Aesop’s fable The Frogs Ask for a King, with its glossary",
+          "pages": [
+                45
+          ],
+          "regions": [
+                {
+                      "p": 45,
+                      "r": [
+                            0.086,
+                            0.145,
+                            0.914,
+                            0.337
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Statements",
+                "title": "The four grammatical statements, with a True and a False box beside each",
+                "pages": [
+                      45
+                ],
+                "regions": [
+                      {
+                            "p": 45,
+                            "r": [
+                                  0.134,
+                                  0.396,
+                                  0.766,
+                                  0.518
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q29-b", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-final-sentence-text",
+    section: "Q29", questionRef: "2024 CL Q29(b)",
+    stem: "Text A is adapted from Aesop’s fable, The Frogs Ask for a King.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(b) Translate the final sentence in Text A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "award-1-per-word", kind: "criterion", verbatim: "Award 1 mark per word when translation is at least synonymous.", marks: 8, contextNote: "(b) 8 marks\nCandidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks for significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation\nTranslation of Ancient Greek into English\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative or genitive case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A, adapted from Aesop’s fable The Frogs Ask for a King, with its glossary",
+          "pages": [
+                45
+          ],
+          "regions": [
+                {
+                      "p": 45,
+                      "r": [
+                            0.086,
+                            0.145,
+                            0.914,
+                            0.337
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Sentence",
+                "title": "The final sentence of Text A, as printed for part (b)",
+                "pages": [
+                      45
+                ],
+                "regions": [
+                      {
+                            "p": 45,
+                            "r": [
+                                  0.202,
+                                  0.564,
+                                  0.833,
+                                  0.59
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q3-a", topicId: "jc-classics-4-6", conceptId: "jc-classics-myths-feature-monster",
+    section: "Q3", questionRef: "2024 CL Q3(a)",
+    stem: "Answer the following questions.",
+    questionText: "Name two myths which feature a monster.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "1-myth-monster", kind: "criterion", verbatim: "1 mark each name of myth and each name of monster.", marks: 4, permittedMarks: [0,1,2,3,4], parts: [{"id":"myth-1","verbatim":"Myth 1","marks":2,"permittedMarks":[0,1,2]},{"id":"myth-2","verbatim":"Myth 2","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q3-b", topicId: "jc-classics-4-6", conceptId: "jc-classics-ancient-greek-roman-myths-often-have",
+    section: "Q3", questionRef: "2024 CL Q3(b)",
+    stem: "Answer the following questions.",
+    questionText: "(b) Why do you think that ancient Greek/ Roman myths often have monsters in them? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "very-good-answer-includes", kind: "criterion", verbatim: "very good answer which includes at least 2 reasons, both with explanations", marks: 6, contextNote: "6 marks: very good answer which includes at least 2 reasons, both with explanations\n4 marks: good answer which includes at least 1 reason with explanation\n2 marks: very basic answer; does not include explanation", permittedMarks: [0,2,4,6] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q3-c", topicId: "jc-classics-4-6", conceptId: "jc-classics-monsters-example-theme-ancient-greek-roman",
+    section: "Q3", questionRef: "2024 CL Q3(c)",
+    stem: "Answer the following questions.",
+    questionText: "Monsters are an example of a theme in ancient Greek/ Roman mythology. Discuss another theme in ancient Greek/ Roman myths. Support your answer with reference to three myths.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "3-myths-very-good", kind: "criterion", verbatim: "3 myths, very good discussion. Includes expansion/elaboration about the theme which is backed up by 3 relevant myths. All 3 myths are supported with evidence.", marks: 20, contextNote: "20 marks: 3 myths, very good discussion. Includes expansion/elaboration about the theme which is backed up by 3 relevant myths. All 3 myths are supported with evidence.\n16 marks: 3 myths, good discussion. Includes 3 relevant myths and connects them to the theme they have chosen. At least 2 myths are supported with evidence\n12 marks: 2 myths, good discussion. Includes 2 relevant myths and connects them to the theme they have chosen. Each myth is supported with evidence.\n6 marks: at least 1 myth, very basic or inaccurate discussion. Includes 1 relevant myth and connects it to the theme they have chosen. Some good details but lacking overall. 1 myth is supported with evidence;\nOR names 3 myths and theme but no discussion/ details/evidence about the myths provided.\n3 marks: names less than 3 things (myths or theme), no discussion/ details", permittedMarks: [0,3,6,12,16,20] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q4-a", topicId: "jc-classics-5-1", additionalTopicIds: ["jc-classics-5-8"], conceptId: "jc-classics-school-teacher-catos-household",
+    section: "Q4", questionRef: "2024 CL Q4(a)",
+    stem: "Read the text below and answer the questions on education in ancient Rome. The text is from a biography of Marcus Cato the Elder, the famous Roman statesman.",
+    questionText: "What was the name of the school-teacher in Cato’s household?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "chilo", kind: "point", verbatim: "Chilo", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text",
+          "title": "Education in Cato’s household, from a biography of Marcus Cato the Elder",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.912,
+                            0.29
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q4-b", topicId: "jc-classics-5-5", additionalTopicIds: ["jc-classics-5-1"], conceptId: "jc-classics-reasons-cato-does-not-want-son",
+    section: "Q4", questionRef: "2024 CL Q4(b)",
+    stem: "Read the text below and answer the questions on education in ancient Rome. The text is from a biography of Marcus Cato the Elder, the famous Roman statesman.",
+    questionText: "Give two reasons why Cato does not want his son to be educated by a slave.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "valid-points-as-noted", kind: "criterion", verbatim: "Any two valid points as noted in the text (2+2)", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":2,"permittedMarks":[0,2]},{"id":"reason-2","verbatim":"Reason 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text",
+          "title": "Education in Cato’s household, from a biography of Marcus Cato the Elder",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.912,
+                            0.29
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q4-c", topicId: "jc-classics-5-1", additionalTopicIds: ["jc-classics-5-8"], conceptId: "jc-classics-subjects-did-catos-son-learn",
+    section: "Q4", questionRef: "2024 CL Q4(c)",
+    stem: "Read the text below and answer the questions on education in ancient Rome. The text is from a biography of Marcus Cato the Elder, the famous Roman statesman.",
+    questionText: "What subjects did Cato’s son learn?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "reading", kind: "point", verbatim: "reading", marks: 1, contextNote: "• 1 mark each: reading, law, gymnastics" },
+    { id: "law", kind: "point", verbatim: "law", marks: 1 },
+    { id: "gymnastics", kind: "point", verbatim: "gymnastics", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text",
+          "title": "Education in Cato’s household, from a biography of Marcus Cato the Elder",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.912,
+                            0.29
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q4-d", topicId: "jc-classics-5-1", conceptId: "jc-classics-roman-statesmen-like-cato-decided-it",
+    section: "Q4", questionRef: "2024 CL Q4(d)",
+    stem: "Read the text below and answer the questions on education in ancient Rome. The text is from a biography of Marcus Cato the Elder, the famous Roman statesman.",
+    questionText: "(d) Why do you think that Roman statesmen like Cato decided it was important for their sons to learn “how to throw a javelin, to fight in armour, to ride and box, to endure both heat and cold, and to swim”? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "very good explanation, includes at least 2 specific details about Roman daily life", marks: 5, contextNote: "5 marks: very good explanation, includes at least 2 specific details about Roman daily life\n3 marks: good explanation, includes at least 1 specific detail about Roman daily life\n1 mark: very basic or inaccurate explanation, no details about Roman daily life mentioned", permittedMarks: [0,1,3,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text",
+          "title": "Education in Cato’s household, from a biography of Marcus Cato the Elder",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.089,
+                            0.135,
+                            0.912,
+                            0.29
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q4-e", topicId: "jc-classics-5-2", additionalTopicIds: ["jc-classics-5-8"], conceptId: "jc-classics-image-identifies-objects-commonly-used-education",
+    section: "Q4", questionRef: "2024 CL Q4(e)",
+    questionText: "Image A identifies two objects commonly used in education in ancient Rome. Give the names of the two objects and explain what they were used for.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "1-cera-wax-tablet", kind: "anyN", verbatim: "1 mark for each name; cera /wax tablet /tabula /wax board and stylus", marks: 2, contextNote: "Name:", group: {"claimMax":2,"perOption":1,"options":["cera /wax tablet /tabula /wax board","stylus"]} },
+    { id: "detailed-answer", kind: "criterion", verbatim: "detailed answer", marks: 4, contextNote: "Explanation:\n• 2 marks: detailed answer\n• 1 mark: basic answer, i.e. “pen”", permittedMarks: [0,1,2,3,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image A",
+          "title": "Image A: two objects used in education in ancient Rome",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.245,
+                            0.065,
+                            0.744,
+                            0.273
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q4-f", topicId: "jc-classics-5-1", conceptId: "jc-classics-ways-education-ireland-today-different-education",
+    section: "Q4", questionRef: "2024 CL Q4(f)",
+    questionText: "Explain two ways in which education in Ireland today is different to education in ancient Greece or Rome.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "good-explanation-difference-includes", kind: "criterion", verbatim: "good explanation of difference, includes details to support answer, clear comparison present", marks: 10, contextNote: "10 marks: 5 marks for each difference.\n5 marks: good explanation of difference, includes details to support answer, clear comparison present\n3 marks: statement of difference with no further explanation/details included; answer may be incorrect or not fully correct; missing key details; no clear comparison\n1 mark: statement about education in Ireland or Greece/Rome with no further details or comparison", permittedMarks: [0,1,2,3,4,5,6,8,10], parts: [{"id":"difference-1","verbatim":"Difference 1","marks":5,"permittedMarks":[0,1,3,5]},{"id":"difference-2","verbatim":"Difference 2","marks":5,"permittedMarks":[0,1,3,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q5-a", topicId: "jc-classics-5-4", conceptId: "jc-classics-imagine-adult-ancient-greece-rome-letter",
+    section: "Q5", questionRef: "2024 CL Q5(a)",
+    stem: "Answer the following questions.",
+    questionText: "(a) Imagine that you are an adult in ancient Greece or Rome. Write a letter to a friend about your occupation. In your letter, describe at least two activities which you carry out.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "2-activities-very-detailed", kind: "criterion", verbatim: "2 activities, very detailed description showing breadth and/or depth of knowledge, includes key terms such as specific tools used, clothing worn, job title, etc", marks: 20, contextNote: "20 marks: 2 activities, very detailed description showing breadth and/or depth of knowledge, includes key terms such as specific tools used, clothing worn, job title, etc\n16 marks: 2 activities, detailed description, includes key terms\n12 marks: 1-2 activities, good description\n6 marks: at least 1 activity, very basic or inaccurate description\nIndicative Content: occupations such as gladiator, teacher, slave, priest/priestess, doctor, musician/actor, athlete, soldier.\n• Gladiator: weapons used, clothing worn, process of getting ready for fight, description of fight – where it takes place, what happens, etc.; type of gladiator\n• Teacher: how they go about teaching students (who, where, what they teach); type of teacher\n• Slave: daily activities required as a slave; type of slave\n• Priest/Priestess: type of pries/priestess, for which deity; rituals performed\n• Doctor: tools used and how treatments are performed\n• Musician/actor: details about practicing for a play/performance, costumes worn\n• Athlete: where they train, details what sport they play, Olympic games, how they get ready for the event; what they do afterwards\n• Soldier: type of soldier; clothing worn; training for battle", permittedMarks: [0,6,12,16,20] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q5-b", topicId: "jc-classics-5-4", additionalTopicIds: ["jc-classics-5-5"], conceptId: "jc-classics-based-answer-part-would-have-enjoyed",
+    section: "Q5", questionRef: "2024 CL Q5(b)",
+    stem: "Answer the following questions.\n(a) Imagine that you are an adult in ancient Greece or Rome. Write a letter to a friend about your occupation. In your letter, describe at least two activities which you carry out.",
+    questionText: "Based on your answer to part (a), do you think that you would have enjoyed doing this kind of work in the ancient world? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "2-3-reasons-supported", kind: "criterion", verbatim: "2-3 reasons, supported or developed with details / evidence", marks: 10, contextNote: "10 marks: 2-3 reasons, supported or developed with details / evidence\n8 marks: 1-2 reasons, supported with 1 detail\n4 marks: at least 1 very basic reason\n1 mark: yes/no answer with no reason", permittedMarks: [0,1,4,8,10] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q6-a", topicId: "jc-classics-5-7", additionalTopicIds: ["jc-classics-5-6"], conceptId: "jc-classics-discuss-topics-relates-daily-life-ancient",
+    section: "Q6", questionRef: "2024 CL Q6(a)",
+    questionText: "Discuss how one of the topics below relates to daily life in an ancient Greek/ Roman home: food; religion; family; slaves.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "very-good-discussion-topic", kind: "criterion", verbatim: "very good discussion of topic with specific details, includes at least 2-3 key terms, relates to daily life in home", marks: 14, contextNote: "14 marks: very good discussion of topic with specific details, includes at least 2-3 key terms, relates to daily life in home\n10 marks: good discussion of topic, some generic details, limited reference to daily life in home, includes at least 1-2 key terms\n6 marks: basic or inaccurate discussion of topic, includes basic reference to the household, includes at least 1 key term\n2 marks: very basic or inaccurate comment; no discussion; no key terms included; does not connect the topic to daily life in the home", permittedMarks: [0,2,6,10,14] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q6-b-i", topicId: "jc-classics-5-3", additionalTopicIds: ["jc-classics-5-10"], conceptId: "jc-classics-description-room-1-room-2-labelled",
+    section: "Q6", questionRef: "2024 CL Q6(b)(i)",
+    questionText: "(b) Image A shows a diagram of a Roman domus.\n(i) Write the name and a description of room 1 and room 2 which are labelled in Image A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "1-atrium-4-formal", kind: "anyN", verbatim: "1: atrium (4 marks); formal / entrance hall (2 marks); hall (1 mark).", marks: 4, contextNote: "(b) 16 marks: 4 marks each name and each description.\nName:", group: {"claimMax":1,"perOption":4,"optionMarks":[4,2,1],"options":["atrium","formal / entrance hall","hall"]} },
+    { id: "2-triclinium-4-dining", kind: "anyN", verbatim: "2: triclinium (4 marks); dining room/exedra (2 marks).", marks: 4, group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["triclinium","dining room/exedra"]} },
+    { id: "2-details-included", kind: "criterion", verbatim: "2 details included", marks: 8, contextNote: "Description (of design and/or use):\n• 4 marks: 2 details included\n• 2 marks: 1 detail included", permittedMarks: [0,2,4,6,8], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image A",
+          "title": "Image A: domus",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.097,
+                            0.391,
+                            0.912,
+                            0.727
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q6-b-ii", topicId: "jc-classics-5-3", additionalTopicIds: ["jc-classics-5-10"], conceptId: "jc-classics-description-room-1-room-2-labelled",
+    section: "Q6", questionRef: "2024 CL Q6(b)(ii)",
+    questionText: "(b) Image B shows a diagram of a Greek oikos.\n(ii) Write the name and a description of room 1 and room 2 which are labelled in Image B.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "1-gynaceum-4-womens", kind: "anyN", verbatim: "1: gynaceum (4 marks); women’s quarters (2 marks).", marks: 4, contextNote: "(b) 16 marks: 4 marks each name and each description.\nName:", group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["gynaceum","women’s quarters"]} },
+    { id: "2-andron-4-mens", kind: "anyN", verbatim: "2: andron (4 marks); men’s quarter (2 marks).", marks: 4, group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["andron","men’s quarter"]} },
+    { id: "2-details-included", kind: "criterion", verbatim: "2 details included", marks: 8, contextNote: "Description (of design and/or use):\n• 4 marks: 2 details included\n• 2 marks: 1 detail included", permittedMarks: [0,2,4,6,8], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image B",
+          "title": "Image B: oikos",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.091,
+                            0.341,
+                            0.895,
+                            0.875
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q7-a", topicId: "jc-classics-6-5", additionalTopicIds: ["jc-classics-6-1"], conceptId: "jc-classics-names-characters-image-identified",
+    section: "Q7", questionRef: "2024 CL Q7(a)",
+    stem: "Image A is a mosaic depicting the Judgement of Paris.",
+    questionText: "Give the names of two characters in Image A and explain how you identified each one.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "correct-aphrodite-hera-athena", kind: "anyN", verbatim: "correct name (Aphrodite, Hera, Athena, Paris Hermes)", marks: 4, contextNote: "Characters: 4 marks\n• 2 marks each correct name (Aphrodite, Hera, Athena, Paris Hermes)", group: {"claimMax":2,"perOption":2,"options":["Aphrodite","Hera","Athena","Paris","Hermes"]} },
+    { id: "2-valid-point-character", kind: "criterion", verbatim: "2 marks for any valid point for each character", marks: 4, contextNote: "Explanations: 4 marks", permittedMarks: [0,2,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image A",
+          "title": "Image A: a mosaic depicting the Judgement of Paris",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.168,
+                            0.157,
+                            0.835,
+                            0.622
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q7-b", topicId: "jc-classics-6-1", additionalTopicIds: ["jc-classics-6-5"], conceptId: "jc-classics-image-good-portrayal-judgement-paris-refer",
+    section: "Q7", questionRef: "2024 CL Q7(b)",
+    stem: "Image A is a mosaic depicting the Judgement of Paris.",
+    questionText: "Do you think that Image A is a good portrayal of the Judgement of Paris? Refer to details in Image A and your knowledge of the Judgement of Paris to support your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "2-understanding", kind: "anyN", verbatim: "2 marks for an understanding of each of the following:", marks: 12, group: {"claimMax":6,"perOption":2,"options":["Opinion, yes/no","Valid reference to image detail","Golden apple","Three goddesses in beauty contest","Paris the Trojan shepherd to judge","Hermes sent by Zeus to Paris"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image A",
+          "title": "Image A: a mosaic depicting the Judgement of Paris",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.168,
+                            0.157,
+                            0.835,
+                            0.622
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q7-c", topicId: "jc-classics-6-1", conceptId: "jc-classics-judgement-paris-connects-myth-trojan-war",
+    section: "Q7", questionRef: "2024 CL Q7(c)",
+    stem: "Image A is a mosaic depicting the Judgement of Paris.",
+    questionText: "Explain how the Judgement of Paris connects to the myth of the Trojan War.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "very good explanation, includes at least 2 specific details to support answer", marks: 8, contextNote: "8 marks: very good explanation, includes at least 2 specific details to support answer\n6 marks: good explanation, at least 1 detail included\n3 marks: very basic or inaccurate explanation, no details to support answer", permittedMarks: [0,3,6,8] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q8-a", topicId: "jc-classics-6-2", conceptId: "jc-classics-poetic-device-underlined-extract-above",
+    section: "Q8", questionRef: "2024 CL Q8(a)",
+    stem: "Read the following extract and answer the following questions.",
+    questionText: "Name the poetic device which is underlined in the extract above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "simile", kind: "point", verbatim: "simile", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Extract",
+          "title": "Book 3 of the Iliad: Paris faces Menelaus in battle",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.089,
+                            0.119,
+                            0.912,
+                            0.352
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q8-b", topicId: "jc-classics-6-2", conceptId: "jc-classics-poetic-device-used-effectively-extract-answer",
+    section: "Q8", questionRef: "2024 CL Q8(b)",
+    stem: "Read the following extract and answer the following questions.",
+    questionText: "Do you think that this poetic device is used effectively in this extract? In your answer explain why Homer uses this type of poetic device throughout the Iliad.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "very-good-explanation-includes", kind: "criterion", verbatim: "very good explanation, includes at least 2 accurate examples of use in the Iliad", marks: 8, contextNote: "8 marks: very good explanation, includes at least 2 accurate examples of use in the Iliad\n6 marks: good explanation, includes at least 1 accurate example of use in the Iliad\n3 marks: very basic or inaccurate explanation", permittedMarks: [0,3,6,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Extract",
+          "title": "Book 3 of the Iliad: Paris faces Menelaus in battle",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.089,
+                            0.119,
+                            0.912,
+                            0.352
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q8-c", topicId: "jc-classics-6-4", conceptId: "jc-classics-does-extract-show-us-about-relationship",
+    section: "Q8", questionRef: "2024 CL Q8(c)",
+    stem: "Read the following extract and answer the following questions.",
+    questionText: "What does the extract show us about the relationship between the brothers, Paris and Hector? In your answer, refer to your overall understanding of the Iliad.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "very-good-analysis-supported", kind: "criterion", verbatim: "very good analysis, supported or developed with evidence from extract and Iliad.", marks: 10, contextNote: "10 marks: very good analysis, supported or developed with evidence from extract and Iliad.\n7 marks: good analysis, supported or developed with evidence from extract or Iliad.\n4 marks: very basic analysis\n1 mark: basic/short answer given with no analysis", permittedMarks: [0,1,4,7,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Extract",
+          "title": "Book 3 of the Iliad: Paris faces Menelaus in battle",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.089,
+                            0.119,
+                            0.912,
+                            0.352
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q8-d", topicId: "jc-classics-6-4", additionalTopicIds: ["jc-classics-6-7"], conceptId: "jc-classics-opinion-character-paris-iliad-support-answer",
+    section: "Q8", questionRef: "2024 CL Q8(d)",
+    stem: "Read the following extract and answer the following questions.",
+    questionText: "What is your opinion of the character of Paris in the Iliad? Support your answer with evidence from this extract and/ or your reading of the Iliad.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "very-good-answer-supported", kind: "criterion", verbatim: "very good answer, supported or developed with evidence from extract and/ or Iliad.", marks: 8, contextNote: "8 marks: very good answer, supported or developed with evidence from extract and/ or Iliad.\n6 marks: good answer, includes some evidence from extract or Iliad\n3 marks: very basic answer", permittedMarks: [0,3,6,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Extract",
+          "title": "Book 3 of the Iliad: Paris faces Menelaus in battle",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.089,
+                            0.119,
+                            0.912,
+                            0.352
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q9-a", topicId: "jc-classics-6-8", conceptId: "jc-classics-ancient-greek-concepts-next-english-meaning",
+    section: "Q9", questionRef: "2024 CL Q9(a)",
+    questionText: "(a) Write each of the ancient Greek concepts next to its English meaning in the table below:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "shame", kind: "point", verbatim: "shame — aidós", marks: 2, contextNote: "(4 x 2 marks)" },
+    { id: "glory", kind: "point", verbatim: "glory — kleos", marks: 2 },
+    { id: "honour", kind: "point", verbatim: "honour — timé", marks: 2 },
+    { id: "excellence", kind: "point", verbatim: "excellence — areté", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "The four ancient Greek concepts and the table of English meanings",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.181,
+                            0.113,
+                            0.706,
+                            0.347
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2024, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2024 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2024-cl-q9-b", topicId: "jc-classics-6-8", additionalTopicIds: ["jc-classics-6-7"], conceptId: "jc-classics-briefly-actions-achilles-relate-at-least",
+    section: "Q9", questionRef: "2024 CL Q9(b)",
+    questionText: "Briefly explain how the actions of Achilles relate to at least one concept in part (a).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "very-good-explanation-link", kind: "criterion", verbatim: "very good explanation of link, describes relevant action, clearly defines concept", marks: 14, contextNote: "14 marks: very good explanation of link, describes relevant action, clearly defines concept\n10 marks: good explanation of link, definition of concept or description of action lacks clarity\n6 marks: basic or inaccurate explanation\n3 marks: very basic or inaccurate statement with no explanation", permittedMarks: [0,3,6,10,14] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "The four ancient Greek concepts and the table of English meanings",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.181,
+                            0.113,
+                            0.706,
+                            0.347
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
 ];
