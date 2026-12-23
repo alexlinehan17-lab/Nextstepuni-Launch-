@@ -356,7 +356,58 @@
   "16": {
    "schemeTotal": 40,
    "intro": [],
-   "sources": {}
+   "sources": {
+    "list15": {
+     "kind": "source-text",
+     "label": "List",
+     "title": "The list in question 15",
+     "p": 23,
+     "box": [
+      129,
+      513,
+      476,
+      555
+     ],
+     "inline": true
+    },
+    "images12": {
+     "kind": "source-illustration",
+     "label": "Question 12, Images A and B",
+     "title": "Question 12, Image A: the underfloor heating system (hypocaust) of Roman baths; Image B: a Roman aqueduct",
+     "boxes": [
+      [
+       21,
+       [
+        154,
+        145,
+        455,
+        330
+       ]
+      ],
+      [
+       21,
+       [
+        138,
+        335,
+        474,
+        554
+       ]
+      ]
+     ]
+    },
+    "image14": {
+     "kind": "source-illustration",
+     "label": "Question 14, Image",
+     "title": "Question 14: the General Post Office building in Dublin",
+     "p": 23,
+     "box": [
+      186,
+      113,
+      428,
+      310
+     ]
+    }
+   }
   },
   "17": {
    "schemeTotal": 16,
@@ -2409,10 +2460,13 @@
     "Describe an ancient Roman building / structure that you have studied that uses one of the features listed in question 15. You may not use a building / structure that appears in this section of the paper. You should use a labelled diagram as part of your answer."
    ],
    "practiceNotes": [
-    "The features listed in question 15: Doric; Dome; Portico; Arch.",
     "The buildings and structures this section of the paper shows: in Question 12, Image A, the underfloor heating system (hypocaust) of Roman baths, and Image B, a Roman aqueduct; in Question 14, the General Post Office building in Dublin."
    ],
-   "sources": [],
+   "sources": [
+    "list15",
+    "images12",
+    "image14"
+   ],
    "schemePages": [
     19,
     20

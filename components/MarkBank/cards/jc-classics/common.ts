@@ -10834,10 +10834,85 @@ export const CARDS: SecCard[] = [
     id: "jc-classics-2022-cl-q16", topicId: "jc-classics-7-4", additionalTopicIds: ["jc-classics-7-5"], conceptId: "jc-classics-ancient-roman-building-structure-have-studied",
     section: "Q16", questionRef: "2022 CL Q16",
     questionText: "Describe an ancient Roman building / structure that you have studied that uses one of the features listed in question 15. You may not use a building / structure that appears in this section of the paper. You should use a labelled diagram as part of your answer.",
-    practiceNotes: ["The features listed in question 15: Doric; Dome; Portico; Arch.","The buildings and structures this section of the paper shows: in Question 12, Image A, the underfloor heating system (hypocaust) of Roman baths, and Image B, a Roman aqueduct; in Question 14, the General Post Office building in Dublin."],
+    practiceNotes: ["The buildings and structures this section of the paper shows: in Question 12, Image A, the underfloor heating system (hypocaust) of Roman baths, and Image B, a Roman aqueduct; in Question 14, the General Post Office building in Dublin."],
     tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
     { id: "building-structure-named", kind: "criterion", verbatim: "Building or structure named", marks: 40, contextNote: "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. Candidates need to display knowledge about an ancient Roman building/structure. The focus of this description should relate primarily to its physical appearance, use, structure, architecture, and decoration, but credit will be given for relevant historical information.\nCandidates should present this information in a clear manner, in the form of an well-organised description and clear diagram. The best responses will avoid generic descriptions, and instead include several specific details, terms and definitions. The best responses will include a diagram, with clear labels related to the information included in the description. Candidates will be evaluated based on the combined quality of the information displayed in the written description and the diagram.\nAs stated in the instructions, the building/structure needs to fulfil this criteria:\n- Have one of the features from Question 15 (Doric column, Portico, Dome, Arch)\n- Not appear in Section B (no general Aqueduct or hypocaust)\nIndicative Content\n- Name of structure\n- Patron and date it was built\n- Primary use and reason it was built\n- Layout or plan of space\n- Architectural Terms\n- Materials used to build it\n- Decorative elements\n- Engineering Techniques\nMaximum of 15 marks if column/dome/portico/arch do not feature\n31-40 marks: Building or structure named\n- Explanation of use/purpose of building/structure\n- Very detailed description of at least three architectural features\nOR two architectural features and one relevant historic point\n- Uses correct terminology\n- Includes a clear and accurately presented diagram\n- Includes diagram labels\n21-30 marks: Building or structure named\n- Explanation of use/purpose of building/structure\n- Detailed description of at least three architectural features\nOR two architectural features and one relevant historic point\n- Uses correct terminology\n- Includes a clear and accurately presented diagram\n- Includes diagram labels\n11-20 marks: Building or structure named\n- Mention of use/purpose of building/structure\n- Detailed description of at least two architectural features\nOR one architectural feature and one relevant historic point\n- Includes a clear, mostly accurate diagram\n- Includes diagram labels\n1-10 marks: Building or structure named\n- Mentions use/purpose or historic detail of building/structure\n- Reasonable description of at least one architectural feature\n- Includes a (labelled) diagram\n0 marks: Answers on a building/structure that is not from ancient Rome\n- Answers on aqueducts in general (shown in this section of paper)\n- Not attempted", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "List",
+          "title": "The list in question 15",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.217,
+                            0.609,
+                            0.8,
+                            0.659
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Question 12, Images A and B",
+                "title": "Question 12, Image A: the underfloor heating system (hypocaust) of Roman baths; Image B: a Roman aqueduct",
+                "pages": [
+                      21
+                ],
+                "regions": [
+                      {
+                            "p": 21,
+                            "r": [
+                                  0.259,
+                                  0.172,
+                                  0.764,
+                                  0.392
+                            ]
+                      },
+                      {
+                            "p": 21,
+                            "r": [
+                                  0.232,
+                                  0.398,
+                                  0.796,
+                                  0.658
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "Question 14, Image",
+                "title": "Question 14: the General Post Office building in Dublin",
+                "pages": [
+                      23
+                ],
+                "regions": [
+                      {
+                            "p": 23,
+                            "r": [
+                                  0.312,
+                                  0.134,
+                                  0.719,
+                                  0.368
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
     ],
   } as SecCard,
   {

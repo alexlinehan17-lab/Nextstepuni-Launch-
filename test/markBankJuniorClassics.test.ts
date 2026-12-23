@@ -21,7 +21,8 @@ import { ladderGroupMarks } from '../types/markBank';
 const ROOT = resolve(__dirname, '..');
 type AuthoredRow = { kind: string; verbatim: string; group?: { claimMax: number; perOption: number; options: string[]; perOptionSteps?: number[] }; marks: number };
 type Region = { p: number; r: number[] };
-type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; questionText?: string; practiceNotes?: string[]; sourceMaterial?: { kind?: string; regions?: Region[] }; additionalSourceMaterials?: { kind?: string; regions?: Region[] }[] };
+type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; questionText?: string; practiceNotes?: string[]; sourceMaterial?: Source; additionalSourceMaterials?: Source[] };
+type Source = { kind?: string; title?: string; displayInline?: boolean; regions?: Region[] };
 type TagPaper = { year: number; lang: string; q: { n: string; primary: string; secondary?: string }[] };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-classics.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-classics.json'), 'utf8'));
@@ -157,14 +158,20 @@ describe('Junior Cycle Classics deck', () => {
     expect(abbreviating.filter(card => sectionOf(card) !== 'C').map(card => card.id)).toEqual([]);
   });
 
-  // A part that leans on another question's list says what the list is, under the practice-notes label, never as a
-  // bare line in the stem (desk, 23 Dec: 2022 Q16 opened on an unlabelled "Doric; Dome; Portico; Arch" and did not say
-  // which buildings "appear in this section of the paper").
-  it('2022 Q16 names the features of question 15 and the pictured buildings in its practice notes', () => {
+  // A part that leans on another question's list or on the section's pictures carries them on the question side, cut
+  // from the paper: practice notes show only after the answer (desk, 23 Dec 12:41: 2022 Q16 named question 15's
+  // "Doric; Dome; Portico; Arch" and the buildings that "appear in this section of the paper" only in its notes).
+  it('2022 Q16 shows question 15\'s list inline and the section\'s pictures before the answer', () => {
     const card = authored.find(c => c.id === 'jc-classics-2022-cl-q16')!;
     expect(card.stem).toBeUndefined();
-    expect(card.practiceNotes?.[0]).toBe('The features listed in question 15: Doric; Dome; Portico; Arch.');
-    expect(card.practiceNotes?.[1]).toMatch(/hypocaust.*Roman aqueduct.*General Post Office building in Dublin/);
+    expect(card.sourceMaterial).toMatchObject({ kind: 'source-text', title: 'The list in question 15', displayInline: true,
+      regions: [{ p: 23 }] });
+    const pictures = card.additionalSourceMaterials ?? [];
+    expect(pictures.map(source => [source.kind, source.regions?.map(region => region.p)])).toEqual([
+      ['source-illustration', [21, 21]], ['source-illustration', [23]]]);
+    expect(pictures.some(source => source.displayInline)).toBe(false);
+    expect(card.practiceNotes).toHaveLength(1);
+    expect(card.practiceNotes?.[0]).toMatch(/hypocaust.*Roman aqueduct.*General Post Office building in Dublin/);
   });
 
   // The papers' text layers type a few words with a look-alike letter from the other alphabet ("Ηow" with a Greek

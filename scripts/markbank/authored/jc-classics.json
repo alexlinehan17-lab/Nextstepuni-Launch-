@@ -24186,8 +24186,82 @@
   "conceptId": "jc-classics-ancient-roman-building-structure-have-studied",
   "questionText": "Describe an ancient Roman building / structure that you have studied that uses one of the features listed in question 15. You may not use a building / structure that appears in this section of the paper. You should use a labelled diagram as part of your answer.",
   "practiceNotes": [
-   "The features listed in question 15: Doric; Dome; Portico; Arch.",
    "The buildings and structures this section of the paper shows: in Question 12, Image A, the underfloor heating system (hypocaust) of Roman baths, and Image B, a Roman aqueduct; in Question 14, the General Post Office building in Dublin."
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "List",
+   "title": "The list in question 15",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.217,
+      0.609,
+      0.8,
+      0.659
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2022 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "Question 12, Images A and B",
+    "title": "Question 12, Image A: the underfloor heating system (hypocaust) of Roman baths; Image B: a Roman aqueduct",
+    "pages": [
+     21
+    ],
+    "regions": [
+     {
+      "p": 21,
+      "r": [
+       0.259,
+       0.172,
+       0.764,
+       0.392
+      ]
+     },
+     {
+      "p": 21,
+      "r": [
+       0.232,
+       0.398,
+       0.796,
+       0.658
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Classics 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   },
+   {
+    "kind": "source-illustration",
+    "label": "Question 14, Image",
+    "title": "Question 14: the General Post Office building in Dublin",
+    "pages": [
+     23
+    ],
+    "regions": [
+     {
+      "p": 23,
+      "r": [
+       0.312,
+       0.134,
+       0.719,
+       0.368
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Classics 2022 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
   ],
   "kind": "question",
   "totalMarks": 40,
