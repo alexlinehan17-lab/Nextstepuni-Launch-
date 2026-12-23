@@ -72,4 +72,7 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-spanish': {
     common: () => import('./jc-spanish/common'),
   },
+  'jc-wood-technology': {
+    common: () => import('./jc-wood-technology/common'),
+  },
 };

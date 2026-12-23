@@ -33,6 +33,7 @@ import { fileURLToPath } from 'node:url';
 import { resolvePaperFileid, resolveIndexedPaperFileid, resolveCompanionFileid, corpusSubjectFor, paperEntry, deferredPaperEntry } from './paperIndex.mjs';
 import { normalise, comparableScheme, comparableSchemeWithCells, comparableSchemeWithoutRangeLines, claimMatches, rangeLabelFault } from './schemeText.mjs';
 import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from './businessStudiesScheme.mjs';
+import { woodTechnologyTickRowTraces } from './woodTechnologyScheme.mjs';
 import { bandsCoverFault } from './gridBands.mjs';
 import { optionCapFor, MAX_LONG_OPTION_ROWS } from './optionCap.mjs';
 import { isContentFreeRow } from './contentFree.mjs';
@@ -298,6 +299,13 @@ const SUBJECTS = {
     specVersion: 'jc-graphics-specification',
     specNote: 'Cards are tagged to the strands of the Junior Cycle Graphics specification.\n * One Common Level paper a sitting; every question is a drawing.',
     figureDir: 'public/exam-figures/jc-graphics',
+    blocked: new Set(),
+  },
+  'jc-wood-technology': {
+    title: 'Junior Cycle Wood Technology',
+    specVersion: 'jc-wood-technology-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Wood Technology specification.\n * One Common Level paper a sitting; nearly every question has a picture.',
+    figureDir: 'public/exam-figures/jc-wood-technology',
     blocked: new Set(),
   },
   chemistry: {
@@ -2636,8 +2644,11 @@ for (const c of cards) {
       // note at the end of the first of its two lines ("... do scoláirí = 6
       // mharc √ / mar nach raibh ...", Q4(a)), so the answer is never
       // contiguous. For jc-irish only, a point also traces in the scheme with
-      // its printed mark notes ("6 mharc") lifted out.
+      // its printed mark notes ("6 mharc") lifted out. A Junior Cycle Wood
+      // Technology tick answer the scheme prints only in its ticked picture
+      // traces by that subject's own rule (woodTechnologyScheme.mjs).
       if (!claimMatches(scheme, claim) && !businessStudiesRowTraces(SUBJECT_ID, scheme, c, r, claim)
+        && !woodTechnologyTickRowTraces(SUBJECT_ID, c, r, claim, c.figureKey ? figureRecord(c.figureKey) : null)
         && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
         && !(SUBJECT_ID === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
         untraceable.push(claim);
