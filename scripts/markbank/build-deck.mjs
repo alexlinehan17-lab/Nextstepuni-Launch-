@@ -237,6 +237,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-home-economics',
     blocked: new Set(),
   },
+  'jc-engineering': {
+    title: 'Junior Cycle Engineering',
+    specVersion: 'jc-engineering-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Engineering specification.\n * One Common Level paper a sitting, set in two columns; most questions have a picture.',
+    figureDir: 'public/exam-figures/jc-engineering',
+    blocked: new Set(),
+  },
   'jc-science': {
     title: 'Junior Cycle Science',
     specVersion: 'jc-science-specification',

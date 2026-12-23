@@ -13249,12 +13249,164 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-engineering-0",
-        "name": "Final Examination",
+        "id": "jc-engineering-1",
+        "name": "Processes and principles",
         "subtopics": [
           {
-            "id": "jc-engineering-0-0",
-            "name": "Structured questions (engineering in context)"
+            "id": "jc-engineering-1-1",
+            "name": "Understand the concepts and approaches that are required when solving an engineering problem"
+          },
+          {
+            "id": "jc-engineering-1-2",
+            "name": "Demonstrate a range of manufacturing processes"
+          },
+          {
+            "id": "jc-engineering-1-3",
+            "name": "Recognise and adhere to health and safety standards"
+          },
+          {
+            "id": "jc-engineering-1-4",
+            "name": "Understand the properties associated with a range of engineered materials"
+          },
+          {
+            "id": "jc-engineering-1-5",
+            "name": "Research applications of existing and emerging technological developments"
+          },
+          {
+            "id": "jc-engineering-1-6",
+            "name": "Engage with the various engineering disciplines by relating them to everyday applications"
+          },
+          {
+            "id": "jc-engineering-1-7",
+            "name": "Develop engineered solutions to various challenges"
+          },
+          {
+            "id": "jc-engineering-1-8",
+            "name": "Identify appropriate tools and equipment specific to a task"
+          },
+          {
+            "id": "jc-engineering-1-9",
+            "name": "Apply suitable manufacturing processes to engineer a product"
+          },
+          {
+            "id": "jc-engineering-1-10",
+            "name": "Demonstrate high-quality work, to include accuracy and surface finish"
+          },
+          {
+            "id": "jc-engineering-1-11",
+            "name": "Create sketches, models and working drawings"
+          },
+          {
+            "id": "jc-engineering-1-12",
+            "name": "Interpret working drawings"
+          },
+          {
+            "id": "jc-engineering-1-13",
+            "name": "Use appropriate technical language and notations"
+          }
+        ]
+      },
+      {
+        "id": "jc-engineering-2",
+        "name": "Design application",
+        "subtopics": [
+          {
+            "id": "jc-engineering-2-1",
+            "name": "Understand the key stages of the engineering design process"
+          },
+          {
+            "id": "jc-engineering-2-2",
+            "name": "Evaluate the factors that influence design"
+          },
+          {
+            "id": "jc-engineering-2-3",
+            "name": "Choose a suitable material to engineer a product"
+          },
+          {
+            "id": "jc-engineering-2-4",
+            "name": "Explore how design impacts on the function and quality of a product including ergonomic considerations"
+          },
+          {
+            "id": "jc-engineering-2-5",
+            "name": "Apply appropriate engineering concepts and approaches in the execution of their design solutions"
+          },
+          {
+            "id": "jc-engineering-2-6",
+            "name": "Use relevant information to enhance design and function"
+          },
+          {
+            "id": "jc-engineering-2-7",
+            "name": "Apply their knowledge of the properties associated with a range of engineering materials"
+          },
+          {
+            "id": "jc-engineering-2-8",
+            "name": "Manufacture a product from a working drawing"
+          },
+          {
+            "id": "jc-engineering-2-9",
+            "name": "Modify an existing product/design"
+          },
+          {
+            "id": "jc-engineering-2-10",
+            "name": "Incorporate basic project management techniques"
+          },
+          {
+            "id": "jc-engineering-2-11",
+            "name": "Present ideas through modelling and prototyping, using appropriate media"
+          },
+          {
+            "id": "jc-engineering-2-12",
+            "name": "Communicate their design decisions using suitable media"
+          }
+        ]
+      },
+      {
+        "id": "jc-engineering-3",
+        "name": "Mechatronics",
+        "subtopics": [
+          {
+            "id": "jc-engineering-3-1",
+            "name": "Explain the operation of basic mechatronic systems"
+          },
+          {
+            "id": "jc-engineering-3-2",
+            "name": "Investigate relationships between inputs, processes and outputs for basic control systems"
+          },
+          {
+            "id": "jc-engineering-3-3",
+            "name": "Appreciate the application of mechanisms in a controlled system"
+          },
+          {
+            "id": "jc-engineering-3-4",
+            "name": "Explore the application of systems in an engineering setting such as the classroom, home and industry"
+          },
+          {
+            "id": "jc-engineering-3-5",
+            "name": "Investigate the impact of mechatronics on the environment and society"
+          },
+          {
+            "id": "jc-engineering-3-6",
+            "name": "Configure and program basic mechatronic systems using appropriate software"
+          },
+          {
+            "id": "jc-engineering-3-7",
+            "name": "Design a basic mechatronic system either individually or collaboratively"
+          },
+          {
+            "id": "jc-engineering-3-8",
+            "name": "Build and test a basic mechatronic system with specific inputs or outputs"
+          },
+          {
+            "id": "jc-engineering-3-9",
+            "name": "Incorporate basic mechatronics into their engineered products"
+          },
+          {
+            "id": "jc-engineering-3-10",
+            "name": "Represent key information using appropriate media"
+          },
+          {
+            "id": "jc-engineering-3-11",
+            "name": "Justify their choice of the most appropriate system or systems for a specified purpose"
           }
         ]
       }

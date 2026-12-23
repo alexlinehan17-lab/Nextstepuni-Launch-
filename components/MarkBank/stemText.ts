@@ -34,6 +34,8 @@ export const stemWithListBreaks = (stem: string): string =>
  * millimetres", "The graphics presented are not necessarily drawn to scale")
  * as lines of their own, and starts each sentence of a lead-in on a new line
  * (scripts/markbank/authoring/jc_graphics_cards.py).
+ * Junior Cycle Engineering's stems are the paper's printed lines, one a line
+ * (scripts/markbank/authoring/jc_engineering_cards.py).
  * These readers record breaks like these, so their stems
  * are shown through this (stemKeepsPrintedBreaks); every other subject keeps
  * stemWithListBreaks, unchanged.
@@ -46,4 +48,5 @@ export const stemWithPrintedBreaks = (stem: string): string =>
 export const stemKeepsPrintedBreaks = (subjectId: string): boolean =>
   subjectId === 'history' || subjectId === 'music' || subjectId === 'classical-studies' || subjectId === 'physics'
   || subjectId === 'jc-business-studies'
-  || subjectId === 'jc-graphics';
+  || subjectId === 'jc-graphics'
+  || subjectId === 'jc-engineering';
