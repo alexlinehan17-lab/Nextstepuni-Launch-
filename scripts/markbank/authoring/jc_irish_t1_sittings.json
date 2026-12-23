@@ -2946,5 +2946,1371 @@
     ]
    }
   ]
+ },
+ "2024": {
+  "sources": {
+   "hl-q4": {
+    "level": "higher",
+    "kind": "source-text",
+    "label": "Roinn B",
+    "title": "Seanchas Chorca Dhuibhne agus go leor eile ar fáil i leabhar nua",
+    "page": 6,
+    "box": [
+     50,
+     121,
+     560,
+     630
+    ],
+    "ack": [
+     [
+      "An téacs ar leathanach 6:",
+      "www.tuairisc.ie"
+     ],
+     [
+      "Na híomhánna ar leathanach 6:",
+      "www.irishindependent.ie, www.ansiopaleabhar.com"
+     ]
+    ]
+   },
+   "hl-q8": {
+    "level": "higher",
+    "kind": "source-illustration",
+    "label": "Roinn B",
+    "title": "Ceist 8",
+    "page": 12,
+    "box": [
+     55,
+     74,
+     546,
+     231
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 12:",
+      "www.matchroomboxing.com, www.independent.ie, www.britanica.com,",
+      "www.planetradio.com, www.bbc.com"
+     ]
+    ]
+   },
+   "ol-q4": {
+    "level": "ordinary",
+    "kind": "source-text",
+    "label": "Roinn B",
+    "title": "Comórtas Peile na Gaeltachta 2024",
+    "page": 6,
+    "box": [
+     51,
+     135.4,
+     546,
+     467
+    ],
+    "ack": [
+     [
+      "An íomhá ar leathanach 6:",
+      "www.highlandradio.ie, www.cillnamartragaa.ie"
+     ],
+     [
+      "Téacs ar leathanach 6:",
+      "bunnaithe ar fhoinsí éagsúla"
+     ]
+    ]
+   },
+   "ol-q6": {
+    "level": "ordinary",
+    "kind": "source-text",
+    "label": "Roinn B",
+    "title": "Grá na Trá",
+    "page": 8,
+    "box": [
+     54,
+     104,
+     556,
+     463
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 8: www.irishroadtrip.com"
+     ]
+    ]
+   },
+   "ol-q8": {
+    "level": "ordinary",
+    "kind": "source-text",
+    "label": "Roinn B",
+    "title": "An-tóir ar an gcluiche FOCLACH",
+    "page": 10,
+    "box": [
+     52,
+     100,
+     548,
+     540
+    ],
+    "ack": [
+     [
+      "Na híomhánna ar leathanach 10: www.vicipied.ie, www.litreach.ie"
+     ],
+     [
+      "Téacs ar leathanach 10:",
+      "bunnaithe ar fhoinsí éagsúla"
+     ]
+    ]
+   }
+  },
+  "notes": {
+   "hl-prescribed": [
+    "Cuirtear marc coigeartaithe i bhfeidhm ar iarracht an iarrthóra i gceist 5, i gceist 8 agus i gceist 10.",
+    "(1) Ábhar dualgais don Ghaeilge sa tSraith Shóisearach.",
+    "Tá na téacsanna dualgais do 2023 leagtha síos in Imlitir 0036/2018. Má tá aon amhras ar an scrúdaitheoir faoi bhailíocht na dtéacsanna sna hiarrachtaí, sna ceisteanna thíos, téigh i gcomhairle le do scrúdaitheoir comhairleach faoi sin. Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+    "(2) Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%)."
+   ]
+  },
+  "cards": [
+   {
+    "level": "higher",
+    "q": 4,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-9",
+    "source": "hl-q4",
+    "kind": "question",
+    "marks": 12,
+    "tick": true,
+    "stem": "Léigh an sliocht seo a leanas agus freagair na ceisteanna ar fad a ghabhann leis.",
+    "question": [
+     "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas. (Alt 1)",
+     "Cuir tic (✓) sa bhosca ceart.",
+     "(i) Tá seanchas agus scéalta iontacha ar fáil i leabhar Nain.",
+     "(ii) Is amhráin agus scéalta ó Raidió na Gaeltachta atá i leabhar Nain.",
+     "(iii) Tá an leabhar Nain taitneamhach do dhaoine óga agus aosta."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Fíor",
+      "m": 4,
+      "note": "(i) Tá seanchas agus scéalta iontacha ar fáil i leabhar Nain."
+     },
+     {
+      "t": "point",
+      "v": "Bréagach",
+      "m": 4,
+      "note": "(ii) Is amhráin agus scéalta ó Raidió na Gaeltachta atá i leabhar Nain."
+     },
+     {
+      "t": "point",
+      "v": "Fíor",
+      "m": 4,
+      "note": "(iii) Tá an leabhar Nain taitneamhach do dhaoine óga agus aosta."
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 4,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-9",
+    "source": "hl-q4",
+    "kind": "question",
+    "marks": 10,
+    "question": [
+     "Breac síos dhá phointe eolais faoin Arda Mór atá sa leabhar. (Alt 2)"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Tugtar mioneolas sa leabhar faoin Arda Mór.",
+      "m": 5
+     },
+     {
+      "t": "anyN",
+      "options": "Is é an Arda an baile fearainn inar tógadh Nain. / Tá mapa an-speisialta den Arda Mór sa leabhar / tá ainmneacha na ngort sa leabhar / tá ainmneacha bóithríní beaga ann.",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 4,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-9",
+    "source": "hl-q4",
+    "kind": "question",
+    "marks": 10,
+    "question": [
+     "Luaigh dhá bhealach a ndearna Sláine Ní Chathalláin caomhnú ar sheanchas agus ar nathanna cainte a mamó. (Alt 3)"
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Scríobh sí síos iad./ Scríobh sí i leabhar iad.",
+      "claim": 1,
+      "per": 5
+     },
+     {
+      "t": "anyN",
+      "options": "Thosaigh sí ag taifeadadh físeán di / thosaigh sí á gcur ar na meáin shóisialta / bhailigh sí le chéile i gcnuasach iad.",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 4,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-9",
+    "source": "hl-q4",
+    "kind": "question",
+    "marks": 10,
+    "question": [
+     "Tabhair pointe amháin eolais a thugann le fios go bhfuil go leor cainte faoi Nain. (Alt 4)"
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Is minic a cuireadh an cheist, cad a déarfadh Nain faoi seo? / Tháinig na nuachtáin áitiúla chun cainte léi / bíonn a lán daoine ag caint faoi na físeáin atá ar na meáin shóisialta.",
+      "claim": 1,
+      "per": 10
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 4,
+    "parts": [
+     "e"
+    ],
+    "topic": "5-8",
+    "kind": "rubric",
+    "marks": 11,
+    "schemePage": 12,
+    "question": [
+     "Ar mhaith leat féin an leabhar Nain a léamh? Tabhair dhá fháth le do fhreagra."
+    ],
+    "criteria": [
+     {
+      "id": "freagra",
+      "label": "Freagra ar an gceist",
+      "max": 3,
+      "guidance": [
+       "Freagra ar an gceist agus dhá fháth ciallmhar ar bith. = 3 + 4 + 4 mharc"
+      ]
+     },
+     {
+      "id": "fath1",
+      "label": "Fáth 1",
+      "max": 4,
+      "guidance": []
+     },
+     {
+      "id": "fath2",
+      "label": "Fáth 2",
+      "max": 4,
+      "guidance": []
+     }
+    ],
+    "practice": [
+     "Answering the question earns 3; each of your two sensible reasons earns up to 4."
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 4,
+    "parts": [
+     "f"
+    ],
+    "topic": "5-8",
+    "kind": "rubric",
+    "marks": 12,
+    "schemePage": 12,
+    "question": [
+     "Tá Máirín Ní Chathalláin (Nain) agus Sláine Ní Chathalláin (údar) ag teacht ar cuairt chuig do scoil. Scríobh síos dhá cheist ba mhaith leat a chur orthu."
+    ],
+    "criteria": [
+     {
+      "id": "ceist1",
+      "label": "Ceist 1",
+      "max": 6,
+      "guidance": [
+       "Dhá cheist chiallmhara ar bith = 6 + 6 mharc"
+      ]
+     },
+     {
+      "id": "ceist2",
+      "label": "Ceist 2",
+      "max": 6,
+      "guidance": []
+     }
+    ],
+    "practice": [
+     "Each of your two sensible questions earns up to 6."
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 5,
+    "parts": [],
+    "topic": "5-29",
+    "kind": "rubric",
+    "marks": 25,
+    "schemePage": 13,
+    "note": "hl-prescribed",
+    "stem": [
+     "Ainmnigh an dán/an t-amhrán is fearr leat féin ó Liosta Téacsanna Dualgais T1. Scríobh teideal an",
+     "dáin/an amhráin agus ainm an duine a chum go soiléir."
+    ],
+    "question": [
+     "Déan cur síos gairid ar dhá mhothúchán atá sa dán/san amhrán."
+    ],
+    "criteria": [
+     {
+      "id": "teideal",
+      "label": "Teideal an dáin/an amhráin",
+      "max": 1,
+      "guidance": [
+       "Teideal an dáin/an amhráin: = 1 mharc"
+      ]
+     },
+     {
+      "id": "cum",
+      "label": "Ainm an duine a chum",
+      "max": 1,
+      "guidance": [
+       "Ainm an duine a chum: = 1 mharc"
+      ]
+     },
+     {
+      "id": "mothuchain",
+      "max": 23,
+      "grid": {
+       "page": 13
+      },
+      "guidance": []
+     }
+    ],
+    "practice": [
+     "The title and the poet or songwriter earn a mark each; your description of the two feelings goes in one band of the grid the scheme prints: pick the band that fits it, then a mark inside it."
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 6,
+    "parts": [
+     "a"
+    ],
+    "topic": "6-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "stem": "Comórtas Podchraoltaí Ghael Linn",
+    "question": [
+     "I ngach ceann de na habairtí thíos tá trí fhocal i gcló trom. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart. Tá (i) déanta mar shampla duit.",
+     [
+      "(i)",
+      "Is comórtas / gcomórtas / chomórtas do scoláirí meánscoile é an comórtas seo."
+     ],
+     "(ii) Tá sé dírithe ar scoláirí na idirbhliain / hidirbhliain / hidirbhliana go príomha.",
+     "(iii) Tá Rannóg A do mheánscoileanna a mbíonn an teagasc trí Ghaeilge ann / iontu / ionat.",
+     "(iv) Tá Rannóg B do mheánscoileanna nach déantar / dhéantar / ndéantar teagasc trí Ghaeilge iontu.",
+     "(v) Bheadh / Beidh / Beifear buaiteoirí an chomórtais 2024 á fhógairt ar an gclár siamsaíochta Bladhaire, ar RTÉ Raidió na Gaeltachta, go luath i mí Meán Fómhair.",
+     "(vi) Glacfar / Glac / Glactha le podchraoltaí i seánra ar bith i mbliana."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "hidirbhliana",
+      "m": 1,
+      "note": "(ii) Tá sé dírithe ar scoláirí na idirbhliain / hidirbhliain / hidirbhliana go príomha."
+     },
+     {
+      "t": "point",
+      "v": "iontu",
+      "m": 1,
+      "note": "(iii) Tá Rannóg A do mheánscoileanna a mbíonn an teagasc trí Ghaeilge ann / iontu / ionat."
+     },
+     {
+      "t": "point",
+      "v": "ndéantar",
+      "m": 1,
+      "note": "(iv) Tá Rannóg B do mheánscoileanna nach déantar / dhéantar / ndéantar teagasc trí Ghaeilge iontu."
+     },
+     {
+      "t": "point",
+      "v": "Beidh",
+      "m": 1,
+      "note": "(v) Bheadh / Beidh / Beifear buaiteoirí an chomórtais 2024 á fhógairt ar an gclár siamsaíochta Bladhaire, ar RTÉ Raidió na Gaeltachta, go luath i mí Meán Fómhair."
+     },
+     {
+      "t": "point",
+      "v": "Glacfar",
+      "m": 1,
+      "note": "(vi) Glacfar / Glac / Glactha le podchraoltaí i seánra ar bith i mbliana."
+     }
+    ],
+    "practice": [
+     "The scheme prints the five words to circle but no mark beside each; Question 6 is 10 marks and (b) is 5, so each word earns 1, as the 2025 and 2026 schemes print."
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 6,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-8",
+    "kind": "rubric",
+    "marks": 5,
+    "schemePage": 14,
+    "question": [
+     "Samhlaigh go bhfuil tú féin chun podchraoladh i nGaeilge a dhéanamh chun cur isteach ar an gcomórtas thuas. Roghnaigh teideal oiriúnach Gaeilge don phodchraoladh agus tabhair míniú gairid ar an ábhar ann."
+    ],
+    "criteria": [
+     {
+      "id": "teideal",
+      "label": "Teideal",
+      "max": 2,
+      "guidance": [
+       "Teideal = 2 mharc"
+      ]
+     },
+     {
+      "id": "miniu",
+      "label": "Míniú",
+      "max": 3,
+      "guidance": [
+       "Glac le míniú tuisceanach ar bith."
+      ],
+      "bands": [
+       {
+        "label": "Forbairt mhaith",
+        "range": "3"
+       },
+       {
+        "label": "Forbairt réasúnta",
+        "range": "2"
+       },
+       {
+        "label": "Forbairt lag",
+        "range": "1"
+       }
+      ]
+     }
+    ],
+    "practice": [
+     "A suitable title earns 2; your explanation of what the podcast is about earns 3, 2 or 1 by how well you develop it."
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 7,
+    "parts": [
+     "a",
+     "b",
+     "c"
+    ],
+    "topic": "5-29",
+    "extra": [
+     "5-26"
+    ],
+    "kind": "rubric",
+    "marks": 40,
+    "schemePage": [
+     15,
+     16
+    ],
+    "stem": [
+     "Léigh gach cuid den cheist seo atá ar leathanach 10 agus 11 sula dtosaíonn tú ag freagairt.",
+     "Ainmnigh úrscéal nó dráma ó Liosta Téacsanna Dualgais T1 a ndearna tú staidéar air le linn do chúrsa. Ní mór teideal an úrscéil/an dráma sin agus ainm an údair a scríobh síos go cruinn."
+    ],
+    "question": [
+     "(a) Déan cur síos gairid ar eachtra amháin ón úrscéal/ón dráma.",
+     "(b) Conas a mhothaigh tú féin faoin eachtra sin?",
+     "(c) Scríobh píosa cainte le tabhairt do rang sa dara bliain agus mol do na scoláirí an t-úrscéal/an dráma is fearr leat féin ó Liosta Téacsanna Dualgais T1. I do phíosa cainte déan cur síos ar dhá rud ar bith as an liosta thíos:",
+     "an t-údar carachtar téama suíomh úsáid teanga teachtaireacht"
+    ],
+    "joinReason": "(a), (b) and (c) are all about the one novel or play you name above (a), and (b) asks how you felt about the event you describe in (a); the title and author marks belong to all three parts.",
+    "criteria": [
+     {
+      "id": "teideal",
+      "label": "Teideal an úrscéil/an dráma",
+      "max": 1,
+      "guidance": [
+       "Teideal an úrscéil an dráma: = 1 mharc"
+      ]
+     },
+     {
+      "id": "udar",
+      "label": "Údar an úrscéil/an dráma",
+      "max": 1,
+      "guidance": [
+       "Údar an úrscéil/an drama: = 1 mharc"
+      ]
+     },
+     {
+      "id": "a",
+      "max": 12,
+      "grid": {
+       "page": 15
+      },
+      "guidance": []
+     },
+     {
+      "id": "b",
+      "label": "Mothúchán",
+      "max": 6,
+      "guidance": [
+       "Glac le mothúchán ciallmhar ar bith. = 6 mharc"
+      ],
+      "bands": [
+       {
+        "label": "Forbairt mhaith",
+        "range": "5-6"
+       },
+       {
+        "label": "Forbairt réasúnta",
+        "range": "3-4"
+       },
+       {
+        "label": "Forbairt lag",
+        "range": "1-2"
+       }
+      ]
+     },
+     {
+      "id": "c",
+      "max": 20,
+      "grid": {
+       "page": 16
+      },
+      "guidance": []
+     }
+    ],
+    "practice": [
+     "One card for (a), (b) and (c): all three are about the novel or play you name. The title and the author earn a mark each; (a) and (c) each go in one band of their own grid: pick the band that fits that answer, then a mark inside it; (b) earns up to 6 by how well you develop the feeling."
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 8,
+    "parts": [],
+    "topic": "5-26",
+    "source": "hl-q8",
+    "kind": "rubric",
+    "marks": 50,
+    "schemePage": 17,
+    "note": "hl-prescribed",
+    "question": [
+     "Scríobh aiste dar teideal 'An duine is mó a bhfuil meas agam air/uirthi'. Is féidir leat scríobh faoi dhuine ó na boscaí thuas nó faoi dhuine ar bith eile. San aiste pléigh na pointí seo a leanas:",
+     [
+      "• an fáth ar roghnaigh mé an",
+      "duine seo"
+     ],
+     [
+      "• an t-éacht/gaisce is mó a",
+      "rinne an duine"
+     ],
+     "• dhá phointe faoi shaol an duine",
+     [
+      "• pointe amháin ar bith eile faoin",
+      "duine"
+     ]
+    ],
+    "criteria": [
+     {
+      "id": "aiste",
+      "max": 50,
+      "grid": {
+       "page": 17
+      },
+      "guidance": [
+       "N.B. Léirigh ar an script: P1, P2, P3, P4, P5",
+       "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+      ]
+     }
+    ],
+    "practice": [
+     "The scheme marks this essay as one piece on the grid it prints, and its lowest band starts at 10: decide which band fits your whole answer, then give a mark inside its range. P1 to P5 are the points the examiner marks on your script."
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 9,
+    "parts": [
+     "a"
+    ],
+    "topic": "6-6",
+    "kind": "question",
+    "marks": 7,
+    "stem": "Eolaí Óg na Bliana",
+    "question": [
+     "Athscríobh an abairt seo a leanas sa bhosca thíos agus cuir na comharthaí poncaíochta (ceannlitreacha, camóga, lánstadanna, etc.) isteach mar is gá. Tá (i) déanta mar shampla duit.",
+     "(1) is taispeántas agus comórtas bliantúil é eolaí óg na bliana",
+     [
+      "(1):",
+      "Is taispeántas agus comórtas bliantúil é Eolaí Óg na Bliana."
+     ],
+     "(2) déirigh thar barr leis an gcomórtas i mbliana agus thug sé spreagadh do dhaoine óga cumasacha a bhfuil dúil acu san eolaíocht sa teicneolaíocht agus sa mhatamaitic a dúirt uachtarán na héireann micheál d. ó huiginn"
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": [
+       "Ceannlitir (ag tús abairte)",
+       "Ceannlitir (ar ainmfhocal cinnte)",
+       "Ceannlitir (ar ainm duine/sloinne)",
+       "Uaschamóg (')",
+       "Camóg (,)",
+       "Lánstad (.)",
+       "Comharthaí cainte (\" /')"
+      ],
+      "claim": 7,
+      "per": 1,
+      "note": [
+       "\"D'éirigh thar barr leis an gcomórtas i mbliana agus thug sé spreagadh do",
+       "dhaoine óga cumasacha, a bhfuil dúil acu san eolaíocht, sa teicneolaíocht agus",
+       "sa mhatamaitic,\" a dúirt Uachtarán na hÉireann Micheál D. Ó hUiginn."
+      ]
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 9,
+    "parts": [
+     "b"
+    ],
+    "topic": "7-7",
+    "extra": [
+     "6-2"
+    ],
+    "kind": "question",
+    "marks": 3,
+    "question": [
+     "Meaitseáil trí cinn ar bith de na míreanna gramadaí sa ghreille ar chlé leis na focail atá sa ghreille ar dheis agus scríobh síos an litir cheart sa bhosca in aice leis an uimhir cheart atá sa ghreille. Tá (i) déanta mar shampla duit.",
+     [
+      "(1) An Chopail:",
+      "C"
+     ],
+     "(2) Aimsir Láithreach:",
+     "(3) Aidiacht:",
+     "(4) Tuiseal Ginideach:",
+     "(5) Réamhfhocal:",
+     "(6) Ainmfhocal:",
+     "(A) Eolaí Óg na Bliana",
+     "(B) Óga",
+     "(C) Is",
+     "(D) Sa",
+     "(E) Comórtas",
+     "(F) Tá"
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "label": "(Trí cinn ar bith ceart)",
+      "options": [
+       "(2) Aimsir Láithreach: 2 F",
+       "(3) Aidiacht: 3 B",
+       "(4) Tuiseal Ginideach: 4 A",
+       "(5) Réamhfhocal: 5 D",
+       "(6) Ainmfhocal: 6 E"
+      ],
+      "claim": 3,
+      "per": 1
+     }
+    ]
+   },
+   {
+    "level": "higher",
+    "q": 10,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-29",
+    "extra": [
+     "5-26"
+    ],
+    "kind": "rubric",
+    "marks": 25,
+    "schemePage": 19,
+    "note": "hl-prescribed",
+    "stem": [
+     "Ainmnigh gearrscéal ó Liosta Téacsanna Dualgais T1 a ndearna tú staidéar air le linn do chúrsa.",
+     "Scríobh teideal an ghearrscéil agus ainm an údair go soiléir."
+    ],
+    "question": [
+     "Scríobh léirmheas gairid ar an ngearrscéal atá ainmnithe agat."
+    ],
+    "criteria": [
+     {
+      "id": "teideal",
+      "label": "Teideal an ghearrscéil",
+      "max": 1,
+      "guidance": [
+       "Teideal an ghearrscéil: = 1 mharc"
+      ]
+     },
+     {
+      "id": "leirmheas",
+      "max": 24,
+      "grid": {
+       "page": 19
+      },
+      "guidance": []
+     }
+    ],
+    "practice": [
+     "The title earns 1 (the scheme prints no mark for the author this year); your review goes in one band of the grid the scheme prints: pick the band that fits it, then a mark inside it."
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 4,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-9",
+    "source": "ol-q4",
+    "kind": "question",
+    "marks": 10,
+    "tick": true,
+    "stem": "Déan staidéar ar an bpóstaer thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
+    "question": [
+     "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas.",
+     "Cuir tic (✓) sa bhosca ceart.",
+     "(i) Is comórtas cispheile sa Ghaeltacht atá i gceist.",
+     "(ii) Tá Cill na Martra i gContae Chorcaí.",
+     "(iii) Beidh 65 cluiche peile ar siúl.",
+     "(iv) Tá costas €25 ar na ticéid.",
+     "(v) Beidh ceol beo agus spraoi ar siúl gach oíche."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Bréagach",
+      "m": 2,
+      "note": "(i) Is comórtas cispheile sa Ghaeltacht atá i gceist."
+     },
+     {
+      "t": "point",
+      "v": "Fíor",
+      "m": 2,
+      "note": "(ii) Tá Cill na Martra i gContae Chorcaí."
+     },
+     {
+      "t": "point",
+      "v": "Bréagach",
+      "m": 2,
+      "note": "(iii) Beidh 65 cluiche peile ar siúl."
+     },
+     {
+      "t": "point",
+      "v": "Bréagach",
+      "m": 2,
+      "note": "(iv) Tá costas €25 ar na ticéid."
+     },
+     {
+      "t": "point",
+      "v": "Fíor",
+      "m": 2,
+      "note": "(v) Beidh ceol beo agus spraoi ar siúl gach oíche."
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 4,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-9",
+    "source": "ol-q4",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Cathain a bheidh na himeachtaí teaghlaigh ar siúl?"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "I rith an lae",
+      "m": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 4,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-9",
+    "source": "ol-q4",
+    "kind": "question",
+    "marks": 5,
+    "question": [
+     "Conas is féidir na ticéid a cheannach?"
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Ar líne / www.eventbrite.ie",
+      "claim": 1,
+      "per": 5
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 5,
+    "parts": [
+     "a",
+     "b",
+     "c",
+     "d",
+     "e",
+     "f"
+    ],
+    "topic": "5-29",
+    "kind": "rubric",
+    "marks": 35,
+    "schemePage": 12,
+    "stem": [
+     "Ainmnigh úrscéal nó dráma ó Liosta Téacsanna Dualgais T1, a ndearna tú staidéar air le linn",
+     "do chúrsa. Ní mór teideal an úrscéil/an dráma sin agus ainm an údair a scríobh síos go soiléir."
+    ],
+    "question": [
+     "(a) Teideal an úrscéil/an dráma.",
+     "(b) Ainm an údair.",
+     "(c) Ainm an charachtair is fearr leat.",
+     "(d) Luaigh fáth amháin arb é sin an carachtar is fearr leat.",
+     "(e) Déan cur síos ar eachtra amháin san úrscéal/sa dráma.",
+     "(f) Mínigh fáth amháin ar thaitin nó nár thaitin an t-úrscéal/an dráma leat."
+    ],
+    "joinReason": "(a) and (b) name the novel or play and (c) names a character in it; (d) is about that character and (e) and (f) about that text, so the six parts are one answer on one text.",
+    "criteria": [
+     {
+      "id": "a",
+      "label": "Teideal an úrscéil/an dráma",
+      "max": 1,
+      "guidance": [
+       "(a) Teideal an úrscéil/an dráma. = 1 marc"
+      ]
+     },
+     {
+      "id": "b",
+      "label": "Ainm an údair",
+      "max": 1,
+      "guidance": [
+       "(b) Ainm an údair. = 1 marc"
+      ]
+     },
+     {
+      "id": "c",
+      "label": "Ainm an charachtair is fearr leat",
+      "max": 3,
+      "guidance": [
+       "(c) Ainm an charachtair is fearr leat. = 3 mharc"
+      ]
+     },
+     {
+      "id": "d",
+      "label": "Fáth",
+      "max": 5,
+      "guidance": [
+       "(d) Luaigh fáth amháin gurb é sin an carachtar is fearr leat. = 5 mharc"
+      ]
+     },
+     {
+      "id": "e",
+      "max": 17,
+      "grid": {
+       "page": 12
+      },
+      "guidance": []
+     },
+     {
+      "id": "f-fr",
+      "label": "Freagra",
+      "max": 2,
+      "guidance": [
+       "(Fr + Fáth) 2 + 6 = 8 (Léirigh: Fr = 2, Fáth = 6)"
+      ]
+     },
+     {
+      "id": "f-fath",
+      "label": "Fáth",
+      "max": 6,
+      "guidance": [
+       "*Cuir san áireamh príomhghnéithe de cheart na teanga (gramadach, comhréir, struchtúr, briathra, ainmfhocail, aimsirí, litriú, poncaíocht, srl.)"
+      ],
+      "bands": [
+       {
+        "label": "Fáth maith",
+        "range": "6-5"
+       },
+       {
+        "label": "Fáth réasúnta",
+        "range": "4-3"
+       },
+       {
+        "label": "Fáth lag",
+        "range": "2-1"
+       },
+       {
+        "label": "Fáth gan fiúntas",
+        "range": "0"
+       }
+      ]
+     }
+    ],
+    "practice": [
+     "One card for (a) to (f): every part is about the novel or play you name, and its character. The title and the author earn a mark each, the character 3 and your reason for choosing them 5; (e) goes in one band of its grid, whose lowest band starts at 4; in (f) your answer earns 2 and your reason up to 6."
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 6,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-8",
+    "source": "ol-q6",
+    "kind": "rubric",
+    "marks": 15,
+    "schemePage": 13,
+    "stem": "Déan staidéar ar an bhfógra thíos agus freagair an cheist a ghabhann leis.",
+    "question": [
+     "Cé acu imeacht thuas arbh fhearr leat féin freastal air? Tabhair dhá chúis le do fhreagra."
+    ],
+    "criteria": [
+     {
+      "id": "imeacht",
+      "label": "Imeacht",
+      "max": 5,
+      "guidance": [
+       "Imeacht agus dhá chúis. = 5 + 5 + 5"
+      ]
+     },
+     {
+      "id": "cuis1",
+      "label": "Cúis 1",
+      "max": 5,
+      "guidance": [
+       "*Cuir san áireamh príomhghnéithe de cheart na teanga (gramadach, comhréir, struchtúr, briathra, ainmfhocail, aimsirí, litriú, poncaíocht)"
+      ]
+     },
+     {
+      "id": "cuis2",
+      "label": "Cúis 2",
+      "max": 5,
+      "guidance": []
+     }
+    ],
+    "practice": [
+     "The event you choose earns 5 and each of your two reasons up to 5. The scheme also prints bands of 8-7, 6-5 and 4-3 for a reason, which do not fit a reason worth 5, so they are left off this card."
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 7,
+    "parts": [],
+    "topic": "5-29",
+    "extra": [
+     "5-26"
+    ],
+    "kind": "rubric",
+    "marks": 25,
+    "schemePage": 14,
+    "question": [
+     "Roghnaigh scannán ó Liosta Téacsanna Dualgais T1 a ndearna tú staidéar air le linn do chúrsa.",
+     "Scríobh amach fógra/póstaer sa spás thíos faoin scannán sin. Scríobh faoi na pointí seo a leanas:",
+     "• ainm an scannáin",
+     "• ainm an phríomhcharachtair",
+     "• pointe amháin faoi thús an scannáin",
+     "• pointe amháin faoi théama an scannáin",
+     "• pointe amháin faoi chríoch an scannáin",
+     "• pointe amháin eile faoin scannán"
+    ],
+    "criteria": [
+     {
+      "id": "ainm",
+      "label": "Ainm an scannáin nó Ainm an phríomhcharachtair",
+      "max": 1,
+      "guidance": [
+       "Ainm an scannáin nó Ainm an phríomhcharachtair = 1 mharc"
+      ]
+     },
+     {
+      "id": "fogra",
+      "max": 24,
+      "grid": {
+       "page": 14
+      },
+      "guidance": []
+     }
+    ],
+    "practice": [
+     "The name of the film or of its main character earns 1; the scheme marks the rest of the poster by impression on the grid it prints, whose lowest band starts at 5: pick the one band that fits it, then a mark inside it."
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 8,
+    "parts": [
+     "a"
+    ],
+    "topic": "5-9",
+    "source": "ol-q8",
+    "kind": "question",
+    "marks": 6,
+    "tick": true,
+    "stem": "Léigh an sliocht thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
+    "question": [
+     "Cén saghas cluiche é Wordle? (Alt 1)",
+     "Cuir tic (✓) leis an bhfreagra ceart."
+    ],
+    "choices": [
+     "Cluiche Sudoku",
+     "Cluiche focal ar líne",
+     "Cluiche éisteachta ar an bhfón"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Cluiche focal ar líne",
+      "m": 6
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 8,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-9",
+    "source": "ol-q8",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Cén bhliain a thosaigh daoine ag imirt Wordle? (Alt 1)"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "2021",
+      "m": 6
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 8,
+    "parts": [
+     "c"
+    ],
+    "topic": "5-9",
+    "source": "ol-q8",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Cén post atá ag Josh Wardle? (Alt 2)"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Is innealtóir bogearra é.",
+      "m": 6
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 8,
+    "parts": [
+     "d"
+    ],
+    "topic": "5-9",
+    "source": "ol-q8",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh mórtheanga amháin a bhfuil Wordle ar fáil inti. (Alt 2)"
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "An Fhraincis / an Spáinnis / an Ghearmáinis / Béarla.",
+      "claim": 1,
+      "per": 6
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 8,
+    "parts": [
+     "e"
+    ],
+    "topic": "5-9",
+    "source": "ol-q8",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Luaigh cluiche amháin a chruthaigh Linda Keating. (Alt 3)"
+    ],
+    "rows": [
+     {
+      "t": "anyN",
+      "options": "Foclach / Litreach",
+      "claim": 1,
+      "per": 6
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 8,
+    "parts": [
+     "f"
+    ],
+    "topic": "5-9",
+    "source": "ol-q8",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Céard a tharlaíonn sa chluiche 'Foclach' nuair a bhíonn an litir cheart san áit mhícheart? (Alt 3)"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Is tíl oráiste a leagtar taobh thiar di.",
+      "m": 6
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 8,
+    "parts": [
+     "g"
+    ],
+    "topic": "5-9",
+    "source": "ol-q8",
+    "kind": "question",
+    "marks": 6,
+    "question": [
+     "Cén saghas cluiche é 'Litreach'? (Alt 4)"
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Cluiche litrithe atá i ‘Litreach’ ina gcaitear éisteacht le focal agus é a litriú i gcúig iarracht nó níos lú.",
+      "m": 6
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 8,
+    "parts": [
+     "h"
+    ],
+    "topic": "5-8",
+    "kind": "rubric",
+    "marks": 12,
+    "schemePage": 16,
+    "question": [
+     "Ar mhaith leat féin Wordle nó Foclach nó Litreach a imirt? Tabhair fáth amháin le do fhreagra."
+    ],
+    "criteria": [
+     {
+      "id": "freagra",
+      "label": "Freagra",
+      "max": 6,
+      "guidance": [
+       "Ba maith / níor mhaith = 6 mharc"
+      ]
+     },
+     {
+      "id": "fath",
+      "label": "Fáth",
+      "max": 6,
+      "guidance": [
+       "Fáth ar bith ciallmhar = 6 mharc"
+      ]
+     }
+    ],
+    "practice": [
+     "Saying whether you would like to play earns 6 and a sensible reason earns 6."
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 8,
+    "parts": [
+     "i"
+    ],
+    "topic": "5-8",
+    "kind": "rubric",
+    "marks": 11,
+    "schemePage": 16,
+    "question": [
+     "Tabhair cuntas gairid ar chluiche ar bith is maith leat féin. Is féidir leat cluiche ríomhaire nó spórt nó cluiche boird, etc. a roghnú."
+    ],
+    "criteria": [
+     {
+      "id": "cuntas",
+      "label": "Cur síos",
+      "max": 11,
+      "guidance": [
+       "*Cuir san áireamh príomhghnéithe de cheart na teanga (gramadach, comhréir, struchtúr, briathra, ainmfhocail, aimsirí, litriú, poncaíocht, srl.)"
+      ],
+      "bands": [
+       {
+        "label": "Cur síos maith",
+        "range": "11-8"
+       },
+       {
+        "label": "Cur síos réasúnta",
+        "range": "7-5"
+       },
+       {
+        "label": "Cur síos lag",
+        "range": "4-2"
+       }
+      ]
+     }
+    ],
+    "practice": [
+     "Your account goes in one of the bands the scheme prints, 11-8, 7-5 or 4-2, by how well you describe the game. The scheme also prints \"gan fiúntas 0\" beneath them; no band holds 1."
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 9,
+    "parts": [
+     "a"
+    ],
+    "topic": "6-2",
+    "kind": "question",
+    "marks": 5,
+    "tick": true,
+    "stem": "Campa Scannánaíochta",
+    "question": [
+     "I ngach ceann de na habairtí thíos tá trí fhocal i gcló trom. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart. Tá (i) déanta mar shampla duit.",
+     "(i) Tá campa scannánaíochta trí Gaeilge / nGaeilge / Ghaeilge á reáchtáil i gConamara.",
+     "(ii) Táthar / Tá / Is fáilte roimh dhéagóirí a bheith páirteach ann.",
+     "(iii) Tá spás ar an gcampa do 20 duine / nduine / ndaoine.",
+     "(iv) Mairfidh an campa cúig lá san / sa / in iomlán.",
+     "(v) Is é Darach Mac an Iomaire atá i bun / mbun / bhun an champa scannánaíochta.",
+     "(vi) Deis iontach atá anseo don / dóibh / do dhéagóirí foghlaim faoi chúrsaí scannánaíochta."
+    ],
+    "rows": [
+     {
+      "t": "point",
+      "v": "Tá",
+      "m": 1,
+      "note": "(ii) Táthar / Tá / Is fáilte roimh dhéagóirí a bheith páirteach ann."
+     },
+     {
+      "t": "point",
+      "v": "duine",
+      "m": 1,
+      "note": "(iii) Tá spás ar an gcampa do 20 duine / nduine / ndaoine."
+     },
+     {
+      "t": "point",
+      "v": "san",
+      "m": 1,
+      "note": "(iv) Mairfidh an campa cúig lá san / sa / in iomlán."
+     },
+     {
+      "t": "point",
+      "v": "mbun",
+      "m": 1,
+      "note": "(v) Is é Darach Mac an Iomaire atá i bun / mbun / bhun an champa scannánaíochta."
+     },
+     {
+      "t": "point",
+      "v": "do",
+      "m": 1,
+      "note": "(vi) Deis iontach atá anseo don / dóibh / do dhéagóirí foghlaim faoi chúrsaí scannánaíochta."
+     }
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 9,
+    "parts": [
+     "b"
+    ],
+    "topic": "5-26",
+    "kind": "rubric",
+    "marks": 15,
+    "schemePage": 17,
+    "question": [
+     "Beidh campa samhraidh ar siúl i do cheantar féin go luath. Scríobh amach an fógra don champa samhraidh sin. San fhógra luaigh:",
+     "• an cineál campa samhraidh",
+     "• costas an champa samhraidh",
+     "• na laethanta agus an t-am a bheidh sé ar siúl",
+     "• pointe amháin eile faoin gcampa."
+    ],
+    "criteria": [
+     {
+      "id": "fogra",
+      "max": 15,
+      "grid": {
+       "page": 17
+      },
+      "guidance": []
+     }
+    ],
+    "practice": [
+     "The scheme marks this answer on the grid it prints: pick the one band that fits your whole answer, then a mark inside it."
+    ]
+   },
+   {
+    "level": "ordinary",
+    "q": 10,
+    "parts": [],
+    "topic": "5-26",
+    "kind": "rubric",
+    "marks": 30,
+    "schemePage": 18,
+    "question": [
+     "Scríobh alt dar teideal ‘An caitheamh aimsire is fearr liom՚.",
+     "Luaigh na pointí seo a leanas i d'alt:",
+     "• an fáth ar maith leat an caitheamh aimsire sin",
+     "• dhá bhuntáiste a bhaineann leis",
+     "• an uair a thosaigh tú an caitheamh aimsire",
+     "• pointe amháin eile faoin gcaitheamh aimsire."
+    ],
+    "criteria": [
+     {
+      "id": "alt",
+      "max": 30,
+      "grid": {
+       "page": 18
+      },
+      "guidance": [
+       "Marcáil le imprisean 30 marc N.B: (Taispeáin P1, P2, P3, P4, P5)",
+       "Cé go bhfuil cúig phointe sa cheist, moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+      ]
+     }
+    ],
+    "practice": [
+     "The scheme marks this article as one piece, by impression, on the grid it prints, whose lowest band starts at 0: pick the one band that fits it, then a mark inside it. P1 to P5 are the points the examiner marks on your script."
+    ]
+   }
+  ]
  }
 }

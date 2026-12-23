@@ -51,6 +51,7 @@ LABEL = re.compile(r'^\(([a-j])\)\s*(.*)$')
 ITEM = re.compile(r'^\((i|ii|iii|iv|v|vi|vii|viii)\)\s*(.*)$')
 FURNITURE = re.compile(r'^(Scrúdú Deiridh na Sraithe Sóisearaí, \d{4}|Gaeilge T1 - (Ard|Gnáth)leibhéal|\d{1,2})$')
 MARGIN = 65  # a part label sits at x 57; an item inside a part at x 71 or 85
+SECTION_MARGIN = 100  # the grey "Roinn A" banner: x 57 on most papers, x 69-70 on the 2024 Higher paper
 
 
 def paper_path(year, level, kind='exampapers'):
@@ -125,7 +126,7 @@ def census(year, level):
         for i, line in enumerate(lines):
             same_row = [l for l in lines if l is not line and abs(l.y0 - line.y0) < 4]
             m = SECTION.match(line.text)
-            if m and line.x0 < MARGIN and pno > 2:   # page 2 is the instructions page
+            if m and line.x0 < SECTION_MARGIN and pno > 2:   # page 2 is the instructions page
                 section = m.group(1)
                 continue
             m = QUESTION.match(line.text)

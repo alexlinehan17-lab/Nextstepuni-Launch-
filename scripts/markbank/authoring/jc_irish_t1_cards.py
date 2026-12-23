@@ -158,7 +158,17 @@ def grid_blocks(page, bbox):
             cells[ci].setdefault((w[5], w[6]), []).append(w)
         texts = []
         for lines in cells:
-            ordered = sorted(lines.values(), key=lambda ws: (round(min(x[1] for x in ws)), min(x[0] for x in ws)))
+            ordered = sorted(lines.values(), key=lambda ws: (min(x[1] for x in ws), min(x[0] for x in ws)))
+            # lines whose tops are under a point apart are one printed row, read left to right: a bullet set
+            # 0.3 below its words still leads them (2024 OL Q7 Íseal, "• Eolas bearnach…")
+            rows = []
+            for ws in ordered:
+                top = min(x[1] for x in ws)
+                if rows and top - rows[-1][0] < 1:
+                    rows[-1][1].append(ws)
+                else:
+                    rows.append([top, [ws]])
+            ordered = [ws for _, row in rows for ws in sorted(row, key=lambda ws: min(x[0] for x in ws))]
             texts.append('\n'.join(' '.join(x[4] for x in sorted(l, key=lambda x: x[0])) for l in ordered))
         blocks.append(texts)
     return blocks

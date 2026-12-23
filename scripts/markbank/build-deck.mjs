@@ -1477,9 +1477,11 @@ function brokenGlyphs(text) {
   // The 2022 Higher Junior Cycle Irish paper closes 'Amhrán Tí' (p7, Q4(b))
   // with U+055A, which Calibri draws as its own glyph 6722 (rendered: a right
   // single quote): the SEC's document holds the character itself, as Croatian's
-  // U+01C3 does. Junior Cycle Irish only; every other deck is checked as before.
+  // U+01C3 does. The 2024 Ordinary Irish T1 paper closes 'An caitheamh aimsire is
+  // fearr liom' (p13, Q10) with the same character. Junior Cycle Irish (T2 and T1)
+  // only; every other deck is checked as before.
   const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ')
-    && !(SUBJECT_ID === 'jc-irish' && ch === '\u055A'));
+    && !((SUBJECT_ID === 'jc-irish' || SUBJECT_ID === 'jc-irish-t1') && ch === '\u055A'));
   if (!hits.length) return null;
   const uniq = [...new Set(hits)];
   return `${hits.length} unreadable glyph(s) from a broken font subset, e.g. `

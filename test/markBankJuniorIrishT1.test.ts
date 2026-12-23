@@ -23,6 +23,9 @@ const byId = (id: string) => all.find(card => card.id === id)!;
 // Per sitting: the cards at each level and the marks each Roinn B question prints on the paper (225 Higher, 210
 // Ordinary; Roinn A's 45 and 60 wait for the recordings).
 const SITTINGS = {
+  // 2024 Higher prints its "Roinn A"/"Roinn B" banners at x 69-70 (57 elsewhere): without the census's SECTION_MARGIN
+  // the paper read as no section at all and none of its cards was made.
+  2024: { higher: 14, ordinary: 18, hlMarks: { 4: 65, 5: 25, 6: 10, 7: 40, 8: 50, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 35, 6: 15, 7: 25, 8: 65, 9: 20, 10: 30 } },
   2025: { higher: 14, ordinary: 18, hlMarks: { 4: 65, 5: 25, 6: 10, 7: 40, 8: 50, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 35, 6: 15, 7: 25, 8: 65, 9: 20, 10: 30 } },
   2026: { higher: 15, ordinary: 18, hlMarks: { 4: 65, 5: 25, 6: 10, 7: 40, 8: 50, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 35, 6: 15, 7: 25, 8: 65, 9: 20, 10: 30 } },
 } as const;
@@ -71,6 +74,11 @@ describe('Junior Cycle Irish T1', () => {
     // 2025 Ordinary Q5: (a) and (b) name the text, (c) its character, (d) and (e) are about them.
     expect(byId('jc-irish-t1-2025-ol-q5-abcde').questionRef).toBe('2025 OL Q5(a)–(e)');
     expect(all.some(card => /^jc-irish-t1-2025-ol-q5-[abcde]$/.test(card.id))).toBe(false);
+    // 2024 Higher Q7: (b) asks about the event (a) describes, from the one novel or play (c) speaks about. 2024
+    // Ordinary Q5: (a) and (b) name the text, (c) its character, (d) to (f) are about them.
+    expect(byId('jc-irish-t1-2024-hl-q7-abc').questionRef).toBe('2024 HL Q7(a)–(c)');
+    expect(byId('jc-irish-t1-2024-ol-q5-abcdef').questionRef).toBe('2024 OL Q5(a)–(f)');
+    expect(all.some(card => /^jc-irish-t1-2024-(hl-q7-[abc]|ol-q5-[a-f])$/.test(card.id))).toBe(false);
   });
 
   it('marks every grid in whole marks from 0 to its maximum, the criteria adding to the card', () => {
@@ -88,6 +96,13 @@ describe('Junior Cycle Irish T1', () => {
     }
     // The grids whose lowest printed band starts above 0 (BANDS_FROM_LOWEST, as for T2).
     expect(lowest).toEqual({
+      'jc-irish-t1-2024-hl-q6-b miniu': 1,
+      'jc-irish-t1-2024-hl-q7-abc b': 1,
+      'jc-irish-t1-2024-hl-q8 aiste': 10,
+      'jc-irish-t1-2024-ol-q5-abcdef e': 4,
+      'jc-irish-t1-2024-ol-q7 fogra': 5,
+      'jc-irish-t1-2024-ol-q8-i cuntas': 2,
+      'jc-irish-t1-2024-ol-q9-b fogra': 4,
       'jc-irish-t1-2025-hl-q6-b fath': 2,
       'jc-irish-t1-2025-hl-q8 riomhphost': 10,
       'jc-irish-t1-2025-hl-q10-ab b-fath': 1,
@@ -102,6 +117,10 @@ describe('Junior Cycle Irish T1', () => {
     expect(moladh[0].bands!.map(b => [b.label, b.marks[0], b.marks[b.marks.length - 1]]))
       .toEqual([['Ard', 44, 50], ['Meán', 26, 43], ['Íseal', 10, 25]]);
     expect(rubricLanguage('jc-irish-t1')).toBe('Irish');
+    // A band's bullet printed 0.3 pt below its own words is still one row with them (2024 OL Q7, Íseal).
+    const fogra = (byId('jc-irish-t1-2024-ol-q7').rubric as { criteria: Criterion[] }).criteria.find(c => c.id === 'fogra')!;
+    const iseal = (fogra.bands as { label: string; marks: number[]; guidance?: string[] }[]).find(b => b.label === 'Íseal')!;
+    expect(iseal.guidance!.slice(0, 2)).toEqual(['Iarracht ar achoimre ar 1 - 5 phointe eolais', 'Eolas bearnach nó míchruinn nó lochtach']);
   });
 
   it('carries the prescribed-text deduction on exactly the cards the Aguisín names', () => {
@@ -112,6 +131,9 @@ describe('Junior Cycle Irish T1', () => {
       'jc-irish-t1-2026-hl-q10-a', 'jc-irish-t1-2026-hl-q5-a', 'jc-irish-t1-2026-hl-q8',
       'jc-irish-t1-2026-ol-q10', 'jc-irish-t1-2026-ol-q5-abcd',
     ]);
+    // 2024 Higher prints the older Aguisín (Imlitir 0036/2018); the 2024 Ordinary scheme prints none.
+    const older = all.filter(card => JSON.stringify(card.rubric ?? {}).includes('Imlitir 0036/2018')).map(card => card.id);
+    expect(older.sort()).toEqual(['jc-irish-t1-2024-hl-q10-a', 'jc-irish-t1-2024-hl-q5', 'jc-irish-t1-2024-hl-q8']);
   });
 
   it('lifts the circled words and the choices exactly as printed, fadas and all', () => {
@@ -123,6 +145,13 @@ describe('Junior Cycle Irish T1', () => {
     expect(rows('jc-irish-t1-2025-ol-q9-a')).toEqual(['áit', 'bhí', 'Cluichí', 'chapall', 'dó']);
     expect(rows('jc-irish-t1-2025-ol-q4-a')).toEqual(['Fíor', 'Fíor', 'Fíor', 'Fíor', 'Bréagach']);
     expect(byId('jc-irish-t1-2026-ol-q8-a').questionChoices).toEqual(['Anuraidh', 'Le linn ré an Ghorta Mhóir', 'Sa bhliain 2007']);
+    expect(rows('jc-irish-t1-2024-hl-q6-a')).toEqual(['hidirbhliana', 'iontu', 'ndéantar', 'Beidh', 'Glacfar']);
+    expect(rows('jc-irish-t1-2024-ol-q9-a')).toEqual(['Tá', 'duine', 'san', 'mbun', 'do']);
+    expect(rows('jc-irish-t1-2024-ol-q4-a')).toEqual(['Bréagach', 'Fíor', 'Bréagach', 'Bréagach', 'Fíor']);
+    expect(rows('jc-irish-t1-2024-hl-q4-a')).toEqual(['Fíor', 'Bréagach', 'Fíor']);
+    expect(byId('jc-irish-t1-2024-ol-q8-a').questionChoices).toEqual(['Cluiche Sudoku', 'Cluiche focal ar líne', 'Cluiche éisteachta ar an bhfón']);
+    // The 2024 Ordinary Q10 title closes with U+055A, as printed (Calibri's glyph 6722, drawn as a right quote).
+    expect(byId('jc-irish-t1-2024-ol-q10').questionText).toContain('‘An caitheamh aimsire is fearr liom\u055A.');
     expect(byId('jc-irish-t1-2025-ol-q8-a').questionChoices).toEqual(['Sa bhliain 2025', 'Thart ar dheich mbliana ó shin', 'Anuraidh']);
   });
 
@@ -130,6 +159,7 @@ describe('Junior Cycle Irish T1', () => {
     // A row's note names the printed statement it marks; the student must see that statement before the reveal.
     const ticks = all.filter(card => ((card.rows ?? []) as { contextNote?: string }[]).some(row => /^(\(\w+\)|\d+\.) /.test(row.contextNote ?? '')));
     expect(ticks.map(card => card.id).sort()).toEqual([
+      'jc-irish-t1-2024-hl-q4-a', 'jc-irish-t1-2024-hl-q6-a', 'jc-irish-t1-2024-ol-q4-a', 'jc-irish-t1-2024-ol-q9-a',
       'jc-irish-t1-2025-hl-q4-a', 'jc-irish-t1-2025-hl-q6-a', 'jc-irish-t1-2025-ol-q4-a', 'jc-irish-t1-2025-ol-q9-a',
       'jc-irish-t1-2026-hl-q4-a', 'jc-irish-t1-2026-hl-q6-a', 'jc-irish-t1-2026-ol-q4-a', 'jc-irish-t1-2026-ol-q9-a',
     ]);
@@ -141,7 +171,7 @@ describe('Junior Cycle Irish T1', () => {
   });
 
   it('draws on the card the picture a question asks about', () => {
-    expect(Object.keys(PICTURES.cards)).toEqual(['jc-irish-t1-2025-hl-q8', 'jc-irish-t1-2026-hl-q8']);
+    expect(Object.keys(PICTURES.cards)).toEqual(['jc-irish-t1-2024-hl-q8', 'jc-irish-t1-2025-hl-q8', 'jc-irish-t1-2026-hl-q8']);
     expect(PICTURES.cuts).toEqual([]);
   });
 
