@@ -33,8 +33,9 @@ vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new
 
 const noScheme = AGREEK_ORDINARY.filter(isNoSchemeCard);
 type TranslationCard = SecRubricCard & { rubric: TranslationRubric };
-const translations = LATIN_HIGHER
+const allTranslations = LATIN_HIGHER
   .filter((card): card is TranslationCard => isRubricCard(card) && card.rubric.system === 'translation');
+const translations = allTranslations.filter(card => card.year === 2023 && card.section === 'Q2');
 const virgil = translations.find(card => card.id === 'lat-2023-hl-a-q2-i')!;
 
 describe('Ancient Greek 2022 Ordinary: no marking scheme was published', () => {
@@ -131,7 +132,13 @@ describe('Latin 2023 Higher Q2: an unseen translation marked unit by unit', () =
 
   it('leaves every other card in both decks a card of the kind it was', () => {
     expect(AGREEK_ORDINARY.filter(c => isPointCard(c) && !c.noScheme).every(c => !isNoSchemeCard(c))).toBe(true);
-    expect(LATIN_HIGHER.filter(c => isRubricCard(c)).every(c => c.year === 2023 && c.questionRef.includes('Q2('))).toBe(true);
+    expect(LATIN_HIGHER.filter(isRubricCard)).toEqual(allTranslations);
+    expect(allTranslations).toHaveLength(24);
+    for (const card of allTranslations) {
+      expect(card.questionRef).toMatch(/^202[3-6] HL Section [AB] Q(2\(ii?\)|3\(i\))$/);
+      expect(card.totalMarks).toBe(card.section === 'Q2' ? 65 : 60);
+      expect(tariffReconciles(card)).toBe(true);
+    }
   });
 });
 
