@@ -1,0 +1,1303 @@
+{
+ "v": 1,
+ "subject": "jc-applied-technology",
+ "headingSource": "curriculum.ts jc-applied-technology outline (the Junior Cycle Applied Technology specification: its three strands and 32 learning outcomes, as printed)",
+ "groups": [
+  {
+   "id": "jc-applied-technology-common",
+   "level": "common",
+   "label": "Common Level",
+   "topics": [
+    "jc-applied-technology-0-0",
+    "jc-applied-technology-1-1",
+    "jc-applied-technology-1-2",
+    "jc-applied-technology-1-3",
+    "jc-applied-technology-1-4",
+    "jc-applied-technology-1-5",
+    "jc-applied-technology-1-6",
+    "jc-applied-technology-1-7",
+    "jc-applied-technology-1-8",
+    "jc-applied-technology-1-9",
+    "jc-applied-technology-1-10",
+    "jc-applied-technology-1-11",
+    "jc-applied-technology-1-12",
+    "jc-applied-technology-1-13",
+    "jc-applied-technology-2-1",
+    "jc-applied-technology-2-2",
+    "jc-applied-technology-2-3",
+    "jc-applied-technology-2-4",
+    "jc-applied-technology-2-5",
+    "jc-applied-technology-2-6",
+    "jc-applied-technology-2-7",
+    "jc-applied-technology-2-8",
+    "jc-applied-technology-2-9",
+    "jc-applied-technology-2-10",
+    "jc-applied-technology-3-1",
+    "jc-applied-technology-3-2",
+    "jc-applied-technology-3-3",
+    "jc-applied-technology-3-4",
+    "jc-applied-technology-3-5",
+    "jc-applied-technology-3-6",
+    "jc-applied-technology-3-7",
+    "jc-applied-technology-3-8",
+    "jc-applied-technology-3-9"
+   ]
+  }
+ ],
+ "asks": {
+  "jc-applied-technology-2022-cl-q1-a-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q1-a-ii": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q1-a-iii": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q1-b-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q1-b-ii": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q1-c": [
+   [
+    "jc-applied-technology-1-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q1-d": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q1-e": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q1-f-i-ii": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-a-i": [
+   [
+    "jc-applied-technology-3-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-a-ii": [
+   [
+    "jc-applied-technology-3-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-b-i": [
+   [
+    "jc-applied-technology-2-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-b-ii": [
+   [
+    "jc-applied-technology-2-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-c-i-ii-iii": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-d-i-ii": [
+   [
+    "jc-applied-technology-1-2"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-e-i-ii-iii-iv": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-f": [
+   [
+    "jc-applied-technology-1-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-g-i-ii-iii-iv": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-h-i": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-h-ii": [
+   [
+    "jc-applied-technology-3-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-h-iii": [
+   [
+    "jc-applied-technology-3-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q2-h-iv": [
+   [
+    "jc-applied-technology-3-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q3-a-i-ii-iii": [
+   [
+    "jc-applied-technology-2-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q3-b-i": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q3-b-ii": [
+   [
+    "jc-applied-technology-3-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q3-b-iii-iv": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q3-c-i-ii": [
+   [
+    "jc-applied-technology-1-11"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q3-c-iii": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2022-cl-q3-d-i-ii-iii": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-a-i": [
+   [
+    "jc-applied-technology-3-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-a-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-a-iii": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-a-iv": [
+   [
+    "jc-applied-technology-3-5"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-b-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-b-ii-iii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-c-i": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-c-ii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-c-iii": [
+   [
+    "jc-applied-technology-1-11"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-d-i": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-d-ii": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-d-iii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-d-iv": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-d-v": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-e-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-e-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-e-iii": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q1-e-iv": [
+   [
+    "jc-applied-technology-1-2"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-a-i": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-a-ii": [
+   [
+    "jc-applied-technology-1-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-a-iii": [
+   [
+    "jc-applied-technology-1-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-b-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-b-ii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-b-iii": [
+   [
+    "jc-applied-technology-1-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-c-i": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-c-ii": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-c-iii-iv": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-d-i": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-d-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-d-iii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-e-i": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-e-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q2-e-iii": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q3-a-i": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q3-a-ii": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q3-a-iii": [
+   [
+    "jc-applied-technology-3-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q3-a-iv": [
+   [
+    "jc-applied-technology-3-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q3-b-i": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q3-b-ii": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q3-b-iii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q3-c-i": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2023-cl-q3-c-ii": [
+   [
+    "jc-applied-technology-1-11"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-a-i": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-a-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-a-iii": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-b-i": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-b-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-b-iii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-c-i": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-c-ii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-c-iii": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-d-i": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-d-ii": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-e": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-f": [
+   [
+    "jc-applied-technology-1-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-g-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-g-ii": [
+   [
+    "jc-applied-technology-1-11"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q1-g-iii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-a-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-a-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-a-iii": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-a-iv": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-b-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-b-ii": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-b-iii": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-b-iv": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-c-i": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q2-c-ii": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q3-a-i": [
+   [
+    "jc-applied-technology-3-2"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q3-a-ii": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q3-a-iii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q3-b-i": [
+   [
+    "jc-applied-technology-1-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q3-b-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q3-b-iii": [
+   [
+    "jc-applied-technology-1-2"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q3-c-i": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q3-c-ii": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q4-a-i": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q4-a-ii": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q4-a-iii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q4-b-i": [
+   [
+    "jc-applied-technology-2-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q4-b-ii": [
+   [
+    "jc-applied-technology-2-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q4-c-i": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q4-c-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2024-cl-q4-c-iii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-a-i": [
+   [
+    "jc-applied-technology-3-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-a-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-a-iii": [
+   [
+    "jc-applied-technology-3-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-b-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-b-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-b-iii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-b-iv": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-c-i": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-c-ii": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-d-i": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-d-ii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-d-iii": [
+   [
+    "jc-applied-technology-1-11"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-e": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-f-i": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q1-f-ii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-a-i": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-a-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-b-i": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-b-ii": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-c-i": [
+   [
+    "jc-applied-technology-2-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-c-ii": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-c-iii": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-c-iv": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-c-v": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-d-i": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-d-ii": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-d-iii": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-d-iv": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-e-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-e-ii": [
+   [
+    "jc-applied-technology-1-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-e-iii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-f-i": [
+   [
+    "jc-applied-technology-2-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-f-ii": [
+   [
+    "jc-applied-technology-2-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q2-g": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-a": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-b": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-c-i": [
+   [
+    "jc-applied-technology-1-5"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-c-ii": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-c-iii": [
+   [
+    "jc-applied-technology-3-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-d-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-d-ii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-d-iii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-e-i": [
+   [
+    "jc-applied-technology-1-2"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-e-ii": [
+   [
+    "jc-applied-technology-1-2"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2025-cl-q3-e-iii": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-a-i": [
+   [
+    "jc-applied-technology-2-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-a-ii": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-a-iii": [
+   [
+    "jc-applied-technology-1-11"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-a-iv": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-b-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-b-ii": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-b-iii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-b-iv": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-b-v": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-b-vi": [
+   [
+    "jc-applied-technology-1-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-c-i": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-c-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-c-iii": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-d-i": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-d-ii": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q1-d-iii": [
+   [
+    "jc-applied-technology-2-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-a-i": [
+   [
+    "jc-applied-technology-1-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-a-ii": [
+   [
+    "jc-applied-technology-3-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-a-iii": [
+   [
+    "jc-applied-technology-3-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-a-iv": [
+   [
+    "jc-applied-technology-3-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-b-i": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-b-ii": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-b-iii": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-b-iv": [
+   [
+    "jc-applied-technology-2-6"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-b-v": [
+   [
+    "jc-applied-technology-2-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-b-vi": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-c-i": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-c-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-c-iii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-c-iv": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-d-i": [
+   [
+    "jc-applied-technology-2-3"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-d-ii": [
+   [
+    "jc-applied-technology-2-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q2-d-iii": [
+   [
+    "jc-applied-technology-2-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q3-a-i": [
+   [
+    "jc-applied-technology-1-11"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q3-a-ii": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q3-b-i-ii": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q3-b-iii": [
+   [
+    "jc-applied-technology-2-8"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q3-b-iv": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q3-c-i-ii": [
+   [
+    "jc-applied-technology-1-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q3-c-iii": [
+   [
+    "jc-applied-technology-1-2"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q3-c-iv": [
+   [
+    "jc-applied-technology-1-2"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q3-c-v": [
+   [
+    "jc-applied-technology-1-11"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q4-a-i": [
+   [
+    "jc-applied-technology-3-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q4-a-ii": [
+   [
+    "jc-applied-technology-1-9"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q4-a-iii": [
+   [
+    "jc-applied-technology-2-7"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q4-a-iv": [
+   [
+    "jc-applied-technology-3-4"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q4-b-i": [
+   [
+    "jc-applied-technology-2-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q4-b-ii": [
+   [
+    "jc-applied-technology-2-1"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q4-b-iii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q4-c-i": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ],
+  "jc-applied-technology-2026-cl-q4-c-ii": [
+   [
+    "jc-applied-technology-1-10"
+   ],
+   "r1"
+  ]
+ }
+}

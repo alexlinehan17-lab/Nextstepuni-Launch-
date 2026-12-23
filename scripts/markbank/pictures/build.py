@@ -26,7 +26,7 @@ report under "left", with its reason; test/markBankPicturesOnCard.test.ts pins t
 Needs the paper corpus (paper-trail-corpus/) and PyMuPDF. MARKBANK_PICTURES_EXTRA names a second corpus folder for
 papers the local corpus lacks; MARKBANK_PICTURES_CACHE keeps the page readings between runs.
 """
-import argparse, collections, json, multiprocessing, os, re, subprocess, sys, tempfile
+import argparse, atexit, collections, json, multiprocessing, os, re, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -467,6 +467,8 @@ def main():
     ap.add_argument('--dry', action='store_true')
     a = ap.parse_args()
     tmp = tempfile.mkdtemp(prefix='markbank-pictures-')
+    # The dump is about 71 MB and nothing reads it after this run: 107 left behind filled 7 GB (23 Dec 2026).
+    atexit.register(shutil.rmtree, tmp, ignore_errors=True)
     runtime = a.runtime or os.path.join(tmp, 'authored.json')
     if not a.runtime:
         node('dump-runtime.mjs', runtime, 'authored')

@@ -3,21 +3,74 @@
   "subjectId": "jc-applied-technology",
   "level": "common",
   "lang": "ev",
+  "year": 2022,
+  "fileid": "JC125CLP000EV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-applied-technology-1-6",
+    "secondary": "jc-applied-technology-1-9"
+   },
+   {
+    "n": "2",
+    "primary": "jc-applied-technology-3-8",
+    "secondary": "jc-applied-technology-1-6"
+   },
+   {
+    "n": "3",
+    "primary": "jc-applied-technology-2-3",
+    "secondary": "jc-applied-technology-2-6"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-applied-technology",
+  "level": "common",
+  "lang": "iv",
+  "year": 2022,
+  "fileid": "JC125CLP000IV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-applied-technology-1-6",
+    "secondary": "jc-applied-technology-1-9"
+   },
+   {
+    "n": "2",
+    "primary": "jc-applied-technology-3-8",
+    "secondary": "jc-applied-technology-1-6"
+   },
+   {
+    "n": "3",
+    "primary": "jc-applied-technology-2-3",
+    "secondary": "jc-applied-technology-2-6"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-applied-technology",
+  "level": "common",
+  "lang": "ev",
   "year": 2023,
   "fileid": "JC125CLP000EV.pdf",
   "paperKey": "single",
   "q": [
    {
     "n": "1",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-9",
+    "secondary": "jc-applied-technology-1-10"
    },
    {
     "n": "2",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-9",
+    "secondary": "jc-applied-technology-2-7"
    },
    {
     "n": "3",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-6",
+    "secondary": "jc-applied-technology-1-11"
    }
   ]
  },
@@ -31,15 +84,18 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-9",
+    "secondary": "jc-applied-technology-1-10"
    },
    {
     "n": "2",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-9",
+    "secondary": "jc-applied-technology-2-7"
    },
    {
     "n": "3",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-6",
+    "secondary": "jc-applied-technology-1-11"
    }
   ]
  },
@@ -53,19 +109,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-9",
+    "secondary": "jc-applied-technology-1-6"
    },
    {
     "n": "2",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-2-3",
+    "secondary": "jc-applied-technology-1-9"
    },
    {
     "n": "3",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-2-9",
+    "secondary": "jc-applied-technology-1-3"
    },
    {
     "n": "4",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-10",
+    "secondary": "jc-applied-technology-1-6"
    }
   ]
  },
@@ -79,19 +139,23 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-9",
+    "secondary": "jc-applied-technology-1-6"
    },
    {
     "n": "2",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-2-3",
+    "secondary": "jc-applied-technology-1-9"
    },
    {
     "n": "3",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-2-9",
+    "secondary": "jc-applied-technology-1-3"
    },
    {
     "n": "4",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-10",
+    "secondary": "jc-applied-technology-1-6"
    }
   ]
  },
@@ -105,15 +169,18 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-10",
+    "secondary": "jc-applied-technology-1-9"
    },
    {
     "n": "2",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-2-3",
+    "secondary": "jc-applied-technology-2-10"
    },
    {
     "n": "3",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-10",
+    "secondary": "jc-applied-technology-2-7"
    }
   ]
  },
@@ -127,15 +194,78 @@
   "q": [
    {
     "n": "1",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-10",
+    "secondary": "jc-applied-technology-1-9"
    },
    {
     "n": "2",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-2-3",
+    "secondary": "jc-applied-technology-2-10"
    },
    {
     "n": "3",
-    "primary": "jc-applied-technology-0-0"
+    "primary": "jc-applied-technology-1-10",
+    "secondary": "jc-applied-technology-2-7"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-applied-technology",
+  "level": "common",
+  "lang": "ev",
+  "year": 2026,
+  "fileid": "JC125CLP000EV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-applied-technology-2-9",
+    "secondary": "jc-applied-technology-1-9"
+   },
+   {
+    "n": "2",
+    "primary": "jc-applied-technology-1-9",
+    "secondary": "jc-applied-technology-2-3"
+   },
+   {
+    "n": "3",
+    "primary": "jc-applied-technology-1-11",
+    "secondary": "jc-applied-technology-1-10"
+   },
+   {
+    "n": "4",
+    "primary": "jc-applied-technology-1-10",
+    "secondary": "jc-applied-technology-3-4"
+   }
+  ]
+ },
+ {
+  "subjectId": "jc-applied-technology",
+  "level": "common",
+  "lang": "iv",
+  "year": 2026,
+  "fileid": "JC125CLP000IV.pdf",
+  "paperKey": "single",
+  "q": [
+   {
+    "n": "1",
+    "primary": "jc-applied-technology-2-9",
+    "secondary": "jc-applied-technology-1-9"
+   },
+   {
+    "n": "2",
+    "primary": "jc-applied-technology-1-9",
+    "secondary": "jc-applied-technology-2-3"
+   },
+   {
+    "n": "3",
+    "primary": "jc-applied-technology-1-11",
+    "secondary": "jc-applied-technology-1-10"
+   },
+   {
+    "n": "4",
+    "primary": "jc-applied-technology-1-10",
+    "secondary": "jc-applied-technology-3-4"
    }
   ]
  }
