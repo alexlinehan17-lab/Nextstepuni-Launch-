@@ -25,6 +25,7 @@ ask. Every line is folded: the SEC sets non-breaking spaces between words.
 """
 import os
 import re
+import unicodedata
 import sys
 
 import fitz
@@ -68,15 +69,48 @@ def fileid(year, level=LEVEL):
 def fold(text):
     # 2026 sets a stray control character after some heads ("Question 2\x08"): it prints nothing.
     text = re.sub(r'[\x00-\x08\x0b-\x1f]', '', text)
+    # 2022 p25 sets "B-ﬂat major" with the Unicode fl ligature: the letters it stands for (its compatibility form).
+    text = re.sub('[\ufb00-\ufb06]', lambda m: unicodedata.normalize('NFKC', m.group()), text)
     return re.sub(r'[\s\u00a0]+', ' ', text.replace('Ɵ', 'ti')).strip()
+
+
+def named_glyphs(doc, page, table):
+    """(span font name, character code) -> the text of a glyph a simple font names only by its Calibri glyph id.
+
+    2022 p25 sets "after" in a Type1 Calibri subset whose /Differences call code 3 "g332": Calibri's own glyph id
+    332 (the "ft" ligature), which has no Unicode, so rawdict reports the code ("a\x03er") and the trace U+FFFD.
+    The shared glyph table (glyph_ids.json, derived from sane sightings) reads that id. A (name, code) is kept only
+    when the page's simple fonts of that name agree on it and the table knows the id; any other such glyph stays
+    U+FFFD for the lift gates to refuse."""
+    seen = {}
+    for xref, _ext, typ, base, *_ in page.get_fonts(full=True):
+        if typ not in ('Type1', 'TrueType'):
+            continue
+        enc = doc.xref_get_key(xref, 'Encoding')
+        if enc[0] != 'xref':
+            continue
+        diffs = re.search(r'/Differences\s*\[([^\]]*)\]', doc.xref_object(int(enc[1].split()[0]), compressed=True))
+        code = None
+        for tok in re.findall(r'\d+|/[^\s/\[\]]+', diffs.group(1) if diffs else ''):
+            if tok[0] != '/':
+                code = int(tok)
+                continue
+            m = re.fullmatch(r'/g(\d+)', tok)
+            if m:
+                seen.setdefault((re.sub(r'^[A-Z]{6}\+', '', base), chr(code)), set()).add(f'{G.family(base)}|{m.group(1)}')
+            code += 1
+    return {k: table['gid'][next(iter(ids))] for k, ids in seen.items()
+            if len(ids) == 1 and next(iter(ids)) in table['gid']}
 
 
 def lines(year, level=LEVEL):
     """Every text line of the paper: (page, x, y, bold, text), in reading order."""
     out = []
     glyphs = None
+    table = G.load_table()
     with fitz.open(paper_path(year, level)) as doc:
         for pno, page in enumerate(doc, start=1):
+            named = named_glyphs(doc, page, table)
             # 2025 draws its Calibri with no Unicode at all: each such glyph is read by its id (jc_music_glyphs.py),
             # and an id the map does not name becomes U+FFFD, which every lift gate refuses. Other years: none.
             unnamed = G.page_unnamed(page)
@@ -85,16 +119,20 @@ def lines(year, level=LEVEL):
                 import jc_music_glyphs
                 glyphs = jc_music_glyphs.load()
 
-            def char(ch):
+            def char(ch, font):
                 key = (round(ch['origin'][0], 2), round(ch['origin'][1], 2))
                 hit = origin.get(key) if key in unnamed else None
+                # A CID glyph with no Unicode reports its own id as the character; a simple font's reports its code,
+                # which its /Differences may name by Calibri glyph id (named_glyphs).
+                if hit and ord(ch['c'][0]) != hit[1] and (font, ch['c']) in named:
+                    return named[(font, ch['c'])]
                 if hit and hit[0] == 'Calibri':
                     return glyphs.get(hit[1], '\ufffd')
                 return ch['c']
 
             for block in page.get_text('rawdict')['blocks']:
                 for line in block.get('lines', []):
-                    texts = [''.join(char(ch) for ch in s['chars']) for s in line['spans']]
+                    texts = [''.join(char(ch, s['font']) for ch in s['chars']) for s in line['spans']]
                     spans = [s for s, t in zip(line['spans'], texts) if t.strip()]
                     if not spans:
                         continue

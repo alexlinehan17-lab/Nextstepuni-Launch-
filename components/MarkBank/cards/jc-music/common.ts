@@ -1340,4 +1340,434 @@ export const CARDS: SecCard[] = [
     { id: "q6-c-i-ii-iii-iv-5", kind: "criterion", verbatim: "Answer: — up to …3", marks: 3, contextNote: "Where a candidate does not answer part (i), they cannot get any marks for parts (ii), (iii) and (iv) unless they name the style in these parts of the question.\nNB - Marks cannot be awarded for correct features of a piece unless a style has been named and that piece is valid for the style.", permittedMarks: [0,1,2,3] },
     ],
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q1-d-i-ii-iii-iv", topicId: "jc-music-3-1", conceptId: "jc-music-name-event-have-created-playlist-name",
+    section: "Q1", questionRef: "2022 CL Q1(d)(i)–(iv)",
+    questionText: "(i) Name an event that you have created a playlist for.\n(ii) Name one song/piece, with its composer/performer, that you included in this playlist.\n(iii) State one reason why you chose this song/piece.\n(iv) Describe one way this playlist could be shared with a global audience.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q1-d-i-ii-iii-iv-1", kind: "criterion", verbatim: "Answer: — Chosen event", marks: 2, permittedMarks: [0,2] },
+    { id: "q1-d-i-ii-iii-iv-2", kind: "criterion", verbatim: "Song/Piece: — Chosen song", marks: 2, permittedMarks: [0,2] },
+    { id: "q1-d-i-ii-iii-iv-3", kind: "criterion", verbatim: "Composer/Performer: — Chosen composer/performer", marks: 2, permittedMarks: [0,2] },
+    { id: "q1-d-i-ii-iii-iv-4", kind: "criterion", verbatim: "Answer: — Reason supports the inclusion of the song for the event.", marks: 2, contextNote: "Reference to music not required for 2m\nMood, lyrics accepted for 2m", permittedMarks: [0,1,2] },
+    { id: "q1-d-i-ii-iii-iv-5", kind: "criterion", verbatim: "Answer: —\nValid description of how the playlist could be shared.\nNaming a sharing process/platform", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q2-b", topicId: "jc-music-1-9", conceptId: "jc-music-iii",
+    section: "Q2", questionRef: "2022 CL Q2(b)",
+    stem: "Identify the three missing time signatures at X, Y and Z on the score.",
+    questionText: "(i) X\n(ii) Y\n(iii) Z",
+    practiceNotes: ["In the exam, Excerpt 5 is played twice for part (b). The answer here can be read from the printed score."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "q2-b-1", kind: "point", verbatim: "(i) X", marks: 5, contextNote: "The scheme prints its answer as a picture: its print is shown on this card.", ask: true },
+    { id: "q2-b-2", kind: "point", verbatim: "(ii) Y", marks: 5, contextNote: "The scheme prints its answer as a picture: its print is shown on this card.", ask: true },
+    { id: "q2-b-3", kind: "point", verbatim: "(iii) Z", marks: 5, contextNote: "The scheme prints its answer as a picture: its print is shown on this card.", ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Score",
+          "title": "The score with its missing time signatures at X, Y and Z, and the table of time signatures to choose from, printed with Question 2(b)",
+          "pages": [
+                8,
+                9
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.067,
+                            0.148,
+                            0.941,
+                            0.879
+                      ]
+                },
+                {
+                      "p": 9,
+                      "r": [
+                            0.092,
+                            0.107,
+                            0.916,
+                            0.33
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Music 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The score this question is about, as the examination printed it."
+    },
+    figure: {
+          "candId": "jc-music-2022-CL-scheme-q2-b",
+          "src": "/exam-figures/jc-music/markbank/jc-music-2022-CL-scheme-q2-b.png",
+          "srcHash": "8b2da34086a26e94a1b6c87ada6c7db1",
+          "alt": "The scheme's answers to Question 2(b): the time signature ticked for X, for Y and for Z.",
+          "attribution": "SEC Junior Cycle Music 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q2-c", topicId: "jc-music-1-4", conceptId: "jc-music-composing-insert-suitable-chord-symbols-six",
+    section: "Q2", questionRef: "2022 CL Q2(c)",
+    questionText: "Composing Task\nInsert suitable chord symbols in the six empty boxes provided to add harmony to the Happy Birthday theme.",
+    practiceNotes: ["Box 1 to Box 6 are the six empty boxes in the order the score prints them, numbered as the scheme's picture of the answer numbers them."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "q2-c-1", kind: "anyN", verbatim: "Box 1", marks: null, contextNote: "5 marks per correct chord\nChords that partially harmonise (apart from last two chords which must be D or D7 and G):\nWhere root of a chord is correct but the suffix or accidental is missing: 0\nAllow 2 marks for each correct chord that is notated in Roman Numerals.\nChords must be fully correct to be awarded this mark.\nChords that are partially correct 0\nRoman Numeral notation must be completely accurate:\nUpper case for major chords (i.e. no dots on the “I”s)\nLower case for minor chords (i.e. dots on the “i”s)", group: {"claimMax":1,"perOption":5,"options":["D","D7","Where two of the notes are part of the named chord","Where one note is part of the named chord"],"optionMarks":[5,5,3,1],"optionOf":[null,null,null,null]} },
+    { id: "q2-c-2", kind: "anyN", verbatim: "Box 2", marks: null, group: {"claimMax":1,"perOption":5,"options":["G","Where two of the notes are part of the named chord","Where one note is part of the named chord"],"optionMarks":[5,3,1],"optionOf":[null,null,null]} },
+    { id: "q2-c-3", kind: "anyN", verbatim: "Box 3", marks: null, group: {"claimMax":1,"perOption":5,"options":["C","Am","Where two of the notes are part of the named chord","Where one note is part of the named chord"],"optionMarks":[5,5,3,1],"optionOf":[null,null,null,null]} },
+    { id: "q2-c-4", kind: "anyN", verbatim: "Box 4", marks: null, group: {"claimMax":1,"perOption":5,"options":["G","Em","Where two of the notes are part of the named chord","Where one note is part of the named chord"],"optionMarks":[5,5,3,1],"optionOf":[null,null,null,null]} },
+    { id: "q2-c-5", kind: "anyN", verbatim: "Box 5", marks: null, contextNote: "last two chords which must be D or D7 and G", group: {"claimMax":1,"perOption":5,"options":["D","D7"]} },
+    { id: "q2-c-6", kind: "point", verbatim: "Box 6 — G", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Happy Birthday",
+          "title": "The Happy Birthday theme with its six empty chord boxes, and the chord bank grid, printed with Question 2(c)",
+          "pages": [
+                10,
+                11
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.084,
+                            0.172,
+                            0.941,
+                            0.879
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.092,
+                            0.077,
+                            0.916,
+                            0.392
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Music 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The score this question is about, as the examination printed it."
+    },
+    figure: {
+          "candId": "jc-music-2022-CL-scheme-q2-c",
+          "src": "/exam-figures/jc-music/markbank/jc-music-2022-CL-scheme-q2-c.png",
+          "srcHash": "6f9a2d9f4f6922dc6ec99e29c4e89f25",
+          "alt": "The scheme's chords for the six boxes of the Happy Birthday theme, with its notes on chords that partially harmonise.",
+          "attribution": "SEC Junior Cycle Music 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q3-b-i-ii-iii", topicId: "jc-music-1-5", conceptId: "jc-music-name-four-notes-score-three-these",
+    section: "Q3", questionRef: "2022 CL Q3(b)(i)–(iii)",
+    questionText: "(i) Name the four notes at X on the score.\n(ii) Three of these notes form the chord of:\nC major\nF major\nG minor\n(iii) Name one note at X which is not part of the chord you chose in part (ii).",
+    practiceNotes: ["In the exam, Excerpt 2 is played once only for part (b). The answer here can be read from the printed score."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "q3-b-i-ii-iii-1", kind: "point", verbatim: "Note 1 — C", marks: 1 },
+    { id: "q3-b-i-ii-iii-2", kind: "point", verbatim: "Note 2 — F", marks: 1 },
+    { id: "q3-b-i-ii-iii-3", kind: "point", verbatim: "Note 3 — G", marks: 1 },
+    { id: "q3-b-i-ii-iii-4", kind: "point", verbatim: "Note 4 — A", marks: 1 },
+    { id: "q3-b-i-ii-iii-5", kind: "point", verbatim: "F major", marks: 4 },
+    { id: "q3-b-i-ii-iii-6", kind: "point", verbatim: "Note name — G", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Score",
+          "title": "The score with the four notes under X, printed with Question 3(b)",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.092,
+                            0.113,
+                            0.941,
+                            0.243
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Music 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The score this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q3-c-i-ii", topicId: "jc-music-2-8", conceptId: "jc-music-write-chord-progression-each-cadence-roman",
+    section: "Q3", questionRef: "2022 CL Q3(c)(i)–(ii)",
+    stem: "There are two cadences indicated on the score at Y and Z.",
+    questionText: "(i) Write the chord progression of each cadence in Roman Numerals.\nA chord bank grid is given at the bottom of the page to help you.\n(ii) Select the cadence that matches this chord progression.\nA sample is given below to guide you.",
+    practiceNotes: ["In the exam, Excerpt 3 is played once only for part (c). The answer here can be read from the printed score."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "q3-c-i-ii-1", kind: "criterion", verbatim: "Y — I - V", marks: 2, contextNote: "1 + 1 + 4", permittedMarks: [0,1,2] },
+    { id: "q3-c-i-ii-2", kind: "point", verbatim: "Y — Imperfect", marks: 4 },
+    { id: "q3-c-i-ii-3", kind: "criterion", verbatim: "Z — V - I", marks: 2, permittedMarks: [0,1,2] },
+    { id: "q3-c-i-ii-4", kind: "point", verbatim: "Z — Perfect", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Score",
+          "title": "The score with the cadences at Y and Z, then the cadence table and the chord bank grid, printed with Question 3(c)",
+          "pages": [
+                14,
+                15
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.084,
+                            0.113,
+                            0.949,
+                            0.849
+                      ]
+                },
+                {
+                      "p": 15,
+                      "r": [
+                            0.118,
+                            0.196,
+                            0.916,
+                            0.73
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Music 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The score this question is about, as the examination printed it."
+    },
+    figure: {
+          "candId": "jc-music-2022-CL-scheme-q3-c-i-c-ii",
+          "src": "/exam-figures/jc-music/markbank/jc-music-2022-CL-scheme-q3-c-i-c-ii.png",
+          "srcHash": "b5ee64a1bbea8bb704e9d7988ebaf20c",
+          "alt": "The scheme's answers to Question 3(c): the chord progression at Y and at Z in Roman numerals, with the cadence ticked for each.",
+          "attribution": "SEC Junior Cycle Music 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q3-f-i", topicId: "jc-music-3-11", conceptId: "jc-music-describe-way-music-irish-performers-promoted",
+    section: "Q3", questionRef: "2022 CL Q3(f)(i)",
+    questionText: "(i) Describe one way in which the music of Irish performers is promoted on local or national Irish media.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q3-f-i-1", kind: "criterion", verbatim: "Answer: — Valid description", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q3-f-ii", topicId: "jc-music-3-10", conceptId: "jc-music-explain-way-irish-musicians-benefit-royalties",
+    section: "Q3", questionRef: "2022 CL Q3(f)(ii)",
+    questionText: "(ii) Explain one way in which Irish musicians benefit from royalties.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "q3-f-ii-1", kind: "criterion", verbatim: "Answer: — Valid description", marks: 4, permittedMarks: [0,1,2,3,4] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q3-f-iii", topicId: "jc-music-3-10", conceptId: "jc-music-iii-name-organisation-responsible-collecting-royalties",
+    section: "Q3", questionRef: "2022 CL Q3(f)(iii)",
+    questionText: "(iii) Name one organisation responsible for collecting royalties on behalf of Irish songwriters and performers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q3-f-iii-1", kind: "criterion", verbatim: "Answer: — Valid organisation", marks: 3, permittedMarks: [0,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level, pp.22-23 — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q4-b-i-ii", topicId: "jc-music-2-2", conceptId: "jc-music-compose-melody-key-major-given-rhythm",
+    section: "Q4", questionRef: "2022 CL Q4(b)(i)–(ii)",
+    stem: "Composing Task\nYour school is running a jingle competition to promote the message of hand hygiene. One of your classmates has written lyrics and asked you to compose a melody.",
+    questionText: "(i) Compose your own melody in the key of F major to the given rhythm to complete the tune. End on the keynote/doh.\n(ii) Add suitable phrasing.",
+    totalMarks: 28,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "melody",
+                      "label": "Quality of melody, including ending on doh",
+                      "maxMarks": 28,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28],
+                      "guidance": [
+                            "Clarifications",
+                            "Melodies must be excellent in all respects (shape, flow and sense of direction) to be considered in the top band.",
+                            "Following on from this:",
+                            "a. Melodies that do not end on doh cannot be considered as excellent (sense of direction not excellent) and cannot be in the top band",
+                            "b. Melodies that do not extend the range outside the given opening cannot be considered as excellent (sense of shape and sense of direction not excellent) and so cannot be in the top band",
+                            "c. Melodies that stay within the range of the given opening can possibly be considered to have a very good sense of direction, depending on the actual notes in the melody.",
+                            "d. Melodies that only use the same pitches as the given opening can possibly be considered to have very good shape, depending on the actual notes in the melody."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Excellent shape, flow and sense of direction in melody.",
+                                  "marks": [25,26,27,28],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Very good shape, flow and sense of direction in melody",
+                                  "marks": [20,21,22,23,24],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Good shape, flow and sense of direction in melody",
+                                  "marks": [15,16,17,18,19],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Fairly good shape, flow and sense of direction in melody, rhythm mostly accurate",
+                                  "marks": [10,11,12,13,14],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Some sense of shape, of melodic shape, little sense of key, rhythm somewhat accurate",
+                                  "marks": [5,6,7,8,9],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Little or no attempt, erratic melodic shape, given rhythm not used",
+                                  "marks": [0,1,2,3,4],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Deduct 2 marks where phrasing has been omitted\n(word slurring/phrase mark/comma/tick are acceptable forms of phrasing)",
+          "practiceNotes": [
+                "Play or sing your melody to the given rhythm, then place it in the band whose description fits it, and at a mark inside it. Take 2 marks off if you added no phrasing."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Score",
+          "title": "The given rhythm and opening of the hand hygiene jingle, in F major, printed with Question 4(b)",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.092,
+                            0.303,
+                            0.916,
+                            0.701
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Music 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The score this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q5-a-i-ii-iii-iv", topicId: "jc-music-1-5", conceptId: "jc-music-key-signature-indicates-key-flat-major",
+    section: "Q5", questionRef: "2022 CL Q5(a)(i)–(iv)",
+    stem: "Identify the meaning of the following terms and symbols:",
+    questionText: "(i) This key signature indicates the key of:\nB-flat major\nF major\nD major\n(ii) The dot after the note:\nadds half of the value of the note\nstaccato (short and detached)\nlegato (smoothly)\n(iii) rall.\ngradually get quieter\ngradually speed up\ngradually slow down\n(iv) The symbol above the note:\nfermata (pause)\ntrill (ornament)\ntenuto (hold the note for its full value)",
+    practiceNotes: ["In the exam, Excerpt 1 is played twice for part (a). Each answer is the meaning of a printed term or symbol, so it needs no recording."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "q5-a-i-ii-iii-iv-1", kind: "point", verbatim: "(i) — F major", marks: 4 },
+    { id: "q5-a-i-ii-iii-iv-2", kind: "point", verbatim: "(ii) — adds half of the value of the note", marks: 4 },
+    { id: "q5-a-i-ii-iii-iv-3", kind: "point", verbatim: "(iii) — gradually slow down", marks: 4 },
+    { id: "q5-a-i-ii-iii-iv-4", kind: "point", verbatim: "(iv) — fermata (pause)", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "displayInline": true,
+          "label": "Terms and symbols",
+          "title": "The key signature, the two symbols and the term printed for Question 5(a)(i)–(iv), each with its three choices",
+          "pages": [
+                25
+          ],
+          "regions": [
+                {
+                      "p": 25,
+                      "r": [
+                            0.092,
+                            0.089,
+                            0.916,
+                            0.79
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Music 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The score this question is about, as the examination printed it."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q6-d-i", topicId: "jc-music-3-5", conceptId: "jc-music-explain-term-incidental-music",
+    section: "Q6", questionRef: "2022 CL Q6(d)(i)",
+    questionText: "(i) Explain the term incidental music.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q6-d-i-1", kind: "criterion", verbatim: "Answer: — Valid explanation.", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC046CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Music 2022 Common Level — © State Examinations Commission.",
+    id: "jc-music-2022-cl-q6-d-ii", topicId: "jc-music-3-5", conceptId: "jc-music-describe-piece-incidental-music-have-created",
+    section: "Q6", questionRef: "2022 CL Q6(d)(ii)",
+    questionText: "(ii) Describe a piece of incidental music you have created and performed.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q6-d-ii-1", kind: "criterion", verbatim: "Answer: — Valid description.", marks: 5, contextNote: "NB: Allow up to 3 marks for a valid description of a piece of incidental music that the candidate themselves did not create.", permittedMarks: [0,1,2,3,4,5] },
+    ],
+  } as SecCard,
 ];
