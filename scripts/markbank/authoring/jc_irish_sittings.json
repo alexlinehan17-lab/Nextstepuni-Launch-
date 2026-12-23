@@ -3,8 +3,9 @@
  "2026": {
   "listening": {"recording": "JC001ZLP017IV.mp3", "title": ["Roinn A", "Cluastuiscint"]},
   "sources": {
-   "ol-q1": {"level": "ordinary", "kind": "source-illustration", "label": "Roinn A", "title": "Ceist 1", "page": 3, "box": [56, 195, 544, 324],
-             "ack": ["Na híomhánna ar leathanach 3: www.dublinairport.com, www.finishline.com, www.fashionista.com, www.tripadvisor.ie"]},
+   "ol-q1": {"level": "ordinary", "kind": "question-figure", "label": "Roinn A", "title": "Ceist 1", "page": 3, "box": [56, 195, 544, 324],
+             "ack": ["Na híomhánna ar leathanach 3: www.dublinairport.com, www.finishline.com, www.fashionista.com, www.tripadvisor.ie"],
+             "alt": "The four pictures printed in a row for Ceist 1(a), from left to right: an airport, with an aircraft on the apron; a wall of shelves holding runners; a clothes shop; cups of coffee and toasted sandwiches on a table."},
    "hl-q4": {"level": "higher", "kind": "source-text", "label": "Roinn B", "title": "Electric Picnic – féile mhór cheoil", "page": 6, "box": [50, 142, 545, 627],
              "ack": ["An téacs ar leathanach 6: bunaithe ar fhoinsí éagsúla", "An íomhá ar leathanach 6: www.tuairisc.ie"]},
    "hl-q6": {"level": "higher", "kind": "source-illustration", "label": "Roinn B", "title": "Ceist 6", "page": 10, "box": [50, 72, 545, 236],

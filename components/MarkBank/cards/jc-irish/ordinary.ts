@@ -39,27 +39,6 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "q1-a-1", kind: "point", verbatim: "Fourth picture from the left", marks: 5 },
     ],
-    sourceMaterial: {
-          "kind": "source-illustration",
-          "label": "Roinn A",
-          "title": "Ceist 1",
-          "pages": [
-                3
-          ],
-          "regions": [
-                {
-                      "p": 3,
-                      "r": [
-                            0.0907,
-                            0.2292,
-                            0.9173,
-                            0.3872
-                      ]
-                }
-          ],
-          "attribution": "Na híomhánna ar leathanach 3: www.dublinairport.com, www.finishline.com, www.fashionista.com, www.tripadvisor.ie. As printed in the SEC Junior Cycle Irish 2026 Ordinary Level paper — © State Examinations Commission.",
-          "presentationNote": "The pictures this question asks about, as the examination printed them."
-    },
     audioMaterial: {
           "kind": "source-audio",
           "label": "Ceist 1",
@@ -69,6 +48,15 @@ export const CARDS: SecCard[] = [
           "canonicalUrl": "https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3",
           "attribution": "© State Examinations Commission.",
           "presentationNote": "Official Higher and Ordinary Level recording (one recording for the whole listening test). Play the part named on the card."
+    },
+    questionFigure: {
+          "candId": "jc-irish-2026-ol-q1",
+          "src": "/exam-figures/jc-irish/markbank/jc-irish-2026-ol-q1.png",
+          "srcHash": "75df2afddcbc100a3923b2b740fab91f",
+          "alt": "The four pictures printed in a row for Ceist 1(a), from left to right: an airport, with an aircraft on the apron; a wall of shelves holding runners; a clothes shop; cups of coffee and toasted sandwiches on a table.",
+          "lettersVisible": [],
+          "attribution": "Na híomhánna ar leathanach 3: www.dublinairport.com, www.finishline.com, www.fashionista.com, www.tripadvisor.ie. As printed in the SEC Junior Cycle Irish 2026 Ordinary Level paper — © State Examinations Commission.",
+          "includesPrompt": false
     },
   } as SecCard,
   {

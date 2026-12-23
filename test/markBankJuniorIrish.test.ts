@@ -8,6 +8,7 @@
  * (Roinn A, Questions 1 to 3) of a sitting whose recording is not yet named:
  * 2026's are carded (each card carries the SEC recording JC001ZLP017IV.mp3),
  * 2022 to 2025's are not yet. */
+import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { inflateSync } from 'node:zlib';
@@ -101,7 +102,14 @@ describe('Junior Cycle Irish', () => {
     // The one picture-tick part: the scheme ticks the fourth picture, so the card names it by its place.
     const tick = all.find(card => card.id === 'jc-irish-2026-ol-q1-a')!;
     expect((tick.rows as { verbatim: string }[]).map(row => row.verbatim)).toEqual(['Fourth picture from the left']);
-    expect((tick.sourceMaterial as { kind: string }).kind).toBe('source-illustration');
+    // Its pictures are its question figure, drawn above the typed question: beside a recording the card screen
+    // draws no source-illustration (the pilot's photographs, 23 Dec 2026).
+    const figure = tick.questionFigure as { src: string; srcHash: string; includesPrompt: boolean };
+    expect(tick.sourceMaterial).toBeUndefined();
+    expect(figure.src).toBe('/exam-figures/jc-irish/markbank/jc-irish-2026-ol-q1.png');
+    expect(figure.includesPrompt).toBe(false);
+    const png = join(process.cwd(), 'public', figure.src);
+    expect(createHash('md5').update(readFileSync(png)).digest('hex')).toBe(figure.srcHash);
   });
 
   // build-deck and the bank's provenance check read this one rule (scripts/markbank/jcIrishScheme.mjs): the place
@@ -116,7 +124,9 @@ describe('Junior Cycle Irish', () => {
     expect(irishPictureTickTraces('jc-irish', scheme, tick, { ...row, marks: 3 })).toBe(false);
     expect(irishPictureTickTraces('jc-irish', scheme, tick, { ...row, verbatim: 'An caife' })).toBe(false);
     expect(irishPictureTickTraces('jc-irish', scheme, { ...tick, qa: { gates: ['paper-text-lift'] } }, row)).toBe(false);
-    expect(irishPictureTickTraces('jc-irish', scheme, { ...tick, sourceMaterial: undefined }, row)).toBe(false);
+    expect(irishPictureTickTraces('jc-irish', scheme, { ...tick, questionFigure: undefined }, row)).toBe(false);
+    expect(irishPictureTickTraces('jc-irish', scheme,
+      { ...tick, questionFigure: { ...(tick.questionFigure as object), includesPrompt: true } }, row)).toBe(false);
     expect(irishPictureTickTraces('jc-irish', normalise(`${tick.questionText} (b)`), tick, row)).toBe(false);
   });
 
@@ -286,8 +296,7 @@ describe('Junior Cycle Irish', () => {
 
   it('draws on the card the pictures a question asks about', () => {
     expect(Object.keys(PICTURES.cards).sort())
-      .toEqual(['2022', '2023', '2024', '2025', '2026'].flatMap(year => ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`))
-        .concat('jc-irish-2026-ol-q1-a').sort());
+      .toEqual(['2022', '2023', '2024', '2025', '2026'].flatMap(year => ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`)).sort());
   });
 
   // Desk rule (15 Dec 2026): a picture ends on white paper with its last line whole. The Mark Bank cards draw their
