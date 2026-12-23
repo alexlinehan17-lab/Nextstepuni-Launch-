@@ -1,0 +1,1140 @@
+{
+ "year": 2024,
+ "reviewedAt": "2026-12-23",
+ "rubric": {
+  "A": [
+   "All candidates must answer Section A: Myth and Daily Life.",
+   "Attempt all questions"
+  ],
+  "B": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section B: The World of Achilles, Rome – Classical Studies",
+   "Attempt all questions"
+  ],
+  "C": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section C*: Latin – Classical Language",
+   "Attempt all questions",
+   "* In Section C, the vocabulary glossaries use the following abbreviations:",
+   "m. = masculine f. = feminine n. = neuter pl. = plural"
+  ],
+  "D": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section D: Ancient Greek – Classical Language",
+   "Attempt all questions"
+  ]
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions about ancient Greek/ Roman gods and goddesses."
+   ],
+   "sources": {
+    "gods": {
+     "kind": "source-illustration",
+     "label": "Images 1–4",
+     "title": "Four images of ancient Greek and Roman gods and goddesses",
+     "p": 4,
+     "box": [
+      105,
+      138,
+      480,
+      546
+     ]
+    },
+    "table1a": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "Image number, name (Greek or Roman), role (god/ goddess of…)",
+     "p": 4,
+     "box": [
+      54,
+      570,
+      545,
+      726
+     ],
+     "inline": true
+    },
+    "table1c": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "Greek name, Roman name",
+     "p": 5,
+     "box": [
+      92,
+      395,
+      503,
+      636
+     ],
+     "inline": true
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 30,
+   "intro": [
+    "Read this passage about the myth of Echo and Narcissus and answer the questions below."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The myth of Echo and Narcissus",
+     "p": 6,
+     "box": [
+      53,
+      104,
+      543,
+      414
+     ]
+    },
+    "imageA": {
+     "kind": "source-illustration",
+     "label": "Image A",
+     "title": "Image A: Echo, Narcissus and Cupid",
+     "p": 6,
+     "box": [
+      105,
+      412,
+      490,
+      730
+     ]
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions."
+   ],
+   "sources": {}
+  },
+  "4": {
+   "schemeTotal": 30,
+   "intro": [
+    "Read the text below and answer the questions on education in ancient Rome. The text is from a biography of Marcus Cato the Elder, the famous Roman statesman."
+   ],
+   "sources": {
+    "text": {
+     "kind": "source-text",
+     "label": "Text",
+     "title": "Education in Cato’s household, from a biography of Marcus Cato the Elder",
+     "p": 11,
+     "box": [
+      53,
+      114,
+      543,
+      244
+     ]
+    },
+    "imageA": {
+     "kind": "source-illustration",
+     "label": "Image A",
+     "title": "Image A: two objects used in education in ancient Rome",
+     "p": 12,
+     "box": [
+      158,
+      55,
+      437,
+      230
+     ]
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions."
+   ],
+   "sources": {}
+  },
+  "6": {
+   "schemeTotal": 30,
+   "sources": {
+    "domus": {
+     "kind": "source-illustration",
+     "label": "Image A",
+     "title": "Image A: domus",
+     "p": 15,
+     "box": [
+      58,
+      340,
+      543,
+      612
+     ]
+    },
+    "oikos": {
+     "kind": "source-illustration",
+     "label": "Image B",
+     "title": "Image B: oikos",
+     "p": 16,
+     "box": [
+      54,
+      287,
+      533,
+      737
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "gods",
+    "table1a"
+   ],
+   "schemePages": [
+    3
+   ],
+   "topic": "jc-classics-4-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "1. — Athena / Minerva",
+     "marks": 1,
+     "contextNote": [
+      "12 marks: 1 mark each name, 2 marks each role."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "1. — one valid answer, such as: wisdom, war, weaving.",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2. — Hades / Pluto",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2. — one valid answer, such as: underworld, wealth, metal.",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "3. — Artemis / Diana",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "3. — one valid answer, such as: wild animals, moon, childbirth.",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "4. — Apollo",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "4. — one valid answer, such as: poetry, medicine, sun.",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "gods"
+   ],
+   "schemePages": [
+    3
+   ],
+   "topic": "jc-classics-4-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "identifies 2 symbols/features, or 1 symbol with expansion/explanation",
+     "marks": 8,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "8 marks: 1 -2 marks each explanation, based on amount of information given.",
+      "2 marks: identifies 2 symbols/features, or 1 symbol with expansion/explanation",
+      "1 mark: identifies 1 symbol/feature"
+     ],
+     "slide": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "partLabel": "Image"
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "table1c"
+   ],
+   "schemePages": [
+    3
+   ],
+   "topic": "jc-classics-4-2",
+   "matching": "pairs",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Aphrodite — Venus",
+     "marks": 2,
+     "contextNote": [
+      "10 marks: 2 marks each name."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Demeter — Ceres",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hephaestus — Vulcan",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Poseidon — Neptune",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Zeus — Jupiter",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "3 valid points/descriptions based on text",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "3 marks: 3 valid points/descriptions based on text",
+      "2 marks: 2 valid points/descriptions based on text",
+      "1 mark: 1 valid points/description based on text"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-8",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "2 marks: any 2 of the following:",
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "Hera cursed Echo",
+       "Hera took away Echo’s talents/voice",
+       "Echo was only able to repeat the words of others",
+       "Opinion about why Hera’s actions were bad"
+      ]
+     },
+     "contextNote": [
+      "• 2 marks: any 2 of the following:",
+      "• 1 mark: any 1 of the following:",
+      "• Hera cursed Echo",
+      "• Hera took away Echo’s talents/voice",
+      "• Echo was only able to repeat the words of others"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-8",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "sad about Narcissus’ rejection",
+     "marks": 2,
+     "contextNote": [
+      "• 2 marks ‘sad about Narcissus’ rejection’ + 1 mark ‘fades away to only a voice’"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "fades away to only a voice",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "passage",
+    "imageA"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-2",
+   "also": [
+    "jc-classics-4-1"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Discusses portrayal of Echo and Narcissus, one detail from image and passage.",
+     "marks": 6,
+     "steps": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "contextNote": [
+      "6 marks: Discusses portrayal of Echo and Narcissus, one detail from image and passage.",
+      "4 marks: Discusses portrayal of Echo and/or Narcissus, one detail from image and/or passage.",
+      "2 marks: Discusses portrayal of Echo and/or Narcissus"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-10",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "1 mark for name of each (e.g. Achilles’ heel; sword of Damocles; Pandora’s box; Herculean strength/effort; Arachnid; Echo; “Don’t fly too close to the sun”)",
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "Achilles’ heel",
+       "sword of Damocles",
+       "Pandora’s box",
+       "Herculean strength/effort",
+       "Arachnid",
+       "Echo",
+       "“Don’t fly too close to the sun”"
+      ]
+     },
+     "contextNote": [
+      "Expression:"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "detailed description",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "Explanation:",
+      "• 2 marks: detailed description",
+      "• 1 mark: basic description",
+      "• No marks awarded for words that do not come from an ancient Greek or Roman myth."
+     ],
+     "slide": [
+      2,
+      2
+     ],
+     "partLabel": "Explanation"
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-4-4",
+   "also": [
+    "jc-classics-4-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good summary, includes details of how something was first created/ got its name",
+     "marks": 10,
+     "steps": [
+      0,
+      2,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: very good summary, includes details of how something was first created/ got its name",
+      "7 marks: good summary, may be lacking in some details",
+      "4 marks: very basic or inaccurate summary, lacking in details",
+      "2 marks: provides name of the myth but no details or an accurate summary of a myth that is not relevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "1 mark each name of myth and each name of monster.",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "slide": [
+      2,
+      2
+     ],
+     "partLabel": "Myth"
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-6",
+   "text": [
+    "(b) Why do you think that ancient Greek/ Roman myths often have monsters in them? Give reasons for your answer."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good answer which includes at least 2 reasons, both with explanations",
+     "marks": 6,
+     "steps": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "contextNote": [
+      "6 marks: very good answer which includes at least 2 reasons, both with explanations",
+      "4 marks: good answer which includes at least 1 reason with explanation",
+      "2 marks: very basic answer; does not include explanation"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "3 myths, very good discussion. Includes expansion/elaboration about the theme which is backed up by 3 relevant myths. All 3 myths are supported with evidence.",
+     "marks": 20,
+     "steps": [
+      0,
+      3,
+      6,
+      12,
+      16,
+      20
+     ],
+     "contextNote": [
+      "20 marks: 3 myths, very good discussion. Includes expansion/elaboration about the theme which is backed up by 3 relevant myths. All 3 myths are supported with evidence.",
+      "16 marks: 3 myths, good discussion. Includes 3 relevant myths and connects them to the theme they have chosen. At least 2 myths are supported with evidence",
+      "12 marks: 2 myths, good discussion. Includes 2 relevant myths and connects them to the theme they have chosen. Each myth is supported with evidence.",
+      "6 marks: at least 1 myth, very basic or inaccurate discussion. Includes 1 relevant myth and connects it to the theme they have chosen. Some good details but lacking overall. 1 myth is supported with evidence;",
+      "OR names 3 myths and theme but no discussion/ details/evidence about the myths provided.",
+      "3 marks: names less than 3 things (myths or theme), no discussion/ details"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-5-1",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Chilo",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-5-5",
+   "also": [
+    "jc-classics-5-1"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Any two valid points as noted in the text (2+2)",
+     "marks": 4,
+     "steps": [
+      0,
+      2
+     ],
+     "slide": [
+      2,
+      2
+     ],
+     "partLabel": "Reason"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-5-1",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "1 mark each: reading, law, gymnastics",
+     "group": {
+      "claimMax": 3,
+      "perOption": 1,
+      "options": [
+       "reading",
+       "law",
+       "gymnastics"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-5-1",
+   "text": [
+    "(d) Why do you think that Roman statesmen like Cato decided it was important for their sons to learn “how to throw a javelin, to fight in armour, to ride and box, to endure both heat and cold, and to swim”? Explain your answer."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good explanation, includes at least 2 specific details about Roman daily life",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks: very good explanation, includes at least 2 specific details about Roman daily life",
+      "3 marks: good explanation, includes at least 1 specific detail about Roman daily life",
+      "1 mark: very basic or inaccurate explanation, no details about Roman daily life mentioned"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "imageA"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "1 mark for each name; cera /wax tablet /tabula /wax board and stylus",
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "cera /wax tablet /tabula /wax board",
+       "stylus"
+      ]
+     },
+     "contextNote": [
+      "Name:"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "detailed answer",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "Explanation:",
+      "• 2 marks: detailed answer",
+      "• 1 mark: basic answer, i.e. “pen”"
+     ],
+     "slide": [
+      2,
+      2
+     ],
+     "partLabel": "Explanation"
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-1",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation of difference, includes details to support answer, clear comparison present",
+     "marks": 10,
+     "steps": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "contextNote": [
+      "10 marks: 5 marks for each difference.",
+      "5 marks: good explanation of difference, includes details to support answer, clear comparison present",
+      "3 marks: statement of difference with no further explanation/details included; answer may be incorrect or not fully correct; missing key details; no clear comparison",
+      "1 mark: statement about education in Ireland or Greece/Rome with no further details or comparison"
+     ],
+     "slide": [
+      5,
+      5
+     ],
+     "partLabel": "Difference"
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-4",
+   "text": [
+    "(a) Imagine that you are an adult in ancient Greece or Rome. Write a letter to a friend about your occupation. In your letter, describe at least two activities which you carry out."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "2 activities, very detailed description showing breadth and/or depth of knowledge, includes key terms such as specific tools used, clothing worn, job title, etc",
+     "marks": 20,
+     "steps": [
+      0,
+      6,
+      12,
+      16,
+      20
+     ],
+     "contextNote": [
+      "20 marks: 2 activities, very detailed description showing breadth and/or depth of knowledge, includes key terms such as specific tools used, clothing worn, job title, etc",
+      "16 marks: 2 activities, detailed description, includes key terms",
+      "12 marks: 1-2 activities, good description",
+      "6 marks: at least 1 activity, very basic or inaccurate description",
+      "Indicative Content: occupations such as gladiator, teacher, slave, priest/priestess, doctor, musician/actor, athlete, soldier.",
+      "• Gladiator: weapons used, clothing worn, process of getting ready for fight, description of fight – where it takes place, what happens, etc.; type of gladiator",
+      "• Teacher: how they go about teaching students (who, where, what they teach); type of teacher",
+      "• Slave: daily activities required as a slave; type of slave",
+      "• Priest/Priestess: type of pries/priestess, for which deity; rituals performed",
+      "• Doctor: tools used and how treatments are performed",
+      "• Musician/actor: details about practicing for a play/performance, costumes worn",
+      "• Athlete: where they train, details what sport they play, Olympic games, how they get ready for the event; what they do afterwards",
+      "• Soldier: type of soldier; clothing worn; training for battle"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-4",
+   "also": [
+    "jc-classics-5-5"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "2-3 reasons, supported or developed with details / evidence",
+     "marks": 10,
+     "steps": [
+      0,
+      1,
+      4,
+      8,
+      10
+     ],
+     "contextNote": [
+      "10 marks: 2-3 reasons, supported or developed with details / evidence",
+      "8 marks: 1-2 reasons, supported with 1 detail",
+      "4 marks: at least 1 very basic reason",
+      "1 mark: yes/no answer with no reason"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-7",
+   "also": [
+    "jc-classics-5-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good discussion of topic with specific details, includes at least 2-3 key terms, relates to daily life in home",
+     "marks": 14,
+     "steps": [
+      0,
+      2,
+      6,
+      10,
+      14
+     ],
+     "contextNote": [
+      "14 marks: very good discussion of topic with specific details, includes at least 2-3 key terms, relates to daily life in home",
+      "10 marks: good discussion of topic, some generic details, limited reference to daily life in home, includes at least 1-2 key terms",
+      "6 marks: basic or inaccurate discussion of topic, includes basic reference to the household, includes at least 1 key term",
+      "2 marks: very basic or inaccurate comment; no discussion; no key terms included; does not connect the topic to daily life in the home"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b-i"
+   ],
+   "sources": [
+    "domus"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-3",
+   "also": [
+    "jc-classics-5-10"
+   ],
+   "text": [
+    "(b) Image A shows a diagram of a Roman domus.",
+    "(i) Write the name and a description of room 1 and room 2 which are labelled in Image A."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "1: atrium (4 marks); formal / entrance hall (2 marks); hall (1 mark).",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "optionMarks": [
+       4,
+       2,
+       1
+      ],
+      "options": [
+       "atrium",
+       "formal / entrance hall",
+       "hall"
+      ]
+     },
+     "contextNote": [
+      "(b) 16 marks: 4 marks each name and each description.",
+      "Name:"
+     ]
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "2: triclinium (4 marks); dining room/exedra (2 marks).",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "optionMarks": [
+       4,
+       2
+      ],
+      "options": [
+       "triclinium",
+       "dining room/exedra"
+      ]
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2 details included",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "Description (of design and/or use):",
+      "• 4 marks: 2 details included",
+      "• 2 marks: 1 detail included"
+     ],
+     "slide": [
+      4,
+      4
+     ],
+     "partLabel": "Description"
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b-ii"
+   ],
+   "sources": [
+    "oikos"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-3",
+   "also": [
+    "jc-classics-5-10"
+   ],
+   "or": true,
+   "text": [
+    "(b) Image B shows a diagram of a Greek oikos.",
+    "(ii) Write the name and a description of room 1 and room 2 which are labelled in Image B."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "1: gynaceum (4 marks); women’s quarters (2 marks).",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "optionMarks": [
+       4,
+       2
+      ],
+      "options": [
+       "gynaceum",
+       "women’s quarters"
+      ]
+     },
+     "contextNote": [
+      "(b) 16 marks: 4 marks each name and each description.",
+      "Name:"
+     ]
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "2: andron (4 marks); men’s quarter (2 marks).",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "optionMarks": [
+       4,
+       2
+      ],
+      "options": [
+       "andron",
+       "men’s quarter"
+      ]
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2 details included",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "Description (of design and/or use):",
+      "• 4 marks: 2 details included",
+      "• 2 marks: 1 detail included"
+     ],
+     "slide": [
+      4,
+      4
+     ],
+     "partLabel": "Description"
+    }
+   ]
+  }
+ ]
+}

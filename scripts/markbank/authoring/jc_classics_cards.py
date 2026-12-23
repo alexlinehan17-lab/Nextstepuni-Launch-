@@ -359,7 +359,13 @@ def build(year):
         check_rows(cid, spec, rows, pforms, sforms, refusals)
         check_table(year, cid, spec, sforms, refusals)
         total = sum(r['marks'] for r in rows if not r.get('alone'))
-        per_q[q] = per_q.get(q, 0) + total
+        if spec.get('or'):
+            # The printed alternative to the card before it ("Answer part (i) or part (ii)", 2024 Q6(b)): carded,
+            # since every printed part gets a card, but counted once in its question's marks, and worth the same.
+            if not cards or cards[-1]['section'] != f'Q{q}' or cards[-1]['totalMarks'] != total:
+                refusals.append(f'{cid}: an alternative must follow its partner in Q{q} and carry the same marks')
+        else:
+            per_q[q] = per_q.get(q, 0) + total
         for t in [spec['topic']] + spec.get('also', []):
             if t not in known:
                 refusals.append(f'{cid}: unknown topic {t}')
