@@ -1,4 +1,37 @@
 {
  "note": "One-off known misses ruled by the coordinator (each id, its reason and the lane that clears it). test/atlasModelChecks.test.ts lets the known-miss list take exactly these ids and fails when a ruled entry stops missing, so this file only shrinks: when a lane clears one, take it off here and off atlasModelKnownMisses.json.",
- "entries": []
+ "entries": [
+  {
+   "subject": "jc-music",
+   "kind": "question",
+   "id": "2025|common|JC046CLP000EV.pdf|6",
+   "reason": "Every part of 2025 Question 6 is answered by listening to Excerpts 1 to 3 (jc/jc-music/LISTENING.md), so the question has no card until its recordings are carded in Listening Studio.",
+   "owner": "jc-music",
+   "ruling": "Alex, 15 and 16 Dec 2026: listening sits in Listening Studio, never in Mark Bank practice, and listening questions stay marked as to do (jc/terminals/music.md); desk, 22 Dec 2026 19:37 UTC: a part with any mark that depends on hearing stays listening."
+  },
+  {
+   "subject": "jc-music",
+   "kind": "question",
+   "id": "2024|common|JC046CLP000EV.pdf|1",
+   "reason": "Every part of 2024 Question 1 is answered by listening to Excerpts 1 to 6 (jc/jc-music/LISTENING.md), so the question has no card until its recordings are carded in Listening Studio.",
+   "owner": "jc-music",
+   "ruling": "Alex, 15 and 16 Dec 2026: listening sits in Listening Studio, never in Mark Bank practice, and listening questions stay marked as to do (jc/terminals/music.md); desk, 22 Dec 2026 19:37 UTC: a part with any mark that depends on hearing stays listening."
+  },
+  {
+   "subject": "jc-music",
+   "kind": "question",
+   "id": "2024|common|JC046CLP000EV.pdf|4",
+   "reason": "Every part of 2024 Question 4 is answered by listening to Excerpts 1 to 4 (jc/jc-music/LISTENING.md), so the question has no card until its recordings are carded in Listening Studio.",
+   "owner": "jc-music",
+   "ruling": "Alex, 15 and 16 Dec 2026: listening sits in Listening Studio, never in Mark Bank practice, and listening questions stay marked as to do (jc/terminals/music.md); desk, 22 Dec 2026 19:37 UTC: a part with any mark that depends on hearing stays listening."
+  },
+  {
+   "subject": "jc-music",
+   "kind": "question",
+   "id": "2026|common|JC046CLP000EV.pdf|4",
+   "reason": "Every part of 2026 Question 4 is answered by listening to Excerpts 1 to 8 (jc/jc-music/LISTENING.md), so the question has no card until its recordings are carded in Listening Studio.",
+   "owner": "jc-music",
+   "ruling": "Alex, 15 and 16 Dec 2026: listening sits in Listening Studio, never in Mark Bank practice, and listening questions stay marked as to do (jc/terminals/music.md); desk, 22 Dec 2026 19:37 UTC: a part with any mark that depends on hearing stays listening."
+  }
+ ]
 }

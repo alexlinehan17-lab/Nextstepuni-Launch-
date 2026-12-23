@@ -31,6 +31,8 @@ export interface LaunchpadToolSummary {
 
 interface LaunchpadGuidanceProps {
   compact?: boolean;
+  /** Compact, with "Help me choose" alone (the phone's Launchpad, where the tools introduce themselves). */
+  chooseOnly?: boolean;
   tools: LaunchpadToolSummary[];
   /** Tools the student can launch in their current setup state. The explainer
    * still shows the full catalogue, but recommendations never point at a
@@ -47,6 +49,7 @@ type GuidanceMode = 'explain' | 'recommend';
 const LaunchpadGuidance: React.FC<LaunchpadGuidanceProps> = ({
   tools,
   compact = false,
+  chooseOnly = false,
   availableToolIds,
   recommendation,
   onRecommendationChange,
@@ -100,7 +103,7 @@ const LaunchpadGuidance: React.FC<LaunchpadGuidanceProps> = ({
   return (
     <>
       {compact ? <div className="lp7-guide">
-        <TextButton arrow="forward" onClick={() => open('explain')}>Meet the tools</TextButton>
+        {!chooseOnly && <TextButton arrow="forward" onClick={() => open('explain')}>Meet the tools</TextButton>}
         <TextButton arrow="forward" onClick={() => open('recommend')}>Help me choose</TextButton>
       </div> : <>
       <section aria-labelledby="launchpad-help-heading" className={`mb-6 sm:mb-8 ${mobileAppDesign ? '[&_button]:min-h-11' : ''}`}>

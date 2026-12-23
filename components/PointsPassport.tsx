@@ -4,6 +4,7 @@
  */
 
 import LaunchpadSelect from './launchpad/LaunchpadSelect';
+import { useSubjectAccess } from './launchpad/SubjectAccess';
 import React, { useState, useMemo, useEffect } from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { MotionDiv } from './Motion';
@@ -29,7 +30,7 @@ import { logError } from '../utils/logError';
 import { LoadingState } from './ui/SystemState';
 import { Confirm } from './ui/Sheet';
 import { Button, Glyph, IconButton, TextButton } from './ui/Button';
-import { Menu } from './ui/Menu';
+import { Menu, type MenuOption } from './ui/Menu';
 import { List, PaperSheet, Row } from './ui/List';
 import { ChoiceRuler, ChoiceTile } from './ui/Choice';
 import './points-passport-7.css';
@@ -43,12 +44,23 @@ interface PointsPassportProps {
   profile: StudentSubjectProfile;
   onOpenSettings?: () => void;
   initialTab?: PassportTab;
-  /** Landing preview: use My subjects for the overview and keep the simulator focused on What If. */
+  /** Landing preview only offers My subjects and What if, both of which respect subject access. */
   lockSimulatorOverview?: boolean;
   onProfileChange?: (profile: StudentSubjectProfile) => void;
 }
 
 type PassportTab = 'overview' | 'mocks' | 'planner' | 'scenarios' | 'bargains';
+
+const previewSections: MenuOption<PassportTab>[] = [
+  { value: 'overview', label: 'My subjects' },
+  { value: 'planner', label: 'What if?' },
+];
+const sections: MenuOption<PassportTab>[] = [
+  ...previewSections,
+  { value: 'scenarios', label: 'Scenarios' },
+  { value: 'mocks', label: 'Mock Tracker' },
+  { value: 'bargains', label: 'Best Moves' },
+];
 
 const CAOPointsSimulator = React.lazy(() => import('./CAOPointsSimulator'));
 
@@ -92,11 +104,12 @@ const SLOT_META: Record<ScenarioSlot, { label: string; description: string; Icon
 // ─── Component ───────────────────────────────────────────────────────────────
 
 const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSettings, onProfileChange, initialTab = 'overview', lockSimulatorOverview = false }) => {
+  const canSelectSubject = useSubjectAccess();
   const { showToast } = useToast();
   const { rawProgressDoc, sendJourneyEvent } = useProgress();
   const isDemo = uid === DEMO_STUDENT_UID;
   // Opened by My Progress's "Add an exam result": straight to the Mock Tracker with the form ready.
-  const [recordAsked] = useState(recordExamAsked);
+  const [recordAsked] = useState(() => !lockSimulatorOverview && recordExamAsked());
   const [activeTab, setActiveTab] = useState<PassportTab>(recordAsked ? 'mocks' : initialTab);
 
   // One app-wide academic record. War Zone, the CAO Simulator and Points
@@ -365,7 +378,7 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
       </PaperSheet>}
       {/* The five parts in one menu: "My subjects · 1 of 5". */}
       <Menu label="Points Passport sections" count block className="pp7-parts" value={activeTab} onChange={next => setActiveTab(next)}
-        options={[{ value: 'overview' as PassportTab, label: 'My subjects' }, { value: 'planner' as PassportTab, label: 'What if?' }, { value: 'scenarios' as PassportTab, label: 'Scenarios' }, { value: 'mocks' as PassportTab, label: 'Mock Tracker' }, { value: 'bargains' as PassportTab, label: 'Best Moves' }]} />
+        options={lockSimulatorOverview ? previewSections : sections} />
       {/* Tab content */}
       <AnimatePresence mode="wait">
         {activeTab === 'planner' && (
@@ -403,10 +416,10 @@ const PointsPassport: React.FC<PointsPassportProps> = ({ uid, profile, onOpenSet
                   const isMaths = LC_SUBJECTS.find(lc => lc.name === sub.subjectName)?.isMaths ?? false;
                   const currentPts = getPointsForGrade(sub.currentGrade, isMaths);
                   const targetPts = getPointsForGrade(sub.targetGrade, isMaths);
-                  const update = (field: 'currentGrade' | 'targetGrade', grade: Grade) => onProfileChange?.({...profile, subjects:profile.subjects.map(s => s.subjectName === sub.subjectName ? {...s,[field]:grade} : s)});
+                  const update = (field: 'currentGrade' | 'targetGrade', grade: Grade) => canSelectSubject(sub.subjectName) && onProfileChange?.({...profile, subjects:profile.subjects.map(s => s.subjectName === sub.subjectName ? {...s,[field]:grade} : s)});
                   return <div className="pp7-grade" key={sub.subjectName}><div className="pp7-grade-name"><span>{sub.subjectName}</span><div className="pp7-grade-bar"><span style={{width:`${currentPts/125*100}%`}} /></div></div>
-                    <LaunchpadSelect aria-label={`${sub.subjectName} current grade`} value={sub.currentGrade} disabled={!onProfileChange} onChange={e => update('currentGrade',e.target.value as Grade)}>{getGradesForLevel(sub.level).map(g => <option key={g}>{g}</option>)}</LaunchpadSelect>
-                    <LaunchpadSelect aria-label={`${sub.subjectName} target grade`} value={sub.targetGrade} disabled={!onProfileChange} onChange={e => update('targetGrade',e.target.value as Grade)}>{targetGradesFor(sub.level).map(g => <option key={g}>{g}</option>)}</LaunchpadSelect>
+                    <LaunchpadSelect aria-label={`${sub.subjectName} current grade`} value={sub.currentGrade} disabled={!onProfileChange || !canSelectSubject(sub.subjectName)} onChange={e => update('currentGrade',e.target.value as Grade)}>{getGradesForLevel(sub.level).map(g => <option key={g}>{g}</option>)}</LaunchpadSelect>
+                    <LaunchpadSelect aria-label={`${sub.subjectName} target grade`} value={sub.targetGrade} disabled={!onProfileChange || !canSelectSubject(sub.subjectName)} onChange={e => update('targetGrade',e.target.value as Grade)}>{targetGradesFor(sub.level).map(g => <option key={g}>{g}</option>)}</LaunchpadSelect>
                     <span className="pp7-gain t-readout">{targetPts-currentPts > 0 ? '+' : ''}{targetPts-currentPts}</span>
                   </div>;
                 })}</div><p className="t-meta pp7-note">Subject gains are before best-six selection. Your total counts only your best six.</p>

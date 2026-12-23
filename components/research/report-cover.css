@@ -1,0 +1,3 @@
+/* A report's cover has one drawing for each theme (ReportCover.tsx). Only the page's own is shown. */
+:root.dark .report-cover-light,
+:root:not(.dark) .report-cover-dark { display: none; }

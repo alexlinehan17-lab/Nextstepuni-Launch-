@@ -1,0 +1,1596 @@
+{
+ "schemaVersion": 1,
+ "subjectId": "jc-mathematics",
+ "year": 2023,
+ "level": "higher",
+ "lang": "ev",
+ "paperFileid": "JC003ALP000EV.pdf",
+ "schemeFileid": "JC003ALP000EV.pdf",
+ "paperSha256": "a15aad6106e57c70937b00d8f7918f0176e996ba54e5b637dfedc4f2a3a641ca",
+ "schemeSha256": "910153b0f894e205108c059a02bec7fc3b5940416e172260648876393e6c621c",
+ "census": {
+  "asks": 50,
+  "perQuestion": {
+   "1": 3,
+   "2": 6,
+   "3": 3,
+   "4": 4,
+   "5": 3,
+   "6": 2,
+   "7": 6,
+   "8": 5,
+   "9": 3,
+   "10": 3,
+   "11": 4,
+   "12": 3,
+   "13": 3,
+   "14": 2
+  },
+  "method": "Markers read from the text layer (jcm_paper.py) and checked by eye against every printed page."
+ },
+ "scaleTable": {
+  "5A": [
+   0,
+   5
+  ],
+  "5B": [
+   0,
+   2,
+   5
+  ],
+  "5C": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "5D": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "10B": [
+   0,
+   5,
+   10
+  ],
+  "10C": [
+   0,
+   3,
+   7,
+   10
+  ],
+  "10D": [
+   0,
+   3,
+   5,
+   8,
+   10
+  ],
+  "15C": [
+   0,
+   5,
+   10,
+   15
+  ],
+  "15D": [
+   0,
+   4,
+   8,
+   12,
+   15
+  ]
+ },
+ "units": [
+  {
+   "id": "jc-mathematics-2023-hl-q1-a-b-c",
+   "printedParts": [
+    "Q1(a)",
+    "Q1(b)",
+    "Q1(c)"
+   ],
+   "schemeLabel": "(a), (b) (c)",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "schemePages": [
+    6
+   ],
+   "sourcePages": [
+    3
+   ],
+   "bands": [
+    [
+     3,
+     73.7,
+     147.4
+    ],
+    [
+     3,
+     148.4,
+     227.9
+    ],
+    [
+     3,
+     240.6,
+     263.0
+    ],
+    [
+     3,
+     265.6,
+     298.2
+    ],
+    [
+     3,
+     308.5,
+     351.1
+    ],
+    [
+     3,
+     377.5,
+     410.2
+    ],
+    [
+     3,
+     420.4,
+     464.6
+    ]
+   ],
+   "topicId": "jc-mathematics-1-3",
+   "additionalTopicIds": [
+    "jc-mathematics-3-4"
+   ],
+   "reason": "Values that round to 18, as an inequality; picks N, Z or R.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q2-a-b",
+   "printedParts": [
+    "Q2(a)(i)",
+    "Q2(a)(ii)",
+    "Q2(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "15C",
+   "marks": 15,
+   "ladder": [
+    0,
+    5,
+    10,
+    15
+   ],
+   "tableLadder": [
+    0,
+    5,
+    10,
+    15
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    4,
+    5
+   ],
+   "bands": [
+    [
+     4,
+     73.0,
+     523.8
+    ],
+    [
+     4,
+     534.0,
+     554.0
+    ],
+    [
+     4,
+     556.7,
+     618.6
+    ],
+    [
+     4,
+     638.6,
+     698.5
+    ],
+    [
+     5,
+     63.1,
+     136.7
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [
+    "jc-mathematics-3-6"
+   ],
+   "reason": "Reads values and the greatest increase from a line chart of monthly sales and returns.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q2-c-d",
+   "printedParts": [
+    "Q2(c)",
+    "Q2(d)"
+   ],
+   "schemeLabel": "(c) (d)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    4,
+    5
+   ],
+   "bands": [
+    [
+     4,
+     73.0,
+     523.8
+    ],
+    [
+     4,
+     534.0,
+     554.0
+    ],
+    [
+     5,
+     156.9,
+     251.3
+    ],
+    [
+     5,
+     268.4,
+     301.0
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [
+    "jc-mathematics-3-6"
+   ],
+   "reason": "Tabulates sold minus returned each month, then adds it to the line chart.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q2-e",
+   "printedParts": [
+    "Q2(e)"
+   ],
+   "schemeLabel": "(e)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    4,
+    5
+   ],
+   "bands": [
+    [
+     4,
+     73.0,
+     523.8
+    ],
+    [
+     4,
+     534.0,
+     554.0
+    ],
+    [
+     5,
+     458.1,
+     490.8
+    ],
+    [
+     5,
+     498.0,
+     723.3
+    ]
+   ],
+   "topicId": "jc-mathematics-1-4",
+   "additionalTopicIds": [
+    "jc-mathematics-4-3"
+   ],
+   "reason": "Compares percentage increases read from the line chart, with justification.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q3-a-b-c",
+   "printedParts": [
+    "Q3(a)",
+    "Q3(b)",
+    "Q3(c)"
+   ],
+   "schemeLabel": "(a) + (b) (c)",
+   "scale": "10B + 15D",
+   "marks": 25,
+   "ladder": [
+    [
+     0,
+     5,
+     10
+    ],
+    [
+     0,
+     4,
+     8,
+     12,
+     15
+    ]
+   ],
+   "tableLadder": [
+    [
+     0,
+     5,
+     10
+    ],
+    [
+     0,
+     4,
+     8,
+     12,
+     15
+    ]
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    6,
+    7
+   ],
+   "bands": [
+    [
+     6,
+     75.7,
+     152.7
+    ],
+    [
+     6,
+     169.0,
+     187.0
+    ],
+    [
+     6,
+     302.1,
+     425.8
+    ],
+    [
+     7,
+     57.1,
+     125.0
+    ]
+   ],
+   "topicId": "jc-mathematics-2-2",
+   "additionalTopicIds": [
+    "jc-mathematics-3-3"
+   ],
+   "reason": "Volume of a block and a cylinder; solves for the radius.",
+   "notesQuoted": 13,
+   "notesInCropOnly": 0,
+   "joined": [
+    "q3-a",
+    "q3-b-c"
+   ],
+   "joinedBecause": "(c) starts from the volume of the block the student works out in (a); the scheme accepts (a)'s answer."
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q4-a-b",
+   "printedParts": [
+    "Q4(a)",
+    "Q4(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    8
+   ],
+   "bands": [
+    [
+     8,
+     75.7,
+     177.6
+    ],
+    [
+     8,
+     197.9,
+     418.5
+    ],
+    [
+     8,
+     480.3,
+     512.9
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [
+    "jc-mathematics-1-4"
+   ],
+   "reason": "Draws a histogram of ages; a class as a percentage.",
+   "notesQuoted": 10,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q4-c",
+   "printedParts": [
+    "Q4(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    8,
+    9
+   ],
+   "bands": [
+    [
+     8,
+     75.7,
+     177.6
+    ],
+    [
+     9,
+     57.1,
+     89.7
+    ]
+   ],
+   "topicId": "jc-mathematics-4-4",
+   "additionalTopicIds": [],
+   "reason": "Estimates a mean age from grouped data using mid-interval values.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q4-d",
+   "printedParts": [
+    "Q4(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    8,
+    9
+   ],
+   "bands": [
+    [
+     8,
+     75.7,
+     177.6
+    ],
+    [
+     9,
+     275.4,
+     454.2
+    ],
+    [
+     9,
+     466.6,
+     501.3
+    ]
+   ],
+   "topicId": "jc-mathematics-1-5",
+   "additionalTopicIds": [],
+   "reason": "Least staff needed from the children each staff member can mind.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q5-a-b-c",
+   "printedParts": [
+    "Q5(a)",
+    "Q5(b)",
+    "Q5(c)"
+   ],
+   "schemeLabel": "(a), (b) (c)",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    10
+   ],
+   "bands": [
+    [
+     10,
+     77.7,
+     296.6
+    ],
+    [
+     10,
+     387.4,
+     396.7
+    ],
+    [
+     10,
+     397.7,
+     431.9
+    ],
+    [
+     10,
+     432.9,
+     560.7
+    ],
+    [
+     10,
+     577.8,
+     625.1
+    ]
+   ],
+   "topicId": "jc-mathematics-4-0",
+   "additionalTopicIds": [
+    "jc-mathematics-4-1"
+   ],
+   "reason": "Odd and even products; sample space of three rolls; probability.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q6-a",
+   "printedParts": [
+    "Q6(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5A",
+   "marks": 5,
+   "ladder": [
+    0,
+    5
+   ],
+   "tableLadder": [
+    0,
+    5
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    11
+   ],
+   "bands": [
+    [
+     11,
+     73.3,
+     110.4
+    ],
+    [
+     11,
+     130.4,
+     241.5
+    ],
+    [
+     11,
+     269.0,
+     327.9
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [],
+   "reason": "Writes the number of elements in F\\G in terms of x.",
+   "notesQuoted": 0,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q6-b",
+   "printedParts": [
+    "Q6(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    11
+   ],
+   "bands": [
+    [
+     11,
+     73.3,
+     110.4
+    ],
+    [
+     11,
+     130.4,
+     241.5
+    ],
+    [
+     11,
+     351.0,
+     558.4
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [
+    "jc-mathematics-3-4"
+   ],
+   "reason": "Greatest possible x from the Venn diagram regions, with justification.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q7-a-b",
+   "printedParts": [
+    "Q7(a)(i)",
+    "Q7(a)(ii)",
+    "Q7(b)(i)",
+    "Q7(b)(ii)"
+   ],
+   "schemeLabel": "(a)(i) (a)(ii) + (b)(i) (b)(ii)",
+   "scale": "10D + 10D",
+   "marks": 20,
+   "ladder": [
+    [
+     0,
+     3,
+     5,
+     8,
+     10
+    ],
+    [
+     0,
+     3,
+     5,
+     8,
+     10
+    ]
+   ],
+   "tableLadder": [
+    [
+     0,
+     3,
+     5,
+     8,
+     10
+    ],
+    [
+     0,
+     3,
+     5,
+     8,
+     10
+    ]
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    12,
+    13
+   ],
+   "bands": [
+    [
+     12,
+     73.3,
+     95.7
+    ],
+    [
+     12,
+     98.4,
+     131.0
+    ],
+    [
+     12,
+     144.8,
+     413.2
+    ],
+    [
+     12,
+     437.1,
+     510.6
+    ],
+    [
+     12,
+     527.7,
+     560.3
+    ],
+    [
+     12,
+     563.0,
+     581.0
+    ],
+    [
+     13,
+     57.1,
+     75.1
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [],
+   "reason": "Plots and reads points; shows equal lengths and perpendicular slopes.",
+   "notesQuoted": 12,
+   "notesInCropOnly": 0,
+   "joined": [
+    "q7-a",
+    "q7-b"
+   ],
+   "joinedBecause": "(b) works with the co-ordinates of A and B the student writes in (a)(ii), and C and D given there."
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q7-c",
+   "printedParts": [
+    "Q7(c)(i)",
+    "Q7(c)(ii)"
+   ],
+   "schemeLabel": "(c)(i) (c)(ii)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    12,
+    13
+   ],
+   "bands": [
+    [
+     12,
+     73.3,
+     95.7
+    ],
+    [
+     13,
+     260.7,
+     299.4
+    ],
+    [
+     13,
+     308.0,
+     326.0
+    ],
+    [
+     13,
+     335.7,
+     556.5
+    ],
+    [
+     13,
+     565.4,
+     583.4
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [],
+   "reason": "Tests whether every parallelogram is a square; writes the converse.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q8-a-b",
+   "printedParts": [
+    "Q8(a)",
+    "Q8(b)"
+   ],
+   "schemeLabel": "(a) + (b)",
+   "scale": "5B + 5C",
+   "marks": 10,
+   "ladder": [
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     0,
+     2,
+     4,
+     5
+    ]
+   ],
+   "tableLadder": [
+    [
+     0,
+     2,
+     5
+    ],
+    [
+     0,
+     2,
+     4,
+     5
+    ]
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    14
+   ],
+   "bands": [
+    [
+     14,
+     77.7,
+     136.7
+    ],
+    [
+     14,
+     229.1,
+     347.0
+    ],
+    [
+     14,
+     366.6,
+     460.5
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [
+    "jc-mathematics-2-0"
+   ],
+   "reason": "Converts kilometres to metres; finds an angle of elevation with trigonometry.",
+   "notesQuoted": 9,
+   "notesInCropOnly": 1,
+   "joined": [
+    "q8-a",
+    "q8-b"
+   ],
+   "joinedBecause": "(b) uses 7·5 km in metres, the conversion the student makes in (a); the scheme accepts (a)'s answer."
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q8-c",
+   "printedParts": [
+    "Q8(c)(i)",
+    "Q8(c)(ii)"
+   ],
+   "schemeLabel": "(c)(i) (c)(ii)",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "schemePages": [
+    16
+   ],
+   "sourcePages": [
+    15
+   ],
+   "bands": [
+    [
+     15,
+     57.1,
+     75.1
+    ],
+    [
+     15,
+     94.0,
+     159.0
+    ],
+    [
+     15,
+     293.6,
+     343.4
+    ]
+   ],
+   "topicId": "jc-mathematics-1-8",
+   "additionalTopicIds": [
+    "jc-mathematics-1-4"
+   ],
+   "reason": "Twenty minutes as a fraction of an hour; average speed.",
+   "notesQuoted": 12,
+   "notesInCropOnly": 2
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q8-d",
+   "printedParts": [
+    "Q8(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    17
+   ],
+   "sourcePages": [
+    16
+   ],
+   "bands": [
+    [
+     16,
+     57.1,
+     89.7
+    ],
+    [
+     16,
+     114.6,
+     281.4
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [],
+   "reason": "Finds a distance with Pythagoras and trigonometry in two triangles.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 2
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q9-a-b-c",
+   "printedParts": [
+    "Q9(a)",
+    "Q9(b)",
+    "Q9(c)"
+   ],
+   "schemeLabel": "(a) (b) (c)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "schemePages": [
+    18
+   ],
+   "sourcePages": [
+    17
+   ],
+   "bands": [
+    [
+     17,
+     77.7,
+     95.7
+    ],
+    [
+     17,
+     249.5,
+     271.0
+    ],
+    [
+     17,
+     380.9,
+     394.0
+    ],
+    [
+     17,
+     395.0,
+     418.1
+    ]
+   ],
+   "topicId": "jc-mathematics-3-2",
+   "additionalTopicIds": [
+    "jc-mathematics-1-1"
+   ],
+   "reason": "Multiplies out, factorises a difference of squares, writes a power of 5.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q10-a-b-c",
+   "printedParts": [
+    "Q10(a)",
+    "Q10(b)",
+    "Q10(c)"
+   ],
+   "schemeLabel": "(a) (b) + (c)",
+   "scale": "15D + 5C",
+   "marks": 20,
+   "ladder": [
+    [
+     0,
+     4,
+     8,
+     12,
+     15
+    ],
+    [
+     0,
+     2,
+     4,
+     5
+    ]
+   ],
+   "tableLadder": [
+    [
+     0,
+     4,
+     8,
+     12,
+     15
+    ],
+    [
+     0,
+     2,
+     4,
+     5
+    ]
+   ],
+   "schemePages": [
+    19
+   ],
+   "sourcePages": [
+    18,
+    19
+   ],
+   "bands": [
+    [
+     18,
+     75.7,
+     226.8
+    ],
+    [
+     18,
+     229.4,
+     452.6
+    ],
+    [
+     18,
+     459.2,
+     494.3
+    ],
+    [
+     18,
+     496.9,
+     512.7
+    ],
+    [
+     19,
+     57.1,
+     75.1
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [
+    "jc-mathematics-3-3"
+   ],
+   "reason": "USC at two rates, a total in terms of x, solves for income.",
+   "notesQuoted": 12,
+   "notesInCropOnly": 0,
+   "joined": [
+    "q10-a-b",
+    "q10-c"
+   ],
+   "joinedBecause": "(c) sets the USC from (a) and the expression from (b) equal to 5% of x; the scheme accepts both."
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q11-a-b",
+   "printedParts": [
+    "Q11(a)",
+    "Q11(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "schemePages": [
+    20
+   ],
+   "sourcePages": [
+    20
+   ],
+   "bands": [
+    [
+     20,
+     73.3,
+     347.0
+    ],
+    [
+     20,
+     358.8,
+     391.5
+    ],
+    [
+     20,
+     493.1,
+     561.1
+    ]
+   ],
+   "topicId": "jc-mathematics-3-6",
+   "additionalTopicIds": [],
+   "reason": "Interprets a point on a linear graph; finds where it meets the axis.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q11-c",
+   "printedParts": [
+    "Q11(c)(i)",
+    "Q11(c)(ii)"
+   ],
+   "schemeLabel": "(c)(i) (c)(ii)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    20
+   ],
+   "sourcePages": [
+    20,
+    21
+   ],
+   "bands": [
+    [
+     20,
+     73.3,
+     347.0
+    ],
+    [
+     21,
+     57.1,
+     98.7
+    ],
+    [
+     21,
+     106.8,
+     124.8
+    ],
+    [
+     21,
+     224.1,
+     259.1
+    ]
+   ],
+   "topicId": "jc-mathematics-3-6",
+   "additionalTopicIds": [],
+   "reason": "Evaluates a linear function; explains its rate of change in context.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q12-a",
+   "printedParts": [
+    "Q12(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    21
+   ],
+   "sourcePages": [
+    22
+   ],
+   "bands": [
+    [
+     22,
+     73.3,
+     166.4
+    ],
+    [
+     22,
+     169.0,
+     201.6
+    ],
+    [
+     22,
+     256.6,
+     517.8
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [
+    "jc-mathematics-2-6"
+   ],
+   "reason": "Constructs an axis of symmetry with compass and straight edge.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 1
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q12-b",
+   "printedParts": [
+    "Q12(b)(i)",
+    "Q12(b)(ii)"
+   ],
+   "schemeLabel": "(b)(i) (b)(ii)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ],
+   "schemePages": [
+    21
+   ],
+   "sourcePages": [
+    22,
+    23
+   ],
+   "bands": [
+    [
+     22,
+     73.3,
+     166.4
+    ],
+    [
+     22,
+     258.6,
+     517.8
+    ],
+    [
+     23,
+     57.1,
+     75.1
+    ],
+    [
+     23,
+     158.9,
+     209.0
+    ]
+   ],
+   "topicId": "jc-mathematics-2-1",
+   "additionalTopicIds": [
+    "jc-mathematics-2-3"
+   ],
+   "reason": "Angle of an equilateral triangle; length of a circular arc.",
+   "notesQuoted": 10,
+   "notesInCropOnly": 1
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q13-a-b",
+   "printedParts": [
+    "Q13(a)",
+    "Q13(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    22
+   ],
+   "sourcePages": [
+    24
+   ],
+   "bands": [
+    [
+     24,
+     75.7,
+     188.6
+    ],
+    [
+     24,
+     189.6,
+     270.1
+    ],
+    [
+     24,
+     271.1,
+     404.6
+    ]
+   ],
+   "topicId": "jc-mathematics-3-2",
+   "additionalTopicIds": [
+    "jc-mathematics-2-1"
+   ],
+   "reason": "Height in terms of x; the area gives a quadratic equation.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q13-c",
+   "printedParts": [
+    "Q13(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    4,
+    5
+   ],
+   "schemePages": [
+    22
+   ],
+   "sourcePages": [
+    24
+   ],
+   "bands": [
+    [
+     24,
+     75.7,
+     188.6
+    ],
+    [
+     24,
+     188.6,
+     354.9,
+     [
+      318.9,
+      572.6
+     ]
+    ],
+    [
+     24,
+     405.6,
+     438.2
+    ]
+   ],
+   "topicId": "jc-mathematics-3-3",
+   "additionalTopicIds": [],
+   "reason": "Solves a quadratic equation, the answer in metres to the nearest centimetre.",
+   "notesQuoted": 8,
+   "notesInCropOnly": 1
+  },
+  {
+   "id": "jc-mathematics-2023-hl-q14-a-b",
+   "printedParts": [
+    "Q14(a)",
+    "Q14(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "schemePages": [
+    23
+   ],
+   "sourcePages": [
+    25
+   ],
+   "bands": [
+    [
+     25,
+     73.3,
+     286.0
+    ],
+    [
+     25,
+     313.4,
+     331.4
+    ],
+    [
+     25,
+     488.5,
+     506.5
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [
+    "jc-mathematics-2-4"
+   ],
+   "reason": "Pythagoras for one side; similar triangles for another.",
+   "notesQuoted": 10,
+   "notesInCropOnly": 0
+  }
+ ],
+ "misprints": [],
+ "totals": {
+  "cards": 25,
+  "marks": 270
+ }
+}

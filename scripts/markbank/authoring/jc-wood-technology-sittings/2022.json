@@ -1,0 +1,1966 @@
+{
+ "year": 2022,
+ "_note": "How each printed part of the 2022 Common Level paper is carded. Boxes are page points; answer pictures are the scheme’s own, shown after the reveal. Q2(a)(i) and (ii) share one card: (ii) recommends a board \"from above\". Q1(d)(ii): the scheme prints Pozidriv in words, so the card has no tick grid for it.",
+ "stems": {
+  "q1": [
+   "The image shows a watch stand which is made from solid wood as shown."
+  ],
+  "q1c": [
+   "The image on the right shows the base of the watch stand after it has been cut.",
+   "The image below shows the saw which has been used to cut the front corners of the base."
+  ],
+  "q1d": [
+   "The image on the right shows a screw joint which is being considered for the watch stand."
+  ],
+  "q2": [
+   "The image shows a child’s seat made from a manufactured board as shown."
+  ],
+  "q2b": [
+   "An incomplete working drawing of the child’s seat is shown below.",
+   "Also shown is a 3D graphic of the seat.",
+   "On the drawing below:"
+  ],
+  "q2c": [
+   "The surfaces of the seat must be sanded before a finish is applied."
+  ],
+  "q3": [
+   "‘National Tree Week’ has been organised by the Tree Council of Ireland each year since 1989 in partnership with Coillte.  The week seeks to promote planting and celebrates all things trees through a programme of events each year."
+  ],
+  "q3b": [
+   "The image shows a deciduous tree."
+  ],
+  "q4": [
+   "The image shows a table coaster.  The top is decorated with veneers cut in the design of a coffee cup."
+  ]
+ },
+ "stemPictures": {
+  "q1": [
+   "1"
+  ],
+  "q1c": [
+   "1c-base",
+   "1c"
+  ],
+  "q1d": [
+   "1d"
+  ],
+  "q2": [
+   "2"
+  ],
+  "q2b": [
+   "2b",
+   "2b-3d",
+   "2b"
+  ],
+  "q3b": [
+   "3b"
+  ],
+  "q4": [
+   "4"
+  ]
+ },
+ "tickGrids": {
+  "5": {
+   "rows": [
+    [
+     647,
+     665
+    ],
+    [
+     667,
+     685
+    ],
+    [
+     687,
+     705
+    ],
+    [
+     707,
+     725
+    ]
+   ],
+   "cols": {
+    "True": [
+     391.5,
+     426
+    ],
+    "False": [
+     431.5,
+     466
+    ]
+   }
+  },
+  "8": {
+   "rows": [
+    [
+     136.5,
+     153
+    ],
+    [
+     155,
+     171
+    ],
+    [
+     173,
+     189.5
+    ],
+    [
+     191.5,
+     207.5
+    ]
+   ],
+   "cols": {
+    "Deciduous": [
+     331.5,
+     381.5
+    ],
+    "Coniferous": [
+     387,
+     437
+    ]
+   }
+  },
+  "9": {
+   "rows": [
+    [
+     205,
+     226
+    ],
+    [
+     233,
+     254
+    ]
+   ],
+   "cols": {
+    "tick": [
+     151.5,
+     173.5
+    ]
+   }
+  }
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 26,
+   "sources": {
+    "1": {
+     "p": 3,
+     "box": [
+      378,
+      82,
+      538,
+      257
+     ],
+     "title": "A watch stand made from solid wood, with a defect on its base labelled A"
+    },
+    "1b": {
+     "p": 3,
+     "box": [
+      316,
+      411,
+      517,
+      559
+     ],
+     "title": "A piece of wood with the base of the watch stand marked out on it"
+    },
+    "1c-base": {
+     "p": 4,
+     "box": [
+      373,
+      74,
+      540,
+      202
+     ],
+     "title": "The base of the watch stand after it has been cut"
+    },
+    "1c": {
+     "p": 4,
+     "box": [
+      87,
+      117,
+      365,
+      236
+     ],
+     "title": "The saw used to cut the front corners of the base, with a part labelled A"
+    },
+    "1d": {
+     "p": 5,
+     "box": [
+      362,
+      54,
+      541,
+      170
+     ],
+     "title": "A screw joint being considered for the watch stand"
+    },
+    "1d-screw": {
+     "p": 5,
+     "box": [
+      303,
+      325,
+      375,
+      395
+     ],
+     "title": "The screw head used in the joint"
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 32,
+   "sources": {
+    "2": {
+     "p": 6,
+     "box": [
+      365,
+      55,
+      541,
+      226
+     ],
+     "title": "A child’s seat made from a manufactured board"
+    },
+    "2a-iii": {
+     "p": 6,
+     "box": [
+      80,
+      529,
+      539,
+      661
+     ],
+     "title": "The table of statements about manufactured boards"
+    },
+    "2b-3d": {
+     "p": 7,
+     "box": [
+      347,
+      57,
+      541,
+      245
+     ],
+     "title": "A 3D graphic of the child’s seat"
+    },
+    "2b": {
+     "p": 7,
+     "box": [
+      58,
+      279,
+      541,
+      752
+     ],
+     "title": "The incomplete working drawing of the seat: elevation, end view and plan"
+    },
+    "2c": {
+     "p": 8,
+     "box": [
+      100,
+      112,
+      520,
+      492
+     ],
+     "title": "Three sanding tools labelled A, B and C",
+     "h": [
+      [
+       75,
+       232,
+       535,
+       266
+      ]
+     ]
+    },
+    "2d": {
+     "p": 9,
+     "box": [
+      374,
+      55,
+      515,
+      191
+     ],
+     "title": "The child’s seat"
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 34,
+   "sources": {
+    "3": {
+     "p": 10,
+     "box": [
+      424,
+      54,
+      536,
+      206
+     ],
+     "title": "The National Tree Week logo"
+    },
+    "3a-ii": {
+     "p": 10,
+     "box": [
+      93,
+      466,
+      524,
+      626
+     ],
+     "title": "The stages in the life cycle of an oak tree, labelled A, B, C and D",
+     "h": [
+      [
+       90,
+       460,
+       410,
+       472.5
+      ]
+     ]
+    },
+    "3b": {
+     "p": 11,
+     "box": [
+      243,
+      54,
+      487,
+      307
+     ],
+     "title": "A deciduous tree with three parts labelled A, B and C",
+     "h": [
+      [
+       240,
+       52,
+       262,
+       74
+      ]
+     ]
+    },
+    "3c-i": {
+     "p": 12,
+     "box": [
+      106,
+      100,
+      538,
+      232
+     ],
+     "title": "The table of words about trees"
+    },
+    "3c-ii": {
+     "p": 12,
+     "box": [
+      81,
+      346,
+      527,
+      519
+     ],
+     "title": "The leaves of three common Irish deciduous trees, labelled A, B and C"
+    },
+    "3d": {
+     "p": 13,
+     "box": [
+      367,
+      54,
+      541,
+      153
+     ],
+     "title": "A tree"
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 28,
+   "sources": {
+    "4": {
+     "p": 14,
+     "box": [
+      311,
+      55,
+      519,
+      172
+     ],
+     "title": "A table coaster decorated with veneers in the design of a coffee cup"
+    },
+    "4a-ii": {
+     "p": 14,
+     "box": [
+      280,
+      316,
+      537,
+      468
+     ],
+     "title": "Veneer being cut from a tree log"
+    },
+    "4b": {
+     "p": 15,
+     "box": [
+      260,
+      55,
+      541,
+      178
+     ],
+     "title": "A veneer for the top of the coaster and the sheet of paper with the coffee cup design"
+    },
+    "4c-i": {
+     "p": 16,
+     "box": [
+      80,
+      123,
+      518,
+      560
+     ],
+     "title": "Steps of the window method, with their descriptions; the first is matched"
+    },
+    "4c-ii": {
+     "p": 16,
+     "box": [
+      405,
+      566,
+      494,
+      743
+     ],
+     "title": "The tool used to clamp the veneers to the coaster"
+    },
+    "4d": {
+     "p": 17,
+     "box": [
+      349,
+      55,
+      522,
+      181
+     ],
+     "title": "The table coaster"
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "wood-knots",
+   "about": "Recognising a knot in wood.",
+   "stem": [
+    "q1"
+   ],
+   "text": [
+    "Name the wood defect, labelled A, on the base of the watch stand as shown."
+   ],
+   "sources": [
+    "1"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Wood knot, live knot, dead knot, knot.",
+     "marks": 2
+    }
+   ],
+   "labels": {
+    "source": "1",
+    "alt": "A watch stand with a defect on its base labelled A.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Wood knot",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "what-a-knot-does-to-wood",
+   "about": "What a knot does to a piece of wood.",
+   "stem": [
+    "q1"
+   ],
+   "text": [
+    "Describe how this defect can affect wood."
+   ],
+   "sources": [
+    "1"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Describe how this defect can affect wood.",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Reduce the strength of the wood",
+       "Damage the appearance of the wood",
+       "Affects appearance/workability…"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "labels": {
+    "source": "1",
+    "alt": "A watch stand with a defect on its base labelled A.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Wood knot",
+      "askedInThisQuestion": false
+     }
+    ]
+   },
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "why-mark-out",
+   "about": "Why marking out matters.",
+   "text": [
+    "The image shows a piece of wood with the base of the watch stand marked-out on it.",
+    "Give two reasons why marking out is an important process in the making of a Wood Technology project."
+   ],
+   "sources": [
+    "1b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Give two reasons why marking out is an important process in the making of a Wood Technology project.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "To provide a guide to processing",
+       "Ensure accuracy of work",
+       "Ensure materials fit together.",
+       "Reduces waste",
+       "Identify waste…"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "tenon-saw",
+   "about": "Recognising a tenon saw.",
+   "stem": [
+    "q1c"
+   ],
+   "text": [
+    "Name the saw shown."
+   ],
+   "sources": [
+    "1c-base",
+    "1c"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Tenon Saw, back saw.",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "back-of-a-tenon-saw",
+   "about": "What the back of a tenon saw does.",
+   "stem": [
+    "q1c"
+   ],
+   "text": [
+    "State the function of part labelled A on the saw."
+   ],
+   "sources": [
+    "1c"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Strengthens the blade, improves rigidity, keeps blade straight, adds weight, stiffens…",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "1c",
+    "alt": "The saw used to cut the front corners of the base, with a part labelled A.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "the arrow points to the strip along the top edge of the blade, the part whose function this question asks for",
+      "askedInThisQuestion": true
+     }
+    ],
+    "unnamed": [
+     "A"
+    ]
+   },
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-iii"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "saws-for-cutting-corners",
+   "about": "Another saw to cut the base.",
+   "stem": [
+    "q1c"
+   ],
+   "text": [
+    "Name and sketch one other suitable saw that could be used to cut the base as shown."
+   ],
+   "sources": [
+    "1c-base",
+    "1c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name one other suitable saw",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Dovetail saw",
+       "coping saw",
+       "scroll saw",
+       "bandsaw",
+       "jigsaw",
+       "hand saw",
+       "Japanese saw…"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "sketch one other suitable saw that could be used to cut the base as shown",
+     "marks": 4,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     328,
+     497,
+     468,
+     622
+    ],
+    "alt": "The scheme’s sketch of a scroll saw."
+   },
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "screw-joint-pros-cons",
+   "about": "For and against a screwed joint.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "Give one advantage and one disadvantage of using this joint."
+   ],
+   "sources": [
+    "1d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Quick to assemble/disassemble",
+       "Easy to make…"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Disadvantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Does not look well",
+       "Prone to splitting…"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "screw-heads",
+   "about": "Recognising a Pozidriv screw head, and why use one.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "Use a tick (✓) to identify the screw head used in the above joint and give one advantage of using this screw head.",
+    "Slot",
+    "Pozidriv"
+   ],
+   "sources": [
+    "1d",
+    "1d-screw"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Pozidriv",
+     "marks": 1
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Better grip when inserting/removing the screw",
+       "Screwdriver fits easier…"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "choices": [
+    "Slot",
+    "Pozidriv"
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-iii"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "joints-for-a-small-box",
+   "about": "Another joint for the watch stand.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "Name and sketch one other possible joint that could be used to joint the watch stand."
+   ],
+   "sources": [
+    "1d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name one other possible joint",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Finger joint",
+       "dovetail joint",
+       "biscuit joint",
+       "dowels",
+       "domino joint",
+       "butt joint",
+       "lap joint…"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "sketch one other possible joint that could be used to joint the watch stand",
+     "marks": 4,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     346,
+     194.5,
+     490,
+     368.5
+    ],
+    "alt": "The scheme’s sketch of a finger joint at a corner."
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-i",
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-7",
+   "concept": "choosing-a-manufactured-board",
+   "about": "Naming manufactured boards, then recommending one.",
+   "stem": [
+    "q2"
+   ],
+   "text": [
+    "(i) Name two possible manufactured boards that could be used to make the seat.",
+    "(ii) Recommend a manufactured board from above to make the seat and give a reason for your selection."
+   ],
+   "sources": [
+    "2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name two possible manufactured boards",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Plywood",
+       "Laminboard",
+       "Medium density fibreboard…"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Recommend a board",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Suitable reason for board choice",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-wood-technology-3-3",
+   "concept": "manufactured-boards-true-or-false",
+   "about": "True or false statements about manufactured boards.",
+   "text": [
+    "Indicate with a tick (✓) whether each of the following statements is true or false.",
+    "Manufactured boards are available in large sheet sizes",
+    "Manufactured boards are very stable",
+    "Manufactured boards grow naturally",
+    "Manufactured boards are free from natural defects"
+   ],
+   "sources": [
+    "2a-iii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Manufactured boards are available in large sheet sizes — True",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Manufactured boards are very stable — True",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Manufactured boards grow naturally — False",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Manufactured boards are free from natural defects — True",
+     "marks": 1
+    }
+   ],
+   "tick": {
+    "p": 5,
+    "says": [
+     "True",
+     "True",
+     "False",
+     "True"
+    ]
+   },
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     125,
+     621,
+     470,
+     729
+    ],
+    "alt": "The scheme’s ticked table. Manufactured boards are available in large sheet sizes: True. Manufactured boards are very stable: True. Manufactured boards grow naturally: False. Manufactured boards are free from natural defects: True."
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-i"
+   ],
+   "topic": "jc-wood-technology-1-6",
+   "concept": "completing-an-elevation",
+   "about": "Completing the elevation of a child’s seat.",
+   "stem": [
+    "q2b"
+   ],
+   "text": [
+    "Complete the elevation.",
+    "Note: Hidden detail is not required."
+   ],
+   "sources": [
+    "2b-3d",
+    "2b"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete the elevation.",
+     "marks": 4,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     240,
+     76,
+     476,
+     180.5
+    ],
+    "h": [
+     [
+      238,
+      179.6,
+      478,
+      182
+     ]
+    ],
+    "alt": "The scheme’s completed elevation of the seat, its completion in red, beside the end view."
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-ii"
+   ],
+   "topic": "jc-wood-technology-1-6",
+   "concept": "completing-a-plan",
+   "about": "Completing the plan of a child’s seat.",
+   "stem": [
+    "q2b"
+   ],
+   "text": [
+    "Complete the plan.",
+    "Note: Hidden detail is not required."
+   ],
+   "sources": [
+    "2b-3d",
+    "2b"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete the plan.",
+     "marks": 2,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     240,
+     76,
+     476,
+     300
+    ],
+    "alt": "The scheme’s completed drawing of the seat, its completion in red: the plan is below the elevation."
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "sanding-tools",
+   "about": "Naming three sanding tools.",
+   "stem": [
+    "q2c"
+   ],
+   "text": [
+    "State the correct name for each of the sanding tools labelled A, B, and C below."
+   ],
+   "sources": [
+    "2c"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A – Sanding block",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B – Palm, orbital, finishing, cordless, sander",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C – Sanding machine, bench/disk/belt sander",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "2c",
+    "alt": "Three sanding tools labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Sanding block",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Palm, orbital, finishing, cordless, sander",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Sanding machine, bench/disk/belt sander",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-1-10",
+   "concept": "sanding-machine-safety",
+   "about": "Working safely at a sanding machine.",
+   "stem": [
+    "q2c"
+   ],
+   "text": [
+    "List two specific safety precautions that should be observed when using sanding tool C above."
+   ],
+   "sources": [
+    "2c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "List two specific safety precautions that should be observed when using sanding tool C above.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Always wear correct eye protection",
+       "Always wear dust mask",
+       "Keep fingers and hands away from sanding disk",
+       "Loose or long sleeves should be rolled up",
+       "Hold material firmly against table when sanding…"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "labels": {
+    "source": "2c",
+    "alt": "Three sanding tools labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Sanding block",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "B",
+      "meaning": "Palm, orbital, finishing, cordless, sander",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "C",
+      "meaning": "Sanding machine, bench/disk/belt sander",
+      "askedInThisQuestion": false
+     }
+    ]
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "preparing-wood-for-a-finish",
+   "about": "Getting the wood ready for a clear finish.",
+   "text": [
+    "Describe, using notes and neat freehand sketches, two of the steps involved in preparing the wood for a clear applied finish."
+   ],
+   "sources": [
+    "2d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "two of the steps involved in preparing the wood for a clear applied finish",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Use a scraper to remove pencil marks or scratches",
+       "Fill any holes or imperfections",
+       "Sand all surfaces smooth using an abrasive paper – moving from course to fine",
+       "Dust down the surfaces",
+       "Wipe surfaces with a damp cloth",
+       "Cut back the raised grain using a fine abrasive paper",
+       "Wipe down with white spirits…"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     307,
+     520,
+     488,
+     752
+    ],
+    "alt": "The scheme’s sketches of preparing the wood: a knife filling two small holes in the surface, a sanding block worked to and fro, and the surface wiped with a damp cloth."
+   },
+   "schemePages": [
+    6
+   ],
+   "sketchNote": {
+    "noun": "step"
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-3-10",
+   "concept": "why-plant-trees",
+   "about": "Why the Tree Council promotes tree planting.",
+   "stem": [
+    "q3"
+   ],
+   "text": [
+    "Give two reasons why the Tree Council of Ireland promotes the planting of trees each year."
+   ],
+   "sources": [
+    "3"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Give two reasons why the Tree Council of Ireland promotes the planting of trees each year.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Provide for wellbeing – green spaces, lower stress, walking trails, etc",
+       "Produce oxygen absorbs CO2",
+       "Provide habitat for animals, plants and insects – reduce pollution",
+       "Reducing flooding…"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-10",
+   "concept": "life-cycle-of-a-tree",
+   "about": "The stages in the life cycle of an oak tree.",
+   "text": [
+    "The images show the stages in the life cycle of an oak tree.",
+    "From the following list, identify each of the stages labelled A, B, C, and D.",
+    "Germination, Tree, Seedling, Seed"
+   ],
+   "sources": [
+    "3a-ii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A – Seed",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B – Germination",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C – Seedling",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "D – Tree",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "3a-ii",
+    "alt": "Four stages in the life cycle of an oak tree, labelled A, B, C and D.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Seed",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Germination",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Seedling",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "D",
+      "meaning": "Tree",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b-i"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "parts-of-a-tree",
+   "about": "Naming the parts of a tree.",
+   "stem": [
+    "q3b"
+   ],
+   "text": [
+    "Name the parts of the tree labelled A, B, and C."
+   ],
+   "sources": [
+    "3b"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A – Crown",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B – Trunk",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C – Roots",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "3b",
+    "alt": "A deciduous tree with three parts labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Crown",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Trunk",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Roots",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b-ii"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "functions-of-the-parts-of-a-tree",
+   "about": "What the crown, the trunk and the roots do.",
+   "stem": [
+    "q3b"
+   ],
+   "text": [
+    "Give one function for each part labelled on the tree."
+   ],
+   "sources": [
+    "3b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Function of A",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Produces the food for the tree to grow",
+       "Contains leaves to trap sunlight…"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Function of B",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Support the branches and leaves",
+       "Transport water and minerals…"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Function of C",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Anchors the tree to the ground",
+       "Absorbs water and minerals from the ground."
+      ]
+     }
+    }
+   ],
+   "labels": {
+    "source": "3b",
+    "alt": "A deciduous tree with three parts labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Crown",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "B",
+      "meaning": "Trunk",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "C",
+      "meaning": "Roots",
+      "askedInThisQuestion": false
+     }
+    ]
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-3-5",
+   "concept": "deciduous-and-coniferous",
+   "about": "Telling deciduous trees from coniferous trees.",
+   "text": [
+    "Trees are divided into two main groups: deciduous and coniferous.",
+    "Show using a tick (✓) which of these groups the words on the left best relate to.",
+    "Needle shaped leaves",
+    "Produce hardwood timber",
+    "Trees grow quickly",
+    "Lose leaves in the Autumn"
+   ],
+   "sources": [
+    "3c-i"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Needle shaped leaves — Coniferous",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Produce hardwood timber — Deciduous",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Trees grow quickly — Coniferous",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Lose leaves in the Autumn — Deciduous",
+     "marks": 1
+    }
+   ],
+   "tick": {
+    "p": 8,
+    "says": [
+     "Coniferous",
+     "Deciduous",
+     "Coniferous",
+     "Deciduous"
+    ]
+   },
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     148,
+     111,
+     442,
+     213
+    ],
+    "alt": "The scheme’s ticked table. Needle shaped leaves: Coniferous. Produce hardwood timber: Deciduous. Trees grow quickly: Coniferous. Lose leaves in the Autumn: Deciduous."
+   },
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-3-1",
+   "concept": "identifying-tree-leaves",
+   "about": "Naming three deciduous trees from their leaves.",
+   "text": [
+    "The images below show the leaves of three common Irish deciduous trees.",
+    "Name each tree."
+   ],
+   "sources": [
+    "3c-ii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A – Oak",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B – Sycamore/Maple",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C – Ash/Rowan",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "3c-ii",
+    "alt": "The leaves of three deciduous trees, labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Oak",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Sycamore/Maple",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Ash/Rowan",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-iii"
+   ],
+   "topic": "jc-wood-technology-3-10",
+   "concept": "photosynthesis",
+   "about": "What a leaf needs for photosynthesis.",
+   "text": [
+    "Food for a tree is produced in its leaves by a process called photosynthesis.",
+    "Name any two of the raw materials necessary for photosynthesis to take place in a leaf."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name any two of the raw materials necessary for photosynthesis to take place in a leaf.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "Sunlight",
+       "Carbon dioxide",
+       "Sap (water and minerals)",
+       "Chlorophyll"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "topic": "jc-wood-technology-3-10",
+   "concept": "photosynthesis-poster",
+   "about": "A poster on photosynthesis.",
+   "text": [
+    "In the space below, design a poster to explain the process of photosynthesis in trees.",
+    "On your poster include notes on any three stages in the process of photosynthesis."
+   ],
+   "sources": [
+    "3d"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Design a poster to explain the process of photosynthesis in trees.",
+     "marks": 8,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "contextNote": [
+      "• Sketch of process",
+      "• Notes on three stages in process:",
+      "– The roots draw up water and minerals",
+      "– Water and minerals are transported up to the leaves",
+      "– The leaves take in carbon dioxide from the air",
+      "– The leaves trap energy from sunlight",
+      "– The photosynthesis process take place in the leaves",
+      "– The leaves release oxygen into the air",
+      "– The glucose produced is used by the tree for growth.",
+      "Any other appropriate step"
+     ]
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "marquetry",
+   "about": "Recognising marquetry.",
+   "stem": [
+    "q4"
+   ],
+   "text": [
+    "Name this veneering craft technique."
+   ],
+   "sources": [
+    "4"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Marquetry",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-11",
+   "concept": "cutting-veneers",
+   "about": "How veneer is cut from a log.",
+   "stem": [
+    "q4"
+   ],
+   "text": [
+    "Veneer is cut from a tree log as shown.",
+    "Identify the cutting method shown using a tick (✓).",
+    "Rotary cut",
+    "Flat slicing"
+   ],
+   "sources": [
+    "4a-ii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Rotary cut",
+     "marks": 1
+    }
+   ],
+   "choices": [
+    "Rotary cut",
+    "Flat slicing"
+   ],
+   "tick": {
+    "p": 9,
+    "says": [
+     "tick",
+     null
+    ]
+   },
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     84,
+     195,
+     180,
+     260
+    ],
+    "alt": "The scheme ticks Rotary cut."
+   },
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-wood-technology-2-14",
+   "concept": "veneers-and-sustainability",
+   "about": "Why use veneers instead of solid wood.",
+   "stem": [
+    "q4"
+   ],
+   "text": [
+    "The use of veneers in Wood Technology can promote environmental sustainability.",
+    "Give two reasons for using veneers instead of solid wood."
+   ],
+   "sources": [
+    "4"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Give two reasons for using veneers instead of solid wood.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Reduce the use of solid wood",
+       "Cheaper than solid wood",
+       "Sustainable use of wood/Good for the environment",
+       "Maximises the use of solid wood…"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "transferring-a-design",
+   "about": "Transferring a drawn outline onto a veneer.",
+   "text": [
+    "The image shows a veneer for the top of the coaster and a sheet of paper with the coffee cup design.",
+    "Describe, using notes and neat freehand sketches, two of the steps required to transfer the cup outline from the sheet of paper to the veneer."
+   ],
+   "sources": [
+    "4b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two of the steps required to transfer the cup outline from the sheet of paper to the veneer",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Tape the drawing to one edge of the wood",
+       "Insert a sheet of carbon paper underneath the drawing",
+       "Trace over the design",
+       "Check all lines are visible on the wood before removing sheets"
+      ]
+     },
+     "route": "a"
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Two of the steps required to transfer the cup outline from the sheet of paper to the veneer",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Cut around drawing",
+       "Tape this template to the wood",
+       "Trace around the template with a pencil",
+       "Sketch in missing parts as accurately as possible."
+      ]
+     },
+     "route": "b"
+    }
+   ],
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     318,
+     380,
+     486,
+     686
+    ],
+    "alt": "The scheme’s sketches of the first way: the drawing taped along one edge of the veneer, and a sheet of carbon paper slipped underneath it."
+   },
+   "schemePages": [
+    9
+   ],
+   "sketchNote": {
+    "noun": "step"
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "window-method",
+   "about": "The steps of the window method of veneering.",
+   "text": [
+    "The images on the left below show some of the steps used in the window method to produce the coaster.  Shown on the right is the description for each step.",
+    "Match each of the steps shown on the left with its correct description on the right.",
+    "The first one is completed for you."
+   ],
+   "sources": [
+    "4c-i"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Match each of the steps shown on the left with its correct description on the right.",
+     "marks": 3,
+     "each": 1,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     216,
+     93,
+     448,
+     321
+    ],
+    "alt": "The scheme’s matched steps. The first picture, the cup outline cut with a scalpel, is matched for you to: Cut out the cup shape using a scalpel. The scalpel cutting round the dark cup: Cut through the window to the veneer below. The veneers taped together: Using masking tape, tape the veneers together. The veneers held in two G-clamps: Apply adhesive to the back of the veneers and clamp the coaster."
+   },
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "g-clamp",
+   "about": "Recognising a G clamp.",
+   "text": [
+    "Name the tool shown, used to clamp the veneers to the coaster."
+   ],
+   "sources": [
+    "4c-ii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "G clamp",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d"
+   ],
+   "topic": "jc-wood-technology-2-6",
+   "concept": "designing-a-coaster-holder",
+   "about": "Designing a holder for six coasters.",
+   "text": [
+    "Using a neat freehand sketch with annotations to communicate your idea, design a table top holder to store the six coasters shown.",
+    "The coasters should be easily stacked and accessible in the holder."
+   ],
+   "sources": [
+    "4d"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation of design solution",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      4,
+      6,
+      8
+     ],
+     "contextNote": [
+      "1. Basic unit/box without any consideration for stacking and accessibility of the six coasters - sketch only (2 marks)",
+      "2. Fair attempt to store coasters so that they are easily stacked and accessable in an attractive, suitable stand/unit - to include annotations (4 marks)",
+      "3. Good well sketched design, showing some innovation and creativity in the storage of the coasters so that they are easily stacked and accessable – to include annotations (6 marks)",
+      "4. An exceptional quality design sketch of the stand/unit, showing original innovation and creativity in the storage of the coasters so that they are easily stacked and accessable. The sketch must be rendered or shaded and include annotations (8 marks)"
+     ]
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  }
+ ]
+}

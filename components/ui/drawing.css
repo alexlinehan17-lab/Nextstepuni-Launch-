@@ -1,0 +1,13 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * A picture cut to its own edges, and the short marks beside a word (Drawing.tsx).
+ */
+.ui-drawing { position: relative; display: block; flex: none; overflow: hidden; }
+.ui-drawing > img { position: absolute; display: block; max-width: none; max-height: none; pointer-events: none; }
+.ui-drawing-letters { display: grid; flex: none; place-items: center; width: 44px; height: 44px; color: var(--ink-primary); }
+.ui-steps { display: flex; flex: none; gap: var(--space-1); }
+.ui-steps > i { width: 16px; height: 5px; border-radius: 3px; background: var(--hairline); transition: background-color var(--t-ui) var(--ease-out); }
+.ui-steps > i[data-on] { background: var(--ink-primary); }
+.dark .ui-steps > i:not([data-on]) { background: var(--outline-soft); }

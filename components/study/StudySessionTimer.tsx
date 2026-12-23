@@ -51,7 +51,7 @@ export function ClockFigures({ time }: { time: string }) {
 }
 
 export default function StudySessionTimer({ appearance = 'ink', subject, subjectColor, type, totalSeconds, elapsedSeconds, plannedSeconds, extendedMinutes = 0, openEnded = false, canFinish = false, onFinish, onMinimise, paused, onLeave, onTogglePause, soundControl, notifyOffer, prompt, onCompletePrompt, onSkipPrompt }: StudySessionTimerProps) {
-  useNativeStatusBarAppearance(paused ? 'light' : appearance === 'ink' ? 'dark' : 'light');
+  useNativeStatusBarAppearance(appearance === 'layers' && !paused ? 'light' : null);
   const remaining = Math.max(0, totalSeconds - elapsedSeconds);
   // An open-ended session has no end to measure progress against.
   const progress = !openEnded && totalSeconds > 0 ? Math.min(100, elapsedSeconds / totalSeconds * 100) : 0;

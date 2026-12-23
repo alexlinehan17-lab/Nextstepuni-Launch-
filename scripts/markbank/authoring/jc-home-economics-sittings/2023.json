@@ -1,0 +1,1462 @@
+{
+ "year": 2023,
+ "stems": {
+  "pockets": [
+   "Pockets can be stitched onto textile items using a sewing machine."
+  ],
+  "miller": [
+   "The Miller family are redesigning their kitchen."
+  ],
+  "miller+b": [
+   "The Miller family are redesigning their kitchen.",
+   "The Miller family have asked for your help in choosing a suitable refrigerator."
+  ],
+  "miller+e": [
+   "The Miller family are redesigning their kitchen.",
+   "The Millers invite their extended family for a meal in the new kitchen."
+  ],
+  "crackers": [
+   "The school canteen serves crackers. The food label for the crackers is shown below."
+  ],
+  "equipment": [
+   "The safe use of equipment is essential in the home."
+  ],
+  "walk": [
+   "You and your friends are going on a hill walk."
+  ],
+  "walk+d": [
+   "You and your friends are going on a hill walk.",
+   "You have decided to upcycle a top to wear on the hill walk."
+  ]
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 8,
+   "sources": {
+    "t": {
+     "kind": "source-illustration",
+     "label": "Dishes",
+     "title": "Dishes: the table printed with Question 1",
+     "p": 3,
+     "box": [
+      80,
+      165,
+      541,
+      302
+     ],
+     "inline": true
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "3": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "4": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "5": {
+   "schemeTotal": 8,
+   "sources": {
+    "stitch": {
+     "kind": "source-illustration",
+     "label": "Stitch",
+     "title": "Stitch: the stitched pocket printed with Question 5",
+     "p": 5,
+     "box": [
+      346,
+      58,
+      543,
+      250
+     ],
+     "inline": true
+    }
+   }
+  },
+  "6": {
+   "schemeTotal": 8,
+   "sources": {
+    "symbol": {
+     "kind": "source-illustration",
+     "label": "Symbol",
+     "title": "Symbol: the Guaranteed Irish symbol printed with Question 6",
+     "p": 5,
+     "box": [
+      461,
+      392,
+      543,
+      481
+     ],
+     "inline": true
+    }
+   }
+  },
+  "7": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "8": {
+   "schemeTotal": 8,
+   "sources": {
+    "d": {
+     "kind": "source-illustration",
+     "label": "Digestive system",
+     "title": "Digestive system: the words and the drawing printed with Question 8",
+     "p": 6,
+     "box": [
+      80,
+      428,
+      541,
+      703
+     ],
+     "inline": true
+    }
+   }
+  },
+  "9": {
+   "schemeTotal": 8,
+   "sources": {
+    "t": {
+     "kind": "source-illustration",
+     "label": "Nutrition",
+     "title": "Nutrition: the table printed with Question 9",
+     "p": 7,
+     "box": [
+      80,
+      109,
+      544,
+      220
+     ],
+     "inline": true
+    }
+   }
+  },
+  "10": {
+   "schemeTotal": 8,
+   "sources": {}
+  },
+  "11": {
+   "schemeTotal": 80,
+   "sources": {
+    "labels": {
+     "kind": "source-illustration",
+     "label": "Energy labels",
+     "title": "Energy labels: the two refrigerator labels printed with part (b)",
+     "p": 9,
+     "box": [
+      84,
+      90,
+      520,
+      432
+     ],
+     "inline": true
+    }
+   }
+  },
+  "12": {
+   "schemeTotal": 80,
+   "sources": {
+    "label": {
+     "kind": "source-illustration",
+     "label": "Label",
+     "title": "Label: the cracker label printed with Question 12",
+     "p": 12,
+     "box": [
+      81,
+      93,
+      544,
+      473
+     ],
+     "inline": true
+    },
+    "symbols": {
+     "kind": "source-illustration",
+     "label": "Care symbols",
+     "title": "Care symbols: the table printed with part (b)",
+     "p": 14,
+     "box": [
+      80,
+      89,
+      544,
+      234
+     ],
+     "inline": true
+    },
+    "dishes": {
+     "kind": "source-illustration",
+     "label": "Dishes",
+     "title": "Dishes: the table printed with part (d)",
+     "p": 15,
+     "box": [
+      80,
+      116,
+      544,
+      740
+     ],
+     "inline": true
+    }
+   }
+  },
+  "13": {
+   "schemeTotal": 80,
+   "sources": {}
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [],
+   "sources": [
+    "t"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-home-economics-2-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Fruit smoothie — mint leaf, prepared fruit garnish, umbrella, etc.",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Vegetable soup — croutons, chopped herbs, vegetables julienne, swirl of cream, grated cheese, etc.",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Fish pie — lemon wedge, sliced tomato/cucumber, basil leaf, sprig of parsley, chopped herbs, etc.",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Chocolate brownies — sieved icing sugar/cocoa powder, prepared fruit garnish, piped cream/butter icing, drizzle glacé icing, sugar-based decoration, moulded almond/fondant icing, doyley, fringed paper cases, etc.",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-home-economics-3-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "three fire safety guidelines you would include in the video",
+     "marks": 8,
+     "slide": [
+      3,
+      3,
+      2
+     ],
+     "steps": [
+      [
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "Plug out/switch off electrics- including chargers when not in use/at night, purchase quality electrical appliances from a reputable supplier, do not leave saucepans/frying pans/deep fat fryers, etc., unattended, use a fire guard in front of open fires, don’t dry clothes in front of an open fire, have working fire safety equipment available -fire/smoke alarm, fire blanket/extinguisher never leave matches where children can reach, never leave candles unattended, never put hot ashes in a plastic bin, use appropriate safety precautions when smoking, avoid overloading sockets/extension leads, close internal doors at night, have an escape plan prepared, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [],
+   "concept": "essential-expenditure-net-income",
+   "sources": [],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-home-economics-3-13",
+   "text": [
+    "Explain the following terms:",
+    "Essential expenditure",
+    "Net income"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Essential expenditure: items that must be paid for (also referred to as needs) food, housing, clothing, utility bills, education costs, etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Net income: -income after deductions (also referred to as take home pay) e.gs. of deductions PAYE, PRSI, USC, etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-home-economics-4-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "1 ethical choice",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ],
+     "contextNote": [
+      "Ethical choices may relate to – child labour, unfair pay, harsh working conditions, choice of fabrics – ecological/avoiding textiles produced from fossil fuel etc., cruelty free fabrics, avoiding leather/fur, fair trade cotton, local based clothing, vintage/second hand, upcycled items, etc."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Description of how this is ethical",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "i"
+   ],
+   "sources": [
+    "stitch"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-home-economics-4-1",
+   "stem": "pockets",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Straight stitch",
+     "marks": 1,
+     "steps": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "ii"
+   ],
+   "sources": [
+    "stitch"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-home-economics-4-1",
+   "stem": "pockets",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "1 description of another use",
+     "marks": 7,
+     "steps": [
+      0,
+      2,
+      7
+     ],
+     "contextNote": [
+      "Used to hold pieces of fabric together/seams, seam finishes/edge machining, sewing hems, to decorate using free stitched embroidery, used for appliqued shapes, quilting, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [],
+   "sources": [
+    "symbol"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-home-economics-3-7",
+   "also": [
+    "jc-home-economics-3-10"
+   ],
+   "text": [
+    "The Guaranteed Irish symbol shown is easy to recognise.",
+    "Explain how buying products carrying this symbol helps to promote sustainability."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Identify how the symbol promotes sustainability",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "Sustainability can relate to – economic, social and environmental"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanation of how products carrying this symbol promote sustainability",
+     "marks": 6,
+     "steps": [
+      0,
+      6
+     ],
+     "contextNote": [
+      "Less waste if quality is high, Promotes shopping local which- creates employment for local farmers/ producers, avoids unnecessary transportation of products, local jobs mean less commuter miles-pollution-carbon emissions, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-home-economics-2-13",
+   "text": [
+    "‘80% of all heart disease is preventable.’ (layahealthcare.ie)",
+    "Recommend three guidelines to follow to prevent coronary heart disease."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "three guidelines to follow to prevent coronary heart disease",
+     "marks": 8,
+     "slide": [
+      3,
+      3,
+      2
+     ],
+     "steps": [
+      [
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       1,
+       2
+      ]
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "Reduce saturated fat, avoid stress, avoid smoking, avoid alcohol, exercise regularly (cardio) increase fibre intake, decrease salt intake, use functional cholesterol lowering products in the diet, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [],
+   "sources": [
+    "d"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-home-economics-2-11",
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     150,
+     317,
+     496,
+     489
+    ],
+    "alt": "The marking scheme's printed answer to 2023 Common Level Q8, as the State Examinations Commission set it: the drawing of the digestive system with the four words in its boxes. Oesophagus is in the top right box, Small intestine in the top left, Large intestine in the lower left and Stomach in the lower right."
+   },
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Oesophagus",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Small intestine",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Large intestine",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Stomach",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [],
+   "concept": "nutrition-statements-true-or-false",
+   "sources": [
+    "t"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-home-economics-2-10",
+   "ticks": 6,
+   "text": [
+    "Indicate with a tick (✓) whether each statement is true or false."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Correctly identified statement",
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "perOptionSteps": [
+       3,
+       3,
+       2
+      ],
+      "options": [
+       "Vitamin D helps us absorb calcium — True",
+       "Meat is a good source of dietary fibre — False",
+       "Vitamin C helps to prevent night blindness — False"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-home-economics-3-2",
+   "text": [
+    "Describe one responsibility of each of the following family members.",
+    "Responsibility of a parent",
+    "Responsibility of a teenager"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Responsibility of a parent",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "to ensure that the physical needs of children are met/children have adequate clothing/healthy diets etc.",
+      "to pay bills/rent/mortgage/provide financially/meet the economic needs of children,",
+      "to pass on norms/values /language/traditions/meet the socialisation needs of children,",
+      "to love/support/encourage/meet the emotional need of children,",
+      "to provide a stimulating environment/encourage learning/primary educators/provide books/place to study/meet the intellectual needs of children,",
+      "set a good example in the community /volunteer in sports clubs/tidy towns/community groups, be environmentally responsible/recycle/use energy efficiently, etc."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Responsibility of a teenager",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "help out at home/do chores, work well in school/do homework responsibly, interact with and look after siblings, maintain/take care of own possessions, be kind to grandparents, be responsible with money/own earnings, follow the rules/avoid risk taking behaviour, be environmentally responsible/recycle/use energy efficiently, etc. show respect to parents/teachers/those in authority, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-home-economics-3-6",
+   "stem": "miller",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "four room-planning guidelines the Miller family should consider when planning the kitchen",
+     "marks": 20,
+     "slide": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "Expect one point on work triangle/work sequence",
+      "consider work triangle/work sequence, cost/money available, size and shape of the room, safety and hygiene, adequate functional storage space, aspect/levels of daylight etc, heating- existing system -energy efficiency, lighting- sufficient task/feature/general lighting, ventilation/cooker hood/extractor, position of doors -traffic flow, function of room/dining/workspace/play space/homework space, existing furniture, existing features/sockets/plumbing/fixtures/fittings/door position/window position, personal/family likes and dislikes décor, colour, pattern, texture, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b-i"
+   ],
+   "sources": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-home-economics-3-11",
+   "stem": "miller",
+   "text": [
+    "Discuss two rights consumers have when shopping for electrical appliances for the home."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two rights consumers have when shopping for electrical appliances for the home",
+     "marks": 10,
+     "slide": [
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "partLabel": "Right",
+     "contextNote": [
+      "right to choose- having a wide variety of goods from which to choose means the consumer can shop around for better quality items at the lowest prices.",
+      "right to quality and value for money- items must be of merchantable quality.",
+      "right to accurate information-information given about goods or services must be true.",
+      "right to safety- goods or services must not be harmful or unsafe.",
+      "right to redress- the right to complain if goods or services are unsatisfactory and receive a repair/refund/replacement/credit note/gift voucher,",
+      "accept rights related to online shopping- right to cancel within 14 days, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b-ii",
+    "b-iii"
+   ],
+   "sources": [
+    "labels"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-home-economics-3-10",
+   "also": [
+    "jc-home-economics-3-8"
+   ],
+   "stem": "miller+b",
+   "join": "Part (iii) asks for the reasons for the refrigerator chosen in part (ii), so it cannot be answered or marked apart from it.",
+   "text": [
+    "Using the information provided on the labels shown above:",
+    "(ii) Recommend one of the refrigerators to the Miller family.",
+    "(iii) Justify two reasons for your choice."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "1 identified fridge A or B",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "two reasons for your choice",
+     "marks": 8,
+     "slide": [
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Reason",
+     "contextNote": [
+      "Reasons must relate to the label information",
+      "reference to running costs, lower energy usage is better for the environment, can be longer lasting if more efficient, size depending on family size/requirements, noise levels, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-home-economics-3-8",
+   "stem": "miller",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "three energy saving guidelines to follow when using the refrigerator",
+     "marks": 15,
+     "slide": [
+      5,
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "do not open door unnecessarily/do not leave door open unnecessarily, do not position near heat source/cooker/oven/radiator, turn off when on holidays/use holiday mode, do not place warm items in the fridge, avoid overfilling/underfilling the fridge- ¾ s full is the optimum, check the door seals and replace as necessary, leave space around and behind the fridge to allow air to circulate, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d-i",
+    "d-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    9,
+    10
+   ],
+   "topic": "jc-home-economics-3-13",
+   "also": [
+    "jc-home-economics-3-10"
+   ],
+   "stem": "miller",
+   "join": "Part (ii) asks about the method of payment named in part (i), so it cannot be answered or marked apart from it.",
+   "text": [
+    "(i) Name one method of payment when purchasing electrical appliances.",
+    "(ii) Identify one advantage and one disadvantage of the method of payment named."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "1 name of payment method",
+     "openList": true,
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "cash",
+       "debit card",
+       "credit card",
+       "cheque",
+       "hire purchase",
+       "credit plan/ agreement",
+       "paypal, klarna, revolut",
+       "banking app"
+      ]
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "1 identified advantage",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ],
+     "contextNote": [
+      "cash: quick and easy, etc.",
+      "debit card: quick, can get cash back, in the event of faulty goods/ non-delivery customers can apply to their bank for chargeback, etc.",
+      "credit card: can be safer, useful for online shopping, in the event of faulty goods/ non-delivery customers can apply to their bank for chargeback, etc.",
+      "cheque: safe/ if cheque book is kept safe, useful for post, etc."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "1 identified disadvantage",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ],
+     "contextNote": [
+      "cash: can be stolen, might not have enough, etc.",
+      "debit card: need current account, may be open to fraud, etc.",
+      "credit card: high interest, easy to overspend, may be open to fraud, etc.",
+      "cheque: must have money in account, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "e-i"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-home-economics-3-1",
+   "stem": "miller+e",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "An extended family is a family consisting of aunts, uncles, grandparents, and cousins, the family extends beyond the nuclear family of children and parents, provides support in crisis, also called the traditional family, in some societies/cultures and traditionally - extended families live together, etc.",
+     "marks": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "e-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-home-economics-3-3",
+   "stem": "miller+e",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two benefits of effective communication between family members",
+     "marks": 10,
+     "slide": [
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "partLabel": "Benefit",
+     "contextNote": [
+      "builds family bonds/ strengthens relationships, reduces feelings of isolation/ loneliness, reduces misunderstandings/ conflicts, shares concerns and worries/ builds better supports, socialisation/ pass on social norms/ value, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a-i"
+   ],
+   "concept": "label-terms-allergens-net-weight",
+   "sources": [
+    "label"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-home-economics-2-19",
+   "stem": "crackers",
+   "text": [
+    "Explain the following terms found on the label shown above:",
+    "Allergens",
+    "Net weight"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Allergens: Substances/ingredients that causes an allergic reaction, common allergens are nuts, dairy, celery, shellfish, listing allergens on food packaging/menus warns the consumer so as to avoid sickness or anaphylactic shock, etc.",
+     "marks": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Net weight: the weight of the food/product/item excluding the weight of the packaging material.",
+     "marks": 5,
+     "steps": [
+      0,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a-ii"
+   ],
+   "sources": [
+    "label"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-home-economics-2-19",
+   "also": [
+    "jc-home-economics-2-10"
+   ],
+   "stem": "crackers",
+   "text": [
+    "Using the information on the label evaluate the nutritional value of the crackers. Include four points of information in your answer."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "evaluate the nutritional value of the crackers",
+     "marks": 28,
+     "slide": [
+      7,
+      7,
+      7,
+      7
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "name of nutrient @ 1 mark",
+      "quantity or comment on quantity @ 1 mark",
+      "function @ 5 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "symbols"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-home-economics-4-9",
+   "text": [
+    "The school canteen staff wear aprons as part of their uniform.",
+    "Identify what information the following textile care symbols convey to the consumer."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Warm iron/Medium iron",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Machine/maximum wash at 60 degrees",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c-i"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-2-5",
+   "also": [
+    "jc-home-economics-3-4"
+   ],
+   "stem": "equipment",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two safety guidelines to follow when using electrical appliances preparing food",
+     "marks": 10,
+     "slide": [
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "Follow manufacturers guidelines, do not use with wet hands, avoid trailing flexes, take care with sharp or moving parts, do not leave food preparation appliances unattended, do not use if faulty or broken, take care when using/changing/fitting blades, follow food safety guidelines re thorough washing/hygienic storing of food processor/food blender/food mixer. etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-2-7",
+   "stem": "equipment",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "the contribution technology has made to planning and preparing food",
+     "marks": 12,
+     "slide": [
+      4,
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "Identify the technology and evaluate its contribution",
+      "internet/search tools make finding recipes/planning meals easier, shopping websites detail the special offers available so lower cost meals can be planned, using food prep. technology has saved time, food prep appliances mean less work/labour, newer appliances are energy saving- reducing costs to run, technology has made cooking more accessible for those with disabilities, technology makes preparing food easier for those with low skill, newer/smart materials are more durable/longer lasting, materials are easier to clean/non- stick coatings, cooking appliances with timers/automatic appliances reduce the risk of food burning, etc"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d-i",
+    "d-ii"
+   ],
+   "sources": [
+    "dishes"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-home-economics-2-6",
+   "also": [
+    "jc-home-economics-2-2"
+   ],
+   "join": "Part (ii) asks for the reason for each modification made in part (i), and the scheme marks both in one table, so they cannot be answered or marked apart.",
+   "text": [
+    "(i) Describe one modification (change) you would make to each dish shown below to bring the dish in line with current healthy eating guidelines.",
+    "(ii) Explain the reason for the modification you made."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Pancakes with chocolate sauce — Remove the chocolate sauce, and add fruit slices,etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Pancakes with chocolate sauce — Accept a link to the food chosen and a nutritional/ dietetic point,etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sausage rolls — Use wholmeal flour in place of white flour, etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sausage rolls — Accept a link to the food chosen and a nutritional/ dietetic point,etc.",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a-i"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-home-economics-2-8",
+   "stem": "walk",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "three health benefits of regular exercise for teenagers",
+     "marks": 9,
+     "slide": [
+      3,
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "partLabel": "Benefit",
+     "contextNote": [
+      "Reduces stress/creates a ‘feel good’ factor/improves well-being, helps make new friends/socialising, helps maintain a healthy weight;",
+      "improves fitness levels/maintains aerobic fitness, helps prevent heart disease, maintains good muscle tone, maintains bone density, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-home-economics-3-10",
+   "also": [
+    "jc-home-economics-2-2"
+   ],
+   "stem": "walk",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "four different ways to save money when shopping for food to take on the hill walk",
+     "marks": 12,
+     "slide": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "shop around to find best value, use money off coupons, buy own brands, buy in lower cost supermarkets, buy foods in season, choose cheaper cuts of meat, avail of special offers- buy one get one free, bulk buy non-perishable foods if cheaper, avoid impulse buying- by making a list and sticking to it, avoiding shopping while hungry, if using immediately- purchase reduced foods close to sell by date, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b-i",
+    "b-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    13,
+    14
+   ],
+   "topic": "jc-home-economics-2-2",
+   "also": [
+    "jc-home-economics-2-12"
+   ],
+   "stem": "walk",
+   "join": "Part (ii) asks for the guidelines followed in the packed lunch planned in part (i), so it cannot be answered or marked apart from it.",
+   "text": [
+    "(i) Plan a healthy packed lunch suitable for a teenager going on a hill walk.",
+    "(ii) Describe three meal planning guidelines you followed when planning the packed lunch for the teenager."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "2 complete courses",
+     "marks": 8,
+     "slide": [
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Course"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Balance based on food pyramid: three of four food groups",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Healthy drink",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "three meal planning guidelines you followed when planning the packed lunch for the teenager",
+     "marks": 15,
+     "slide": [
+      5,
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      2,
+      5
+     ],
+     "partLabel": "Guideline",
+     "contextNote": [
+      "Foods selected are suitable for packing/foods that travel well, foods chosen are easy to eat when out and about, healthy snacks are chosen that are packed separately, foods selected have a variety of colours/textures, consider time available to prepare, consider skills, avoid high fat/ high salt/overly processed or convenience foods, consider sustainability- use foods in season, foods chosen provide-protein for growth, vitamin D/calcium for healthy bones & teeth, iron for adolescent females, carbohydrates for energy, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-home-economics-3-11",
+   "stem": "walk",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two forms of redress that you are entitled to when you return the bag to the shop where you bought it",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "partLabel": "Form",
+     "contextNote": [
+      "Repair, replacement, refund, credit note"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d-i"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-home-economics-4-6",
+   "stem": "walk+d",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "three factors to consider when upcycling",
+     "marks": 12,
+     "slide": [
+      4,
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Factor",
+     "contextNote": [
+      "Resources/equipment, personal skills/expertise, function of the item -fabric suitability etc, laundering the item in the future, sustainability- ethical and ecological, quality of the finished design/aesthetic appeal, time available, fashion trends, cost, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d-ii"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-home-economics-4-6",
+   "also": [
+    "jc-home-economics-4-2"
+   ],
+   "stem": "walk+d",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "5 points-expect 1 label, ref to colour(s), 2 stitches",
+     "marks": 10,
+     "slide": [
+      2,
+      2,
+      2,
+      2,
+      2
+     ],
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "partLabel": "Point"
+    }
+   ]
+  }
+ ]
+}

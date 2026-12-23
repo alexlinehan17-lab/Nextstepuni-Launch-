@@ -1,0 +1,1718 @@
+{
+ "year": 2026,
+ "sources": {
+  "q10": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 10: the words, the pictures and the grid",
+   "ownTitle": true,
+   "p": 11,
+   "box": [
+    52,
+    140,
+    548,
+    745
+   ],
+   "ack": [
+    "moemax.de, ajproducts.ie, architonic.com, mitienda.de, xxxlutz.ch, massbett.de"
+   ]
+  },
+  "q11": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 11: the pictures and the phrases",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    52,
+    120,
+    548,
+    702
+   ]
+  },
+  "q12": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 12: the weather reports and the picture sequences",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    52,
+    132,
+    548,
+    684
+   ],
+   "ack": [
+    "abendblatt.de, komoot.com, wiesbadener‐kurier.de, zugspitzarena.com, de.freepik.com"
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Der Museumspark Rüdersdorf lädt alle herzlich zu Ostern ein!",
+   "p": 14,
+   "box": [
+    50,
+    112,
+    548,
+    598
+   ],
+   "ack": [
+    "museumspark.de, miet24.de"
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 14: the text about Josia Topf",
+   "ownTitle": true,
+   "p": 16,
+   "box": [
+    32,
+    32,
+    554,
+    700
+   ],
+   "ack": [
+    "nn.de, jesus.de, br.de"
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 15: the text about Die Schule der magischen Tiere",
+   "ownTitle": true,
+   "p": 18,
+   "box": [
+    50,
+    78,
+    550,
+    492
+   ],
+   "ack": [
+    "deutscher‐filmpreis.de, kinozeit.de"
+   ]
+  },
+  "q16": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 16: the story of Grandad’s barbecue",
+   "ownTitle": true,
+   "p": 20,
+   "box": [
+    50,
+    54,
+    548,
+    380
+   ],
+   "ack": [
+    "create.vista.com"
+   ]
+  },
+  "q17": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 17: the text messages",
+   "ownTitle": true,
+   "p": 22,
+   "box": [
+    52,
+    120,
+    324,
+    747
+   ]
+  },
+  "q19": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Mexify – ein beliebter deutscher YouTuber",
+   "p": 24,
+   "box": [
+    55,
+    140,
+    545,
+    497
+   ],
+   "ack": [
+    "youtube.com/c/MexiFy; quotenmeter.de; twitchtracker.com"
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 10,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the following words and pictures by filling in the grid."
+   ],
+   "source": "q10",
+   "topic": "0-6",
+   "marks": 15,
+   "schemePage": 9,
+   "pairs": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "A",
+     "v": "5",
+     "m": 3,
+     "note": "Bücherregal"
+    },
+    {
+     "t": "match",
+     "s": "C",
+     "v": "6",
+     "m": 3,
+     "note": "Bett"
+    },
+    {
+     "t": "match",
+     "s": "D",
+     "v": "3",
+     "m": 3,
+     "note": "Stuhl"
+    },
+    {
+     "t": "match",
+     "s": "E",
+     "v": "2",
+     "m": 3,
+     "note": "Uhr"
+    },
+    {
+     "t": "match",
+     "s": "F",
+     "v": "1",
+     "m": 3,
+     "note": "Schreibtisch"
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Look at the images below and match the correct number with the German phrase."
+   ],
+   "source": "q11",
+   "topic": "0-6",
+   "marks": 18,
+   "schemePage": 9,
+   "pairs": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "Auto waschen",
+     "v": "3",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "staubsaugen",
+     "v": "5",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Geschirr spülen",
+     "v": "1",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Wäsche aufhängen",
+     "v": "6",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Kuchen backen",
+     "v": "4",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "im Garten helfen",
+     "v": "2",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Read the four local weather reports and match them with the corresponding picture sequence below by inserting the correct number."
+   ],
+   "source": "q12",
+   "topic": "0-6",
+   "marks": 12,
+   "schemePage": 10,
+   "matching": "3 1 4 2",
+   "rows": [
+    {
+     "t": "match",
+     "own": true,
+     "s": "First picture sequence from the top",
+     "v": "3",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "own": true,
+     "s": "Second picture sequence from the top",
+     "v": "1",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "own": true,
+     "s": "Third picture sequence from the top",
+     "v": "4",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "own": true,
+     "s": "Fourth picture sequence from the top",
+     "v": "2",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Der Museumspark Rüdersdorf feiert"
+   ],
+   "choices": [
+    "ein Sommerfestival.",
+    "Geburtstag.",
+    "Ostern.",
+    "sein Jubiläum."
+   ],
+   "source": "q13",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Ostern",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "heißt alle willkommen."
+   ],
+   "choices": [
+    "Der Park‐Chef",
+    "Der Osterhase",
+    "Der Theaterdirektor",
+    "Die Event‐Managerin"
+   ],
+   "source": "q13",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Der Park-Chef",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "(c) Es gibt"
+   ],
+   "choices": [
+    "eine GPS‐Schatzsuche.",
+    "ein Jazzkonzert.",
+    "einen Kunstmarkt.",
+    "eine Ostereiersuche."
+   ],
+   "source": "q13",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "eine Ostereiersuche",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Das Theaterstück „Ein Sommernachtstraum“ ist",
+    "zu sehen."
+   ],
+   "choices": [
+    "an beiden Tagen",
+    "am Ostermontag",
+    "am Ostersonntag",
+    "im Sommer"
+   ],
+   "source": "q13",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "an beiden Tagen",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the advertisement about an event. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Der Eintritt ist",
+    "kostenlos."
+   ],
+   "choices": [
+    "für alle",
+    "für Einwohner in Rüdersdorf",
+    "für Kinder",
+    "für Senioren"
+   ],
+   "source": "q13",
+   "topic": "0-7",
+   "marks": 3,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "point",
+     "v": "für Einwohner in Rüdersdorf",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "question": [
+    "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    "Josia Topf comes from Hamburg.",
+    "His birthday is in April.",
+    "He was born without legs.",
+    "He is a top athlete in swimming."
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 8,
+   "schemePage": 11,
+   "ticks": true,
+   "table": [
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "t": "match",
+     "s": "Josia Topf comes from Hamburg.",
+     "v": "False",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "His birthday is in April.",
+     "v": "True",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "He was born without legs.",
+     "v": "False",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "He is a top athlete in swimming.",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Why does Josia like being in the water so much? Give details."
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any 2",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "feels/is free",
+      "can do what he wants",
+      "swims fast",
+      "with dolphin kicks",
+      "doesn’t need help in water // needs help on land"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "How well did Josia do in the Paralympics in both Tokyo and Paris?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(Tokyo) reached/made the final(s) (in four disciplines)",
+     "m": 1,
+     "note": "Tokyo:"
+    },
+    {
+     "t": "point",
+     "v": "(Paris) (won a) gold, silver and bronze (medal) (all needed)",
+     "m": 3,
+     "note": "Paris:"
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "question": [
+    "Are the following statements true or false? Tick (✓) the correct box. (paragraph 1)",
+    "Margit Auer wrote a series of fourteen books.",
+    "Her books were translated into thirty languages.",
+    "Two of her books became films.",
+    "1.8 million people saw the first film in German cinemas."
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 8,
+   "schemePage": 12,
+   "ticks": true,
+   "table": [
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "t": "match",
+     "s": "Margit Auer wrote a series of fourteen books.",
+     "v": "True",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Her books were translated into thirty languages.",
+     "v": "False",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Two of her books became films.",
+     "v": "False",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "1.8 million people saw the first film in German cinemas.",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What do we learn about the two main characters Ida and Benni?",
+    "(paragraph 2)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 8,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Ida:",
+     "labelFrom": "paper",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "new in town/city",
+      "sits next to Benni",
+      "misses her old school/friends"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Benni:",
+     "labelFrom": "paper",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "very/really quiet (still = 0 marks)",
+      "has not many friends",
+      "not the best skateboarder",
+      "sits next to Ida"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What surprise will all pupils receive from their class teacher? Give details.",
+    "(paragraph 3)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "v": "their own/magical/talking",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "animal/pet",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What is an important rule everybody in class has to follow?",
+    "(paragraph 3)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "v": "not to tell anybody / talk about the animals/pets",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What do Ida and Benni receive and why are they happy about it? Give details. (paragraph 4)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 8,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "point",
+     "v": "fox",
+     "m": 1,
+     "head": "What:"
+    },
+    {
+     "t": "point",
+     "v": "called Rabbat / 1 year old / from Norway",
+     "m": 1,
+     "head": "What:"
+    },
+    {
+     "t": "point",
+     "v": "turtle",
+     "m": 1,
+     "head": "What:"
+    },
+    {
+     "t": "point",
+     "v": "called Henrietta / 200 years old / from Australia",
+     "m": 1,
+     "head": "What:"
+    },
+    {
+     "t": "point",
+     "v": "animals (soon) their best friends",
+     "m": 2,
+     "head": "Why:"
+    },
+    {
+     "t": "point",
+     "v": "help them with (all) problems in school",
+     "m": 2,
+     "head": "Why:"
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "(i) Who is invited to Grandad’s barbecue?",
+    "(paragraph 1)",
+    "(ii) What food did Grandma prepare?",
+    "(paragraph 1)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "v": "his (two) grandchildren /granddaughter (Pia) and grandson (Andreas)",
+     "m": 1,
+     "part": "(i)"
+    },
+    {
+     "t": "point",
+     "part": "(ii)",
+     "v": "potato salad",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "part": "(ii)",
+     "v": "dessert",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Why is Grandad a little nervous? Give details.",
+    "(paragraph 2)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "he hasn’t used a barbecue / barbecued in a long time",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Allow grill 1 mark"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "barbecue is old/rusty",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Allow grill 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Which table do Grandad and Pia choose for the barbecue and why?",
+    "(paragraph 2)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 8,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Table:",
+     "labelFrom": "paper",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "small",
+      "old",
+      "green",
+      "(was in back of) garage"
+     ]
+    },
+    {
+     "t": "point",
+     "v": "garden table too big",
+     "m": 1,
+     "head": "Why:"
+    },
+    {
+     "t": "point",
+     "v": "kitchen table too heavy",
+     "m": 1,
+     "head": "Why:"
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Who lights the barbecue and why?",
+    "(paragraph 3)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "v": "the neighbour// Mr/Herr Becker",
+     "m": 1,
+     "head": "Who:"
+    },
+    {
+     "t": "point",
+     "v": "Andreas is too young",
+     "m": 1,
+     "head": "Why:"
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "Who is the extra guest at the barbecue?",
+    "(paragraph 4)"
+   ],
+   "source": "q16",
+   "topic": "0-4",
+   "marks": 1,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "v": "the neighbour// Mr/Herr Becker",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+   "question": [
+    "Why is Jan not able to meet Mia?"
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 1,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(has to go to) dentist/dental appointment",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+   "question": [
+    "What is Jan missing?"
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "point",
+     "v": "piece/part of / chipped",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "his tooth",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+   "question": [
+    [
+     "Describe what happened to Jan after",
+     "school."
+    ]
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 5,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "point",
+     "v": "(drove on) e-scooter",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "(Too/very) fast",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "fell",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+   "question": [
+    "What time is Jan’s appointment?"
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 1,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "point",
+     "v": "3 (pm)",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+   "question": [
+    "What does Mia suggest?"
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any 2",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "she will go there/meet him there/at the dentist",
+      "wait",
+      "(wait) until he is finished"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "Read the text messages and answer the questions in English. NOTE: Jan’s messages are in grey, Mia’s messages are in green.",
+   "question": [
+    "Why is Jan happy with her suggestion?"
+   ],
+   "source": "q17",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 14,
+   "rows": [
+    {
+     "t": "step",
+     "v": "less afraid if she is there",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Allow he is afraid/scared/anxious (1)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below.",
+   "question": [
+    "You want to know which programme your German friend likes to watch on television. What would you say?",
+    "Welche Sendung siehst du gerne im ________________________?"
+   ],
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Fernsehen allow Fernseher",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below.",
+   "question": [
+    "You are in Germany and want to know where the train station is. What would you say?",
+    "Wo ist der __________________________, bitte?"
+   ],
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Bahnhof",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below.",
+   "question": [
+    "You are in German class and want to open the window. What would you say?",
+    "Darf ich das _____________________ aufmachen?"
+   ],
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Fenster",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below.",
+   "question": [
+    "You ask your German friends what they have for breakfast. What would you say?",
+    "Was esst ihr zum _________________________?"
+   ],
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Frühstück",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing only one German word into each space below.",
+   "question": [
+    "You want to wish your Austrian exchange partner good night. What would you say?",
+    "Gute ___________________!"
+   ],
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Nacht",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+   "question": [
+    "Er _________________________ mit Geburtsnamen Maximilian."
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "heißt",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+   "question": [
+    "Er hat eine _________________________ namens Lina."
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Schwester",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+   "question": [
+    "Mexify _________________________ Webvideoproduzent und _______________________ von Beruf."
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 4,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "ist",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "Buchautor",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+   "question": [
+    "Sein erstes _________________________ kommt in die Top Ten der Bestsellerliste in _________________________."
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 4,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Buch",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "Österreich",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+   "question": [
+    "Sein Hauptkanal auf YouTube _________________ ‚Mexify‘."
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "heißt/ist",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+   "question": [
+    "Seine Hunde _________________________ oft in den _________________________."
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 4,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "sind",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "Videos",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German YouTuber and author Mexify. Complete the following sentences in German based on this fact file.",
+   "question": [
+    "Er _________________________ Dinosaurier‐Kleidung in seinen Videos."
+   ],
+   "source": "q19",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 15,
+   "rows": [
+    {
+     "t": "step",
+     "v": "trägt/hat",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitals: 1 mark",
+      "Incorrect spelling/verb ending: 0 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j"
+   ],
+   "kind": "rubric",
+   "question": [
+    "You want to write a blog about yourself for your Student Language Portfolio.",
+    "Write this blog, in German, giving detailed answers to the following.",
+    "(a) Wie ist heute das Wetter bei dir?",
+    "(b) Wie kommst du jeden Morgen zur Schule?",
+    "(c) Beschreibe deine Schuluniform.",
+    "(d) Welches Fach magst du am liebsten und warum?",
+    "(e) Was lernst du im Deutschunterricht über Deutschland, Österreich oder die Schweiz?",
+    "(f) Wer ist dein(e) Lieblingssänger(in)?",
+    "(g) Was machst du gern auf deinem Handy?",
+    "(h) Was planst du für deine nächste Geburtstagsparty?",
+    "(i) Um wie viel Uhr gehst du am Wochenende ins Bett?",
+    "(j) Was hast du gestern nach der Schule gemacht?",
+    "(Write approximately 200 words)"
+   ],
+   "topic": "0-10",
+   "marks": 50,
+   "schemePage": 16,
+   "joinReason": "One blog, marked as one: the scheme gives a content mark for each of the ten questions, discretionary marks for elaboration and one expression mark for the whole.",
+   "notes": [
+    "Content (C) 30 marks",
+    "Expression (E) 20 marks",
+    "Make a global judgement of use of language, placing and refining it in the appropriate category as outlined below."
+   ],
+   "practice": [
+    "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (d), (h) and (j) have two points of 2 marks), then up to 4 discretionary marks for elaboration, then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
+    "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
+   ],
+   "criteria": [
+    {
+     "id": "a",
+     "label": "Wie ist heute das Wetter bei dir?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "b",
+     "label": "Wie kommst du jeden Morgen zur Schule?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "c",
+     "label": "Beschreibe deine Schuluniform.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "d",
+     "label": "Welches Fach magst du am liebsten und warum?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "e",
+     "label": "Was lernst du im Deutschunterricht über Deutschland, Österreich oder die Schweiz?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "f",
+     "label": "Wer ist dein(e) Lieblingssänger(in)?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "g",
+     "label": "Was machst du gern auf deinem Handy?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "h",
+     "label": "Was planst du für deine nächste Geburtstagsparty?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "i",
+     "label": "Um wie viel Uhr gehst du am Wochenende ins Bett?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "j",
+     "label": "Was hast du gestern nach der Schule gemacht?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "elaboration",
+     "label": "Discretionary marks for elaboration",
+     "max": 4
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 20,
+     "bands": [
+      {
+       "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+       "range": "17 – 20",
+       "guidance": [
+        "Few if any word order mistakes.",
+        "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+       ]
+      },
+      {
+       "label": "Vocabulary use quite good – generally adequate and appropriate.",
+       "range": "9 – 16",
+       "guidance": [
+        "Occasional word order mistakes.",
+        "Not too many spelling mistakes. Few serious or frequent minor",
+        "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+       ]
+      },
+      {
+       "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+       "range": "0 – 8",
+       "guidance": [
+        "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+       ]
+      }
+     ],
+     "lower": {
+      "label": "Lower Exp: C ≤ 15",
+      "rule": "Lower E: If content mark is 15 or less, use the reduced scale for expression.",
+      "max": 15,
+      "bands": [
+       {
+        "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+        "range": "13 – 15",
+        "guidance": [
+         "Few if any word order mistakes.",
+         "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+        ]
+       },
+       {
+        "label": "Vocabulary use quite good – generally adequate and appropriate.",
+        "range": "7 – 12",
+        "guidance": [
+         "Occasional word order mistakes.",
+         "Not too many spelling mistakes. Few serious or frequent minor",
+         "grammar errors: verb forms, tense, agreements, endings, pronoun use correct more often than not, esp. at upper end of category."
+        ]
+       },
+       {
+        "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+        "range": "0 – 6",
+        "guidance": [
+         "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+        ]
+       }
+      ],
+      "contentCriteria": [
+       "a",
+       "b",
+       "c",
+       "d",
+       "e",
+       "f",
+       "g",
+       "h",
+       "i",
+       "j",
+       "elaboration"
+      ],
+      "contentAtMost": 15
+     }
+    }
+   ]
+  }
+ ]
+}

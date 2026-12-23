@@ -188,7 +188,7 @@ The Processor is **not** ISO 27001 certified. The control mapping below is provi
 
 ### 5.2 A.8 Asset management
 
-- Source code is held in a private GitHub repository (`https://github.com/alexlinehan17-lab/Nextstepuni-Launch-`).
+- Source code is held in a GitHub repository (`https://github.com/alexlinehan17-lab/Nextstepuni-Launch-`). The repository is public (checked 15 December 2026), so anyone can read the code and the exam content in it. Student data is held in Firebase, not in the repository.
 - Production data is held in a single Firebase project (`nextstepuni-app`).
 - Secrets (the Gemini API key referenced in `README.md` is **not currently in the bundle** — see AI_GOVERNANCE_SCHEDULE.md Section 1) are intended to be held in `.env.local`, which is gitignored. Reviewer note: a secrets-rotation policy is **TBC**.
 

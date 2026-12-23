@@ -1,0 +1,237 @@
+.nsuExample:is(.nsuPractice,.nsuInquiry) {
+  grid-template-columns: minmax(0,.84fr) minmax(0,1.16fr);
+  gap: 40px clamp(36px,6.25vw,100px);
+}
+:is(.nsuPractice,.nsuInquiry) .nsuText { max-width: 37ch; }
+.nsuQuestion, .nsuEvidence {
+  min-width: 0;
+  border: 1px solid var(--stroke);
+  border-radius: 22px;
+  padding: clamp(22px,2.4vw,36px);
+}
+.nsuCheck h4, .nsuQuestion h4 {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.3;
+  margin: 0 0 6px;
+}
+.nsuExample .nsuAction {
+  font-size: 16px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 46px;
+  text-decoration: none;
+  padding: 0 19px;
+  border: 1px solid color-mix(in srgb,var(--fg) 32%,transparent);
+  border-radius: 100px;
+  color: var(--fg);
+  transition: background-color var(--t-press), color var(--t-press), border-color var(--t-press);
+}
+.nsuExample .nsuAction:is(.nsuShow,.nsuAdvance,[aria-pressed=true]) {
+  background: var(--fg);
+  color: var(--pg);
+  border-color: var(--fg);
+}
+.nsuExample .nsuAction:disabled {
+  background: var(--over);
+  border-color: transparent;
+  color: var(--sub);
+  cursor: default;
+}
+@media (hover:hover) and (pointer:fine) {
+  .nsuExample .nsuAction:not(:disabled):hover { border-color: var(--fg); }
+  .nsuExample .nsuAction:is(.nsuShow,.nsuAdvance):not(:disabled):hover { opacity: .88; }
+  .nsuReport:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+}
+
+/* The answer keeps its place while the marking scheme unfolds below it. */
+.nsuPractice { align-items: start; }
+.nsuPracticeLabel {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 27px 0 24px -11px;
+  font-size: 18px;
+}
+.nsuPracticeLabel img { width: 58px; margin: 0; }
+.nsuQuestion :is(.nsuSession,h4,.nsuQuestionRef,.nsuMarkPoint,.nsuRating,li) {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+.nsuSession { font-size: 18px; line-height: 1.3; }
+.nsuQuestion :is(.nsuSession span,.nsuQuestionRef,h4 span,li span) {
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--sub);
+}
+.nsuSteps { display: flex; gap: 6px; margin: 16px 0 35px; }
+.nsuSteps i { flex: 1; background: var(--stroke); border-radius: 8px; height: 4px; }
+.nsuSteps [data-filled=true] { background: var(--fg); }
+.nsuQuestion h3 {
+  text-wrap: pretty;
+  font-size: clamp(27px,2.3vw,34px);
+  line-height: 1.16;
+  margin: 14px 0 27px;
+  scroll-margin-top: 40px;
+}
+.nsuQuestion [tabindex="-1"]:focus { outline: none; }
+.nsuAnswer { display: block; font-size: 16px; }
+.nsuAnswer textarea {
+  display: block;
+  width: 100%;
+  margin: 8px 0 0;
+  background: var(--panel);
+  border: 1px solid var(--stroke);
+  padding: 14px 16px;
+  border-radius: 12px;
+  font: inherit;
+  font-size: 17px;
+  letter-spacing: inherit;
+  color: inherit;
+  resize: vertical;
+  min-height: 92px;
+}
+.nsuAnswer textarea::placeholder,.nsuAnswer textarea:read-only { color: var(--sub); }
+.nsuQuestion .nsuAction {
+  width: 100%;
+  min-height: 49px;
+  white-space: normal;
+  margin-top: 22px;
+}
+.nsuReveal { position: relative; margin-top: 22px; min-height: 49px; }
+.nsuReveal .nsuShow { position: absolute; inset: 0 0 auto; margin: 0; }
+.nsuReveal[data-open=true] .nsuShow { opacity: 0; pointer-events: none; }
+.nsuUnfold { display: grid; grid-template-rows: 0fr; }
+.nsuClip { min-height: 0; overflow: clip; overflow-clip-margin: 6px; }
+.nsuReveal[data-open=true] .nsuUnfold { grid-template-rows: 1fr; }
+.nsuScheme { scroll-margin-block: 18px; }
+@media (prefers-reduced-motion:no-preference) {
+  .nsuUnfold { transition: grid-template-rows var(--t-move) var(--ease-out); }
+  .nsuReveal .nsuShow { transition: opacity 90ms ease-out; }
+  .nsuScheme { animation: nsuMarkIn 190ms var(--ease-out) 60ms backwards; }
+}
+@keyframes nsuMarkIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.nsuQuestion .nsuMarkPoint {
+  cursor: pointer;
+  border: 1px solid var(--stroke);
+  border-radius: 12px;
+  padding: 15px;
+  font: 400 17px/1.36 var(--family);
+  letter-spacing: -.018em;
+  gap: 14px;
+  margin-top: 13px;
+  color: var(--fg);
+  transition: background-color var(--check-box) var(--check-ease), color var(--check-box) var(--check-ease);
+}
+.nsuMarkPoint[data-claimed=true] {
+  background: var(--fg);
+  color: var(--pg);
+  border-color: var(--fg);
+}
+.nsuMarkPoint small { white-space: nowrap; color: inherit; margin-left: auto; font-size: 14px; }
+.nsuMarkPoint .t-check {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  background: transparent;
+  border: 1px solid var(--sub);
+  border-radius: 4px;
+  cursor: pointer;
+}
+.nsuMarkPoint .t-check[aria-checked=true] {
+  background: var(--pg);
+  border-color: var(--pg);
+  color: var(--fg);
+}
+.nsuMarkPoint .t-check svg { width: 14px; height: 14px; }
+.nsuMarkPoint:has(:focus-visible) { outline: 2px solid var(--fg); outline-offset: 3px; }
+.nsuScheme .nsuSource { margin: 10px 0 26px; font-size: 14px; }
+.nsuRating { margin-top: 11px; }
+.nsuRating .nsuAction { flex: 1; padding: 0 4px; margin: 0; min-height: 45px; font-size: 15px; }
+.nsuQuestion ul { padding: 0; margin: 20px 0 0; }
+.nsuQuestion li { min-height: 50px; border-block-start: 1px solid var(--stroke); }
+.nsuQuestion li span { margin-left: auto; }
+.nsuQuestion li b { font-size: 16px; font-weight: 400; margin-left: 12px; }
+
+/* The study, our existing checks and the proposed trial stay together. */
+.nsuInquiry > div:first-child { align-self: end; }
+.nsuLibrary { gap: 14px; margin-top: 26px; }
+.nsuReport {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: var(--fg);
+  gap: 20px;
+  align-self: start;
+  border-block: 1px solid var(--stroke);
+  padding-block: 19px;
+}
+.nsuReport > span { display: grid; gap: 6px; line-height: 1.35; color: var(--sub); }
+.nsuReport img { width: clamp(64px,6vw,90px); aspect-ratio: auto; border-radius: 3px; border: 1px solid var(--stroke); }
+.nsuReport strong { font-size: 20px; letter-spacing: -.03em; color: var(--fg); font-weight: 400; line-height: 1.12; }
+.nsuReport small { font-size: 14px; }
+.nsuReport svg { flex: none; }
+.nsuEvidence { grid-row: 1 / 3; grid-column: 2; }
+.nsuEvidence .nsuTools { display: flex; width: 100%; margin: 0 0 28px; }
+.nsuEvidence .nsuSwitch.nsuTools button { flex: 1; padding-inline: 5px; min-height: 44px; }
+.nsuEvidence h3 { font-size: clamp(25px,2.15vw,34px); margin-bottom: 12px; line-height: 1.13; }
+.nsuEvidence p { font-size: 16px; line-height: 1.45; }
+.nsuEvidence .nsuSource { font-size: 14px; line-height: 1.43; margin-top: 16px; }
+.nsuSource a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.nsuCheck { border-top: 1px solid var(--stroke); margin-top: 19px; padding-top: 16px; }
+.nsuDelay { margin-top: 19px; padding: 3px; gap: 1px; border-radius: 12px; }
+.nsuEvidence .nsuSwitch.nsuDelay button { font-size: 14px; min-height: 44px; padding-inline: 11px; border-radius: 9px; }
+.nsuScores { margin-top: 18px; display: grid; gap: 14px; }
+.nsuScores > div > div:first-child { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; font-size: 15px; line-height: 1.25; }
+.nsuScores b { font-weight: 400; font-variant-numeric: tabular-nums; font-size: 17px; }
+.nsuScoreBar { height: 7px; border-radius: 10px; background: var(--stroke); margin-top: 7px; }
+.nsuScoreBar i { display: block; height: 100%; background: var(--fg); border-radius: inherit; }
+.nsuScores > div + div .nsuScoreBar i { background: var(--accent); }
+.nsuSpacing,.nsuInterestKey { margin-top: 25px; display: grid; grid-template-columns: repeat(5,1fr); text-align: center; gap: 5px; }
+.nsuSpacing span { color: var(--sub); font-size: 14px; }
+.nsuSpacing b { display: block; margin-top: 8px; font-size: 15px; font-weight: 400; border-radius: 8px; padding: 14px 0; background: var(--panel); }
+.nsuSpacing div:is(:first-child,:nth-child(4)) b { background: var(--fg); color: var(--pg); }
+.nsuInterestKey { grid-template-columns: repeat(3,1fr); gap: 13px; font-size: 15px; color: var(--sub); }
+.nsuInterestKey b { display: block; font-weight: 400; font-size: 28px; color: var(--fg); }
+
+@media (max-width:980px) {
+  .nsuExample:is(.nsuPractice,.nsuInquiry) { column-gap: 4%; }
+  .nsuReport { gap: 13px; }
+}
+@media (max-width:890px) {
+  .nsuExample:is(.nsuPractice,.nsuInquiry) { grid-template-columns: 100%; gap: 30px; max-width: 590px; margin-inline: auto; }
+  .nsuEvidence { grid-column: 1; grid-row: auto; }
+  .nsuPracticeLabel { margin-top: 0; }
+  :is(.nsuPractice,.nsuInquiry) .nsuText { max-width: 48ch; }
+}
+@media (max-width:630px) {
+  .nsuQuestion,.nsuEvidence { padding: 20px 16px; border-radius: 16px; }
+  .nsuEvidence .nsuTools { gap: 1px; margin-bottom: 21px; }
+  .nsuEvidence .nsuSwitch.nsuTools button { font-size: 14px; padding-inline: 2px; flex: auto; }
+  .nsuReport strong { font-size: 19px; }
+  .nsuReport > span { font-size: 15px; }
+  .nsuPracticeLabel { margin-bottom: 14px; }
+  .nsuQuestion .nsuRating { gap: 5px; }
+  .nsuQuestion .nsuMarkPoint { gap: 9px; padding: 13px; font-size: 16px; }
+  .nsuSession { font-size: 17px; }
+  .nsuSpacing b,.nsuInterestKey { font-size: 14px; }
+  .nsuInterestKey { gap: 12px 4px; }
+}
+@media (max-width:380px) {
+  .nsuQuestion,.nsuEvidence { padding: 18px 12px; }
+  .nsuEvidence .nsuSwitch.nsuTools button { font-size: 13px; }
+  .nsuEvidence .nsuSwitch.nsuDelay button { padding-inline: 6px; }
+  .nsuInterestKey { grid-template-columns: repeat(2,1fr); }
+  .nsuSpacing b { font-size: 12px; }
+  .nsuMarkPoint small,.nsuReport svg { display: none; }
+  .nsuQuestion .nsuAction { font-size: 15px; padding-inline: 5px; }
+}

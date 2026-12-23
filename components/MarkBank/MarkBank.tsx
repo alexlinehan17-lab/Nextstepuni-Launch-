@@ -44,12 +44,14 @@ import {
   resolveSessionQueue,
   sessionExerciseCount,
 } from './sessionPlanning';
-import { SUBJECTS,  deckSize, levelsFor, loadCards,  type Level } from './deck';
+import { SUBJECTS, deckSize, levelsFor, loadCards, markBankSubjectsForCycle, type Level, type MarkBankCycle, type MarkBankSubject } from './deck';
+import { catalogueSubject } from '../subjectData';
+import { isJuniorDeck } from '../../utils/markBankSubjectFamily.mjs';
 import {
   commitReview, ensureDeck, fetchDeck, mergeDecks, readChoice, readLocal,
   writeChoice, writeLocal, type DeckState,
 } from './store';
-import { MARK_BANK_LEVEL_LABELS, isConfidenceReviewCard, isUnpricedSectionCard, type SecCard } from '../../types/markBank';
+import { MARK_BANK_LEVEL_LABELS, isUnscoredReviewCard, type SecCard } from '../../types/markBank';
 
 import { Button } from '../ui/Button';
 import { AnswerTick } from '../ui/Choice';
@@ -76,6 +78,9 @@ export interface MarkBankProps {
   onOpenListeningStudio?: () => void;
   /** Leaves Listening Studio for the Launchpad (the Studio fills the screen). */
   onLeaveStudio?: () => void;
+  /** The student's cycle. A junior student is offered the released Junior Cycle subjects only
+   *  (deck.ts markBankSubjectsForCycle); while none is released the tool is as before. Default senior. */
+  cycle?: MarkBankCycle;
   /** Injected for tests. */
   now?: () => number;
   /** A link on a practice card opened another tool in place: the run stays as it is, out of sight,
@@ -113,12 +118,25 @@ const MARK_BANK_SUBJECT_ALIASES: Record<string, string> = {
   construction: 'constructionstudies',
 };
 
-export function profileDeckChoice(studentSubjects?: MarkBankProps['studentSubjects']): { subjectId: string; level: Level } | null {
+/** A profile subject name as one of the offered Mark Bank subjects. A Junior Cycle list reads the name in the
+ *  Junior Cycle catalogue ("Mathematics" is jc-mathematics there), never as the Leaving Certificate subject of the
+ *  same name; a Leaving Certificate list reads it as before. */
+function offeredSubjectForName(name: string, subjects: readonly MarkBankSubject[]): MarkBankSubject | undefined {
+  if (subjects.some(subject => isJuniorDeck(subject.id))) {
+    const juniorId = catalogueSubject('jc', name)?.paperSubjectId;
+    return juniorId ? subjects.find(subject => subject.id === juniorId) : undefined;
+  }
+  const raw = normaliseSubjectName(name);
+  const canonical = resolveSubjectId(name);
+  const wanted = MARK_BANK_SUBJECT_ALIASES[raw] ?? raw;
+  return subjects.find(candidate => canonical ? resolveSubjectId(candidate.id) === canonical : normaliseSubjectName(candidate.title) === wanted);
+}
+
+export function profileDeckChoice(
+  studentSubjects?: MarkBankProps['studentSubjects'], subjects: readonly MarkBankSubject[] = SUBJECTS,
+): { subjectId: string; level: Level } | null {
   for (const profileSubject of studentSubjects ?? []) {
-    const raw = normaliseSubjectName(profileSubject.subjectName);
-    const canonical = resolveSubjectId(profileSubject.subjectName);
-    const wanted = MARK_BANK_SUBJECT_ALIASES[raw] ?? raw;
-    const subject = SUBJECTS.find(candidate => canonical ? resolveSubjectId(candidate.id) === canonical : normaliseSubjectName(candidate.title) === wanted);
+    const subject = offeredSubjectForName(profileSubject.subjectName, subjects);
     if (!subject) continue;
     // A common-level subject has no Higher/Ordinary to read off the profile,
     // and a profile that says "Higher" for one is saying nothing about it.
@@ -134,7 +152,8 @@ export function profileDeckChoice(studentSubjects?: MarkBankProps['studentSubjec
   return null;
 }
 
-const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, studio = false, onOpenListeningStudio, onLeaveStudio, now = () => Date.now(), away = false }) => {
+const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, studio = false, onOpenListeningStudio, onLeaveStudio, cycle = 'senior', now = () => Date.now(), away = false }) => {
+  const subjects = useMemo(() => markBankSubjectsForCycle(cycle), [cycle]);
   const nav = useOptionalNavigation();
   const canSelectSubject = useSubjectAccess();
   /* Read synchronously on mount. A Chemistry Ordinary student must never watch
@@ -143,24 +162,24 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   const saved = useMemo(() => readChoice(uid), [uid]);
   const profileDefault = useMemo(() => {
     const selectable = studentSubjects?.filter(s => canSelectSubject(s.subjectName));
-    if (!studio) return profileDeckChoice(selectable);
+    if (!studio) return profileDeckChoice(selectable, subjects);
     // The Studio opens on the first of the student's subjects that has listenings.
     for (const profileSubject of selectable ?? []) {
-      const choice = profileDeckChoice([profileSubject]);
+      const choice = profileDeckChoice([profileSubject], subjects);
       if (choice && isListeningSubject(choice.subjectId)) return choice;
     }
     return null;
-  }, [studentSubjects, canSelectSubject, studio]);
+  }, [studentSubjects, canSelectSubject, studio, subjects]);
   const savedIsValid = Boolean(
     saved
-    && SUBJECTS.some(subject => subject.id === saved.subjectId && canSelectSubject(subject.title))
+    && subjects.some(subject => subject.id === saved.subjectId && canSelectSubject(subject.title))
     && deckSize(saved.subjectId, saved.level) > 0
     && (!studio || isListeningSubject(saved.subjectId)),
   );
   // A Topic Atlas question's "Practise these parts" link opens its own deck (markBankDeepLink).
   const [practiceLink] = useState(() => {
     const link = readInitialPracticeLink();
-    const subject = link && SUBJECTS.find(s => s.id === link.subjectId);
+    const subject = link && subjects.find(s => s.id === link.subjectId);
     const linkLevel = link && levelsFor(link.subjectId).find(l => l === link.level);
     // The deck choice is rebuilt from the deck's own subject and level values, never copied from the URL.
     return link && subject && linkLevel && canSelectSubject(subject.title) && deckSize(subject.id, linkLevel) > 0
@@ -168,38 +187,38 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   });
   const linkedChoice = practiceLink ? { subjectId: practiceLink.subjectId, level: practiceLink.level } : null;
   const studioSubjects = useMemo(
-    () => SUBJECTS.filter(s => isListeningSubject(s.id) && canSelectSubject(s.title) && levelsFor(s.id).some(l => deckSize(s.id, l) > 0)),
-    [canSelectSubject],
+    () => subjects.filter(s => isListeningSubject(s.id) && canSelectSubject(s.title) && levelsFor(s.id).some(l => deckSize(s.id, l) > 0)),
+    [canSelectSubject, subjects],
   );
   // The student's own subjects that have listenings: the Studio's tabs.
   const myStudioSubjectIds = useMemo(() => {
     const ids = new Set<string>();
     for (const profileSubject of studentSubjects ?? []) {
-      const choice = canSelectSubject(profileSubject.subjectName) ? profileDeckChoice([profileSubject]) : null;
+      const choice = canSelectSubject(profileSubject.subjectName) ? profileDeckChoice([profileSubject], subjects) : null;
       if (choice && isListeningSubject(choice.subjectId)) ids.add(choice.subjectId);
     }
     return [...ids];
-  }, [studentSubjects, canSelectSubject]);
+  }, [studentSubjects, canSelectSubject, subjects]);
   // The subjects the student takes (Your setup, the same list study set-up reads), as Mark Bank
   // subjects with questions: the only ones its subject button offers (Alex, 26 Nov 2026: "it should
   // only show you your subjects, not every subject"). A student with none set is offered every subject.
   const mySubjectIds = useMemo(() => {
     const ids: string[] = [];
     for (const profileSubject of studentSubjects ?? []) {
-      const choice = canSelectSubject(profileSubject.subjectName) ? profileDeckChoice([profileSubject]) : null;
+      const choice = canSelectSubject(profileSubject.subjectName) ? profileDeckChoice([profileSubject], subjects) : null;
       if (choice && !ids.includes(choice.subjectId)) ids.push(choice.subjectId);
     }
     return ids;
-  }, [studentSubjects, canSelectSubject]);
+  }, [studentSubjects, canSelectSubject, subjects]);
   const firstStudioSubject = studioSubjects[0];
   const fallbackChoice = studio && firstStudioSubject
     ? { subjectId: firstStudioSubject.id, level: levelsFor(firstStudioSubject.id).find(l => deckSize(firstStudioSubject.id, l) > 0) ?? ('higher' as Level) }
-    : { subjectId: (SUBJECTS.find(s => canSelectSubject(s.title)) ?? SUBJECTS[0]).id, level: 'higher' as Level };
+    : { subjectId: (subjects.find(s => canSelectSubject(s.title)) ?? subjects[0]).id, level: 'higher' as Level };
   const initialChoice = (studio ? null : linkedChoice) ?? (savedIsValid && saved ? saved : profileDefault) ?? fallbackChoice;
   const [subjectId, setSubjectId] = useState<string>(initialChoice.subjectId);
   const [level, setLevel] = useState<Level>(initialChoice.level);
   const chooseSubject = useCallback((id: string) => {
-    const chosen = SUBJECTS.find(s => s.id === id);
+    const chosen = subjects.find(s => s.id === id);
     if (!chosen || !canSelectSubject(chosen.title)) return;
     setSubjectId(id);
     // A subject examined at one level has no Higher deck to carry the current
@@ -208,12 +227,12 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     const next = levels.includes(level) ? level : levels[0];
     setLevel(next);
     writeChoice(uid, { subjectId: id, level: next });
-  }, [uid, level, canSelectSubject]);
+  }, [uid, level, canSelectSubject, subjects]);
   const chooseLevel = useCallback((l: Level) => {
     setLevel(l);
     writeChoice(uid, { subjectId, level: l });
   }, [uid, subjectId]);
-  const subject = SUBJECTS.find(s => s.id === subjectId) ?? SUBJECTS[0];
+  const subject = subjects.find(s => s.id === subjectId) ?? subjects[0];
   // One deck per subject AND level, so a student's Biology work is untouched by
   // anything they do in Chemistry, and dropping a level never disturbs either.
   const deckId = `${subjectId}-${level}`;
@@ -383,7 +402,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
     // Only a practice card carries its think time; Listening Studio and the starting-point check earn their own way.
     const timing = cardTimings.current.get(r.cardId);
     cardTimings.current.delete(r.cardId);
-    if (sendJourneyEvent && card && timing && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
+    if (sendJourneyEvent && card && timing && !isUnscoredReviewCard(card)) {
       const marks = r.marksAvailable || card.totalMarks || 0;
       const outcome = sendJourneyEvent('card', r.cardId, {
         marks,
@@ -400,9 +419,9 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
         sendJourneyEvent('due-cleared', deckId, { due: dueAtStart });
       }
     }
-    // A confidence review has no mark total, and a section-total card (CARD-STANDARD 10i)
-    // has no marks of its own, so neither is an assessed zero: they record no accuracy at all.
-    if (uid && uid !== DEMO_STUDENT_UID && card && !isConfidenceReviewCard(card) && !isUnpricedSectionCard(card)) {
+    // Unscored reviews, including an explicit SEC no-award, are not assessed
+    // zeros: they record no numerical accuracy.
+    if (uid && uid !== DEMO_STUDENT_UID && card && !isUnscoredReviewCard(card)) {
       const ratio = r.marksAvailable > 0 ? r.marksClaimed / r.marksAvailable : 0;
       const accuracyBand = ratio >= 1 ? 'full' : ratio >= 0.7 ? 'strong' : ratio > 0 ? 'partial' : 'none';
       trackProgrammeEvent('practice_attempt_completed', {
@@ -456,11 +475,10 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   /* -------------------------------------------------------------- close ---- */
 
   if (screen.name === 'close') {
-    // Confidence reviews and section-total cards (CARD-STANDARD 10i) were never scored,
-    // so they stay out of the totals: a section-total card must never read as "0 available".
+    // Unscored reviews stay out of totals, percentages and missed-mark suggestions.
     const scored = screen.results.filter(result => {
       const resultCard = cards.find(card => card.id === result.cardId);
-      return !resultCard || (!isConfidenceReviewCard(resultCard) && !isUnpricedSectionCard(resultCard));
+      return !resultCard || !isUnscoredReviewCard(resultCard);
     });
     const unscoredCount = screen.results.length - scored.length;
     const reviewOnly = scored.length === 0;
@@ -563,7 +581,7 @@ const MarkBank: React.FC<MarkBankProps> = ({ uid, studentSubjects, examDate, stu
   return <MarkBankLibrary key={deckId} examDate={examDate} subjectId={subjectId} level={level} cards={reviewCards} state={deck} now={now}
     listeningCount={listeningCount} onOpenListeningStudio={onOpenListeningStudio}
     pages={libraryPages} onPagesChange={setLibraryPages} mySubjectIds={mySubjectIds}
-    chooseSubject={chooseSubject} chooseLevel={chooseLevel} canSelectSubject={canSelectSubject}
+    chooseSubject={chooseSubject} chooseLevel={chooseLevel} canSelectSubject={canSelectSubject} subjects={subjects}
     onStartingPoint={() => setScreen({ name: 'starting-point' })}
     onStart={startSession} busy={launchingTopicId!==null} ready={deckReady&&!cardsLoading&&!cardsError} savedIds={savedIds}
     loading={cardsLoading} error={cardsError} onRetry={()=>setCardsAttempt(value=>value+1)} online={online}/>;

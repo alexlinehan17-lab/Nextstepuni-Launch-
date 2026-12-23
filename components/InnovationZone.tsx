@@ -52,6 +52,7 @@ const OralExamTrainer = lazy(() => import('./OralExamTrainer'));
 const ExaminersChair = lazy(() => import('./ExaminersChair'));
 import { InnovationDataProvider } from '../contexts/InnovationDataContext';
 import { loadMarkBank } from './viewLoaders';
+import { JUNIOR_RELEASED_SUBJECT_IDS, juniorToolOpen, toolClosedForCycle } from './MarkBank/juniorRelease';
 import { getNotifications } from './gc/gcNotifications';
 // ReflectionModal import removed — "Already Studied" flow gives 2 pts, no reflection
 import StudyJournalModal from './StudyJournalModal';
@@ -62,6 +63,7 @@ import PointsPanel from './PointsPanel';
 import { useNavigation } from '../contexts/NavigationContext';
 import { ToolArtwork, ToolIntroductionContext } from './launchpad/ToolMasthead';
 import LaunchpadToolCard from './launchpad/LaunchpadToolCard';
+import PhoneLaunchpad, { LaunchpadToolSearch } from './launchpad/PhoneLaunchpad';
 import { TopBar } from './ui/Bars';
 import './launchpad/workshop-7.css';
 import { Glyph, IconButton, TextButton } from './ui/Button';
@@ -84,6 +86,7 @@ import { DEMO_STUDENT_UID } from '../data/devStudent';
 import { type ProgressDocument } from '../services/progressRepository';
 import { matchesToolSearch, PRACTICE_TOOL_IDS } from './launchpadSearch';
 import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
+import { usePhone } from '../hooks/useNativePhone';
 import { trackProgrammeEvent, trackProgrammeExposures } from '../utils/programmeAnalytics';
 
 // ── Editorial chrome registry ──────────────────────────────────────────
@@ -243,14 +246,25 @@ const NOOP_DEMO_UPDATE: (updater: (current: ProgressDocument) => ProgressDocumen
 
 const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, initialSubjectProfile, savedJourneyResult, onJourneyComplete, settings: _settings, updateSetting: _updateSetting, onCosmeticUnlocksChange, onStudyNow, dismissedGuides: _dismissedGuides, onDismissGuide: _onDismissGuide }) => {
     const mobileAppDesign = useMobileAppDesign();
+    // A phone's list of tools is its own screen (launchpad/PhoneLaunchpad.tsx); an iPad keeps the rows and boxes.
+    const phone = usePhone();
+    const [findingTool, setFindingTool] = useState(false);
     const { showToast } = useToast();
     const progress = useOptionalProgress();
     const rawProgressDoc = progress?.rawProgressDoc ?? EMPTY_PROGRESS_DOC;
     const updateDemoProgress = progress?.updateDemoProgress ?? NOOP_DEMO_UPDATE;
     const isDemo = user?.uid === DEMO_STUDENT_UID;
     const nav = useNavigation();
-    const activeTool = nav.state.activeTool;
+    // A tool shut to this student (toolClosedForCycle: Mark Bank, Topic Atlas or Listening Studio for a
+    // junior student until a Junior Cycle subject is released) never shows, however it was reached (an old
+    // address, a remembered tool, a link or a hand-off): the Launchpad's front page shows in its place and
+    // takes over its history entry, so Back does not return to it.
+    const requestedTool = nav.state.activeTool;
+    const activeTool = toolClosedForCycle(requestedTool, user?.curriculumLevel) ? null : requestedTool;
     const setActiveTool = nav.setActiveTool;
+    useEffect(() => {
+        if (requestedTool && !activeTool) setActiveTool(null, { replace: true });
+    }, [requestedTool, activeTool, setActiveTool]);
     const navigateToModule = nav.navigateToModule;
     const handleJourneySelectModule = useCallback((moduleId: string) => {
         // This is the one route that should expose “Back to Journey Results”.
@@ -571,6 +585,10 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     // titles (e.g. Future Finder → "Subject Explorer" for JC users) and by
     // the filter further down. Declared here so the tools array can read it.
     const curriculumLevel = user?.curriculumLevel ?? 'senior';
+    // Mark Bank, Listening Studio and Topic Atlas read the student's cycle: a junior student is offered the
+    // released Junior Cycle subjects only, and while none is released both tools are exactly as before.
+    const markBankCycle = curriculumLevel === 'junior' ? 'junior' as const : 'senior' as const;
+    const juniorAtlasSubjectIds = curriculumLevel === 'junior' && juniorToolOpen('topic-atlas') ? JUNIOR_RELEASED_SUBJECT_IDS : undefined;
 
     const tools = [
         {
@@ -697,22 +715,24 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
         },
         {
             id: 'mark-bank', title: 'Mark Bank', description: 'Flashcards from real exam questions, marked point by point, brought back before you forget.', icon: ListChecks, needsProfile: false,
-            curriculum: 'senior' as const,
+            // Junior students too once a Junior Cycle subject is released (MarkBank/juniorRelease.ts); they are
+            // then offered those subjects only.
+            curriculum: juniorToolOpen('mark-bank') ? 'both' as const : 'senior' as const,
             tag: 'Spaced repetition', accentHex: '#123B2B', gridClass: 'md:col-span-2',
             iconBg: 'bg-emerald-100 dark:bg-emerald-900/30', iconColor: 'text-emerald-900 dark:text-emerald-300',
             accentBarColor: 'bg-emerald-800', tagBg: 'bg-emerald-100 dark:bg-emerald-900/30', tagText: 'text-emerald-900 dark:text-emerald-400',
             hoverBorder: 'hover:border-emerald-400/50 dark:hover:border-emerald-500/40',
-            component: <MarkBank examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onOpenListeningStudio={() => setActiveTool('listening-studio')} />,
+            component: <MarkBank cycle={markBankCycle} examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onOpenListeningStudio={() => setActiveTool('listening-studio')} />,
         },
         {
             // Mark Bank's cards that carry a recording, sat as listenings (components/ListeningStudio).
             id: 'listening-studio', title: 'Listening Studio', description: 'Sit a listening with the recording beside the questions, then mark each part against the real scheme.', icon: Headphones, needsProfile: false,
-            curriculum: 'senior' as const,
+            curriculum: juniorToolOpen('listening-studio') ? 'both' as const : 'senior' as const,
             tag: 'Listening', accentHex: '#1A1A1A', gridClass: 'md:col-span-2',
             iconBg: 'bg-zinc-100 dark:bg-surface-soft', iconColor: 'text-zinc-900 dark:text-zinc-200',
             accentBarColor: 'bg-zinc-800', tagBg: 'bg-zinc-100 dark:bg-surface-soft', tagText: 'text-zinc-900 dark:text-zinc-300',
             hoverBorder: 'hover:border-zinc-400/50 dark:hover:border-zinc-500/40',
-            component: <MarkBank studio examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onLeaveStudio={() => nav.navigateToInnovationZone()} />,
+            component: <MarkBank studio cycle={markBankCycle} examDate={subjectProfile?.examStartDate} uid={user?.uid} studentSubjects={subjectProfile?.subjects} onLeaveStudio={() => nav.navigateToInnovationZone()} />,
         },
         {
             id: 'paper-trail', title: 'Paper Trail', description: 'Every SEC past paper and marking scheme, three taps away.', icon: FileSearch, needsProfile: false,
@@ -726,12 +746,12 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
         },
         {
             id: 'topic-atlas', title: 'Topic Atlas', description: 'Every question ever asked, mapped by topic. Drill any topic across every year.', icon: Compass, needsProfile: false,
-            curriculum: 'senior' as const,
+            curriculum: juniorToolOpen('topic-atlas') ? 'both' as const : 'senior' as const,
             tag: 'Topic map', accentHex: '#B4530A', gridClass: 'md:col-span-2',
             iconBg: 'bg-orange-100 dark:bg-orange-900/30', iconColor: 'text-orange-800 dark:text-orange-300',
             accentBarColor: 'bg-orange-700', tagBg: 'bg-orange-100 dark:bg-orange-900/30', tagText: 'text-orange-800 dark:text-accent-text',
             hoverBorder: 'hover:border-accent/50 dark:hover:border-accent/40',
-            component: <PaperTrail uid={user?.uid} studentSubjects={subjectProfile?.subjects.map(s => s.subjectName)} studentLevels={subjectProfile?.subjects.map(s => ({ name: s.subjectName, level: s.level }))} studentCycle={curriculumLevel === 'junior' ? 'junior-cycle' : 'leaving-cert'} isLca={isLcaYear(user?.yearGroup)} onboardingExamDate={subjectProfile?.examStartDate} onOpenTool={setActiveTool} initialView="revise" />,
+            component: <PaperTrail uid={user?.uid} studentSubjects={subjectProfile?.subjects.map(s => s.subjectName)} studentLevels={subjectProfile?.subjects.map(s => ({ name: s.subjectName, level: s.level }))} studentCycle={curriculumLevel === 'junior' ? 'junior-cycle' : 'leaving-cert'} isLca={isLcaYear(user?.yearGroup)} onboardingExamDate={subjectProfile?.examStartDate} onOpenTool={setActiveTool} initialView="revise" atlasSubjectIds={juniorAtlasSubjectIds} />,
         },
         {
             id: 'diagram-vault', title: 'Diagram Vault', description: 'Every diagram, graph, map and chart that has come up in the exams — decoded.', icon: Images, needsProfile: false,
@@ -934,6 +954,10 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     const activeToolRef = useRef(activeTool);
     activeToolRef.current = activeTool;
     const openInPlace = useCallback((href: string) => {
+      // A link to a tool shut to this student does nothing; the student stays where they are.
+      let linked: string | null = null;
+      try { linked = new URL(href, 'https://app.invalid').searchParams.get('tool'); } catch { /* Not a tool link. */ }
+      if (toolClosedForCycle(linked, user?.curriculumLevel)) return;
       const tool = holdLinkInPlace(href);
       if (!tool) return;
       setMarkBankRuns(runs => {
@@ -944,7 +968,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
         return tool === 'mark-bank' && runs.some(run => run.parked) ? [...runs, { key: `mark-bank-${runs.length + 1}`, parked: false }] : runs;
       });
       setActiveTool(tool);
-    }, [setActiveTool]);
+    }, [setActiveTool, user?.curriculumLevel]);
     useEffect(() => {
       setMarkBankRuns(runs => {
         if (!runs.length) return runs;
@@ -989,9 +1013,39 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
     // A tool with pages of its own names the page it is on (toolBar.ts); the
     // bar then carries its one action, or nothing, where the drawing sat.
     const [toolBar, setToolBar] = useState<ToolBarState | null>(null);
-    const toolBarAction = toolBar?.onSearch
+    const phoneList = phone && !activeTool;
+    const toolBarAction = phoneList
+      ? <IconButton label="Find a tool" onClick={() => setFindingTool(true)} icon={<Glyph icon={Search} />} />
+      : toolBar?.onSearch
       ? <IconButton label={toolBar.searchLabel ?? 'Search'} onClick={toolBar.onSearch} icon={<Glyph icon={Search} />} />
       : undefined;
+    // Where each tool on the list stands for this student: the same on every device.
+    const toolDoor = (tool: { id: string; needsProfile: boolean }) => ({
+      pending: tool.needsProfile && !profileLoaded,
+      locked: tool.needsProfile && profileLoaded && !subjectProfile,
+      recommendation: gcRecommendations[tool.id] ? gcRecommendations[tool.id].fromName || 'your counsellor' : undefined,
+    });
+    const phoneTools = phoneList ? curriculumVisibleTools.map(tool => ({ id: tool.id, title: tool.title, description: tool.description, tag: tool.tag, ...toolDoor(tool) })) : [];
+    const openPhoneTool = (id: string) => {
+      setFindingTool(false);
+      const tool = curriculumVisibleTools.find(item => item.id === id);
+      if (tool) handleToolClick(tool.id, tool.needsProfile);
+    };
+    const launchpadGuide = (
+      <LaunchpadGuidance compact chooseOnly={phone}
+        tools={curriculumVisibleTools.map(tool => ({
+          id: tool.id,
+          title: tool.title,
+          description: tool.description,
+          tag: tool.tag,
+          needsProfile: tool.needsProfile,
+        }))}
+        availableToolIds={recommendationAvailableToolIds}
+        recommendation={toolRecommendation}
+        onRecommendationChange={handleRecommendationChange}
+        onOpenTool={handleToolClick}
+      />
+    );
     // One column for the bar and the page under it (a bar spans the same width as its page): on a laptop the
     // frame's laptop page, else the tool's own column as before.
     const laptopPage = !mobileAppDesign && LAPTOP_PAGE_TOOLS.has(activeTool ?? 'catalogue');
@@ -1019,7 +1073,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
       >
         <div className={`lp-navigation-column mx-auto w-full ${laptopPage || mobileAppDesign ? '' : 'md:px-6'} ${toolColumn}`}>
           <TopBar tool ruled leave={toolLeave} over={toolBar?.over ?? toolEyebrow} title={toolBar?.title ?? toolTitle}
-            art={toolBar ? undefined : activeTool && WORKSHOP_TOOLS_WITHOUT_ART.has(activeTool) ? undefined : activeTool ? <ToolArtwork tool={toolArtwork} /> : LAUNCHPAD_ART} action={toolBarAction} />
+            art={toolBar || phoneList ? undefined : activeTool && WORKSHOP_TOOLS_WITHOUT_ART.has(activeTool) ? undefined : activeTool ? <ToolArtwork tool={toolArtwork} /> : LAUNCHPAD_ART} action={toolBarAction} />
         </div>
       </div>
 
@@ -1027,7 +1081,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
           usable width, which is a reading column, not a desk: Mark Bank puts a
           question and its marking scheme side by side and needs 1092px. Tools
           listed here also own their top spacing, so `pt-16` comes off. */}
-      <main data-tool={activeTool ?? 'catalogue'} className={`${activeTool === 'journey' ? '' : 'launchpad-approved'} ${activeTool && (WORKSHOP_TOOLS_WITHOUT_ART.has(activeTool) || activeTool === 'future-finder') ? 'ws7-tool' : ''} relative z-10 w-full flex-grow ${laptopPage || activeTool === 'paper-trail' || activeTool === 'mark-bank' || activeTool === 'listening-studio' ? '' : 'px-4 sm:px-6'} ${toolColumn} ${activeTool === 'paper-trail' || activeTool === 'journey' || activeTool === 'war-room' || activeTool === 'college-compass' || WIDE_TOOLS.has(activeTool ?? '') ? 'pt-0' : 'pt-6 md:pt-16'}`}>
+      <main data-tool={activeTool ?? 'catalogue'} className={`${activeTool === 'journey' ? '' : 'launchpad-approved'} ${activeTool && (WORKSHOP_TOOLS_WITHOUT_ART.has(activeTool) || activeTool === 'future-finder') ? 'ws7-tool' : ''} relative z-10 w-full flex-grow ${laptopPage || activeTool === 'paper-trail' || activeTool === 'mark-bank' || activeTool === 'listening-studio' ? '' : 'px-4 sm:px-6'} ${toolColumn} ${activeTool === 'paper-trail' || activeTool === 'journey' || activeTool === 'war-room' || activeTool === 'college-compass' || WIDE_TOOLS.has(activeTool ?? '') || phoneList ? 'pt-0' : 'pt-6 md:pt-16'}`}>
          {/* The grid and the open tool swap at once and the new one fades in over 150ms
              (--ease-out). Framer's default 0.3s exit fade ran under mode="wait" before the
              tool began to load, and again on Back. */}
@@ -1040,6 +1094,10 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
                     exit={TOOL_SWAP_EXIT}
                     transition={TOOL_SWAP_ENTER}
                 >
+                    {phone ? <>
+                      <PhoneLaunchpad tools={phoneTools} guide={launchpadGuide} dealer={LAUNCHPAD_ART} onOpen={openPhoneTool} />
+                      {findingTool && <LaunchpadToolSearch tools={phoneTools} onOpen={openPhoneTool} onClose={() => setFindingTool(false)} />}
+                    </> : (
                     <div className="lp7-catalogue">
                     {/* Inline points panel — replaces the old PointsExplainer modal */}
                     <PointsPanel open={showPointsPanel} onHide={hidePointsPanel} />
@@ -1049,19 +1107,7 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
                     <div className="lp7-intro">
                       <div className="lp7-intro-copy">
                         <p className="lp7-lead">{mobileAppDesign ? 'Find the right tool for the task.' : 'Find the right tool for the task in front of you.'}</p>
-                        <LaunchpadGuidance compact
-                          tools={curriculumVisibleTools.map(tool => ({
-                            id: tool.id,
-                            title: tool.title,
-                            description: tool.description,
-                            tag: tool.tag,
-                            needsProfile: tool.needsProfile,
-                          }))}
-                          availableToolIds={recommendationAvailableToolIds}
-                          recommendation={toolRecommendation}
-                          onRecommendationChange={handleRecommendationChange}
-                          onOpenTool={handleToolClick}
-                        />
+                        {launchpadGuide}
                       </div>
                       <ThemeArtwork className="lp7-dealer" src={LAUNCHPAD_ART} transparentBackground alt="" />
                     </div>
@@ -1087,12 +1133,12 @@ const InnovationZone: React.FC<InnovationZoneProps> = ({ onBack: _onBack, user, 
 
                     <ul className="lp7-tools" aria-label="Tools">
                       {[...filteredTools].sort((a,b) => { const order = ['planner','paper-trail','future-finder-revamped','mark-bank','listening-studio','war-room','your-possible-life','comeback','points-passport','college-compass','catch-up-lane','topic-atlas','command-word-reflex','how-they-did-it','future-finder','journey']; return order.indexOf(a.id) - order.indexOf(b.id); }).map(tool => {
-                        const pending = tool.needsProfile && !profileLoaded;
-                        const locked = tool.needsProfile && profileLoaded && !subjectProfile;
-                        return <li key={tool.id}><LaunchpadToolCard tool={tool.id as ToolIconKey} title={tool.title} description={tool.description} pending={Boolean(pending)} locked={Boolean(locked)} recommendation={gcRecommendations[tool.id] ? gcRecommendations[tool.id].fromName || 'your counsellor' : undefined} onClick={() => handleToolClick(tool.id, tool.needsProfile)} /></li>;
+                        const { pending, locked, recommendation } = toolDoor(tool);
+                        return <li key={tool.id}><LaunchpadToolCard tool={tool.id as ToolIconKey} title={tool.title} description={tool.description} pending={pending} locked={locked} recommendation={recommendation} onClick={() => handleToolClick(tool.id, tool.needsProfile)} /></li>;
                       })}
                     </ul>
                     </div>
+                    )}
                 </MotionDiv>
             ) : (
                 <MotionDiv

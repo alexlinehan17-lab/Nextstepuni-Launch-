@@ -2,20 +2,18 @@
  * @license
  * SPDX-License-Identifier: Apache-2.0
  *
- * What a signed-out visitor gets to touch. Biology and Mathematics are open
- * across every surface in the playground — under "My subjects" and "All
- * subjects" alike; everything else shows with a lock and shakes when pressed. The sample profile feeds the tools that need a
- * student (timetable, grade planner, Future Finder) — a plausible sixth-year
- * with the seven subjects Alex named, not a real one.
+ * The two demo subjects are shared across the landing page and the student workspace.
+ * Points Passport needs the full sample profile to calculate the best six.
  */
 
+import { createContext, useContext, useRef, useState } from 'react';
 import type { StudentSubjectProfile } from '../../subjectData';
 import { SUBJECTS as MARK_BANK_SUBJECTS } from '../../MarkBank/deck';
 
 export const FREE_SUBJECTS: readonly string[] = ['Biology', 'Mathematics'];
 export const isFree = (name: string): boolean => FREE_SUBJECTS.includes(name);
 
-/** The subject grid a visitor sees (Mark Bank's fifteen), in Mark Bank's order. */
+/** Mark Bank's subject grid, in the same order as the app. */
 export const LANDING_SUBJECTS: readonly string[] = MARK_BANK_SUBJECTS.map(s => s.title);
 export const LOCKED_SUBJECTS: readonly string[] = LANDING_SUBJECTS.filter(t => !isFree(t));
 
@@ -42,8 +40,32 @@ export const DEMO_PROFILE: StudentSubjectProfile = {
   updatedAt: STAMP,
 };
 
-export const DEMO_SUBJECT_NAMES: readonly string[] = DEMO_PROFILE.subjects.map(s => s.subjectName);
-/** The same seven as Paper Trail wants them: name + level. */
-export const DEMO_LEVELS = DEMO_PROFILE.subjects.map(s => ({ name: s.subjectName, level: s.level as string }));
-/** The same seven as the Topic Atlas keys them (its subject ids are the lowercase names). */
-export const DEMO_ATLAS_SUBJECTS = DEMO_PROFILE.subjects.map(s => ({ id: s.subjectName.toLowerCase(), label: s.subjectName }));
+export function studyProfile(profile: StudentSubjectProfile): StudentSubjectProfile {
+  return {
+    ...profile,
+    subjects: profile.subjects.filter(s => isFree(s.subjectName)).sort((a, b) => a.subjectName.localeCompare(b.subjectName)),
+  };
+}
+
+export const STUDY_PROFILE = studyProfile(DEMO_PROFILE);
+export const DEMO_SUBJECT_NAMES = STUDY_PROFILE.subjects.map(s => s.subjectName);
+export const DEMO_LEVELS = STUDY_PROFILE.subjects.map(s => ({ name: s.subjectName, level: s.level as string }));
+
+const initialProfile = {
+  ...DEMO_PROFILE,
+  subjects: [...STUDY_PROFILE.subjects, ...DEMO_PROFILE.subjects.filter(s => !isFree(s.subjectName))],
+};
+
+// Keep changes for a single visit, including trips back to the Launchpad.
+// A tool rendered outside the shared preview gets an isolated sample.
+function useSampleState() {
+  const [profile, setProfile] = useState(initialProfile);
+  const finderSeeded = useRef(false);
+  return { profile, setProfile, finderSeeded };
+}
+export const DemoStudentContext = createContext<ReturnType<typeof useSampleState> | null>(null);
+export function useDemoStudent() {
+  const shared = useContext(DemoStudentContext);
+  const local = useSampleState();
+  return shared ?? local;
+}

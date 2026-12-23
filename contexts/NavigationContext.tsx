@@ -77,7 +77,7 @@ interface NavigationContextValue {
   /** Settings is a page (agreed 26 Nov 2026), opened from Account. */
   navigateToSettings: () => void;
   setDashboardSection: (section: DashboardSection) => void;
-  setActiveTool: (tool: string | null) => void;
+  setActiveTool: (tool: string | null, options?: { replace?: boolean }) => void;
   /** The one Back (navigation.md, "History, for the build"): an in-screen
    *  step back first (see useBackStep), else the screen you came from, else
    *  this screen's parent (a reload, a deep link). On a place it does nothing. */
@@ -245,6 +245,8 @@ export const NavigationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
   /** The next route change replaces the current history entry (Back with no
    *  history goes to the parent in place, so history never grows by Back). */
   const replaceNextRef = useRef(false);
+  const stateRef = useRef(state);
+  stateRef.current = state;
   /** In-screen steps registered by useBackStep, newest last. */
   const backStepsRef = useRef<Array<() => void>>([]);
   const { user, authResolved } = useAuth();
@@ -463,7 +465,10 @@ export const NavigationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     window.scrollTo(0, 0);
   }, [navigate]);
 
-  const setActiveTool = useCallback((tool: string | null) => {
+  const setActiveTool = useCallback((tool: string | null, options?: { replace?: boolean }) => {
+    // replace: this entry becomes the new one (a tool the student may not open
+    // is swapped for the Launchpad, so Back never returns to it).
+    if (options?.replace && stateRef.current.activeTool !== tool) replaceNextRef.current = true;
     navigate({ type: 'SET_ACTIVE_TOOL', tool });
   }, [navigate]);
 
@@ -477,8 +482,6 @@ export const NavigationProvider: React.FC<{ children: React.ReactNode }> = ({ ch
     window.scrollTo(0, 0);
   }, [navigate]);
 
-  const stateRef = useRef(state);
-  stateRef.current = state;
 
   const canGoBack = useCallback(() => (Number(window.history.state?.__navDepth) || 0) > 0, []);
 

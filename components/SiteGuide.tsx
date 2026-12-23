@@ -11,13 +11,14 @@
  * product UI.
  */
 
-import React, { useCallback, useEffect, useRef, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowRight, ChevronLeft, ChevronRight, Maximize2, X } from 'lucide-react';
 import { useReducedMotion } from 'framer-motion';
 import { MotionDiv } from './Motion';
 import { useModal } from '../hooks/useModal';
 import { useMobileAppDesign } from '../hooks/useMobileAppDesign';
 import './site-guide.css';
+import { toolClosedForCycle } from './MarkBank/juniorRelease';
 
 export type GuideAction =
   | 'modules'
@@ -83,7 +84,7 @@ const CARDS: GuideCard[] = [
     title: 'Make some time.',
     what: 'Choose a subject, how you’ll work and how long you have. Then settle into a study room that feels like yours.',
     bullets: [
-      'Use After hours for a quiet, dark room, or turn on “I want my timer to have more colour!”.',
+      'The timer follows your light or dark mode setting. For a landscape, turn on “I want my timer to have more colour!”.',
       'In Paper Horizon, the landscape opens out when you pause and settles back when you resume.',
       'Completed sessions build your history, streak and Journey Points.',
     ],
@@ -183,9 +184,12 @@ interface Props {
   onClose: () => void;
   /** Deep-link out of the guide (closes it first). */
   onGo: (action: GuideAction) => void;
+  /** The student's cycle: a page for a tool shut to it (MarkBank/juniorRelease.ts toolClosedForCycle) is left out. */
+  curriculumLevel?: string;
 }
 
-const SiteGuide: React.FC<Props> = ({ open, onClose, onGo }) => {
+const SiteGuide: React.FC<Props> = ({ open, onClose, onGo, curriculumLevel }) => {
+  const cards = useMemo(() => CARDS.filter(card => !card.go?.action.startsWith('tool:') || !toolClosedForCycle(card.go.action.slice(5), curriculumLevel)), [curriculumLevel]);
   const dialog = useRef<HTMLDivElement>(null);
   const body = useRef<HTMLDivElement>(null);
   useModal(open, onClose, dialog);
@@ -193,7 +197,7 @@ const SiteGuide: React.FC<Props> = ({ open, onClose, onGo }) => {
   const [idx, setIdx] = useState(0);
   const reduced = useReducedMotion();
   const touch = useRef<{ x: number; y: number } | null>(null);
-  const goTo = useCallback((next: number) => setIdx(Math.max(0, Math.min(CARDS.length - 1, next))), []);
+  const goTo = useCallback((next: number) => setIdx(Math.max(0, Math.min(cards.length - 1, next))), [cards.length]);
   useEffect(() => { if (open) setIdx(0); }, [open]);
   useEffect(() => { if (body.current) body.current.scrollTop = 0; }, [idx]);
   useEffect(() => {
@@ -206,7 +210,7 @@ const SiteGuide: React.FC<Props> = ({ open, onClose, onGo }) => {
     return () => window.removeEventListener('keydown', onKey);
   }, [open, idx, goTo]);
   if (!open) return null;
-  const card = CARDS[idx];
+  const card = cards[idx];
   return <div className="site-guide frame-dialog">
     <div className="guide-backdrop" onClick={onClose} aria-hidden="true" />
     <div ref={dialog} role="dialog" aria-modal="true" aria-label="Site guide" className="guide-dialog frame-dialog-card">
@@ -236,8 +240,8 @@ const SiteGuide: React.FC<Props> = ({ open, onClose, onGo }) => {
       </div>
       <footer className="guide-footer">
         <button onClick={() => goTo(idx - 1)} disabled={idx === 0} className="guide-previous" aria-label="Previous page"><ChevronLeft size={18} aria-hidden="true" />Back</button>
-        <p role="status">{idx + 1} <span>of {CARDS.length}</span></p>
-        {idx === CARDS.length - 1 ? <button onClick={onClose} className="guide-next">Done<ArrowRight size={18} aria-hidden="true" /></button> : <button onClick={() => goTo(idx + 1)} className="guide-next" aria-label="Next page">Next<ChevronRight size={18} aria-hidden="true" /></button>}
+        <p role="status">{idx + 1} <span>of {cards.length}</span></p>
+        {idx === cards.length - 1 ? <button onClick={onClose} className="guide-next">Done<ArrowRight size={18} aria-hidden="true" /></button> : <button onClick={() => goTo(idx + 1)} className="guide-next" aria-label="Next page">Next<ChevronRight size={18} aria-hidden="true" /></button>}
       </footer>
     </div>
   </div>;

@@ -29,10 +29,25 @@ try {
   // leave a page unresponsive (2 Dec 2026: the 74th deck stalled on a commit where it opened normally elsewhere).
   let frame, tour, library, practise;
   let viewport = { width: 1440, height: 1000 };
+  // A student is offered only their own cycle's decks, so a Junior Cycle deck is opened by the sample student as a
+  // third year. Only what this browser receives is changed; the app and data/devStudent.ts are not.
+  let cycle = 'senior';
+  const cycleOf = deck => deck.subjectId.startsWith('jc-') ? 'junior' : 'senior';
+  async function asThirdYear(route) {
+    const headers = { ...route.request().headers() };
+    delete headers['if-none-match']; // a 304 has no text to change
+    const response = await route.fetch({ headers });
+    const text = await response.text();
+    const changed = text.replaceAll("yearGroup: '6th'", "yearGroup: '3rd'").replaceAll('yearGroup: "6th"', 'yearGroup: "3rd"')
+      .replaceAll("curriculumLevel: 'senior'", "curriculumLevel: 'junior'").replaceAll('curriculumLevel: "senior"', 'curriculumLevel: "junior"');
+    if (changed === text) errors.push('the sample student could not be made a third year (data/devStudent.ts has changed)');
+    await route.fulfill({ response, body: changed });
+  }
   async function openPage() {
     if (page) await page.close().catch(() => {});
     page = await browser.newPage({ viewport, reducedMotion: 'reduce' });
     page.setDefaultTimeout(60000);
+    if (cycle === 'junior') await page.route(/\/data\/devStudent\.ts/, asThirdYear);
     page.on('pageerror', error => errors.push(error.message));
     page.on('request', request => {
       if (/firestore\.googleapis\.com.*(?:Commit|Write|batchWrite)/i.test(request.url())) writes.push(request.url());
@@ -106,11 +121,14 @@ try {
     results.push({subjectId:deck.subjectId,level:deck.level,opened:true,started:true});
   }
   for (const [index, deck] of inventory.decks.entries()) {
-    if (index && index % 30 === 0) await openPage();
+    const turned = cycle !== cycleOf(deck);
+    cycle = cycleOf(deck);
+    if (turned || (index && index % 30 === 0)) await openPage();
     await choose(deck);
     await startAndLeave(deck);
     console.log(`BROWSER ${deck.subjectId}/${deck.level}: populated menu and practice opened`);
   }
+  if (cycle !== 'senior') { cycle = 'senior'; await openPage(); }
   // Preserve the approved current library and practice frame at both widths
   // and themes. No stylesheet or source-question modifications are made here.
   for (const width of [1440,390]) for (const theme of ['light','dark']) {

@@ -1,0 +1,1564 @@
+{
+ "v": 1,
+ "subject": "jc-engineering",
+ "headingSource": "curriculum.ts jc-engineering outline (Junior Cycle Engineering: the printed learning outcomes of the specification)",
+ "groups": [
+  {
+   "id": "jc-engineering-common",
+   "level": "common",
+   "label": "Common Level",
+   "topics": [
+    "jc-engineering-1-1",
+    "jc-engineering-1-2",
+    "jc-engineering-1-3",
+    "jc-engineering-1-4",
+    "jc-engineering-1-5",
+    "jc-engineering-1-6",
+    "jc-engineering-1-7",
+    "jc-engineering-1-8",
+    "jc-engineering-1-9",
+    "jc-engineering-1-10",
+    "jc-engineering-1-11",
+    "jc-engineering-1-12",
+    "jc-engineering-1-13",
+    "jc-engineering-2-1",
+    "jc-engineering-2-2",
+    "jc-engineering-2-3",
+    "jc-engineering-2-4",
+    "jc-engineering-2-5",
+    "jc-engineering-2-6",
+    "jc-engineering-2-7",
+    "jc-engineering-2-8",
+    "jc-engineering-2-9",
+    "jc-engineering-2-10",
+    "jc-engineering-2-11",
+    "jc-engineering-2-12",
+    "jc-engineering-3-1",
+    "jc-engineering-3-2",
+    "jc-engineering-3-3",
+    "jc-engineering-3-4",
+    "jc-engineering-3-5",
+    "jc-engineering-3-6",
+    "jc-engineering-3-7",
+    "jc-engineering-3-8",
+    "jc-engineering-3-9",
+    "jc-engineering-3-10",
+    "jc-engineering-3-11"
+   ]
+  }
+ ],
+ "asks": {
+  "jc-engineering-2022-cl-q1-a-i": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q1-a-ii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q1-b-i": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q1-b-ii": [
+   [
+    "jc-engineering-2-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q1-c-i": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q1-c-ii": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q1-c-iii": [
+   [
+    "jc-engineering-1-10"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q1-d-i": [
+   [
+    "jc-engineering-3-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q1-d-ii": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-a": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-b-i": [
+   [
+    "jc-engineering-1-6"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-b-ii": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-b-iii": [
+   [
+    "jc-engineering-2-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-c-i": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-c-ii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-c-iii": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-d-i": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-d-ii": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-d-iii": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-e-i": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-e-ii": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-e-iii": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-e-iv": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-e-v": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q2-f": [
+   [
+    "jc-engineering-3-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-a-i": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-a-ii": [
+   [
+    "jc-engineering-2-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-a-iii": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-b-i": [
+   [
+    "jc-engineering-3-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-b-ii-iii": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-c-i": [
+   [
+    "jc-engineering-3-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-c-ii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-d": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-e-i": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-e-ii": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q3-e-iii": [
+   [
+    "jc-engineering-1-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q4-a": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q4-b": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q4-c-i": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q4-c-ii": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q4-c-iii": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q4-c-iv": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q4-d-i": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q4-d-ii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2022-cl-q4-e": [
+   [
+    "jc-engineering-2-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-a-i": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-a-ii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-b-i": [
+   [
+    "jc-engineering-2-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-b-ii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-c-i": [
+   [
+    "jc-engineering-1-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-c-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-c-iii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-d-i": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-d-ii": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-e-i": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-e-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q1-e-iii": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-a-i": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-a-ii": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-b-i": [
+   [
+    "jc-engineering-1-12"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-b-ii": [
+   [
+    "jc-engineering-2-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-c-i": [
+   [
+    "jc-engineering-1-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-c-ii": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-c-iii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-c-iv": [
+   [
+    "jc-engineering-1-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-d-i-ii": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-e-i": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-e-ii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-e-iii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-e-iv": [
+   [
+    "jc-engineering-1-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q2-f": [
+   [
+    "jc-engineering-2-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-a": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-b": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-c-i": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-c-ii": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-c-iii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-c-iv": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-c-v": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-c-vi": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-d": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q3-e": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-a-i": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-a-ii": [
+   [
+    "jc-engineering-1-10"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-a-iii-iv": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-a-v": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-b-i": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-b-ii-iii": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-c-i": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-c-ii": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-d-i": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-d-ii": [
+   [
+    "jc-engineering-3-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-d-iii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-d-iv": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-e-i": [
+   [
+    "jc-engineering-3-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-e-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2023-cl-q4-e-iii-iv": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-a-i": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-a-ii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-a-iii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-b-i": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-b-ii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-c-i": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-c-ii": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-d-i": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-d-ii": [
+   [
+    "jc-engineering-3-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-e-i-ii": [
+   [
+    "jc-engineering-2-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-e-iii": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q1-e-iv": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-a": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-b-i": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-b-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-b-iii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-c-i": [
+   [
+    "jc-engineering-1-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-c-ii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-c-iii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-c-iv": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-d-i": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-d-ii": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-d-iii": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q2-e-i-ii-iii": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-a-i": [
+   [
+    "jc-engineering-2-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-a-ii": [
+   [
+    "jc-engineering-2-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-a-iii": [
+   [
+    "jc-engineering-2-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-a-iv": [
+   [
+    "jc-engineering-2-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-b-i": [
+   [
+    "jc-engineering-1-6"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-b-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-b-iii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-b-iv": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-c-i": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-c-ii": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-c-iii": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-d-i": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q3-d-ii": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-a-i": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-a-ii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-a-iii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-b-i": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-b-ii": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-c-i": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-c-ii-iii": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-c-iv": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-d-i": [
+   [
+    "jc-engineering-2-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-d-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2024-cl-q4-d-iii": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-a-i-ii": [
+   [
+    "jc-engineering-2-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-a-iii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-b-i": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-b-ii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-c-i": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-c-ii": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-c-iii": [
+   [
+    "jc-engineering-1-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-c-iv": [
+   [
+    "jc-engineering-2-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-d-i": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-d-ii": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-e-i": [
+   [
+    "jc-engineering-2-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q1-e-ii": [
+   [
+    "jc-engineering-2-10"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-a-i": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-a-ii": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-b": [
+   [
+    "jc-engineering-3-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-c-i": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-c-ii": [
+   [
+    "jc-engineering-2-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-c-iii": [
+   [
+    "jc-engineering-3-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-c-iv": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-d-i": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-d-ii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-e-i-ii": [
+   [
+    "jc-engineering-2-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-f-i": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q2-f-ii": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-a": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-b": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-c-i": [
+   [
+    "jc-engineering-2-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-c-ii": [
+   [
+    "jc-engineering-1-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-c-iii": [
+   [
+    "jc-engineering-1-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-d-i": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-d-ii": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-e-i": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-e-ii": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-f-i": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-f-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-f-iii": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-g-i": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-g-ii": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-g-iii": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q3-g-iv": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-a-i": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-a-ii": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-b-i": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-b-ii": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-c-i": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-c-ii": [
+   [
+    "jc-engineering-1-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-c-iii": [
+   [
+    "jc-engineering-3-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-d-i": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-d-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-d-iii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2025-cl-q4-e": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-a-i": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-a-ii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-b-i-ii": [
+   [
+    "jc-engineering-2-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-b-iii": [
+   [
+    "jc-engineering-2-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-c-i": [
+   [
+    "jc-engineering-2-7"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-c-ii": [
+   [
+    "jc-engineering-1-10"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-c-iii": [
+   [
+    "jc-engineering-1-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-c-iv": [
+   [
+    "jc-engineering-1-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-d-i": [
+   [
+    "jc-engineering-3-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-d-ii": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-e-i": [
+   [
+    "jc-engineering-1-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-e-ii": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q1-e-iii": [
+   [
+    "jc-engineering-1-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-a-i": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-a-ii": [
+   [
+    "jc-engineering-3-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-b": [
+   [
+    "jc-engineering-3-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-c-i": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-c-ii": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-c-iii": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-d-i": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-d-ii": [
+   [
+    "jc-engineering-3-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-e-i": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-e-ii": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-e-iii": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-e-iv": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-e-v": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-f-i": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-f-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-f-iii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-f-iv": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q2-f-v": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-a": [
+   [
+    "jc-engineering-1-13"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-b-i": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-b-ii": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-b-iii": [
+   [
+    "jc-engineering-1-10"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-c-i": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-c-ii": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-d-i-ii": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-e-i": [
+   [
+    "jc-engineering-3-4"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-e-ii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-e-iii": [
+   [
+    "jc-engineering-1-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-f": [
+   [
+    "jc-engineering-3-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-g-i": [
+   [
+    "jc-engineering-3-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q3-g-ii": [
+   [
+    "jc-engineering-3-5"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-a-i": [
+   [
+    "jc-engineering-2-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-a-ii": [
+   [
+    "jc-engineering-2-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-a-iii": [
+   [
+    "jc-engineering-2-1"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-b-i": [
+   [
+    "jc-engineering-1-9"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-b-ii": [
+   [
+    "jc-engineering-1-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-b-iii": [
+   [
+    "jc-engineering-3-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-c-i": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-c-ii": [
+   [
+    "jc-engineering-3-3"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-c-iii": [
+   [
+    "jc-engineering-2-2"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-d-i": [
+   [
+    "jc-engineering-1-12"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-d-ii": [
+   [
+    "jc-engineering-2-8"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-e-i": [
+   [
+    "jc-engineering-1-11"
+   ],
+   "r1"
+  ],
+  "jc-engineering-2026-cl-q4-e-ii": [
+   [
+    "jc-engineering-2-4"
+   ],
+   "r1"
+  ]
+ }
+}

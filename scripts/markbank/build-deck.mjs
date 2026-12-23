@@ -32,6 +32,9 @@ import { fileURLToPath } from 'node:url';
 
 import { resolvePaperFileid, resolveIndexedPaperFileid, resolveCompanionFileid, corpusSubjectFor, paperEntry, deferredPaperEntry } from './paperIndex.mjs';
 import { normalise, comparableScheme, comparableSchemeWithCells, comparableSchemeWithoutRangeLines, claimMatches, rangeLabelFault } from './schemeText.mjs';
+import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from './businessStudiesScheme.mjs';
+import { woodTechnologyTickRowTraces } from './woodTechnologyScheme.mjs';
+import { bandsCoverFault } from './gridBands.mjs';
 import { optionCapFor, MAX_LONG_OPTION_ROWS } from './optionCap.mjs';
 import { isContentFreeRow } from './contentFree.mjs';
 import { questionStandsAlone } from './questionText.mjs';
@@ -47,6 +50,9 @@ import { withLiveConceptId } from './liveConceptIds.mjs';
 import { isUnlistedOnlyGroup, isResponseSlotsOnlyGroup, groupSourceClaims } from './unlistedAnswerGroup.mjs';
 import { isPublishedAllocationRow } from '../../utils/markBankPublishedAllocations.mjs';
 import { conditionalMarksFault } from '../../utils/markBankConditionalMarks.mjs';
+import { noAwardFault } from '../../utils/markBankNoAward.mjs';
+import { markingFamily, isJuniorDeck } from '../../utils/markBankSubjectFamily.mjs';
+import { writeJuniorDeckRegistry } from './juniorDecks.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 
@@ -162,6 +168,137 @@ const SUBJECTS = {
     specVersion: 'lc-physics-and-chemistry-syllabus',
     specNote: 'Cards are tagged to the units of the Leaving Certificate Physics and Chemistry syllabus.\n * One booklet per sitting: Section I Physics (Questions 1-6) and Section II Chemistry (Questions 7-12).',
     figureDir: 'public/exam-figures/physics-and-chemistry',
+    blocked: new Set(),
+  },
+  /* Junior Cycle decks (jc/JC-LANE.md, 15 Dec 2026). The subject id is the
+   * Paper Trail and curriculum id; the papers are JC<code><A|G|C>LP000EV.
+   * Built like any other deck; a Junior Cycle deck is also written into
+   * cards/juniorDecks.ts (below) and stays hidden from students until its
+   * subject is on JUNIOR_RELEASED_SUBJECT_IDS (components/MarkBank/deck.ts). */
+  'jc-mathematics': {
+    title: 'Junior Cycle Mathematics',
+    specVersion: 'jc-mathematics-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Mathematics specification.\n * Higher and Ordinary each sit one paper; its scheme prices parts on the lettered scales.',
+    figureDir: 'public/exam-figures/jc-mathematics',
+    blocked: new Set(),
+  },
+  'jc-english': {
+    title: 'Junior Cycle English',
+    specVersion: 'jc-english-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle English specification.\n * Higher and Ordinary each sit one paper.',
+    figureDir: 'public/exam-figures/jc-english',
+    blocked: new Set(),
+  },
+  'jc-irish': {
+    title: 'Junior Cycle Irish',
+    specVersion: 'jc-irish-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Irish specification.\n * Higher and Ordinary each sit one paper (T2); the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-irish',
+    blocked: new Set(),
+  },
+  'jc-german': {
+    title: 'Junior Cycle German',
+    specVersion: 'jc-german-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle German specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-german',
+    blocked: new Set(),
+  },
+  'jc-history': {
+    title: 'Junior Cycle History',
+    specVersion: 'jc-history-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle History specification.\n * One Common Level paper a sitting.',
+    figureDir: 'public/exam-figures/jc-history',
+    blocked: new Set(),
+  },
+  'jc-french': {
+    title: 'Junior Cycle French',
+    specVersion: 'jc-french-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle French specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-french',
+    blocked: new Set(),
+  },
+  'jc-spanish': {
+    title: 'Junior Cycle Spanish',
+    specVersion: 'jc-spanish-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Spanish specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-spanish',
+    blocked: new Set(),
+  },
+  'jc-italian': {
+    title: 'Junior Cycle Italian',
+    specVersion: 'jc-italian-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Italian specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-italian',
+    blocked: new Set(),
+  },
+  'jc-music': {
+    title: 'Junior Cycle Music',
+    specVersion: 'jc-music-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Music specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-music',
+    blocked: new Set(),
+  },
+  'jc-home-economics': {
+    title: 'Junior Cycle Home Economics',
+    specVersion: 'jc-home-economics-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Home Economics specification.\n * One Common Level paper a sitting; the scheme prices each part, the paper prints no part marks.',
+    figureDir: 'public/exam-figures/jc-home-economics',
+    blocked: new Set(),
+  },
+  'jc-engineering': {
+    title: 'Junior Cycle Engineering',
+    specVersion: 'jc-engineering-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Engineering specification.\n * One Common Level paper a sitting, set in two columns; most questions have a picture.',
+    figureDir: 'public/exam-figures/jc-engineering',
+    blocked: new Set(),
+  },
+  'jc-applied-technology': {
+    title: 'Junior Cycle Applied Technology',
+    specVersion: 'jc-applied-technology-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Applied Technology specification.\n * One Common Level paper a sitting, set in two columns; most questions have a picture.',
+    figureDir: 'public/exam-figures/jc-applied-technology',
+    blocked: new Set(),
+  },
+  'jc-religious-education': {
+    title: 'Junior Cycle Religious Education',
+    specVersion: 'jc-religious-education-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Religious Education specification.\n * One Common Level paper a sitting; most parts are marked on the scheme\'s grid of bands.',
+    figureDir: 'public/exam-figures/jc-religious-education',
+    blocked: new Set(),
+  },
+  'jc-science': {
+    title: 'Junior Cycle Science',
+    specVersion: 'jc-science-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Science specification.\n * One Common Level paper a sitting.',
+    figureDir: 'public/exam-figures/jc-science',
+    blocked: new Set(),
+  },
+  'jc-business-studies': {
+    title: 'Junior Cycle Business Studies',
+    specVersion: 'jc-business-studies-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Business Studies specification.\n * One Common Level paper a sitting.',
+    figureDir: 'public/exam-figures/jc-business-studies',
+    blocked: new Set(),
+  },
+  'jc-geography': {
+    title: 'Junior Cycle Geography',
+    specVersion: 'jc-geography-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Geography specification.\n * One Common Level paper a sitting, with its Ordnance Survey map and legend.',
+    figureDir: 'public/exam-figures/jc-geography',
+    blocked: new Set(),
+  },
+  'jc-graphics': {
+    title: 'Junior Cycle Graphics',
+    specVersion: 'jc-graphics-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Graphics specification.\n * One Common Level paper a sitting; every question is a drawing.',
+    figureDir: 'public/exam-figures/jc-graphics',
+    blocked: new Set(),
+  },
+  'jc-wood-technology': {
+    title: 'Junior Cycle Wood Technology',
+    specVersion: 'jc-wood-technology-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Wood Technology specification.\n * One Common Level paper a sitting; nearly every question has a picture.',
+    figureDir: 'public/exam-figures/jc-wood-technology',
     blocked: new Set(),
   },
   chemistry: {
@@ -679,7 +816,7 @@ const UNPRICED_SECTION_LINE = 'The paper gives {total} marks for {label} as a wh
  * card, carrying no marks; the `questionTotal` tariff; no total of its own (0);
  * and the section's printed name and total, which the authoring lifts from
  * the paper's text layer (the papers are PDFs only, so this build cannot read
- * them). A total of 0 is refused on any card without the field. Returns the
+ * them). Apart from a reviewed explicit no-award, 0 requires this field. Returns the
  * reason to drop the card, or null.
  */
 function unpricedSectionFault(c) {
@@ -845,7 +982,10 @@ function historyEssayFault(c, scheme) {
 // Section B tasks are marked on a Communication and Language grid of three
 // printed bands ("14 to 20 marks High level of achievement"), 20 + 20 for a
 // Higher task and 3 + 3 for an Ordinary Question 6 question.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese']);
+// Junior Cycle English joins for the parts its scheme marks by level of
+// answering (bands of marks against printed descriptors); its tick-box and
+// point marks are ordinary point rows. Groundwork lane, 15 Dec 2026.
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-music', 'jc-religious-education']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -856,7 +996,11 @@ const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elec
  * band name also traces where its words stand in that order with nothing but
  * range digits between them. Only band NAMES take this path; descriptors and
  * requirements trace as before. */
-const SPLIT_BAND_NAMES = new Set(['polish']);
+// Junior Cycle Italian: the 2026 scheme p15 prints Question 17's last content band "Point inadequate or
+// incomprehensible" over "to Italian monoglot" with its mark, 0, between the two lines.
+// Junior Cycle Music's 2023 scheme (p15) sets each melody band's number in its own cell at the height of the
+// descriptor's second line, so the text reads "... sense of direction in" over "1 melody." (JC Music lane, 22 Dec 2026).
+const SPLIT_BAND_NAMES = new Set(['polish', 'jc-italian', 'jc-music']);
 const bandNameTraces = (scheme, label) => {
   if (!SPLIT_BAND_NAMES.has(SUBJECT_ID)) return false;
   const words = String(label).split(/\s+/).map(w => normalise(w)).filter(Boolean);
@@ -866,7 +1010,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies or Mandarin Chinese marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish, Junior Cycle Italian, Junior Cycle Music or Junior Cycle Religious Education marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
@@ -899,10 +1043,29 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
       }
       continue;
     }
+    // Junior Cycle English marks some short answers "in line with the table below", a table of single printed
+    // marks ("Good attempt 5 | Reasonable attempt 3 | Poor attempt 2 | Attempt of no merit 0"): there is no 4
+    // or 1 to place an answer on. Such a criterion is placed on exactly its printed marks, 0 and the top
+    // included, one band per mark. Junior Cycle English only (jc/groundwork/REQUESTS.md, 15 Dec 2026).
+    // Junior Cycle Italian too: its 2025 scheme prints a writing point's grid as 4 | 2 | 1 | 0 (Q16, p. 12) and
+    // as 4 | 3 | 0 and 3 | 1 | 0 (Q17, pp. 15-16), with no 3, or 2 and 1, to give.
+    // Its 2022 scheme prints some grids with no 0 at all (Q17: a field "3 marks Nome: Roberto"; expression
+    // "4 Very Good | 2 Good | 1 Poor", p. 12): an answer that earns none of them earns 0, placed unprinted.
+    if ((SUBJECT_ID === 'jc-english' || SUBJECT_ID === 'jc-italian') && k.bands?.length && k.bands.every(b => b.marks?.length === 1)) {
+      const printed = k.bands.map(b => b.marks[0]).sort((a, b) => a - b);
+      if (SUBJECT_ID === 'jc-italian' && printed[0] > 0) printed.unshift(0);
+      const placed = [...allowed].sort((a, b) => a - b);
+      if (new Set(printed).size !== printed.length || printed[0] !== 0 || printed[printed.length - 1] !== k.maxMarks
+        || placed.length !== printed.length || placed.some((m, i) => m !== printed[i])) {
+        return `${k.label} is not placed on exactly its printed marks, 0 to ${k.maxMarks}`;
+      }
+      continue;
+    }
     if (allowed.length !== k.maxMarks + 1 || allowed.some((m, i) => m !== i)) return `${k.label} is not placed on every mark from 0 to ${k.maxMarks}`;
     if (k.bands) {
-      const marks = k.bands.flatMap(b => b.marks).sort((a, b) => a - b);
-      if (marks.length !== allowed.length || marks.some((m, i) => m !== i)) return `${k.label}'s bands do not cover 0 to ${k.maxMarks} once`;
+      // 0 to the maximum once; Junior Cycle Irish from its lowest printed band (gridBands.mjs).
+      const uncovered = bandsCoverFault(SUBJECT_ID, k.bands, k.maxMarks);
+      if (uncovered) return `${k.label}'s ${uncovered}`;
       // A band named only by its printed range carries exactly that range.
       const misnamed = k.bands.map(rangeLabelFault).find(Boolean);
       if (misnamed) return `${k.label}: ${misnamed}`;
@@ -937,6 +1100,8 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
     const allowed = lower.permittedMarks ?? [];
     if (allowed.length !== lower.maxMarks + 1 || allowed.some((m, i) => m !== i)) return `${k.label}'s lower scale is not placed on every mark from 0 to ${lower.maxMarks}`;
     const marks = (lower.bands ?? []).flatMap(b => b.marks).sort((a, b) => a - b);
+    // Junior Cycle Italian 2022 Q17 prints its lower scale "Good – 2 | Poor – 1" (p. 10): 0 unprinted, as above.
+    if (SUBJECT_ID === 'jc-italian' && marks[0] > 0 && lower.bands.every(b => b.marks?.length === 1)) marks.unshift(0);
     if ((lower.bands ?? []).length && (marks.length !== allowed.length || marks.some((m, i) => m !== i))) return `${k.label}'s lower bands do not cover 0 to ${lower.maxMarks} once`;
     // At least one trigger: content criteria it counts (each another,
     // un-lowered criterion of the card), a word count the student switches,
@@ -972,6 +1137,13 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
       ...(k.lowerScale ? [k.lowerScale.rule, ...k.lowerScale.bands.flatMap(b => b.guidance)] : [])]),
   ];
   const bandNames = new Set(criteria.flatMap(k => (k.bands ?? []).map(b => b.label)));
+  // Junior Cycle Italian names a content point as the paper prints it when the
+  // scheme misprints it (2025 Q16: the scheme's "Dettaglie personali", the
+  // paper's "Dettagli personali (nome, età, data di nascita)."): such a label
+  // is one whole line of the card's own question, which the authoring step
+  // lifted from the paper.
+  const paperLines = new Set(SUBJECT_ID === 'jc-italian' ? String(c.questionText ?? '').split('\n') : []);
+  const paperLabels = new Set(criteria.filter(k => k.bands && paperLines.has(k.label)).map(k => k.label));
   // A grid line traces in the scheme as compared everywhere, or in one of its
   // two grid-only added forms (schemeText.mjs ADDED FORMS): the marks cells
   // kept (bands named by their printed range, rung prices, penalties printed
@@ -980,7 +1152,8 @@ function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const untraced = lifted.find(text => !String(text).trim()
     || !(claimMatches(scheme, text) || (schemeCells && claimMatches(schemeCells, text))
       || (schemeRanges && claimMatches(schemeRanges, text))
-      || (bandNames.has(text) && bandNameTraces(scheme, text))));
+      || (bandNames.has(text) && bandNameTraces(scheme, text))
+      || paperLabels.has(text)));
   if (untraced !== undefined) return `a marking line not found in the ${c.year} ${c.level} scheme, "${String(untraced).slice(0, 60)}"`;
   return null;
 }
@@ -1045,8 +1218,9 @@ function schemeFor(subjectId, card, { cells = false, ranges = false } = {}) {
   const key = cells ? `${file}|cells` : ranges ? `${file}|ranges` : file;
   if (!schemeCache.has(key)) {
     const raw = existsSync(file) ? readFileSync(file, 'utf8') : '';
-    schemeCache.set(key, cells ? comparableSchemeWithCells(raw)
-      : ranges ? comparableSchemeWithoutRangeLines(raw) : comparableScheme(raw));
+    schemeCache.set(key, (cells ? comparableSchemeWithCells(raw)
+      : ranges ? comparableSchemeWithoutRangeLines(raw) : comparableScheme(raw))
+      + businessStudiesSchemeForm(subjectId, raw));
   }
   return schemeCache.get(key);
 }
@@ -1166,6 +1340,109 @@ function repairText(text) {
 /** Decks whose language is written in Cyrillic: a Cyrillic letter in them is real. */
 const CYRILLIC_DECKS = new Set(['bulgarian', 'ukrainian', 'russian']);
 
+/** NextStepUni's own notes on a question card (types/markBank.ts practiceNotes): Junior Cycle only, a list of
+ *  lines, never one of the card's scheme rows. */
+function practiceNotesFault(card) {
+  if (card.practiceNotes === undefined) return null;
+  if (!isJuniorDeck(SUBJECT_ID)) return 'practiceNotes on a question card belong to Junior Cycle decks';
+  if (!Array.isArray(card.practiceNotes) || !card.practiceNotes.length || card.practiceNotes.some(n => typeof n !== 'string' || !n.trim())) {
+    return 'practiceNotes is a list of lines';
+  }
+  return null;
+}
+
+/** Where each named part of a partChoices card starts: components/MarkBank/partChoices.ts (partStarts), the
+ *  screen's own rule, repeated here. A letter, or the first sub-part named under a new letter ("b-i"), starts at
+ *  its `(b) ` line; a later sub-part of the same letter at its `(ii) ` line. A card that holds only the later
+ *  sub-parts of a letter ("a-iii", "a-iv") prints no `(a) ` line: its first part starts at its own `(iii) ` line. */
+function partStarts(lines, names) {
+  const starts = [];
+  let from = 0;
+  let letter = null;
+  for (const name of names) {
+    const [own, sub] = name.split('-');
+    const mark = sub && own === letter ? `(${sub}) ` : `(${own}) `;
+    let at = lines.findIndex((line, index) => index >= from && line.startsWith(mark));
+    if (at < 0 && sub && letter === null) at = lines.findIndex(line => line.startsWith(`(${sub}) `));
+    starts.push(at);
+    from = at + 1;
+    letter = own;
+  }
+  return starts;
+}
+
+/** The parts a question's lines print, in order: `(a) `, `(a) (i) `, and a `(ii) ` under a letter whose
+ *  sub-parts the card names. A letter line above its named sub-parts is their lead-in, not a part. Lines that
+ *  begin `(ii) ` under a letter the card does not split are words, as before sub-parts were named. A card whose
+ *  first named part is a sub-part with no `(a) ` line printed (partStarts) opens inside that letter. */
+function printedParts(lines, names) {
+  const split = new Set(names.filter(name => name.includes('-')).map(name => name.split('-')[0]));
+  const printed = [];
+  const [first, firstSub] = String(names[0] ?? '').split('-');
+  let letter = firstSub && !lines.some(line => line.startsWith(`(${first}) `)) ? first : null;
+  for (const line of lines) {
+    const m = /^\(([a-z]+)\) (?:\(([ivx]+)\) )?/.exec(line);
+    if (!m) continue;
+    const [, own, sub] = m;
+    if (letter && split.has(letter) && !sub && /^[ivx]+$/.test(own)) printed.push(`${letter}-${own}`);
+    else if (own.length === 1) {
+      letter = own;
+      printed.push(sub && split.has(own) ? `${own}-${sub}` : own);
+    }
+  }
+  return printed.filter((name, i) => !(split.has(name) && !names.includes(name) && printed[i + 1]?.startsWith(`${name}-`)));
+}
+
+/** Where each row of a printed tick table starts: components/MarkBank/partChoices.ts (rowStarts), the
+ *  same rule. A row is its own words (none where the row is a picture) and then its options. */
+function rowStarts(lines, parts) {
+  const starts = [];
+  let from = 0;
+  for (const { options } of parts) {
+    starts.push(from);
+    if (from < 0) continue;
+    const at = lines.findIndex((_, index) => index >= from && options.length > 0
+      && options.every((option, k) => lines[index + k] === option));
+    from = at < 0 ? -1 : at + options.length;
+  }
+  return { starts, end: from };
+}
+
+/** A printed tick table that prints no part letters (a true-or-false table): its rows are named "1", "2", ...
+ *  in order, every row has two or more options, and the rows take up the whole question text, the last row's
+ *  options ending it. The table's instruction is the card's stem. */
+function tableRowsFault(lines, parts) {
+  if (parts.some(({ part }, i) => String(part) !== String(i + 1))) return 'a tick table names its rows "1", "2", ... in order, and no lettered part';
+  if (parts.some(({ options }) => !Array.isArray(options) || options.length < 2)) return 'every row of a tick table has two or more options';
+  const { starts, end } = rowStarts(lines, parts);
+  if (starts.some(at => at < 0) || end !== lines.length) return 'a tick table\'s rows are not its words and options, in order, to the end of the question';
+  return null;
+}
+
+/** Tick-box parts that share one mark keep their own options (`partChoices`): every lettered part (or roman sub-part) of the
+ *  question is named once, in order, and its options are exactly the last lines of that part. Junior Cycle decks only. */
+function partChoicesFault(card) {
+  if (!card.partChoices) return null;
+  if (!isJuniorDeck(SUBJECT_ID)) return 'partChoices belongs to Junior Cycle decks';
+  if (card.questionChoices) return 'a card has questionChoices or partChoices, never both';
+  const lines = card.questionText.split('\n');
+  const names = card.partChoices.map(x => x.part);
+  if (names.some(name => /^\d+$/.test(String(name)))) return tableRowsFault(lines, card.partChoices);
+  if (names.some(name => !/^[a-z](?:-[ivx]+)?$/.test(String(name)))) return 'a partChoices part is a letter or a letter and a roman sub-part ("b-i")';
+  const starts = partStarts(lines, names);
+  if (starts[0] !== 0 || starts.some(at => at < 0) || printedParts(lines, names).join() !== names.join()) {
+    return 'partChoices does not name every lettered part of the question, in order';
+  }
+  for (const [i, { part, options }] of card.partChoices.entries()) {
+    const own = lines.slice(starts[i], starts[i + 1] ?? lines.length);
+    if (Array.isArray(options) && options.length === 0) continue;
+    if (!(options?.length >= 2) || own.length <= options.length || own.slice(-options.length).some((line, k) => line !== options[k])) {
+      return `part (${part})'s options are not the last lines of that part`;
+    }
+  }
+  return null;
+}
+
 /* Every string on the card, not a list of the fields that were mangled the
  * last time someone looked. Naming them missed contextNote, which is where the
  * business deck kept its "the word set as GiOen is often" asides -- text that
@@ -1242,7 +1519,12 @@ function brokenGlyphs(text) {
   // A Music scheme prints the forte dynamic as "ƒ" (U+0192), and its text
   // layer carries it so ("sudden ƒ", 2022 OL Q3(c)): a sign of the subject,
   // not a broken glyph. Music only; every other deck is checked as before.
-  const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ'));
+  // The 2022 Higher Junior Cycle Irish paper closes 'Amhrán Tí' (p7, Q4(b))
+  // with U+055A, which Calibri draws as its own glyph 6722 (rendered: a right
+  // single quote): the SEC's document holds the character itself, as Croatian's
+  // U+01C3 does. Junior Cycle Irish only; every other deck is checked as before.
+  const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ')
+    && !(SUBJECT_ID === 'jc-irish' && ch === '\u055A'));
   if (!hits.length) return null;
   const uniq = [...new Set(hits)];
   return `${hits.length} unreadable glyph(s) from a broken font subset, e.g. `
@@ -1732,6 +2014,21 @@ function groupFault(c) {
     if (g.perOptionSteps && g.perOptionSteps.length !== g.claimMax) {
       return `row "${r.id}" lists ${g.perOptionSteps.length} mark step(s) for ${g.claimMax} claimable option(s)`;
     }
+    // Sets limited inside the menu ("(e) Any three", group.subsets in types/
+    // markBank.ts): each a run of consecutive options no other set shares, its
+    // limit below its size, its label printed, and never beside option prices.
+    // Never lowering what the whole menu is worth either, so every worth above
+    // (and groupMarks) stays what the menu pays when fully claimed.
+    if (g.subsets !== undefined) {
+      const seen = new Set();
+      const bad = !Array.isArray(g.subsets) || !g.subsets.length || g.optionMarks || g.subsets.some(set => !set.label?.trim()
+        || !Number.isInteger(set.claimMax) || set.claimMax < 1 || !Array.isArray(set.options) || set.options.length <= set.claimMax
+        || set.options.some((o, k) => !Number.isInteger(o) || o < 0 || o >= g.options.length || seen.has(o)
+          || (k > 0 && o !== set.options[k - 1] + 1) || (seen.add(o), false)));
+      if (bad) return `row "${r.id}" limits a set of its options inconsistently`;
+      const countable = g.options.length - g.subsets.reduce((n, set) => n + set.options.length - set.claimMax, 0);
+      if (countable < g.claimMax) return `row "${r.id}" limits its sets below the ${g.claimMax} options it lets a student claim`;
+    }
     // Nothing enforced this before: rowCapFor() caps how many ROWS a card has,
     // and a menu's options live inside ONE row, so a group could list any number
     // at all. Ten Business groups had drifted past the cap unnoticed.
@@ -1882,6 +2179,10 @@ const seenHash = new Map();
 let unresolvedPapers = 0;
 
 for (const c of cards) {
+  if (c.noAward !== undefined) {
+    const fault = noAwardFault(c);
+    if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
+  }
   // The reviewed photograph choice has priced response components, while
   // its indicative examples remain prose. Use the existing grouped rubric
   // renderer, with a source-specific gate; do not broaden other rubric paths.
@@ -1973,6 +2274,8 @@ for (const c of cards) {
     const fault = spanishGridFault(c, scheme, schemeFor(SUBJECT_ID, c, { cells: true }),
       schemeFor(SUBJECT_ID, c, { ranges: true }));
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
+    const badParts = partChoicesFault(c) ?? practiceNotesFault(c);
+    if (badParts) { dropped.push(`${c.id}: ${badParts}`); continue; }
     const source = c.sourceMaterial;
     if (source?.sourceLabel) {
       const sourceFileid = deferredCard(SUBJECT_ID, c)
@@ -2032,9 +2335,9 @@ for (const c of cards) {
     year: ${c.year}, level: ${q(c.level)},
     paperFileid: ${fileid ? q(fileid) : 'null'},
     schemeCitation: ${q(`Marking grid quoted from the SEC marking scheme, ${SUBJECT.title} ${c.year} ${LEVEL_WORD[c.level] ?? 'Higher'} Level${deferredCard(SUBJECT_ID, c) ? ', deferred examination' : ''}, ${pages} — © State Examinations Commission.`)},
-    id: ${q(c.id)}, topicId: ${q(c.topicId)}, conceptId: ${q(c.conceptId)},
+    id: ${q(c.id)}, topicId: ${q(c.topicId)},${isJuniorDeck(SUBJECT_ID) && c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},
+    questionText: ${q(c.questionText)},${c.partChoices ? `\n    partChoices: ${JSON.stringify(c.partChoices)},` : ''}
     totalMarks: ${c.totalMarks},
     rubric: ${JSON.stringify(c.rubric, null, 6).replace(/\[\s*(\d+(?:,\s*\d+)*)\s*\]/g, (_m, list) => `[${list.split(/,\s*/).join(',')}]`).replace(/\n/g, '\n    ')},${source ? `\n    sourceMaterial: ${JSON.stringify(source, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridQuestionFigure ? `\n    questionFigure: ${JSON.stringify(gridQuestionFigure, null, 6).replace(/\n/g, '\n    ')},` : ''}${gridFigure ? `\n    figure: ${JSON.stringify(gridFigure)},` : ''}
   } as SecCard,` });
@@ -2222,7 +2525,7 @@ for (const c of cards) {
   // key: X means point X, and A means the plotted complex number A.  Their
   // official question crop is sufficient.  Treating the broad phrase
   // "labelled X" as an anatomy-style label dropped two complete Maths cards.
-  const selfNamingMathsPoints = SUBJECT_ID === 'maths'
+  const selfNamingMathsPoints = markingFamily(SUBJECT_ID) === 'maths'
     && /\b(?:points?|complex numbers?),?\s+(?:which are\s+)?labelled\s+[A-Z]\b/i.test(c.questionText);
   // Engineering labels a picture's parts with their own NAMES -- "roll cage",
   // "seat", "wheel rim" round the 2022 Ordinary dune buggy -- and asks for "a
@@ -2234,7 +2537,12 @@ for (const c of cards) {
   const wordLabelledEngineering = SUBJECT_ID === 'engineering' && Boolean(c.questionFigureKey)
     && /\blabelled\s+parts\b/.test(c.questionText)
     && !/\blabelled [A-Z]\b|\bstructures? [A-Z](,| and )|\bparts? [A-Z](,| and )/.test(c.questionText);
-  const namesLetters = !invitesDrawing && !selfNamingMathsPoints && !wordLabelledEngineering
+  // Junior Cycle Geography letters a place on the map or photograph it prints whole beside the question ("an
+  // example of linear settlement can be seen in the rectangle labelled X"): the letter is on the material the card
+  // carries, and there is no part for a key to decode.
+  const printedPlaceLetterGeography = SUBJECT_ID === 'jc-geography'
+    && c.sourceMaterial?.kind === 'source-illustration' && Boolean(c.sourceMaterial.regions?.length);
+  const namesLetters = !invitesDrawing && !selfNamingMathsPoints && !wordLabelledEngineering && !printedPlaceLetterGeography
     && /\blabelled [A-Z]\b|\bstructures? [A-Z](,| and )|\bparts? [A-Z](,| and )|\blabelled\s+(parts|structures)\b/.test(c.questionText);
   // Not merely "has a figure": a question about labelled parts needs those
   // labels DECODED, so it must carry a label key as well as the picture.
@@ -2248,7 +2556,7 @@ for (const c of cards) {
    * with a questionFigure — so this was the odd one out, in the same way the
    * INVITES_DRAWING exemption above had drifted. Measured across every
    * authored deck in the repo: exactly ONE card changes verdict. */
-  const hasReviewedMathematicsSource = SUBJECT_ID === 'maths' && c.mathematicsScale
+  const hasReviewedMathematicsSource = markingFamily(SUBJECT_ID) === 'maths' && c.mathematicsScale
     && c.sourceMaterial?.kind === 'source-question' && c.sourceMaterial.pages?.length;
   if (namesLetters && !hasReviewedMathematicsSource && !((c.figureKey || c.questionFigureKey)
       && Array.isArray(c.labelKey) && c.labelKey.length)) {
@@ -2269,7 +2577,7 @@ for (const c of cards) {
   }
   /* A paper that prices only the question's section (CARD-STANDARD 10i):
    * held to its shape here, then traced row by row like any card. */
-  if (c.unpricedSection !== undefined || (typeof c.totalMarks === 'number' && c.totalMarks <= 0)) {
+  if (c.noAward === undefined && (c.unpricedSection !== undefined || (typeof c.totalMarks === 'number' && c.totalMarks <= 0))) {
     const fault = unpricedSectionFault(c);
     if (fault) { dropped.push(`${c.id}: ${fault}`); continue; }
   }
@@ -2277,6 +2585,9 @@ for (const c of cards) {
   const scheme = c.noScheme ? null : schemeFor(SUBJECT_ID, c);
   if (!c.noScheme && !scheme) { dropped.push(`${c.id}: no scheme on disk for ${c.year} ${c.level}`); continue; }
   const untraceable = [];
+  if (c.noAward && !claimMatches(scheme, c.noAward.sourceText)) {
+    untraceable.push('explicit no-award instruction is not found in the scheme');
+  }
   if (c.conditionalMarks && !claimMatches(scheme, c.conditionalMarks.sourceText)) {
     untraceable.push('conditional marks: published condition is not found in the scheme');
   }
@@ -2305,7 +2616,8 @@ for (const c of cards) {
        * scheme: it must be the card's own question text, and the answer must
        * be the scheme's print, held back as a solution figure. */
       const rec = c.figureKey ? figureRecord(c.figureKey) : null;
-      if (!normalise(c.questionText ?? '').includes(normalise(r.verbatim))) {
+      const asked = askedText(SUBJECT_ID, c);
+      if (!normalise(asked).includes(normalise(r.verbatim))) {
         untraceable.push(`${r.verbatim} (an ask row that is not the card's question text)`);
       } else if (!rec || rec.error || !rec.solution) {
         untraceable.push(`${r.verbatim} (an ask row with no scheme solution figure)`);
@@ -2321,8 +2633,17 @@ for (const c of cards) {
       // layer. It traces when each half does; a whole option still traces as
       // it always did.
       const halves = r.kind === 'anyN' ? String(claim).split(/\s—\s/) : [];
-      if (!claimMatches(scheme, claim)
-        && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))) {
+      // Junior Cycle Irish's 2022 Higher scheme prints a tick answer's mark
+      // note at the end of the first of its two lines ("... do scoláirí = 6
+      // mharc √ / mar nach raibh ...", Q4(a)), so the answer is never
+      // contiguous. For jc-irish only, a point also traces in the scheme with
+      // its printed mark notes ("6 mharc") lifted out. A Junior Cycle Wood
+      // Technology tick answer the scheme prints only in its ticked picture
+      // traces by that subject's own rule (woodTechnologyScheme.mjs).
+      if (!claimMatches(scheme, claim) && !businessStudiesRowTraces(SUBJECT_ID, scheme, c, r, claim)
+        && !woodTechnologyTickRowTraces(SUBJECT_ID, c, r, claim, c.figureKey ? figureRecord(c.figureKey) : null)
+        && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
+        && !(SUBJECT_ID === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
         untraceable.push(claim);
       }
     }
@@ -2462,8 +2783,8 @@ for (const c of cards) {
     : `Marking points quoted from the SEC marking scheme, ${SUBJECT.title} ${year} ${levelWord} Level${deferredEntry || reviewedSource?.sitting === 'deferred' ? ', deferred examination' : ''} — © State Examinations Commission.`)},
     id: ${q(c.id)}, topicId: ${q(c.topicId)},${c.additionalTopicIds?.length ? ` additionalTopicIds: ${JSON.stringify(c.additionalTopicIds)},` : ''} conceptId: ${q(c.conceptId)},
     section: ${q(c.section)}, questionRef: ${q(c.questionRef)},${c.stem ? `\n    stem: ${q(c.stem)},` : ''}
-    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}
-    tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.conditionalMarks ? `\n    conditionalMarks: ${JSON.stringify(c.conditionalMarks)},` : ''}${c.noScheme ? '\n    noScheme: true,' : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
+    questionText: ${q(c.questionText)},${c.answerPresentation ? `\n    answerPresentation: ${q(c.answerPresentation)},` : ''}${c.practiceFocus ? `\n    practiceFocus: ${q(c.practiceFocus)},` : ''}${c.questionChoices?.length ? `\n    questionChoices: ${JSON.stringify(c.questionChoices)},` : ''}${c.partChoices ? `\n    partChoices: ${JSON.stringify(c.partChoices)},` : ''}${c.practiceNotes ? `\n    practiceNotes: ${JSON.stringify(c.practiceNotes)},` : ''}
+    tariffModel: ${JSON.stringify(c.tariffModel)}, totalMarks: ${c.totalMarks},${c.conditionalMarks ? `\n    conditionalMarks: ${JSON.stringify(c.conditionalMarks)},` : ''}${c.noScheme ? '\n    noScheme: true,' : ''}${c.noAward ? `\n    noAward: ${JSON.stringify(c.noAward)},` : ''}${c.unpricedSection ? `\n    unpricedSection: ${JSON.stringify(c.unpricedSection)},` : ''}
     rows: [
 ${rows}
     ],${c.mathematicsScale ? `\n    mathematicsScale: ${JSON.stringify(c.mathematicsScale)},` : ''}${c.taskGroups ? `\n    taskGroups: ${JSON.stringify(c.taskGroups)},` : ''}${c.questionBonus ? `\n    questionBonus: ${JSON.stringify(c.questionBonus)},` : ''}${c.answerVariants ? `\n    answerVariants: ${JSON.stringify(c.answerVariants, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.sourceMaterial ? `\n    sourceMaterial: ${JSON.stringify(c.sourceMaterial, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.audioMaterial ? `\n    audioMaterial: ${JSON.stringify(c.audioMaterial, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.videoMaterial ? `\n    videoMaterial: ${JSON.stringify(c.videoMaterial, null, 6).replace(/\n/g, '\n    ')},` : ''}${c.additionalSourceMaterials?.length ? `\n    additionalSourceMaterials: ${JSON.stringify(c.additionalSourceMaterials, null, 6).replace(/\n/g, '\n    ')},` : ''}${questionFigure ? `\n    questionFigure: ${JSON.stringify(questionFigure, null, 6).replace(/\n/g, '\n    ')},` : ''}${figure ? `\n    figure: ${JSON.stringify(figure, null, 6).replace(/\n/g, '\n    ')},` : ''}${labelKey ? `\n    labelKey: ${JSON.stringify(labelKey)},` : ''}
@@ -2658,6 +2979,12 @@ for (const level of LEVELS) {
 const MANIFEST_OUT = resolve(ROOT, 'components/MarkBank/cards/sizes.json');
 const existing = existsSync(MANIFEST_OUT) ? JSON.parse(readFileSync(MANIFEST_OUT, 'utf8')) : {};
 writeFileSync(MANIFEST_OUT, `${JSON.stringify({ ...existing, [SUBJECT_ID]: sizes }, null, 1)}\n`);
+
+// A Junior Cycle deck is loaded through the generated register beside the
+// level modules (scripts/markbank/juniorDecks.mjs), so writing one registers it.
+if (isJuniorDeck(SUBJECT_ID) && writeJuniorDeckRegistry(ROOT)) {
+  process.stderr.write('  registered in components/MarkBank/cards/juniorDecks.ts\n');
+}
 
 
 // Mathematics reconciles the just-written modules against the full Paper Trail

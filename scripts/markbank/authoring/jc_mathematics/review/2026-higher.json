@@ -1,0 +1,1750 @@
+{
+ "schemaVersion": 1,
+ "subjectId": "jc-mathematics",
+ "year": 2026,
+ "level": "higher",
+ "lang": "ev",
+ "paperFileid": "JC003ALP000EV.pdf",
+ "schemeFileid": "JC003ALP000EV.pdf",
+ "paperSha256": "4bf995d930a48369d7789a2f14382f8e73fbd45c5e2ae3a05124acbf93b62255",
+ "schemeSha256": "00c16e4116a4f9af87dd523d11102ee7f823552e32b9e3227d36316887836bf9",
+ "census": {
+  "asks": 44,
+  "perQuestion": {
+   "1": 3,
+   "2": 4,
+   "3": 5,
+   "4": 4,
+   "5": 2,
+   "6": 2,
+   "7": 4,
+   "8": 6,
+   "9": 3,
+   "10": 4,
+   "11": 4,
+   "12": 2,
+   "13": 1
+  },
+  "method": "Markers read from the text layer (jcm_paper.py) and checked by eye against every printed page."
+ },
+ "scaleTable": {
+  "5B": [
+   0,
+   3,
+   5
+  ],
+  "5C": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "5D": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "10B": [
+   0,
+   5,
+   10
+  ],
+  "10C": [
+   0,
+   3,
+   6,
+   10
+  ],
+  "10D": [
+   0,
+   3,
+   5,
+   7,
+   10
+  ],
+  "15C": [
+   0,
+   5,
+   10,
+   15
+  ],
+  "15D": [
+   0,
+   4,
+   8,
+   12,
+   15
+  ]
+ },
+ "units": [
+  {
+   "id": "jc-mathematics-2026-hl-q1-a",
+   "printedParts": [
+    "Q1(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    3
+   ],
+   "bands": [
+    [
+     3,
+     72.5,
+     213.3
+    ],
+    [
+     3,
+     218.0,
+     444.5
+    ]
+   ],
+   "topicId": "jc-mathematics-4-0",
+   "additionalTopicIds": [],
+   "reason": "Lists every outcome of spinner and die in a sample-space table.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q1-b",
+   "printedParts": [
+    "Q1(b)(i)",
+    "Q1(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    3
+   ],
+   "bands": [
+    [
+     3,
+     72.5,
+     213.3
+    ],
+    [
+     3,
+     455.5,
+     489.7
+    ],
+    [
+     3,
+     490.7,
+     513.4
+    ],
+    [
+     3,
+     610.4,
+     633.0
+    ]
+   ],
+   "topicId": "jc-mathematics-4-1",
+   "additionalTopicIds": [],
+   "reason": "Probability of single and combined equally likely outcomes.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q2-a-i-ii",
+   "printedParts": [
+    "Q2(a)(i)",
+    "Q2(a)(ii)"
+   ],
+   "schemeLabel": "(a) (i),(ii)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    4
+   ],
+   "bands": [
+    [
+     4,
+     74.3,
+     198.4
+    ],
+    [
+     4,
+     206.9,
+     228.5
+    ],
+    [
+     4,
+     229.5,
+     582.7
+    ],
+    [
+     4,
+     587.7,
+     625.0
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Draws a histogram from a grouped table and reads it.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q2-a-iii",
+   "printedParts": [
+    "Q2(a)(iii)"
+   ],
+   "schemeLabel": "(a)(iii)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    4,
+    5
+   ],
+   "bands": [
+    [
+     4,
+     74.3,
+     198.4
+    ],
+    [
+     4,
+     206.9,
+     228.5
+    ],
+    [
+     5,
+     53.6,
+     105.2
+    ]
+   ],
+   "topicId": "jc-mathematics-4-4",
+   "additionalTopicIds": [],
+   "reason": "Estimates a mean from grouped data using mid-interval values.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q2-b",
+   "printedParts": [
+    "Q2(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    5
+   ],
+   "bands": [
+    [
+     5,
+     286.6,
+     727.6
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Completes a pie chart from a frequency table.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q3-a",
+   "printedParts": [
+    "Q3(a)(i)",
+    "Q3(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    6
+   ],
+   "bands": [
+    [
+     6,
+     74.3,
+     94.0
+    ],
+    [
+     6,
+     95.0,
+     152.5
+    ],
+    [
+     6,
+     249.9,
+     286.7
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [
+    "jc-mathematics-1-4"
+   ],
+   "reason": "Currency conversion, then a charge written as a percentage.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q3-b-i-ii",
+   "printedParts": [
+    "Q3(b)(i)",
+    "Q3(b)(ii)"
+   ],
+   "schemeLabel": "(b) (i)(ii)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    6,
+    7
+   ],
+   "bands": [
+    [
+     6,
+     412.6,
+     520.0
+    ],
+    [
+     6,
+     524.9,
+     734.9
+    ],
+    [
+     7,
+     53.6,
+     91.0
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Income tax at two rates, tax credits and net income.",
+   "notesQuoted": 10,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q3-b-iii",
+   "printedParts": [
+    "Q3(b)(iii)"
+   ],
+   "schemeLabel": "(b) (iii)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    6,
+    7
+   ],
+   "bands": [
+    [
+     6,
+     412.6,
+     520.0
+    ],
+    [
+     7,
+     344.0,
+     381.3
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Works back from a net pay rise to gross income.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q4-a",
+   "printedParts": [
+    "Q4(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    8
+   ],
+   "bands": [
+    [
+     8,
+     72.5,
+     96.5
+    ],
+    [
+     8,
+     103.1,
+     423.4
+    ],
+    [
+     8,
+     441.7,
+     519.0
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [],
+   "reason": "Reads co-ordinates of points from the co-ordinate diagram.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q4-b",
+   "printedParts": [
+    "Q4(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    8
+   ],
+   "bands": [
+    [
+     8,
+     72.5,
+     96.5
+    ],
+    [
+     8,
+     103.1,
+     423.4
+    ],
+    [
+     8,
+     536.0,
+     578.8
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [],
+   "reason": "Finds the intercept of a line through a given point.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q4-c",
+   "printedParts": [
+    "Q4(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    8,
+    9
+   ],
+   "bands": [
+    [
+     8,
+     72.5,
+     96.5
+    ],
+    [
+     8,
+     103.1,
+     423.4
+    ],
+    [
+     9,
+     53.6,
+     456.8
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [],
+   "reason": "Uses the distance formula to test whether a triangle is isosceles.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q4-d",
+   "printedParts": [
+    "Q4(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    8,
+    9
+   ],
+   "bands": [
+    [
+     8,
+     72.5,
+     96.5
+    ],
+    [
+     8,
+     103.1,
+     423.4
+    ],
+    [
+     9,
+     463.6,
+     521.5
+    ]
+   ],
+   "topicId": "jc-mathematics-2-6",
+   "additionalTopicIds": [],
+   "reason": "Draws the image of a triangle under central symmetry.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q5-a",
+   "printedParts": [
+    "Q5(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    10
+   ],
+   "bands": [
+    [
+     10,
+     74.3,
+     131.8
+    ]
+   ],
+   "topicId": "jc-mathematics-1-5",
+   "additionalTopicIds": [],
+   "reason": "Divides an amount in a given ratio.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q5-b",
+   "printedParts": [
+    "Q5(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    10
+   ],
+   "bands": [
+    [
+     10,
+     313.3,
+     385.8
+    ]
+   ],
+   "topicId": "jc-mathematics-1-8",
+   "additionalTopicIds": [],
+   "reason": "Time from distance and speed, converted to minutes.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q6-a",
+   "printedParts": [
+    "Q6(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    11
+   ],
+   "bands": [
+    [
+     11,
+     74.3,
+     111.2
+    ],
+    [
+     11,
+     123.5,
+     304.3
+    ]
+   ],
+   "topicId": "jc-mathematics-3-6",
+   "additionalTopicIds": [],
+   "reason": "Completes a mapping diagram for a linear function.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q6-b",
+   "printedParts": [
+    "Q6(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    11
+   ],
+   "bands": [
+    [
+     11,
+     403.6,
+     607.0
+    ],
+    [
+     11,
+     615.3,
+     657.1
+    ]
+   ],
+   "topicId": "jc-mathematics-3-6",
+   "additionalTopicIds": [],
+   "reason": "Decides which mapping diagram is not a function, with reason.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q7-a-i",
+   "printedParts": [
+    "Q7(a)(i)"
+   ],
+   "schemeLabel": "(a) (i)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5
+   ],
+   "schemePages": [
+    16
+   ],
+   "sourcePages": [
+    12
+   ],
+   "bands": [
+    [
+     12,
+     72.5,
+     181.7
+    ],
+    [
+     12,
+     188.3,
+     460.2
+    ],
+    [
+     12,
+     461.2,
+     498.1
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [],
+   "reason": "Describes the students in one region of a three-set Venn diagram.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q7-a-ii-b-i",
+   "printedParts": [
+    "Q7(a)(ii)",
+    "Q7(b)(i)"
+   ],
+   "schemeLabel": "(a) (ii) + (b) (i)",
+   "scale": "10C + 5D",
+   "marks": 15,
+   "ladder": [
+    [
+     0,
+     3,
+     6,
+     10
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "tableLadder": [
+    [
+     0,
+     3,
+     6,
+     10
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "schemePages": [
+    16
+   ],
+   "sourcePages": [
+    12,
+    13
+   ],
+   "bands": [
+    [
+     12,
+     72.5,
+     181.7
+    ],
+    [
+     12,
+     188.3,
+     460.2
+    ],
+    [
+     12,
+     595.5,
+     669.8
+    ],
+    [
+     13,
+     53.6,
+     352.5
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [
+    "jc-mathematics-3-1"
+   ],
+   "reason": "Completes a three-set Venn diagram, then forms equations from it.",
+   "notesQuoted": 8,
+   "notesInCropOnly": 0,
+   "joined": [
+    "q7-a-ii",
+    "q7-b-i"
+   ],
+   "joinedBecause": "(b)(i) shows the equations from the Venn diagram completed in (a)(ii); its three missing values are the student's."
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q7-b-ii",
+   "printedParts": [
+    "Q7(b)(ii)"
+   ],
+   "schemeLabel": "(b) (ii)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "schemePages": [
+    17
+   ],
+   "sourcePages": [
+    12,
+    13
+   ],
+   "bands": [
+    [
+     12,
+     72.5,
+     181.7
+    ],
+    [
+     12,
+     188.3,
+     460.2
+    ],
+    [
+     13,
+     358.6,
+     667.7
+    ]
+   ],
+   "topicId": "jc-mathematics-3-3",
+   "additionalTopicIds": [],
+   "reason": "Solves a pair of simultaneous linear equations.",
+   "notesQuoted": 8,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q8-a-b-c",
+   "printedParts": [
+    "Q8(a)(i)",
+    "Q8(a)(ii)",
+    "Q8(b)(i)",
+    "Q8(b)(ii)",
+    "Q8(c)"
+   ],
+   "schemeLabel": "(a) + (b) + (c)",
+   "scale": "10D + 5D + 5B",
+   "marks": 20,
+   "ladder": [
+    [
+     0,
+     3,
+     5,
+     7,
+     10
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     3,
+     5
+    ]
+   ],
+   "tableLadder": [
+    [
+     0,
+     3,
+     5,
+     7,
+     10
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     3,
+     5
+    ]
+   ],
+   "schemePages": [
+    18,
+    19
+   ],
+   "sourcePages": [
+    14,
+    15
+   ],
+   "bands": [
+    [
+     14,
+     72.5,
+     163.9
+    ],
+    [
+     14,
+     168.3,
+     278.4
+    ],
+    [
+     14,
+     376.4,
+     718.1
+    ],
+    [
+     15,
+     53.6,
+     73.3
+    ],
+    [
+     15,
+     74.3,
+     111.2
+    ],
+    [
+     15,
+     174.1,
+     225.5
+    ],
+    [
+     15,
+     294.5,
+     375.7
+    ]
+   ],
+   "topicId": "jc-mathematics-3-6",
+   "additionalTopicIds": [
+    "jc-mathematics-3-0"
+   ],
+   "reason": "Tabulates, graphs and reads an exponential function; names its pattern.",
+   "notesQuoted": 17,
+   "notesInCropOnly": 0,
+   "joined": [
+    "q8-a",
+    "q8-b",
+    "q8-c"
+   ],
+   "joinedBecause": "(b) reads estimates from the graph drawn in (a)(ii); (c) names the pattern in the table filled in (a)(i)."
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q8-d",
+   "printedParts": [
+    "Q8(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    19
+   ],
+   "sourcePages": [
+    14,
+    15
+   ],
+   "bands": [
+    [
+     14,
+     72.5,
+     163.9
+    ],
+    [
+     15,
+     477.4,
+     549.7
+    ]
+   ],
+   "topicId": "jc-mathematics-1-1",
+   "additionalTopicIds": [
+    "jc-mathematics-1-3"
+   ],
+   "reason": "Evaluates the function and writes it in scientific notation.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q9-a",
+   "printedParts": [
+    "Q9(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    20
+   ],
+   "sourcePages": [
+    16
+   ],
+   "bands": [
+    [
+     16,
+     74.5,
+     117.2
+    ]
+   ],
+   "topicId": "jc-mathematics-3-3",
+   "additionalTopicIds": [],
+   "reason": "Solves a quadratic equation to two decimal places.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 1
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q9-b",
+   "printedParts": [
+    "Q9(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    20
+   ],
+   "sourcePages": [
+    16
+   ],
+   "bands": [
+    [
+     16,
+     370.7,
+     427.8
+    ]
+   ],
+   "topicId": "jc-mathematics-3-2",
+   "additionalTopicIds": [],
+   "reason": "Combines two algebraic fractions into a single fraction.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q9-c",
+   "printedParts": [
+    "Q9(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "schemePages": [
+    21
+   ],
+   "sourcePages": [
+    17
+   ],
+   "bands": [
+    [
+     17,
+     53.7,
+     532.2
+    ]
+   ],
+   "topicId": "jc-mathematics-3-6",
+   "additionalTopicIds": [],
+   "reason": "Finds coefficients of a quadratic function from its intercepts.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q10-a",
+   "printedParts": [
+    "Q10(a)(i)",
+    "Q10(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "schemePages": [
+    22
+   ],
+   "sourcePages": [
+    18
+   ],
+   "bands": [
+    [
+     18,
+     74.3,
+     94.0
+    ],
+    [
+     18,
+     95.0,
+     321.0
+    ],
+    [
+     18,
+     327.1,
+     586.5
+    ]
+   ],
+   "topicId": "jc-mathematics-2-1",
+   "additionalTopicIds": [],
+   "reason": "Draws shapes with a given perimeter and area on a grid.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q10-b-i",
+   "printedParts": [
+    "Q10(b)(i)"
+   ],
+   "schemeLabel": "(b)(i)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    22
+   ],
+   "sourcePages": [
+    19
+   ],
+   "bands": [
+    [
+     19,
+     53.6,
+     73.3
+    ],
+    [
+     19,
+     74.3,
+     245.7
+    ]
+   ],
+   "topicId": "jc-mathematics-2-1",
+   "additionalTopicIds": [],
+   "reason": "Uses the area of a triangle to find its base.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q10-b-ii",
+   "printedParts": [
+    "Q10(b)(ii)"
+   ],
+   "schemeLabel": "(b)(ii)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "schemePages": [
+    23
+   ],
+   "sourcePages": [
+    19
+   ],
+   "bands": [
+    [
+     19,
+     53.6,
+     73.3
+    ],
+    [
+     19,
+     252.2,
+     400.9
+    ],
+    [
+     19,
+     401.9,
+     444.8
+    ]
+   ],
+   "topicId": "jc-mathematics-2-2",
+   "additionalTopicIds": [
+    "jc-mathematics-3-3"
+   ],
+   "reason": "Volume of a triangular prism leads to a quadratic in h.",
+   "notesQuoted": 11,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q11-a",
+   "printedParts": [
+    "Q11(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    24
+   ],
+   "sourcePages": [
+    20
+   ],
+   "bands": [
+    [
+     20,
+     72.5,
+     193.5
+    ],
+    [
+     20,
+     207.2,
+     211.7
+    ],
+    [
+     20,
+     212.7,
+     326.2
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [
+    "jc-mathematics-2-5"
+   ],
+   "reason": "Slope as a ratio of sides of a right-angled triangle.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q11-b",
+   "printedParts": [
+    "Q11(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    24
+   ],
+   "sourcePages": [
+    20
+   ],
+   "bands": [
+    [
+     20,
+     72.5,
+     193.5
+    ],
+    [
+     20,
+     207.2,
+     211.7
+    ],
+    [
+     20,
+     456.5,
+     493.8
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [],
+   "reason": "Finds the length of the incline with the theorem of Pythagoras.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q11-c-d",
+   "printedParts": [
+    "Q11(c)",
+    "Q11(d)"
+   ],
+   "schemeLabel": "(c)(d)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ],
+   "schemePages": [
+    25
+   ],
+   "sourcePages": [
+    20,
+    21
+   ],
+   "bands": [
+    [
+     20,
+     72.5,
+     193.5
+    ],
+    [
+     20,
+     207.2,
+     211.7
+    ],
+    [
+     21,
+     53.6,
+     105.2
+    ],
+    [
+     21,
+     258.1,
+     398.9
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [],
+   "reason": "Finds an angle and a side using trigonometric ratios.",
+   "notesQuoted": 8,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q12-a",
+   "printedParts": [
+    "Q12(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "schemePages": [
+    26
+   ],
+   "sourcePages": [
+    22
+   ],
+   "bands": [
+    [
+     22,
+     74.3,
+     155.1
+    ],
+    [
+     22,
+     167.2,
+     717.2
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [],
+   "reason": "Finds angles using circle and triangle theorems.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q12-b",
+   "printedParts": [
+    "Q12(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    6,
+    10
+   ],
+   "schemePages": [
+    26
+   ],
+   "sourcePages": [
+    23
+   ],
+   "bands": [
+    [
+     23,
+     53.6,
+     536.4
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [],
+   "reason": "Constructs a triangle from one side and two angles.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-hl-q13",
+   "printedParts": [
+    "Q13"
+   ],
+   "schemeLabel": "",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "schemePages": [
+    27
+   ],
+   "sourcePages": [
+    24
+   ],
+   "bands": [
+    [
+     24,
+     72.5,
+     137.8
+    ],
+    [
+     24,
+     153.3,
+     266.3
+    ]
+   ],
+   "topicId": "jc-mathematics-2-2",
+   "additionalTopicIds": [
+    "jc-mathematics-2-4"
+   ],
+   "reason": "Cylinder net is a rectangle; Pythagoras gives the radius.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  }
+ ],
+ "misprints": [
+  "Scheme p7: Q1 headed \"Model Solution – 10 marks\"; its scales are 5C (p7) and 10D (p7), 15 marks.",
+  "Scheme p10-11: Q3 headed \"Model Solution – 25 marks\"; its scales are 15D, 10D and 5C, 30 marks.",
+  "Scheme p20-21: Q9 headed \"Model Solution – 25 marks\"; its scales are 5C, 5C and 10D, 20 marks.",
+  "Scheme p24-25: Q11 headed \"Model Solution – 25 marks\"; its scales are 5C, 5C and 10D, 20 marks.",
+  "Both sets of totals add to the paper's 270 marks (cover, p1). Cards carry the scale each unit is marked on."
+ ],
+ "totals": {
+  "cards": 33,
+  "marks": 270
+ }
+}

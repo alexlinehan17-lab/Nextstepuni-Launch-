@@ -1,0 +1,630 @@
+{
+ "year": 2023,
+ "reviewed": "2026-12-22",
+ "questions": {
+  "1": {
+   "sources": {
+    "r": {
+     "kind": "source-text",
+     "label": "The two reports",
+     "title": "The two reports printed with Question 1, with their photographs",
+     "p": 3,
+     "box": [
+      52,
+      130,
+      540,
+      424
+     ]
+    }
+   }
+  },
+  "2": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "Sacred texts",
+     "title": "Sacred texts A to E printed with Question 2(a)",
+     "p": 4,
+     "box": [
+      82,
+      82,
+      530,
+      196
+     ]
+    }
+   }
+  },
+  "3": {
+   "sources": {
+    "ph": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph printed with Question 3",
+     "p": 5,
+     "box": [
+      362,
+      516,
+      536,
+      682
+     ]
+    }
+   }
+  },
+  "6": {
+   "sources": {
+    "n": {
+     "kind": "source-text",
+     "label": "The choir notice",
+     "title": "The notice printed with Question 6",
+     "p": 10,
+     "box": [
+      55,
+      142,
+      538,
+      463
+     ]
+    }
+   }
+  },
+  "7": {
+   "sources": {
+    "ph": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph printed with Question 7(b)",
+     "p": 11,
+     "box": [
+      248,
+      225,
+      522,
+      379
+     ]
+    }
+   }
+  },
+  "9": {
+   "sources": {
+    "s": {
+     "kind": "source-text",
+     "label": "Sam’s story",
+     "title": "The story printed with Question 9",
+     "p": 13,
+     "box": [
+      53,
+      455,
+      366,
+      605
+     ]
+    }
+   }
+  },
+  "11": {
+   "sources": {
+    "s": {
+     "kind": "source-text",
+     "label": "The gardener’s story",
+     "title": "The story printed with Question 11",
+     "p": 17,
+     "box": [
+      53,
+      143,
+      373,
+      264
+     ]
+    }
+   }
+  },
+  "12": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "Religious teachings",
+     "title": "Religious teachings A to E printed with Question 12(a)",
+     "p": 17,
+     "box": [
+      85,
+      488,
+      524,
+      596
+     ]
+    }
+   }
+  },
+  "13": {
+   "sources": {
+    "r": {
+     "kind": "source-text",
+     "label": "Climb with Charlie",
+     "title": "The report printed with Question 13(a)",
+     "p": 18,
+     "box": [
+      53,
+      376,
+      542,
+      514
+     ]
+    },
+    "rw": {
+     "kind": "source-text",
+     "label": "Climb with Charlie, and the words",
+     "title": "The report printed with Question 13(a), and the box of words it gives",
+     "p": 18,
+     "boxes": [
+      [
+       53,
+       376,
+       542,
+       514
+      ],
+      [
+       58,
+       551,
+       535,
+       582
+      ]
+     ]
+    }
+   }
+  },
+  "15": {
+   "sources": {
+    "aw": {
+     "kind": "source-text",
+     "label": "Id al-Adha in Croke Park, and the words",
+     "title": "The account printed with Question 15(a), with its photographs, and the box of words it gives",
+     "p": 20,
+     "boxes": [
+      [
+       53,
+       345,
+       542,
+       498
+      ],
+      [
+       58,
+       538,
+       532,
+       568
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [],
+   "scheme": [
+    "1"
+   ],
+   "topic": "jc-religious-education-0-12",
+   "also": [
+    "jc-religious-education-0-3"
+   ],
+   "text": [
+    "Read the reports below and answer the question that follows.",
+    "Explain how the importance of religious belief in the lives of people can be seen in each of the above reports."
+   ],
+   "sources": [
+    "r"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "2a"
+   ],
+   "topic": "jc-religious-education-0-9",
+   "text": [
+    "Match one of the above sacred texts to the religion with which it is most associated from the following list: Buddhism Christianity Hinduism Islam Judaism"
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "2b"
+   ],
+   "topic": "jc-religious-education-0-9",
+   "text": [
+    "Explain a reason why a text is sacred for members of one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "2c"
+   ],
+   "topic": "jc-religious-education-0-9",
+   "text": [
+    "Describe an example of the way a sacred text plays a part in the lives of believers in one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "3a"
+   ],
+   "topic": "jc-religious-education-1-9",
+   "text": [
+    "The child pictured opposite appears to trust the adult in the photograph.",
+    "Suggest one reason why the child appears to trust the adult in the photograph opposite."
+   ],
+   "sources": [
+    "ph"
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "3b"
+   ],
+   "topic": "jc-religious-education-1-9",
+   "text": [
+    "Explain one reason why trust is associated with the development of a person's religious faith."
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [],
+   "scheme": [
+    "4"
+   ],
+   "topic": "jc-religious-education-1-9",
+   "text": [
+    "Describe an example of how a person's beliefs can change at different stages in the development of religious faith."
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [],
+   "scheme": [
+    "5"
+   ],
+   "topic": "jc-religious-education-1-9",
+   "text": [
+    "Family",
+    "Friends",
+    "Examine how each of the above can influence a person's religious faith."
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "6a"
+   ],
+   "topic": "jc-religious-education-0-2",
+   "text": [
+    "Read the notice below and answer the questions that follow.",
+    "From your reading of the above notice, state one reason why people join this choir."
+   ],
+   "sources": [
+    "n"
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "6b"
+   ],
+   "topic": "jc-religious-education-0-2",
+   "concept": "reason-choir-described-community",
+   "text": [
+    "Read the notice below and answer the questions that follow.",
+    "Give one reason why this choir can be described as a community."
+   ],
+   "sources": [
+    "n"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "7a"
+   ],
+   "topic": "jc-religious-education-0-2",
+   "text": [
+    "Buddhism Christianity Hinduism Islam Judaism",
+    "Name a community of faith associated with one of the above religions found in Ireland today."
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "7b"
+   ],
+   "topic": "jc-religious-education-0-3",
+   "also": [
+    "jc-religious-education-2-1"
+   ],
+   "concept": "another-value-inspire-actions-community-faith",
+   "text": [
+    "Ideas about what is important in life can inspire the actions of members within a community of faith.",
+    "Pictured opposite are women from a community of faith offering food to people in a park.",
+    "Give another example of how a value could inspire the actions of members within a community of faith."
+   ],
+   "sources": [
+    "ph"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "7c"
+   ],
+   "topic": "jc-religious-education-2-3",
+   "text": [
+    "Name the moral codes most associated with two religions from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "7d"
+   ],
+   "topic": "jc-religious-education-2-3",
+   "text": [
+    "Outline what value is being expressed in one moral code associated with a religion from the following list: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [],
+   "scheme": [
+    "8"
+   ],
+   "topic": "jc-religious-education-1-6",
+   "also": [
+    "jc-religious-education-1-8"
+   ],
+   "text": [
+    "Buddhism Christianity Hinduism Islam Judaism",
+    "Describe an example of how believers in one of the above religions have tried to overcome a difficulty or challenge they experienced in living according to the values of their religion."
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "9a"
+   ],
+   "topic": "jc-religious-education-2-2",
+   "text": [
+    "Read the story below about a student’s experience and answer the questions that follow.",
+    "State one difficulty that Sam faced in the situation described in the above story."
+   ],
+   "sources": [
+    "s"
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "9b"
+   ],
+   "topic": "jc-religious-education-2-2",
+   "text": [
+    "Read the story below about a student’s experience and answer the questions that follow.",
+    "From your reading of the above story, explain one reason why Sam decided to speak up for the young student in this situation."
+   ],
+   "sources": [
+    "s"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [],
+   "scheme": [
+    "10"
+   ],
+   "topic": "jc-religious-education-2-5",
+   "text": [
+    "Thinking about the consequences of different actions is one stage in the process a person goes through when deciding what is right and wrong in a situation.",
+    "Outline what is involved in another stage of the process a person goes through in deciding what is right and wrong in a situation."
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [],
+   "scheme": [
+    "11"
+   ],
+   "topic": "jc-religious-education-2-8",
+   "text": [
+    "Read the story below and answer the question that follows.",
+    "From your reading of the above story, suggest one reason why the gardener planted the fruit tree."
+   ],
+   "sources": [
+    "s"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "12a"
+   ],
+   "topic": "jc-religious-education-2-8",
+   "text": [
+    "Care for the earth is encouraged in different religious teachings −",
+    "Match one of the above religious teachings to the religion with which it is most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "12b"
+   ],
+   "topic": "jc-religious-education-2-8",
+   "text": [
+    "Describe an example of how care for the earth is promoted in the teaching of one religion from the following list: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "13a"
+   ],
+   "topic": "jc-religious-education-0-11",
+   "sentences": true,
+   "text": [
+    "Read the report below and answer the question that follows.",
+    "From your reading of the above report, complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "Charlie Bird wanted to raise awareness of motor neurone … disease",
+    "He decided to raise …",
+    "Charlie Bird climbed …",
+    "‘Climb with Charlie’ took place in …",
+    "Within a month the campaign raised close to …"
+   ],
+   "sources": [
+    "rw"
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "13b"
+   ],
+   "topic": "jc-religious-education-0-11",
+   "text": [
+    "Describe another example of how a non-religious organisation works to promote the wellbeing of all people in the world today."
+   ],
+   "sources": [
+    "r"
+   ],
+   "practice": [
+    "Another example: one other than the ‘Climb with Charlie’ campaign in the report printed with part (a)."
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "14a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "also": [
+    "jc-religious-education-0-2"
+   ],
+   "text": [
+    "Croagh Patrick is a place of religious importance for a community of faith in Ireland.",
+    "Name another particular place in Ireland that has religious importance for a community of faith associated with one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "14b"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Explain why a particular place in Ireland has religious importance for a community of faith."
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "15a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "sentences": true,
+   "text": [
+    "Read the account below and answer the question that follows.",
+    "From your reading of the above account, complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "I will always remember that Friday in … July 2020.",
+    "Because of the need for social distancing during …",
+    "The Islamic community gathered in Dublin’s …",
+    "As we gathered on the sport’s field for …",
+    "I thought about all the good …",
+    "Gave thanks to …"
+   ],
+   "sources": [
+    "aw"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b",
+    "c"
+   ],
+   "scheme": [
+    "15b",
+    "15c"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "(b) The festival of Id al-Adha is marked each year by members of the Islamic community.",
+    "Name another religious festival, that is marked at a particular time each year by members of one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism.",
+    "(c) Explain two reasons why the religious festival that you named in part (b) above is marked each year by members of a religion."
+   ],
+   "join": "Part (c) asks about \"the religious festival that you named in part (b) above\": it cannot be answered without part (b).",
+   "practice": [
+    "Part (c) is about the festival you named in part (b)."
+   ]
+  }
+ ]
+}

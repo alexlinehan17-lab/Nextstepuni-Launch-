@@ -434,8 +434,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", default="")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--pairs", default=TWINS,
+                    help="JSON list of [subjectId, year, level, label, ivPaper, ivScheme] rows")
     args = ap.parse_args()
-    pairs = json.load(open(TWINS))
+    pairs = json.load(open(args.pairs))
     wrote = dropped = 0
     for pair in pairs:
         sid, year, level, label, ivdoc, ivsch = pair[:6]

@@ -39,6 +39,7 @@ export const COPY = {
       { label: 'Journey', href: '#chapter-journey' },
       { label: 'Subjects', href: '#subjects' },
       { label: 'CERTLE', href: '/certle' },
+      { label: 'Research', href: '/research' },
     ],
     signIn: 'Sign in',
     cta: 'Open the app',

@@ -6,7 +6,7 @@ import { Sheet } from '../../ui/Sheet';
 import { type GamificationState, generateWeeklyGoals, getWeekNumber } from '../../../gamificationConfig';
 import type { StreakData } from '../../../hooks/useStreak';
 import type { WeeklyChallengeState } from '../../../hooks/useWeeklyChallenge';
-import type { StrategyMasteryMap, MasteryTier } from '../../../types';
+import type { StrategyMasteryMap } from '../../../types';
 import { STRATEGY_REGISTRY, type StudySessionRecord } from '../../../utils/strategyRegistry';
 import type { CurriculumLevel } from '../../../utils/authUtils';
 import { getAchievementsForCurriculum } from '../../../achievementData';
@@ -15,20 +15,18 @@ import TermReviewCard from '../TermReviewCard';
 import { Artwork } from './shared';
 import { Bar, Duration, Figures, Section } from './ProgressParts';
 import PointsHistory from '../../journey/PointsHistory';
+import { usePhone } from '../../../hooks/useNativePhone';
+import type { InnerPage } from '../../ui/PhonePage';
+import { PhoneMilestones, type MilestonePage } from './PhoneMilestones';
+import { recordGroups, tiers } from './milestoneRecord';
 
-const tiers: Record<MasteryTier, { label: string; level: number }> = {
-  none: { label: 'Not started', level: 0 }, learned: { label: 'Read', level: 1 },
-  practiced: { label: 'Practised', level: 2 }, applied: { label: 'Applied', level: 3 }, habitual: { label: 'Habitual', level: 4 },
-};
-const recordGroups = [
-  { title: 'In a day', records: [{ key: 'bestDayPoints', label: 'Points earned' }, { key: 'bestDaySections', label: 'Sections completed' }] },
-  { title: 'In a week', records: [{ key: 'bestWeekPoints', label: 'Points earned' }, { key: 'bestWeekSessions', label: 'Study sessions' }] },
-] as const;
-
-export function ProgressMilestones({ state, streak, sessions, strategyMastery, weeklyChallenge, pointsAvailable, pointsReload, curriculumLevel }: {
+export function ProgressMilestones({ state, streak, sessions, strategyMastery, weeklyChallenge, pointsAvailable, pointsReload, curriculumLevel, inner }: {
   state: GamificationState; streak: StreakData; sessions: StudySessionRecord[]; strategyMastery: StrategyMasteryMap;
   weeklyChallenge?: WeeklyChallengeState | null; pointsAvailable?: number; pointsReload?: () => void; curriculumLevel: CurriculumLevel;
+  /** On a phone each part of the record opens its own page, which My Progress puts in its place. */
+  inner?: InnerPage<MilestonePage>;
 }) {
+  const phone = usePhone();
   const [gallery, setGallery] = useState(false);
   const [badgeId, setBadgeId] = useState<string | null>(null);
   const [claiming, setClaiming] = useState(false);
@@ -51,6 +49,16 @@ export function ProgressMilestones({ state, streak, sessions, strategyMastery, w
     try { await weeklyChallenge.claimReward(); pointsReload?.(); } catch { setClaimError(true); } finally { setClaiming(false); }
   };
   const latest = recent[0];
+  const badgeSheet = <Sheet open={Boolean(badge)} onClose={() => setBadgeId(null)} title="Achievement earned" titleSize="small" closeLabel="Close achievement">
+    {badge && <div className="mp-badge-sheet"><AchievementBadge achievementId={badge.id} size={110} /><h2 id="pm-badge-title" className="t-title">{badge.title}</h2><p className="t-sub">{badge.description}</p><p className="t-meta">{dateLabel(badge.id)}</p></div>}
+  </Sheet>;
+  if (phone && inner) return <>
+    <PhoneMilestones state={state} streak={streak} sessions={sessions} rankProgress={rankProgress} pointsAvailable={pointsAvailable} minutes={minutes}
+      earned={earned.length} possible={visible.length} recent={recent} dateLabel={dateLabel} onBadge={setBadgeId} methods={methods}
+      weeklyGoals={weeklyGoals} resetDays={resetDays} weeklyChallenge={weeklyChallenge} claiming={claiming} claimError={claimError} onClaim={claim}
+      curriculumLevel={curriculumLevel} inner={inner} />
+    {badgeSheet}
+  </>;
   return <div className="pm-milestones mp-milestones">
     <Section ruled={false} className="mp-ms-top">
       <div className="mp-ms-intro">
@@ -112,8 +120,6 @@ export function ProgressMilestones({ state, streak, sessions, strategyMastery, w
     </Section>
     <PointsHistory />
     <TermReviewCard sessions={sessions} streak={streak} />
-    <Sheet open={Boolean(badge)} onClose={() => setBadgeId(null)} title="Achievement earned" titleSize="small" closeLabel="Close achievement">
-      {badge && <div className="mp-badge-sheet"><AchievementBadge achievementId={badge.id} size={110} /><h2 id="pm-badge-title" className="t-title">{badge.title}</h2><p className="t-sub">{badge.description}</p><p className="t-meta">{dateLabel(badge.id)}</p></div>}
-    </Sheet>
+    {badgeSheet}
   </div>;
 }

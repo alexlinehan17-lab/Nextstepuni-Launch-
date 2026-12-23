@@ -1,0 +1,1312 @@
+{
+ "note": "    python3 scripts/markbank/authoring/jc_mathematics/cambria.py --derive     (writes cambria-glyphs.json)",
+ "sources": [
+  "exampapers/2022/JC003ALP000EV.pdf",
+  "exampapers/2022/JC003GLP000EV.pdf",
+  "exampapers/2023/JC003ALP000EV.pdf",
+  "exampapers/2023/JC003GLP000EV.pdf",
+  "exampapers/2024/JC003ALP000EV.pdf",
+  "exampapers/2024/JC003GLP000EV.pdf",
+  "exampapers/2025/JC003ALP000EV.pdf",
+  "exampapers/2025/JC003GLP000EV.pdf",
+  "exampapers/2026/JC003ALP000EV.pdf",
+  "exampapers/2026/JC003GLP000EV.pdf",
+  "markingschemes/2022/JC003ALP000EV.pdf",
+  "markingschemes/2022/JC003GLP000EV.pdf",
+  "markingschemes/2023/JC003ALP000EV.pdf",
+  "markingschemes/2023/JC003GLP000EV.pdf",
+  "markingschemes/2024/JC003ALP000EV.pdf",
+  "markingschemes/2024/JC003GLP000EV.pdf",
+  "markingschemes/2025/JC003ALP000EV.pdf",
+  "markingschemes/2025/JC003GLP000EV.pdf",
+  "markingschemes/2026/JC003ALP000EV.pdf",
+  "markingschemes/2026/JC003GLP000EV.pdf"
+ ],
+ "byGlyphId": {
+  "3": {
+   "c": " ",
+   "sightings": 1811,
+   "of": 1811
+  },
+  "4": {
+   "c": "A",
+   "sightings": 2,
+   "of": 2
+  },
+  "6": {
+   "c": "C",
+   "sightings": 2,
+   "of": 2
+  },
+  "22": {
+   "c": "S",
+   "sightings": 8,
+   "of": 8
+  },
+  "23": {
+   "c": "T",
+   "sightings": 3,
+   "of": 3
+  },
+  "24": {
+   "c": "U",
+   "sightings": 2,
+   "of": 2
+  },
+  "131": {
+   "c": "a",
+   "sightings": 48,
+   "of": 48
+  },
+  "132": {
+   "c": "b",
+   "sightings": 2,
+   "of": 2
+  },
+  "133": {
+   "c": "c",
+   "sightings": 16,
+   "of": 16
+  },
+  "134": {
+   "c": "d",
+   "sightings": 19,
+   "of": 19
+  },
+  "135": {
+   "c": "e",
+   "sightings": 20,
+   "of": 20
+  },
+  "136": {
+   "c": "f",
+   "sightings": 3,
+   "of": 3
+  },
+  "137": {
+   "c": "g",
+   "sightings": 4,
+   "of": 4
+  },
+  "138": {
+   "c": "h",
+   "sightings": 9,
+   "of": 9
+  },
+  "139": {
+   "c": "i",
+   "sightings": 23,
+   "of": 23
+  },
+  "141": {
+   "c": "k",
+   "sightings": 4,
+   "of": 4
+  },
+  "142": {
+   "c": "l",
+   "sightings": 3,
+   "of": 3
+  },
+  "143": {
+   "c": "m",
+   "sightings": 19,
+   "of": 19
+  },
+  "144": {
+   "c": "n",
+   "sightings": 59,
+   "of": 59
+  },
+  "145": {
+   "c": "o",
+   "sightings": 33,
+   "of": 33
+  },
+  "146": {
+   "c": "p",
+   "sightings": 7,
+   "of": 7
+  },
+  "147": {
+   "c": "q",
+   "sightings": 1,
+   "of": 1
+  },
+  "148": {
+   "c": "r",
+   "sightings": 24,
+   "of": 24
+  },
+  "149": {
+   "c": "s",
+   "sightings": 28,
+   "of": 28
+  },
+  "150": {
+   "c": "t",
+   "sightings": 48,
+   "of": 48
+  },
+  "151": {
+   "c": "u",
+   "sightings": 9,
+   "of": 9
+  },
+  "153": {
+   "c": "w",
+   "sightings": 1,
+   "of": 1
+  },
+  "155": {
+   "c": "y",
+   "sightings": 1,
+   "of": 1
+  },
+  "158": {
+   "c": "á",
+   "sightings": 1,
+   "of": 1
+  },
+  "481": {
+   "c": ",",
+   "sightings": 173,
+   "of": 173
+  },
+  "482": {
+   "c": ";",
+   "sightings": 6,
+   "of": 6
+  },
+  "483": {
+   "c": ":",
+   "sightings": 41,
+   "of": 41
+  },
+  "484": {
+   "c": ".",
+   "sightings": 39,
+   "of": 39
+  },
+  "485": {
+   "c": "…",
+   "sightings": 58,
+   "of": 58
+  },
+  "512": {
+   "c": "/",
+   "sightings": 5,
+   "of": 5
+  },
+  "513": {
+   "c": "|",
+   "sightings": 220,
+   "of": 220
+  },
+  "514": {
+   "c": "–",
+   "sightings": 7,
+   "of": 7
+  },
+  "590": {
+   "c": "π",
+   "sightings": 1,
+   "of": 1
+  },
+  "819": {
+   "c": "\\",
+   "sightings": 19,
+   "of": 19
+  },
+  "820": {
+   "c": "_",
+   "sightings": 32,
+   "of": 32
+  },
+  "822": {
+   "c": "\"",
+   "sightings": 6,
+   "of": 6
+  },
+  "823": {
+   "c": "@",
+   "sightings": 1,
+   "of": 1
+  },
+  "832": {
+   "c": "€",
+   "sightings": 143,
+   "of": 143
+  },
+  "836": {
+   "c": "$",
+   "sightings": 1,
+   "of": 1
+  },
+  "841": {
+   "c": "£",
+   "sightings": 8,
+   "of": 8
+  },
+  "851": {
+   "c": "#",
+   "sightings": 18,
+   "of": 18
+  },
+  "882": {
+   "c": "0",
+   "sightings": 1110,
+   "of": 1110
+  },
+  "883": {
+   "c": "1",
+   "sightings": 1184,
+   "of": 1184
+  },
+  "884": {
+   "c": "2",
+   "sightings": 1113,
+   "of": 1113
+  },
+  "885": {
+   "c": "3",
+   "sightings": 778,
+   "of": 778
+  },
+  "886": {
+   "c": "4",
+   "sightings": 648,
+   "of": 648
+  },
+  "887": {
+   "c": "5",
+   "sightings": 679,
+   "of": 679
+  },
+  "888": {
+   "c": "6",
+   "sightings": 499,
+   "of": 499
+  },
+  "889": {
+   "c": "7",
+   "sightings": 363,
+   "of": 363
+  },
+  "890": {
+   "c": "8",
+   "sightings": 484,
+   "of": 484
+  },
+  "891": {
+   "c": "9",
+   "sightings": 327,
+   "of": 327
+  },
+  "936": {
+   "c": "%",
+   "sightings": 50,
+   "of": 50
+  },
+  "942": {
+   "c": "∙",
+   "sightings": 300,
+   "of": 300
+  },
+  "953": {
+   "c": "°",
+   "sightings": 113,
+   "of": 113
+  },
+  "958": {
+   "c": "√",
+   "sightings": 35,
+   "of": 35
+  },
+  "1314": {
+   "c": "′",
+   "sightings": 11,
+   "of": 11
+  },
+  "1318": {
+   "c": "⃗",
+   "sightings": 2,
+   "of": 2
+  },
+  "1320": {
+   "c": "℃",
+   "sightings": 8,
+   "of": 8
+  },
+  "1324": {
+   "c": "℉",
+   "sightings": 1,
+   "of": 1
+  },
+  "1331": {
+   "c": "ℕ",
+   "sightings": 11,
+   "of": 11
+  },
+  "1337": {
+   "c": "ℝ",
+   "sightings": 8,
+   "of": 8
+  },
+  "1338": {
+   "c": "ℤ",
+   "sightings": 1,
+   "of": 1
+  },
+  "1372": {
+   "c": "→",
+   "sightings": 10,
+   "of": 10
+  },
+  "1436": {
+   "c": "⇒",
+   "sightings": 17,
+   "of": 17
+  },
+  "1488": {
+   "c": "∈",
+   "sightings": 23,
+   "of": 23
+  },
+  "1499": {
+   "c": "∗",
+   "sightings": 1,
+   "of": 1
+  },
+  "1505": {
+   "c": "∠",
+   "sightings": 29,
+   "of": 29
+  },
+  "1514": {
+   "c": "∩",
+   "sightings": 14,
+   "of": 14
+  },
+  "1515": {
+   "c": "∪",
+   "sightings": 8,
+   "of": 8
+  },
+  "1525": {
+   "c": "∴",
+   "sightings": 6,
+   "of": 6
+  },
+  "1527": {
+   "c": "∶",
+   "sightings": 4,
+   "of": 4
+  },
+  "1710": {
+   "c": "⋯",
+   "sightings": 1,
+   "of": 1
+  },
+  "1789": {
+   "c": "𝐎",
+   "sightings": 2,
+   "of": 2
+  },
+  "1792": {
+   "c": "𝐑",
+   "sightings": 1,
+   "of": 1
+  },
+  "1803": {
+   "c": "𝐜",
+   "sightings": 1,
+   "of": 1
+  },
+  "1813": {
+   "c": "𝐦",
+   "sightings": 1,
+   "of": 1
+  },
+  "1827": {
+   "c": "𝐴",
+   "sightings": 162,
+   "of": 162
+  },
+  "1828": {
+   "c": "𝐵",
+   "sightings": 125,
+   "of": 134
+  },
+  "1829": {
+   "c": "𝐶",
+   "sightings": 126,
+   "of": 135
+  },
+  "1830": {
+   "c": "𝐷",
+   "sightings": 56,
+   "of": 56
+  },
+  "1831": {
+   "c": "𝐸",
+   "sightings": 29,
+   "of": 29
+  },
+  "1832": {
+   "c": "𝐹",
+   "sightings": 15,
+   "of": 15
+  },
+  "1833": {
+   "c": "𝐺",
+   "sightings": 21,
+   "of": 21
+  },
+  "1834": {
+   "c": "𝐻",
+   "sightings": 5,
+   "of": 5
+  },
+  "1835": {
+   "c": "𝐼",
+   "sightings": 4,
+   "of": 4
+  },
+  "1836": {
+   "c": "𝐽",
+   "sightings": 6,
+   "of": 6
+  },
+  "1841": {
+   "c": "𝑂",
+   "sightings": 4,
+   "of": 4
+  },
+  "1842": {
+   "c": "𝑃",
+   "sightings": 33,
+   "of": 33
+  },
+  "1844": {
+   "c": "𝑅",
+   "sightings": 19,
+   "of": 20
+  },
+  "1845": {
+   "c": "𝑆",
+   "sightings": 26,
+   "of": 26
+  },
+  "1846": {
+   "c": "𝑇",
+   "sightings": 24,
+   "of": 24
+  },
+  "1847": {
+   "c": "𝑈",
+   "sightings": 8,
+   "of": 8
+  },
+  "1848": {
+   "c": "𝑉",
+   "sightings": 20,
+   "of": 20
+  },
+  "1849": {
+   "c": "𝑊",
+   "sightings": 1,
+   "of": 1
+  },
+  "1850": {
+   "c": "𝑋",
+   "sightings": 15,
+   "of": 15
+  },
+  "1851": {
+   "c": "𝑌",
+   "sightings": 9,
+   "of": 9
+  },
+  "1853": {
+   "c": "𝑎",
+   "sightings": 62,
+   "of": 63
+  },
+  "1854": {
+   "c": "𝑏",
+   "sightings": 96,
+   "of": 96
+  },
+  "1855": {
+   "c": "𝑐",
+   "sightings": 34,
+   "of": 34
+  },
+  "1856": {
+   "c": "𝑑",
+   "sightings": 2,
+   "of": 2
+  },
+  "1858": {
+   "c": "𝑓",
+   "sightings": 18,
+   "of": 18
+  },
+  "1859": {
+   "c": "𝑔",
+   "sightings": 14,
+   "of": 14
+  },
+  "1860": {
+   "c": "ℎ",
+   "sightings": 63,
+   "of": 63
+  },
+  "1863": {
+   "c": "𝑘",
+   "sightings": 48,
+   "of": 49
+  },
+  "1864": {
+   "c": "𝑙",
+   "sightings": 32,
+   "of": 32
+  },
+  "1865": {
+   "c": "𝑚",
+   "sightings": 46,
+   "of": 46
+  },
+  "1866": {
+   "c": "𝑛",
+   "sightings": 13,
+   "of": 13
+  },
+  "1867": {
+   "c": "𝑜",
+   "sightings": 2,
+   "of": 2
+  },
+  "1868": {
+   "c": "𝑝",
+   "sightings": 39,
+   "of": 39
+  },
+  "1869": {
+   "c": "𝑞",
+   "sightings": 6,
+   "of": 6
+  },
+  "1870": {
+   "c": "𝑟",
+   "sightings": 61,
+   "of": 63
+  },
+  "1871": {
+   "c": "𝑠",
+   "sightings": 1,
+   "of": 1
+  },
+  "1872": {
+   "c": "𝑡",
+   "sightings": 22,
+   "of": 22
+  },
+  "1875": {
+   "c": "𝑤",
+   "sightings": 17,
+   "of": 17
+  },
+  "1876": {
+   "c": "𝑥",
+   "sightings": 577,
+   "of": 577
+  },
+  "1877": {
+   "c": "𝑦",
+   "sightings": 256,
+   "of": 256
+  },
+  "1878": {
+   "c": "𝑧",
+   "sightings": 12,
+   "of": 12
+  },
+  "2016": {
+   "c": "𝜃",
+   "sightings": 24,
+   "of": 24
+  },
+  "2024": {
+   "c": "𝜋",
+   "sightings": 61,
+   "of": 61
+  },
+  "2157": {
+   "c": "𝑨",
+   "sightings": 5,
+   "of": 5
+  },
+  "2158": {
+   "c": "𝑩",
+   "sightings": 9,
+   "of": 9
+  },
+  "2159": {
+   "c": "𝑪",
+   "sightings": 1,
+   "of": 1
+  },
+  "2160": {
+   "c": "𝑫",
+   "sightings": 1,
+   "of": 1
+  },
+  "2172": {
+   "c": "𝑷",
+   "sightings": 1,
+   "of": 1
+  },
+  "2174": {
+   "c": "𝑹",
+   "sightings": 5,
+   "of": 5
+  },
+  "2176": {
+   "c": "𝑻",
+   "sightings": 2,
+   "of": 2
+  },
+  "2181": {
+   "c": "𝒀",
+   "sightings": 6,
+   "of": 6
+  },
+  "2183": {
+   "c": "𝒂",
+   "sightings": 1,
+   "of": 1
+  },
+  "2184": {
+   "c": "𝒃",
+   "sightings": 1,
+   "of": 1
+  },
+  "2185": {
+   "c": "𝒄",
+   "sightings": 1,
+   "of": 1
+  },
+  "2188": {
+   "c": "𝒇",
+   "sightings": 3,
+   "of": 3
+  },
+  "2196": {
+   "c": "𝒏",
+   "sightings": 3,
+   "of": 3
+  },
+  "2206": {
+   "c": "𝒙",
+   "sightings": 17,
+   "of": 17
+  },
+  "2207": {
+   "c": "𝒚",
+   "sightings": 1,
+   "of": 1
+  },
+  "2778": {
+   "c": "𝟏",
+   "sightings": 32,
+   "of": 39
+  },
+  "2780": {
+   "c": "𝟑",
+   "sightings": 19,
+   "of": 23
+  },
+  "2783": {
+   "c": "𝟔",
+   "sightings": 14,
+   "of": 16
+  },
+  "2784": {
+   "c": "𝟕",
+   "sightings": 9,
+   "of": 9
+  },
+  "2785": {
+   "c": "𝟖",
+   "sightings": 7,
+   "of": 7
+  },
+  "2786": {
+   "c": "𝟗",
+   "sightings": 4,
+   "of": 4
+  },
+  "2868": {
+   "c": "0",
+   "sightings": 135,
+   "of": 135
+  },
+  "2869": {
+   "c": "1",
+   "sightings": 161,
+   "of": 161
+  },
+  "2870": {
+   "c": "2",
+   "sightings": 253,
+   "of": 253
+  },
+  "2871": {
+   "c": "3",
+   "sightings": 95,
+   "of": 95
+  },
+  "2872": {
+   "c": "4",
+   "sightings": 67,
+   "of": 67
+  },
+  "2873": {
+   "c": "5",
+   "sightings": 96,
+   "of": 96
+  },
+  "2874": {
+   "c": "6",
+   "sightings": 64,
+   "of": 64
+  },
+  "2875": {
+   "c": "7",
+   "sightings": 26,
+   "of": 26
+  },
+  "2876": {
+   "c": "8",
+   "sightings": 39,
+   "of": 39
+  },
+  "2877": {
+   "c": "9",
+   "sightings": 33,
+   "of": 33
+  },
+  "2878": {
+   "c": "+",
+   "sightings": 26,
+   "of": 26
+  },
+  "2879": {
+   "c": "−",
+   "sightings": 45,
+   "of": 45
+  },
+  "2892": {
+   "c": "H",
+   "sightings": 1,
+   "of": 1
+  },
+  "2899": {
+   "c": "O",
+   "sightings": 1,
+   "of": 1
+  },
+  "2911": {
+   "c": "a",
+   "sightings": 3,
+   "of": 3
+  },
+  "2913": {
+   "c": "c",
+   "sightings": 3,
+   "of": 3
+  },
+  "2914": {
+   "c": "d",
+   "sightings": 2,
+   "of": 2
+  },
+  "2915": {
+   "c": "e",
+   "sightings": 9,
+   "of": 9
+  },
+  "2918": {
+   "c": "h",
+   "sightings": 1,
+   "of": 1
+  },
+  "2919": {
+   "c": "i",
+   "sightings": 6,
+   "of": 6
+  },
+  "2920": {
+   "c": "j",
+   "sightings": 1,
+   "of": 1
+  },
+  "2921": {
+   "c": "k",
+   "sightings": 4,
+   "of": 4
+  },
+  "2923": {
+   "c": "m",
+   "sightings": 6,
+   "of": 6
+  },
+  "2924": {
+   "c": "n",
+   "sightings": 5,
+   "of": 5
+  },
+  "2925": {
+   "c": "o",
+   "sightings": 5,
+   "of": 5
+  },
+  "2926": {
+   "c": "p",
+   "sightings": 5,
+   "of": 5
+  },
+  "2928": {
+   "c": "r",
+   "sightings": 2,
+   "of": 2
+  },
+  "2929": {
+   "c": "s",
+   "sightings": 6,
+   "of": 6
+  },
+  "2930": {
+   "c": "t",
+   "sightings": 6,
+   "of": 6
+  },
+  "2931": {
+   "c": "u",
+   "sightings": 2,
+   "of": 2
+  },
+  "2935": {
+   "c": "y",
+   "sightings": 2,
+   "of": 2
+  },
+  "3002": {
+   "c": "𝐴",
+   "sightings": 6,
+   "of": 6
+  },
+  "3004": {
+   "c": "𝐶",
+   "overruled": {
+    "c": "𝐵",
+    "sightings": 4,
+    "of": 4
+   },
+   "run": "MATHEMATICAL ITALIC from 3002"
+  },
+  "3006": {
+   "c": "𝐸",
+   "sightings": 4,
+   "of": 4
+  },
+  "3019": {
+   "c": "𝑅",
+   "sightings": 1,
+   "of": 1
+  },
+  "3028": {
+   "c": "𝑎",
+   "sightings": 5,
+   "of": 5
+  },
+  "3029": {
+   "c": "𝑏",
+   "sightings": 5,
+   "of": 5
+  },
+  "3030": {
+   "c": "𝑐",
+   "overruled": {
+    "c": "𝑏",
+    "sightings": 1,
+    "of": 1
+   },
+   "run": "MATHEMATICAL ITALIC from 3002"
+  },
+  "3031": {
+   "c": "𝑑",
+   "sightings": 1,
+   "of": 1
+  },
+  "3036": {
+   "c": "𝑖",
+   "overruled": {
+    "c": "𝑐",
+    "sightings": 1,
+    "of": 1
+   },
+   "run": "MATHEMATICAL ITALIC from 3002"
+  },
+  "3039": {
+   "c": "𝑙",
+   "overruled": {
+    "c": "𝑏",
+    "sightings": 1,
+    "of": 1
+   },
+   "run": "MATHEMATICAL ITALIC from 3002"
+  },
+  "3040": {
+   "c": "𝑚",
+   "overruled": {
+    "c": "𝑡",
+    "sightings": 1,
+    "of": 1
+   },
+   "run": "MATHEMATICAL ITALIC from 3002"
+  },
+  "3041": {
+   "c": "𝑛",
+   "sightings": 1,
+   "of": 1
+  },
+  "3042": {
+   "c": "𝑜",
+   "sightings": 4,
+   "of": 4
+  },
+  "3048": {
+   "c": "𝑢",
+   "sightings": 1,
+   "of": 1
+  },
+  "3050": {
+   "c": "𝑤",
+   "sightings": 1,
+   "of": 1
+  },
+  "3051": {
+   "c": "𝑥",
+   "sightings": 23,
+   "of": 27
+  },
+  "3087": {
+   "c": "𝜃",
+   "sightings": 2,
+   "of": 2
+  },
+  "3095": {
+   "c": "𝜋",
+   "sightings": 5,
+   "of": 5
+  },
+  "3117": {
+   "c": "1",
+   "sightings": 2,
+   "of": 2
+  },
+  "3118": {
+   "c": "2",
+   "sightings": 6,
+   "of": 6
+  },
+  "3119": {
+   "c": "3",
+   "sightings": 4,
+   "of": 4
+  },
+  "3121": {
+   "c": "5",
+   "sightings": 1,
+   "of": 1
+  },
+  "3122": {
+   "c": "6",
+   "sightings": 1,
+   "of": 1
+  },
+  "3397": {
+   "c": "+",
+   "sightings": 508,
+   "of": 508
+  },
+  "3398": {
+   "c": "−",
+   "sightings": 497,
+   "of": 497
+  },
+  "3399": {
+   "c": "±",
+   "sightings": 24,
+   "of": 24
+  },
+  "3400": {
+   "c": "×",
+   "sightings": 237,
+   "of": 237
+  },
+  "3401": {
+   "c": "·",
+   "sightings": 10,
+   "of": 10
+  },
+  "3402": {
+   "c": "÷",
+   "sightings": 27,
+   "of": 27
+  },
+  "3404": {
+   "c": "=",
+   "sightings": 1314,
+   "of": 1314
+  },
+  "3405": {
+   "c": "≠",
+   "sightings": 6,
+   "of": 6
+  },
+  "3406": {
+   "c": "≈",
+   "sightings": 2,
+   "of": 2
+  },
+  "3407": {
+   "c": "<",
+   "sightings": 6,
+   "of": 6
+  },
+  "3408": {
+   "c": ">",
+   "sightings": 5,
+   "of": 5
+  },
+  "3409": {
+   "c": "≤",
+   "sightings": 20,
+   "of": 20
+  },
+  "3410": {
+   "c": "≥",
+   "sightings": 2,
+   "of": 2
+  },
+  "4593": {
+   "c": "′",
+   "sightings": 1,
+   "of": 1
+  },
+  "4662": {
+   "c": "̇",
+   "sightings": 4,
+   "of": 4
+  },
+  "4666": {
+   "c": "(",
+   "sightings": 471,
+   "of": 471
+  },
+  "4667": {
+   "c": ")",
+   "sightings": 470,
+   "of": 470
+  },
+  "4668": {
+   "c": "{",
+   "sightings": 8,
+   "of": 8
+  },
+  "4669": {
+   "c": "}",
+   "sightings": 8,
+   "of": 8
+  },
+  "4670": {
+   "c": "[",
+   "sightings": 91,
+   "of": 91
+  },
+  "4671": {
+   "c": "]",
+   "sightings": 89,
+   "of": 89
+  },
+  "1818": {
+   "c": "𝐫",
+   "inferred": "MATHEMATICAL BOLD run from 1775",
+   "sightings": {}
+  },
+  "1843": {
+   "c": "𝑄",
+   "inferred": "MATHEMATICAL ITALIC run from 1827",
+   "sightings": {
+    "𝑃": 3,
+    "𝑄": 11
+   }
+  },
+  "1857": {
+   "c": "𝑒",
+   "inferred": "MATHEMATICAL ITALIC run from 1827",
+   "sightings": {}
+  },
+  "1873": {
+   "c": "𝑢",
+   "inferred": "MATHEMATICAL ITALIC run from 1827",
+   "sightings": {}
+  },
+  "1874": {
+   "c": "𝑣",
+   "inferred": "MATHEMATICAL ITALIC run from 1827",
+   "sightings": {}
+  },
+  "3003": {
+   "c": "𝐵",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {
+    "𝐵": 6,
+    "𝐴": 2
+   }
+  },
+  "3005": {
+   "c": "𝐷",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3008": {
+   "c": "𝐺",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3011": {
+   "c": "𝐽",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3032": {
+   "c": "𝑒",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {
+    "𝑐": 1,
+    "𝑑": 1
+   }
+  },
+  "3035": {
+   "c": "ℎ",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3038": {
+   "c": "𝑘",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3043": {
+   "c": "𝑝",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3044": {
+   "c": "𝑞",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3045": {
+   "c": "𝑟",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3046": {
+   "c": "𝑠",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {}
+  },
+  "3047": {
+   "c": "𝑡",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {
+    "𝑡": 2,
+    "𝑑": 1
+   }
+  },
+  "3052": {
+   "c": "𝑦",
+   "inferred": "MATHEMATICAL ITALIC run from 3002",
+   "sightings": {
+    "𝑐": 6,
+    "𝑦": 2
+   }
+  },
+  "2777": {
+   "c": "𝟎",
+   "inferred": "MATHEMATICAL BOLD DIGIT run from 2777",
+   "sightings": {
+    "𝟏": 5,
+    "𝟎": 7,
+    "𝟑": 1,
+    "𝟔": 2
+   }
+  },
+  "2779": {
+   "c": "𝟐",
+   "inferred": "MATHEMATICAL BOLD DIGIT run from 2777",
+   "sightings": {
+    "𝟐": 18,
+    "𝑹": 8
+   }
+  },
+  "2781": {
+   "c": "𝟒",
+   "inferred": "MATHEMATICAL BOLD DIGIT run from 2777",
+   "sightings": {
+    "𝟒": 7,
+    "𝟏": 2,
+    "𝑹": 3
+   }
+  },
+  "2782": {
+   "c": "𝟓",
+   "inferred": "MATHEMATICAL BOLD DIGIT run from 2777",
+   "sightings": {
+    "𝟓": 11,
+    "𝑹": 4
+   }
+  },
+  "4672": {
+   "c": "(",
+   "readOffPrint": "the 4672='(' 4673=')' bracket run (Leaving Cert derive_glyphs.py NEIGHBOUR); printed as the opening bracket before a fraction, 2025 HL scheme p11 and 2025 OL scheme p19"
+  },
+  "4673": {
+   "c": ")",
+   "readOffPrint": "same run; printed as the closing bracket after the fraction on the same lines"
+  },
+  "4674": {
+   "c": "[",
+   "readOffPrint": "follows 4673=')' in the bracket run (Leaving Cert derive_glyphs.py); printed as the opening square bracket before 14/21 + 15/21, 2022 OL scheme p13 Q10(a)"
+  },
+  "4675": {
+   "c": "]",
+   "readOffPrint": "same run; printed as the closing square bracket after 15/21 on the same line"
+  },
+  "3120": {
+   "c": "4",
+   "readOffPrint": "the small-digit run 3117..3122 derives as 1, 2, 3, ?, 5, 6; printed as the 4 of 14/21 in the High Partial Credit row of 2022 OL scheme p13 Q10(a)"
+  },
+  "3123": {
+   "c": "7",
+   "readOffPrint": "next in the small-digit run 3117..3122 (1..6); printed as the 7 of 5^7 x 25^3, 2023 HL paper p17 Q9(c)"
+  }
+ },
+ "doubtful": {}
+}

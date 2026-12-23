@@ -6,7 +6,14 @@ import type { FrenchAllocation, FrenchAnswerRow, FrenchCriterion, SecRubricCard 
 const RUBRIC_LANGUAGE: Record<string, string> = {
   french: 'French', spanish: 'Spanish', german: 'German', music: 'Music', polish: 'Polish',
   italian: 'Italian', portuguese: 'Portuguese', lithuanian: 'Lithuanian', arabic: 'Arabic',
-  'hebrew-studies': 'Hebrew Studies', 'mandarin-chinese': 'Mandarin Chinese',
+  'hebrew-studies': 'Hebrew Studies', 'mandarin-chinese': 'Mandarin Chinese', 'jc-english': 'English',
+  'jc-irish': 'Irish',
+  'jc-french': 'French',
+  'jc-german': 'German',
+  'jc-spanish': 'Spanish',
+  'jc-italian': 'Italian',
+  'jc-music': 'Music',
+  'jc-religious-education': 'Religious Education',
 };
 export const rubricLanguage = (subjectId: string): string => RUBRIC_LANGUAGE[subjectId] ?? 'French';
 
