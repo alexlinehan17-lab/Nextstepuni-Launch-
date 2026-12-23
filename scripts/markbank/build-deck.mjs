@@ -34,6 +34,7 @@ import { resolvePaperFileid, resolveIndexedPaperFileid, resolveCompanionFileid, 
 import { normalise, comparableScheme, comparableSchemeWithCells, comparableSchemeWithoutRangeLines, claimMatches, rangeLabelFault } from './schemeText.mjs';
 import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from './businessStudiesScheme.mjs';
 import { woodTechnologyTickRowTraces } from './woodTechnologyScheme.mjs';
+import { irishPictureTickTraces } from './jcIrishScheme.mjs';
 import { bandsCoverFault } from './gridBands.mjs';
 import { optionCapFor, MAX_LONG_OPTION_ROWS } from './optionCap.mjs';
 import { isContentFreeRow } from './contentFree.mjs';
@@ -2639,9 +2640,12 @@ for (const c of cards) {
       // contiguous. For jc-irish only, a point also traces in the scheme with
       // its printed mark notes ("6 mharc") lifted out. A Junior Cycle Wood
       // Technology tick answer the scheme prints only in its ticked picture
-      // traces by that subject's own rule (woodTechnologyScheme.mjs).
+      // traces by that subject's own rule (woodTechnologyScheme.mjs). A Junior
+      // Cycle Irish ticked picture the paper numbers nowhere traces by
+      // jcIrishScheme.mjs.
       if (!claimMatches(scheme, claim) && !businessStudiesRowTraces(SUBJECT_ID, scheme, c, r, claim)
         && !woodTechnologyTickRowTraces(SUBJECT_ID, c, r, claim, c.figureKey ? figureRecord(c.figureKey) : null)
+        && !irishPictureTickTraces(SUBJECT_ID, scheme, c, r)
         && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
         && !(SUBJECT_ID === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
         untraceable.push(claim);

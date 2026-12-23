@@ -16,8 +16,16 @@ Outputs:
 
 Gates (the build refuses, never repairs): every question word, choice, title and acknowledgement is the paper's
 text layer; every row, option, guidance line, band descriptor and note is the scheme's; each question's cards
-add up to the marks the paper prints for it; every census leaf outside Roinn A (listening, which waits for
-recordings) is on exactly one card.
+add up to the marks the paper prints for it; every census leaf is on exactly one card, but for Roinn A (listening)
+in a sitting whose spec names no recording, where its parts are counted as waiting.
+
+Listening (Roinn A, Ceisteanna 1-3, from 2026: LISTENING.md in the lanes folder): a sitting whose spec has
+"listening": {"recording": <SEC file>, "title": [pieces]} cards every listening part like any other and gives each
+card audioMaterial naming that one recording (Higher and Ordinary share it) by its SEC address; nothing is fetched.
+The label is the paper's "Ceist N" and, in a Ceist heard in míreanna, its "Mír N", so the card says which part to
+play. The printed play-count paragraph is left off (no part needs it to be answered). A picture the scheme only
+ticks, unnumbered on the paper, is named by its place ("Fourth picture from the left"): the only words on a card
+that are neither the paper's nor the scheme's, fixed by OWN_PLACE and gated.
 """
 import json
 import os
@@ -40,7 +48,11 @@ SITTINGS = os.path.join(HERE, 'jc_irish_sittings.json')
 LEVEL_WORD = {'higher': 'Higher', 'ordinary': 'Ordinary'}
 REVIEWED_AT = '2026-12-15'
 MANGLED = re.compile('[\u0180-\u024f\ufb00-\ufb06\uf000-\uf0ff\ufffd]')
-LISTENING = {1, 2, 3}  # Roinn A, Cluastuiscint: no recording is hosted yet
+LISTENING = {1, 2, 3}  # Roinn A, Cluastuiscint: carded where the sitting's spec names its recording
+RECORDING = re.compile(r'JC001ZLP\d{3}IV\.mp3')  # the one Irish recording a sitting has (jc/recordings/targets.json)
+AUDIO_NOTE = ('Official Higher and Ordinary Level recording (one recording for the whole listening test). '
+              'Play the part named on the card.')
+OWN_PLACE = re.compile(r'(First|Second|Third|Fourth) picture from the left')  # 2026 OL Q1(a): the paper numbers no picture
 PRESENT = {
     'source-text': 'The printed material this question is about, exactly as the examination set it, cut where the questions begin.',
     'source-illustration': 'The pictures this question asks about, as the examination printed them.',
@@ -204,6 +216,14 @@ def build(year):
             'presentationNote': PRESENT[s['kind']],
         }
 
+    listen = spec.get('listening')
+    waits = set() if listen else LISTENING
+    audio_title = None
+    if listen:
+        if not RECORDING.fullmatch(listen['recording']):
+            refusals.append(f"{year}: {listen['recording']!r} is not an Irish listening recording")
+        for level in ('higher', 'ordinary'):
+            audio_title = ' · '.join(lifted(t, level, 'paper', f'{year} recording title') for t in listen['title'])
     covered = {}
     marks_by_q = {}
     concepts = {}
@@ -246,11 +266,30 @@ def build(year):
             card['stem'] = stem
         if c.get('source'):
             card['sourceMaterial'] = source_material(c['source'], cid)
+        if n in LISTENING:
+            if not listen:
+                refusals.append(f'{cid}: a listening card in a sitting that names no recording')
+            else:
+                label = [f'Ceist {n}'] + ([c['mir']] if c.get('mir') else [])
+                label = ' · '.join(lifted(x, level, 'paper', f'{cid} recording label') for x in label)
+                url = f"https://www.examinations.ie/archive/exampapers/{year}/{listen['recording']}"
+                card['audioMaterial'] = {'kind': 'source-audio', 'label': label, 'title': audio_title,
+                                         'playbackUrl': url, 'secFileid': listen['recording'], 'canonicalUrl': url,
+                                         'attribution': '© State Examinations Commission.',
+                                         'presentationNote': AUDIO_NOTE}
+        elif c.get('mir'):
+            refusals.append(f'{cid}: a Mír outside the listening section')
         if c['kind'] == 'question':
             rows = []
             for i, r in enumerate(c['rows'], 1):
                 rid = f'{address}-{i}'
-                if r['t'] == 'point':
+                if r['t'] == 'point' and r.get('place'):
+                    # The scheme ticks one of a row of pictures the paper numbers nowhere (2026 OL Q1(a)): the
+                    # picture is named by its place, in the fixed wording, and the tick is read from the page.
+                    if not OWN_PLACE.fullmatch(r['place']) or not c.get('tick') or not c.get('source'):
+                        refusals.append(f"{cid}: {r['place']!r} is not the fixed wording for a ticked, cut picture")
+                    rows.append({'id': rid, 'kind': 'point', 'verbatim': r['place'], 'marks': r['m']})
+                elif r['t'] == 'point':
                     # v is the scheme's answer as printed, or a list of its pieces when the scheme welds a
                     # mark note into the middle of it (2022 Higher Q4(a)); each piece is lifted on its own.
                     v = lifted(r['v'], level, 'scheme', f'{cid} row')
@@ -369,18 +408,18 @@ def build(year):
         cards.append(card)
         tagged = qtags.setdefault((level, n), [])
         tagged.append((card['topicId'], (card.get('additionalTopicIds') or [None])[0]))
-    # --- census reconcile: every printed ask outside the listening section on exactly one card
+    # --- census reconcile: every printed ask on exactly one card (listening too, once its recording is named)
     waiting = []
     for level in ('higher', 'ordinary'):
         census = texts[level]['census']
         for q in census['questions']:
-            if q['n'] in LISTENING:
+            if q['n'] in waits:
                 waiting += [(level, q['n'], p) for p in q['parts'] or [None]]
                 continue
             if marks_by_q.get((level, q['n'])) != q['marks']:
                 refusals.append(f"{level} Q{q['n']}: cards add to {marks_by_q.get((level, q['n']))}, the paper prints {q['marks']}")
         for leaf in census['leaves']:
-            if leaf['q'] in LISTENING:
+            if leaf['q'] in waits:
                 continue
             got = covered.pop((level, leaf['q'], leaf['label']), [])
             if len(got) != 1:

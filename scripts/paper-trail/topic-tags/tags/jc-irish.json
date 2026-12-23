@@ -8,6 +8,18 @@
   "paperKey": "single",
   "q": [
    {
+    "n": "1",
+    "primary": "jc-irish-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-irish-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-irish-0-0"
+   },
+   {
     "n": "4",
     "primary": "jc-irish-0-1",
     "secondary": "jc-irish-0-3"
@@ -47,6 +59,18 @@
   "fileid": "JC001GLP000IV.pdf",
   "paperKey": "single",
   "q": [
+   {
+    "n": "1",
+    "primary": "jc-irish-0-0"
+   },
+   {
+    "n": "2",
+    "primary": "jc-irish-0-0"
+   },
+   {
+    "n": "3",
+    "primary": "jc-irish-0-0"
+   },
    {
     "n": "4",
     "primary": "jc-irish-0-1"

@@ -4,8 +4,10 @@
  */
 /* Junior Cycle Irish (T2): the Irish lane's deck, built from
  * scripts/markbank/authoring/jc_irish_sittings.json by jc_irish_cards.py and
- * build-deck. The listening questions (Roinn A, Questions 1 to 3) have no card
- * until their recordings are hosted; every other printed part has one. */
+ * build-deck. Every printed part has a card, but for the listening questions
+ * (Roinn A, Questions 1 to 3) of a sitting whose recording is not yet named:
+ * 2026's are carded (each card carries the SEC recording JC001ZLP017IV.mp3),
+ * 2022 to 2025's are not yet. */
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { inflateSync } from 'node:zlib';
@@ -14,6 +16,8 @@ import { CARDS as HIGHER } from '../components/MarkBank/cards/jc-irish/higher';
 import { CARDS as ORDINARY } from '../components/MarkBank/cards/jc-irish/ordinary';
 import PICTURES from '../components/MarkBank/cards/pictures/jc-irish.json';
 import { rubricLanguage } from '../components/MarkBank/frenchRubric';
+import { irishPictureTickTraces } from '../scripts/markbank/jcIrishScheme.mjs';
+import { normalise } from '../scripts/markbank/schemeText.mjs';
 
 type Card = (typeof HIGHER)[number] & Record<string, unknown>;
 type Criterion = { id: string; label: string; maxMarks: number; permittedMarks: number[]; bands?: { label: string; marks: number[] }[] };
@@ -52,7 +56,7 @@ function readPng(path: string) {
   return { width, height, gray };
 }
 
-// Per sitting: the cards at each level and the marks each Roinn B question prints on the paper.
+// Per sitting: the Roinn B cards at each level and the marks each Roinn B question prints on the paper.
 const SITTINGS = {
   2026: { higher: 18, ordinary: 24, hlMarks: { 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 } },
   2025: { higher: 19, ordinary: 25, hlMarks: { 4: 65, 5: 40, 6: 50, 7: 10, 8: 25, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 20, 6: 30, 7: 80, 8: 25, 9: 35 } },
@@ -62,16 +66,58 @@ const SITTINGS = {
 } as const;
 
 describe('Junior Cycle Irish', () => {
-  it('cards every Roinn B part at both levels and no listening part yet', () => {
+  it('cards every Roinn B part at both levels, and the listening parts of 2026 alone', () => {
+    const written = (cards: Card[]) => cards.filter(card => card.section === 'B');
     for (const [year, want] of Object.entries(SITTINGS)) {
-      expect(sitting(HIGHER as Card[], Number(year)), year).toHaveLength(want.higher);
-      expect(sitting(ORDINARY as Card[], Number(year)), year).toHaveLength(want.ordinary);
+      expect(written(sitting(HIGHER as Card[], Number(year))), year).toHaveLength(want.higher);
+      expect(written(sitting(ORDINARY as Card[], Number(year))), year).toHaveLength(want.ordinary);
     }
     expect([...new Set(all.map(card => card.year))].sort()).toEqual([2022, 2023, 2024, 2025, 2026]);
     for (const card of all) {
-      expect(card.section, card.id).toBe('B');
-      expect(question(card), card.id).toBeGreaterThanOrEqual(4);
+      if (card.section === 'B') expect(question(card), card.id).toBeGreaterThanOrEqual(4);
+      else expect([card.section, card.year, question(card) <= 3], card.id).toEqual(['A', 2026, true]);
     }
+  });
+
+  // Roinn A, Cluastuiscint, 2026 (the paper prints 45 marks at Higher, 60 at Ordinary): one card per printed part,
+  // and each carries the one recording both levels share, never a word of what is heard.
+  it('cards each 2026 listening part with its printed marks and the SEC recording', () => {
+    const listening = all.filter(card => card.section === 'A');
+    const parts = (cards: Card[]) => cards.filter(card => card.section === 'A').map(card => String(card.questionRef));
+    expect(parts(HIGHER as Card[])).toEqual(['Q1(a)', 'Q1(b)', 'Q1(c)', 'Q1(d)', 'Q2(a)', 'Q2(b)', 'Q2(c)',
+      'Q3(a)', 'Q3(b)', 'Q3(c)', 'Q3(d)', 'Q3(e)'].map(part => `2026 HL ${part}`));
+    expect(parts(ORDINARY as Card[])).toEqual(['Q1(a)', 'Q1(b)', 'Q1(c)', 'Q1(d)', 'Q2(a)', 'Q2(b)', 'Q2(c)', 'Q2(d)',
+      'Q3(a)', 'Q3(b)', 'Q3(c)', 'Q3(d)'].map(part => `2026 OL ${part}`));
+    const marks = (cards: Card[]) => cards.filter(card => card.section === 'A').reduce((sum, card) => sum + Number(card.totalMarks), 0);
+    expect([marks(HIGHER as Card[]), marks(ORDINARY as Card[])]).toEqual([45, 60]);
+    for (const card of listening) {
+      const audio = card.audioMaterial as Record<string, string>;
+      expect(audio.secFileid, card.id).toBe('JC001ZLP017IV.mp3');
+      expect(audio.canonicalUrl, card.id).toBe('https://www.examinations.ie/archive/exampapers/2026/JC001ZLP017IV.mp3');
+      expect(audio.label, card.id).toMatch(/^Ceist [123]( · Mír [12])?$/);
+      expect(card.topicId, card.id).toBe('jc-irish-0-0');
+      expect(JSON.stringify(card), card.id).not.toMatch(/T[ée]ipscript/i);
+    }
+    // The one picture-tick part: the scheme ticks the fourth picture, so the card names it by its place.
+    const tick = all.find(card => card.id === 'jc-irish-2026-ol-q1-a')!;
+    expect((tick.rows as { verbatim: string }[]).map(row => row.verbatim)).toEqual(['Fourth picture from the left']);
+    expect((tick.sourceMaterial as { kind: string }).kind).toBe('source-illustration');
+  });
+
+  // build-deck and the bank's provenance check read this one rule (scripts/markbank/jcIrishScheme.mjs): the place
+  // wording traces only on a jc-irish card that carries the pictures and the tick gate, where the scheme prints the
+  // card's question followed by this row's marks.
+  it('traces a ticked picture by its place only where the scheme prints the question and its marks', () => {
+    const tick = all.find(card => card.id === 'jc-irish-2026-ol-q1-a')!;
+    const row = (tick.rows as { kind: string; verbatim: string; marks: number }[])[0];
+    const scheme = normalise(`Ceist 1 ${tick.questionText} √= 5 mharc (b) Cá bhfuil an ...`);
+    expect(irishPictureTickTraces('jc-irish', scheme, tick, row)).toBe(true);
+    expect(irishPictureTickTraces('irish', scheme, tick, row)).toBe(false);
+    expect(irishPictureTickTraces('jc-irish', scheme, tick, { ...row, marks: 3 })).toBe(false);
+    expect(irishPictureTickTraces('jc-irish', scheme, tick, { ...row, verbatim: 'An caife' })).toBe(false);
+    expect(irishPictureTickTraces('jc-irish', scheme, { ...tick, qa: { gates: ['paper-text-lift'] } }, row)).toBe(false);
+    expect(irishPictureTickTraces('jc-irish', scheme, { ...tick, sourceMaterial: undefined }, row)).toBe(false);
+    expect(irishPictureTickTraces('jc-irish', normalise(`${tick.questionText} (b)`), tick, row)).toBe(false);
   });
 
   it('opens each card on its own Irish-version paper', () => {
@@ -80,7 +126,7 @@ describe('Junior Cycle Irish', () => {
   });
 
   it('adds up, question by question, to the marks the paper prints for Roinn B', () => {
-    const byQuestion = (cards: Card[]) => cards.reduce<Record<number, number>>((sum, card) => {
+    const byQuestion = (cards: Card[]) => cards.filter(card => card.section === 'B').reduce<Record<number, number>>((sum, card) => {
       sum[question(card)] = (sum[question(card)] ?? 0) + Number(card.totalMarks);
       return sum;
     }, {});
@@ -240,7 +286,8 @@ describe('Junior Cycle Irish', () => {
 
   it('draws on the card the pictures a question asks about', () => {
     expect(Object.keys(PICTURES.cards).sort())
-      .toEqual(['2022', '2023', '2024', '2025', '2026'].flatMap(year => ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`)));
+      .toEqual(['2022', '2023', '2024', '2025', '2026'].flatMap(year => ['hl-q6', 'ol-q8-a', 'ol-q8-b', 'ol-q9'].map(id => `jc-irish-${year}-${id}`))
+        .concat('jc-irish-2026-ol-q1-a').sort());
   });
 
   // Desk rule (15 Dec 2026): a picture ends on white paper with its last line whole. The Mark Bank cards draw their
