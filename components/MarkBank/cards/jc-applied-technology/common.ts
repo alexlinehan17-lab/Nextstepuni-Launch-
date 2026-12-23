@@ -5400,4 +5400,1625 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The picture as the examination printed it, with its labels."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-a-i", topicId: "jc-applied-technology-3-6", conceptId: "jc-applied-technology-lego-popular-features",
+    section: "Q1", questionRef: "2023 CL Q1(a)(i)",
+    stem: "Lego™ is one of the most successful toy manufacturing companies in the world.",
+    questionText: "Name two features of Lego products which make them popular toys.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "feature", kind: "anyN", verbatim: "Feature", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Easy to connect parts (snap together)","encourages creativity","possible to make many models from 1 kit","educational","spatial awareness","durable plastic parts","colourful","strong","lightweight","precise","reusable"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Lego toy truck",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6048,
+                            0.0665,
+                            0.8938,
+                            0.2019
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-a-ii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-thermoplastic-meaning",
+    section: "Q1", questionRef: "2023 CL Q1(a)(ii)",
+    stem: "Lego™ is one of the most successful toy manufacturing companies in the world.",
+    questionText: "Lego bricks are made from ABS thermoplastic.\nExplain the term thermoplastic.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "plastic-can-be-reshaped", kind: "criterion", verbatim: "Plastic can be reshaped", marks: 1, contextNote: "(reformed by heat /repeatedly)" },
+    { id: "heating", kind: "criterion", verbatim: "by heating", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Lego bricks",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.5981,
+                            0.3515,
+                            0.9123,
+                            0.4893
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-a-iii", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-automation-advantage",
+    section: "Q1", questionRef: "2023 CL Q1(a)(iii)",
+    stem: "Lego™ is one of the most successful toy manufacturing companies in the world.",
+    questionText: "Many Lego products are manufactured using automated systems.\nState one advantage of the use of automation in this type of industry.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Manufacture of large numbers of same part ( to same standard)","safety ref.","non stop production (no breaks)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Automated manufacturing",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6115,
+                            0.5178,
+                            0.9123,
+                            0.6936
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-a-iv", topicId: "jc-applied-technology-3-5", conceptId: "jc-applied-technology-recycled-plastic-reason",
+    section: "Q1", questionRef: "2023 CL Q1(a)(iv)",
+    stem: "Lego™ is one of the most successful toy manufacturing companies in the world.",
+    questionText: "Lego use a percentage of recycled plastic as raw material.\nState one reason why this is important.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Environmentally friendly","Lowers cost","sustainable"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Recycled plastic",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6115,
+                            0.7257,
+                            0.9106,
+                            0.886
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-b-i", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-wood-for-toys",
+    section: "Q1", questionRef: "2023 CL Q1(b)(i)",
+    questionText: "State two advantages of using wood as a raw material for toy making.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Renewable (sustainable) material","low cost material","Easy to work","attractive finish","non-toxic","durable","natural","can be customised"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Wooden toy",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.5494,
+                            0.0641,
+                            0.919,
+                            0.2815
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-b-ii-iii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-making-front-panel",
+    section: "Q1", questionRef: "2023 CL Q1(b)(ii)–(iii)",
+    stem: "A student design for a toy articulated truck (tractor and trailer) is shown.\nThe tractor unit is powered using two gearbox motors and has two LEDs for headlights.",
+    questionText: "(ii) Name a suitable manufactured board from which to make the front panel.\n(iii) Using notes and sketches, describe how you would make the front panel from a square piece of your selected material.\nName any tools and machines used.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "manuf-board", kind: "anyN", verbatim: "Manuf board", marks: 1, contextNote: "(Chipboard = 0)", group: {"claimMax":1,"perOption":1,"options":["MDF","Plywood"]} },
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 1 },
+    { id: "2-x-appropriate-tools", kind: "criterion", verbatim: "2 x appropriate tools/machines named", marks: 2, permittedMarks: [0,1,2] },
+    { id: "1-process-described", kind: "criterion", verbatim: "1 process described", marks: 1, contextNote: "(Alt: 2 process 2 x 2mks & 1 tool 1 mk)" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Student design for a toy articulated truck",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.4469,
+                            0.2886,
+                            0.9223,
+                            0.5012
+                      ],
+                      "h": [
+                            [
+                                  0.4435,
+                                  0.4489,
+                                  0.6384,
+                                  0.4857
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Front panel",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.0974,
+                                  0.5701,
+                                  0.3142,
+                                  0.8836
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-c-i", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-tractor-elevation",
+    section: "Q1", questionRef: "2023 CL Q1(c)(i)",
+    questionText: "In the space opposite sketch a well proportioned elevation of the tractor unit viewed in the direction of the arrow shown below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "body-model-shown-correctly", kind: "criterion", verbatim: "Body of model shown correctly in elevation", marks: 1 },
+    { id: "2-wheels-shown-correctly", kind: "criterion", verbatim: "2 wheels shown correctly in given elevation", marks: 1 },
+    { id: "parts-proportion", kind: "criterion", verbatim: "Parts in proportion", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Tractor unit, with the direction of the elevation",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.0857,
+                            0.1758,
+                            0.4183,
+                            0.367
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-c-ii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-preparing-wood-for-lacquer",
+    section: "Q1", questionRef: "2023 CL Q1(c)(ii)",
+    questionText: "The chassis of the tractor unit was finished with a clear lacquer.\nDescribe the process necessary to prepare the wood before applying the lacquer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "sanding-paper-block-sander", kind: "criterion", verbatim: "sanding (paper / block / sander)", marks: 1, contextNote: "(steel wool / file = 0)" },
+    { id: "dust-removal-white-spirit", kind: "criterion", verbatim: "Dust removal, white spirit", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Chassis",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5343,
+                            0.3907,
+                            0.9139,
+                            0.62
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-c-iii", topicId: "jc-applied-technology-1-11", conceptId: "jc-applied-technology-spray-booth",
+    section: "Q1", questionRef: "2023 CL Q1(c)(iii)",
+    questionText: "The lacquer is to be applied using an aerosol spray can.\nExplain why a spray booth should be used when carrying out this process.\nName one other precaution which should be taken for this process.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "reason-using-spray-booth", kind: "anyN", verbatim: "Reason for using a spray booth", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["fumes removed safely","Contain spray paint to local area"]} },
+    { id: "precaution", kind: "anyN", verbatim: "Precaution", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Wear mask","no flames","turn on extractor"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Spray booth",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.6317,
+                            0.6615,
+                            0.9089,
+                            0.8836
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-d-i", topicId: "jc-applied-technology-2-3", conceptId: "jc-applied-technology-led-letters",
+    section: "Q1", questionRef: "2023 CL Q1(d)(i)",
+    stem: "A view of one of the LED truck headlights is shown.",
+    questionText: "What do the letters LED stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "l-light", kind: "criterion", verbatim: "L: Light", marks: 1 },
+    { id: "e-emitting", kind: "criterion", verbatim: "E: Emitting", marks: 1 },
+    { id: "d-diode", kind: "criterion", verbatim: "D: Diode", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "LED headlight",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.7896,
+                            0.0641,
+                            0.8904,
+                            0.2779
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-d-ii", topicId: "jc-applied-technology-2-3", conceptId: "jc-applied-technology-led-anode",
+    section: "Q1", questionRef: "2023 CL Q1(d)(ii)",
+    stem: "A view of one of the LED truck headlights is shown.",
+    questionText: "Place a tick (✓) in the appropriate box to indicate which leg of the LED is the anode (positive leg).\nShort Leg\nLong Leg",
+    questionChoices: ["Short Leg","Long Leg"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "long-leg", kind: "criterion", verbatim: "Long Leg", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "LED headlight",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.7896,
+                            0.0641,
+                            0.8904,
+                            0.2779
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-d-iii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-led-clip",
+    section: "Q1", questionRef: "2023 CL Q1(d)(iii)",
+    questionText: "Explain why it is best practice to use an LED clip when inserting an LED into the front panel of the truck.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "explain", kind: "anyN", verbatim: "Explain", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Prevent damage to LED","aesthetics","hold LED in place","looks good","prevent ‘short’ on metallic surface"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "LED clip",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.6821,
+                            0.2945,
+                            0.9005,
+                            0.4715
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-d-iv", topicId: "jc-applied-technology-2-1", conceptId: "jc-applied-technology-gear-ratio-meaning",
+    section: "Q1", questionRef: "2023 CL Q1(d)(iv)",
+    questionText: "The underside of the tractor unit is shown.\nTwo gearbox motors, each with a gear ratio of 100:1, power the tractor unit.\nExplain what is meant by a gear ratio of 100:1.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "explain", kind: "anyN", verbatim: "Explain", marks: 2, group: {"claimMax":1,"perOption":2,"options":["100 turns of motor = 1 turn of axle","wheel turns 100 times slower","VR (1:100 or 1/100)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Underside of the tractor unit",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.5309,
+                            0.4679,
+                            0.9139,
+                            0.7233
+                      ],
+                      "h": [
+                            [
+                                  0.4805,
+                                  0.481,
+                                  0.5796,
+                                  0.5558
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-d-v", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-motors-need-gearboxes",
+    section: "Q1", questionRef: "2023 CL Q1(d)(v)",
+    questionText: "Explain why DC motors, without gearboxes, would not be suitable to power the truck.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "explain", kind: "anyN", verbatim: "Explain", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Wheels turn too fast","insufficient torque","vehicle will not move","control difficult"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-e-i", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-hexagonal-coupling",
+    section: "Q1", questionRef: "2023 CL Q1(e)(i)",
+    questionText: "A brass hexagonal coupling is used to connect the gearbox shaft to the wheel.\nExplain why a hexagonal profile is used for this purpose.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "explain", kind: "anyN", verbatim: "Explain", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["enhanced grip on wheel/hub","no slippage","easy to remove wheel","positive drive"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Wheel drive assembly",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.4839,
+                            0.0713,
+                            0.9139,
+                            0.2577
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-e-ii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-plastic-disc",
+    section: "Q1", questionRef: "2023 CL Q1(e)(ii)",
+    questionText: "A plastic disc is used where the tractor and trailer units are connected.\nGive one reason for using this plastic disc.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Reduce friction between trailer/tractor","allow trailer to move independently","Prevent wear on wood"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Plastic disc",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.5208,
+                            0.2625,
+                            0.9139,
+                            0.4917
+                      ],
+                      "h": [
+                            [
+                                  0.5175,
+                                  0.329,
+                                  0.5393,
+                                  0.348
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-e-iii", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-pneumatic-tyres",
+    section: "Q1", questionRef: "2023 CL Q1(e)(iii)",
+    questionText: "Wheels of commercial trucks use pneumatic tyres.\nExplain the term pneumatic and give one advantage of using pneumatic tyres.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "pneumatic", kind: "anyN", verbatim: "Pneumatic", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Air filled / inflated / powered","compressed air"]} },
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Air filled tyres allow smoother driving","better traction with surface","lighter than solid tyre"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Pneumatic tyres",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.5595,
+                            0.5095,
+                            0.9089,
+                            0.7518
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q1-e-iv", topicId: "jc-applied-technology-1-2", conceptId: "jc-applied-technology-many-wheels",
+    section: "Q1", questionRef: "2023 CL Q1(e)(iv)",
+    questionText: "State one reason why trucks have a large number of wheels.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Distribute the load over large area & less pressure on road","grip"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Commercial truck",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.5578,
+                            0.7601,
+                            0.9106,
+                            0.8884
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-a-i", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-digital-movie-technology",
+    section: "Q2", questionRef: "2023 CL Q2(a)(i)",
+    stem: "Modern movie production uses a wide variety of technologies in producing and distributing the film.",
+    questionText: "Describe two ways in which digital technologies are used in the movie industry.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "anyN", kind: "anyN", verbatim: "Describe", marks: 4, contextNote: "Any valid digital output medium.", openList: true, group: {"claimMax":2,"perOption":2,"options":["digital capture (cameras)","digital manipulation of image (green screen)","special effects","CGI","movie released as digital image (mp4/AVI/DVD/on-line (streaming) )"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Movie production",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.5645,
+                            0.0618,
+                            0.9123,
+                            0.2494
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-a-ii", topicId: "jc-applied-technology-1-1", conceptId: "jc-applied-technology-camera-dolly-smooth",
+    section: "Q2", questionRef: "2023 CL Q2(a)(ii)",
+    stem: "Modern movie production uses a wide variety of technologies in producing and distributing the film.",
+    questionText: "Camera dollies are used in movie production to provide a smooth movement over an uneven surface.\nSuggest one design feature of a camera dolly which makes this possible.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "design-feature", kind: "anyN", verbatim: "Design feature", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Legs adjustable to make a level track","slow motorised movement","wheels on rails","‘Gimbal’ to stabilise camera","roller bearings"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Camera dolly",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.5981,
+                            0.3884,
+                            0.9375,
+                            0.6295
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-a-iii", topicId: "jc-applied-technology-1-1", conceptId: "jc-applied-technology-triangulated-truss",
+    section: "Q2", questionRef: "2023 CL Q2(a)(iii)",
+    stem: "Modern movie production uses a wide variety of technologies in producing and distributing the film.",
+    questionText: "The image shows a ceiling mounted dolly.\nThe track is a triangulated-truss type structure.\nWhy is the truss triangulated?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Triangles allow maximum strength for minimum weight / structure","Stronger","will not distort","rigid"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Overhead trussed camera dolly",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.5359,
+                            0.6556,
+                            0.9123,
+                            0.8895
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-b-i", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-dolly-hardwood",
+    section: "Q2", questionRef: "2023 CL Q2(b)(i)",
+    stem: "A camera dolly for a smart phone is shown.\nA phone is secured by the clamp on the slider.\nUsing a DPDT switch and lead screw mechanism the slider can be moved to the left or right while the phone is recording.",
+    questionText: "Name a suitable hardwood for the wooden parts of the dolly and state one property of your chosen hardwood.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "hardwood-named", kind: "criterion", verbatim: "Hardwood: Named", marks: 2 },
+    { id: "property-appropriate-property", kind: "criterion", verbatim: "Property: Appropriate property", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Camera dolly for a smart phone",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.1378,
+                            0.0641,
+                            0.9139,
+                            0.3397
+                      ],
+                      "h": [
+                            [
+                                  0.1445,
+                                  0.266,
+                                  0.5763,
+                                  0.3183
+                            ],
+                            [
+                                  0.1445,
+                                  0.3183,
+                                  0.7073,
+                                  0.3373
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-b-ii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-attaching-plastic-base",
+    section: "Q2", questionRef: "2023 CL Q2(b)(ii)",
+    stem: "A camera dolly for a smart phone is shown.\nA phone is secured by the clamp on the slider.\nUsing a DPDT switch and lead screw mechanism the slider can be moved to the left or right while the phone is recording.",
+    questionText: "In the space below, explain using notes and sketches, how the plastic base of the gearbox housing could be attached to the two wooden sides.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "sketched", kind: "criterion", verbatim: "Sketched", marks: 2 },
+    { id: "1-appropriate-method-attachment", kind: "anyN", verbatim: "1 appropriate method of attachment", marks: 1, contextNote: "(nail only =0)", group: {"claimMax":1,"perOption":1,"options":["Drill & screw","drill & nail","glue","bracket"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Camera dolly for a smart phone",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.1378,
+                            0.0641,
+                            0.9139,
+                            0.3397
+                      ],
+                      "h": [
+                            [
+                                  0.1445,
+                                  0.266,
+                                  0.5763,
+                                  0.3183
+                            ],
+                            [
+                                  0.1445,
+                                  0.3183,
+                                  0.7073,
+                                  0.3373
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Plastic base",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.6855,
+                                  0.4774,
+                                  0.9089,
+                                  0.6295
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-b-iii", topicId: "jc-applied-technology-1-1", conceptId: "jc-applied-technology-shell-structures",
+    section: "Q2", questionRef: "2023 CL Q2(b)(iii)",
+    questionText: "The cover of the motor housing is classed as a shell structure.\nList two other examples of a shell structure in everyday use.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "example", kind: "anyN", verbatim: "Example", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Egg carton","helmet","basin","bowl","bucket","plastic bottle","tin can","vehicle (car, train, boat, plane) body"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Cover of the motor housing",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.7157,
+                            0.772,
+                            0.9106,
+                            0.8848
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-c-i", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-dolly-mechanism-name",
+    section: "Q2", questionRef: "2023 CL Q2(c)(i)",
+    stem: "The dolly movement is produced by a gearbox motor which drives the mechanism shown.",
+    questionText: "Name this mechanism.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "worm", kind: "criterion", verbatim: "Worm", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Gearbox motor and mechanism",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.4486,
+                            0.0499,
+                            0.9106,
+                            0.3456
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-c-ii", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-worm-advantage",
+    section: "Q2", questionRef: "2023 CL Q2(c)(ii)",
+    stem: "The dolly movement is produced by a gearbox motor which drives the mechanism shown.",
+    questionText: "State one advantage of using this mechanism for the dolly.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Speed reduction","no slippage","locks slider","high VR","compact","high torque","90 degree turn"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Gearbox motor and mechanism",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.4486,
+                            0.0499,
+                            0.9106,
+                            0.3456
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-c-iii-iv", topicId: "jc-applied-technology-2-1", conceptId: "jc-applied-technology-gear-and-slider-speed",
+    section: "Q2", questionRef: "2023 CL Q2(c)(iii)–(iv)",
+    stem: "The dolly movement is produced by a gearbox motor which drives the mechanism shown.",
+    questionText: "(iii) The output shaft of the gearbox rotates at 450 RPM.\nCalculate the rotational speed of the 15 toothed gear.\n(iv) Every rotation of the lead screw moves the slider a distance of 8 mm.\nUsing your answer from the previous question, calculate the linear speed of the slider in millimetres per second.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "30-rpm", kind: "criterion", verbatim: "30 RPM", marks: 2, contextNote: "450/15 = 30 RPM\nReasonable attempt : 1 mark", permittedMarks: [0,1,2] },
+    { id: "4-mm-second", kind: "criterion", verbatim: "4 mm/second", marks: 2, contextNote: "30 x 8 = 240 mm/minute\n240/60 = 4 mm/second\n(allow for previous incorrect answer in calculation)\nReasonable attempt : 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Gearbox motor and mechanism",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.4486,
+                            0.0499,
+                            0.9106,
+                            0.3456
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Slider, fixed nut and lead screw",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.4469,
+                                  0.5594,
+                                  0.9123,
+                                  0.8242
+                            ],
+                            "h": [
+                                  [
+                                        0.4452,
+                                        0.6924,
+                                        0.4637,
+                                        0.8254
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-d-i", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-housing-cover-development",
+    section: "Q2", questionRef: "2023 CL Q2(d)(i)",
+    questionText: "In the space provided, draw the development of the housing cover shown in 3D below.\nShow the position of all bend lines, holes, and the rectangular slot for the slide switch.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "5-panels-shown", kind: "criterion", verbatim: "5 panels shown", marks: 2 },
+    { id: "slot-shown-correctly", kind: "criterion", verbatim: "Slot shown correctly", marks: 1 },
+    { id: "holes-min-3-shown", kind: "criterion", verbatim: "Holes (min 3) shown correctly", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Housing cover in 3D",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.0991,
+                            0.1936,
+                            0.5023,
+                            0.4181
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2023-CL-scheme-q2-d-i",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2023-CL-scheme-q2-d-i.png",
+          "srcHash": "2cfebdf56beebcc8977f861d5f113734",
+          "alt": "The scheme’s development of the housing cover: a tall rectangle split by four dashed bend lines into five panels, with two holes near the top corners, two holes beside a rectangular slot in the middle panel, and two holes near the bottom corners. Its marks are printed above it: 5 panels shown 2 mk, Slot shown correctly 1 mk, Holes (min 3) shown correctly 1 mk.",
+          "attribution": "SEC Junior Cycle Applied Technology 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-d-ii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-transparent-cover-material",
+    section: "Q2", questionRef: "2023 CL Q2(d)(ii)",
+    questionText: "Name a suitable transparent material for this cover and give a reason for your choice.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "material-named", kind: "anyN", verbatim: "Material named", marks: 2, group: {"claimMax":1,"perOption":2,"options":["HIPS","ASA","PC","acrylic","perspex","thermoplastic"]} },
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, contextNote: "(Transparent = 0 )", group: {"claimMax":1,"perOption":2,"options":["thermoplastic","easy to shape / drill / finish / cut"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Housing cover in 3D",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.0991,
+                            0.1936,
+                            0.5023,
+                            0.4181
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-d-iii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-bending-the-cover",
+    section: "Q2", questionRef: "2023 CL Q2(d)(iii)",
+    questionText: "Name the machine used to bend this cover and describe the process of making one of the bends.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "machine", kind: "anyN", verbatim: "Machine name", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Heat bending machine","stripheater","line bender","oven"]} },
+    { id: "bending-process", kind: "anyN", verbatim: "Bending Process", marks: 2, group: {"claimMax":2,"perOption":1,"options":["marking out","heating and bending at marked lines","use of former to set bending angles"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Housing cover in 3D",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.0991,
+                            0.1936,
+                            0.5023,
+                            0.4181
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-e-i", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-phone-clamp",
+    section: "Q2", questionRef: "2023 CL Q2(e)(i)",
+    questionText: "Describe, using the named parts of the slider, how the smart phone is held in place.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "anyN", kind: "anyN", verbatim: "Describe", marks: 2, group: {"claimMax":2,"perOption":1,"options":["Cam rotated away from fence","phone placed at fence","cam rotated back to clamp phone","reference to use of screwdriver"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Slider with cam and fence",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.5679,
+                            0.0618,
+                            0.9123,
+                            0.4477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-e-ii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-cam-fence-process",
+    section: "Q2", questionRef: "2023 CL Q2(e)(ii)",
+    questionText: "Name a manufacturing process which could be used to make both the cam and the fence from plastic.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "process", kind: "anyN", verbatim: "Name of process", marks: 1, group: {"claimMax":1,"perOption":1,"options":["3 D printing","injection moulding","CNC milling"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Slider with cam and fence",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.5679,
+                            0.0618,
+                            0.9123,
+                            0.4477
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q2-e-iii", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-dolly-circuit-wiring",
+    section: "Q2", questionRef: "2023 CL Q2(e)(iii)",
+    questionText: "The incomplete control circuit for the camera dolly is shown below.\nThe circuit must control forward motion, backward motion, and motor-off functions.\nComplete this circuit by sketching in the connecting wires of the three components.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "battery-correctly-attached", kind: "criterion", verbatim: "Battery correctly attached", marks: 2, permittedMarks: [0,1,2] },
+    { id: "motor-correctly-attached", kind: "criterion", verbatim: "Motor correctly attached", marks: 2, permittedMarks: [0,1,2] },
+    { id: "dpdt-correctly-wired", kind: "criterion", verbatim: "DPDT correctly wired", marks: 2, permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The incomplete control circuit",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.1865,
+                            0.5499,
+                            0.9123,
+                            0.8872
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2023-CL-scheme-q2-e-iii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2023-CL-scheme-q2-e-iii.png",
+          "srcHash": "1a1637be9609e2c0eb6245245087d9c6",
+          "alt": "The scheme’s two wirings, drawn small at the lower left beside the given battery, switch and motor. In the first, the battery’s + lead (red) goes to the switch’s middle top terminal and its - lead to the middle bottom one, two crossed wires join the left and right pairs of terminals, and the motor M is wired to the right-hand pair. In the second, the battery’s leads go to the left-hand pair, two crossed wires join the left and right pairs, and the motor is wired to the middle pair. Battery correctly attached 2 mk (1+1), Motor correctly attached 2 mk (1+1), DPDT correctly wired 2 mk (1+1).",
+          "attribution": "SEC Junior Cycle Applied Technology 2023 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q3-a-i", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-robots-nuclear-cleanup",
+    section: "Q3", questionRef: "2023 CL Q3(a)(i)",
+    stem: "In 2011, a tsunami (tidal wave) caused severe damage to the Fukushima nuclear power plant in Japan.\nSince then a number of robotic machines have been used as part of the clean-up operation in the nuclear plant.",
+    questionText: "Give two reasons why robots are particularly suited to these clean-up operations.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Robots ‘unaffected’ by radiation / humans could not work in radiation zone","Robots could work longer hours than humans","Robots more versatile in manipulating obstacles"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Robot at the clean-up",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.6149,
+                            0.076,
+                            0.9123,
+                            0.2375
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q3-a-ii", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-autonomous-vehicle",
+    section: "Q3", questionRef: "2023 CL Q3(a)(ii)",
+    questionText: "Autonomous vehicles are viewed by many as the future of transport.\nExplain what is meant by the term autonomous vehicle and give one example.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "self-driving-vehicles-transport", kind: "criterion", verbatim: "Self driving vehicles (transport of people / goods)", marks: 2, contextNote: "(Named vehicle = 0)" },
+    { id: "example", kind: "anyN", verbatim: "Example", marks: 2, contextNote: "(lawnmower/vacuum cleaner = 0)", openList: true, group: {"claimMax":1,"perOption":2,"options":["self driving cars","planetary exploration - Mars rover","named vehicle","UGV","warehouse robot","robotic farm machinery"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q3-a-iii", topicId: "jc-applied-technology-3-3", conceptId: "jc-applied-technology-assistive-devices",
+    section: "Q3", questionRef: "2023 CL Q3(a)(iii)",
+    questionText: "The image shows a robotic exoskeleton which can be used to assist a person with reduced mobility to walk.\nDescribe two other technological devices that make life easier for a person with a disability.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "any-appropriate-assistive-technology", kind: "anyN", verbatim: "any appropriate assistive technology described", marks: 4, contextNote: "(Name = 1 mk & enhancement/appropriate function =1 mk)\n( wheelchair with no enhancement =0)", openList: true, group: {"claimMax":2,"perOption":2,"options":["Mobility aids","hearing aids","computer software / hardware","Wearable technologies","IoT","voice apps","mobility scooters"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Robotic exoskeleton",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.7073,
+                            0.0748,
+                            0.9055,
+                            0.2898
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q3-a-iv", topicId: "jc-applied-technology-3-8", conceptId: "jc-applied-technology-robots-in-manufacturing",
+    section: "Q3", questionRef: "2023 CL Q3(a)(iv)",
+    questionText: "Robots are becoming more commonplace in manufacturing industries.\nOutline one positive and one negative consequence of this increase in the use of robots.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "positive-consequence", kind: "anyN", verbatim: "Positive consequence", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Repetitive / dangerous work done by machine","work 24/7"]} },
+    { id: "negative-consequence", kind: "anyN", verbatim: "Negative consequence", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Loss of work opportunities"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Assembly line robot",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.7006,
+                            0.3895,
+                            0.9123,
+                            0.5926
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q3-b-i", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-parallel-linkage-device",
+    section: "Q3", questionRef: "2023 CL Q3(b)(i)",
+    stem: "A gripper for a robot arm is shown.\nThe gripper opens and closes mechanically using a parallel linkage mechanism driven by a number of gears.",
+    questionText: "Name one other device or machine that uses a parallel linkage and state its function.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "anyN", kind: "anyN", verbatim: "Name", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["hoist","car jack","scissors lift","toolbox","wipers","lazy tongs"]} },
+    { id: "correctly-named-function-linked", kind: "criterion", verbatim: "correctly named function linked to example", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Robot arm gripper",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.3763,
+                            0.0618,
+                            0.9257,
+                            0.304
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q3-b-ii", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-gear-train-reasons",
+    section: "Q3", questionRef: "2023 CL Q3(b)(ii)",
+    stem: "The gripper opens and closes mechanically using a parallel linkage mechanism driven by a number of gears.",
+    questionText: "The gear train shown was selected as a drive mechanism for the gripper.\nGive two reasons for selecting this type of drive mechanism.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, group: {"claimMax":2,"perOption":1,"options":["Alter speed of output gear","alter direction of movement of jaws","allow jaws to grip/ open & close easily"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Gear train",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.5074,
+                            0.424,
+                            0.9257,
+                            0.6496
+                      ],
+                      "h": [
+                            [
+                                  0.7997,
+                                  0.601,
+                                  0.8215,
+                                  0.6508
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q3-b-iii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-nyloc-nut",
+    section: "Q3", questionRef: "2023 CL Q3(b)(iii)",
+    questionText: "The locking nut shown (‘nyloc nut’), is used in the assembly of the gripper mechanism.\nGive a reason for its use.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Prevent parts becoming loose","locks nut in place","prevents nut turning"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Locking nut",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.6485,
+                            0.6924,
+                            0.9139,
+                            0.8777
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q3-c-i", topicId: "jc-applied-technology-2-1", conceptId: "jc-applied-technology-gripper-closing-time",
+    section: "Q3", questionRef: "2023 CL Q3(c)(i)",
+    questionText: "To fully close the gripper, 6 teeth of the driven gear must fully engage with the driver gear.\nThe driver gear has 10 teeth and rotates at 12 RPM.\nCalculate the time, in seconds, taken for the jaws to go from the fully open to the fully closed position.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "3-sec", kind: "criterion", verbatim: "3 sec", marks: 2, contextNote: "12 RPM =12 x 10 teeth rotate in 60 sec\n= 120 T in 60 sec\n= 1T in 60/120 sec\n= 6T in (6 x 60)/120\nReasonable attempt : 1 mark", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Gripper jaws, open and closed",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.1226,
+                            0.0903,
+                            0.9425,
+                            0.4442
+                      ],
+                      "h": [
+                            [
+                                  0.1445,
+                                  0.342,
+                                  0.4687,
+                                  0.3587
+                            ],
+                            [
+                                  0.1932,
+                                  0.3599,
+                                  0.4923,
+                                  0.3765
+                            ],
+                            [
+                                  0.1932,
+                                  0.3765,
+                                  0.5544,
+                                  0.3931
+                            ],
+                            [
+                                  0.1932,
+                                  0.3943,
+                                  0.5494,
+                                  0.4109
+                            ],
+                            [
+                                  0.1932,
+                                  0.4121,
+                                  0.5779,
+                                  0.4287
+                            ],
+                            [
+                                  0.1932,
+                                  0.4287,
+                                  0.5359,
+                                  0.4454
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2023 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2023-cl-q3-c-ii", topicId: "jc-applied-technology-1-11", conceptId: "jc-applied-technology-drilling-precautions",
+    section: "Q3", questionRef: "2023 CL Q3(c)(ii)",
+    questionText: "A drilling machine (bench drill) is used when manufacturing the gripper arms.\nState two safety precautions which should be observed when using a drilling machine.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "safety-precautions", kind: "anyN", verbatim: "Safety Precautions", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["clamping piece","supporting piece (wood)","safety goggles","no loose cloths / tie back hair"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bench drill",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.7493,
+                            0.6295,
+                            0.8719,
+                            0.7589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
 ];

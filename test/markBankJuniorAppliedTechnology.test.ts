@@ -36,6 +36,7 @@ const byId = (id: string) => authored.find(card => card.id === `${SUBJECT}-${id}
 
 // The scheme's total for each question, as its outline prints them ("Question 1 (39 marks)").
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2023: { cards: 42, questions: [45, 45, 30] },
   2024: { cards: 42, questions: [45, 30, 22, 23] },
   2025: { cards: 45, questions: [44, 49, 27] },
   2026: { cards: 51, questions: [39, 37, 24, 20] },
@@ -61,8 +62,12 @@ describe('Junior Cycle Applied Technology deck', () => {
 
   // Every part leans only on printed pictures and lead-ins, which its card carries, except the parts joined here:
   // 2026 Q3(b)(ii) names "one other type of motion", other than the one Q3(b)(i) names, and Q3(c)(ii) names "one other
-  // structure that uses a triangulated framework", other than the one whose triangular frames Q3(c)(i) prints.
+  // structure that uses a triangulated framework", other than the one whose triangular frames Q3(c)(i) prints. 2023
+  // Q1(b)(iii) makes the front panel "from a square piece of your selected material", the board Q1(b)(ii) names, and
+  // Q2(c)(iv) works the slider's speed "using your answer from the previous question", the 30 RPM of Q2(c)(iii).
   const JOINED: Record<string, string> = {
+    'jc-applied-technology-2023-cl-q1-b-ii-iii': '2023 CL Q1(b)(ii)–(iii)',
+    'jc-applied-technology-2023-cl-q2-c-iii-iv': '2023 CL Q2(c)(iii)–(iv)',
     'jc-applied-technology-2026-cl-q3-b-i-ii': '2026 CL Q3(b)(i)–(ii)',
     'jc-applied-technology-2026-cl-q3-c-i-ii': '2026 CL Q3(c)(i)–(ii)',
   };
@@ -81,9 +86,11 @@ describe('Junior Cycle Applied Technology deck', () => {
   // 2026 Q1(a)(ii) and 2025 Q1(a)(ii) tick True or False against printed statements: each row takes the two printed
   // heads as its buttons, and the scheme's ticked table is the answer after the reveal. 2025 Q2(c)(i) ticks one of
   // three printed switches: the three are the card's buttons. 2024 Q1(a)(ii) ticks True or False, Q1(g)(i) Deciduous or
-  // Evergreen against four printed trees.
+  // Evergreen against four printed trees. 2023 Q1(d)(ii) ticks the Short Leg or Long Leg of an LED.
   it('a table the scheme ticks is answered by its picture', () => {
-    expect(authored.filter(card => card.questionChoices).map(card => card.id.replace(`${SUBJECT}-`, ''))).toEqual(['2025-cl-q2-c-i']);
+    expect(authored.filter(card => card.questionChoices).map(card => card.id.replace(`${SUBJECT}-`, ''))).toEqual(['2023-cl-q1-d-ii', '2025-cl-q2-c-i']);
+    expect(byId('2023-cl-q1-d-ii').questionChoices).toEqual(['Short Leg', 'Long Leg']);
+    expect(byId('2023-cl-q1-d-ii').rows!.map(row => row.verbatim)).toEqual(['Long Leg']);
     expect(byId('2025-cl-q2-c-i').questionChoices).toEqual(['DPST', 'DPDT', 'SPDT']);
     expect(authored.filter(card => card.partChoices).map(card => card.id.replace(`${SUBJECT}-`, '')).sort())
       .toEqual(['2024-cl-q1-a-ii', '2024-cl-q1-g-i', '2025-cl-q1-a-ii', '2026-cl-q1-a-ii']);
@@ -148,6 +155,7 @@ describe('Junior Cycle Applied Technology deck', () => {
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
     expect(keyed.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2023-cl-q2-d-i', '2023-cl-q2-e-iii',
       '2024-cl-q1-a-ii', '2024-cl-q1-e', '2024-cl-q1-g-i', '2024-cl-q2-a-iii', '2024-cl-q2-c-i', '2024-cl-q3-c-i',
       '2024-cl-q3-c-ii', '2024-cl-q4-b-ii',
       '2025-cl-q1-a-ii', '2025-cl-q1-e', '2025-cl-q1-f-i', '2025-cl-q2-d-i', '2025-cl-q2-d-iv', '2025-cl-q2-f-ii',
@@ -193,7 +201,15 @@ describe('Junior Cycle Applied Technology deck', () => {
     expect(steps('2024-cl-q3-c-i')).toEqual([[0, 1, 2, 3, 4, 5]]);
     expect(steps('2024-cl-q4-b-ii')).toEqual([[0, 1, 2, 3]]);
     expect(byId('2024-cl-q1-f').figureKey).toBeUndefined();
+    // 2023: two tools named 1 mark each; the gear's 30 RPM and the slider's 4 mm/second, each a reasonable attempt and its answer;
+    // the three wirings of Q2(e)(iii), "1+1" each; Q3(c)(i)'s 3 sec, a reasonable attempt and its answer.
+    expect(steps('2023-cl-q1-b-ii-iii')).toEqual([undefined, undefined, [0, 1, 2], undefined]);
+    expect(steps('2023-cl-q2-c-iii-iv')).toEqual([[0, 1, 2], [0, 1, 2]]);
+    expect(steps('2023-cl-q2-e-iii')).toEqual([[0, 1, 2], [0, 1, 2], [0, 1, 2]]);
+    expect(steps('2023-cl-q3-c-i')).toEqual([[0, 1, 2]]);
     expect(stepped.sort()).toEqual([
+      '2023-cl-q1-b-ii-iii', '2023-cl-q2-c-iii-iv', '2023-cl-q2-c-iii-iv', '2023-cl-q2-e-iii', '2023-cl-q2-e-iii',
+      '2023-cl-q2-e-iii', '2023-cl-q3-c-i',
       '2024-cl-q1-e', '2024-cl-q1-f', '2024-cl-q2-a-iii', '2024-cl-q3-c-i', '2024-cl-q3-c-ii', '2024-cl-q4-b-ii',
       '2024-cl-q4-c-iii',
       '2025-cl-q1-b-iv', '2025-cl-q1-c-i', '2025-cl-q1-c-ii', '2025-cl-q1-e', '2025-cl-q2-c-ii', '2025-cl-q2-d-i',

@@ -145,5 +145,43 @@ class JcAppliedTechnologyCensusTest(unittest.TestCase):
             card(sit, 1, ['g-i'])['tick']['says'][0] = 'Evergreen'
         self.assertTrue(build_tampered(2024, says))
 
+    def test_2023_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_applied_technology('jc-applied-technology', 2023, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 44)
+        self.assertEqual([sum(1 for k in keys if k[0] == q) for q in (1, 2, 3)], [19, 16, 9])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (1, 'd')), ['i', 'ii', 'iii', 'iv', 'v'])
+        self.assertTrue(papers[0].endswith('2023-cl-paper.pdf'))
+
+    def test_2023_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2023)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 42)
+        self.assertEqual([sum(c['totalMarks'] for c in cards if c['section'] == f'Q{q}') for q in (1, 2, 3)],
+                         [45, 45, 30])
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-applied-technology.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2023], sorted(cards, key=lambda c: c['id']))
+
+    # 2023 pages 11 and 15 set a picture's label ("Development", "Parallel linkage") level with the ask's lines: without
+    # the sitting's column the ask reads as not in the paper.
+    def test_2023_labels_level_with_the_ask_are_split_off(self):
+        def no_column(sit):
+            sit['columnX'] = {}
+        refused = build_tampered(2023, no_column)
+        self.assertTrue(any('q2-d-i' in r and 'not in the paper' in r for r in refused))
+        self.assertTrue(any('q3-b-i' in r and 'not in the paper' in r for r in refused))
+
+    # 2023 Q1(d)(ii): the scheme ticks the Long Leg as the anode.
+    def test_2023_a_leg_the_scheme_does_not_tick_is_refused(self):
+        def says(sit):
+            card(sit, 1, ['d-ii'])['tick']['says'][0] = 'Short Leg'
+        self.assertTrue(any('q1-d-ii' in r for r in build_tampered(2023, says)))
+
+    # 2023 Q3(b)(i): the scheme prints "correctly named function linked to example" with no "Function:" before it.
+    def test_2023_a_heading_the_scheme_does_not_print_is_refused(self):
+        def heading(sit):
+            card(sit, 3, ['b-i'])['rows'][1]['verbatim'] = 'Function: correctly named function linked to example'
+        self.assertTrue(any('q3-b-i' in r and 'not in the scheme' in r for r in build_tampered(2023, heading)))
+
 if __name__ == '__main__':
     unittest.main()
