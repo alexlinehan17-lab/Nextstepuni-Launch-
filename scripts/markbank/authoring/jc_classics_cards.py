@@ -202,7 +202,7 @@ def card_ref(year, q, parts):
 
 def scheme_ticks(year, page, names):
     """The scheme's tick table: each tick's line and the column (one of `names`) it stands under."""
-    doc = fitz.open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl.pdf'))
+    doc = fitz.open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-cl-scheme.pdf'))
     spans = [s for b in doc[page - 1].get_text('dict')['blocks'] for l in b.get('lines', []) for s in l['spans']]
     heads = {s['text'].strip(): (s['bbox'][0] + s['bbox'][2]) / 2 for s in spans if s['text'].strip() in names}
     ticks = [((s['bbox'][0] + s['bbox'][2]) / 2, (s['bbox'][1] + s['bbox'][3]) / 2) for s in spans
@@ -237,11 +237,20 @@ def check_table(year, cid, spec, sforms, refusals):
         return
     if spec.get('ticks'):
         heads, ticks, srows = scheme_ticks(year, spec['ticks']['page'], spec['ticks']['columns'])
+        # A tick belongs to the row it sits nearest: the scheme sets some a few points below their row's words
+        # (2026 Q7(a) "Ajax" at y 251, its tick at 257), so a fixed tolerance either misses them or takes a neighbour's.
+        at = {}
+        for statement, _ in given:
+            ys = [y for t, y in srows if t == norm(statement)]
+            if len(ys) == 1:
+                at[statement] = ys[0]
         for statement, answer in given:
-            key = norm(statement)
-            ys = [y for t, y in srows if t == key]
-            near = [x for x, y in ticks if ys and abs(y - ys[0]) <= 6]
-            said = min(heads, key=lambda h: abs(heads[h] - near[0])) if len(ys) == 1 and len(near) == 1 else None
+            said = None
+            if statement in at:
+                mine = [(x, y) for x, y in ticks if abs(y - at[statement]) <= 10
+                        and min(at, key=lambda k: abs(at[k] - y)) == statement]
+                if len(mine) == 1:
+                    said = min(heads, key=lambda h: abs(heads[h] - mine[0][0]))
             if said != answer:
                 refusals.append(f'{cid}: scheme ticks {said} for "{statement[:50]}", card says {answer}')
         return

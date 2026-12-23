@@ -205,6 +205,111 @@
      "inline": true
     }
    }
+  },
+  "7": {
+   "schemeTotal": 30,
+   "intro": [],
+   "sources": {
+    "table": {
+     "kind": "source-illustration",
+     "label": "Table",
+     "title": "Name of character, Greek, Trojan: the table printed with Question 7(a)",
+     "p": 18,
+     "box": [
+      160,
+      180,
+      436,
+      556
+     ],
+     "inline": true
+    }
+   }
+  },
+  "8": {
+   "schemeTotal": 30,
+   "intro": [
+    "Read Text A, which is similar to the story of the Iliad, and answer the following questions.",
+    "Text A is based on the Táin, an Irish epic poem which tells the story of the Irish hero Cú Chulainn."
+   ],
+   "sources": {
+    "texta": {
+     "kind": "source-text",
+     "label": "Text A",
+     "title": "The Táin, with pictures of Cú Chulainn and Achilles",
+     "p": 20,
+     "box": [
+      54,
+      112,
+      541,
+      535
+     ]
+    }
+   }
+  },
+  "9": {
+   "schemeTotal": 30,
+   "intro": [
+    "Study these sculptures of gods and goddesses who are in the Iliad."
+   ],
+   "sources": {
+    "gods": {
+     "kind": "source-illustration",
+     "label": "Images A–E",
+     "title": "Sculptures of gods and goddesses who are in the Iliad",
+     "p": 22,
+     "box": [
+      53,
+      95,
+      510,
+      546
+     ]
+    },
+    "table": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "The descriptions printed with Question 9(a), with its example",
+     "p": 22,
+     "box": [
+      54,
+      585,
+      541,
+      719
+     ],
+     "inline": true
+    }
+   }
+  },
+  "10": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions about classical architecture in Ireland."
+   ],
+   "sources": {
+    "courts": {
+     "kind": "source-illustration",
+     "label": "Image A",
+     "title": "Image A: The Four Courts in Dublin",
+     "p": 24,
+     "box": [
+      82,
+      96,
+      513,
+      372
+     ]
+    }
+   }
+  },
+  "11": {
+   "schemeTotal": 30,
+   "intro": [],
+   "sources": {}
+  },
+  "12": {
+   "schemeTotal": 30,
+   "intro": [
+    "Imagine that you are giving a guided tour of your favourite ancient Roman building, structure or site, and answer the following questions."
+   ],
+   "sources": {}
   }
  },
  "cards": [
@@ -923,6 +1028,641 @@
    ],
    "text": [
     "(b) Write about one topic from List A or List B. Include detailed information and key terms in your answer. You may use a labelled diagram as part of your answer."
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "table"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-6-4",
+   "text": [
+    "(a) Complete the following table by ticking the correct box to indicate whether this character from the Iliad is Trojan or Greek. The first one has been completed as an example."
+   ],
+   "ticks": {
+    "page": 7,
+    "columns": [
+     "Greek",
+     "Trojan"
+    ]
+   },
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Ajax — Greek",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Odysseus — Greek",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Priam — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Diomedes — Greek",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hector — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hecuba — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Menelaus — Greek",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Paris — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Andromache — Trojan",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Helen — Greek",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-6-2",
+   "also": [
+    "jc-classics-6-4"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "correct epithet of character",
+     "marks": 4,
+     "slide": [
+      2,
+      2
+     ],
+     "steps": [
+      0,
+      2
+     ],
+     "partLabel": "Epithet",
+     "contextNote": [
+      "4 marks: 2 march each correct epithet of character",
+      "* no marks awarded if character name not given"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-6-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good understanding of how epithets impact on storytelling",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "4 marks: good understanding of how epithets impact on storytelling",
+      "2 marks: very basic information about storytelling or epithets in Iliad"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-6-10",
+   "also": [
+    "jc-classics-6-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good explanation of opinion, detailed examples, focus on honour",
+     "marks": 12,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12
+     ],
+     "contextNote": [
+      "12 marks: very good explanation of opinion, detailed examples, focus on honour",
+      "9 marks: good explanation, good examples, lacking in detail or focus",
+      "6 marks: some explanation, mostly general information",
+      "3 marks: very basic point or only opinion stated."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "texta"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-7",
+   "also": [
+    "jc-classics-6-4"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "detailed similarity",
+     "marks": 8,
+     "slide": [
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Similarity",
+     "contextNote": [
+      "8 marks: 4 marks each similarity",
+      "4 marks: detailed similarity",
+      "2 marks: valid similarity"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "intro": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-11",
+   "also": [
+    "jc-classics-6-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good point, some development, supported by detailed examples from Iliad",
+     "marks": 10,
+     "steps": [
+      0,
+      2,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: very good point, some development, supported by detailed examples from Iliad",
+      "7 marks: good point, lacking in development or detail, supported by reference to Iliad",
+      "4 marks: basic point or mostly general information, lacks focus",
+      "2 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "sources": [],
+   "intro": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-11",
+   "text": [
+    "(c) (i) Identify another ancient Greek or Roman source which deals with anger.",
+    "(ii) What does this source say about views or values related to anger in the ancient world?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "author and title / identifying information",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "2 marks: author and title / identifying information",
+      "1 mark: author or title / identifying information"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "very good point, detailed information, focus on view or values",
+     "marks": 10,
+     "steps": [
+      0,
+      1,
+      2,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: very good point, detailed information, focus on view or values",
+      "7 marks: good point, lacking in detail or focus",
+      "4 marks: basic point or mostly general informatin",
+      "2 marks: very basic statement",
+      "1 mark: writes about Iliad"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "gods",
+    "table"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-5",
+   "also": [
+    "jc-classics-6-9"
+   ],
+   "text": [
+    "(a) Complete the table by writing the letter of each god/ goddess shown beside the correct description below. The first one has been completed as an example."
+   ],
+   "matching": "E, A, D, C",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "a river god of Troy, who tries to prevent Achilles’ anger from destroying all the Trojans. — E",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "supports the Greeks, especially the heroes Achilles and Odysseus. — A",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "makes new armour and an elaborate shield for Achilles. — D",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "hates the Trojans with a passion and seduces Zeus to distract him. — C",
+     "marks": 1
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "gods"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-5",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation, related to details in image",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "partLabel": "Explanation",
+     "contextNote": [
+      "6 marks: 3 marks each",
+      "3 marks: good explanation, related to details in image",
+      "1 mark: valid point"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "gods"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-9",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "full account of scene, very detailed information",
+     "marks": 20,
+     "steps": [
+      0,
+      2,
+      5,
+      9,
+      12,
+      16,
+      20
+     ],
+     "contextNote": [
+      "20 marks: full account of scene, very detailed information",
+      "16 marks: scene mostly accounted for, detailed information",
+      "12 marks: good account of scene, detail lacking",
+      "9 marks: basic account, mostly general",
+      "5 marks: very basic account, some inaccuracies",
+      "2 marks: not a valid scene"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "courts"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-5",
+   "also": [
+    "jc-classics-7-1"
+   ],
+   "text": [
+    "(a) Name and describe four features of classical architecture shown in Image A."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "correct feature",
+     "marks": 4,
+     "slide": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "steps": [
+      0,
+      1
+     ],
+     "partLabel": "Feature",
+     "contextNote": [
+      "20 marks, 5 marks each feature.",
+      "1 mark for each correct feature"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "good description",
+     "marks": 16,
+     "slide": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "partLabel": "Description",
+     "contextNote": [
+      "4 marks: good description",
+      "2 marks: very basic description"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-8",
+   "text": [
+    "(b) Explain what you have learnt from comparing a building in your local area with a building in ancient Rome. Make two points."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation, specific detail about link between local area and ancient Rome",
+     "marks": 10,
+     "slide": [
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      2,
+      5
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "10 marks, 5 marks each point:",
+      "5 marks: good explanation, specific detail about link between local area and ancient Rome",
+      "2 marks: very basic statement, lacking detail"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-6",
+   "also": [
+    "jc-classics-7-2"
+   ],
+   "text": [
+    "Discuss three aspects of Roman history, society or public life which you explored in your study of Roman buildings, structures and public spaces."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "good discussion, developed point with detailed evidence from building, structure public space",
+     "marks": 30,
+     "slide": [
+      10,
+      10,
+      10
+     ],
+     "steps": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10
+     ],
+     "partLabel": "Aspect",
+     "contextNote": [
+      "30 marks, 10 marks each aspect:",
+      "10 marks: good discussion, developed point with detailed evidence from building, structure public space",
+      "8 marks: some discussion, good point and evidence, refers to building, structure public space",
+      "6 marks: good information, lacks discussion, or specific details refers to building, structure public space",
+      "4 marks: basic / mostly general information",
+      "2 marks: very basic statement; repeats information from another aspect without development."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-9",
+   "also": [
+    "jc-classics-7-4"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "two sources, detailed description of both",
+     "marks": 10,
+     "steps": [
+      0,
+      2,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: two sources, detailed description of both",
+      "7 marks: two sources, detailed description of one",
+      "4 marks: at least one source described, mostly general information",
+      "2 marks: at least one source mentioned"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "good explanation, detailed information",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "contextNote": [
+      "8 marks: good explanation, detailed information",
+      "5 marks: some explanation, lacking details",
+      "2 marks: very basic statement"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-7-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good engagement, detailed information, focus on highlight",
+     "marks": 12,
+     "steps": [
+      0,
+      3,
+      6,
+      9,
+      12
+     ],
+     "contextNote": [
+      "12 marks: very good engagement, detailed information, focus on highlight",
+      "9 marks: good engagement, lacking in detail or focus",
+      "6 marks: some engagement, mostly general points",
+      "3 marks: very basic statement"
+     ]
+    }
    ]
   }
  ]

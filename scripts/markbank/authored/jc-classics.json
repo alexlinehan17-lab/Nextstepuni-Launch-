@@ -294,6 +294,449 @@
   }
  },
  {
+  "id": "jc-classics-2026-cl-q10-a",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2026 CL Q10(a)",
+  "topicId": "jc-classics-7-5",
+  "conceptId": "jc-classics-features-classical-architecture-image",
+  "questionText": "(a) Name and describe four features of classical architecture shown in Image A.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about classical architecture in Ireland.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Image A",
+   "title": "Image A: The Four Courts in Dublin",
+   "pages": [
+    24
+   ],
+   "regions": [
+    {
+     "p": 24,
+     "r": [
+      0.138,
+      0.114,
+      0.862,
+      0.442
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 20,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "correct-feature",
+    "kind": "criterion",
+    "verbatim": "correct feature",
+    "marks": 4,
+    "contextNote": "20 marks, 5 marks each feature.\n1 mark for each correct feature",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "parts": [
+     {
+      "id": "feature-1",
+      "verbatim": "Feature 1",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "feature-2",
+      "verbatim": "Feature 2",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "feature-3",
+      "verbatim": "Feature 3",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     },
+     {
+      "id": "feature-4",
+      "verbatim": "Feature 4",
+      "marks": 1,
+      "permittedMarks": [
+       0,
+       1
+      ]
+     }
+    ]
+   },
+   {
+    "id": "good-description",
+    "kind": "criterion",
+    "verbatim": "good description",
+    "marks": 16,
+    "contextNote": "4 marks: good description\n2 marks: very basic description",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "parts": [
+     {
+      "id": "description-1",
+      "verbatim": "Description 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "description-2",
+      "verbatim": "Description 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "description-3",
+      "verbatim": "Description 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "description-4",
+      "verbatim": "Description 4",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-classics-7-1"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q10-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2026 CL Q10(b)",
+  "topicId": "jc-classics-7-8",
+  "conceptId": "jc-classics-have-learnt-comparing-building-local-area",
+  "questionText": "(b) Explain what you have learnt from comparing a building in your local area with a building in ancient Rome. Make two points.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about classical architecture in Ireland.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-explanation-specific-detail",
+    "kind": "criterion",
+    "verbatim": "good explanation, specific detail about link between local area and ancient Rome",
+    "marks": 10,
+    "contextNote": "10 marks, 5 marks each point:\n5 marks: good explanation, specific detail about link between local area and ancient Rome\n2 marks: very basic statement, lacking detail",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5,
+     7,
+     10
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       2,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q11",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2026 CL Q11",
+  "topicId": "jc-classics-7-6",
+  "conceptId": "jc-classics-discuss-aspects-roman-history-society-public",
+  "questionText": "Discuss three aspects of Roman history, society or public life which you explored in your study of Roman buildings, structures and public spaces.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 30,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-discussion-developed-point",
+    "kind": "criterion",
+    "verbatim": "good discussion, developed point with detailed evidence from building, structure public space",
+    "marks": 30,
+    "contextNote": "30 marks, 10 marks each aspect:\n10 marks: good discussion, developed point with detailed evidence from building, structure public space\n8 marks: some discussion, good point and evidence, refers to building, structure public space\n6 marks: good information, lacks discussion, or specific details refers to building, structure public space\n4 marks: basic / mostly general information\n2 marks: very basic statement; repeats information from another aspect without development.",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16,
+     18,
+     20,
+     22,
+     24,
+     26,
+     28,
+     30
+    ],
+    "parts": [
+     {
+      "id": "aspect-1",
+      "verbatim": "Aspect 1",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10
+      ]
+     },
+     {
+      "id": "aspect-2",
+      "verbatim": "Aspect 2",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10
+      ]
+     },
+     {
+      "id": "aspect-3",
+      "verbatim": "Aspect 3",
+      "marks": 10,
+      "permittedMarks": [
+       0,
+       2,
+       4,
+       6,
+       8,
+       10
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-classics-7-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q12-a-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2026 CL Q12(a)–(b)",
+  "topicId": "jc-classics-7-9",
+  "conceptId": "jc-classics-briefly-historical-sources-would-prepare-guided",
+  "questionText": "(a) Briefly describe two historical sources that you would use to prepare for your guided tour.\n(b) Explain how you would use one of the sources named in part (a) to prepare for your tour.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImagine that you are giving a guided tour of your favourite ancient Roman building, structure or site, and answer the following questions.",
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sources-detailed-description-both",
+    "kind": "criterion",
+    "verbatim": "two sources, detailed description of both",
+    "marks": 10,
+    "contextNote": "10 marks: two sources, detailed description of both\n7 marks: two sources, detailed description of one\n4 marks: at least one source described, mostly general information\n2 marks: at least one source mentioned",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     7,
+     10
+    ]
+   },
+   {
+    "id": "good-explanation-detailed-information",
+    "kind": "criterion",
+    "verbatim": "good explanation, detailed information",
+    "marks": 8,
+    "contextNote": "8 marks: good explanation, detailed information\n5 marks: some explanation, lacking details\n2 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     2,
+     5,
+     8
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "additionalTopicIds": [
+   "jc-classics-7-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q12-c",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2026 CL Q12(c)",
+  "topicId": "jc-classics-7-4",
+  "conceptId": "jc-classics-would-consider-be-highlight-tour-may",
+  "questionText": "What would you consider to be the highlight of your tour? You may include details about architecture, decoration, layout, and history of the building, structure or site.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImagine that you are giving a guided tour of your favourite ancient Roman building, structure or site, and answer the following questions.",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-engagement-detailed",
+    "kind": "criterion",
+    "verbatim": "very good engagement, detailed information, focus on highlight",
+    "marks": 12,
+    "contextNote": "12 marks: very good engagement, detailed information, focus on highlight\n9 marks: good engagement, lacking in detail or focus\n6 marks: some engagement, mostly general points\n3 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12
+    ]
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
   "id": "jc-classics-2026-cl-q2-a-i-v",
   "subjectId": "jc-classics",
   "year": 2026,
@@ -1369,6 +1812,735 @@
   ],
   "additionalTopicIds": [
    "jc-classics-5-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q7-a",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(a)",
+  "topicId": "jc-classics-6-4",
+  "conceptId": "jc-classics-ticking-correct-box-indicate-whether-character",
+  "questionText": "(a) Complete the following table by ticking the correct box to indicate whether this character from the Iliad is Trojan or Greek. The first one has been completed as an example.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "displayInline": true,
+   "label": "Table",
+   "title": "Name of character, Greek, Trojan: the table printed with Question 7(a)",
+   "pages": [
+    18
+   ],
+   "regions": [
+    {
+     "p": 18,
+     "r": [
+      0.269,
+      0.214,
+      0.732,
+      0.66
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "ajax",
+    "kind": "point",
+    "verbatim": "Ajax — Greek",
+    "marks": 1
+   },
+   {
+    "id": "odysseus",
+    "kind": "point",
+    "verbatim": "Odysseus — Greek",
+    "marks": 1
+   },
+   {
+    "id": "priam",
+    "kind": "point",
+    "verbatim": "Priam — Trojan",
+    "marks": 1
+   },
+   {
+    "id": "diomedes",
+    "kind": "point",
+    "verbatim": "Diomedes — Greek",
+    "marks": 1
+   },
+   {
+    "id": "hector",
+    "kind": "point",
+    "verbatim": "Hector — Trojan",
+    "marks": 1
+   },
+   {
+    "id": "hecuba",
+    "kind": "point",
+    "verbatim": "Hecuba — Trojan",
+    "marks": 1
+   },
+   {
+    "id": "menelaus",
+    "kind": "point",
+    "verbatim": "Menelaus — Greek",
+    "marks": 1
+   },
+   {
+    "id": "paris",
+    "kind": "point",
+    "verbatim": "Paris — Trojan",
+    "marks": 1
+   },
+   {
+    "id": "andromache",
+    "kind": "point",
+    "verbatim": "Andromache — Trojan",
+    "marks": 1
+   },
+   {
+    "id": "helen",
+    "kind": "point",
+    "verbatim": "Helen — Greek",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q7-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(b)",
+  "topicId": "jc-classics-6-2",
+  "conceptId": "jc-classics-epithets-characters-iliad",
+  "questionText": "Write down the epithets of any two characters in the Iliad.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "correct-epithet-character",
+    "kind": "criterion",
+    "verbatim": "correct epithet of character",
+    "marks": 4,
+    "contextNote": "4 marks: 2 march each correct epithet of character\n* no marks awarded if character name not given",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ],
+    "parts": [
+     {
+      "id": "epithet-1",
+      "verbatim": "Epithet 1",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "epithet-2",
+      "verbatim": "Epithet 2",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-classics-6-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q7-c",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(c)",
+  "topicId": "jc-classics-6-2",
+  "conceptId": "jc-classics-epithets-add-storytelling-iliad",
+  "questionText": "What do epithets add to the storytelling in the Iliad?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-understanding-epithets-impact",
+    "kind": "criterion",
+    "verbatim": "good understanding of how epithets impact on storytelling",
+    "marks": 4,
+    "contextNote": "4 marks: good understanding of how epithets impact on storytelling\n2 marks: very basic information about storytelling or epithets in Iliad",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q7-d",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2026 CL Q7(d)",
+  "topicId": "jc-classics-6-10",
+  "conceptId": "jc-classics-army-trojan-war-acted-more-honourably",
+  "questionText": "Which army in the Trojan War do you think acted more honourably, the Greeks or the Trojans? Explain your answer with examples from the Iliad.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-explanation-opinion",
+    "kind": "criterion",
+    "verbatim": "very good explanation of opinion, detailed examples, focus on honour",
+    "marks": 12,
+    "contextNote": "12 marks: very good explanation of opinion, detailed examples, focus on honour\n9 marks: good explanation, good examples, lacking in detail or focus\n6 marks: some explanation, mostly general information\n3 marks: very basic point or only opinion stated.",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12
+    ]
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "additionalTopicIds": [
+   "jc-classics-6-8"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q8-a",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(a)",
+  "topicId": "jc-classics-6-7",
+  "conceptId": "jc-classics-similarities-between-c-chulainn-achilles-based",
+  "questionText": "Give two similarities between Cú Chulainn and Achilles based on Text A and your study of the Iliad.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nRead Text A, which is similar to the story of the Iliad, and answer the following questions.\nText A is based on the Táin, an Irish epic poem which tells the story of the Irish hero Cú Chulainn.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Text A",
+   "title": "The Táin, with pictures of Cú Chulainn and Achilles",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.091,
+      0.133,
+      0.909,
+      0.635
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "detailed-similarity",
+    "kind": "criterion",
+    "verbatim": "detailed similarity",
+    "marks": 8,
+    "contextNote": "8 marks: 4 marks each similarity\n4 marks: detailed similarity\n2 marks: valid similarity",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "similarity-1",
+      "verbatim": "Similarity 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "similarity-2",
+      "verbatim": "Similarity 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-classics-6-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q8-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(b)",
+  "topicId": "jc-classics-6-11",
+  "conceptId": "jc-classics-does-iliad-explore-theme-anger-support",
+  "questionText": "How does the Iliad explore the theme of anger? Support your answer with examples.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-point-some",
+    "kind": "criterion",
+    "verbatim": "very good point, some development, supported by detailed examples from Iliad",
+    "marks": 10,
+    "contextNote": "10 marks: very good point, some development, supported by detailed examples from Iliad\n7 marks: good point, lacking in development or detail, supported by reference to Iliad\n4 marks: basic point or mostly general information, lacks focus\n2 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     7,
+     10
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-classics-6-8"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q8-c-i-ii",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2026 CL Q8(c)(i)–(ii)",
+  "topicId": "jc-classics-6-11",
+  "conceptId": "jc-classics-does-source-say-about-views-values",
+  "questionText": "(c) (i) Identify another ancient Greek or Roman source which deals with anger.\n(ii) What does this source say about views or values related to anger in the ancient world?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "author-title-identifying-information",
+    "kind": "criterion",
+    "verbatim": "author and title / identifying information",
+    "marks": 2,
+    "contextNote": "2 marks: author and title / identifying information\n1 mark: author or title / identifying information",
+    "permittedMarks": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "id": "very-good-point-detailed",
+    "kind": "criterion",
+    "verbatim": "very good point, detailed information, focus on view or values",
+    "marks": 10,
+    "contextNote": "10 marks: very good point, detailed information, focus on view or values\n7 marks: good point, lacking in detail or focus\n4 marks: basic point or mostly general informatin\n2 marks: very basic statement\n1 mark: writes about Iliad",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     4,
+     7,
+     10
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q9-a",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(a)",
+  "topicId": "jc-classics-6-5",
+  "conceptId": "jc-classics-writing-letter-god-goddess-beside-correct",
+  "questionText": "(a) Complete the table by writing the letter of each god/ goddess shown beside the correct description below. The first one has been completed as an example.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nStudy these sculptures of gods and goddesses who are in the Iliad.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images A–E",
+   "title": "Sculptures of gods and goddesses who are in the Iliad",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.089,
+      0.113,
+      0.857,
+      0.649
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "The descriptions printed with Question 9(a), with its example",
+    "pages": [
+     22
+    ],
+    "regions": [
+     {
+      "p": 22,
+      "r": [
+       0.091,
+       0.695,
+       0.909,
+       0.854
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "river-god-troy-who",
+    "kind": "point",
+    "verbatim": "a river god of Troy, who tries to prevent Achilles’ anger from destroying all the Trojans. — E",
+    "marks": 1
+   },
+   {
+    "id": "supports-greeks-especially-heroes",
+    "kind": "point",
+    "verbatim": "supports the Greeks, especially the heroes Achilles and Odysseus. — A",
+    "marks": 1
+   },
+   {
+    "id": "makes-new-armour-elaborate",
+    "kind": "point",
+    "verbatim": "makes new armour and an elaborate shield for Achilles. — D",
+    "marks": 1
+   },
+   {
+    "id": "hates-trojans-passion-seduces",
+    "kind": "point",
+    "verbatim": "hates the Trojans with a passion and seduces Zeus to distract him. — C",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "additionalTopicIds": [
+   "jc-classics-6-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q9-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(b)",
+  "topicId": "jc-classics-6-5",
+  "conceptId": "jc-classics-identified-gods-goddesses-images-e",
+  "questionText": "Explain how you identified two of the gods/ goddesses in Images A–E.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nStudy these sculptures of gods and goddesses who are in the Iliad.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images A–E",
+   "title": "Sculptures of gods and goddesses who are in the Iliad",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.089,
+      0.113,
+      0.857,
+      0.649
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-explanation-related-details",
+    "kind": "criterion",
+    "verbatim": "good explanation, related to details in image",
+    "marks": 6,
+    "contextNote": "6 marks: 3 marks each\n3 marks: good explanation, related to details in image\n1 mark: valid point",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "parts": [
+     {
+      "id": "explanation-1",
+      "verbatim": "Explanation 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       3
+      ]
+     },
+     {
+      "id": "explanation-2",
+      "verbatim": "Explanation 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q9-c",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2026 CL Q9(c)",
+  "topicId": "jc-classics-6-9",
+  "conceptId": "jc-classics-detailed-account-scene-iliad-features-god",
+  "questionText": "Give a detailed account of one scene from the Iliad which features any god/ goddess. You may discuss gods/ goddesses in Images A–E.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nStudy these sculptures of gods and goddesses who are in the Iliad.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images A–E",
+   "title": "Sculptures of gods and goddesses who are in the Iliad",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.089,
+      0.113,
+      0.857,
+      0.649
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 20,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "full-account-scene-very",
+    "kind": "criterion",
+    "verbatim": "full account of scene, very detailed information",
+    "marks": 20,
+    "contextNote": "20 marks: full account of scene, very detailed information\n16 marks: scene mostly accounted for, detailed information\n12 marks: good account of scene, detail lacking\n9 marks: basic account, mostly general\n5 marks: very basic account, some inaccuracies\n2 marks: not a valid scene",
+    "permittedMarks": [
+     0,
+     2,
+     5,
+     9,
+     12,
+     16,
+     20
+    ]
+   }
+  ],
+  "schemePages": [
+   8
   ],
   "qa": {
    "gates": [
