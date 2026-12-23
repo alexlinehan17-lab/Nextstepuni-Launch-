@@ -1832,11 +1832,13 @@ export const JUNIOR_SUBJECTS = [
   { id: 'jc-music', title: 'Music', strands: legacyCatalogueStrands('jc-music'), spec: 'Junior Cycle Music specification' },
   { id: 'jc-home-economics', title: 'Home Economics', strands: legacyCatalogueStrands('jc-home-economics'), spec: 'Junior Cycle Home Economics specification' },
   { id: 'jc-engineering', title: 'Engineering', strands: legacyCatalogueStrands('jc-engineering'), spec: 'Junior Cycle Engineering specification' },
+  { id: 'jc-applied-technology', title: 'Applied Technology', strands: legacyCatalogueStrands('jc-applied-technology'), spec: 'Junior Cycle Applied Technology specification' },
   { id: 'jc-religious-education', title: 'Religious Education', strands: legacyCatalogueStrands('jc-religious-education'), spec: 'Junior Cycle Religious Education specification' },
   { id: 'jc-science', title: 'Science', strands: legacyCatalogueStrands('jc-science'), spec: 'Junior Cycle Science specification' },
   { id: 'jc-business-studies', title: 'Business Studies', strands: legacyCatalogueStrands('jc-business-studies'), spec: 'Junior Cycle Business Studies specification' },
   { id: 'jc-geography', title: 'Geography', strands: legacyCatalogueStrands('jc-geography'), spec: 'Junior Cycle Geography specification' },
   { id: 'jc-graphics', title: 'Graphics', strands: legacyCatalogueStrands('jc-graphics'), spec: 'Junior Cycle Graphics specification' },
+  { id: 'jc-wood-technology', title: 'Wood Technology', strands: legacyCatalogueStrands('jc-wood-technology'), spec: 'Junior Cycle Wood Technology specification' },
 ] as const;
 
 /** The one released list lives in ./juniorRelease (the landing page reads it without this module). */

@@ -1,0 +1,1975 @@
+{
+ "year": 2024,
+ "_note": "How each printed part of the 2024 Common Level paper is carded. Boxes are page points; answer pictures are the scheme’s own, shown after the reveal.",
+ "stems": {
+  "q1": [
+   "The image shows a stool which is made from native Irish oak."
+  ],
+  "q1b": [
+   "The image shows a dowel joint which is being considered to join the bottom rail to the leg of the stool."
+  ],
+  "q1c": [
+   "A cutting tool must be selected to cut the circular top of the stool as shown."
+  ],
+  "q2": [
+   "The image on the right shows a design for a desk tidy which is to be made from a manufactured board."
+  ],
+  "q2b": [
+   "An incomplete working drawing of the desk tidy is shown below.",
+   "Also shown is a 3D graphic of the tidy.",
+   "On the drawing below:"
+  ],
+  "q2c": [
+   "A cutting list should be prepared to make the desk tidy."
+  ],
+  "q3": [
+   "The image on the right shows a child’s shape-sorting toy made from contrasting solid woods."
+  ],
+  "q4": [
+   "Coillte is the company which owns and manages most of Ireland’s forestry. Coillte seeks to create a sustainable future from our forests."
+  ],
+  "q4c": [
+   "The image shows the cross-section of a hardwood tree trunk."
+  ],
+  "q5": [
+   "The image on the right shows a wooden egg cup which has been turned on a lathe."
+  ]
+ },
+ "stemPictures": {
+  "q1": [
+   "1"
+  ],
+  "q1b": [
+   "1b"
+  ],
+  "q1c": [
+   "1c"
+  ],
+  "q2": [
+   "2"
+  ],
+  "q2b": [
+   "2b",
+   "2b-3d",
+   "2b"
+  ],
+  "q3": [
+   "3"
+  ],
+  "q4c": [
+   "4c"
+  ],
+  "q5": [
+   "5"
+  ]
+ },
+ "tickGrids": {
+  "5": {
+   "rows": [
+    [
+     305,
+     322
+    ],
+    [
+     326,
+     342
+    ],
+    [
+     346,
+     362
+    ],
+    [
+     366,
+     383
+    ]
+   ],
+   "cols": {
+    "Native": [
+     242,
+     314
+    ],
+    "Non-Native": [
+     323,
+     395
+    ]
+   }
+  },
+  "7": {
+   "rows": [
+    [
+     374,
+     391
+    ],
+    [
+     395,
+     412
+    ],
+    [
+     416,
+     433
+    ],
+    [
+     437,
+     454
+    ]
+   ],
+   "cols": {
+    "True": [
+     390,
+     427
+    ],
+    "False": [
+     434,
+     472
+    ]
+   }
+  },
+  "11": {
+   "rows": [
+    [
+     120,
+     138
+    ],
+    [
+     150,
+     168
+    ]
+   ],
+   "cols": {
+    "tick": [
+     207,
+     226
+    ]
+   }
+  }
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 27,
+   "sources": {
+    "1": {
+     "p": 3,
+     "box": [
+      371,
+      55,
+      506,
+      266
+     ],
+     "title": "A stool made from native Irish oak"
+    },
+    "1a-ii": {
+     "p": 3,
+     "box": [
+      142,
+      398,
+      471,
+      532
+     ],
+     "title": "The table of woods, native or non-native to Ireland"
+    },
+    "1b": {
+     "p": 4,
+     "box": [
+      304,
+      55,
+      527,
+      262
+     ],
+     "title": "A dowel joint joining the bottom rail to the leg of the stool",
+     "h": [
+      [
+       302,
+       222,
+       330,
+       240
+      ]
+     ]
+    },
+    "1c": {
+     "p": 5,
+     "box": [
+      315,
+      54,
+      434,
+      132
+     ],
+     "title": "The circular top of the stool"
+    },
+    "1c-tools": {
+     "p": 5,
+     "box": [
+      83,
+      128,
+      541,
+      342
+     ],
+     "title": "Three cutting tools labelled A, B and C",
+     "h": [
+      [
+       83,
+       116,
+       314,
+       147
+      ]
+     ]
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 22,
+   "sources": {
+    "2": {
+     "p": 6,
+     "box": [
+      277,
+      76,
+      541,
+      276
+     ],
+     "title": "A design for a desk tidy made from a manufactured board"
+    },
+    "2a-iii": {
+     "p": 6,
+     "box": [
+      80,
+      585,
+      539,
+      718
+     ],
+     "title": "The table of statements about manufactured boards"
+    },
+    "2b-3d": {
+     "p": 7,
+     "box": [
+      298,
+      54,
+      541,
+      265
+     ],
+     "title": "A 3D graphic of the desk tidy"
+    },
+    "2b": {
+     "p": 7,
+     "box": [
+      55,
+      342,
+      541,
+      668
+     ],
+     "title": "The incomplete working drawing of the desk tidy"
+    },
+    "2c": {
+     "p": 8,
+     "box": [
+      193,
+      256,
+      541,
+      543
+     ],
+     "title": "A dimensioned drawing of the desk tidy",
+     "h": [
+      [
+       191,
+       266,
+       276,
+       287
+      ]
+     ]
+    },
+    "2c-list": {
+     "p": 8,
+     "box": [
+      106,
+      573,
+      542,
+      720
+     ],
+     "title": "The cutting list for the desk tidy"
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 22,
+   "sources": {
+    "3": {
+     "p": 9,
+     "box": [
+      320,
+      55,
+      540,
+      232
+     ],
+     "title": "A child’s shape-sorting toy made from contrasting solid woods"
+    },
+    "3b": {
+     "p": 9,
+     "box": [
+      350,
+      430,
+      541,
+      550
+     ],
+     "title": "One side of the toy with a housing joint marked out on it"
+    },
+    "3b-tool": {
+     "p": 9,
+     "box": [
+      312,
+      558,
+      540,
+      670
+     ],
+     "title": "The marking out tool used to mark the depth of the joint"
+    },
+    "3c": {
+     "p": 10,
+     "box": [
+      305,
+      55,
+      541,
+      203
+     ],
+     "title": "The trench for the housing joint"
+    },
+    "3e": {
+     "p": 11,
+     "box": [
+      374,
+      54,
+      536,
+      193
+     ],
+     "title": "The toy, ready for its finish"
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 22,
+   "sources": {
+    "4": {
+     "p": 12,
+     "box": [
+      250,
+      55,
+      540,
+      220
+     ],
+     "title": "An Irish forest managed by Coillte"
+    },
+    "4b": {
+     "p": 13,
+     "box": [
+      297,
+      54,
+      541,
+      295
+     ],
+     "title": "A forest in Ireland with a mixture of hardwood and softwood trees"
+    },
+    "4c": {
+     "p": 14,
+     "box": [
+      154,
+      152,
+      434,
+      346
+     ],
+     "title": "The cross-section of a hardwood tree trunk, with four parts labelled A, B, C and D"
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 27,
+   "sources": {
+    "5": {
+     "p": 15,
+     "box": [
+      423,
+      54,
+      500,
+      180
+     ],
+     "title": "A wooden egg cup turned on a lathe"
+    },
+    "5a": {
+     "p": 15,
+     "box": [
+      328,
+      184,
+      438,
+      330
+     ],
+     "title": "The block of wood for the egg cup, with a defect labelled A"
+    },
+    "5b": {
+     "p": 15,
+     "box": [
+      79,
+      621,
+      214,
+      757
+     ],
+     "title": "A woodturning item"
+    },
+    "5c": {
+     "p": 16,
+     "box": [
+      305,
+      50,
+      541,
+      222
+     ],
+     "title": "The block of wood and the egg cup to be turned from it",
+     "h": [
+      [
+       303,
+       57,
+       316,
+       73
+      ]
+     ]
+    },
+    "5d": {
+     "p": 17,
+     "box": [
+      307,
+      55,
+      541,
+      210
+     ],
+     "title": "A set of six egg cups",
+     "h": [
+      [
+       303,
+       55,
+       338,
+       75
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-3-7",
+   "concept": "why-use-oak",
+   "about": "Why oak suits a stool.",
+   "stem": [
+    "q1"
+   ],
+   "text": [
+    "Give one reason to use oak to make the stool."
+   ],
+   "sources": [
+    "1"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason to use oak to make the stool.",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Hardwearing wood",
+       "Environmentally friendly",
+       "Nice grain pattern",
+       "Wood is easy to work with"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-1",
+   "concept": "native-irish-woods",
+   "about": "Which woods are native to Ireland.",
+   "text": [
+    "Oak is a native Irish hardwood. Using a tick (✓) indicate which of the following woods are native or non-native to Ireland.",
+    "Ash",
+    "Mahogany",
+    "Sycamore",
+    "Balsa"
+   ],
+   "sources": [
+    "1a-ii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Ash — Native",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Mahogany — Non-Native",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Sycamore — Native",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Balsa — Non-Native",
+     "marks": 1
+    }
+   ],
+   "tick": {
+    "p": 5,
+    "says": [
+     "Native",
+     "Non-Native",
+     "Native",
+     "Non-Native"
+    ]
+   },
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     136,
+     278,
+     402,
+     390
+    ],
+    "alt": "The scheme’s ticked table. Ash: Native. Mahogany: Non-Native. Sycamore: Native. Balsa: Non-Native."
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-wood-technology-3-12",
+   "concept": "native-or-imported-hardwoods",
+   "about": "Why use native hardwood rather than imported.",
+   "text": [
+    "The use of native Irish woods in Wood Technology can promote environmental sustainability.",
+    "Give one reason for using native Irish hardwood instead of imported hardwoods."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Give one reason for using native Irish hardwood instead of imported hardwoods.",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "More sustainable to use locally sourced timber",
+       "Planting local forest benefits the environment",
+       "Additional transport costs for imported timbers."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-i"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "dowel-joint-pros-cons",
+   "about": "For and against a dowel joint.",
+   "stem": [
+    "q1b"
+   ],
+   "text": [
+    "Give one advantage and one disadvantage of using this dowel joint."
+   ],
+   "sources": [
+    "1b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Easy to make",
+       "Quick to assemble/disassemble"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Disadvantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Difficult to drill the holes accurately",
+       "Weaker jointing method"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-ii"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "frame-joints",
+   "about": "Another joint for the rail and leg.",
+   "stem": [
+    "q1b"
+   ],
+   "text": [
+    "Name and sketch one other possible joint that could be used to join the bottom rail to the leg."
+   ],
+   "sources": [
+    "1b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name of one other possible joint",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Mortise and tenon joint",
+       "halving joint",
+       "dovetail joint",
+       "domino joint"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "sketch one other possible joint that could be used to join the bottom rail to the leg",
+     "marks": 4,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     322,
+     72,
+     488,
+     228
+    ],
+    "alt": "The scheme’s sketch of a mortise and tenon joint, the tenon on the rail drawn apart from the mortise in the leg."
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "saws-for-curves",
+   "about": "Naming three saws that cut curves.",
+   "stem": [
+    "q1c"
+   ],
+   "text": [
+    "State the correct name for each of the cutting tools labelled A, B, and C below."
+   ],
+   "sources": [
+    "1c",
+    "1c-tools"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A – Jigsaw",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B – Scroll saw",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C – Bandsaw",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "1c-tools",
+    "alt": "Three cutting tools labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Jigsaw",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Scroll saw",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Bandsaw",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "choosing-a-saw",
+   "about": "Choosing a saw for the round top.",
+   "stem": [
+    "q1c"
+   ],
+   "text": [
+    "Recommend a preferred cutting tool from above and give a reason for your selection."
+   ],
+   "sources": [
+    "1c",
+    "1c-tools"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Recommendation",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Suitable reason for tool/machine choice.",
+     "marks": 2
+    }
+   ],
+   "labels": {
+    "source": "1c-tools",
+    "alt": "Three cutting tools labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Jigsaw",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "B",
+      "meaning": "Scroll saw",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "C",
+      "meaning": "Bandsaw",
+      "askedInThisQuestion": false
+     }
+    ]
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-iii"
+   ],
+   "topic": "jc-wood-technology-1-10",
+   "concept": "scroll-saw-safety",
+   "about": "Working safely at a scroll saw.",
+   "text": [
+    "List two specific safety precautions that should be observed when using cutting tool B above."
+   ],
+   "sources": [
+    "1c-tools"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "List two specific safety precautions to be observed when using cutting tool B.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Always wear correct eye protection",
+       "Always wear dust mask",
+       "Keep fingers and hands away from blade",
+       "Loose or long sleeves should be rolled up",
+       "Hold material firmly on the table when cutting."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "labels": {
+    "source": "1c-tools",
+    "alt": "Three cutting tools labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Jigsaw",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "B",
+      "meaning": "Scroll saw",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "C",
+      "meaning": "Bandsaw",
+      "askedInThisQuestion": false
+     }
+    ]
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-3-3",
+   "concept": "manufactured-boards",
+   "about": "Naming manufactured boards.",
+   "stem": [
+    "q2"
+   ],
+   "text": [
+    "Name two possible manufactured boards that could be used to make the desk tidy."
+   ],
+   "sources": [
+    "2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name two possible manufactured boards.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "Lamwood/Pineboard",
+       "Plywood",
+       "Medium Density Fibreboard (MDF)",
+       "Chipboard"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-4",
+   "concept": "manufactured-boards-pros-cons",
+   "about": "For and against manufactured boards.",
+   "stem": [
+    "q2"
+   ],
+   "text": [
+    "Give one advantage and one disadvantage of using a manufactured board to make this desk tidy."
+   ],
+   "sources": [
+    "2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Available in large sheet sizes",
+       "Cheaper"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Disadvantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Edges require additional edge finishing",
+       "Surface grain pattern not always attractive"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-wood-technology-3-3",
+   "concept": "manufactured-boards-true-or-false",
+   "about": "True or false statements about manufactured boards.",
+   "text": [
+    "Indicate with a tick (✓) whether each of the following statements is true or false.",
+    "Manufactured boards are normally less expensive than solid wood",
+    "Manufactured boards are more sustainable than using solid wood",
+    "Manufactured boards grow in all soil types",
+    "Manufactured boards are normally made from waste materials"
+   ],
+   "sources": [
+    "2a-iii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Manufactured boards are normally less expensive than solid wood — True",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Manufactured boards are more sustainable than using solid wood — True",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Manufactured boards grow in all soil types — False",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Manufactured boards are normally made from waste materials — True",
+     "marks": 1
+    }
+   ],
+   "tick": {
+    "p": 7,
+    "says": [
+     "True",
+     "True",
+     "False",
+     "True"
+    ]
+   },
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     93,
+     346,
+     477,
+     460
+    ],
+    "alt": "The scheme’s ticked table. Manufactured boards are normally less expensive than solid wood: True. Manufactured boards are more sustainable than using solid wood: True. Manufactured boards grow in all soil types: False. Manufactured boards are normally made from waste materials: True."
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-i"
+   ],
+   "topic": "jc-wood-technology-1-6",
+   "concept": "completing-an-elevation",
+   "about": "Completing the elevation of a desk tidy.",
+   "stem": [
+    "q2b"
+   ],
+   "text": [
+    "Complete the elevation.",
+    "Note: Hidden detail is not required."
+   ],
+   "sources": [
+    "2b-3d",
+    "2b"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete the elevation.",
+     "marks": 3,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     188,
+     497,
+     489.8,
+     591
+    ],
+    "fills": true,
+    "alt": "The scheme’s completed elevation of the desk tidy, its completion in red, beside the end view."
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-ii"
+   ],
+   "topic": "jc-wood-technology-1-6",
+   "concept": "completing-a-plan",
+   "about": "Completing the plan of a desk tidy.",
+   "stem": [
+    "q2b"
+   ],
+   "text": [
+    "Complete the plan.",
+    "Note: Hidden detail is not required."
+   ],
+   "sources": [
+    "2b-3d",
+    "2b"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete the plan.",
+     "marks": 3,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     188,
+     497,
+     489.8,
+     692
+    ],
+    "h": [
+     [
+      184,
+      603,
+      195,
+      622
+     ]
+    ],
+    "alt": "The scheme’s completed drawing of the desk tidy, its completion in red: the plan is below the elevation."
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-1-1",
+   "concept": "why-a-cutting-list",
+   "about": "Why prepare a cutting list.",
+   "stem": [
+    "q2c"
+   ],
+   "text": [
+    "Give one reason why it is important to prepare a cutting list before making the tidy."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Give one reason for preparing a cutting list.",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Provides the list of all the materials and their sizes",
+       "Can be used when cutting/preparing material for a project",
+       "Used to find the cost a project",
+       "Reduces waste."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-1-1",
+   "concept": "cutting-list",
+   "about": "Completing a cutting list.",
+   "stem": [
+    "q2c"
+   ],
+   "text": [
+    "The image below shows a dimensioned drawing of the desk tidy.",
+    "Complete the cutting list given in the table below.",
+    "Note: All material is 9 mm thick."
+   ],
+   "sources": [
+    "2c",
+    "2c-list"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete the cutting list given in the table below.",
+     "marks": 4,
+     "each": 1,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     106,
+     208,
+     477,
+     340
+    ],
+    "alt": "The scheme’s completed cutting list. Base length 240. Front thickness 9. Back width 100. Sides quantity 2."
+   },
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-wood-technology-2-1",
+   "concept": "designing-a-safe-toy",
+   "about": "What to think about when designing a child’s toy.",
+   "stem": [
+    "q3"
+   ],
+   "text": [
+    "Give two considerations that should be taken into account when designing a child’s wooden toy."
+   ],
+   "sources": [
+    "3"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two considerations to be taken into account when designing child’s wooden toy.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Shape large enough that they cannot be swallowed",
+       "Non-toxic finish applied",
+       "No sharp edges",
+       "No loose parts",
+       "Fun to use/colourful."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "marking-gauge",
+   "about": "Recognising a marking gauge.",
+   "text": [
+    "The image on the right shows one side of the toy with a housing joint marked out on it.",
+    "Name the marking out tool shown which has been used to mark the depth of this joint."
+   ],
+   "sources": [
+    "3b",
+    "3b-tool"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Marking Gauge",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "cutting-a-housing-trench",
+   "about": "A tool to remove the trench of a housing joint.",
+   "text": [
+    "Name and sketch one tool that could be used to remove the trench for the housing joint as shown."
+   ],
+   "sources": [
+    "3c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name of one tool",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Tenon saw",
+       "Dovetail saw",
+       "Firmer chisel",
+       "Mallet",
+       "Router."
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "sketch one tool that could be used to remove the trench for the housing joint",
+     "marks": 4,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     313,
+     98,
+     490,
+     218
+    ],
+    "alt": "The scheme’s sketch of a mallet."
+   },
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d",
+    "e"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "finish-for-a-toy-and-preparing-the-wood",
+   "about": "Choosing a finish for a child’s toy and preparing the wood for it.",
+   "stem": [
+    "q3"
+   ],
+   "text": [
+    "(d) Suggest a suitable applied finish for the toy.",
+    "Give one reason for your choice of finish.",
+    "(e) Describe, using notes and neat freehand sketches, two of the steps involved in preparing the wood for your chosen finish."
+   ],
+   "sources": [
+    "3",
+    "3e"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name a suitable finish",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Waterbased varnish",
+       "beeswax"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Reason",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Non-toxic finish",
+       "Improves the surface finish of the toy"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "steps involved in preparing the wood for your chosen finish",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Use a scraper to remove pencil marks or scratches",
+       "Fill any holes or imperfections",
+       "Sand all surfaces smooth using an abrasive paper – moving from course to fine",
+       "Dust down the surfaces",
+       "Wipe surfaces with a damp cloth",
+       "Cut back the raised grain using a fine abrasive paper",
+       "Wipe down with white spirits"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     311,
+     375,
+     493,
+     693
+    ],
+    "alt": "The scheme’s sketches of preparing the wood: a scraper on the surface, abrasive paper on a sanding block, and a cloth wiping the surface."
+   },
+   "schemePages": [
+    9
+   ],
+   "sketchNote": {
+    "noun": "step",
+    "part": "e"
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-3-10",
+   "concept": "forest-management",
+   "about": "Why Ireland’s forests are managed.",
+   "stem": [
+    "q4"
+   ],
+   "text": [
+    "Give two reasons why it is necessary to manage Ireland’s forests."
+   ],
+   "sources": [
+    "4"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Give two reasons why it is necessary to manage Ireland’s forests.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Provide a steady supply of timber to meet needs",
+       "Make appropriate use of land",
+       "Maintain eco-systems and biodiversity",
+       "Provide employment",
+       "Appropriate species can be planted."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-10",
+   "concept": "benefits-of-forestry",
+   "about": "What planting forestry gives back.",
+   "stem": [
+    "q4"
+   ],
+   "text": [
+    "List two benefits of planting forestry."
+   ],
+   "sources": [
+    "4"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "List two benefits of planting forestry.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Produce oxygen for our environment",
+       "Absorb CO2 – reduce pollution",
+       "Provide for wellbeing – walking trials, green spaces, etc",
+       "Provide habitat from insects, animals and plants",
+       "Provide timber for timber industry",
+       "Provide employment",
+       "Appropriate species can be planted."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-3-5",
+   "concept": "hardwood-and-softwood-leaves",
+   "about": "Telling hardwood and softwood leaves apart.",
+   "text": [
+    "The image shows a forest in Ireland which contains a mixture of hardwood and softwood trees.",
+    "Describe, using notes and freehand sketches, a characteristic of a hardwood leaf and a characteristic of a softwood leaf."
+   ],
+   "sources": [
+    "4b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Hardwood Leaf",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "options": [
+       "Leaves are broad",
+       "Change colour in the autumn",
+       "Fall off trees in the autumn."
+      ]
+     }
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Softwood leaf",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "options": [
+       "Narrow needle-shaped leaves",
+       "Have a waxy coating to protect",
+       "Stay on the trees in the winter."
+      ]
+     }
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     303,
+     375,
+     488,
+     588
+    ],
+    "h": [
+     [
+      302,
+      373,
+      306.8,
+      590
+     ]
+    ],
+    "alt": "The scheme’s sketches: a broad hardwood leaf and the narrow needles of a softwood."
+   },
+   "schemePages": [
+    10
+   ],
+   "sketchNote": {
+    "noun": "characteristic"
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "parts-of-a-tree-trunk",
+   "about": "The parts of a tree trunk’s cross-section.",
+   "stem": [
+    "q4c"
+   ],
+   "text": [
+    "From the following list, identify each part of the cross-section:",
+    "Bast, Heartwood, Bark, Annual rings"
+   ],
+   "sources": [
+    "4c"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A - Heartwood",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B - Bast",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C - Bark",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "D - Annual rings",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "4c",
+    "alt": "The cross-section of a hardwood tree trunk with four parts labelled A, B, C and D.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Heartwood",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Bast",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Bark",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "D",
+      "meaning": "Annual rings",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "function-of-the-bark",
+   "about": "What the bark does for a tree.",
+   "stem": [
+    "q4c"
+   ],
+   "text": [
+    "Describe the function of the bark."
+   ],
+   "sources": [
+    "4c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Function of the bark",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Protects the trees from animals and insects",
+       "Prevents the trees from drying out",
+       "Insulates the tree against cold and heat."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "labels": {
+    "source": "4c",
+    "alt": "The cross-section of a hardwood tree trunk with four parts labelled A, B, C and D.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Heartwood",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "B",
+      "meaning": "Bast",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "C",
+      "meaning": "Bark",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "D",
+      "meaning": "Annual rings",
+      "askedInThisQuestion": false
+     }
+    ]
+   },
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "wood-defects",
+   "about": "Recognising a star shake.",
+   "stem": [
+    "q5"
+   ],
+   "text": [
+    "Use a tick (✓) to identify the defect, labelled A, on the block of wood being considered to make the egg cup.",
+    "Veneer",
+    "Star shake"
+   ],
+   "sources": [
+    "5",
+    "5a"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Star shake",
+     "marks": 1
+    }
+   ],
+   "choices": [
+    "Veneer",
+    "Star shake"
+   ],
+   "tick": {
+    "p": 11,
+    "says": [
+     null,
+     "tick"
+    ]
+   },
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     138,
+     111,
+     242,
+     177
+    ],
+    "alt": "The scheme ticks Star shake. A: Star shake."
+   },
+   "labels": {
+    "source": "5a",
+    "alt": "A block of wood with a defect on its end labelled A.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Star shake",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "effects-of-wood-defects",
+   "about": "What a defect does to wood.",
+   "text": [
+    "Describe the effect of this defect on wood."
+   ],
+   "sources": [
+    "5a"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Describe the effect of defect on wood.",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Reduce the strength of the wood",
+       "Affect the appearance of the wood",
+       "Wood is more difficult to work with"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "wood-defects-named",
+   "about": "Naming and sketching another wood defect.",
+   "text": [
+    "Name and sketch one other wood defect."
+   ],
+   "sources": [
+    "5a"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name of one other defect",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Cup shake",
+       "Ring shake",
+       "Heart rot",
+       "Live knot."
+      ]
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "sketch one other wood defect",
+     "marks": 3,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     309,
+     277,
+     488,
+     387
+    ],
+    "alt": "The scheme’s sketches of wood defects in the end of a log."
+   },
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-1-10",
+   "concept": "woodturning-safety-shield",
+   "about": "Recognising a woodturner’s safety shield.",
+   "text": [
+    "Name the woodturning item below and give a specific use for it."
+   ],
+   "sources": [
+    "5b"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Safety shield",
+     "marks": 2
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Use",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Protect face when woodturning",
+       "Prevent wood shaving and dust getting into eyes when working"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "preparing-a-block-for-the-lathe",
+   "about": "Getting a block ready to turn.",
+   "text": [
+    "The image on the left shows a block of wood.",
+    "This block is to be woodturned to form the egg cup as shown, on the right.",
+    "With the aid of notes and neat freehand sketches, describe two steps needed to prepare the block for mounting on the lathe."
+   ],
+   "sources": [
+    "5c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Describe two steps needed to prepare the block for mounting on the lathe.",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Find the centre of the block",
+       "Mark out a circle on the block using a compass or template",
+       "Using an appropriate plane or saw, shape the circle or cut off corners to form an octagon",
+       "Align centre of block with centre of faceplate",
+       "Screw the faceplate onto the block using appropriately sized screws."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     309,
+     521,
+     488,
+     786
+    ],
+    "alt": "The scheme’s sketches of preparing the block: the centre found from the diagonals, a circle marked, the corners cut off, and the faceplate screwed on."
+   },
+   "schemePages": [
+    11
+   ],
+   "sketchNote": {
+    "noun": "step"
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "topic": "jc-wood-technology-2-6",
+   "concept": "designing-an-egg-cup-stand",
+   "about": "Designing a stand for six egg cups.",
+   "text": [
+    "The image on the right shows a set of six egg cups.",
+    "Using a neat freehand sketch with annotations, to communicate your idea, design an attractive stand to hold and display the six egg cups on a kitchen table."
+   ],
+   "sources": [
+    "5d"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation of design solution",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      4,
+      6,
+      8
+     ],
+     "contextNote": [
+      "1. Basic unit/stand without any consideration for holding and displaying of the six egg cups. (2 marks)",
+      "2. Fair attempt to hold egg cups so that they are displayed and accessible in an attractive, suitable stand - to include annotations. (4 marks)",
+      "3. Good well sketched design, showing some innovation and creativity to hold the egg cups so that they are displayed and accessible – to include annotations. (6 marks)",
+      "4. An exceptional quality design sketch of the stand, showing original innovation and creativity to hold the egg cups so that they are displayed and accessible. The sketch must be rendered or shaded and include annotations. (8 marks)"
+     ]
+    }
+   ],
+   "schemePages": [
+    12
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2149 @@
+{
+ "year": 2026,
+ "_note": "How each printed part of the 2026 Common Level paper is carded. Boxes are page points; answer pictures are the scheme’s own, shown after the reveal.",
+ "stems": {
+  "q1": [
+   "The image shows a glasses holder which is made from Scots pine, an Irish grown softwood."
+  ],
+  "q1b": [
+   "The image shows a cross-section of a tree trunk."
+  ],
+  "q1c": [
+   "The image on the right shows the woodwork joint used in the glasses holder."
+  ],
+  "q1d": [
+   "The image shows a sanding machine used to prepare the wood for an applied finish."
+  ],
+  "q2": [
+   "The image on the right shows a squirrel feeder which is made from wood and has a clear acrylic panel."
+  ],
+  "q2b": [
+   "The image shows the tool used to insert the nails."
+  ],
+  "q2c": [
+   "The image shows a dimensioned drawing of the feeder."
+  ],
+  "q2d": [
+   "The front of the squirrel feeder is to have a clear acrylic panel, as shown."
+  ],
+  "q2e": [
+   "A preservative is to be applied to the wood used to make the feeder."
+  ],
+  "q3": [
+   "The image on the right shows an initial design idea for a key rack.",
+   "The key rack consists of a wooden frame and an insert panel decorated with veneers cut in the shape of a heart."
+  ],
+  "q3c": [
+   "The image on the right shows a domino joint which is being considered to join the frame of the key rack."
+  ],
+  "q4": [
+   "The image shows a decorative panel which is made using a number of different pieces of solid wood."
+  ],
+  "q4d": [
+   "The wood used in the decorative panel needs to be seasoned."
+  ],
+  "q4di": [
+   "The image shows a method of seasoning wood."
+  ]
+ },
+ "stemPictures": {
+  "q1": [
+   "1"
+  ],
+  "q1b": [
+   "1b"
+  ],
+  "q1c": [
+   "1c"
+  ],
+  "q1d": [
+   "1d"
+  ],
+  "q2": [
+   "2"
+  ],
+  "q2b": [
+   "2b"
+  ],
+  "q2c": [
+   "2c"
+  ],
+  "q2d": [
+   "2d"
+  ],
+  "q3": [
+   "3"
+  ],
+  "q3c": [
+   "3c"
+  ],
+  "q4": [
+   "4"
+  ],
+  "q4di": [
+   "4d-i"
+  ]
+ },
+ "tickGrids": {
+  "5": {
+   "rows": [
+    [
+     166,
+     185
+    ],
+    [
+     190,
+     209
+    ],
+    [
+     214,
+     233
+    ]
+   ],
+   "cols": {
+    "Hardwoods": [
+     338,
+     402
+    ],
+    "Softwoods": [
+     411,
+     475
+    ]
+   }
+  },
+  "8": {
+   "rows": [
+    [
+     135,
+     153
+    ],
+    [
+     158,
+     175
+    ],
+    [
+     180,
+     198
+    ]
+   ],
+   "cols": {
+    "True": [
+     397,
+     435
+    ],
+    "False": [
+     444,
+     482
+    ]
+   }
+  },
+  "11": {
+   "rows": [
+    [
+     141,
+     164
+    ],
+    [
+     170,
+     193
+    ]
+   ],
+   "cols": {
+    "tick": [
+     197,
+     216
+    ]
+   }
+  }
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 34,
+   "sources": {
+    "1": {
+     "p": 3,
+     "box": [
+      338,
+      53,
+      506,
+      201
+     ],
+     "title": "The glasses holder made from Scots pine"
+    },
+    "1a-i": {
+     "p": 3,
+     "box": [
+      120,
+      224,
+      540,
+      330
+     ],
+     "title": "The table of tree groups to tick"
+    },
+    "1a-ii": {
+     "p": 3,
+     "box": [
+      60,
+      434.6,
+      512,
+      564
+     ],
+     "title": "The leaves of three common Irish trees"
+    },
+    "1b": {
+     "p": 4,
+     "box": [
+      255,
+      55,
+      541,
+      290
+     ],
+     "title": "A cross-section of a tree trunk, parts labelled A, B and C"
+    },
+    "1c": {
+     "p": 5,
+     "box": [
+      292,
+      62,
+      541,
+      250
+     ],
+     "title": "The woodwork joint used in the glasses holder",
+     "h": [
+      [
+       290,
+       57,
+       330,
+       72
+      ],
+      [
+       290,
+       115,
+       326,
+       146
+      ],
+      [
+       290,
+       244,
+       345,
+       251
+      ]
+     ]
+    },
+    "1d": {
+     "p": 6,
+     "box": [
+      380,
+      55,
+      541,
+      322
+     ],
+     "title": "A sanding machine, parts labelled A, B and C"
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 31,
+   "sources": {
+    "2": {
+     "p": 7,
+     "box": [
+      300,
+      53,
+      541,
+      247
+     ],
+     "title": "The squirrel feeder with its clear acrylic panel",
+     "h": [
+      [
+       298,
+       78,
+       317,
+       94
+      ]
+     ]
+    },
+    "2a": {
+     "p": 7,
+     "box": [
+      371,
+      249.5,
+      541,
+      524
+     ],
+     "title": "Nails and screws"
+    },
+    "2b": {
+     "p": 7,
+     "box": [
+      358,
+      550,
+      541,
+      645
+     ],
+     "title": "The tool used to insert the nails, part labelled A"
+    },
+    "2c": {
+     "p": 8,
+     "box": [
+      320,
+      54,
+      541,
+      319.6
+     ],
+     "title": "The dimensioned drawing of the feeder"
+    },
+    "2c-list": {
+     "p": 8,
+     "box": [
+      81,
+      583,
+      543,
+      744
+     ],
+     "title": "The cutting list to complete"
+    },
+    "2d": {
+     "p": 9,
+     "box": [
+      295,
+      55,
+      541,
+      230
+     ],
+     "title": "The front of the feeder with its clear acrylic panel",
+     "h": [
+      [
+       293,
+       194,
+       328,
+       210
+      ]
+     ]
+    },
+    "2d-i": {
+     "p": 9,
+     "box": [
+      79,
+      225,
+      539,
+      337
+     ],
+     "title": "The statements to tick true or false",
+     "h": [
+      [
+       360,
+       222,
+       541,
+       229.6
+      ]
+     ]
+    },
+    "2e": {
+     "p": 10,
+     "box": [
+      344,
+      54,
+      541,
+      316
+     ],
+     "title": "The squirrel feeder"
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 33,
+   "sources": {
+    "3": {
+     "p": 11,
+     "box": [
+      320,
+      74,
+      541,
+      252
+     ],
+     "title": "The initial design idea for the key rack"
+    },
+    "3a-ii": {
+     "p": 11,
+     "box": [
+      282,
+      305,
+      541,
+      482
+     ],
+     "title": "Veneers being cut from a tree log"
+    },
+    "3b": {
+     "p": 12,
+     "box": [
+      243,
+      53,
+      541,
+      171
+     ],
+     "title": "A veneer for the insert panel and the sheet of paper with the heart shape",
+     "h": [
+      [
+       241,
+       57,
+       251,
+       72
+      ],
+      [
+       241,
+       122,
+       259,
+       137
+      ],
+      [
+       241,
+       137,
+       265,
+       151
+      ],
+      [
+       241,
+       152,
+       256,
+       166
+      ]
+     ]
+    },
+    "3c": {
+     "p": 13,
+     "box": [
+      318,
+      53,
+      541,
+      293
+     ],
+     "title": "A domino joint",
+     "h": [
+      [
+       316,
+       145,
+       322,
+       161
+      ],
+      [
+       316,
+       178,
+       412,
+       287
+      ]
+     ]
+    },
+    "3c-iii": {
+     "p": 13,
+     "box": [
+      366,
+      586,
+      541,
+      745
+     ],
+     "title": "An accessory used with a domino jointer",
+     "h": [
+      [
+       364,
+       609,
+       401.5,
+       625
+      ]
+     ]
+    },
+    "3d": {
+     "p": 14,
+     "box": [
+      290,
+      52,
+      541,
+      144
+     ],
+     "title": "Keys and household reminders",
+     "h": [
+      [
+       288,
+       139,
+       317,
+       146
+      ]
+     ]
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 22,
+   "sources": {
+    "4": {
+     "p": 15,
+     "box": [
+      352,
+      54,
+      541,
+      259
+     ],
+     "title": "The decorative duck panel"
+    },
+    "4b": {
+     "p": 15,
+     "box": [
+      348,
+      285,
+      541,
+      461
+     ],
+     "title": "The panel being assembled",
+     "h": [
+      [
+       346,
+       425,
+       357,
+       456
+      ]
+     ]
+    },
+    "4c": {
+     "p": 15,
+     "box": [
+      328.5,
+      533,
+      541,
+      752
+     ],
+     "title": "The tool used when assembling the panel"
+    },
+    "4d-i": {
+     "p": 16,
+     "box": [
+      345,
+      53,
+      540,
+      276
+     ],
+     "title": "A method of seasoning wood"
+    },
+    "4d-iv": {
+     "p": 16,
+     "box": [
+      288,
+      475,
+      541,
+      654
+     ],
+     "title": "Wooden boards stacked for seasoning, pieces labelled A"
+    },
+    "4e": {
+     "p": 17,
+     "box": [
+      344,
+      55,
+      541,
+      182.6
+     ],
+     "title": "The piece of wood marked out, and the duck’s neck cut out"
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-3-5",
+   "concept": "hardwoods-and-softwoods",
+   "about": "Telling hardwoods from softwoods.",
+   "text": [
+    "Trees are divided into two groups: hardwoods and softwoods.",
+    "Using a tick (✓) indicate which of these groups the words on the left best relate to.",
+    "Generally slow growing",
+    "Broad leaves",
+    "Seeds are found in pine cones"
+   ],
+   "sources": [
+    "1a-i"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Generally slow growing — Hardwoods",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Broad leaves — Hardwoods",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Seeds are found in pine cones — Softwoods",
+     "marks": 1
+    }
+   ],
+   "tick": {
+    "p": 5,
+    "says": [
+     "Hardwoods",
+     "Hardwoods",
+     "Softwoods"
+    ]
+   },
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     86,
+     136,
+     488,
+     243
+    ],
+    "alt": "The scheme’s ticked table. Generally slow growing: Hardwoods. Broad leaves: Hardwoods. Seeds are found in pine cones: Softwoods."
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-1",
+   "concept": "identifying-tree-leaves",
+   "about": "Identifying common Irish trees by their leaves.",
+   "text": [
+    "The images show the leaves of three common Irish trees.",
+    "From the following list, identify each tree leaf.",
+    "Scots Pine, Sycamore, Beech"
+   ],
+   "sources": [
+    "1a-ii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A – Beech",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B – Scots Pine",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C – Sycamore",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-wood-technology-3-10",
+   "concept": "photosynthesis",
+   "about": "The raw materials of photosynthesis.",
+   "text": [
+    "Food for a tree is produced in its leaves by a process called photosynthesis.",
+    "Name any two of the raw materials necessary for photosynthesis to take place in a leaf."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Raw materials necessary for photosynthesis",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Carbon dioxide (CO₂)",
+       "Sunlight",
+       "Water (H₂O)",
+       "Chlorophyll",
+       "Minerals/nutrients (sap)."
+      ],
+      "perOptionSteps": [
+       2,
+       1
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-i"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "parts-of-a-tree-trunk",
+   "about": "Naming the parts of a tree trunk.",
+   "stem": [
+    "q1b"
+   ],
+   "text": [
+    "Name the parts labelled A, B, and C."
+   ],
+   "sources": [
+    "1b"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A – Bark",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B – Sapwood",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C – Heartwood",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "1b",
+    "alt": "A cross-section of a tree trunk with three parts labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Bark",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Sapwood",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Heartwood",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-ii"
+   ],
+   "topic": "jc-wood-technology-3-2",
+   "concept": "functions-of-tree-trunk-parts",
+   "about": "What the bark, sapwood and heartwood do.",
+   "stem": [
+    "q1b"
+   ],
+   "text": [
+    "State one function for each part labelled A, B, and C above."
+   ],
+   "sources": [
+    "1b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "A – Bark",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Protect the tree (from birds/animals/insects)",
+       "Prevents the tree from drying out (evaporation)",
+       "Insulates the tree against the cold and heat."
+      ]
+     }
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "B – Sapwood",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Transport food, water, minerals/nutrients."
+      ]
+     }
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "C – Heartwood",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Store food",
+       "Provide strength and support to the tree."
+      ]
+     }
+    }
+   ],
+   "labels": {
+    "source": "1b",
+    "alt": "A cross-section of a tree trunk with three parts labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Bark",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "B",
+      "meaning": "Sapwood",
+      "askedInThisQuestion": false
+     },
+     {
+      "letter": "C",
+      "meaning": "Heartwood",
+      "askedInThisQuestion": false
+     }
+    ]
+   },
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "housing-joint",
+   "about": "Recognising a housing joint.",
+   "stem": [
+    "q1",
+    "q1c"
+   ],
+   "text": [
+    "Name the joint shown."
+   ],
+   "sources": [
+    "1",
+    "1c"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Housing Joint",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "cutting-a-housing-trench",
+   "about": "Removing the trench of a housing joint with hand tools.",
+   "stem": [
+    "q1",
+    "q1c"
+   ],
+   "text": [
+    "Describe, using notes and sketches, how the trench for the joint could be removed."
+   ],
+   "sources": [
+    "1",
+    "1c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "How the trench for the joint could be removed",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Secure the workpiece in a bench vice or clamp it to a bench",
+       "Using a tenon saw, cut the sides of the trench to the required depth",
+       "Using a mallet and a suitable chisel, remove the waste material from both sides.",
+       "Clean out the bottom of the trench using a suitable chisel."
+      ],
+      "perOptionSteps": [
+       2,
+       4
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     321.5,
+     180,
+     489.4,
+     411.6
+    ],
+    "alt": "The scheme’s sketches of the trench being sawn and chiselled out."
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "parts-of-a-sanding-machine",
+   "about": "Naming the parts of a sanding machine.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "Name the parts of the sanding machine labelled A, B, and C."
+   ],
+   "sources": [
+    "1d"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A – Sanding belt",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "B – Sanding disc",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "C – Emergency stop button, power button",
+     "marks": 1
+    }
+   ],
+   "labels": {
+    "source": "1d",
+    "alt": "A sanding machine with three parts labelled A, B and C.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Sanding belt",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "B",
+      "meaning": "Sanding disc",
+      "askedInThisQuestion": true
+     },
+     {
+      "letter": "C",
+      "meaning": "Emergency stop button, power button",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "advantage-of-a-sanding-machine",
+   "about": "Why sand with a machine rather than by hand.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "Give one advantage of using a sanding machine to sand wood."
+   ],
+   "sources": [
+    "1d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage of using a sanding machine",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Quick to shape or finish pieces",
+       "Less labour intensive than doing it by hand",
+       "Will produce more accurate shaping",
+       "All edges will be square when complete."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-iii"
+   ],
+   "topic": "jc-wood-technology-1-10",
+   "concept": "sanding-machine-safety",
+   "about": "Safety precautions at a sanding machine.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "List two specific safety precautions that should be observed when using a sanding machine."
+   ],
+   "sources": [
+    "1d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Safety precautions when using a sanding machine",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Always wear dust mask",
+       "Keep fingers and hands away from moving sandpaper belt and/or sanding disc",
+       "Tie up long hair",
+       "Ensure dust extraction is turned on."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "nails-and-screws",
+   "about": "The advantages of nails and of screws.",
+   "stem": [
+    "q2"
+   ],
+   "text": [
+    "The feeder is to be assembled using either nails or screws.",
+    "Give one advantage of using nails and one advantage of using screws to assemble the feeder."
+   ],
+   "sources": [
+    "2",
+    "2a"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage of nails",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Very quick to insert nail",
+       "Very easy to insert nails",
+       "Less practical skill required to insert nails."
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage of screws",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Easy to insert and remove in the wood",
+       "Quick to insert into the wood",
+       "Strong method of jointing."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-i"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "claw-hammer",
+   "about": "Recognising a claw hammer.",
+   "stem": [
+    "q2b"
+   ],
+   "text": [
+    "Name the tool."
+   ],
+   "sources": [
+    "2b"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Claw hammer",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-ii"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "claw-of-a-hammer",
+   "about": "What the claw of a hammer is for.",
+   "stem": [
+    "q2b"
+   ],
+   "text": [
+    "State the function of the part, labelled A, on the tool."
+   ],
+   "sources": [
+    "2b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Function of the part labelled A",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "To remove nails",
+       "To pry materials apart."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "labels": {
+    "source": "2b",
+    "alt": "The tool used to insert the nails, with one part labelled A.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Claw",
+      "askedInThisQuestion": false
+     }
+    ]
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-1-6",
+   "concept": "sketching-an-elevation",
+   "about": "Sketching an elevation from a dimensioned drawing.",
+   "stem": [
+    "q2c"
+   ],
+   "text": [
+    "In the space below, draw a neat freehand sketch of the elevation of the feeder looking in the direction of the arrow.",
+    "Note: All wood material is 12 mm thick.",
+    "Hidden detail is not required."
+   ],
+   "sources": [
+    "2c"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Draw a neat freehand sketch of the elevation of the feeder",
+     "marks": 5,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     300.2,
+     418,
+     490,
+     572
+    ],
+    "alt": "The scheme’s sketch of the elevation of the feeder."
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-1-1",
+   "concept": "cutting-list",
+   "about": "Completing a cutting list from a drawing.",
+   "stem": [
+    "q2c"
+   ],
+   "text": [
+    "Complete the cutting list for the given feeder in the table below."
+   ],
+   "sources": [
+    "2c",
+    "2c-list"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Complete the cutting list for the given feeder in the table below.",
+     "marks": 3,
+     "ask": true,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     80,
+     613,
+     489,
+     758
+    ],
+    "alt": "The scheme’s completed cutting list. Base length 240. Back length 180. Roof width 100."
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-wood-technology-3-3",
+   "concept": "thermoplastics-and-thermosetting",
+   "about": "Thermoplastics, thermosetting plastics and the environment.",
+   "stem": [
+    "q2d"
+   ],
+   "text": [
+    "Indicate with a tick (✓) whether each of the following statements is true or false.",
+    "Acrylic is a thermosetting plastic",
+    "Thermoplastics can be reheated and reshaped",
+    "Plastics can be harmful to the environment"
+   ],
+   "sources": [
+    "2d",
+    "2d-i"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Acrylic is a thermosetting plastic — False",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Thermoplastics can be reheated and reshaped — True",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Plastics can be harmful to the environment — True",
+     "marks": 1
+    }
+   ],
+   "tick": {
+    "p": 8,
+    "says": [
+     "False",
+     "True",
+     "True"
+    ]
+   },
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     81,
+     106,
+     489.6,
+     207
+    ],
+    "alt": "The scheme’s ticked table. Acrylic is a thermosetting plastic: False. Thermoplastics can be reheated and reshaped: True. Plastics can be harmful to the environment: True."
+   },
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "securing-an-acrylic-panel",
+   "about": "Fitting an acrylic panel into a routed slot.",
+   "stem": [
+    "q2d"
+   ],
+   "text": [
+    "Describe, using notes and sketches, how the acrylic panel could be secured into the sides of the feeder."
+   ],
+   "sources": [
+    "2d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "How the acrylic panel could be secured into the sides of the feeder",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "A slot the width of acrylic could be removed from the side using an electric router",
+       "The slot would be stopped to create the opening at the bottom of the feeder",
+       "The acrylic would fit into the slot during assembly."
+      ],
+      "perOptionSteps": [
+       2,
+       4
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     326,
+     208.9,
+     458,
+     455
+    ],
+    "alt": "The scheme’s sketch of the side with a stopped slot routed in it to take the acrylic, and the slot seen end-on."
+   },
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e-i"
+   ],
+   "topic": "jc-wood-technology-3-3",
+   "concept": "wood-preservatives",
+   "about": "Naming a wood preservative.",
+   "stem": [
+    "q2e"
+   ],
+   "text": [
+    "Name a suitable wood preservative that could be applied to the feeder."
+   ],
+   "sources": [
+    "2e"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Suitable wood preservative",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Solvent based preservatives.",
+       "Waterborne preservative"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e-ii"
+   ],
+   "topic": "jc-wood-technology-3-8",
+   "concept": "why-preserve-wood",
+   "about": "Why a preservative is applied to wood.",
+   "stem": [
+    "q2e"
+   ],
+   "text": [
+    "Give two reasons why a preservative should be applied to the wood."
+   ],
+   "sources": [
+    "2e"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reasons why a preservative should be applied",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "To protect the wood from decay",
+       "weathering",
+       "insect/fungal attack",
+       "to enhance the appearance of the wood"
+      ],
+      "perOptionSteps": [
+       2,
+       1
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e-iii"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "applying-a-preservative",
+   "about": "Methods of applying a preservative.",
+   "stem": [
+    "q2e"
+   ],
+   "text": [
+    "List two methods of applying a preservative to the wood."
+   ],
+   "sources": [
+    "2e"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Methods of applying a preservative",
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "Brushing",
+       "Spraying",
+       "Pressure treatment",
+       "Dipping/soaking."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "marquetry",
+   "about": "Recognising marquetry.",
+   "stem": [
+    "q3"
+   ],
+   "text": [
+    "Name the veneering woodcraft technique used to make the heart shape."
+   ],
+   "sources": [
+    "3"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Marquetry",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-wood-technology-3-11",
+   "concept": "cutting-veneers",
+   "about": "How veneers are cut from a log.",
+   "text": [
+    "Veneers are cut from a tree log as shown.",
+    "Name this method of cutting veneers."
+   ],
+   "sources": [
+    "3a-ii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Flat slicing",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-wood-technology-2-14",
+   "concept": "why-use-veneers",
+   "about": "Why veneers are used instead of solid wood.",
+   "text": [
+    "Give two reasons for using veneers instead of solid wood in Wood Technology."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reasons for using veneers instead of solid wood",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Less material required, reduces waste",
+       "Reduced carbon footprint",
+       "Environmentally friendly",
+       "Large areas can be covered with less material."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "transferring-a-design",
+   "about": "Transferring a drawn outline onto a veneer.",
+   "text": [
+    "The image shows a veneer for the insert panel of the key rack and a sheet of paper with the heart shape.",
+    "Describe, using notes and sketches, two of the steps required to transfer the heart outline from the sheet of paper to the veneer."
+   ],
+   "sources": [
+    "3b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two of the steps required to transfer the heart outline from the sheet of paper to the veneer",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Tape the drawing to one edge of the wood",
+       "Insert a sheet of carbon paper underneath the drawing",
+       "Trace over the design",
+       "Check all lines are visible on the wood before removing sheets"
+      ]
+     },
+     "route": "a"
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Two of the steps required to transfer the heart outline from the sheet of paper to the veneer",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Cut around drawing",
+       "Tape this template to the wood",
+       "Trace around the template with a pencil",
+       "Sketch in missing parts as accurately as possible."
+      ]
+     },
+     "route": "b"
+    }
+   ],
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     307.5,
+     478,
+     489,
+     752
+    ],
+    "alt": "The scheme’s sketches of the two ways: tracing over carbon paper, and tracing around a cut-out template."
+   },
+   "schemePages": [
+    9
+   ],
+   "sketchNote": {
+    "noun": "step"
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "domino-joint",
+   "about": "The advantages and disadvantages of a domino joint.",
+   "stem": [
+    "q3c"
+   ],
+   "text": [
+    "Give one advantage and one disadvantage of using this joint."
+   ],
+   "sources": [
+    "3c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Quick to assemble/disassemble",
+       "Easy to make",
+       "Hidden jointing method",
+       "Strong"
+      ]
+     }
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Disadvantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Requires glue",
+       "Requires specialist/expensive equipment"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "frame-joints",
+   "about": "Naming and sketching a joint for a frame.",
+   "stem": [
+    "q3c"
+   ],
+   "text": [
+    "Name and sketch one other possible joint that could be used to join the frame."
+   ],
+   "sources": [
+    "3c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name of one other possible joint",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Haunched mortise and tenon",
+       "bridle joint",
+       "mitre halving joint",
+       "dovetail joint",
+       "mitre bridle joint",
+       "corner halving joint",
+       "dowel joint"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch one other possible joint that could be used to join the frame",
+     "marks": 4,
+     "ask": true,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     316,
+     222.6,
+     478,
+     411.8
+    ],
+    "alt": "The scheme’s sketch of a joint for the corner of the frame."
+   },
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-iii"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "domino-jointer-accessory",
+   "about": "The extractor used with a domino jointer.",
+   "text": [
+    "The image shows an accessory used with a domino jointer.",
+    "Name this power tool accessory."
+   ],
+   "sources": [
+    "3c-iii"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Portable extractor/Vacuum",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "topic": "jc-wood-technology-2-6",
+   "concept": "designing-a-key-rack",
+   "about": "Designing a wall-mounted key rack to a brief.",
+   "text": [
+    "Using a rendered sketch with annotations to communicate your idea, design a wall-mounted key rack which will:",
+    "• hold keys",
+    "• display household reminders",
+    "• include an enclosed storage compartment."
+   ],
+   "sources": [
+    "3d"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation of design solution",
+     "marks": 8,
+     "steps": [
+      0,
+      2,
+      4,
+      6,
+      8
+     ],
+     "contextNote": [
+      "1. Basic key rack unit with minimal consideration for the required criteria - sketch only (2 marks)",
+      "2. Fair attempt to meet some of the required criteria for the key rack, suitable unit - to include annotations (4 marks)",
+      "3. Good well sketched design, showing some innovation and creativity which meets all the required criteria for the key rack – to include annotations (6 marks)",
+      "4. An exceptional quality design sketch of the key rack, showing original innovation and creativity which meets all of the required criteria. The sketch must be rendered or shaded and include annotations (8 marks)"
+     ]
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "intarsia",
+   "about": "Recognising intarsia.",
+   "stem": [
+    "q4"
+   ],
+   "text": [
+    "The panel is made by cutting different shapes in wood and assembling the pieces to create the duck design, as shown.",
+    "Use a tick (✓) to identify the woodcraft technique shown.",
+    "Intarsia",
+    "Laminating"
+   ],
+   "sources": [
+    "4"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Intarsia",
+     "marks": 1
+    }
+   ],
+   "choices": [
+    "Intarsia",
+    "Laminating"
+   ],
+   "tick": {
+    "p": 11,
+    "says": [
+     "tick",
+     null
+    ]
+   },
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-wood-technology-3-3",
+   "concept": "adhesives",
+   "about": "Naming an adhesive for wood.",
+   "stem": [
+    "q4"
+   ],
+   "text": [
+    "Name one suitable adhesive that could be used in the assembly of the panel."
+   ],
+   "sources": [
+    "4",
+    "4b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Suitable adhesive",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "PVA (Polyvinyl Acetate)",
+       "Scotch/animal glue",
+       "casein glue",
+       "urea formaldehyde",
+       "cyanoacrylate",
+       "impact/contact glue"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-wood-technology-1-7",
+   "concept": "g-clamp",
+   "about": "Recognising a G clamp.",
+   "text": [
+    "Name the tool shown, used when assembling the decorative panel."
+   ],
+   "sources": [
+    "4c"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "G clamp",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-wood-technology-3-11",
+   "concept": "kiln-seasoning",
+   "about": "Recognising kiln seasoning.",
+   "stem": [
+    "q4d",
+    "q4di"
+   ],
+   "text": [
+    "Name this method."
+   ],
+   "sources": [
+    "4d-i"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Kiln/Artificial Seasoning, Compartmental Kiln",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-wood-technology-3-11",
+   "concept": "kiln-seasoning-pros-cons",
+   "about": "The advantages and disadvantages of kiln seasoning.",
+   "stem": [
+    "q4d",
+    "q4di"
+   ],
+   "text": [
+    "Give one advantage and one disadvantage of this method of seasoning wood."
+   ],
+   "sources": [
+    "4d-i"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Quick",
+       "controlled drying environment",
+       "reduces the risk of defects occuring",
+       "exact moisture content can be obtained"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Disadvantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Expensive",
+       "skilled labour required",
+       "not environmentally friendly"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-iii"
+   ],
+   "topic": "jc-wood-technology-3-11",
+   "concept": "air-seasoning",
+   "about": "The other method of seasoning: natural or air seasoning.",
+   "stem": [
+    "q4d",
+    "q4di"
+   ],
+   "text": [
+    "Name one other method of seasoning wood."
+   ],
+   "sources": [
+    "4d-i"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Natural Seasoning, Air Seasoning",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-iv"
+   ],
+   "topic": "jc-wood-technology-3-11",
+   "concept": "stickers",
+   "about": "What stickers do in a seasoning stack.",
+   "stem": [
+    "q4d"
+   ],
+   "text": [
+    "The image shows wooden boards which have been stacked for seasoning.",
+    "Name and describe the function of the pieces of wood, labelled A, placed between the boards."
+   ],
+   "sources": [
+    "4d-iv"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Stickers",
+       "spacers",
+       "stacking sticks",
+       "laths."
+      ]
+     }
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Function",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "to separate the boards for airflow",
+       "to allow for even drying",
+       "to prevent artificial defects during seasoning"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "labels": {
+    "source": "4d-iv",
+    "alt": "Wooden boards stacked for seasoning, with the pieces of wood placed between them labelled A.",
+    "labelKey": [
+     {
+      "letter": "A",
+      "meaning": "Stickers, spacers, stacking sticks, laths.",
+      "askedInThisQuestion": true
+     }
+    ]
+   },
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "topic": "jc-wood-technology-1-8",
+   "concept": "shaping-a-curved-piece",
+   "about": "Shaping a curved piece with saws, rasps and sanding.",
+   "text": [
+    "The image opposite shows a piece of wood with the outline of the duck’s neck marked out.",
+    "The wood is to be cut out, as shown on the right.",
+    "With the aid of notes and sketches, describe two of the steps required to shape the piece of wood into the duck’s neck."
+   ],
+   "sources": [
+    "4e"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two of the steps required to shape the piece of wood into the duck’s neck",
+     "group": {
+      "claimMax": 2,
+      "perOption": 4,
+      "options": [
+       "Cut out the shape of the duck’s neck using a scroll saw/coping saw/jigsaw",
+       "Use a rasp to remove any excess waste material to shape the neck shape",
+       "Sand the shape smooth to the outline of the neck using sandpaper and sanding block/dowel or bobbing sander."
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "answerPicture": {
+    "p": 12,
+    "box": [
+     309,
+     506.8,
+     489,
+     759.8
+    ],
+    "alt": "The scheme’s sketches of the neck being cut out, rasped and sanded."
+   },
+   "schemePages": [
+    12
+   ],
+   "sketchNote": {
+    "noun": "step"
+   }
+  }
+ ]
+}

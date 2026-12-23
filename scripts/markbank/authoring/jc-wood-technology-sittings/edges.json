@@ -1,0 +1,789 @@
+{
+ "2022 p10 0.712,0.064,0.900,0.245": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p12 0.178,0.119,0.904,0.276": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p13 0.617,0.064,0.909,0.182": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p14 0.470,0.375,0.902,0.556": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p14 0.522,0.065,0.872,0.204": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p15 0.437,0.065,0.909,0.211": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p16 0.134,0.146,0.870,0.665": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p16 0.680,0.672,0.830,0.882": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p17 0.586,0.065,0.877,0.215": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p3 0.531,0.488,0.869,0.664": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p4 0.146,0.139,0.613,0.280": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p4 0.627,0.088,0.907,0.240": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p5 0.509,0.386,0.630,0.469": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p5 0.608,0.064,0.909,0.202": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p6 0.134,0.628,0.905,0.785": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p6 0.613,0.065,0.909,0.268": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p7 0.097,0.331,0.909,0.893": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p7 0.583,0.068,0.909,0.291": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p9 0.628,0.065,0.865,0.227": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p10 0.541,0.064,0.914,0.448": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p11 0.133,0.678,0.905,0.839": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p11 0.551,0.068,0.905,0.247": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p13 0.588,0.067,0.902,0.232": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p14 0.133,0.713,0.905,0.872": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p14 0.608,0.065,0.880,0.369": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p15 0.138,0.663,0.909,0.811": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p15 0.602,0.133,0.907,0.475": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p16 0.565,0.067,0.904,0.312": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p17 0.566,0.067,0.884,0.221": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.160,0.651,0.835,0.800": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.588,0.093,0.904,0.242": {
+  "edges": {
+   "top": 616,
+   "bottom": 219,
+   "left": 172,
+   "right": 139
+  },
+  "fills": true
+ },
+ "2023 p4 0.501,0.067,0.905,0.240": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p6 0.144,0.255,0.739,0.442": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p6 0.571,0.067,0.905,0.278": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p6 0.596,0.450,0.843,0.545": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.101,0.354,0.909,0.893": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.549,0.140,0.905,0.248": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.712,0.068,0.905,0.158": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p8 0.111,0.211,0.454,0.568": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p8 0.585,0.068,0.905,0.192": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.625,0.067,0.882,0.184": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p10 0.512,0.065,0.909,0.241": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p11 0.628,0.064,0.900,0.229": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p12 0.420,0.065,0.907,0.261": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p13 0.499,0.064,0.909,0.350": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p15 0.133,0.738,0.359,0.899": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p15 0.551,0.218,0.736,0.392": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p15 0.711,0.064,0.840,0.214": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p16 0.512,0.059,0.909,0.264": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p17 0.516,0.065,0.909,0.249": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p3 0.239,0.473,0.791,0.632": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p3 0.623,0.065,0.850,0.316": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p4 0.511,0.065,0.885,0.311": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.529,0.064,0.729,0.157": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p6 0.134,0.695,0.905,0.853": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p6 0.465,0.090,0.909,0.328": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.092,0.406,0.909,0.793": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p7 0.501,0.064,0.909,0.315": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p8 0.178,0.680,0.911,0.855": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p8 0.324,0.304,0.909,0.645": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p9 0.524,0.663,0.907,0.796": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p9 0.538,0.065,0.907,0.276": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p9 0.588,0.511,0.909,0.653": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p10 0.333,0.311,0.751,0.487": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p10 0.522,0.067,0.909,0.237": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p11 0.536,0.064,0.909,0.257": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p11 0.596,0.697,0.907,0.876": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p12 0.622,0.064,0.909,0.284": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p13 0.407,0.068,0.909,0.220": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p14 0.538,0.065,0.909,0.387": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p14 0.578,0.552,0.909,0.865": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p15 0.136,0.708,0.911,0.874": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p15 0.514,0.065,0.869,0.283": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p16 0.578,0.067,0.909,0.268": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p17 0.464,0.067,0.909,0.222": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p3 0.133,0.629,0.907,0.789": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p3 0.390,0.065,0.909,0.227": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p5 0.541,0.068,0.909,0.186": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p6 0.563,0.064,0.909,0.178": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p7 0.602,0.065,0.907,0.308": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p7 0.674,0.311,0.887,0.487": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p8 0.581,0.424,0.907,0.557": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p8 0.653,0.065,0.905,0.324": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p8 0.682,0.578,0.884,0.850": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p9 0.091,0.147,0.907,0.708": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p9 0.383,0.734,0.907,0.879": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p10 0.578,0.064,0.909,0.375": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p11 0.474,0.362,0.909,0.572": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p11 0.538,0.088,0.909,0.299": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p12 0.408,0.063,0.909,0.203": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p13 0.534,0.063,0.909,0.348": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p13 0.615,0.696,0.909,0.885": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p14 0.487,0.062,0.909,0.171": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p15 0.552,0.633,0.909,0.893": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p15 0.585,0.339,0.909,0.547": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p15 0.591,0.064,0.909,0.308": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p16 0.580,0.063,0.907,0.328": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p17 0.578,0.065,0.909,0.217": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p3 0.101,0.516,0.860,0.670": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p3 0.202,0.266,0.907,0.392": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p3 0.568,0.063,0.850,0.239": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p5 0.491,0.074,0.909,0.297": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p6 0.638,0.065,0.909,0.382": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p7 0.504,0.063,0.909,0.293": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p7 0.602,0.653,0.909,0.766": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p7 0.623,0.296,0.909,0.622": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p8 0.136,0.692,0.912,0.884": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p8 0.538,0.064,0.909,0.380": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p9 0.133,0.267,0.905,0.400": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p9 0.496,0.065,0.909,0.273": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q1-c-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q1-d-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q2-a-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q2-b-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q2-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q2-d": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q3-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q4-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q4-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2022-CL-scheme-q4-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q1-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q1-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q1-c-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q2-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q2-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q2-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q3-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q3-c-iv": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q3-e": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q4-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q4-b-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q4-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2023-CL-scheme-q4-c-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q1-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q1-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q2-a-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q2-b-i": {
+  "edges": {
+   "bottom": 27
+  },
+  "fills": true
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q2-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q2-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q3-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q3-d-e": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q4-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q5-a-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q5-a-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2024-CL-scheme-q5-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q1-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q1-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q1-c": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q2-a": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q2-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q2-e": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q2-g-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q3-d-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q3-e": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q4-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q4-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2025-CL-scheme-q4-d-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2026-CL-scheme-q1-a-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2026-CL-scheme-q1-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2026-CL-scheme-q2-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2026-CL-scheme-q2-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2026-CL-scheme-q2-d-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2026-CL-scheme-q2-d-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2026-CL-scheme-q3-b": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2026-CL-scheme-q3-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-wood-technology-2026-CL-scheme-q4-e": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2022-CL-paper-q1-a-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2022-CL-paper-q1-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2022-CL-paper-q1-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2022-CL-paper-q2-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2022-CL-paper-q2-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2022-CL-paper-q3-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2022-CL-paper-q3-b-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2022-CL-paper-q3-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2022-CL-paper-q3-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2023-CL-paper-q1-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2023-CL-paper-q1-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2023-CL-paper-q1-c-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2023-CL-paper-q3-d-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2023-CL-paper-q3-d-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2024-CL-paper-q1-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2024-CL-paper-q1-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2024-CL-paper-q1-c-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2024-CL-paper-q4-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2024-CL-paper-q4-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2024-CL-paper-q5-a-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2025-CL-paper-q1-b": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2025-CL-paper-q1-d-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2025-CL-paper-q1-d-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2025-CL-paper-q2-a": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2026-CL-paper-q1-b-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2026-CL-paper-q1-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2026-CL-paper-q1-d-i": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2026-CL-paper-q2-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-wood-technology-2026-CL-paper-q4-d-iv": {
+  "edges": {},
+  "fills": false
+ }
+}
