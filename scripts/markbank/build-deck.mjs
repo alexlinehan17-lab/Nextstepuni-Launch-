@@ -1515,8 +1515,11 @@ function brokenGlyphs(text) {
   // with U+055A, which Calibri draws as its own glyph 6722 (rendered: a right
   // single quote): the SEC's document holds the character itself, as Croatian's
   // U+01C3 does. Junior Cycle Irish only; every other deck is checked as before.
+  // The 2023 Junior Cycle Classics scheme marks Q21's third sentence "Psȳchē ...
+  // cōnspexit," with y-macron (U+0233), the long vowel Latin texts mark: printed
+  // so in the scheme and drawn as that letter. Junior Cycle Classics only.
   const hits = (text.match(BROKEN) ?? []).filter(ch => !REAL.test(ch) && !(SUBJECT_ID === 'music' && ch === 'ƒ')
-    && !(SUBJECT_ID === 'jc-irish' && ch === '\u055A'));
+    && !(SUBJECT_ID === 'jc-irish' && ch === '\u055A') && !(SUBJECT_ID === 'jc-classics' && ch === '\u0233'));
   if (!hits.length) return null;
   const uniq = [...new Set(hits)];
   return `${hits.length} unreadable glyph(s) from a broken font subset, e.g. `

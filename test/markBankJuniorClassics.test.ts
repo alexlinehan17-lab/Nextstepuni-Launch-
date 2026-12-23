@@ -28,7 +28,7 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 const tags: TagPaper[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/paper-trail/topic-tags/tags/jc-classics.json'), 'utf8'));
 
 // The scheme's total for each question, as it prints them, section by section (A Q1-6, B Q7-12, C Q13-20, D Q21-28
-// in 2026; 2024 runs A Q1-6, B Q7-14, C Q15-22, D Q23-29). A part the paper prints as an alternative ("answer
+// in 2026; 2024 runs A Q1-6, B Q7-14, C Q15-22, D Q23-29; 2023 A Q1-6, B Q7-13, C Q14-22, D Q23-30). A part the paper prints as an alternative ("answer
 // (i) or (ii)", 2024 Q6(b)) is carded twice; the second card is named here against its partner and counted once.
 const SITTINGS: Record<number, { cards: number; sections: Record<string, number[]>; alternatives?: Record<string, string> }> = {
   2026: {
@@ -58,6 +58,15 @@ const SITTINGS: Record<number, { cards: number; sections: Record<string, number[
       D: [6, 18, 20, 15, 20, 85, 16],
     },
     alternatives: { 'jc-classics-2024-cl-q6-b-ii': 'jc-classics-2024-cl-q6-b-i' },
+  },
+  2023: {
+    cards: 66,
+    sections: {
+      A: [30, 30, 30, 30, 30, 30],
+      B: [10, 15, 20, 45, 25, 15, 50],
+      C: [16, 20, 20, 4, 10, 15, 50, 30, 15],
+      D: [18, 17, 20, 15, 10, 40, 50, 10],
+    },
   },
 };
 
@@ -130,7 +139,11 @@ describe('Junior Cycle Classics deck', () => {
     const RUBRIC = /This examination paper will be graded|All candidates must answer|Attempt all questions/;
     expect(authored.filter(card => card.stem && RUBRIC.test(card.stem)).map(card => card.id)).toEqual([]);
     const abbreviating = authored.filter(card => card.stem?.includes('m. = masculine'));
-    expect(abbreviating.every(card => /glossary/i.test(JSON.stringify([card.sourceMaterial, card.additionalSourceMaterials])))).toBe(true);
+    // 2023 Q15(a) has no glossary, but its table's worked example prints the Latin word as a glossary does ("urbs,
+    // urbis (f.)") and the part asks for the gender, so the student needs the line there too.
+    const GLOSSARY_FORM = new Set(['jc-classics-2023-cl-q15-a']);
+    expect(abbreviating.filter(card => !GLOSSARY_FORM.has(card.id)
+      && !/glossary/i.test(JSON.stringify([card.sourceMaterial, card.additionalSourceMaterials]))).map(card => card.id)).toEqual([]);
     expect(abbreviating.length).toBeGreaterThan(0);
     expect(abbreviating.filter(card => sectionOf(card) !== 'C').map(card => card.id)).toEqual([]);
   });

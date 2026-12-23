@@ -7692,4 +7692,2568 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q1-a", topicId: "jc-classics-4-2", conceptId: "jc-classics-correct-information-into-gods-goddesses-images",
+    section: "Q1", questionRef: "2023 CL Q1(a)",
+    questionText: "Write the correct information into the table below for the gods and goddesses shown in these six images. The first row of the table has been completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "goddess-wheat-harvest", kind: "criterion", verbatim: "Goddess of wheat and the harvest — Demeter / Ceres / 5", marks: 3, contextNote: "15 marks (15 x 1 mark)\nNB: if Greek and Roman names are correct but swapped for a god/goddess, award 1 mark", permittedMarks: [0,1,2,3] },
+    { id: "goddess-love-beauty", kind: "criterion", verbatim: "Goddess of love and beauty — Aphrodite / Venus / 6", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "god-sea-horses", kind: "criterion", verbatim: "God of the sea and horses — Poseidon / Neptune / 4", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "god-wine-theatre", kind: "criterion", verbatim: "God of wine and theatre — Dionysus / Bacchus / 1", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "god-sky-weather", kind: "criterion", verbatim: "God of the sky and weather. — Zeus / Jupiter / 3", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–6",
+          "title": "Six images of gods and goddesses",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.091,
+                            0.454,
+                            0.907,
+                            0.89
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "Role, Greek name, Roman name, number of image",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.091,
+                                  0.192,
+                                  0.91,
+                                  0.454
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q1-b-c", topicId: "jc-classics-4-4", additionalTopicIds: ["jc-classics-4-8"], conceptId: "jc-classics-brief-summary-myth-features-favourite-god",
+    section: "Q1", questionRef: "2023 CL Q1(b)–(c)",
+    questionText: "(b) Write a brief summary of a myth that features your favourite god / goddess. In your answer, describe the role that this god / goddess plays in this myth.\n(c) Explain why the god / goddess from part (b) is your favourite. Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "full-summary-myth-including", kind: "criterion", verbatim: "Full summary of myth, including accurate information (e.g. proper names)", marks: 10, contextNote: "8-10 marks: Full summary of myth, including accurate information (e.g. proper names)\nFully describes role/involvement of favourite god/ goddess in myth\n5-7 marks: Somehow lacking in its completeness, such as:\n- summary lacks key detail(s)\n- role of favourite god / goddess is not fully stated\n- some inaccurate/overly generic information, showing incomplete understanding\n1-4 marks: Answer is overly basic or generic, such as:\n- very brief summary\n- short statement of role of favourite god / goddess\n- includes several inaccuracies\nOr only writes the name of the god/goddess", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    { id: "full-clear-explanation-including", kind: "criterion", verbatim: "Full and clear explanation, including at least two developed reasons", marks: 5, contextNote: "5 marks: Full and clear explanation, including at least two developed reasons, such as:\n- specific actions god / goddess takes\n- importance of domain in ancient Greek / Roman society\n- importance to candidate\n- appearance or symbols\n- personality traits\n- affinity for hero /heroine they support or other myths\n1-3 marks: Explanation lacks clarity, is very brief, or reasons lack development\n- 1-2 reasons given, with some explanation\n- Not very developed, points are more generic or inaccurate", permittedMarks: [0,1,2,3,5] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q10-a", topicId: "jc-classics-6-2", conceptId: "jc-classics-identify-epithets-text",
+    section: "Q10", questionRef: "2023 CL Q10(a)",
+    stem: "Read these two texts from Homer’s Iliad and answer the questions that follow.",
+    questionText: "(a) Identify two epithets in Text A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "text", kind: "criterion", verbatim: "Any two from Text A", marks: 5, contextNote: "5 marks: Any two from Text A\n3 marks: Any one from Text A\n0 marks: Not attempted, epithets incorrectly identified", permittedMarks: [0,3,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A: Iliad, Book 3",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.131,
+                            0.121,
+                            0.652,
+                            0.337
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q10-b", topicId: "jc-classics-6-4", additionalTopicIds: ["jc-classics-6-6"], conceptId: "jc-classics-own-words-detail-helen-doing-text",
+    section: "Q10", questionRef: "2023 CL Q10(b)",
+    stem: "Read these two texts from Homer’s Iliad and answer the questions that follow.",
+    questionText: "(b) In your own words, describe in detail what Helen is doing in Text A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "very-good-description-accounts", kind: "criterion", verbatim: "Very good description, which accounts for most of the details in Text A", marks: 8, contextNote: "8 marks: Very good description, which accounts for most of the details in Text A\nAll in own words\n5 marks: Good description, which accounts for many of the details in Text A\nMostly in own words\n3 marks: Very brief description\nOr a longer description, but overly reliant on quotations from Text A\n0 marks: Not attempted / only relies on quotations", permittedMarks: [0,3,5,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A: Iliad, Book 3",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.131,
+                            0.121,
+                            0.652,
+                            0.337
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q10-c", topicId: "jc-classics-6-4", additionalTopicIds: ["jc-classics-6-6"], conceptId: "jc-classics-ways-text-b-shows-andromache-loves",
+    section: "Q10", questionRef: "2023 CL Q10(c)",
+    stem: "Read these two texts from Homer’s Iliad and answer the questions that follow.",
+    questionText: "(c) Explain two ways in which Text B shows that Andromache loves her husband, Hector.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "very-good-explanation-using", kind: "criterion", verbatim: "Very good explanation, using two developed points supported by evidence from Text B", marks: 12, contextNote: "10-12 marks: Very good explanation, using two developed points supported by evidence from Text B\nIncludes analysis of text\n6-8 marks: Good explanation, using two points supported by evidence from Text B\n4 marks: Very brief explanation or gives some commentary about Andromache loving Hector, reliant on quotations from Text B", permittedMarks: [0,4,6,7,8,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text B",
+          "title": "Text B: Iliad, Book 22",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.131,
+                            0.684,
+                            0.662,
+                            0.865
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q10-d", topicId: "jc-classics-6-6", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-text-text-b-typical-portrayals-female",
+    section: "Q10", questionRef: "2023 CL Q10(d)",
+    stem: "Read these two texts from Homer’s Iliad and answer the questions that follow.",
+    questionText: "(d) Do you think Text A and Text B are typical portrayals of female characters in the Iliad?\nExplain your answer with evidence from Text A, Text B and other evidence from the Iliad.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "clear-opinion-typical-portrayal", kind: "criterion", verbatim: "Clear opinion on typical portrayal of female characters", marks: 20, contextNote: "Indicative points\n- Text A: women not involved in the action or decision making; observers rather than participants; weaving as a woman’s role\n- Text B: worry about men at war and their own fate, which depend on the outcome of war\n- treated like objects and subjected to violence: Briseis, Chryseis\n- powerless even though queens/princesses: Hecuba, Cassandra, Andromache\n- powerful female goddesses in contrast to mortal women\n20 marks: Clear opinion on typical portrayal of female characters\nExcellent explanation, with at least two well-developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\nEvidence/analysis is contextualised, showing high level of understanding of Iliad\n16 marks: Clear opinion on typical portrayal of female characters\nVery good explanation, with at least two developed points\nDiscusses relevant evidence from Text A, Text B and another section of Iliad\n12 marks: Opinion on (typical) portrayal of female characters\nGood explanation, with at least one point\nIncludes evidence from at least two: Text A, Text B and another section of Iliad\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Brief or basic explanation / attempt to give opinion on portrayal of female characters\nRefers to any one: Text A, Text B and another section of Iliad\nOr\nMakes any general point about female portrayal in myth / classical literature", permittedMarks: [0,1,2,3,4,5,6,7,8,12,16,20] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A: Iliad, Book 3",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.131,
+                            0.121,
+                            0.652,
+                            0.337
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "Text B",
+                "title": "Text B: Iliad, Book 22",
+                "pages": [
+                      20
+                ],
+                "regions": [
+                      {
+                            "p": 20,
+                            "r": [
+                                  0.131,
+                                  0.684,
+                                  0.662,
+                                  0.865
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q11", topicId: "jc-classics-6-10", additionalTopicIds: ["jc-classics-6-8"], conceptId: "jc-classics-opinion-hero-iliad-most-closely-follows",
+    section: "Q11", questionRef: "2023 CL Q11",
+    questionText: "In your opinion, which hero in the Iliad most closely follows the code of behaviour for a Homeric hero? Explain your answer with evidence from your reading of the Iliad.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
+    rows: [
+    { id: "clear-opinion-given-about", kind: "criterion", verbatim: "Clear opinion given about one hero in the Iliad", marks: 25, contextNote: "Indicative points\n- definition of timé, kleos, aidós, areté, or pathos\n- connection between Homeric code and life in Homeric society\n- decisions and actions made by the hero\n- candidate’s own values / personal code of honour\n- analysis of Iliad, heroism, specific heroes\n25 marks: Clear opinion given about one hero in the Iliad\nGood explanation, using 2-3 developed points\nDiscusses evidence from study of the Iliad\nDemonstrates an understanding of the Homeric code of behaviour\n15 – 20 marks: Opinion given about one hero in the Iliad\nExplains opinion, using at least 2 points\nIncludes evidence from study of Iliad\nDemonstrates and understanding of heroics/ implicit reference to Homeric code\nMight include inaccuracies or opinion is less clear / lacking evidence\n1 – 10 marks: Very brief/basic/generic explanation\nRefers to evidence from study of Iliad / Homeric society but is mostly description of events rather than referring to heroic behaviour\nOR\nMakes any general point(s) about decisions/actions/personality of one hero in the Iliad", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,15,16,17,18,19,20,25] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q12-a-b-c-d-e-f-g", topicId: "jc-classics-7-5", conceptId: "jc-classics-",
+    section: "Q12", questionRef: "2023 CL Q12(a)–(g)",
+    questionText: "Use this list of architectural terms to label any five architectural features in the images below.\nYou may only write one term in each of the boxes below.\narch; capital; column; dome; base; pediment; cornice.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "dome-b-pediment-c", kind: "anyN", verbatim: "(a) dome, (b) pediment, (c) capital, (d) column, (e) cornice, (f) arch, (g) base.", marks: 15, contextNote: "Question 12: 15 marks (5 x 3 marks)", group: {"claimMax":5,"perOption":3,"options":["(a) dome","(b) pediment","(c) capital","(d) column","(e) cornice","(f) arch","(g) base"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images",
+          "title": "Cork Courthouse and St. Stephen’s Green, Dublin, with boxes (a) to (g)",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.074,
+                            0.171,
+                            0.947,
+                            0.848
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q13-a-b-c", topicId: "jc-classics-7-7", additionalTopicIds: ["jc-classics-7-4"], conceptId: "jc-classics-ancient-roman-building-structure-person-who",
+    section: "Q13", questionRef: "2023 CL Q13(a)–(c)",
+    stem: "Answer the following questions.",
+    questionText: "(a) Name one ancient Roman building / structure and the person who commissioned it.\n(b) Describe in detail the appearance of the building / structure you named in part (a).\nIn your answer, include details related to key points, such as:\n• architectural features; decoration; interior; exterior; design / layout.\n(c) Write about the life of the person who commissioned the building / structure in part (a).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "correct-building", kind: "point", verbatim: "correct building", marks: 2, contextNote: "3 marks: 2 marks for correct building, 1 mark for correct person\n(Do not penalise for spelling errors)" },
+    { id: "correct-person", kind: "point", verbatim: "correct person", marks: 1 },
+    { id: "comprehensive-description-building-structure", kind: "criterion", verbatim: "Comprehensive description of the building / structure", marks: 15, contextNote: "In your answer, include details related to key points, such as:\n• architectural features; decoration; interior; exterior; design / layout.\n15 marks: Comprehensive description of the building / structure\nIncludes excellent details related to at least four key architectural features\n12 marks: Very good description of the building / structure\nIncludes specific details related at least three key architectural features\n9 marks: Good description of the building / structure\nIncludes details related to least two architectural features\n1-5 marks: Very brief / basic description of the building / structure\nOr\nA description including mostly generic or inaccurate architectural information", permittedMarks: [0,1,2,3,4,5,9,12,15] },
+    { id: "very-good-account-including", kind: "criterion", verbatim: "Very good account, including a range of accurate, specific information about the person", marks: 12, contextNote: "Indicative points\n- personal life: family, personality, death\n- public life: political or military career, successes and failures\n10-12 marks: Very good account, including a range of accurate, specific information about the person\nTwo (well) developed points or five factual statements, which are detailed and specific\n6-9 marks: Good account, including mostly accurate and specific information about the person\nOne developed point or at least three factual statements.\n1-5 marks: Very brief/ basic account or makes some accurate statements\nAt least one valid point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q13-d", topicId: "jc-classics-7-7", additionalTopicIds: ["jc-classics-7-6"], conceptId: "jc-classics-opinion-roman-buildings-structures-good-way",
+    section: "Q13", questionRef: "2023 CL Q13(d)",
+    stem: "Answer the following questions.",
+    questionText: "(d) In your opinion, are Roman buildings / structures a good way of commemorating people or events? Explain your reasons with evidence from your study of Roman architecture.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "clear-opinion-given-about", kind: "criterion", verbatim: "Clear opinion given about commemorative use of Roman architecture", marks: 20, contextNote: "Indicative points\n- material and methods meant they were built to last\n- public architecture, seen by citizens and foreigners alike\n- impressive structures convey a sense of power\n- public benefited from the use of these spaces\n- many people were illiterate, so architecture as a means of communicating messages widely\n- part of propaganda, leaders concerned with legacy and self-image, competitive\n- historical importance\n20 marks: Clear opinion given about commemorative use of Roman architecture\nExcellent explanation, with at least two well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\nIncludes analysis\n16 marks: Clear opinion given about commemorative use of Roman architecture\nVery good explanation, with two developed points or one well-developed points\nDiscusses relevant and specific evidence from study of Roman architecture\n12 marks: Opinion given about (commemorative use of) Roman architecture\nGood explanation, with at least one point\nIncludes evidence from study of Roman architecture\nMight include inaccuracies or opinion is less clear / lacking evidence\n1-8 marks: Very brief explanation / attempt to give opinion about Roman architecture\nRefers to evidence from study of Roman architecture\nOr\nMakes any general point about function/purpose/legacy of Roman architecture", permittedMarks: [0,1,2,3,4,5,6,7,8,12,16,20] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q14-a-b-c-d", topicId: "jc-classics-8-1", additionalTopicIds: ["jc-classics-8-16"], conceptId: "jc-classics-match-latin-phrases-abbreviations-their-meanings",
+    section: "Q14", questionRef: "2023 CL Q14(a)–(d)",
+    questionText: "Match the following Latin phrases and abbreviations with their meanings, by placing a tick (✓) in the correct box. Tick one box only in each case.\n(a) ad nauseam\nto the point of boredom; feeling queasy; from nothing.\n(b) quid prō quō\nan unfair deal; something in exchange for something; money.\n(c) etc.\nfor example; and the rest; and all.\n(d) i.e.\nin the evening; in the morning; that is.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "ad-nauseam", kind: "point", verbatim: "ad nauseam — to the point of boredom", marks: 4, contextNote: "Question 14: 16 marks (4 x 4 marks)" },
+    { id: "quid-pr-qu", kind: "point", verbatim: "quid prō quō — something in exchange for something", marks: 4 },
+    { id: "etc", kind: "point", verbatim: "etc. — and the rest", marks: 4 },
+    { id: "i-e", kind: "point", verbatim: "i.e. — that is", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q15-a", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-there-sets-english-words-derive-same",
+    section: "Q15", questionRef: "2023 CL Q15(a)",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(a) In the table below, there are sets of English words that derive from the same Latin word. For each set, give the Latin word (nominative singular, genitive singular, gender) and its meaning. The first one is completed as an example.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "2-nominative-1-stem", kind: "criterion", verbatim: "2 marks for nominative (1 stem + 1 ending)", marks: 4, contextNote: "(a) 8 marks (2 x 4 marks)", permittedMarks: [0,1,2,3,4], parts: [{"id":"set-1","verbatim":"Set 1","marks":2,"permittedMarks":[0,1,2]},{"id":"set-2","verbatim":"Set 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "1-genitive-gender-5", kind: "criterion", verbatim: "1 mark for genitive and gender (.5 each)", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"set-1","verbatim":"Set 1","marks":1,"permittedMarks":[0,1]},{"id":"set-2","verbatim":"Set 2","marks":1,"permittedMarks":[0,1]}] },
+    { id: "1-meaning", kind: "criterion", verbatim: "1 mark for meaning", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"set-1","verbatim":"Set 1","marks":1,"permittedMarks":[0,1]},{"id":"set-2","verbatim":"Set 2","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "The table of English word sets, with the first set completed as an example",
+          "pages": [
+                27
+          ],
+          "regions": [
+                {
+                      "p": 27,
+                      "r": [
+                            0.092,
+                            0.148,
+                            0.907,
+                            0.341
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q15-b-c-d", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-english-word-derives-latin-verb",
+    section: "Q15", questionRef: "2023 CL Q15(b)–(d)",
+    questionText: "(b) Write one English word which derives from this Latin verb:\ncrēdō, crēdere, crēdidī, crēditum (3) = to believe / to trust\n(c) Write two English words which derive from this Latin adjective:\nmagnus, magna, magnum = big / great\n(d) Explain how the meaning of one of the English words which you wrote in parts (b) or (c) relates to the meaning of the Latin word that it derives from.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "3-english-word-derives", kind: "criterion", verbatim: "3 marks for any English word which derives from crēdō, crēdere, crēdidī, crēditum", marks: 3, contextNote: "NB: Do not penalise for spelling error in part (b) or (c).", permittedMarks: [0,3] },
+    { id: "6-4-2-english", kind: "criterion", verbatim: "6 marks (4+2) for any two English words which derives from magnus, magna, magnum", marks: 6, contextNote: "NB: only 1 mark if they have given a Latin word used in English, such as magnum or magnum opus", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"word-1","verbatim":"Word 1","marks":4,"permittedMarks":[0,1,4]},{"id":"word-2","verbatim":"Word 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "2-meaning-english-word", kind: "criterion", verbatim: "2 marks for meaning of English word", marks: 2, contextNote: "(d) 3 marks for explanation of how one of the English words from parts (b) or (c) relates to the meaning of the credo or magnus\nDo not penalise for incomplete/inaccurate definition of the English word.", permittedMarks: [0,1,2] },
+    { id: "1-connection-latin-word", kind: "criterion", verbatim: "1 mark for connection to Latin word", marks: 1, permittedMarks: [0,1] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q16", topicId: "jc-classics-8-2", additionalTopicIds: ["jc-classics-8-9"], conceptId: "jc-classics-match-images-their-descriptions",
+    section: "Q16", questionRef: "2023 CL Q16",
+    questionText: "Match these images to their descriptions below.\nWrite the number of each image into the table beside its description.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "na-f-mina-stat", kind: "point", verbatim: "ūna fēmina stat dum labōrat. togam praetextam senātōris in textrīnō facit. — 1", marks: 5, contextNote: "Question 16: 20 marks (4 x 5 marks)" },
+    { id: "f-mina-h-c", kind: "point", verbatim: "fēmina in hāc pictūrā est poēta, quī stilum et cēram suam tenet. aliquid scrībere parat. — 4", marks: 5 },
+    { id: "f-mina-prope-virum", kind: "point", verbatim: "fēmina prope virum, quī eam in mātrimōnium dūcit, stat. ea stolam longam gerit. — 2", marks: 5 },
+    { id: "circum-f-minam-ancillae", kind: "point", verbatim: "circum fēminam ancillae stant. ūna crīnēs compōnit; aliae speculum et unguenta tenent. — 3", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–4",
+          "title": "The four numbered images of women in the Roman world",
+          "pages": [
+                28
+          ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.138,
+                            0.133,
+                            0.904,
+                            0.665
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Descriptions",
+                "title": "The four descriptions printed with Question 16, with a box beside each",
+                "pages": [
+                      28
+                ],
+                "regions": [
+                      {
+                            "p": 28,
+                            "r": [
+                                  0.092,
+                                  0.696,
+                                  0.909,
+                                  0.88
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q17", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-9"], conceptId: "jc-classics-passage-writing-number-correct-missing-word",
+    section: "Q17", questionRef: "2023 CL Q17",
+    stem: "This passage describes a type of marriage in ancient Rome called cum manū (with the hand).\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "Complete the following passage by writing the number of the correct missing word from the list below into each blank space. The first one has been done as an example.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "ubi-f-mina-virum", kind: "point", verbatim: "ubi fēmina virum cum manū nūpsit, ea in potestātem _____ vēnit — 2", marks: 1, contextNote: "Question 17: 4 marks (4 x 1 mark)" },
+    { id: "et-potest-te-patris", kind: "point", verbatim: "et _____ potestāte patris vēnit. — 3", marks: 1 },
+    { id: "ubi-f-mina-virum-2", kind: "point", verbatim: "ubi fēmina virum nūpsit, _____ erat dominus eius — 1", marks: 1 },
+    { id: "et-t-tam-potest", kind: "point", verbatim: "et tōtam potestātem fēminae _____ . — 4", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Passage",
+          "title": "The passage with its blanks, its glossary and the word list",
+          "pages": [
+                29
+          ],
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0.081,
+                            0.425,
+                            0.897,
+                            0.763
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q18-a-b-c-d-e", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-choose-correct-option-fill-blank-space",
+    section: "Q18", questionRef: "2023 CL Q18(a)–(e)",
+    stem: "The following sentences are based on the story of Pluto and Proserpina.",
+    questionText: "Choose the correct option to fill in the blank space by putting a tick (✓) in the correct box. Tick one box only in each case. Do not write the answer in the blank space.\n(a) in Siciliā est magnus _______ .\nager; agrī; agrum.\n(b) Prōserpina cum _______ in agrō ambulābat.\namīcīs; amīcās; amīcae.\n(c) Plūtō, deus Tartarī, Prōserpinam _______ et rapuit.\nvidēbit; vidēre; vīdit.\n(d) Prōserpina clāmāvit, sed amīcae eam nōn _______.\naudīvit; audīvērunt; audīvistī.\n(e) Plūtō Prōserpinam portāvit et per montēs ______ festīnāvit.\naltum; altōs; altus.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "sicili-est-magnus", kind: "point", verbatim: "in Siciliā est magnus _______ . — ager", marks: 2, contextNote: "Question 18: 10 marks (5 x 2 marks)" },
+    { id: "pr-serpina-cum-agr", kind: "point", verbatim: "Prōserpina cum _______ in agrō ambulābat. — amīcīs", marks: 2 },
+    { id: "pl-t-deus-tartar", kind: "point", verbatim: "Plūtō, deus Tartarī, Prōserpinam _______ et rapuit. — vīdit", marks: 2 },
+    { id: "pr-serpina-cl-m", kind: "point", verbatim: "Prōserpina clāmāvit, sed amīcae eam nōn _______. — audīvērunt", marks: 2 },
+    { id: "pl-t-pr-serpinam", kind: "point", verbatim: "Plūtō Prōserpinam portāvit et per montēs ______ festīnāvit. — altōs", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q19-a-b-c-d-e", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-choose-correct-translation-words-bold-placing",
+    section: "Q19", questionRef: "2023 CL Q19(a)–(e)",
+    stem: "The following sentences are based on the story of Orpheus and Eurydice.",
+    questionText: "Choose the correct translation of the words in bold by placing a tick (✓) in the correct box. Tick one box only in each case.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "orpheus-qu-erat-fortior", kind: "point", verbatim: "Orpheus, quī erat fortior quam aliī virī, dē morte uxōris lacrimābat. — braver", marks: 3, contextNote: "Question 19: 15 marks (5 x 3 marks)" },
+    { id: "sine-ux-re-quam", kind: "point", verbatim: "sine uxōre, quam multum amābat, vīvere nōn volēbat. — whom he used to love", marks: 3 },
+    { id: "orpheus-iter-ad-r", kind: "point", verbatim: "Orpheus iter ad rēgnum Plūtōnis celeriter fēcit. — quickly", marks: 3 },
+    { id: "pl-t-orphe-d", kind: "point", verbatim: "Plūtō Orpheō dīxit nunc Eurydicēm sēcum habitāre. — Eurydice lived with him", marks: 3 },
+    { id: "pl-t-tandem-d", kind: "point", verbatim: "Plūtō tandem dīxit: “Eurydicē tēcum redīre poterit.” — will be able", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentences",
+          "title": "The five sentences of Question 19, with the words to translate in bold and the three translations offered for each",
+          "pages": [
+                31
+          ],
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0.089,
+                            0.16,
+                            0.702,
+                            0.185
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0.089,
+                            0.19,
+                            0.336,
+                            0.268
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0.089,
+                            0.291,
+                            0.601,
+                            0.398
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0.089,
+                            0.426,
+                            0.541,
+                            0.535
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0.089,
+                            0.574,
+                            0.586,
+                            0.683
+                      ]
+                },
+                {
+                      "p": 31,
+                      "r": [
+                            0.089,
+                            0.738,
+                            0.58,
+                            0.846
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q2-a", topicId: "jc-classics-5-2", additionalTopicIds: ["jc-classics-5-6"], conceptId: "jc-classics-description-images-refer-details-image-support",
+    section: "Q2", questionRef: "2023 CL Q2(a)",
+    stem: "Image A and Image B show scenes of sacrifice from ancient Greece and Rome.\nStudy the images and answer the following questions.",
+    questionText: "Give a description of one of these images. Refer to details in the image to support your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "full-description-chosen-image", kind: "criterion", verbatim: "Full description of chosen image, drawing attention to specific details (4-6)", marks: 10, contextNote: "8-10 marks: Full description of chosen image, drawing attention to specific details (4-6) such as:\nImage A: priestess, in centre, elaborate clothing, pouring libation / vase with liquid, onto altar with flames, incense holder on other side, sense of symmetry / peacefulness / sacred / serious.\nImage B: group of men, each doing different things, one priest with robes over his head, one boy holding vessels, one holding bull and axe, altar in middle, sense of space / movement /focus on middle.\n5-7 marks: Partial description of chosen image (3 points/details), lacking important details or overall sense of image, but describes some observations well.\n1-4 marks: Very basic description, brief statement of what is happening\nOverreliance on information about sacrifice or religion, rather than describing what is in the image.", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A and B",
+          "title": "Image A: Greek vase painting; Image B: Roman sculpture",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.091,
+                            0.126,
+                            0.917,
+                            0.431
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q2-b", topicId: "jc-classics-5-6", conceptId: "jc-classics-did-ancient-greeks-romans-perform-religious",
+    section: "Q2", questionRef: "2023 CL Q2(b)",
+    stem: "Image A and Image B show scenes of sacrifice from ancient Greece and Rome.\nStudy the images and answer the following questions.",
+    questionText: "Why did the ancient Greeks and Romans perform religious rituals like the sacrifices shown in Image A and Image B? Give two reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "discusses-role-importance-religious", kind: "criterion", verbatim: "Discusses role/importance of religious rituals, including at least two developed points", marks: 10, contextNote: "8-10 marks: Discusses role/importance of religious rituals, including at least two developed points, such as:\n- performing rituals for the gods\n- rituals in times of trouble or celebration\n- religious beliefs about divine wrath or benevolence\n- communal experience /social aspects\n- meat and sacrifice\n- names or description of specific rituals to support point on importance\n5-7 marks: Discusses role/importance of religious rituals, including two points or one developed point\n1-4 marks: Very basic statement(s) about role/importance of religious rituals, including one point", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A and B",
+          "title": "Image A: Greek vase painting; Image B: Roman sculpture",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.091,
+                            0.126,
+                            0.917,
+                            0.431
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q2-c", topicId: "jc-classics-5-6", conceptId: "jc-classics-brief-account-ancient-greek-roman-religious",
+    section: "Q2", questionRef: "2023 CL Q2(c)",
+    stem: "Image A and Image B show scenes of sacrifice from ancient Greece and Rome.\nStudy the images and answer the following questions.",
+    questionText: "Give a brief account of an ancient Greek or Roman religious event, such as: a type of ritual, daily practice, or festival. In your account include details, such as: location, roles of participants, name of god / goddess worshipped, cultural significance, etc.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "gives-full-account-named", kind: "criterion", verbatim: "Gives a full account of a named religious event", marks: 10, contextNote: "8-10 marks: Gives a full account of a named religious event, including specific details or description of accurate information related to at least three different areas of knowledge, such as:\n- location\n- roles of participants\n- name of god / goddess worshipped\n- wider purpose or cultural significance.\n5-7 marks: Gives a clear account of a named religious event, including specific details or description (may include minor inaccuracies) related to two different areas of knowledge\n2-4 marks: Attempts to give an account of a religious event, including generic details or description (may include several inaccuracies) related to one point.\n1 mark: Names an appropriate religious event and does not include an account", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A and B",
+          "title": "Image A: Greek vase painting; Image B: Roman sculpture",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.091,
+                            0.126,
+                            0.917,
+                            0.431
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-a-i", topicId: "jc-classics-8-3", conceptId: "jc-classics-where-did-psyches-family-abandon",
+    section: "Q20", questionRef: "2023 CL Q20(a)(i)",
+    stem: "Read the following passage, and answer the questions below in English.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nThe passage describes how Psyche is brought to the home of her new husband, Cupid, and how her sisters react to her new life.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(i) Where did Psyche’s family abandon her?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "top-mountain", kind: "criterion", verbatim: "on the top of a mountain", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Psyche and her sisters, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.077,
+                            0.366,
+                            0.939,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-a-ii", topicId: "jc-classics-8-3", conceptId: "jc-classics-where-did-wind-zephyr-carry-psyche",
+    section: "Q20", questionRef: "2023 CL Q20(a)(ii)",
+    stem: "Read the following passage, and answer the questions below in English.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nThe passage describes how Psyche is brought to the home of her new husband, Cupid, and how her sisters react to her new life.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(ii) To where did the wind Zephyr carry Psyche?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "land-new-home", kind: "criterion", verbatim: "to the land; to her new home", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Psyche and her sisters, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.077,
+                            0.366,
+                            0.939,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-a-iii", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-psyche-happier-than-woman-reasons",
+    section: "Q20", questionRef: "2023 CL Q20(a)(iii)",
+    stem: "Read the following passage, and answer the questions below in English.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nThe passage describes how Psyche is brought to the home of her new husband, Cupid, and how her sisters react to her new life.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(iii) Why was Psyche happier than any woman? Give two reasons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "anyN", kind: "anyN", verbatim: "Any two of the following", marks: 9, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(iii) Any two of the following (9 marks: 5 + 4):", group: {"claimMax":2,"perOption":5,"options":["she wanted nothing","didn’t want anything else","she had a house","she had slaves","everything she had was good","she had all good things"],"perOptionSteps":[5,4]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Psyche and her sisters, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.077,
+                            0.366,
+                            0.939,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-a-iv", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-psyche-ask-cupid",
+    section: "Q20", questionRef: "2023 CL Q20(a)(iv)",
+    stem: "Read the following passage, and answer the questions below in English.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nThe passage describes how Psyche is brought to the home of her new husband, Cupid, and how her sisters react to her new life.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(iv) What did Psyche ask Cupid?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "my-sisters-able-visit", kind: "criterion", verbatim: "Are my sisters able to visit me?", marks: 5, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers", permittedMarks: [0,1,2,3,4,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Psyche and her sisters, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.077,
+                            0.366,
+                            0.939,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-a-v", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-cupid-order-wind-zephyr",
+    section: "Q20", questionRef: "2023 CL Q20(a)(v)",
+    stem: "Read the following passage, and answer the questions below in English.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nThe passage describes how Psyche is brought to the home of her new husband, Cupid, and how her sisters react to her new life.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(v) What did Cupid order the wind Zephyr to do?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "carry-psyches-sisters", kind: "criterion", verbatim: "to carry Psyche’s two sisters to her", marks: 5, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers", permittedMarks: [0,1,2,3,4,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Psyche and her sisters, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.077,
+                            0.366,
+                            0.939,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-a-vi", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-psyches-sisters-jealous-psyche-reasons",
+    section: "Q20", questionRef: "2023 CL Q20(a)(vi)",
+    stem: "Read the following passage, and answer the questions below in English.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nThe passage describes how Psyche is brought to the home of her new husband, Cupid, and how her sisters react to her new life.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(vi) Why were Psyche’s sisters jealous of Psyche? Give two reasons.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "anyN", kind: "anyN", verbatim: "Any two of the following", marks: 8, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(vi) Any two of the following (8 marks: 4 + 4):", group: {"claimMax":2,"perOption":4,"options":["they were jealous of her house","jealous of her slaves","jealous that she had an easier life than them"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Psyche and her sisters, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.077,
+                            0.366,
+                            0.939,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-a-vii", topicId: "jc-classics-8-3", conceptId: "jc-classics-question-psyches-sisters-ask",
+    section: "Q20", questionRef: "2023 CL Q20(a)(vii)",
+    stem: "Read the following passage, and answer the questions below in English.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nThe passage describes how Psyche is brought to the home of her new husband, Cupid, and how her sisters react to her new life.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(vii) What question do Psyche’s sisters ask her?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "anyN", kind: "anyN", verbatim: "Any one of the following:", marks: 4, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers", group: {"claimMax":1,"perOption":4,"options":["“Are you a happy wife?”","“Who is your husband?”"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Psyche and her sisters, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.077,
+                            0.366,
+                            0.939,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-a-viii", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-psyche-say-about-husband",
+    section: "Q20", questionRef: "2023 CL Q20(a)(viii)",
+    stem: "Read the following passage, and answer the questions below in English.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nThe passage describes how Psyche is brought to the home of her new husband, Cupid, and how her sisters react to her new life.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(viii) What does Psyche say about her husband?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "she-has-not-yet", kind: "criterion", verbatim: "She has not yet seen him", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Psyche and her sisters, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.077,
+                            0.366,
+                            0.939,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-b-i-ii", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-8"], conceptId: "jc-classics-sor-r-s-d-x-runt",
+    section: "Q20", questionRef: "2023 CL Q20(b)(i)–(ii)",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(b) These sentences describe what happens next in the story of Psyche and her sisters.\nRead the sentences, and choose the correct grammatical description of the words in bold by placing a tick (✓) in the correct box. Tick one box only in each case.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "sor-r-s-d", kind: "point", verbatim: "sorōrēs dīxērunt, “marītus, quem uxor numquam vīdit, nōn est bonus.” — relative clause", marks: 3, contextNote: "(b) 6 marks" },
+    { id: "d-x-runt-v", kind: "point", verbatim: "dīxērunt, “vātēs dīxit tuum marītum esse serpentem.” — verb in the infinitive", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentences",
+          "title": "The two sentences of part (b), with the words in bold and the three descriptions offered for each",
+          "pages": [
+                34
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.134,
+                            0.184,
+                            0.793,
+                            0.295
+                      ]
+                },
+                {
+                      "p": 34,
+                      "r": [
+                            0.134,
+                            0.315,
+                            0.648,
+                            0.43
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Glossary",
+                "title": "The vocabulary glossary for part (b)",
+                "pages": [
+                      34
+                ],
+                "regions": [
+                      {
+                            "p": 34,
+                            "r": [
+                                  0.116,
+                                  0.439,
+                                  0.877,
+                                  0.51
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q20-c", topicId: "jc-classics-8-12", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-based-passage-part-sentences-part-b",
+    section: "Q20", questionRef: "2023 CL Q20(c)",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(c) Based on the passage in part (a) and the sentences in part (b), do you think that Psyche’s sisters are genuinely concerned about her? Give a reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "opinion", kind: "criterion", verbatim: "Opinion", marks: 1, contextNote: "(c) 4 marks: Opinion (1 mark) + any valid reason (2 marks) + evidence (1 mark).", permittedMarks: [0,1] },
+    { id: "valid-reason", kind: "criterion", verbatim: "any valid reason", marks: 2, permittedMarks: [0,1,2] },
+    { id: "evidence", kind: "criterion", verbatim: "evidence", marks: 1, permittedMarks: [0,1] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Psyche and her sisters, with its glossary",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.077,
+                            0.366,
+                            0.939,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Sentences",
+                "title": "The two sentences of part (b), with the words in bold and the three descriptions offered for each",
+                "pages": [
+                      34
+                ],
+                "regions": [
+                      {
+                            "p": 34,
+                            "r": [
+                                  0.134,
+                                  0.184,
+                                  0.793,
+                                  0.295
+                            ]
+                      },
+                      {
+                            "p": 34,
+                            "r": [
+                                  0.134,
+                                  0.315,
+                                  0.648,
+                                  0.43
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          },
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Glossary",
+                "title": "The vocabulary glossary for part (b)",
+                "pages": [
+                      34
+                ],
+                "regions": [
+                      {
+                            "p": 34,
+                            "r": [
+                                  0.116,
+                                  0.439,
+                                  0.877,
+                                  0.51
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q21", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-text-into-english-it-tells",
+    section: "Q21", questionRef: "2023 CL Q21",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "Translate the text below into English. It tells the rest of the story of Cupid and Psyche.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
+    rows: [
+    { id: "ubi-ten-bat", kind: "criterion", verbatim: "ubi … tenēbat.", marks: 12, contextNote: "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks per significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation.\nTranslation of Latin into English/Irish.\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative, genitive or ablative case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    { id: "quid-v-dit", kind: "criterion", verbatim: "quid vīdit?", marks: 2, permittedMarks: [0,1,2] },
+    { id: "ps-ch-c-nspexit", kind: "criterion", verbatim: "Psȳchē … cōnspexit,", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "sed-veneris", kind: "criterion", verbatim: "sed … Veneris.", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage to translate, with its glossary",
+          "pages": [
+                35
+          ],
+          "regions": [
+                {
+                      "p": 35,
+                      "r": [
+                            0.104,
+                            0.341,
+                            0.877,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q22-a", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-4"], conceptId: "jc-classics-translate-into-english-sentence-first-line",
+    section: "Q22", questionRef: "2023 CL Q22(a)",
+    questionText: "(a) Translate into English this sentence, which is from the first line of Virgil’s Aeneid.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "award-1-per-word", kind: "criterion", verbatim: "Award 1 mark per word when translation is at least synonymous.", marks: 4, contextNote: "(a) 4 marks (1 mark for -que)\nCandidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks for significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation.\nTranslation of Latin into English/Irish.\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative, genitive or ablative case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentence",
+          "title": "The sentence to translate, with its glossary",
+          "pages": [
+                36
+          ],
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0.202,
+                            0.124,
+                            0.793,
+                            0.19
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q22-b", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-4"], conceptId: "jc-classics-translate-into-english-sentence-adapted-version",
+    section: "Q22", questionRef: "2023 CL Q22(b)",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(b) Translate into English this sentence, which is an adapted version of Virgil’s description of Dido, the queen of Carthage.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "award-1-per-word", kind: "criterion", verbatim: "Award 1 mark per word when translation is at least synonymous.", marks: 4, contextNote: "(b) 4 marks\nCandidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks for significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation.\nTranslation of Latin into English/Irish.\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative, genitive or ablative case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentence",
+          "title": "The sentence to translate, with its glossary",
+          "pages": [
+                36
+          ],
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0.368,
+                            0.312,
+                            0.627,
+                            0.39
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q22-c", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-4"], conceptId: "jc-classics-image-shows-limerick-citys-latin-motto",
+    section: "Q22", questionRef: "2023 CL Q22(c)",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(c) This image shows Limerick city’s Latin motto, which is based on a famous line from Virgil’s Aeneid. Translate this Latin motto into English.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "award-1-per-word", kind: "criterion", verbatim: "Award 1 mark per word when translation is at least synonymous.", marks: 7, contextNote: "(c) 7 marks (1 mark for -que)\nCandidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks for significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation.\nTranslation of Latin into English/Irish.\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative, genitive or ablative case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4,5,6,7] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Limerick motto",
+          "title": "Limerick city’s coat of arms with its Latin motto",
+          "pages": [
+                36
+          ],
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0.38,
+                            0.518,
+                            0.608,
+                            0.681
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Motto",
+                "title": "The motto to translate, with its glossary",
+                "pages": [
+                      36
+                ],
+                "regions": [
+                      {
+                            "p": 36,
+                            "r": [
+                                  0.094,
+                                  0.696,
+                                  0.909,
+                                  0.793
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q23-a-b-c-d-e-f", topicId: "jc-classics-8-6", additionalTopicIds: ["jc-classics-8-16"], conceptId: "jc-classics-match-english-word-original-ancient-greek",
+    section: "Q23", questionRef: "2023 CL Q23(a)–(f)",
+    questionText: "The following six English place names are transliterations of Ancient Greek words.\nMatch each English word to its original Ancient Greek spelling by writing its letter in the box of the equivalent Ancient Greek word.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "point", kind: "point", verbatim: "Κολχις — C", marks: 2, contextNote: "Question 23: 18 marks (9 x 2 marks)" },
+    { id: "point-2", kind: "point", verbatim: "Περσεπολις — F", marks: 2 },
+    { id: "point-3", kind: "point", verbatim: "Εὐρωπη — D", marks: 2 },
+    { id: "point-4", kind: "point", verbatim: "Αἰθιοπια — B", marks: 2 },
+    { id: "point-5", kind: "point", verbatim: "Μεσοποταμια — E", marks: 2 },
+    { id: "point-6", kind: "point", verbatim: "Ἀσια — A", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "The six English place names and the six Ancient Greek words, with a box beside each Greek word",
+          "pages": [
+                37
+          ],
+          "regions": [
+                {
+                      "p": 37,
+                      "r": [
+                            0.092,
+                            0.214,
+                            0.457,
+                            0.394
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q23-g-i-iii", topicId: "jc-classics-8-6", additionalTopicIds: ["jc-classics-8-16"], conceptId: "jc-classics-deities-using-ancient-greek-alphabet",
+    section: "Q23", questionRef: "2023 CL Q23(g)(i)–(iii)",
+    questionText: "(g) Write the name of each of these deities using the Ancient Greek alphabet.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "ouranos", kind: "criterion", verbatim: "Ouranos — Οὐρανος", marks: 2, contextNote: "Question 23: 18 marks (9 x 2 marks)\nAward partial marks when correct other than these spelling mistakes:\n(i) no breathing\n(i), (ii), (ii) incorrect capital\n(iii) x instead of ξ", permittedMarks: [0,1,2] },
+    { id: "nyx", kind: "criterion", verbatim: "Nyx — Νυξ", marks: 2, permittedMarks: [0,1,2] },
+    { id: "gaia", kind: "criterion", verbatim: "Gaia — Γαια", marks: 2, permittedMarks: [0,1,2] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q24-a-b", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-choose-english-word-sentence-ancient-greek",
+    section: "Q24", questionRef: "2023 CL Q24(a)–(b)",
+    stem: "Sentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
+    questionText: "(a) Choose one English word from Sentence A and write down one Ancient Greek word in Box A that it derives from.\n(b) Choose a different English word from Sentence A and write down two Ancient Greek words in Box A that it derives from.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 11,
+    rows: [
+    { id: "correct-greek-root-word", kind: "criterion", verbatim: "Correct Greek root for word in sentence A", marks: 11, contextNote: "Question 24: 17 marks\nDo not award marks if English words for (a) and (b) are not in Sentence A.\n(a) Correct Greek root for word in sentence A (5 marks)\n(b) Correct Greek root for word in sentence A (6 marks)\nAward 2 marks if only one Greek word is correct\nAward 1 mark if correct and it is same English word from answer (a)", permittedMarks: [0,1,2,5,6,7,11], parts: [{"id":"answer-1","verbatim":"Answer 1","marks":5,"permittedMarks":[0,5]},{"id":"answer-2","verbatim":"Answer 2","marks":6,"permittedMarks":[0,1,2,6]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentence A and Box A",
+          "title": "Sentence A, and the Ancient Greek words of Box A with their meanings",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.087,
+                            0.14,
+                            0.934,
+                            0.393
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q24-c", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-ancient-greek-words-box-combine-make",
+    section: "Q24", questionRef: "2023 CL Q24(c)",
+    stem: "Sentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
+    questionText: "(c) Two Ancient Greek words in Box A, ἀστηρ and λογος, combine to make the English word astrology. What do you think the English word astrology means? Explain your answer with reference to the meaning of both Ancient Greek words.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "4-explanation-meaning-both", kind: "point", verbatim: "4 marks for explanation with meaning of both Ancient Greek words", marks: 4, contextNote: "(c) Explanation (6 marks)\n4 marks for explanation with meaning of both Ancient Greek words\n2 marks for meaning of astrology\nDo not penalise for incomplete/inaccurate definition of astrology ." },
+    { id: "2-meaning-astrology", kind: "point", verbatim: "2 marks for meaning of astrology", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentence A and Box A",
+          "title": "Sentence A, and the Ancient Greek words of Box A with their meanings",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.087,
+                            0.14,
+                            0.934,
+                            0.393
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q25", topicId: "jc-classics-8-2", additionalTopicIds: ["jc-classics-8-3"], conceptId: "jc-classics-match-images-gods-goddesses-their-descriptions",
+    section: "Q25", questionRef: "2023 CL Q25",
+    questionText: "Match these images of gods and goddesses to their descriptions below.\nWrite the number of each image into the table beside its description.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "point", kind: "point", verbatim: "ὁ Ζευς ἐπι του θρονου καθιζει, ἐπει ἐστιν ὁ των θεων βασιλευς. ὁ θεος τον κεραυνον ἐχει. — 4", marks: 4, contextNote: "Question 25: 20 marks (5 x 4 marks)" },
+    { id: "point-2", kind: "point", verbatim: "ὁ του ἡλιου θεος την μουσικην φιλει και κιθαριζει. ἡ ἀδελφη αὐτου ἐστιν ἡ Ἀρτεμις. — 5", marks: 4 },
+    { id: "point-3", kind: "point", verbatim: "ἐν τῳ ἱερῳ τῳ Παρθενωνι ἐστι το μεγιστον ἀγαλμα της Ἀθηνης. ἡ θεα τα ὁπλα χρυσεα φερει. — 2", marks: 4 },
+    { id: "point-4", kind: "point", verbatim: "ἡ της σεληνης θεα τα ζῳα φιλει και το τοξον φερει. ὁ ἀδελφος αὐτης ἐστιν ὁ Ἀπολλων. — 3", marks: 4 },
+    { id: "point-5", kind: "point", verbatim: "ὁ Αἱδης ἐστιν ὁ των νεκρων βασιλευς. ὁ Κερβερος ὁ κυων αὐτου τρεις κεφαλας ἐχει. — 1", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–5",
+          "title": "The five numbered images of gods and goddesses",
+          "pages": [
+                39
+          ],
+          "regions": [
+                {
+                      "p": 39,
+                      "r": [
+                            0.092,
+                            0.126,
+                            0.907,
+                            0.63
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Descriptions",
+                "title": "The five descriptions printed with Question 25, with a box beside each",
+                "pages": [
+                      39
+                ],
+                "regions": [
+                      {
+                            "p": 39,
+                            "r": [
+                                  0.089,
+                                  0.638,
+                                  0.931,
+                                  0.866
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q26-a-b-c-d-e", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-5"], conceptId: "jc-classics-identify-correct-translation-word-phrase-bold",
+    section: "Q26", questionRef: "2023 CL Q26(a)–(e)",
+    questionText: "Identify the correct translation of the word or phrase in bold in the following sentences by putting a tick (✓) in the appropriate box. Tick one box only in each case.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "point", kind: "point", verbatim: "ὁ Ζευς παντων ἠρξεν. — Zeus ruled", marks: 3, contextNote: "Question 26: 15 marks (5 x 3 marks)" },
+    { id: "point-2", kind: "point", verbatim: "ἡ Ἀθηνη ἐστι σοφωτερα ἠ ὁ Ἀρης. — wiser", marks: 3 },
+    { id: "point-3", kind: "point", verbatim: "ἡ Λητω ἐστιν ἡ του Ἀπολλωνος και της Ἀρτεμιδος μητηρ. — of Apollo and Artemis", marks: 3 },
+    { id: "point-4", kind: "point", verbatim: "οἱ θεοι πολλακις ἐν Ὀλυμπῳ συλλεγουσιν. — on", marks: 3 },
+    { id: "point-5", kind: "point", verbatim: "ὁ Αἱδης, ὁς ἐστιν ὁ υἱος του Χρονου, δεινος ἐστιν. — who", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentences",
+          "title": "The five sentences of Question 26, with the word or phrase to translate in bold and the three translations offered for each",
+          "pages": [
+                40
+          ],
+          "regions": [
+                {
+                      "p": 40,
+                      "r": [
+                            0.089,
+                            0.159,
+                            0.504,
+                            0.271
+                      ]
+                },
+                {
+                      "p": 40,
+                      "r": [
+                            0.089,
+                            0.31,
+                            0.504,
+                            0.416
+                      ]
+                },
+                {
+                      "p": 40,
+                      "r": [
+                            0.089,
+                            0.468,
+                            0.638,
+                            0.575
+                      ]
+                },
+                {
+                      "p": 40,
+                      "r": [
+                            0.089,
+                            0.616,
+                            0.504,
+                            0.722
+                      ]
+                },
+                {
+                      "p": 40,
+                      "r": [
+                            0.089,
+                            0.764,
+                            0.571,
+                            0.872
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q27-a-b-c-d-e", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-not-answers-blank-space",
+    section: "Q27", questionRef: "2023 CL Q27(a)–(e)",
+    questionText: "The following sentences are about ancient Sparta. Put a tick (✓) in the box of the correct form needed to complete the sentence. Tick one box in each case.\nDo not write the answers in the blank space.\n(a) οἱ Λακεδαιμονιοι ἠσαν ______ ἀνδρειοτατοι στρατιωται.\nτα; οἱ; αἱ.\n(b) αἱ γυναικες αἱ Λακεδαιμονιαι ἐξεβαινον ἐκ _______ και ἐγυμναζον.\nτην οἰκιαν; τῃ οἰκιᾳ; της οἰκιας.\n(c) ἐν Λακεδαιμονι οἱ ________ ἠσαν δυο βασιλεις.\nἀρχοντες; ἀρχων; ἀρχοντων.\n(d) ἐν τῃ Ἀγωγῃ ἐδει τους παιδας τον σιτον _______.\nκλεπτουσιν; κλεπτω; κλεπτειν.\n(e) τα μεγαλα ὀρεα την μεγαλην πολιν _______.\nἐφυλασσομεν; ἐφυλασσε; ἐφυλασσες.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "point", kind: "point", verbatim: "οἱ Λακεδαιμονιοι ἠσαν ______ ἀνδρειοτατοι στρατιωται. — οἱ", marks: 2, contextNote: "Question 27: 10 marks (5 x 2 marks)" },
+    { id: "point-2", kind: "point", verbatim: "αἱ γυναικες αἱ Λακεδαιμονιαι ἐξεβαινον ἐκ _______ και ἐγυμναζον. — της οἰκιας", marks: 2 },
+    { id: "point-3", kind: "point", verbatim: "ἐν Λακεδαιμονι οἱ ________ ἠσαν δυο βασιλεις. — ἀρχοντες", marks: 2 },
+    { id: "point-4", kind: "point", verbatim: "ἐν τῃ Ἀγωγῃ ἐδει τους παιδας τον σιτον _______. — κλεπτειν", marks: 2 },
+    { id: "point-5", kind: "point", verbatim: "τα μεγαλα ὀρεα την μεγαλην πολιν _______. — ἐφυλασσε", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q28-a", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-slave-morning-before-sun-rises",
+    section: "Q28", questionRef: "2023 CL Q28(a)",
+    stem: "Read the passage and answer the questions in English.\nThe passage describes how the day starts for an ancient Athenian slave.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(a) What does the slave do in the morning before the sun rises?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "slave-goes-agora", kind: "criterion", verbatim: "The slave goes to the Agora.", marks: 4, contextNote: "Question 28: 40 marks\nCandidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(a) The slave goes to the Agora. (4 marks)", permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about an Athenian slave’s morning, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.157,
+                            0.927,
+                            0.619
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q28-b", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-master-morning-before-sun-rises",
+    section: "Q28", questionRef: "2023 CL Q28(b)",
+    stem: "Read the passage and answer the questions in English.\nThe passage describes how the day starts for an ancient Athenian slave.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(b) What does the master do in the morning before the sun rises?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "master-sleeps-does-not", kind: "criterion", verbatim: "The master sleeps / does not wake up.", marks: 3, contextNote: "Question 28: 40 marks\nCandidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(b) The master sleeps / does not wake up. (3 marks)", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about an Athenian slave’s morning, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.157,
+                            0.927,
+                            0.619
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q28-c", topicId: "jc-classics-8-3", conceptId: "jc-classics-passage-where-agora-located-athens",
+    section: "Q28", questionRef: "2023 CL Q28(c)",
+    stem: "Read the passage and answer the questions in English.\nThe passage describes how the day starts for an ancient Athenian slave.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(c) According to the passage, where is the Agora located in Athens?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "beside-acropolis", kind: "criterion", verbatim: "Beside the Acropolis.", marks: 2, contextNote: "Question 28: 40 marks\nCandidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(c) Beside the Acropolis. (2 marks)", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about an Athenian slave’s morning, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.157,
+                            0.927,
+                            0.619
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q28-d", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-slave-become-angry",
+    section: "Q28", questionRef: "2023 CL Q28(d)",
+    stem: "Read the passage and answer the questions in English.\nThe passage describes how the day starts for an ancient Athenian slave.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(d) Why does the slave become angry?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "expression-he-has-lot", kind: "criterion", verbatim: "An expression of: he has a lot to do and when he hears all of the noise in the Agora he is worried it will be too busy in the Agora for him to get home as quickly as possible", marks: 4, contextNote: "Question 28: 40 marks\nCandidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(d) An expression of: he has a lot to do and when he hears all of the noise in the Agora he is worried it will be too busy in the Agora for him to get home as quickly as possible (4 marks)", permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about an Athenian slave’s morning, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.157,
+                            0.927,
+                            0.619
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q28-e", topicId: "jc-classics-8-3", conceptId: "jc-classics-list-jobs-slave-does-while-agora",
+    section: "Q28", questionRef: "2023 CL Q28(e)",
+    stem: "Read the passage and answer the questions in English.\nThe passage describes how the day starts for an ancient Athenian slave.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(e) List the jobs that the slave does while in the Agora.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "slave-buys-food-merchant", kind: "criterion", verbatim: "The slave buys (food from the merchant) - fish, bread and olives.", marks: 6, contextNote: "Question 28: 40 marks\nCandidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(e) The slave buys (food from the merchant) - fish, bread and olives. (6 marks)", permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about an Athenian slave’s morning, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.157,
+                            0.927,
+                            0.619
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q28-f", topicId: "jc-classics-8-3", conceptId: "jc-classics-prevents-slave-completing-all-jobs",
+    section: "Q28", questionRef: "2023 CL Q28(f)",
+    stem: "Read the passage and answer the questions in English.\nThe passage describes how the day starts for an ancient Athenian slave.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(f) What prevents the slave from completing all his jobs?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "slave-does-not-have", kind: "criterion", verbatim: "The slave does not have enough money (for the cheese or the meat).", marks: 6, contextNote: "Question 28: 40 marks\nCandidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(f) The slave does not have enough money (for the cheese or the meat). (6 marks)", permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about an Athenian slave’s morning, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.157,
+                            0.927,
+                            0.619
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q28-g", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-cook-say-when-slave-returns",
+    section: "Q28", questionRef: "2023 CL Q28(g)",
+    stem: "Read the passage and answer the questions in English.\nThe passage describes how the day starts for an ancient Athenian slave.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(g) What does the cook say when the slave returns?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "where-cheese-not-have", kind: "criterion", verbatim: "‘Where is the cheese? Why do you not have the cheese?’", marks: 4, contextNote: "Question 28: 40 marks\nCandidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(g) ‘Where is the cheese? Why do you not have the cheese?’ (4 marks)", permittedMarks: [0,1,2,3,4] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about an Athenian slave’s morning, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.157,
+                            0.927,
+                            0.619
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q28-h", topicId: "jc-classics-8-3", conceptId: "jc-classics-master-reacts-after-he-looks-at",
+    section: "Q28", questionRef: "2023 CL Q28(h)",
+    stem: "Read the passage and answer the questions in English.\nThe passage describes how the day starts for an ancient Athenian slave.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(h) Describe how the master reacts after he looks at the table.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "master-not-happy-says", kind: "criterion", verbatim: "The master is not happy and says ‘Where is my cheese? You are a bad slave.’", marks: 6, contextNote: "Question 28: 40 marks\nCandidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(h) The master is not happy and says ‘Where is my cheese? You are a bad slave.’ (6 marks)", permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about an Athenian slave’s morning, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.157,
+                            0.927,
+                            0.619
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q28-i", topicId: "jc-classics-8-11", conceptId: "jc-classics-case-gender-number-words-bold",
+    section: "Q28", questionRef: "2023 CL Q28(i)",
+    stem: "Read the passage and answer the questions in English.\nThe passage describes how the day starts for an ancient Athenian slave.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(i) The sentence below is taken from the second paragraph of this passage.\nWrite the case, gender and number of one of the words in bold.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "accusative-singular-masculine-accusative", kind: "criterion", verbatim: "πολυν: accusative, singular, masculine. πολλα: accusative, plural, neuter.", marks: 5, contextNote: "Question 28: 40 marks\nCandidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(i) πολυν: accusative, singular, masculine. πολλα: accusative, plural, neuter. (5 marks: 2+2+1)", permittedMarks: [0,1,2,3,4,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about an Athenian slave’s morning, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.084,
+                            0.157,
+                            0.927,
+                            0.619
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Sentence",
+                "title": "The sentence of part (i), with the two words in bold",
+                "pages": [
+                      43
+                ],
+                "regions": [
+                      {
+                            "p": 43,
+                            "r": [
+                                  0.134,
+                                  0.778,
+                                  0.638,
+                                  0.802
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q29", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-into-english-passage-mentions",
+    section: "Q29", questionRef: "2023 CL Q29",
+    questionText: "Translate this passage into English. The passage mentions Achilles, Hector and Patroclus, three famous heroes of the Trojan War. All underlined words are listed in the vocabulary glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
+    rows: [
+    { id: "sentence-1", kind: "criterion", verbatim: "Sentence 1 - ὁ μεν Ἀχιλλευς ... ἀνθρωπων.", marks: 14, contextNote: "Question 29: 50 marks\nCandidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks per significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation.\nTranslation of Ancient Greek into English/Irish\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative or genitive case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word\n2 marks for μεγιστος, 2 marks for ἀνδρειοτατος", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14] },
+    { id: "sentence-2", kind: "criterion", verbatim: "Sentence 2 - μετα τον θανατον ... εἰχε.", marks: 9, contextNote: "δι’ ὀργης εἰχε taken together for 1 mark", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "sentence-3", kind: "criterion", verbatim: "Sentence 3 - ὁ Ἀχιλλευς ... εἰπεν", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "sentence-4", kind: "criterion", verbatim: "Sentence 4 - “ὁ Ἑκτωρ ... ἐφιλησα.", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "sentence-5", kind: "criterion", verbatim: "Sentence 5 - ἐγω οὐν ... διωξω.", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "sentence-6", kind: "criterion", verbatim: "Sentence 6 - χρη ... τιμωρειν.”", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage to translate, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.087,
+                            0.297,
+                            0.912,
+                            0.512
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q3-a", topicId: "jc-classics-4-8", additionalTopicIds: ["jc-classics-4-2"], conceptId: "jc-classics-moment-odysseus-journey-image-answer-details",
+    section: "Q3", questionRef: "2023 CL Q3(a)",
+    stem: "The passage below and Image A are based on Homer’s Odyssey, which tells the story of the Greek hero Odysseus as he journeys home after the Trojan War.\nRead the passage, study Image A and answer the following questions.",
+    questionText: "Which moment of Odysseus’ journey is shown in Image A? Explain your answer with details from both Image A and the passage.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "correct-identification-image-odysseus", kind: "criterion", verbatim: "Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)", marks: 15, contextNote: "13-15 marks: Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)\nRefers to at least two details from passage and describes how they are shown in the image, such as:\n- Odysseus tied to mast at centre, so he wouldn’t jump overboard\n- Odysseus looking up at sirens, listening because ears aren’t blocked with wax\n- Sirens perched and flying, creatures with wings (and women’s faces)\n- Siren flying at Odysseus and his men, tempting them with song\n- Men rowing undistracted, because of wax in ears\n10-12 marks: Correct identification\nRefers to at least one detail from passage and says how they are shown in the image\n6-9 marks: Correct identification and includes 1-2 details from passage or image\n1-5 marks: Basic statement about passage or image, without clear identification of moment\nMay include inaccuracies", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "Odysseus, Scylla and Charybdis, Circe and the Sirens",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.091,
+                            0.154,
+                            0.91,
+                            0.482
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image A",
+                "title": "Image A: Greek vase painting with a scene from the Odyssey",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.15,
+                                  0.486,
+                                  0.852,
+                                  0.868
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q3-b", topicId: "jc-classics-4-6", additionalTopicIds: ["jc-classics-4-3"], conceptId: "jc-classics-outline-ways-passage-similar-stories-other",
+    section: "Q3", questionRef: "2023 CL Q3(b)",
+    stem: "The passage below and Image A are based on Homer’s Odyssey, which tells the story of the Greek hero Odysseus as he journeys home after the Trojan War.\nRead the passage, study Image A and answer the following questions.",
+    questionText: "Outline three ways in which this passage is similar to the stories of other heroes / heroines that you have studied. Support your answer with evidence from other myths.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "similarity-clearly-explained-including", kind: "criterion", verbatim: "Similarity clearly explained, including link with Odysseus passage", marks: 15, contextNote: "15 marks (3 x 5marks)\n5 marks: Similarity clearly explained, including link with Odysseus passage\nDetailed example from other myth, including name of hero/heroine or relevant character\n(e.g. Odysseus is leader of crew on voyage, like Jason & the Argonauts sail to Colchis.)\n3 marks: Similarity not clearly explained or link with Odysseus passage is not clear\nExample given from myth, including name of hero/heroine or relevant character\nOr very brief statement of similarity / link, no elaborated\nOr good analysis of Odysseus passage as fitting with hero themes, but no specific example\n1 mark: Hero/heroine named, but example is fully inaccurate or not linked to Odysseus\nOr repetition of same similarity with a different hero\nOr myth doesn’t involve hero/heroine", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,13,15], parts: [{"id":"similarity-1","verbatim":"Similarity 1","marks":5,"permittedMarks":[0,1,3,5]},{"id":"similarity-2","verbatim":"Similarity 2","marks":5,"permittedMarks":[0,1,3,5]},{"id":"similarity-3","verbatim":"Similarity 3","marks":5,"permittedMarks":[0,1,3,5]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "Odysseus, Scylla and Charybdis, Circe and the Sirens",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.091,
+                            0.154,
+                            0.91,
+                            0.482
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image A",
+                "title": "Image A: Greek vase painting with a scene from the Odyssey",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.15,
+                                  0.486,
+                                  0.852,
+                                  0.868
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q30-a", topicId: "jc-classics-8-2", conceptId: "jc-classics-tick-box-next-statement-best-explains",
+    section: "Q30", questionRef: "2023 CL Q30(a)",
+    stem: "Complete the following questions based on Text A, which is the writing from this image showing Achilles and Ajax playing a game of dice.\nThe underlined words are listed in the vocabulary glossary below.",
+    questionText: "(a) Tick (✓) the box next to the statement which you think best explains the meaning of Text A.\nAjax tells Achilles that he has rolled a higher number.\nAchilles and Ajax tell each other to roll the dice again for a second time.\nAchilles and Ajax are telling each other the number on the dice they each rolled.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "achilles-ajax-telling-other", kind: "point", verbatim: "Achilles and Ajax are telling each other the number on the dice they each rolled.", marks: 6, contextNote: "Question 30: 10 marks" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The vase painting of Achilles and Ajax playing a game of dice",
+          "pages": [
+                45
+          ],
+          "regions": [
+                {
+                      "p": 45,
+                      "r": [
+                            0.091,
+                            0.156,
+                            0.91,
+                            0.419
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Text A",
+                "title": "Text A, with its glossary",
+                "pages": [
+                      45
+                ],
+                "regions": [
+                      {
+                            "p": 45,
+                            "r": [
+                                  0.121,
+                                  0.428,
+                                  0.877,
+                                  0.508
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q30-b", topicId: "jc-classics-8-11", conceptId: "jc-classics-tick-boxes-indicate-correct-tense-mood",
+    section: "Q30", questionRef: "2023 CL Q30(b)",
+    stem: "Complete the following questions based on Text A, which is the writing from this image showing Achilles and Ajax playing a game of dice.\nThe underlined words are listed in the vocabulary glossary below.",
+    questionText: "(b) Tick (✓) the boxes to indicate the correct tense, mood, person and number of φερω, the verb in Text A. Tick only one box for each item.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "tense", kind: "criterion", verbatim: "Tense — Present", marks: 1, contextNote: "Question 30: 10 marks\n(b) Present, Indicative, 1st person, singular (4 marks: 4 x 1 mark)", permittedMarks: [0,1] },
+    { id: "mood", kind: "criterion", verbatim: "Mood — Indicative", marks: 1, permittedMarks: [0,1] },
+    { id: "person", kind: "criterion", verbatim: "Person — 1st person", marks: 1, permittedMarks: [0,1] },
+    { id: "number", kind: "criterion", verbatim: "Number — singular", marks: 1, permittedMarks: [0,1] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The vase painting of Achilles and Ajax playing a game of dice",
+          "pages": [
+                45
+          ],
+          "regions": [
+                {
+                      "p": 45,
+                      "r": [
+                            0.091,
+                            0.156,
+                            0.91,
+                            0.419
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Text A",
+                "title": "Text A, with its glossary",
+                "pages": [
+                      45
+                ],
+                "regions": [
+                      {
+                            "p": 45,
+                            "r": [
+                                  0.121,
+                                  0.428,
+                                  0.877,
+                                  0.508
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          },
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "The table of tense, mood, person and number printed with part (b)",
+                "pages": [
+                      45
+                ],
+                "regions": [
+                      {
+                            "p": 45,
+                            "r": [
+                                  0.134,
+                                  0.741,
+                                  0.843,
+                                  0.884
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q4-a", topicId: "jc-classics-4-7", conceptId: "jc-classics-people-gathered-watch-camilla-as-she",
+    section: "Q4", questionRef: "2023 CL Q4(a)",
+    stem: "In this text, the Roman poet Virgil describes the female warrior Camilla.\nRead this text from Virgil’s Aeneid and answer the following questions.",
+    questionText: "Why do you think people gathered to watch Camilla as she passed by? Support your answer with analysis of the text.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "awareness-it-unusual-women", kind: "criterion", verbatim: "Awareness that it was unusual for women to be warriors", marks: 6, contextNote: "5-6 marks: Awareness that it was unusual for women to be warriors\nIncludes very good analysis of text\n3-4 marks: Awareness that it was unusual for women to be warriors\nIncludes good analysis of text\nOr\nVery good analysis of text related to Camilla being impressive, but doesn’t mention that it is unusual for women to be warriors\n1-2 marks: Awareness that it was unusual for women to be warriors, very basic analysis\nOr\nAny attempt (even if very brief or unsuccessful) to engage with analysis of text", permittedMarks: [0,1,2,3,4,5,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text",
+          "title": "Virgil, Aeneid: Camilla",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.181,
+                            0.387,
+                            0.675,
+                            0.569
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q4-b", topicId: "jc-classics-5-9", additionalTopicIds: ["jc-classics-5-5"], conceptId: "jc-classics-virgils-description-mythical-character-camilla-different",
+    section: "Q4", questionRef: "2023 CL Q4(b)",
+    stem: "In this text, the Roman poet Virgil describes the female warrior Camilla.\nRead this text from Virgil’s Aeneid and answer the following questions.",
+    questionText: "Explain how Virgil’s description of the mythical character Camilla is different to the lives of real women who lived in ancient Greece / Rome.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "discusses-life-experience-women", kind: "criterion", verbatim: "Discusses life experience of women in ancient Greece or Rome with specific details", marks: 12, contextNote: "NB: May include comment on how gender portrayal in myth differs from historical sources\n10-12 marks: Discusses life experience of women in ancient Greece or Rome with specific details\nDemonstrates a very good understanding of difference with at least two developed points\n6-9 marks: Gives an account life experience of women in ancient Greece or Rome, relying more on generic details\nDemonstrates a good understanding of difference with two points or one developed point\n- more scope for development or further explanation that candidate has missed\n1-5 marks: Gives basic information about experience of women in ancient Greece or Rome\nDemonstrates some understanding of difference with one point, generic statement or reference to the text", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text",
+          "title": "Virgil, Aeneid: Camilla",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.181,
+                            0.387,
+                            0.675,
+                            0.569
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q4-c", topicId: "jc-classics-5-5", additionalTopicIds: ["jc-classics-5-1"], conceptId: "jc-classics-if-young-woman-living-ancient-world",
+    section: "Q4", questionRef: "2023 CL Q4(c)",
+    questionText: "If you were a young woman living in the ancient world, would you prefer to live in ancient Greece or Rome? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "discusses-opinion-about-female", kind: "criterion", verbatim: "Discusses an opinion about female experience in daily life of Greece or Rome", marks: 12, contextNote: "10-12 marks: Discusses an opinion about female experience in daily life of Greece or Rome\nSupports opinion with developed points about specific aspects of life for a girl / young woman\nMay include comparison between Greece and Rome\n6-9 marks: States an opinion about female experience in daily life of Greece or Rome\nSupports opinion with points about more generic aspects of life for a girl / young woman\nArgues against, rather than explaining preference (7 marks max)\n1-5 marks: Gives some relevant information about daily life in Greece or Rome\nMakes at least one basic point about female experience", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q5-a", topicId: "jc-classics-5-10", additionalTopicIds: ["jc-classics-5-3"], conceptId: "jc-classics-match-five-ancient-greek-latin-housing",
+    section: "Q5", questionRef: "2023 CL Q5(a)",
+    stem: "Answer the following questions.",
+    questionText: "Match any five of these Ancient Greek and Latin housing terms with their definitions. Write the number of the term into the box beside its definition.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "house-ancient-greece", kind: "anyN", verbatim: "a house in ancient Greece — 8. oikos / a house in ancient Rome — 4. domus / bedroom — 2. cubiculum / couches — 7. klinai / garden — 6. hortus / kitchen — 3. culina / men’s quarters — 1. andron / women’s quarters — 5. gynaikon", marks: 15, contextNote: "15 marks (5 x 3 marks)", group: {"claimMax":5,"perOption":3,"options":["a house in ancient Greece — 8. oikos","a house in ancient Rome — 4. domus","bedroom — 2. cubiculum","couches — 7. klinai","garden — 6. hortus","kitchen — 3. culina","men’s quarters — 1. andron","women’s quarters — 5. gynaikon"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Terms",
+          "title": "Ancient Greek and Latin housing terms, and their definitions",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.091,
+                            0.454,
+                            0.916,
+                            0.738
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q5-b-c", topicId: "jc-classics-5-10", conceptId: "jc-classics-modern-word-comes-ancient-greek-latin",
+    section: "Q5", questionRef: "2023 CL Q5(b)–(c)",
+    stem: "Answer the following questions.",
+    questionText: "(b) Name a modern word that comes from an Ancient Greek or Latin word related to the house. You may use one of the Ancient Greek or Latin terms above.\n(c) Explain how the meanings of the words chosen for part (b) relate to each other.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "accurate-word-derived-ancient", kind: "criterion", verbatim: "Accurate word that is derived from Ancient Greek or Latin related to the house", marks: 5, contextNote: "5 marks: Accurate word that is derived from Ancient Greek or Latin related to the house\n0 marks: Not attempted or incorrect word (not related to the house)", permittedMarks: [0,5] },
+    { id: "meaning-ancient-greek-latin", kind: "criterion", verbatim: "meaning of the ancient Greek/Latin word", marks: 2, contextNote: "10 marks - meaning of the ancient Greek/Latin word (2 marks)\n- meaning of the modern word (3 marks)\n- explanation of the link between the two words (3 or 5 marks based on quality)", permittedMarks: [0,2] },
+    { id: "meaning-modern-word", kind: "criterion", verbatim: "meaning of the modern word", marks: 3, permittedMarks: [0,3] },
+    { id: "explanation-link-between-words", kind: "criterion", verbatim: "explanation of the link between the two words", marks: 5, permittedMarks: [0,3,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Terms",
+          "title": "Ancient Greek and Latin housing terms, and their definitions",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.091,
+                            0.454,
+                            0.916,
+                            0.738
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q6-a", topicId: "jc-classics-5-2", additionalTopicIds: ["jc-classics-5-8"], conceptId: "jc-classics-aspect-daily-life-artefacts-relate-tick",
+    section: "Q6", questionRef: "2023 CL Q6(a)",
+    stem: "Study these four images of archaeological artefacts from the Roman Empire.\nAnswer the questions that follow.",
+    questionText: "What aspect of daily life do these four artefacts relate to? Tick (✓) one box to indicate your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "games", kind: "point", verbatim: "Games", marks: 3, contextNote: "3 marks Games" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A–D",
+          "title": "Four archaeological artefacts from the Roman Empire",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.397,
+                            0.909,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Options",
+                "title": "farming, medicine, politics, games",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.134,
+                                  0.115,
+                                  0.796,
+                                  0.147
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q6-b", topicId: "jc-classics-5-2", additionalTopicIds: ["jc-classics-5-1"], conceptId: "jc-classics-can-we-learn-about-daily-life",
+    section: "Q6", questionRef: "2023 CL Q6(b)",
+    stem: "Study these four images of archaeological artefacts from the Roman Empire.\nAnswer the questions that follow.",
+    questionText: "What can we learn about daily life for young people in the ancient world from the evidence found in Images A-D? Use details from at least two of these images to support your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "discusses-we-can-learn", kind: "criterion", verbatim: "Discusses what we can learn from these artefacts in at least two developed points", marks: 12, contextNote: "10-12 marks: Discusses what we can learn from these artefacts in at least two developed points\nDemonstrates very good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses specific details from at least two images to support discussion\n6-9 marks: States what we can learn from these artefacts in at least two points\nDemonstrates good critical/creative thinking to make link(s) between artefacts and daily life for young people\nUses some details from two images to support discussion\n1-5 marks: Briefly states what we can learn from artefacts generally in at least one point\nAttempts to make link between these artefacts and daily life for young people\nOr\nRefers to at least one image", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images A–D",
+          "title": "Four archaeological artefacts from the Roman Empire",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.091,
+                            0.397,
+                            0.909,
+                            0.878
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q6-c", topicId: "jc-classics-5-1", additionalTopicIds: ["jc-classics-5-8"], conceptId: "jc-classics-choose-topics-account-teenager-ancient-rome",
+    section: "Q6", questionRef: "2023 CL Q6(c)",
+    questionText: "Choose one of the following topics and give an account of how a teenager in ancient Rome or ancient Greece may have experienced it:\n• education; clothing; food.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "comprehensive-account-chosen-topic", kind: "criterion", verbatim: "Comprehensive account of the chosen topic, showing breadth and depth of knowledge", marks: 15, contextNote: "13-15 marks: Comprehensive account of the chosen topic, showing breadth and depth of knowledge\nMakes at least five factual points\nIncludes and explains relevant key terms (eg. paedagogos, rhetor, toga, stola, prandium, cena.)\nMust refer to teenage experience for the full 15 marks\n10-12 marks: Very good account of the chosen topic, showing breadth or depth of knowledge\nMakes at least three factual points\nIncludes relevant key terms\n6-9 marks: Good account of the chosen topic, using mostly generic information\nMakes 1-2 points, which may not be fully accurate\nOr in-depth account of one key point within the topic\n1-5 marks: Brief/ basic account of the chosen topic in general or related to teenager experience\nOr\nAn account including mostly inaccurate information", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q7", topicId: "jc-classics-6-3", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-correct-place-next-characters-box",
+    section: "Q7", questionRef: "2023 CL Q7",
+    questionText: "This map shows the names of the places where five characters in the Iliad are from.\nWrite the correct place name next to each character’s name in the box below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "achilles", kind: "point", verbatim: "Achilles — Phthia", marks: 2, contextNote: "Question 7: 10 marks (5 x 2 marks)" },
+    { id: "agamemnon", kind: "point", verbatim: "Agamemnon — Mycenae", marks: 2 },
+    { id: "menelaus", kind: "point", verbatim: "Menelaus — Sparta", marks: 2 },
+    { id: "nestor", kind: "point", verbatim: "Nestor — Pylos", marks: 2 },
+    { id: "hector", kind: "point", verbatim: "Hector — Troy", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Map",
+          "title": "Map of Greece and Troy with five place names",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.168,
+                            0.24,
+                            0.828,
+                            0.59
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2023 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q8-a-b-c-d-e", topicId: "jc-classics-6-4", additionalTopicIds: ["jc-classics-6-9"], conceptId: "jc-classics-god-goddess-helps-trojans-throughout-war",
+    section: "Q8", questionRef: "2023 CL Q8(a)–(e)",
+    stem: "Complete these multiple-choice questions about characters and events in Homer’s Iliad.\nTick (✓) the box to indicate your answer. You may tick one box only for each question.",
+    questionText: "(a) Which god / goddess helps the Trojans throughout the war?\nAthena; Apollo; Dionysus.\n(b) Which trait is the Greek hero Ajax known for?\nsize and strength; wisdom; speed.\n(c) Which event drove Achilles back into battle?\nNestor’s speech; the death of Patroclus; Agamemnon taking Briseis.\n(d) Who is Hecuba?\nthe mother of Helen; an Amazon warrior; the queen of Troy.\n(e) Who are the sons of Atreus (the Atreidae)?\nAgamemnon and Menelaus; Paris and Hector; Sarpedon and Glaucus.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "god-goddess-helps-trojans", kind: "point", verbatim: "Which god / goddess helps the Trojans throughout the war? — Apollo", marks: 3, contextNote: "Question 8: 15 marks (5 x 3 marks)" },
+    { id: "trait-greek-hero-ajax", kind: "point", verbatim: "Which trait is the Greek hero Ajax known for? — size and strength", marks: 3 },
+    { id: "event-drove-achilles-back", kind: "point", verbatim: "Which event drove Achilles back into battle? — death of Patrocles", marks: 3 },
+    { id: "who-hecuba", kind: "point", verbatim: "Who is Hecuba? — the queen of Troy", marks: 3 },
+    { id: "who-sons-atreus-atreidae", kind: "point", verbatim: "Who are the sons of Atreus (the Atreidae)? — Agamemnon and Menelaus", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2023-cl-q9-a-b", topicId: "jc-classics-6-1", conceptId: "jc-classics-choose-events-part",
+    section: "Q9", questionRef: "2023 CL Q9(a)–(b)",
+    stem: "Answer these questions about the events which led to the Trojan War.",
+    questionText: "(a) Put these events into chronological order by numbering the boxes, 1-5.\nParis and Helen sail to Troy\none thousand ships sail from Greece\nthe Judgement of Paris\nthe wedding of Peleus and Thetis\nParis visits Menelaus\n(b) Choose one of the events in part (a).\nGive a brief summary of what took place and explain why this event was significant.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "paris-helen-sail-troy", kind: "point", verbatim: "Paris and Helen sail to Troy — 4", marks: 1, contextNote: "5 marks (5 x 1 mark)" },
+    { id: "thousand-ships-sail-greece", kind: "point", verbatim: "one thousand ships sail from Greece — 5", marks: 1 },
+    { id: "judgement-paris", kind: "point", verbatim: "the Judgement of Paris — 2", marks: 1 },
+    { id: "wedding-peleus-thetis", kind: "point", verbatim: "the wedding of Peleus and Thetis — 1", marks: 1 },
+    { id: "paris-visits-menelaus", kind: "point", verbatim: "Paris visits Menelaus — 3", marks: 1 },
+    { id: "excellent-summary-chosen-event", kind: "criterion", verbatim: "An excellent summary of the chosen event, using specific details", marks: 15, contextNote: "15 marks (NB: Summary should be weighted more than significance)\n13-15 marks: An excellent summary of the chosen event, using specific details (at least five accurate points)\nIncludes proper names of relevant people and places\nExplains significance well\n10-12 marks: Very good summary of the chosen event, using specific details (at least three accurate points)\nIncludes proper names of relevant people and places\nExplains significance\nOr\nExcellent summary without any statement of significance (12 marks max)\n6-9 marks: Good summary of the chosen event, using mostly generic details (1-2 points, which may not be fully accurate)\nOnly mentions significance, if at all\n1-5 marks: Very brief summary or gives some information relevant to chosen event\n0 marks: Not attempted or not an event from part (a)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+    ],
+  } as SecCard,
 ];

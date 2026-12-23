@@ -337,9 +337,9 @@
      "p": 28,
      "box": [
       55,
-      588,
+      586,
       541,
-      730
+      741
      ],
      "inline": true
     }
@@ -357,9 +357,9 @@
      "title": "The passage with its blanks, its glossary and the word list",
      "p": 29,
      "box": [
-      52,
+      48,
       358,
-      532,
+      534,
       642
      ],
      "inline": true
@@ -457,10 +457,10 @@
      "title": "The passage about Psyche and her sisters, with its glossary",
      "p": 32,
      "box": [
-      50,
+      46,
       308,
-      556,
-      736
+      559,
+      739
      ]
     },
     "sent20b": {
@@ -483,7 +483,7 @@
         80,
         265,
         386,
-        358
+        362
        ]
       ]
      ],
@@ -495,10 +495,10 @@
      "title": "The vocabulary glossary for part (b)",
      "p": 34,
      "box": [
-      73,
-      374,
-      518,
-      425
+      69,
+      370,
+      522,
+      429
      ],
      "inline": true
     }
@@ -535,7 +535,7 @@
       120,
       104,
       472,
-      156
+      160
      ],
      "inline": true
     },
@@ -631,9 +631,9 @@
      "p": 39,
      "box": [
       55,
-      112,
+      106,
       540,
-      528
+      530
      ]
     },
     "table25": {
@@ -642,10 +642,10 @@
      "title": "The five descriptions printed with Question 25, with a box beside each",
      "p": 39,
      "box": [
-      55,
-      542,
-      552,
-      720
+      53,
+      537,
+      554,
+      729
      ],
      "inline": true
     }
@@ -729,9 +729,9 @@
      "title": "The passage about an Athenian slave’s morning, with its glossary",
      "p": 42,
      "box": [
-      57,
+      50,
       132,
-      550,
+      552,
       521
      ]
     },
@@ -760,10 +760,10 @@
      "title": "The passage to translate, with its glossary",
      "p": 44,
      "box": [
-      62,
+      52,
       250,
-      535,
-      428
+      543,
+      431
      ]
     }
    }
@@ -781,10 +781,10 @@
      "title": "The vase painting of Achilles and Ajax playing a game of dice",
      "p": 45,
      "box": [
-      58,
-      135,
-      538,
-      349
+      54,
+      131,
+      542,
+      353
      ]
     },
     "textA30": {
@@ -793,7 +793,7 @@
      "title": "Text A, with its glossary",
      "p": 45,
      "box": [
-      78,
+      72,
       360,
       522,
       428
@@ -1172,7 +1172,7 @@
    "rows": [
     {
      "kind": "criterion",
-     "verbatim": "Awareness that it was unusual for women to be warriors. Includes very good analysis of text",
+     "verbatim": "Awareness that it was unusual for women to be warriors",
      "marks": 6,
      "slide": [
       6
@@ -1661,7 +1661,7 @@
     },
     {
      "kind": "criterion",
-     "verbatim": "An excellent summary of the chosen event, using specific details (at least five accurate points)",
+     "verbatim": "An excellent summary of the chosen event, using specific details",
      "marks": 15,
      "slide": [
       15
@@ -3058,7 +3058,7 @@
    "rows": [
     {
      "kind": "criterion",
-     "verbatim": "arma virumque canō.",
+     "verbatim": "Award 1 mark per word when translation is at least synonymous.",
      "marks": 4,
      "steps": [
       0,
@@ -3067,7 +3067,6 @@
       3,
       4
      ],
-     "paperWords": true,
      "contextNote": [
       "(a) 4 marks (1 mark for -que)",
       "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
@@ -3116,7 +3115,7 @@
    "rows": [
     {
      "kind": "criterion",
-     "verbatim": "dux fēmina factī erat.",
+     "verbatim": "Award 1 mark per word when translation is at least synonymous.",
      "marks": 4,
      "steps": [
       0,
@@ -3125,7 +3124,6 @@
       3,
       4
      ],
-     "paperWords": true,
      "contextNote": [
       "(b) 4 marks",
       "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
@@ -3175,7 +3173,7 @@
    "rows": [
     {
      "kind": "criterion",
-     "verbatim": "urbs antīqua fuit studiīsque asperrima bellī.",
+     "verbatim": "Award 1 mark per word when translation is at least synonymous.",
      "marks": 7,
      "steps": [
       0,
@@ -3187,7 +3185,6 @@
       6,
       7
      ],
-     "paperWords": true,
      "contextNote": [
       "(c) 7 marks (1 mark for -que)",
       "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
