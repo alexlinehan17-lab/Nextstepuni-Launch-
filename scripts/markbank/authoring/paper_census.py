@@ -527,6 +527,10 @@ JUNIOR_SUBJECTS = {
     # One paper per level (T2): Roinn A listening, Roinn B reading and
     # writing, read by the Irish lane's own walker (census_jc_irish).
     'jc-irish': {'mode': 'merged', 'walker': 'jci'},
+    # Irish T1 (code 083, the paper for L1 schools): the same layout as T2,
+    # read by its own copy of the reader (jc_irish_t1_paper.py) so the T2
+    # reader stays as it is.
+    'jc-irish-t1': {'mode': 'merged', 'walker': 'ji1'},
     # One Common Level paper, Questions 1-8 numbered straight through; its own
     # reader (jc_history_paper.py) because the merged walker misses a head set
     # with a non-breaking space ("Question\u00a02", 2026 page 7).
@@ -4427,6 +4431,26 @@ def census_jc_english(subject, year, level):
     return set(texts), texts, [paper_path(year, full)], total
 
 
+def census_jc_irish_t1(subject, year, level):
+    """Junior Cycle Irish T1: the T1 lane's reader, jc_irish_t1_paper.py.
+
+    Keyed as T2 is, (n, letter or None, None), Roinn A listening (Questions
+    1-3) included: those parts stay open until their recordings are hosted.
+    Checked by eye against both 2026 papers: Higher 31 asks, Ordinary 33. The
+    checksum is the sum of the question totals the paper prints (270 at both
+    levels in 2026).
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_irish_t1_paper import paper_path, summary           # noqa: E402
+    full = {'hl': 'higher', 'ol': 'ordinary'}[level]
+    s = summary(year, full)
+    texts = {(leaf['q'], leaf['label'], None): leaf['text'] for leaf in s['leaves']}
+    if len(texts) != len(s['leaves']):
+        raise AssertionError(f'jc-irish-t1 {year} {level}: two printed asks share one key')
+    total = sum(q['marks'] or 0 for q in s['questions'])
+    return set(texts), texts, [paper_path(year, full)], total
+
+
 def census_jc_irish(subject, year, level):
     """Junior Cycle Irish (T2): the Irish lane's reader, jc_irish_paper.py.
 
@@ -5271,6 +5295,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'jci':
                     parts, texts, files, jce_total = census_jc_irish(
                         subject, year, level)
+                elif cfg.get('walker') == 'ji1':
+                    parts, texts, files, jce_total = census_jc_irish_t1(
+                        subject, year, level)
                 elif cfg.get('walker') == 'jceng':
                     parts, texts, files, jce_total = census_jc_engineering(
                         subject, year, level)
@@ -5508,7 +5535,7 @@ def _census_subject(subject):
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
                 marks = {(None, 0): total} if total else {}
-            elif cfg.get('walker') in ('jce', 'jci', 'jch', 'jfr', 'jhe', 'jge', 'jes', 'jit', 'jcg', 'jcgr', 'jmu', 'jcwt'):
+            elif cfg.get('walker') in ('jce', 'jci', 'ji1', 'jch', 'jfr', 'jhe', 'jge', 'jes', 'jit', 'jcg', 'jcgr', 'jmu', 'jcwt'):
                 marks = {(None, 0): jce_total}
             elif subject == 'physics' and year == 2022:
                 # Both official 2022 papers print Section B as 224 marks and
