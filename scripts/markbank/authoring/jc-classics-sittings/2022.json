@@ -654,6 +654,226 @@
      "inline": true
     }
    }
+  },
+  "25": {
+   "schemeTotal": 12,
+   "intro": [],
+   "sources": {
+    "table": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "The six gods and goddesses in English, (a) to (f), and the six Ancient Greek spellings, with a box beside each",
+     "p": 36,
+     "box": [
+      55,
+      162,
+      420,
+      330
+     ],
+     "inline": true
+    }
+   }
+  },
+  "26": {
+   "schemeTotal": 19,
+   "intro": [
+    "Complete the following questions.",
+    "You may not use the same English or Greek word more than once."
+   ],
+   "sources": {
+    "box1": {
+     "kind": "source-table",
+     "label": "Box 1",
+     "title": "Box 1: the Ancient Greek words and their meanings",
+     "p": 36,
+     "box": [
+      55,
+      403,
+      518,
+      487
+     ],
+     "inline": true
+    }
+   }
+  },
+  "27": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "scenes": {
+     "kind": "source-illustration",
+     "label": "Scenes 1–5",
+     "title": "The five numbered scenes from the Parthenon frieze",
+     "p": 37,
+     "box": [
+      65,
+      270,
+      520,
+      742
+     ]
+    },
+    "captions": {
+     "kind": "source-table",
+     "label": "Captions",
+     "title": "The five Ancient Greek captions, with a box beside each",
+     "p": 38,
+     "box": [
+      55,
+      50,
+      540,
+      360
+     ],
+     "inline": true
+    }
+   }
+  },
+  "28": {
+   "schemeTotal": 15,
+   "intro": [
+    "The following sentences are about the Greek philosophers, Socrates and Plato."
+   ],
+   "sources": {}
+  },
+  "29": {
+   "schemeTotal": 15,
+   "intro": [
+    "In these sentences, the hero Heracles recounts moments from some of his famous twelve labours."
+   ],
+   "sources": {
+    "items": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The five sentences of Question 29, with the word or phrase in bold and the three choices for each",
+     "boxes": [
+      [
+       39,
+       [
+        55,
+        525,
+        300,
+        625
+       ]
+      ],
+      [
+       39,
+       [
+        55,
+        643,
+        330,
+        737
+       ]
+      ],
+      [
+       40,
+       [
+        55,
+        53,
+        410,
+        74
+       ]
+      ],
+      [
+       40,
+       [
+        55,
+        85,
+        250,
+        148
+       ]
+      ],
+      [
+       40,
+       [
+        55,
+        188,
+        355,
+        280
+       ]
+      ],
+      [
+       40,
+       [
+        55,
+        320,
+        345,
+        412
+       ]
+      ]
+     ],
+     "inline": true
+    }
+   }
+  },
+  "30": {
+   "schemeTotal": 16,
+   "intro": [],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage about Lycurgus with its five blank spaces, the first filled in as the example, and its glossary",
+     "p": 41,
+     "box": [
+      52,
+      52,
+      545,
+      276
+     ]
+    },
+    "words": {
+     "kind": "source-table",
+     "label": "Word List",
+     "title": "The Word List: the five numbered Ancient Greek words",
+     "p": 41,
+     "box": [
+      228,
+      290,
+      330,
+      428
+     ],
+     "inline": true
+    }
+   }
+  },
+  "31": {
+   "schemeTotal": 40,
+   "intro": [
+    "Read the following passage and answer the questions that follow in English.",
+    "This passage continues from the description of Spartan society in the previous question.",
+    "All underlined words are listed alphabetically in the vocabulary glossary below."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The passage about the Spartan education of boys, with its glossary",
+     "p": 42,
+     "box": [
+      45,
+      52,
+      545,
+      478
+     ]
+    }
+   }
+  },
+  "32": {
+   "schemeTotal": 43,
+   "intro": [],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The text to translate, about the festival of Artemis Orthia, with its glossary",
+     "p": 44,
+     "box": [
+      52,
+      138,
+      545,
+      341
+     ]
+    }
+   }
   }
  },
  "cards": [
@@ -3354,6 +3574,792 @@
       "Example of a ‘major error’:",
       "- when translation indicates insufficient understanding of:",
       "meaning/definition of word"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 25,
+   "parts": [],
+   "sources": [
+    "table"
+   ],
+   "schemePages": [
+    24
+   ],
+   "topic": "jc-classics-8-6",
+   "also": [
+    "jc-classics-8-16"
+   ],
+   "matching": [
+    "(a) Ἀπολλων",
+    "(b) Ἀρης",
+    "(c) Ἀρτεμις",
+    "(d) Ἡρη",
+    "(e) Ἑρμης",
+    "(f) Ἑστια"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Apollo — Ἀπολλων",
+     "marks": 2,
+     "contextNote": [
+      "Question 25: 12 marks (6x2). Two marks each."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Ares — Ἀρης",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Artemis — Ἀρτεμις",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hera — Ἡρη",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hermes — Ἑρμης",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hestia — Ἑστια",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 26,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "box1"
+   ],
+   "schemePages": [
+    24
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-15"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Relevant English derivative",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ],
+     "contextNote": [
+      "Question 26: 19 marks",
+      "- Ancient Greek words are not marked, only used to verify if English word is correct derivation",
+      "(a) Relevant English derivative (3 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 26,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "box1"
+   ],
+   "schemePages": [
+    24
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-15"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Relevant English derivative",
+     "marks": 4,
+     "steps": [
+      0,
+      4
+     ],
+     "contextNote": [
+      "Question 26: 19 marks",
+      "- Ancient Greek words are not marked, only used to verify if English word is correct derivation",
+      "(b) Relevant English derivative (4 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 26,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "box1"
+   ],
+   "schemePages": [
+    24
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-15"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Relevant English derivative",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "Question 26: 19 marks",
+      "- Ancient Greek words are not marked, only used to verify if English word is correct derivation",
+      "(c) Relevant English derivative (4 marks)",
+      "- Award 2 marks if word is not derived from a combination of an Ancient Greek number and an Ancient Greek word."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 26,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "box1"
+   ],
+   "schemePages": [
+    24
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-15",
+    "jc-classics-8-12"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Relevant English derivative",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ],
+     "contextNote": [
+      "Question 26: 19 marks",
+      "- Ancient Greek words are not marked, only used to verify if English word is correct derivation",
+      "(d) Relevant English derivative (3 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "3 marks for meaning of Ancient Greek word",
+     "marks": 3,
+     "contextNote": [
+      "Explanation (5 marks)",
+      "- 3 marks for meaning of Ancient Greek word",
+      "- 2 marks for connection to meaning of English word",
+      "- Do not penalise for incomplete/inaccurate definition of English word.",
+      "- Award maximum of 2 marks if Ancient Greek word is in Box 1."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "2 marks for connection to meaning of English word",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 27,
+   "parts": [],
+   "sources": [
+    "scenes",
+    "captions"
+   ],
+   "schemePages": [
+    24
+   ],
+   "topic": "jc-classics-8-2",
+   "also": [
+    "jc-classics-8-3",
+    "jc-classics-8-9"
+   ],
+   "text": [
+    "Match the following scenes from the Parthenon frieze to their captions."
+   ],
+   "matching": "2, 4, 5, 3, 1",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "εἰσιν δυο θεοι μετα μιας θεας. οἱ θεοι λεγουσι και ἡ θεα ἀπο ἀλλων βλεπει. — 2",
+     "marks": 4,
+     "contextNote": [
+      "Question 27: 20 marks (5x4). Four marks each."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "οἱ Ἀθηναιοι το ὑδωρ φερουσιν. το ὑδωρ ἐν ταις κεραμικαις ὑδριαις ἐνεστιν. — 4",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "δυο νεανιαι ἐπι ἱππους ἱππευουσιν. οἱ καλοι ἱπποι ταχεως τρεχουσιν. — 5",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ παις τον πεπλον, ὁς ἐστιν το δωρον τῃ θεᾳ τῃ Ἀθηνῃ, τῳ γεροντι φαινει. — 3",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "οἱ Ἀθηναιοι δυο βους ἀγουσιν. τα ζῳα μεγιστον φοβον ἐχει και βαινειν οὐκ ἐθελει. — 1",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 28,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    24
+   ],
+   "topic": "jc-classics-8-8",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "text": [
+    "Put a tick (✓) in the box of the correct form needed to complete the sentence. Do not write the answer in the blank space. Tick one box only in each case.",
+    "(a) ὁ Σωκρατης ἠν ὁ __________ γερων και διδασκαλος της σοφιας.",
+    "σοφον; σοφος; σοφων.",
+    "(b) ὁ Σωκρατης ἐν __________ τους Ἀθηναιους ἐδιδασκεν.",
+    "τῃ Ἀγορᾳ; της Ἀγορας; την Ἀγοραν.",
+    "(c) ὁ Πλατων ἠν ὁ μαθητης του Σωκρατους και __________ βιβλους περι αὐτου ἐγραψεν.",
+    "τας; τα; τους.",
+    "(d) ὁ Σωκρατης __________ ἐν τῳ δεσμωτηριῳ ἀπεθανεν.",
+    "ἀνδρεια; ἀνδρειως; ἀνδρειῳ.",
+    "(e) ὁ Πλατων και οἱ ἑτεροι μαθηται οὐκ ἀπο του Σωκρατους ἀποβαινειν __________.",
+    "ἠθελομεν; ἠθελε; ἠθελον."
+   ],
+   "matching": [
+    "(a) σοφος",
+    "(b) τῃ Ἀγορᾳ",
+    "(c) τας",
+    "(d) ἀνδρειως",
+    "(e) ἠθελον"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "ὁ Σωκρατης ἠν ὁ __________ γερων και διδασκαλος της σοφιας. — σοφος",
+     "marks": 3,
+     "contextNote": [
+      "Question 28: 15 marks (5x3). Three marks each."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ Σωκρατης ἐν __________ τους Ἀθηναιους ἐδιδασκεν. — τῃ Ἀγορᾳ",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ Πλατων ἠν ὁ μαθητης του Σωκρατους και __________ βιβλους περι αὐτου ἐγραψεν. — τας",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ Σωκρατης __________ ἐν τῳ δεσμωτηριῳ ἀπεθανεν. — ἀνδρειως",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ Πλατων και οἱ ἑτεροι μαθηται οὐκ ἀπο του Σωκρατους ἀποβαινειν __________. — ἠθελον",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 29,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [
+    "items"
+   ],
+   "schemePages": [
+    25
+   ],
+   "topic": "jc-classics-8-11",
+   "also": [
+    "jc-classics-8-5"
+   ],
+   "text": [
+    "Choose the correct translation or grammatical description of the word or phrase in bold by putting a tick (✓) in the appropriate box. Tick one box only in each case."
+   ],
+   "matching": [
+    "(a) I am",
+    "(b) you helped",
+    "(c) dative case",
+    "(d) nominative case",
+    "(e) with my weapons"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "ἰσχυροτερος ἠ τα θηρια ἁ ἐλαβoν εἰμι. — I am",
+     "marks": 3,
+     "contextNote": [
+      "Question 29: 15 marks (5x3). Three marks each."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὠ φιλε, ἐμοι ἐν τῳ πονῳ της ὑδρας ἐβοηθησας. — you helped",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "ἐγω ἐβαλον τον καπρον τῳ Εὐρισθει, ὁς τον μεγαν φοβον εἰχεν. — dative case",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "ὁ Κερβερος ἐστιν εἱς κυων ἀλλα τρεις κεφαλαι αὐτῳ. — nominative case",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "χρη με τους ὀρνιθας τοις ἐμοις ὁπλοις ἀποκτεινειν. — with my weapons",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 30,
+   "parts": [],
+   "sources": [
+    "passage",
+    "words"
+   ],
+   "schemePages": [
+    25
+   ],
+   "topic": "jc-classics-8-8",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "text": [
+    "Complete the following passage by writing the number of the correct missing word from the list below into each blank space. The first one has been done as an example.",
+    "All underlined words in the passage are listed alphabetically in the vocabulary glossary below."
+   ],
+   "matching": "1, 4, 5, 2",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "οἱ πολιται αὐτῳ ______ — 1",
+     "marks": 4,
+     "contextNote": [
+      "Question 30: 16 marks (4x4). Four marks each.",
+      "3(given), 1, 4, 5, 2"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "τῳ Λυκυργῳ ἐδοξε τους της πολεως ______ τῳ νεῳ τοπῳ τασσειν. — 4",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "οὐν αἱ της Λακεδαιμονιας γυναικες της ἡμερας ______ της οἰκιας ἐξηλθον — 5",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "και ______ ἐν τοις ἀθλοις. — 2",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 31,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    25
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Children; training soldiers from a young age.",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "Question 31: 40 marks",
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "Indicative answers",
+      "(a) Children; training soldiers from a young age. (3 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 31,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    25
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "We will have the best soldiers in Greece.",
+     "marks": 7,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "contextNote": [
+      "Question 31: 40 marks",
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "Indicative answers",
+      "(b) We will have the best soldiers in Greece. (7 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 31,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    25
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Fathers and mothers.",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "contextNote": [
+      "Question 31: 40 marks",
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "Indicative answers",
+      "(c) Fathers and mothers. (4 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 31,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    25
+   ],
+   "topic": "jc-classics-8-3",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Young men of Sparta.",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "contextNote": [
+      "Question 31: 40 marks",
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "Indicative answers",
+      "(d) Young men of Sparta. (4 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 31,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    25
+   ],
+   "topic": "jc-classics-8-3",
+   "also": [
+    "jc-classics-8-9"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Any two of these points",
+     "group": {
+      "claimMax": 2,
+      "perOption": 7,
+      "options": [
+       "The boys didn’t have sandals",
+       "every boy had only one cloak",
+       "they learnt many useful things in the countryside",
+       "there wasn’t much food",
+       "they had to take and steal food",
+       "they had to survive harsh conditions."
+      ]
+     },
+     "contextNote": [
+      "Question 31: 40 marks",
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "Indicative answers",
+      "(e) Any two of these points (14 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 31,
+   "parts": [
+    "f"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    25
+   ],
+   "topic": "jc-classics-8-3",
+   "also": [
+    "jc-classics-8-12"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Any one of these points",
+     "group": {
+      "claimMax": 1,
+      "perOption": 8,
+      "options": [
+       "The Spartan soldiers weren’t afraid of danger or death",
+       "the harsh training conditions prepared them to deal with the dangers of war and death."
+      ]
+     },
+     "contextNote": [
+      "Question 31: 40 marks",
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers",
+      "Indicative answers",
+      "(f) Any one of these points (8 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 32,
+   "parts": [],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    25,
+    26
+   ],
+   "topic": "jc-classics-8-5",
+   "text": [
+    "Translate the following text. It is based on several accounts from Greek historians, who describe the Spartan traditions at their annual festival of Artemis Orthia. All underlined words are listed alphabetically in the vocabulary glossary below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 1 - οἱ παιδες... μετεχουσιν.",
+     "marks": 7,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "contextNote": [
+      "Question 32: 43 marks.",
+      "- Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained. See Appendix A for examples of minor and major errors.",
+      "- Award full marks per sentence when at least synonymous with overall meaning.",
+      "- Award marks per word when translation is at least synonymous.",
+      "- Award partial marks per word when there is one minor error.",
+      "- Award 0 marks per word for more than two minor errors or one major error.",
+      "- Award 0 marks for per significant word that has been omitted from the translation.",
+      "Appendix A: Examples of minor and major errors in Translation.",
+      "Translation of Ancient Greek into English/Irish.",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative or genitive case",
+      "meaning/ definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/ definition of word"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 2 - ἐν... βωμου.",
+     "marks": 9,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 3 - ἐπει...ἐτυψαν.",
+     "marks": 10,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 4 - ὁ μεν... μεγιστον.",
+     "marks": 8,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sentence 5 - παντες... θαυμαζουσιν.",
+     "marks": 9,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
      ]
     }
    ]
