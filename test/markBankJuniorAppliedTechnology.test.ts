@@ -88,7 +88,8 @@ describe('Junior Cycle Applied Technology deck', () => {
   // three printed switches: the three are the card's buttons. 2024 Q1(a)(ii) ticks True or False, Q1(g)(i) Deciduous or
   // Evergreen against four printed trees. 2023 Q1(d)(ii) ticks the Short Leg or Long Leg of an LED.
   it('a table the scheme ticks is answered by its picture', () => {
-    expect(authored.filter(card => card.questionChoices).map(card => card.id.replace(`${SUBJECT}-`, ''))).toEqual(['2023-cl-q1-d-ii', '2025-cl-q2-c-i']);
+    expect(authored.filter(card => card.questionChoices).map(card => card.id.replace(`${SUBJECT}-`, '')).sort())
+      .toEqual(['2023-cl-q1-d-ii', '2025-cl-q2-c-i']);
     expect(byId('2023-cl-q1-d-ii').questionChoices).toEqual(['Short Leg', 'Long Leg']);
     expect(byId('2023-cl-q1-d-ii').rows!.map(row => row.verbatim)).toEqual(['Long Leg']);
     expect(byId('2025-cl-q2-c-i').questionChoices).toEqual(['DPST', 'DPDT', 'SPDT']);
