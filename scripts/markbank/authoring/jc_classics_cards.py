@@ -391,6 +391,10 @@ def build(year):
         }
         if stem:
             card['stem'] = '\n'.join(stem)
+        if spec.get('practiceNotes'):
+            # NextStepUni's own words, shown under their own label, never as the paper's: what a part's words lean on
+            # that the card does not print (2022 Q16: the features listed in Q15, the buildings the section shows).
+            card['practiceNotes'] = spec['practiceNotes']
         srcs = [source_material(year, qs['sources'][s]) for s in spec['sources']]
         if srcs:
             card['sourceMaterial'] = srcs[0]

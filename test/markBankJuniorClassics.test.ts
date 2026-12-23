@@ -21,7 +21,7 @@ import { ladderGroupMarks } from '../types/markBank';
 const ROOT = resolve(__dirname, '..');
 type AuthoredRow = { kind: string; verbatim: string; group?: { claimMax: number; perOption: number; options: string[]; perOptionSteps?: number[] }; marks: number };
 type Region = { p: number; r: number[] };
-type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; sourceMaterial?: { kind?: string; regions?: Region[] }; additionalSourceMaterials?: { kind?: string; regions?: Region[] }[] };
+type Authored = { id: string; year: number; section: string; totalMarks: number; topicId: string; additionalTopicIds?: string[]; rows: AuthoredRow[]; stem?: string; questionText?: string; practiceNotes?: string[]; sourceMaterial?: { kind?: string; regions?: Region[] }; additionalSourceMaterials?: { kind?: string; regions?: Region[] }[] };
 type TagPaper = { year: number; lang: string; q: { n: string; primary: string; secondary?: string }[] };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-classics.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-classics.json'), 'utf8'));
@@ -155,6 +155,16 @@ describe('Junior Cycle Classics deck', () => {
       && !/glossary/i.test(JSON.stringify([card.sourceMaterial, card.additionalSourceMaterials]))).map(card => card.id)).toEqual([]);
     expect(abbreviating.length).toBeGreaterThan(0);
     expect(abbreviating.filter(card => sectionOf(card) !== 'C').map(card => card.id)).toEqual([]);
+  });
+
+  // A part that leans on another question's list says what the list is, under the practice-notes label, never as a
+  // bare line in the stem (desk, 23 Dec: 2022 Q16 opened on an unlabelled "Doric; Dome; Portico; Arch" and did not say
+  // which buildings "appear in this section of the paper").
+  it('2022 Q16 names the features of question 15 and the pictured buildings in its practice notes', () => {
+    const card = authored.find(c => c.id === 'jc-classics-2022-cl-q16')!;
+    expect(card.stem).toBeUndefined();
+    expect(card.practiceNotes?.[0]).toBe('The features listed in question 15: Doric; Dome; Portico; Arch.');
+    expect(card.practiceNotes?.[1]).toMatch(/hypocaust.*Roman aqueduct.*General Post Office building in Dublin/);
   });
 
   // A scheme layout label ("Name:", "Description:") heads the points under it; left at the end of a note it labels

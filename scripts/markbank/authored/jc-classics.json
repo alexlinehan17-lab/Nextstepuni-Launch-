@@ -24185,7 +24185,10 @@
   "topicId": "jc-classics-7-4",
   "conceptId": "jc-classics-ancient-roman-building-structure-have-studied",
   "questionText": "Describe an ancient Roman building / structure that you have studied that uses one of the features listed in question 15. You may not use a building / structure that appears in this section of the paper. You should use a labelled diagram as part of your answer.",
-  "stem": "Doric; Dome; Portico; Arch",
+  "practiceNotes": [
+   "The features listed in question 15: Doric; Dome; Portico; Arch.",
+   "The buildings and structures this section of the paper shows: in Question 12, Image A, the underfloor heating system (hypocaust) of Roman baths, and Image B, a Roman aqueduct; in Question 14, the General Post Office building in Dublin."
+  ],
   "kind": "question",
   "totalMarks": 40,
   "tariffModel": {
