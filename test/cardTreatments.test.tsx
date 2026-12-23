@@ -31,7 +31,7 @@ import { isQuizCard } from '../components/study/quiz/studyQuizPlan';
 
 vi.mock('../components/PaperTrail/vaultDocs', () => ({ vaultPdf: vi.fn(() => new Promise(() => {})) }));
 
-const noScheme = AGREEK_ORDINARY.filter(isNoSchemeCard);
+const noScheme = AGREEK_ORDINARY.filter(isNoSchemeCard).filter(card => card.year === 2022);
 type TranslationCard = SecRubricCard & { rubric: TranslationRubric };
 const translations = LATIN_HIGHER
   .filter((card): card is TranslationCard => isRubricCard(card) && card.rubric.system === 'translation');

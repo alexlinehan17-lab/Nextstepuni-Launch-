@@ -30,11 +30,11 @@
     "refsHash": "fa2d8993a6e34b69"
   },
   "ancient-greek": {
-    "cards": 405,
-    "contentHash": "a1ab513b2cd874a1",
+    "cards": 753,
+    "contentHash": "da151586523b1d44",
     "coveragePct": 100.0,
-    "covered": 408,
-    "excluded": 350,
+    "covered": 758,
+    "excluded": 0,
     "leaves": 758,
     "open": 0,
     "orphans": 0,
@@ -42,7 +42,7 @@
       "count": 27,
       "hash": "211caedff97f5a80"
     },
-    "refsHash": "209b4846abcd3a0f"
+    "refsHash": "75509c30aaca175e"
   },
   "applied-maths": {
     "cards": 1581,
