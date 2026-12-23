@@ -989,6 +989,36 @@
     "n": "6",
     "primary": "jc-classics-5-1",
     "secondary": "jc-classics-5-6"
+   },
+   {
+    "n": "7",
+    "primary": "jc-classics-7-5",
+    "secondary": "jc-classics-7-1"
+   },
+   {
+    "n": "8",
+    "primary": "jc-classics-7-3",
+    "secondary": "jc-classics-7-4"
+   },
+   {
+    "n": "9",
+    "primary": "jc-classics-7-6",
+    "secondary": "jc-classics-7-7"
+   },
+   {
+    "n": "10",
+    "primary": "jc-classics-6-9",
+    "secondary": "jc-classics-6-10"
+   },
+   {
+    "n": "11",
+    "primary": "jc-classics-6-8",
+    "secondary": "jc-classics-6-7"
+   },
+   {
+    "n": "12",
+    "primary": "jc-classics-6-6",
+    "secondary": "jc-classics-6-4"
    }
   ]
  },

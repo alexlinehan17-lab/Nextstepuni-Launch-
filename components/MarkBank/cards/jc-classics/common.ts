@@ -2720,6 +2720,263 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q10-a", topicId: "jc-classics-6-9", conceptId: "jc-classics-detail-results-apollos-action-text",
+    section: "Q10", questionRef: "2025 CL Q10(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nRead Text A and answer the questions below.",
+    questionText: "Describe in detail the results of Apollo’s action in Text A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "very-good-description-detailed", kind: "criterion", verbatim: "very good description, detailed information", marks: 10, contextNote: "10 marks: banded\n10 marks: very good description, detailed information\n7 marks: good description, mostly general information, reliant on quotes, fully accurate\n4 marks: some accurate information or only quotes from text instead of describing in own words\n2 marks: very basic point", permittedMarks: [0,2,4,7,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A: Iliad Book 16",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.089,
+                            0.124,
+                            0.904,
+                            0.535
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q10-b", topicId: "jc-classics-6-9", conceptId: "jc-classics-gods-goddesses-responsible-suffering-iliad-answer",
+    section: "Q10", questionRef: "2025 CL Q10(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nRead Text A and answer the questions below.",
+    questionText: "Do you think that the gods / goddesses are responsible for the suffering in the Iliad? Explain your answer with reference to Text A and other examples from the Iliad.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence from Text A and at least one other example from Iliad text (i.e. not only background, e.g. Judgement of Paris)", marks: 12, contextNote: "12 marks: banded\n12 marks: developed points, supported by very specific/ detailed evidence from Text A and at least one other example from Iliad text (i.e. not only background, e.g. Judgement of Paris)\n9 marks: good points, supported by some specific/ detailed evidence, evidence from Text A and at least one other example from Iliad\n6 marks: explanation of one good point, generic evidence, refers to Text A or Iliad\n3 marks: very basic statement, explanation or example", permittedMarks: [0,3,6,9,12] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A: Iliad Book 16",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.089,
+                            0.124,
+                            0.904,
+                            0.535
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q10-c", topicId: "jc-classics-6-10", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-reasons-euphorbus-actions-not-follow-homeric",
+    section: "Q10", questionRef: "2025 CL Q10(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nRead Text A and answer the questions below.",
+    questionText: "Give two reasons why Euphorbus’ actions do not follow the Homeric code for heroes.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "valid-reason", kind: "criterion", verbatim: "valid reason", marks: 8, contextNote: "8 marks: 4 marks each reason\n4 marks: valid reason", permittedMarks: [0,4,8], parts: [{"id":"reason-1","verbatim":"Reason 1","marks":4,"permittedMarks":[0,4]},{"id":"reason-2","verbatim":"Reason 2","marks":4,"permittedMarks":[0,4]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A: Iliad Book 16",
+          "pages": [
+                22
+          ],
+          "regions": [
+                {
+                      "p": 22,
+                      "r": [
+                            0.089,
+                            0.124,
+                            0.904,
+                            0.535
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q11-a", topicId: "jc-classics-6-8", conceptId: "jc-classics-definition-ancient-greek-concepts",
+    section: "Q11", questionRef: "2025 CL Q11(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about the world of Achilles.",
+    questionText: "(a) Give a definition for four of these ancient Greek concepts.\n• kleos; timé; aidós; hubris; areté; heros.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "good-definition", kind: "criterion", verbatim: "good definition", marks: 12, contextNote: "12 marks: 3 marks each concept\n3 marks: good definition\n1 marks: very basic definition", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,12], parts: [{"id":"concept-1","verbatim":"Concept 1","marks":3,"permittedMarks":[0,1,3]},{"id":"concept-2","verbatim":"Concept 2","marks":3,"permittedMarks":[0,1,3]},{"id":"concept-3","verbatim":"Concept 3","marks":3,"permittedMarks":[0,1,3]},{"id":"concept-4","verbatim":"Concept 4","marks":3,"permittedMarks":[0,1,3]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q11-b", topicId: "jc-classics-6-8", additionalTopicIds: ["jc-classics-6-10"], conceptId: "jc-classics-ancient-greek-concepts-part-still-relevant",
+    section: "Q11", questionRef: "2025 CL Q11(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about the world of Achilles.",
+    questionText: "Do you think that the ancient Greek concepts in part (a) are still relevant for teenagers today? Give a reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "good-explanation", kind: "criterion", verbatim: "good explanation", marks: 6, contextNote: "6 marks: banded\n6 marks: good explanation\n4 marks: good attempt at explanation\n2 marks: very basic statement", permittedMarks: [0,2,4,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 11(a)",
+          "title": "The six ancient Greek concepts printed in part (a)",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.131,
+                            0.386,
+                            0.706,
+                            0.415
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q11-c", topicId: "jc-classics-6-7", additionalTopicIds: ["jc-classics-6-10"], conceptId: "jc-classics-opinion-heroes-achilles-hector-better-demonstrates",
+    section: "Q11", questionRef: "2025 CL Q11(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about the world of Achilles.",
+    questionText: "In your opinion, which of these two heroes, Achilles or Hector, better demonstrates the Homeric code in his actions? Support your answer with evidence from the Iliad.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence from the Iliad, good links to Homeric code", marks: 12, contextNote: "12 marks: banded\n12 marks: developed points, supported by very specific/ detailed evidence from the Iliad, good links to Homeric code\n9 marks: good points, supported by some specific/ detailed evidence from the Iliad, links to Homeric code\n6 marks: explanation of at least one good point, generic evidence, refers to the Iliad\n3 marks: very basic statement, explanation or example", permittedMarks: [0,3,6,9,12] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q12-a", topicId: "jc-classics-6-4", conceptId: "jc-classics-match-names-characters-their-descriptions-completing",
+    section: "Q12", questionRef: "2025 CL Q12(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about non-combatant characters in the Iliad.",
+    questionText: "(a) Match the names of the characters below to their descriptions by completing the table. The first one has been completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "hectors-father", kind: "point", verbatim: "Hector’s father — 2", marks: 2, contextNote: "10 marks: 2 marks each" },
+    { id: "achilles-war-prize", kind: "point", verbatim: "Achilles’ war prize — 1", marks: 2 },
+    { id: "hectors-mother", kind: "point", verbatim: "Hector’s mother — 3", marks: 2 },
+    { id: "agamemnons-war-prize", kind: "point", verbatim: "Agamemnon’s war prize — 6", marks: 2 },
+    { id: "hectors-son", kind: "point", verbatim: "Hector’s son. — 5", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Question 12(a)",
+          "title": "The six characters and the table printed with Question 12(a)",
+          "pages": [
+                26
+          ],
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0.133,
+                            0.542,
+                            0.907,
+                            0.837
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q12-b", topicId: "jc-classics-6-6", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-based-reading-iliad-non-combatant-character",
+    section: "Q12", questionRef: "2025 CL Q12(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about non-combatant characters in the Iliad.",
+    questionText: "Based on your reading of the Iliad, explain how one non-combatant character was affected by the Trojan War. You may discuss a character listed in part (a).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "very-good-explanation-supported", kind: "criterion", verbatim: "very good explanation, supported by very specific/ detailed evidence from the Iliad", marks: 10, contextNote: "10 marks: banded\n10 marks: very good explanation, supported by very specific/ detailed evidence from the Iliad\n7 marks: good explanation, supported by some specific/ detailed evidence from the Iliad\n5 marks: explanation of one good point or several brief statements, generic evidence\n3 marks: very basic statement, explanation or example; character only named", permittedMarks: [0,3,5,7,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 12(a)",
+          "title": "The six characters listed in part (a)",
+          "pages": [
+                26
+          ],
+          "regions": [
+                {
+                      "p": 26,
+                      "r": [
+                            0.133,
+                            0.542,
+                            0.907,
+                            0.571
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q12-c", topicId: "jc-classics-6-6", conceptId: "jc-classics-opinion-type-character-iliad-more-interesting",
+    section: "Q12", questionRef: "2025 CL Q12(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about non-combatant characters in the Iliad.",
+    questionText: "(c) In your opinion, which type of character in the Iliad is more interesting, hero or non-combatant? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence from the Iliad", marks: 10, contextNote: "10 marks: banded\n10 marks: developed points, supported by very specific/ detailed evidence from the Iliad\n7 marks: good points, supported by some specific/ detailed evidence from the Iliad\n5 marks: explanation of one good point or several brief statements, generic evidence\n3 marks: very basic statement, explanation or example", permittedMarks: [0,3,5,7,10] },
+    ],
+  } as SecCard,
+  {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
     year: 2025, level: "common",
     paperFileid: "JC106CLP000EV",
@@ -3048,6 +3305,193 @@ export const CARDS: SecCard[] = [
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
     { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence", marks: 14, contextNote: "14 marks: banded\n14 marks: developed points, supported by very specific/ detailed evidence\n12 marks: good points, supported by some specific/ detailed evidence\n9 marks: explanation of one good point, generic evidence\n6 marks: engagement with questions, attempt at explanation\n3 marks: very basic statement", permittedMarks: [0,3,6,9,12,14] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q7-a", topicId: "jc-classics-7-1", additionalTopicIds: ["jc-classics-7-5"], conceptId: "jc-classics-identify-types-building-images-1-3",
+    section: "Q7", questionRef: "2025 CL Q7(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nThe three images below show different types of buildings in ancient Rome.",
+    questionText: "Identify the types of building in Images 1-3 by writing the number of each image in the table below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "amphitheatre", kind: "anyN", verbatim: "Amphitheatre — 3 / Temple — 2 / Thermae — 1", marks: 5, contextNote: "5 marks: 2+2+1 (1st correct answer gets 2 marks)", group: {"claimMax":3,"perOption":2,"perOptionSteps":[2,2,1],"options":["Amphitheatre — 3","Temple — 2","Thermae — 1"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–3",
+          "title": "Three types of building in ancient Rome",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.091,
+                            0.202,
+                            0.902,
+                            0.668
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Table",
+                "title": "The table printed with Question 7(a)",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.188,
+                                  0.755,
+                                  0.813,
+                                  0.883
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q7-b", topicId: "jc-classics-7-5", additionalTopicIds: ["jc-classics-7-1"], conceptId: "jc-classics-choose-image-part-architectural-features-image",
+    section: "Q7", questionRef: "2025 CL Q7(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nThe three images below show different types of buildings in ancient Rome.",
+    questionText: "(b) Choose one image from part (a), and describe three architectural features in the image.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "good-description-feature", kind: "criterion", verbatim: "good description of feature", marks: 15, contextNote: "15 marks: 5 marks (2+3) for each feature\nName: 2 marks\nDescription:\n3 marks: good description of feature\n1 marks: very basic description of feature", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,15], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":5,"permittedMarks":[0,1,2,3,5]},{"id":"feature-2","verbatim":"Feature 2","marks":5,"permittedMarks":[0,1,2,3,5]},{"id":"feature-3","verbatim":"Feature 3","marks":5,"permittedMarks":[0,1,2,3,5]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–3",
+          "title": "Three types of building in ancient Rome",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.091,
+                            0.202,
+                            0.902,
+                            0.668
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q7-c", topicId: "jc-classics-7-2", conceptId: "jc-classics-function-ancient-roman-buildings-structures-public",
+    section: "Q7", questionRef: "2025 CL Q7(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+    questionText: "(c) Explain the function of any two ancient Roman buildings, structures or public spaces which you have studied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "good-explanation-function", kind: "criterion", verbatim: "good explanation of function", marks: 10, contextNote: "10 marks: 5 marks (1+4) for each building function\nName: 1 mark\nFunction:\n4 marks: good explanation of function\n2 marks: very basic explanation of function", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"building-1","verbatim":"Building 1","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"building-2","verbatim":"Building 2","marks":5,"permittedMarks":[0,1,2,3,4,5]}] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q8-a", topicId: "jc-classics-7-3", additionalTopicIds: ["jc-classics-7-4"], conceptId: "jc-classics-event-activity-including-details-about-points",
+    section: "Q8", questionRef: "2025 CL Q8(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.",
+    questionText: "(a) Describe the event / activity, including details about the points below.\nYou may support your answer with a diagram in the space on the next page.\n• who is present\n• what is happening\n• your personal experience of attending or participating\n• layout of the building, structure or public space where it takes place.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 22,
+    rows: [
+    { id: "event", kind: "point", verbatim: "Event name", marks: 1, contextNote: "22 marks: 1+1+20" },
+    { id: "building", kind: "point", verbatim: "Building name", marks: 1 },
+    { id: "very-detailed-description-all", kind: "criterion", verbatim: "very detailed description, all four points addressed", marks: 20, contextNote: "Description: 20 marks banded\n20 marks: very detailed description, all four points addressed\n15 marks: detailed description, at least three points addressed well\n10 marks: mostly general description or two detailed points\n5 marks: very basic description", permittedMarks: [0,5,10,15,20] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q8-b", topicId: "jc-classics-7-2", additionalTopicIds: ["jc-classics-7-3"], conceptId: "jc-classics-event-activity-part-takes-place-specific",
+    section: "Q8", questionRef: "2025 CL Q8(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.",
+    questionText: "Explain why the event / activity in part (a) takes place in this specific building, structure or public space.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "very-good-explanation", kind: "criterion", verbatim: "very good explanation", marks: 8, contextNote: "8 marks: banded\n8 marks: very good explanation\n5 marks: good explanation\n2 marks: very basic statement or explanation", permittedMarks: [0,2,5,8] },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q9-a", topicId: "jc-classics-7-7", additionalTopicIds: ["jc-classics-7-6"], conceptId: "jc-classics-did-romans-include-works-art-like",
+    section: "Q9", questionRef: "2025 CL Q9(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImage A shows a sculpture which decorated a monument commissioned by the Roman emperor Marcus Aurelius. Answer the questions below.",
+    questionText: "Why did Romans include works of art, like the sculpture shown in Image A, when they commissioned buildings, structures or public spaces? Explain your answer, referring to at least one example you have studied. This answer box continues onto the next page",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence, refers to art/architecture of an example", marks: 15, contextNote: "15 marks: banded\n15 marks: developed points, supported by very specific/ detailed evidence, refers to art/architecture of an example\n12 marks: good points, supported by some specific/ detailed evidence, refers to art/architecture of an example\n9 marks: explanation of one point, generic evidence, refers to an example\n5 marks: very basic statement, no reasons", permittedMarks: [0,5,9,12,15] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image A",
+          "title": "Image A: Marcus Aurelius on horseback",
+          "pages": [
+                20
+          ],
+          "regions": [
+                {
+                      "p": 20,
+                      "r": [
+                            0.282,
+                            0.139,
+                            0.719,
+                            0.525
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q9-b", topicId: "jc-classics-7-9", additionalTopicIds: ["jc-classics-7-6"], conceptId: "jc-classics-opinion-art-architecture-useful-as-historical",
+    section: "Q9", questionRef: "2025 CL Q9(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+    questionText: "In your opinion, is art / architecture useful as an historical source? Give reasons for your answer with evidence from at least one building, structure or public space you have studied.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "developed-points-supported-very", kind: "criterion", verbatim: "developed points, supported by very specific/ detailed evidence, refers to an example", marks: 15, contextNote: "15 marks: banded\n15 marks: developed points, supported by very specific/ detailed evidence, refers to an example\n12 marks: good points, supported by some specific/ detailed evidence, refers to an example\n9 marks: explanation of one point, generic evidence, refers to an example\n5 marks: very basic statement, no reasons", permittedMarks: [0,5,9,12,15] },
     ],
   } as SecCard,
 ];

@@ -273,6 +273,13 @@ def check_table(year, cid, spec, sforms, refusals):
     if not match:
         refusals.append(f'{cid}: table answers have no scheme line to check them against')
         return
+    if match == 'pairs':
+        # The scheme prints each row of the table with its answer beside it ("Hector's father 2", 2025 Q12(a)):
+        # each row's words and its answer must stand together in the scheme.
+        for statement, answer in given:
+            if not found(f'{statement} {answer}', sforms):
+                refusals.append(f'{cid}: the scheme does not pair "{statement[:50]}" with {answer}')
+        return
     lines = match if isinstance(match, list) else [match]
     for line in lines:
         if not found(line, sforms):
@@ -281,8 +288,9 @@ def check_table(year, cid, spec, sforms, refusals):
         # One scheme line an answer: "(i) true", "(a) ducebant".
         printed = [re.sub(r'^\([a-z]+\)\s*', '', t).strip() for t in match]
     else:
-        # The scheme's answers in the paper's printed order, parted by commas: "3, 6, 5, 2, 4." or "E, A, D, C".
-        printed = [t.strip(' .') for t in match.split(',') if t.strip(' .')]
+        # The scheme's answers in the paper's printed order, parted by commas: "3, 6, 5, 2, 4." or "E, A, D, C";
+        # a table's row of answers has no commas, only spaces ("3. 2. 1.", 2025 Q7(a)).
+        printed = [t.strip(' .') for t in (match.split(',') if ',' in match else match.split()) if t.strip(' .')]
     answers = [a for _, a in given]
     if [norm(t) for t in printed] != [norm(a) for a in answers]:
         refusals.append(f'{cid}: answers {answers} are not the scheme\'s {printed}')

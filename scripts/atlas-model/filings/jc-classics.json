@@ -89,6 +89,64 @@
    ],
    "r1"
   ],
+  "jc-classics-2025-cl-q10-a": [
+   [
+    "jc-classics-6-9"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q10-b": [
+   [
+    "jc-classics-6-9"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q10-c": [
+   [
+    "jc-classics-6-10",
+    "jc-classics-6-4"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q11-a": [
+   [
+    "jc-classics-6-8"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q11-b": [
+   [
+    "jc-classics-6-8",
+    "jc-classics-6-10"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q11-c": [
+   [
+    "jc-classics-6-7",
+    "jc-classics-6-10"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q12-a": [
+   [
+    "jc-classics-6-4"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q12-b": [
+   [
+    "jc-classics-6-6",
+    "jc-classics-6-4"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q12-c": [
+   [
+    "jc-classics-6-6"
+   ],
+   "r1"
+  ],
   "jc-classics-2025-cl-q2-a-i-v": [
    [
     "jc-classics-4-8"
@@ -155,6 +213,54 @@
   "jc-classics-2025-cl-q6-b": [
    [
     "jc-classics-5-1"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q7-a": [
+   [
+    "jc-classics-7-1",
+    "jc-classics-7-5"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q7-b": [
+   [
+    "jc-classics-7-5",
+    "jc-classics-7-1"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q7-c": [
+   [
+    "jc-classics-7-2"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q8-a": [
+   [
+    "jc-classics-7-3",
+    "jc-classics-7-4"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q8-b": [
+   [
+    "jc-classics-7-2",
+    "jc-classics-7-3"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q9-a": [
+   [
+    "jc-classics-7-7",
+    "jc-classics-7-6"
+   ],
+   "r1"
+  ],
+  "jc-classics-2025-cl-q9-b": [
+   [
+    "jc-classics-7-9",
+    "jc-classics-7-6"
    ],
    "r1"
   ],

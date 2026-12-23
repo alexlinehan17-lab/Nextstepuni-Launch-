@@ -55,7 +55,30 @@
    "sources": {
     "lists": {"kind": "source-table", "label": "List A and List B", "title": "List A and List B: the people to choose from", "p": 12, "box": [92, 126, 503, 222], "inline": true}
    }},
-  "6": {"schemeTotal": 28, "intro": [], "sources": {}}
+  "6": {"schemeTotal": 28, "intro": [], "sources": {}},
+  "7": {"schemeTotal": 30, "intro": ["The three images below show different types of buildings in ancient Rome."],
+   "sources": {
+    "buildings": {"kind": "source-illustration", "label": "Images 1–3", "title": "Three types of building in ancient Rome", "p": 16, "box": [54, 170, 537, 562]},
+    "table7": {"kind": "source-table", "label": "Table", "title": "The table printed with Question 7(a)", "p": 16, "box": [112, 636, 484, 743], "inline": true}
+   }},
+  "8": {"schemeTotal": 30, "intro": ["Imagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below."], "sources": {}},
+  "9": {"schemeTotal": 30, "intro": ["Image A shows a sculpture which decorated a monument commissioned by the Roman emperor Marcus Aurelius. Answer the questions below."],
+   "sources": {
+    "imageA": {"kind": "source-illustration", "label": "Image A", "title": "Image A: Marcus Aurelius on horseback", "p": 20, "box": [168, 117, 428, 442]}
+   }},
+  "10": {"schemeTotal": 30, "intro": ["Read Text A and answer the questions below."],
+   "sources": {
+    "textA": {"kind": "source-text", "label": "Text A", "title": "Text A: Iliad Book 16", "p": 22, "box": [53, 104, 538, 450]}
+   }},
+  "11": {"schemeTotal": 30, "intro": ["Answer the following questions about the world of Achilles."],
+   "sources": {
+    "concepts": {"kind": "source-text", "label": "Question 11(a)", "title": "The six ancient Greek concepts printed in part (a)", "p": 24, "box": [78, 325, 420, 349]}
+   }},
+  "12": {"schemeTotal": 30, "intro": ["Answer the following questions about non-combatant characters in the Iliad."],
+   "sources": {
+    "table12": {"kind": "source-table", "label": "Question 12(a)", "title": "The six characters and the table printed with Question 12(a)", "p": 26, "box": [79, 456, 540, 705], "inline": true},
+    "names12": {"kind": "source-text", "label": "Question 12(a)", "title": "The six characters listed in part (a)", "p": 26, "box": [79, 456, 540, 481]}
+   }}
  },
  "cards": [
   {"q": 1, "parts": ["a"], "sources": ["heroes"], "schemePages": [3], "topic": "jc-classics-4-2",
@@ -158,6 +181,117 @@
      "contextNote": ["14 marks: banded", "14 marks: developed points, supported by very specific/ detailed evidence",
       "12 marks: good points, supported by some specific/ detailed evidence", "9 marks: explanation of one good point, generic evidence",
       "6 marks: engagement with questions, attempt at explanation", "3 marks: very basic statement"]}
+   ]},
+  {"q": 7, "parts": ["a"], "sources": ["buildings", "table7"], "schemePages": [6], "topic": "jc-classics-7-1", "also": ["jc-classics-7-5"],
+   "matching": "3. 2. 1.",
+   "rows": [
+    {"kind": "anyN", "verbatim": "Amphitheatre — 3 / Temple — 2 / Thermae — 1",
+     "group": {"claimMax": 3, "perOption": 2, "perOptionSteps": [2, 2, 1], "options": ["Amphitheatre — 3", "Temple — 2", "Thermae — 1"]},
+     "contextNote": ["5 marks: 2+2+1 (1st correct answer gets 2 marks)"]}
+   ]},
+  {"q": 7, "parts": ["b"], "sources": ["buildings"], "schemePages": [6], "topic": "jc-classics-7-5", "also": ["jc-classics-7-1"],
+   "text": ["(b) Choose one image from part (a), and describe three architectural features in the image."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "good description of feature", "marks": 15, "slide": [5, 5, 5], "steps": [0, 1, 2, 3, 5], "partLabel": "Feature",
+     "contextNote": ["15 marks: 5 marks (2+3) for each feature", "Name: 2 marks", "Description:", "3 marks: good description of feature", "1 marks: very basic description of feature"]}
+   ]},
+  {"q": 7, "parts": ["c"], "sources": [], "intro": [], "schemePages": [6], "topic": "jc-classics-7-2",
+   "text": ["(c) Explain the function of any two ancient Roman buildings, structures or public spaces which you have studied."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "good explanation of function", "marks": 10, "slide": [5, 5], "steps": [0, 1, 2, 3, 4, 5], "partLabel": "Building",
+     "contextNote": ["10 marks: 5 marks (1+4) for each building function", "Name: 1 mark", "Function:", "4 marks: good explanation of function", "2 marks: very basic explanation of function"]}
+   ]},
+  {"q": 8, "parts": ["a"], "sources": [], "schemePages": [7], "topic": "jc-classics-7-3", "also": ["jc-classics-7-4"],
+   "text": ["(a) Describe the event / activity, including details about the points below.", "You may support your answer with a diagram in the space on the next page.",
+    "• who is present", "• what is happening", "• your personal experience of attending or participating", "• layout of the building, structure or public space where it takes place."],
+   "rows": [
+    {"kind": "point", "verbatim": "Event name", "marks": 1, "contextNote": ["22 marks: 1+1+20"]},
+    {"kind": "point", "verbatim": "Building name", "marks": 1},
+    {"kind": "criterion", "verbatim": "very detailed description, all four points addressed", "marks": 20, "steps": [0, 5, 10, 15, 20],
+     "contextNote": ["Description: 20 marks banded", "20 marks: very detailed description, all four points addressed", "15 marks: detailed description, at least three points addressed well",
+      "10 marks: mostly general description or two detailed points", "5 marks: very basic description"]}
+   ]},
+  {"q": 8, "parts": ["b"], "sources": [], "schemePages": [7], "topic": "jc-classics-7-2", "also": ["jc-classics-7-3"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "very good explanation", "marks": 8, "steps": [0, 2, 5, 8],
+     "contextNote": ["8 marks: banded", "8 marks: very good explanation", "5 marks: good explanation", "2 marks: very basic statement or explanation"]}
+   ]},
+  {"q": 9, "parts": ["a"], "sources": ["imageA"], "schemePages": [7], "topic": "jc-classics-7-7", "also": ["jc-classics-7-6"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "developed points, supported by very specific/ detailed evidence, refers to art/architecture of an example", "marks": 15, "steps": [0, 5, 9, 12, 15],
+     "contextNote": ["15 marks: banded", "15 marks: developed points, supported by very specific/ detailed evidence, refers to art/architecture of an example",
+      "12 marks: good points, supported by some specific/ detailed evidence, refers to art/architecture of an example",
+      "9 marks: explanation of one point, generic evidence, refers to an example", "5 marks: very basic statement, no reasons"]}
+   ]},
+  {"q": 9, "parts": ["b"], "sources": [], "intro": [], "schemePages": [7], "topic": "jc-classics-7-9", "also": ["jc-classics-7-6"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "developed points, supported by very specific/ detailed evidence, refers to an example", "marks": 15, "steps": [0, 5, 9, 12, 15],
+     "contextNote": ["15 marks: banded", "15 marks: developed points, supported by very specific/ detailed evidence, refers to an example",
+      "12 marks: good points, supported by some specific/ detailed evidence, refers to an example",
+      "9 marks: explanation of one point, generic evidence, refers to an example", "5 marks: very basic statement, no reasons"]}
+   ]},
+  {"q": 10, "parts": ["a"], "sources": ["textA"], "schemePages": [8], "topic": "jc-classics-6-9",
+   "rows": [
+    {"kind": "criterion", "verbatim": "very good description, detailed information", "marks": 10, "steps": [0, 2, 4, 7, 10],
+     "contextNote": ["10 marks: banded", "10 marks: very good description, detailed information", "7 marks: good description, mostly general information, reliant on quotes, fully accurate",
+      "4 marks: some accurate information or only quotes from text instead of describing in own words", "2 marks: very basic point"]}
+   ]},
+  {"q": 10, "parts": ["b"], "sources": ["textA"], "schemePages": [8], "topic": "jc-classics-6-9",
+   "rows": [
+    {"kind": "criterion", "verbatim": "developed points, supported by very specific/ detailed evidence from Text A and at least one other example from Iliad text (i.e. not only background, e.g. Judgement of Paris)", "marks": 12, "steps": [0, 3, 6, 9, 12],
+     "contextNote": ["12 marks: banded", "12 marks: developed points, supported by very specific/ detailed evidence from Text A and at least one other example from Iliad text (i.e. not only background, e.g. Judgement of Paris)",
+      "9 marks: good points, supported by some specific/ detailed evidence, evidence from Text A and at least one other example from Iliad",
+      "6 marks: explanation of one good point, generic evidence, refers to Text A or Iliad", "3 marks: very basic statement, explanation or example"]}
+   ]},
+  {"q": 10, "parts": ["c"], "sources": ["textA"], "schemePages": [8], "topic": "jc-classics-6-10", "also": ["jc-classics-6-4"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "valid reason", "marks": 8, "slide": [4, 4], "steps": [0, 4], "partLabel": "Reason",
+     "contextNote": ["8 marks: 4 marks each reason", "4 marks: valid reason"]}
+   ]},
+  {"q": 11, "parts": ["a"], "sources": [], "schemePages": [8], "topic": "jc-classics-6-8",
+   "text": ["(a) Give a definition for four of these ancient Greek concepts.", "• kleos; timé; aidós; hubris; areté; heros."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "good definition", "marks": 12, "slide": [3, 3, 3, 3], "steps": [0, 1, 3], "partLabel": "Concept",
+     "contextNote": ["12 marks: 3 marks each concept", "3 marks: good definition", "1 marks: very basic definition"]}
+   ]},
+  {"q": 11, "parts": ["b"], "sources": ["concepts"], "schemePages": [8], "topic": "jc-classics-6-8", "also": ["jc-classics-6-10"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "good explanation", "marks": 6, "steps": [0, 2, 4, 6],
+     "contextNote": ["6 marks: banded", "6 marks: good explanation", "4 marks: good attempt at explanation", "2 marks: very basic statement"]}
+   ]},
+  {"q": 11, "parts": ["c"], "sources": [], "schemePages": [8], "topic": "jc-classics-6-7", "also": ["jc-classics-6-10"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "developed points, supported by very specific/ detailed evidence from the Iliad, good links to Homeric code", "marks": 12, "steps": [0, 3, 6, 9, 12],
+     "contextNote": ["12 marks: banded", "12 marks: developed points, supported by very specific/ detailed evidence from the Iliad, good links to Homeric code",
+      "9 marks: good points, supported by some specific/ detailed evidence from the Iliad, links to Homeric code",
+      "6 marks: explanation of at least one good point, generic evidence, refers to the Iliad", "3 marks: very basic statement, explanation or example"]}
+   ]},
+  {"q": 12, "parts": ["a"], "sources": ["table12"], "schemePages": [9], "topic": "jc-classics-6-4",
+   "text": ["(a) Match the names of the characters below to their descriptions by completing the table. The first one has been completed for you."],
+   "matching": "pairs",
+   "rows": [
+    {"kind": "point", "verbatim": "Hector’s father — 2", "marks": 2, "contextNote": ["10 marks: 2 marks each"]},
+    {"kind": "point", "verbatim": "Achilles’ war prize — 1", "marks": 2},
+    {"kind": "point", "verbatim": "Hector’s mother — 3", "marks": 2},
+    {"kind": "point", "verbatim": "Agamemnon’s war prize — 6", "marks": 2},
+    {"kind": "point", "verbatim": "Hector’s son. — 5", "marks": 2}
+   ]},
+  {"q": 12, "parts": ["b"], "sources": ["names12"], "schemePages": [9], "topic": "jc-classics-6-6", "also": ["jc-classics-6-4"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "very good explanation, supported by very specific/ detailed evidence from the Iliad", "marks": 10, "steps": [0, 3, 5, 7, 10],
+     "contextNote": ["10 marks: banded", "10 marks: very good explanation, supported by very specific/ detailed evidence from the Iliad",
+      "7 marks: good explanation, supported by some specific/ detailed evidence from the Iliad",
+      "5 marks: explanation of one good point or several brief statements, generic evidence",
+      "3 marks: very basic statement, explanation or example; character only named"]}
+   ]},
+  {"q": 12, "parts": ["c"], "sources": [], "schemePages": [9], "topic": "jc-classics-6-6",
+   "text": ["(c) In your opinion, which type of character in the Iliad is more interesting, hero or non-combatant? Give reasons for your answer."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "developed points, supported by very specific/ detailed evidence from the Iliad", "marks": 10, "steps": [0, 3, 5, 7, 10],
+     "contextNote": ["10 marks: banded", "10 marks: developed points, supported by very specific/ detailed evidence from the Iliad",
+      "7 marks: good points, supported by some specific/ detailed evidence from the Iliad",
+      "5 marks: explanation of one good point or several brief statements, generic evidence",
+      "3 marks: very basic statement, explanation or example"]}
    ]}
  ]
 }
