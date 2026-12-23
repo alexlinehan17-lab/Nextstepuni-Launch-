@@ -677,6 +677,21 @@
     },
     "refsHash": "92eb573f96c365f9"
   },
+  "jc-jewish-studies": {
+    "cards": 41,
+    "contentHash": "21aac614ada85b60",
+    "coveragePct": 51.9,
+    "covered": 41,
+    "excluded": 0,
+    "leaves": 79,
+    "open": 38,
+    "orphans": 0,
+    "papers": {
+      "count": 3,
+      "hash": "ffc3f97744da4f4a"
+    },
+    "refsHash": "cfe57857eef6884c"
+  },
   "jc-mathematics": {
     "cards": 308,
     "contentHash": "697e944c399558b4",
