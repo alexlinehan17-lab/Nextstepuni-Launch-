@@ -1,0 +1,2796 @@
+{
+  "year": 2026,
+  "_note": "Junior Cycle Engineering 2026 Common Level (JC027CLP000EV, 120 marks): how each printed part is carded. Read by scripts/markbank/authoring/jc_engineering_cards.py.",
+  "stems": {
+    "q1a": [
+      "Solar panels are commonly installed on modern houses."
+    ],
+    "q1b": [
+      "Wristbands are wearable fashion accessories."
+    ],
+    "q1c": [
+      "The frame of the electric scooter shown is manufactured from anodised aluminium."
+    ],
+    "q1c-iii": [
+      "The handlebars on the electric scooter can be adjusted."
+    ],
+    "q1d": [
+      "Smart technology mouthguards have been introduced in rugby to help detect concussion injuries."
+    ],
+    "q2": [
+      "Robotics is the intersection of science, engineering and technology to produce machines to substitute human actions."
+    ],
+    "q2c": [
+      "Drive module controller units can be used to control servo motors."
+    ],
+    "q2d": [
+      "Artificial Intelligence (AI) is enhancing the capabilities of robots, making them more efficient and versatile."
+    ],
+    "q2e-iii": [
+      "The drawing of the robotic gripper arm shown below was produced using CAD."
+    ],
+    "q3": [
+      "Advances in engineering and biometric (body characteristic measurement) technology have improved personal and property security systems."
+    ],
+    "q3b": [
+      "A steel bracket to mount a security camera is shown."
+    ],
+    "q3c": [
+      "A wall mounted security camera unit is shown below."
+    ],
+    "q3d": [
+      "The security safe shown is opened using biometric authentication to activate a digital logic gate.",
+      "The safe door will only open when both facial and fingerprint recognition technology can identify the safe user.",
+      "The following information is relevant to open the safe."
+    ],
+    "q4": [
+      "The engineering design process plays an important role in development the design, safety features, and ergonomics of All Terrain Vehicles (ATVs) and their accessories."
+    ],
+    "q4b": [
+      "Many ATVs have storage racks, made from tubular steel, fitted at the rear of the vehicle."
+    ],
+    "q4d": [
+      "A crossbar can be used to strengthen the handlebars of an ATV.",
+      "A dimensioned working drawing for an ATV crossbar, to be manufactured from mild steel, is shown below."
+    ],
+    "q4e": [
+      "Personal safety equipment such as a helmet, gloves, and eye goggles are vital for rider safety when operating an All Terrain Vehicle."
+    ]
+  },
+  "stemPictures": {
+    "q1c": "1c",
+    "q2e-iii": "2e-iii",
+    "q3b": "3b",
+    "q3c": "3c",
+    "q3d": "3d",
+    "q4d": "4d-drawing"
+  },
+  "tickGrids": {
+    "5": {
+      "mark": "circle",
+      "rows": [
+        [
+          386,
+          413
+        ]
+      ],
+      "cols": {
+        "Silicone": [
+          89,
+          167
+        ],
+        "Acrylic": [
+          167,
+          248
+        ],
+        "Bakelite": [
+          248,
+          337
+        ]
+      }
+    },
+    "7": {
+      "mark": "circle",
+      "rows": [
+        [
+          444,
+          471
+        ]
+      ],
+      "cols": {
+        "2.0 mm": [
+          85,
+          142
+        ],
+        "5.0 mm": [
+          142,
+          199
+        ],
+        "6.5 mm": [
+          199,
+          256
+        ],
+        "4.2 mm": [
+          256,
+          313
+        ]
+      }
+    },
+    "11a": {
+      "rows": [
+        [
+          116,
+          132
+        ],
+        [
+          140,
+          159
+        ],
+        [
+          167,
+          186
+        ]
+      ],
+      "cols": {
+        "tick": [
+          250,
+          296
+        ]
+      }
+    },
+    "11b": {
+      "rows": [
+        [
+          496,
+          516
+        ],
+        [
+          524,
+          543
+        ],
+        [
+          551,
+          570
+        ]
+      ],
+      "cols": {
+        "tick": [
+          250,
+          296
+        ]
+      }
+    },
+    "12": {
+      "mark": "words",
+      "rows": [
+        [
+          300,
+          336
+        ],
+        [
+          336,
+          372
+        ],
+        [
+          372,
+          408
+        ],
+        [
+          408,
+          444
+        ]
+      ],
+      "cols": {
+        "Term": [
+          80,
+          200
+        ]
+      },
+      "options": [
+        "LED",
+        "Sensor",
+        "Visual Display Unit",
+        "SD Card"
+      ]
+    },
+    "17": {
+      "mark": "circle",
+      "rows": [
+        [
+          452,
+          476
+        ],
+        [
+          476,
+          500
+        ],
+        [
+          500,
+          524
+        ]
+      ],
+      "cols": {
+        "Input": [
+          290,
+          390
+        ],
+        "Output": [
+          395,
+          470
+        ]
+      }
+    }
+  },
+  "questions": {
+    "1": {
+      "schemeTotal": 26,
+      "sources": {
+        "1a": {
+          "p": 3,
+          "box": [
+            322,
+            104,
+            542,
+            288
+          ],
+          "title": "House with solar panels installed",
+          "h": [
+            [
+              322,
+              100,
+              412,
+              109.5
+            ]
+          ]
+        },
+        "1b": {
+          "p": 3,
+          "box": [
+            357,
+            415,
+            534,
+            559
+          ],
+          "title": "Wearable wristbands"
+        },
+        "1b-iii": {
+          "p": 3,
+          "box": [
+            337.5,
+            595.3,
+            525.2,
+            730.1
+          ],
+          "title": "A wristband being worn"
+        },
+        "1c": {
+          "p": 4,
+          "box": [
+            385,
+            108,
+            548,
+            352
+          ],
+          "title": "Electric scooter"
+        },
+        "1c-iii": {
+          "p": 4,
+          "box": [
+            367,
+            470,
+            528,
+            740
+          ],
+          "title": "Adjustment of handlebars on electric scooter"
+        },
+        "1d": {
+          "p": 5,
+          "box": [
+            358,
+            121,
+            520,
+            357
+          ],
+          "title": "Smart mouthguard"
+        },
+        "1e": {
+          "p": 5,
+          "box": [
+            350,
+            515,
+            541,
+            662
+          ],
+          "title": "Drilled metal plate"
+        }
+      }
+    },
+    "2": {
+      "schemeTotal": 32,
+      "sources": {
+        "2": {
+          "p": 6,
+          "box": [
+            376,
+            62,
+            531,
+            159
+          ],
+          "title": "A robot"
+        },
+        "2a": {
+          "p": 6,
+          "box": [
+            368.2,
+            234.5,
+            531.9,
+            410.6
+          ],
+          "title": "Robotic arm"
+        },
+        "2b": {
+          "p": 6,
+          "box": [
+            380,
+            543.8,
+            524.6,
+            690.7
+          ],
+          "title": "Servo motor"
+        },
+        "2c": {
+          "p": 7,
+          "box": [
+            355,
+            174,
+            539,
+            334
+          ],
+          "title": "Drive module controller"
+        },
+        "2d": {
+          "p": 7,
+          "box": [
+            394.2,
+            495.5,
+            525.2,
+            703.4
+          ],
+          "title": "AI robotics"
+        },
+        "2e": {
+          "p": 8,
+          "box": [
+            304.6,
+            52.4,
+            541.6,
+            289.1
+          ],
+          "title": "Robotic gripper"
+        },
+        "2e-iii": {
+          "p": 8,
+          "box": [
+            349,
+            378,
+            548,
+            494
+          ],
+          "title": "CAD drawing of a robotic gripper arm",
+          "h": [
+            [
+              349,
+              430,
+              363,
+              494
+            ]
+          ]
+        },
+        "2f": {
+          "p": 9,
+          "box": [
+            355,
+            60,
+            548,
+            429
+          ],
+          "title": "Drive mechanism"
+        },
+        "2f-v": {
+          "p": 9,
+          "box": [
+            403,
+            588,
+            537,
+            744
+          ],
+          "title": "Keyway"
+        }
+      }
+    },
+    "3": {
+      "schemeTotal": 31,
+      "sources": {
+        "3": {
+          "p": 10,
+          "box": [
+            381,
+            64,
+            540,
+            156
+          ],
+          "title": "Security and safety"
+        },
+        "3b": {
+          "p": 10,
+          "box": [
+            370,
+            474,
+            541,
+            742
+          ],
+          "title": "Steel bracket",
+          "h": [
+            [
+              370,
+              474,
+              381,
+              497
+            ]
+          ]
+        },
+        "3c": {
+          "p": 11,
+          "box": [
+            108,
+            343,
+            534,
+            708
+          ],
+          "title": "Wall mounted security camera unit",
+          "h": [
+            [
+              100,
+              497,
+              418,
+              710
+            ]
+          ]
+        },
+        "3d": {
+          "p": 12,
+          "box": [
+            359.5,
+            56,
+            543,
+            300
+          ],
+          "title": "The security safe",
+          "fills": true
+        },
+        "3d-logic": {
+          "p": 12,
+          "box": [
+            85,
+            163,
+            360,
+            343
+          ],
+          "title": "Inputs to the logic gate that opens the safe",
+          "h": [
+            [
+              352,
+              163,
+              361,
+              198
+            ]
+          ]
+        },
+        "3e": {
+          "p": 12,
+          "box": [
+            397.6,
+            478.5,
+            526.9,
+            575.3
+          ],
+          "title": "Biometric authentication"
+        },
+        "3e-iii": {
+          "p": 12,
+          "box": [
+            369.4,
+            587.8,
+            533,
+            740.6
+          ],
+          "title": "Biometric passport"
+        },
+        "3f": {
+          "p": 13,
+          "box": [
+            105,
+            72,
+            417,
+            286
+          ],
+          "title": "Alarm circuit",
+          "h": [
+            [
+              104,
+              70,
+              290,
+              90
+            ]
+          ]
+        },
+        "3f-symbols": {
+          "p": 13,
+          "box": [
+            60.6,
+            334.5,
+            534.7,
+            386.3
+          ],
+          "title": "Electronic symbols to match"
+        }
+      }
+    },
+    "4": {
+      "schemeTotal": 31,
+      "sources": {
+        "4": {
+          "p": 14,
+          "box": [
+            371.5,
+            59.3,
+            530.7,
+            160.8
+          ],
+          "title": "An All Terrain Vehicle (ATV)"
+        },
+        "4a-ii": {
+          "p": 14,
+          "box": [
+            54,
+            350,
+            540,
+            532
+          ],
+          "title": "Stages of the design process and four images"
+        },
+        "4a-iii": {
+          "p": 14,
+          "box": [
+            376.3,
+            588.7,
+            533.9,
+            723.1
+          ],
+          "title": "Testing an ATV"
+        },
+        "4b": {
+          "p": 15,
+          "box": [
+            368.5,
+            62,
+            533,
+            178
+          ],
+          "title": "Storage rack",
+          "h": [
+            [
+              368.5,
+              62,
+              396,
+              75
+            ]
+          ],
+          "fills": true
+        },
+        "4b-ii": {
+          "p": 15,
+          "box": [
+            433.6,
+            256.6,
+            521.9,
+            357.2
+          ],
+          "title": "Metal bushing"
+        },
+        "4c": {
+          "p": 15,
+          "box": [
+            398.9,
+            568.5,
+            555.8,
+            719.2
+          ],
+          "title": "Drive mechanism"
+        },
+        "4d": {
+          "p": 16,
+          "box": [
+            329,
+            178,
+            540,
+            276
+          ],
+          "title": "Crossbar"
+        },
+        "4d-drawing": {
+          "p": 16,
+          "box": [
+            84,
+            288,
+            525,
+            418
+          ],
+          "title": "Dimensioned working drawing of the crossbar"
+        },
+        "4e": {
+          "p": 17,
+          "box": [
+            374,
+            61.7,
+            531.3,
+            233.8
+          ],
+          "title": "ATV personal safety equipment"
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q": 1,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "solar-panel-advantages",
+      "about": "Advantages of solar panels on a house.",
+      "stem": [
+        "q1a"
+      ],
+      "text": [
+        "Explain two advantages of installing solar panels on a house."
+      ],
+      "sources": [
+        "1a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Advantages of installing solar panels on a house",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Solar panels harness energy from the sun which is a source of renewable energy.",
+              "Using solar panels can significantly reduce your energy costs thus reducing energy bills."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "solar-panel-uses",
+      "about": "Where else solar panels are used.",
+      "stem": [
+        "q1a"
+      ],
+      "text": [
+        "State one other example of where solar panels may be installed."
+      ],
+      "sources": [
+        "1a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Example of where solar panels may be installed",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Solar panels can be used to power road traffic signs."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-i",
+        "b-ii"
+      ],
+      "topic": "jc-engineering-2-3",
+      "concept": "wristband-material",
+      "about": "Choosing a plastic for wristbands, and a property of it.",
+      "text": [
+        "(b) Wristbands are wearable fashion accessories.",
+        "(i) Circle the most suitable material for the manufacture of the wristbands shown.",
+        "Silicone",
+        "Acrylic",
+        "Bakelite",
+        "(ii) Name one property of the selected wristband material."
+      ],
+      "sources": [
+        "1b"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Silicone",
+          "marks": 2
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Property of the selected wristband material",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Silicone is a soft material which makes the wristbands comfortable to ware."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "partChoices": [
+        {
+          "part": "b-i",
+          "options": [
+            "Silicone",
+            "Acrylic",
+            "Bakelite"
+          ]
+        },
+        {
+          "part": "b-ii",
+          "options": []
+        }
+      ],
+      "tick": {
+        "p": 5,
+        "says": [
+          "Silicone"
+        ]
+      },
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-engineering-2-2",
+      "concept": "disposing-of-waste-plastic",
+      "about": "Disposing of waste plastic in an environmentally friendly way.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "Describe one environmentally friendly method for the disposal of waste plastic."
+      ],
+      "sources": [
+        "1b-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Environmentally friendly method for the disposal of waste plastic",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Recycling is considered a very environmentally friendly method for disposal of waste plastic materials and products."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "aluminium-properties",
+      "about": "Why aluminium suits a scooter frame.",
+      "stem": [
+        "q1c"
+      ],
+      "text": [
+        "Explain why aluminium is a suitable material for the manufacture of the scooter frame."
+      ],
+      "sources": [
+        "1c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Why aluminium is a suitable material for the manufacture of the scooter frame",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Aluminium is a lightweight material Which makes it easier to move and control the electric scooter."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-1-10",
+      "concept": "anodising-aluminium",
+      "about": "Why aluminium is anodised.",
+      "stem": [
+        "q1c"
+      ],
+      "text": [
+        "State one reason for anodising aluminium."
+      ],
+      "sources": [
+        "1c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Reason for anodising aluminium",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Anodising provides a vibrant protective finish to aluminium which makes it particularly suitable for use in the scooter frame."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-engineering-1-8",
+      "concept": "allen-key",
+      "about": "Naming the tool used to adjust handlebars.",
+      "stem": [
+        "q1c-iii"
+      ],
+      "text": [
+        "Name the tool shown, used to adjust the electric scooter handlebars."
+      ],
+      "sources": [
+        "1c-iii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Allen Key",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-iv"
+      ],
+      "topic": "jc-engineering-1-8",
+      "concept": "allen-key-benefit",
+      "about": "Why an Allen key suits tightening and loosening bolts.",
+      "stem": [
+        "q1c-iii"
+      ],
+      "text": [
+        "Explain one benefit of using this tool to tighten or loosen bolts."
+      ],
+      "sources": [
+        "1c-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Benefit of using this tool to tighten or loosen bolts",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "The design of an allen key makes it suitable for use in tight spaces while providing sufficient leverage to tighten the screws on the handlebars assembly."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-3-1",
+      "concept": "smart-technology",
+      "about": "The meaning of smart technology.",
+      "stem": [
+        "q1d"
+      ],
+      "text": [
+        "Explain the meaning of the term ‘Smart Technology’."
+      ],
+      "sources": [
+        "1d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "The meaning of the term ‘Smart Technology’",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Smart technology refers to devices and systems designed to operate in a more intelligent, efficient and interconnected manner."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-3-4",
+      "concept": "smart-technology-applications",
+      "about": "Other uses of smart technology.",
+      "stem": [
+        "q1d"
+      ],
+      "text": [
+        "Give two other applications of smart technology."
+      ],
+      "sources": [
+        "1d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other applications of smart technology",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "A smart watch uses smart technology.",
+              "Smart technology is used in entertainment systems such as Alexa."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "e-i"
+      ],
+      "topic": "jc-engineering-1-8",
+      "concept": "tapping-drill-size",
+      "about": "The tapping drill for an M5 thread.",
+      "text": [
+        "Circle the most suitable drill size for tapping the M5 hole on the drilled metal plate shown.",
+        "2.0 mm",
+        "5.0 mm",
+        "6.5 mm",
+        "4.2 mm"
+      ],
+      "sources": [
+        "1e"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "4.2 mm",
+          "marks": 1
+        }
+      ],
+      "choices": [
+        "2.0 mm",
+        "5.0 mm",
+        "6.5 mm",
+        "4.2 mm"
+      ],
+      "tick": {
+        "p": 7,
+        "says": [
+          "4.2 mm"
+        ]
+      },
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "e-ii"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "countersunk-hole",
+      "about": "Naming a countersunk hole.",
+      "text": [
+        "Name the type of hole marked X."
+      ],
+      "sources": [
+        "1e"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Countersunk hole",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "e-iii"
+      ],
+      "topic": "jc-engineering-1-3",
+      "concept": "drilling-safety",
+      "about": "A safety precaution when drilling metal.",
+      "text": [
+        "Identify one safety precaution to be observed when drilling a metal plate."
+      ],
+      "sources": [
+        "1e"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Safety precaution to be observed when drilling a metal plate",
+          "group": {
+            "claimMax": 1,
+            "perOption": 5,
+            "options": [
+              "Eye protection such as safety goggles must be worn when drilling a metal plate."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-engineering-3-4",
+      "concept": "robotics-applications",
+      "about": "Where robotic technology is used.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "State two applications of robotic technology."
+      ],
+      "sources": [
+        "2",
+        "2a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Applications of robotic technology",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Robotic technology is used in the manufacturing of products such as cars on an assembly line.",
+              "Robotic technology is increasingly used in the medical sector to assist with complex surgical operations."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-engineering-3-5",
+      "concept": "robotics-disadvantages",
+      "about": "A disadvantage of robotic technology.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Outline one disadvantage of robotic technology."
+      ],
+      "sources": [
+        "2",
+        "2a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Disadvantage of robotic technology",
+          "group": {
+            "claimMax": 1,
+            "perOption": 4,
+            "options": [
+              "Robotic technology can be very costly to set up and install and requires significant investment for companies who wish embrace robotic technology."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b"
+      ],
+      "topic": "jc-engineering-3-11",
+      "concept": "servo-motors",
+      "about": "Why servo motors suit robots.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Explain why servo motors are suitable for use in robotic technology."
+      ],
+      "sources": [
+        "2b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Why servo motors are suitable for use in robotic technology",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Servo motors are highly reliable and efficient. These motors provide high torque and are capable of very precise control which make them suitable for use in robotic technology."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-3-8",
+      "concept": "potentiometer",
+      "about": "Naming a potentiometer on a controller.",
+      "stem": [
+        "q2",
+        "q2c"
+      ],
+      "text": [
+        "Name component X shown on the drive module controller."
+      ],
+      "sources": [
+        "2c"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Potentiometer (Variable resistor)",
+          "marks": 2
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-3-4",
+      "concept": "potentiometer-uses",
+      "about": "Another use of a potentiometer.",
+      "stem": [
+        "q2",
+        "q2c"
+      ],
+      "text": [
+        "Give one other application of component X."
+      ],
+      "sources": [
+        "2c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other application of component X",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "A potentiometer can be used in an electronic circuit to speed up or slow down the rotational speed of a motor."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "potentiometer-symbol",
+      "about": "Drawing the symbol for a potentiometer.",
+      "stem": [
+        "q2",
+        "q2c"
+      ],
+      "text": [
+        "Draw the electronic symbol used to represent component X."
+      ],
+      "sources": [
+        "2c"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Draw the electronic symbol used to represent component X.",
+          "marks": 2,
+          "ask": true
+        }
+      ],
+      "answerPicture": {
+        "p": 9,
+        "box": [
+          81.5,
+          289.5,
+          335.5,
+          376
+        ],
+        "alt": "The scheme’s symbol for component X, a potentiometer: two forms of the symbol, either one accepted."
+      },
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "ai-applications",
+      "about": "Uses of artificial intelligence.",
+      "stem": [
+        "q2",
+        "q2d"
+      ],
+      "text": [
+        "State one other application of Artificial Intelligence (AI)."
+      ],
+      "sources": [
+        "2d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other application of Artificial Intelligence (AI)",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "Artificial Intelligence is widely used in social media to create marketing and promotional content."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-3-5",
+      "concept": "ai-risks",
+      "about": "Risks of artificial intelligence.",
+      "stem": [
+        "q2",
+        "q2d"
+      ],
+      "text": [
+        "Outline two risks or disadvantages associated with the use of Artificial Intelligence (AI)."
+      ],
+      "sources": [
+        "2d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Risks or disadvantages associated with the use of Artificial Intelligence (AI)",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "May cause job losses due to AI automation.",
+              "May create false or misleading content or information."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-i"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "nylock-nut",
+      "about": "Naming a nylock nut.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Name the type of nut shown, used in the assembly of the robotic gripper."
+      ],
+      "sources": [
+        "2e"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Nylock nut",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-ii"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "nylock-nut-use",
+      "about": "Why a nylock nut suits a moving assembly.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Explain why this nut is suitable for the assembly of a robotic gripper."
+      ],
+      "sources": [
+        "2e"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Why this nut is suitable for the assembly of a robotic gripper",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "A nylock is a nut with a nylon insert which will prevent the nut from becoming loose due to motion or vibration."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-iii"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "cad",
+      "about": "What CAD stands for.",
+      "stem": [
+        "q2",
+        "q2e-iii"
+      ],
+      "text": [
+        "Explain the meaning of the term CAD."
+      ],
+      "sources": [
+        "2e-iii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Computer Aided Design",
+          "marks": 2
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-iv"
+      ],
+      "topic": "jc-engineering-1-2",
+      "concept": "cam-processes",
+      "about": "Computer aided manufacturing processes.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Name two suitable computer aided manufacturing (CAM) processes to manufacture the gripper arm shown."
+      ],
+      "sources": [
+        "2e-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Computer aided manufacturing (CAM) processes to manufacture the gripper arm",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Laser cutting",
+              "3D printing"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-v"
+      ],
+      "topic": "jc-engineering-1-11",
+      "concept": "rendered-sketch-gripper",
+      "about": "A rendered sketch of a robotic gripper arm.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "In the space provided, draw a rendered sketch of the robotic gripper arm."
+      ],
+      "sources": [
+        "2e",
+        "2e-iii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Draw a rendered sketch of the robotic gripper arm",
+          "marks": 4,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "answerPicture": {
+        "p": 10,
+        "box": [
+          82.5,
+          521.5,
+          476.5,
+          728.5
+        ],
+        "alt": "The scheme’s rendered sketch of the robotic gripper arm."
+      },
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "f-i"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "simple-gear-train",
+      "about": "Recognising a simple gear train.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Select the name of the drive mechanism shown.",
+        "Bevel Gears",
+        "Simple Gear Train",
+        "Compound Gear Train"
+      ],
+      "sources": [
+        "2f"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Simple Gear Train",
+          "marks": 1
+        }
+      ],
+      "choices": [
+        "Bevel Gears",
+        "Simple Gear Train",
+        "Compound Gear Train"
+      ],
+      "tick": {
+        "p": 11,
+        "grid": "11a",
+        "says": [
+          null,
+          "tick",
+          null
+        ]
+      },
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "f-ii"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "idler-gear",
+      "about": "What an idler gear does.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Explain the function of gear B in the drive mechanism."
+      ],
+      "sources": [
+        "2f"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Function of gear B in the drive mechanism",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Gear B is an idler gear which ensures that the driven gear will rotate in the same direction as the drive gear."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "f-iii"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "gear-direction",
+      "about": "Which way the driven gear turns.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "If gear A rotates clockwise, in which direction does gear C rotate?"
+      ],
+      "sources": [
+        "2f"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Clockwise",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "f-iv"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "gear-speed",
+      "about": "The speed of the driven gear in a simple train.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "If gear A rotates at a speed of 100 RPM, select the correct speed of gear C.",
+        "1000 RPM",
+        "10 RPM",
+        "100 RPM"
+      ],
+      "sources": [
+        "2f"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "100 RPM",
+          "marks": 1
+        }
+      ],
+      "choices": [
+        "1000 RPM",
+        "10 RPM",
+        "100 RPM"
+      ],
+      "tick": {
+        "p": 11,
+        "grid": "11b",
+        "says": [
+          null,
+          null,
+          "tick"
+        ]
+      },
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "f-v"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "keyway",
+      "about": "Why a gear has a keyway.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Explain the purpose of the keyway on the gear shown."
+      ],
+      "sources": [
+        "2f-v"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Purpose of the keyway on the gear",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "A keyway is used to eliminate the risk of slippage when a gear is assembled onto a shaft in an engineering mechanism."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "security-system-components",
+      "about": "Terms used in security and safety systems.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "The following four terms are associated with security and safety systems:",
+        "LED",
+        "Sensor",
+        "Visual Display Unit",
+        "SD Card",
+        "Complete the table below by inserting the most suitable term, from the list above, next to the description of the term.",
+        "A device that detects and responds to some type of input from the physical environment.",
+        "A removable memory device used to store and transfer digital data.",
+        "A semiconductor device that emits light when current flows through it.",
+        "A device with a screen that displays and represents information in visual form."
+      ],
+      "sources": [
+        "3"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "A device that detects and responds to some type of input from the physical environment. — Sensor",
+          "marks": 2,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "A removable memory device used to store and transfer digital data. — SD Card",
+          "marks": 2,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "A semiconductor device that emits light when current flows through it. — LED",
+          "marks": 2,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "A device with a screen that displays and represents information in visual form. — Visual Display Unit",
+          "marks": 2,
+          "table": true
+        }
+      ],
+      "tick": {
+        "p": 12,
+        "says": [
+          "Sensor",
+          "SD Card",
+          "LED",
+          "Visual Display Unit"
+        ]
+      },
+      "answerPicture": {
+        "p": 12,
+        "box": [
+          80,
+          272.5,
+          545,
+          448
+        ],
+        "alt": "The scheme’s completed table. A device that detects and responds to some type of input from the physical environment: Sensor. A removable memory device used to store and transfer digital data: SD Card. A semiconductor device that emits light when current flows through it: LED. A device with a screen that displays and represents information in visual form: Visual Display Unit."
+      },
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "cutting-a-slot",
+      "about": "Steps to make a slot in a steel bracket.",
+      "stem": [
+        "q3",
+        "q3b"
+      ],
+      "text": [
+        "Outline three steps required to manufacture slot A in this bracket."
+      ],
+      "sources": [
+        "3b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Steps required to manufacture slot A",
+          "group": {
+            "claimMax": 3,
+            "perOption": 1,
+            "options": [
+              "Drill the two slot end holes to the required dimension.",
+              "Cut the internal sides of the slot between the two holes.",
+              "File finish the sides of the slot and remove unsafe edges."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "bending-steel",
+      "about": "Bending a steel bracket to shape.",
+      "stem": [
+        "q3",
+        "q3b"
+      ],
+      "text": [
+        "Describe how the steel bracket is bent to shape."
+      ],
+      "sources": [
+        "3b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "How the steel bracket is bent to shape",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "The steel bracket is held in a vice along the bend line with a 90 degree wooden former. Using a hammer and another block of wood as protection the steel bracket is struck repeatedly until it forms a right angle. The process is repeated on the other bend line to complete the final shape of the bracket."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-engineering-1-10",
+      "concept": "finishing-steel",
+      "about": "A finish for a steel bracket.",
+      "stem": [
+        "q3",
+        "q3b"
+      ],
+      "text": [
+        "State a suitable finish for the steel bracket."
+      ],
+      "sources": [
+        "3b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Suitable finish for the steel bracket",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "A black spray paint finish is suitable for the steel bracket."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-2-4",
+      "concept": "curved-slot-purpose",
+      "about": "Why a camera mount has a curved slot.",
+      "stem": [
+        "q3",
+        "q3c"
+      ],
+      "text": [
+        "Explain the purpose of the slot B shown above."
+      ],
+      "sources": [
+        "3c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Purpose of the slot B",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "The curved slot allows for a camera fixed to the mounting unit to be rotated therefore ensuring that the Camera can be tilted to different angles."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-2-4",
+      "concept": "serrated-base",
+      "about": "What a serrated base does on a camera mount.",
+      "stem": [
+        "q3",
+        "q3c"
+      ],
+      "text": [
+        "Describe the function of the serrated/grooved base on the security camera unit."
+      ],
+      "sources": [
+        "3c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Function of the serrated/grooved base",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "The serrated base allows for 360° rotation and locking of the camera in the desired position as required by the user."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "d-i",
+        "d-ii"
+      ],
+      "topic": "jc-engineering-3-2",
+      "concept": "and-gate",
+      "about": "Naming and drawing an AND gate.",
+      "stem": [
+        "q3",
+        "q3d"
+      ],
+      "text": [
+        "(i) Name the logic gate used to open the safe shown above.",
+        "(ii) Draw the logic symbol for the named logic gate."
+      ],
+      "sources": [
+        "3d",
+        "3d-logic"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "And Gate",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Draw the logic symbol for the named logic gate.",
+          "marks": 1,
+          "ask": true
+        }
+      ],
+      "answerPicture": {
+        "p": 14,
+        "box": [
+          376,
+          399.5,
+          519,
+          478
+        ],
+        "alt": "The scheme’s logic gate symbol: the symbol for an AND gate."
+      },
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "e-i"
+      ],
+      "topic": "jc-engineering-3-4",
+      "concept": "biometric-advantages",
+      "about": "An advantage of biometric security at home.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "State one advantage of using biometric authentication in home security systems."
+      ],
+      "sources": [
+        "3e"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Advantage of using biometric authentication in home security systems",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Biometrics provides a highly fraud resistant level of security."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "e-ii"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "biometric-types",
+      "about": "Kinds of biometric authentication.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Name one other type of biometric authentication."
+      ],
+      "sources": [
+        "3e"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Other type of biometric authentication",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Iris recognition"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "e-iii"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "biometric-passports",
+      "about": "Why passports use biometrics.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Explain why biometric technology is used in travel passports."
+      ],
+      "sources": [
+        "3e-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Why biometric technology is used in travel passports",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "The use of biometric technology helps to match the person with the passport and this reduces the possibility of impersonation."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "f"
+      ],
+      "topic": "jc-engineering-3-8",
+      "concept": "electronic-symbols",
+      "about": "Matching electronic components to their symbols.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "A simple security alarm circuit is shown. Four electronic components used to build the circuit are identified by number.",
+        "Match each of the numbered electronic components to the correct electronic symbol shown below."
+      ],
+      "sources": [
+        "3f",
+        "3f-symbols"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Match each of the numbered electronic components to the correct electronic symbol shown below.",
+          "marks": 4,
+          "ask": true,
+          "each": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 15,
+        "box": [
+          58,
+          328,
+          536,
+          382
+        ],
+        "alt": "The scheme’s numbers under the four symbols, left to right: 3, 4, 1, 2."
+      },
+      "schemePages": [
+        15
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "g-i"
+      ],
+      "topic": "jc-engineering-3-5",
+      "concept": "online-security-risks",
+      "about": "A risk to personal data online.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Outline one security risk to personal information or personal data associated with online activity."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Security risk to personal information or personal data associated with online activity",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Personal banking information can be compromised by online activity if correct precautions are not taken."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        15
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "g-ii"
+      ],
+      "topic": "jc-engineering-3-5",
+      "concept": "protecting-data-online",
+      "about": "Protecting personal data online.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Explain two steps that can be taken to protect personal information and personal data online."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Steps that can be taken to protect personal information and personal data online",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Use of a Personal Identification Number (PIN) on online devices helps to protect from online risks.",
+              "Using a password with online accounts helps reduce risk. Passwords should be changed regularly."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        15
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-engineering-2-2",
+      "concept": "atv-safety-features",
+      "about": "Safety features designed into an ATV.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "Identify two safety features incorporated in the design of ATVs."
+      ],
+      "sources": [
+        "4"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Safety features incorporated in the design of ATVs",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Indicator and warning lights",
+              "Breaking system."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-engineering-2-1",
+      "concept": "design-process-stages",
+      "about": "The stages of the design process.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "The design process involves a number of different stages to create a vehicle such as an ATV.",
+        "Match the stages of the design process with the appropriate image below.",
+        "The first match is completed for you."
+      ],
+      "sources": [
+        "4a-ii"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Match the stages of the design process with the appropriate image below.",
+          "marks": 3,
+          "ask": true,
+          "each": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 16,
+        "box": [
+          54,
+          352,
+          541,
+          531
+        ],
+        "alt": "The scheme’s matching lines, images numbered left to right: Brainstorming: 2. Manufacturing: 1. Working Drawings: 4. Testing: 3."
+      },
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a-iii"
+      ],
+      "topic": "jc-engineering-2-1",
+      "concept": "testing-in-design",
+      "about": "Why designs are tested.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "Explain the purpose of ‘testing’ in the design process."
+      ],
+      "sources": [
+        "4a-iii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Purpose of ‘testing’ in the design process",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Testing is used to evaluate and modify the Prototype during the early stages of design. Testing is also undertaken to ensure products will perform as expected and are safe to use."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "joining-tubular-steel",
+      "about": "Joining tubular steel.",
+      "stem": [
+        "q4",
+        "q4b"
+      ],
+      "text": [
+        "Name a suitable method used to join tubular steel."
+      ],
+      "sources": [
+        "4b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Method used to join tubular steel",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Welding the tubular steel."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-engineering-1-2",
+      "concept": "lathe-processes",
+      "about": "Lathe processes to make a bushing.",
+      "stem": [
+        "q4",
+        "q4b"
+      ],
+      "text": [
+        "The metal bushing shown, used in attaching the storage rack to an ATV, is machined on a centre lathe.",
+        "List three lathe processes used to make the metal bushing shown."
+      ],
+      "sources": [
+        "4b-ii"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Lathe processes used to make the metal bushing",
+          "group": {
+            "claimMax": 3,
+            "perOption": 1,
+            "options": [
+              "Facing.",
+              "Parallel turning.",
+              "Drilling."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-engineering-3-2",
+      "concept": "input-and-output-devices",
+      "about": "Telling input devices from output devices.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "Operating features of ATVs may be classified as input or output devices.",
+        "Use a circle to classify as input or output each of the ATV operating features.",
+        "Front headlight",
+        "Push-button ignition",
+        "Anti-theft alarm"
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Front headlight — Output",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Push-button ignition — Input",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Anti-theft alarm — Output",
+          "marks": 1,
+          "table": true
+        }
+      ],
+      "tick": {
+        "p": 17,
+        "says": [
+          "Output",
+          "Input",
+          "Output"
+        ]
+      },
+      "answerPicture": {
+        "p": 17,
+        "box": [
+          80,
+          427,
+          494,
+          526
+        ],
+        "alt": "The scheme’s circled table. Front headlight: Output. Push-button ignition: Input. Anti-theft alarm: Output."
+      },
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "chain-and-sprocket",
+      "about": "Naming a chain and sprocket drive.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "Name the drive mechanism shown opposite which is used in an ATV."
+      ],
+      "sources": [
+        "4c"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Chain and sprocket",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "lubricating-a-chain",
+      "about": "Lubricating a chain drive.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "State two methods of lubricating the drive mechanism."
+      ],
+      "sources": [
+        "4c"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Methods of lubricating the drive mechanism",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Apply lubricating oil.",
+              "Apply a coating of grease."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-engineering-2-2",
+      "concept": "disposing-of-lubricants",
+      "about": "Harm from disposing of lubricants wrongly.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "Identify two environmental impacts caused by the incorrect disposal of lubricants."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Environmental impacts caused by the incorrect disposal of lubricants",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Contamination of land.",
+              "Contamination of waterways (rivers)."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-1-12",
+      "concept": "reading-a-working-drawing",
+      "about": "Reading dimensions off a working drawing.",
+      "stem": [
+        "q4",
+        "q4d"
+      ],
+      "text": [
+        "Insert, in the table below, the correct measurement for dimension A, dimension B, and dimension C shown above."
+      ],
+      "sources": [
+        "4d",
+        "4d-drawing"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Dimension A 100mm",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Dimension B 220mm",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Dimension C 20mm",
+          "marks": 1
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-2-8",
+      "concept": "making-a-crossbar",
+      "about": "Steps to make a crossbar in the engineering room.",
+      "stem": [
+        "q4",
+        "q4d"
+      ],
+      "text": [
+        "List three steps used to make the crossbar shown above in the engineering room."
+      ],
+      "sources": [
+        "4d",
+        "4d-drawing"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Steps used to make the crossbar",
+          "group": {
+            "claimMax": 3,
+            "perOption": 1,
+            "options": [
+              "Cutting",
+              "Filing",
+              "Drilling"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "e-i"
+      ],
+      "topic": "jc-engineering-1-11",
+      "concept": "rendered-sketch-storage-unit",
+      "about": "Designing a storage unit in a rendered sketch.",
+      "stem": [
+        "q4",
+        "q4e"
+      ],
+      "text": [
+        "Design, using a rendered sketch, a storage unit for ATV personal safety equipment.",
+        "The storage unit should include:",
+        "• A method to hang a helmet",
+        "• An area to hold goggles and gloves."
+      ],
+      "sources": [
+        "4e"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Design, using a rendered sketch, a storage unit for ATV personal safety equipment.",
+          "marks": 5,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "answerPicture": {
+        "p": 19,
+        "box": [
+          82,
+          241,
+          512,
+          582.5
+        ],
+        "alt": "The scheme’s rendered sketch of a storage unit, with its notes."
+      },
+      "schemePages": [
+        19
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "e-ii"
+      ],
+      "topic": "jc-engineering-2-4",
+      "concept": "ergonomics",
+      "about": "The meaning of ergonomics.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "Ergonomics is an important consideration in the design process.",
+        "Explain the meaning of the term ‘ergonomics’."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "The meaning of the term ‘ergonomics’",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Ergonomics is the study of people in their working environment. This influences design to ensure that there is a perfect fit between a product, its purpose and the person using the product."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        19
+      ]
+    }
+  ]
+}

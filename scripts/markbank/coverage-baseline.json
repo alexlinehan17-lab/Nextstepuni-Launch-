@@ -512,6 +512,21 @@
     },
     "refsHash": "4ffd36c271d2ab8c"
   },
+  "jc-engineering": {
+    "cards": 252,
+    "contentHash": "889eb46da603c172",
+    "coveragePct": 100.0,
+    "covered": 265,
+    "excluded": 0,
+    "leaves": 265,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "d58cdd8914091300"
+    },
+    "refsHash": "d0f9183341fbc6f2"
+  },
   "jc-english": {
     "cards": 277,
     "contentHash": "17e1b2262c29e1cc",
@@ -542,6 +557,21 @@
     },
     "refsHash": "74a2d723d9a2f239"
   },
+  "jc-geography": {
+    "cards": 342,
+    "contentHash": "954e149873a84011",
+    "coveragePct": 100.0,
+    "covered": 351,
+    "excluded": 0,
+    "leaves": 351,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "805f13d30e3e6755"
+    },
+    "refsHash": "56a6dc773f30772f"
+  },
   "jc-german": {
     "cards": 167,
     "contentHash": "e512a4ed14b343ec",
@@ -556,6 +586,21 @@
       "hash": "edc396b315716a48"
     },
     "refsHash": "00fde933213351b2"
+  },
+  "jc-graphics": {
+    "cards": 127,
+    "contentHash": "e10203e09b54bb7b",
+    "coveragePct": 100.0,
+    "covered": 160,
+    "excluded": 0,
+    "leaves": 160,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "fb7cf19efbb292c2"
+    },
+    "refsHash": "09558e574279db44"
   },
   "jc-history": {
     "cards": 194,
@@ -646,6 +691,36 @@
       "hash": "0d58d5dae80bb1fb"
     },
     "refsHash": "4eb3afd95de2f819"
+  },
+  "jc-music": {
+    "cards": 48,
+    "contentHash": "cf2e35ab9550bdca",
+    "coveragePct": 36.5,
+    "covered": 85,
+    "excluded": 0,
+    "leaves": 233,
+    "open": 148,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "b81de7ae29204de7"
+    },
+    "refsHash": "89605d993ac3b6c2"
+  },
+  "jc-religious-education": {
+    "cards": 140,
+    "contentHash": "39f7f88ab8350c14",
+    "coveragePct": 100.0,
+    "covered": 161,
+    "excluded": 0,
+    "leaves": 161,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "5584528b9f32e602"
+    },
+    "refsHash": "4998fe4509db43bf"
   },
   "jc-science": {
     "cards": 369,

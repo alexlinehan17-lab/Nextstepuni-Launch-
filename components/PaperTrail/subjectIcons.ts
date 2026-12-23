@@ -120,6 +120,7 @@ const SUBJECT_ICONS: Record<string, LucideIcon> = {
   'english-and-communications': MessagesSquare,
   'gaeilge-chumarsaideach': MessageCircle,
   geography: Earth,
+  graphics: DraftingCompass,
   'graphics-and-construction-studies': Ruler,
   'hair-and-beauty': Sparkles,
   history: ScrollText,

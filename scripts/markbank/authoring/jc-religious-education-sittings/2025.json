@@ -1,0 +1,838 @@
+{
+ "year": 2025,
+ "reviewed": "2026-12-22",
+ "questions": {
+  "1": {
+   "sources": {
+    "s": {
+     "kind": "source-text",
+     "label": "The song",
+     "title": "The words of the song printed with Question 1",
+     "p": 3,
+     "box": [
+      52,
+      87,
+      541,
+      212
+     ],
+     "holes": [
+      [
+       52,
+       87,
+       114,
+       110
+      ],
+      [
+       52,
+       122,
+       74,
+       140
+      ]
+     ]
+    },
+    "sw": {
+     "kind": "source-text",
+     "label": "The song and the four ways",
+     "title": "The words of the song printed with Question 1, and the ways listed with part (b): Art, Books, Film and Music",
+     "p": 3,
+     "boxes": [
+      [
+       52,
+       87,
+       541,
+       212
+      ],
+      [
+       95,
+       395,
+       515,
+       484
+      ]
+     ],
+     "holes": [
+      [
+       52,
+       87,
+       114,
+       110
+      ],
+      [
+       52,
+       122,
+       74,
+       140
+      ]
+     ]
+    }
+   }
+  },
+  "2": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "Stages of faith",
+     "title": "The stages of faith and the statements printed with Question 2(a), one matched as an example",
+     "p": 4,
+     "box": [
+      60,
+      112,
+      530,
+      286
+     ]
+    }
+   }
+  },
+  "3": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "Clare Crockett",
+     "title": "The account of Clare Crockett printed with Question 3",
+     "p": 5,
+     "box": [
+      50,
+      104,
+      546,
+      394
+     ]
+    }
+   }
+  },
+  "7": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "The interview",
+     "title": "The interview printed with Question 7(b)",
+     "p": 12,
+     "box": [
+      70,
+      87.5,
+      538,
+      225
+     ]
+    }
+   }
+  },
+  "8": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "The graveyard",
+     "title": "The account of a visit to a local graveyard printed with Question 8",
+     "p": 12,
+     "box": [
+      70,
+      560,
+      541,
+      741
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 8(a)",
+     "p": 13,
+     "box": [
+      121,
+      90,
+      484,
+      122
+     ],
+     "inline": true
+    }
+   }
+  },
+  "9": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph of people performing religious rituals printed with Question 9(b)",
+     "p": 14,
+     "box": [
+      334,
+      286,
+      536,
+      419
+     ]
+    }
+   }
+  },
+  "10": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "Lough Derg",
+     "title": "The reports of visits to Lough Derg printed with Question 10",
+     "p": 15,
+     "box": [
+      60,
+      535,
+      532,
+      735
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 10(a)",
+     "p": 16,
+     "box": [
+      99,
+      91,
+      493,
+      122
+     ],
+     "inline": true
+    }
+   }
+  },
+  "14": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "Leonard Cheshire",
+     "title": "The account of Leonard Cheshire printed with Question 14",
+     "p": 21,
+     "box": [
+      80,
+      296.5,
+      545,
+      460
+     ],
+     "holes": [
+      [
+       80,
+       296.5,
+       200,
+       309.9
+      ]
+     ]
+    }
+   }
+  },
+  "15": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "The neighbours",
+     "title": "The account of a group of neighbours printed with Question 15",
+     "p": 23,
+     "box": [
+      78,
+      405,
+      545,
+      558
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 15(a)",
+     "p": 23,
+     "box": [
+      131,
+      567,
+      454,
+      598
+     ],
+     "inline": true
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "1a"
+   ],
+   "topic": "jc-religious-education-1-2",
+   "also": [
+    "jc-religious-education-1-10"
+   ],
+   "text": [
+    "Explain how a person searching for the meaning of life can be seen in the words of the above song."
+   ],
+   "sources": [
+    "s"
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "1b"
+   ],
+   "topic": "jc-religious-education-1-2",
+   "also": [
+    "jc-religious-education-0-5"
+   ],
+   "text": [
+    "Describe another example of how a question about the meaning of life is expressed today in one of the ways listed above."
+   ],
+   "sources": [
+    "sw"
+   ],
+   "practice": [
+    "Another example: one other than the song printed with part (a)."
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "scheme": [
+    "2a",
+    "2b"
+   ],
+   "topic": "jc-religious-education-1-9",
+   "text": [
+    "(a) Match the statements below to the stage of religious faith that each is most associated with from the following list. One statement has been matched as an example for you.",
+    "(b) State why one statement is most associated with the stage of faith that you have matched it with in part (a) above."
+   ],
+   "sources": [
+    "t"
+   ],
+   "join": "Part (b) asks about the stage of faith \"that you have matched it with in part (a) above\": it cannot be answered without part (a).",
+   "practice": [
+    "Part (b) builds on part (a): take one of the statements you matched in part (a) and say why it belongs to that stage of faith."
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "2c"
+   ],
+   "topic": "jc-religious-education-1-9",
+   "also": [
+    "jc-religious-education-0-5"
+   ],
+   "text": [
+    "Art Film Music",
+    "Suggest how one of the above could influence the development of religious faith."
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "3a"
+   ],
+   "topic": "jc-religious-education-1-9",
+   "text": [
+    "Read the account below and answer the questions that follow.",
+    "State two ways Clare’s faith changed according to the above account."
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "3b"
+   ],
+   "topic": "jc-religious-education-1-10",
+   "also": [
+    "jc-religious-education-1-8"
+   ],
+   "text": [
+    "From your reading of the above account, explain how religion gave meaning to life for Clare."
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "4a"
+   ],
+   "topic": "jc-religious-education-0-9",
+   "text": [
+    "A. The Bhagavad Gita",
+    "B. The Gospels",
+    "C. The Koran/Qur’an",
+    "D. The Torah",
+    "E. The Tripitaka",
+    "Match two of the sacred texts listed above to the religions with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "match": {
+    "verbatim": "Match two of the sacred texts listed above to the religions with which they are most associated"
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "4b"
+   ],
+   "topic": "jc-religious-education-0-9",
+   "text": [
+    "Examine how a sacred text can play a part in the lives of believers in one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "5a"
+   ],
+   "topic": "jc-religious-education-1-5",
+   "text": [
+    "A. Abraham",
+    "B. Jesus of Nazareth",
+    "C. Muhammad",
+    "D. Siddartha Guatama",
+    "E. The Seven Rishis",
+    "Match the name of one of the religious founders or early followers listed above to the religion that they are most associated with from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "5b"
+   ],
+   "topic": "jc-religious-education-1-5",
+   "also": [
+    "jc-religious-education-1-8"
+   ],
+   "text": [
+    "Outline two ways that commitment to their religious beliefs can be seen in the life story of the founder or early followers of one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "scheme": [
+    "6a",
+    "6b"
+   ],
+   "topic": "jc-religious-education-0-4",
+   "text": [
+    "(a) Name one person who played a part in the development of Christianity in Ireland.",
+    "(b) Describe one example of the way the person named in part (a) above played a role in the development of Christianity in Ireland."
+   ],
+   "join": "Part (b) asks about \"the person named in part (a) above\": it cannot be answered without part (a).",
+   "practice": [
+    "Part (b) is about the person you named in part (a)."
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "7a"
+   ],
+   "topic": "jc-religious-education-0-1",
+   "text": [
+    "Match each of the religious beliefs listed below to the religion with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam and Judaism.",
+    "Reincarnation",
+    "The Covenant",
+    "The Four Noble Truths",
+    "The Six Articles of Faith",
+    "The Trinity"
+   ],
+   "match": {
+    "verbatim": "Match each of the religious beliefs listed below to the religion with which they are most associated"
+   }
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "7b"
+   ],
+   "topic": "jc-religious-education-0-3",
+   "also": [
+    "jc-religious-education-0-12"
+   ],
+   "text": [
+    "Read the interview below with a person talking about how their religious beliefs influence the way they live in Ireland today.",
+    "Explain how religious belief is being expressed in the actions of the people described in the above interview."
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii",
+    "a-iv"
+   ],
+   "scheme": [
+    "8a"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "text": [
+    "Read the account below about a person’s visit to a local graveyard and answer the question that follows.",
+    "From your reading of the above account complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "(i) A lot of graves had large granite … stones.",
+    "(ii) A coffin woven with …",
+    "(iii) The lady called on different people in the group to share …",
+    "(iv) People stepped forward carrying a small …"
+   ],
+   "sources": [
+    "t",
+    "w"
+   ],
+   "points": {
+    "skip": 0
+   },
+   "join": "The four sentences are one printed question marked as one: sentence (i) is the printed example and earns nothing; the scheme gives 3 marks for each of (ii) to (iv)."
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "8b"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "text": [
+    "Outline what is involved in another example of a non-religious ceremony that marks an important event in a person’s life."
+   ],
+   "sources": [
+    "t"
+   ],
+   "practice": [
+    "Another example: a ceremony other than the one in the graveyard account printed with part (a)."
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "9a"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "text": [
+    "A. Apostles’ Creed",
+    "B. Gayatri Mantra",
+    "C. Om Mani Padme Hum",
+    "D. Prayer of Light",
+    "E. Shema",
+    "Match one of the above examples of prayer to the religion with which it is most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "match": {
+    "verbatim": "Match one of the above examples of prayer to the religion with which it is most associated"
+   }
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "9b"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "also": [
+    "jc-religious-education-0-8"
+   ],
+   "text": [
+    "The photograph opposite shows people performing religious rituals.",
+    "Suggest one reason why the people pictured opposite appear to be performing religious rituals."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "9c"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "also": [
+    "jc-religious-education-0-6"
+   ],
+   "text": [
+    "State one reason why religious rituals are used in prayer by believers in one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "9d"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "also": [
+    "jc-religious-education-0-8"
+   ],
+   "text": [
+    "The photograph opposite shows people performing religious rituals.",
+    "Describe what is involved in another ritual that is used in prayer by believers in one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ],
+   "practice": [
+    "Another ritual: one other than the rituals in the photograph printed with part (b)."
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii",
+    "a-iv"
+   ],
+   "scheme": [
+    "10a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Read the reports below from people describing their reasons for visiting Lough Derg in County Donegal and answer the question that follows.",
+    "From your reading of the above reports complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "(i) Spending time on the island made me realise and appreciate what really matters in … life.",
+    "(ii) The island is a place of …",
+    "(iii) Visit the Penitential Beds and …",
+    "(iv) In the evening people gathered together in the …"
+   ],
+   "sources": [
+    "t",
+    "w"
+   ],
+   "points": {
+    "skip": 0
+   },
+   "join": "The four sentences are one printed question marked as one: sentence (i) is the printed example and earns nothing; the scheme gives 3 marks for each of (ii) to (iv)."
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b",
+    "c"
+   ],
+   "scheme": [
+    "10b",
+    "10c"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "also": [
+    "jc-religious-education-0-4"
+   ],
+   "text": [
+    "(b) Name a place in Ireland other than Lough Derg, County Donegal, that has importance for a community of faith since times long past.",
+    "(c) State two reasons why the place named in part (b) above has importance for a community of faith in Ireland today."
+   ],
+   "join": "Part (c) asks about \"the place named in part (b) above\": it cannot be answered without part (b).",
+   "practice": [
+    "Part (c) is about the place you named in part (b): give two reasons it matters to a community of faith in Ireland today."
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "11a"
+   ],
+   "topic": "jc-religious-education-2-3",
+   "text": [
+    "A. The Decalogue",
+    "B. The Dharma Sutras",
+    "C. The Eightfold Path",
+    "D. The Five Pillars",
+    "E. The Law of Love",
+    "Match two of the above examples of moral codes to the religions with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam, Judaism."
+   ],
+   "match": {
+    "verbatim": "Match two of the above examples of moral codes to the religions with which they are most associated"
+   }
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "11b"
+   ],
+   "topic": "jc-religious-education-2-3",
+   "text": [
+    "Explain how a moral code, of one religion from the following list, can help believers in making moral decisions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [],
+   "scheme": [
+    "12"
+   ],
+   "topic": "jc-religious-education-2-4",
+   "text": [
+    "Describe one similarity between the understanding of living a morally good life presented in a religious moral code and how this is understood from a non-religious point of view."
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [],
+   "scheme": [
+    "13"
+   ],
+   "topic": "jc-religious-education-2-5",
+   "also": [
+    "jc-religious-education-2-2"
+   ],
+   "text": [
+    "Considering the teaching of a moral code is one step that a person might take when deciding right from wrong.",
+    "Outline another step that a person might take to help them decide what is the moral way to behave in a situation."
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "14a"
+   ],
+   "topic": "jc-religious-education-2-7",
+   "also": [
+    "jc-religious-education-1-8"
+   ],
+   "text": [
+    "Read the account below about the life and work of Leonard Cheshire and answer the question that follows.",
+    "From your reading of the above account, describe two ways that compassion can be seen in the actions of Leonard Cheshire."
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b",
+    "c"
+   ],
+   "scheme": [
+    "14b",
+    "14c"
+   ],
+   "topic": "jc-religious-education-0-11",
+   "also": [
+    "jc-religious-education-2-7"
+   ],
+   "text": [
+    "(b) Name a religious or non-religious group/organisation that is promoting peace and reconciliation in the world today.",
+    "(c) Using examples, explain how the work being done by the group/organisation that you named in part (b) above is promoting peace and reconciliation today."
+   ],
+   "join": "Part (c) asks about \"the group/organisation that you named in part (b) above\": it cannot be answered without part (b).",
+   "practice": [
+    "Part (c) is about the group or organisation you named in part (b)."
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii",
+    "a-iv",
+    "a-v"
+   ],
+   "scheme": [
+    "15a"
+   ],
+   "topic": "jc-religious-education-2-8",
+   "text": [
+    "Read the account below about a group of neighbours and complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "(i) We gather together each month to take care of the open … spaces.",
+    "(ii) We’re trying to make our area a better place for …",
+    "(iii) We gather-up any …",
+    "(iv) People of all ages and …",
+    "(v) Gathering together in this way gives us all a sense of belonging and …"
+   ],
+   "sources": [
+    "t",
+    "w"
+   ],
+   "points": {
+    "skip": 0
+   },
+   "join": "The five sentences are one printed question marked as one: sentence (i) is the printed example and earns nothing; the scheme gives 3 marks for each of (ii) to (v)."
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "15b"
+   ],
+   "topic": "jc-religious-education-2-8",
+   "also": [
+    "jc-religious-education-0-11"
+   ],
+   "text": [
+    "Name a group/organisation that is promoting care for the earth today."
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "15c"
+   ],
+   "topic": "jc-religious-education-2-8",
+   "also": [
+    "jc-religious-education-1-7"
+   ],
+   "text": [
+    "Explain two ways that care for the earth is encouraged in the teaching of one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  }
+ ]
+}
