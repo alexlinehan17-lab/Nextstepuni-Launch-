@@ -28,11 +28,11 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-french': {
     common: () => import('./jc-french/common'),
   },
-  'jc-german': {
-    common: () => import('./jc-german/common'),
-  },
   'jc-geography': {
     common: () => import('./jc-geography/common'),
+  },
+  'jc-german': {
+    common: () => import('./jc-german/common'),
   },
   'jc-graphics': {
     common: () => import('./jc-graphics/common'),
