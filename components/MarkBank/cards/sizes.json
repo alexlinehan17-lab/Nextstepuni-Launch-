@@ -256,5 +256,11 @@
  },
  "jc-engineering": {
   "common": 252
+ },
+ "jc-music": {
+  "common": 48
+ },
+ "jc-religious-education": {
+  "common": 140
  }
 }

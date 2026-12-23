@@ -677,6 +677,36 @@
     },
     "refsHash": "4eb3afd95de2f819"
   },
+  "jc-music": {
+    "cards": 48,
+    "contentHash": "cf2e35ab9550bdca",
+    "coveragePct": 36.5,
+    "covered": 85,
+    "excluded": 0,
+    "leaves": 233,
+    "open": 148,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "b81de7ae29204de7"
+    },
+    "refsHash": "89605d993ac3b6c2"
+  },
+  "jc-religious-education": {
+    "cards": 140,
+    "contentHash": "39f7f88ab8350c14",
+    "coveragePct": 100.0,
+    "covered": 161,
+    "excluded": 0,
+    "leaves": 161,
+    "open": 0,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "5584528b9f32e602"
+    },
+    "refsHash": "4998fe4509db43bf"
+  },
   "jc-science": {
     "cards": 369,
     "contentHash": "31919749c3268bdd",

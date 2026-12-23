@@ -46,6 +46,8 @@
   "jc-irish": [],
   "jc-italian": [],
   "jc-mathematics": [],
+  "jc-music": [],
+  "jc-religious-education": [],
   "jc-science": [],
   "jc-spanish": [],
   "latin": [],
@@ -600,6 +602,13 @@
   "jc-irish": [],
   "jc-italian": [],
   "jc-mathematics": [],
+  "jc-music": [
+   "2024|common|JC046CLP000EV.pdf|1",
+   "2024|common|JC046CLP000EV.pdf|4",
+   "2025|common|JC046CLP000EV.pdf|6",
+   "2026|common|JC046CLP000EV.pdf|4"
+  ],
+  "jc-religious-education": [],
   "jc-science": [],
   "jc-spanish": [],
   "latin": [
