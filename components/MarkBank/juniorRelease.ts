@@ -21,9 +21,9 @@
  * Education (2022 to 2026), Music (2022 to 2026, listening still to come),
  * Wood Technology and Applied Technology (2022 to 2026), Irish T1 (2022 to 2026,
  * its listening still to come), Jewish Studies (2022 and 2023, the years it has
- * papers for).
+ * papers for), Classics (2022 to 2026).
  */
-export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-geography', 'jc-graphics', 'jc-engineering', 'jc-religious-education', 'jc-music', 'jc-wood-technology', 'jc-applied-technology', 'jc-irish-t1', 'jc-jewish-studies'];
+export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-geography', 'jc-graphics', 'jc-engineering', 'jc-religious-education', 'jc-music', 'jc-wood-technology', 'jc-applied-technology', 'jc-irish-t1', 'jc-jewish-studies', 'jc-classics'];
 
 /**
  * Released subjects whose listening questions are still to come, with how many
