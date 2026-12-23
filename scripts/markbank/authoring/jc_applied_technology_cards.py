@@ -303,6 +303,16 @@ def build(year):
                     refusals.append(f'{cid}: a table row is a printed line of the question, a dash and the scheme\'s answer')
                 elif not found(said_word, sforms):
                     refusals.append(f'{cid}: not in the scheme: {said_word}')
+            elif r.get('blank'):
+                # One blank of a printed fill-in table (desk, 22 Dec 2026): the paper's own column heading, a dash and
+                # the scheme's answer for that blank ("Band 3 — RED"), the shape the Music cards use ("Note 1 — F"),
+                # so the answer is never told apart from a whole table row by its capital letters alone.
+                head, sep, answer = r['verbatim'].partition(SEP)
+                if not sep or not found(printed(head), pforms):
+                    refusals.append(f'{cid}: a blank row is the paper\'s column heading, a dash and the scheme\'s answer')
+                for c in [answer] + r.get('contextNote', []):
+                    if not found(c, sforms):
+                        refusals.append(f'{cid}: not in the scheme: {c[:90]}')
             elif r.get('ask'):
                 # The part's own words, answered by the scheme's own picture (a ticked table, a sketch).
                 if norm(r['verbatim']) not in norm(qtext) or not spec.get('answerPicture'):

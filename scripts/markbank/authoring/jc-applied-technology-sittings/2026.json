@@ -1347,24 +1347,21 @@
       "rows": [
         {
           "kind": "criterion",
-          "verbatim": "Red Red RED",
+          "verbatim": "Band 3 — RED",
           "marks": 1,
-          "contextNote": [
-            "2200 Ω"
-          ]
+          "blank": true
         },
         {
           "kind": "criterion",
-          "verbatim": "BROWN",
+          "verbatim": "Band 1 — BROWN",
           "marks": 1,
-          "contextNote": [
-            "Black Brown 100 Ω"
-          ]
+          "blank": true
         },
         {
           "kind": "criterion",
-          "verbatim": "Green Blue Orange 56000 (Ω)",
+          "verbatim": "Value Ω — 56000 (Ω)",
           "marks": 1,
+          "blank": true,
           "contextNote": [
             "56k"
           ]

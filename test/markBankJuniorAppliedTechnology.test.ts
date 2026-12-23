@@ -24,7 +24,7 @@ type Authored = {
   additionalTopicIds?: string[]; questionChoices?: string[]; figureKey?: string; questionFigureKey?: string;
   stem?: string; questionText: string; partChoices?: { part: string; options: string[] }[]; practiceNotes?: string[];
   sourceMaterial?: { title?: string; regions?: Region[] }; additionalSourceMaterials?: { title?: string; regions?: Region[] }[];
-  rows?: { id: string; kind: string; marks: number; permittedMarks?: number[]; contextNote?: string }[];
+  rows?: { id: string; kind: string; verbatim: string; marks: number; permittedMarks?: number[]; contextNote?: string }[];
 };
 type Figure = { src: string; solution?: boolean; questionRef: string; year: number; alt?: string };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, `scripts/markbank/authored/${SUBJECT}.json`), 'utf8'));
@@ -36,6 +36,7 @@ const byId = (id: string) => authored.find(card => card.id === `${SUBJECT}-${id}
 
 // The scheme's total for each question, as its outline prints them ("Question 1 (39 marks)").
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2025: { cards: 45, questions: [44, 49, 27] },
   2026: { cards: 51, questions: [39, 37, 24, 20] },
 };
 
@@ -76,16 +77,33 @@ describe('Junior Cycle Applied Technology deck', () => {
     expect(authored.filter(card => card.id in JOINED).map(card => card.id).sort()).toEqual(Object.keys(JOINED).sort());
   });
 
-  // 2026 Q1(a)(ii) ticks True or False against three printed statements: each row takes the two printed heads as its
-  // buttons, and the scheme's ticked table is the answer after the reveal.
+  // 2026 Q1(a)(ii) and 2025 Q1(a)(ii) tick True or False against printed statements: each row takes the two printed
+  // heads as its buttons, and the scheme's ticked table is the answer after the reveal. 2025 Q2(c)(i) ticks one of
+  // three printed switches: the three are the card's buttons.
   it('a table the scheme ticks is answered by its picture', () => {
-    expect(authored.filter(card => card.questionChoices)).toEqual([]);
-    expect(authored.filter(card => card.partChoices).map(card => card.id.replace(`${SUBJECT}-`, ''))).toEqual(['2026-cl-q1-a-ii']);
+    expect(authored.filter(card => card.questionChoices).map(card => card.id.replace(`${SUBJECT}-`, ''))).toEqual(['2025-cl-q2-c-i']);
+    expect(byId('2025-cl-q2-c-i').questionChoices).toEqual(['DPST', 'DPDT', 'SPDT']);
+    expect(authored.filter(card => card.partChoices).map(card => card.id.replace(`${SUBJECT}-`, '')).sort())
+      .toEqual(['2025-cl-q1-a-ii', '2026-cl-q1-a-ii']);
+    expect(byId('2025-cl-q1-a-ii').partChoices).toEqual(
+      [1, 2, 3, 4].map(i => ({ part: String(i), options: ['True', 'False'] })));
+    expect(figures[byId('2025-cl-q1-a-ii').figureKey!].alt)
+      .toMatch(/remoulded when heated: True\. Acrylic is a thermosetting plastic: False\..*PET type plastic: True\.$/);
     expect(byId('2026-cl-q1-a-ii').partChoices).toEqual(
       [1, 2, 3].map(i => ({ part: String(i), options: ['True', 'False'] })));
     expect(figures[byId('2026-cl-q1-a-ii').figureKey!].alt)
       .toMatch(/kinetic energy: False\..*light energy to electrical energy: True\..*cannot be stored: False\.$/);
     expect(authored.filter(card => card.practiceNotes)).toEqual([]);
+  });
+
+  // A blank of a fill-in table is named by the paper's own column heading, then the scheme's answer (desk, 22 Dec 2026),
+  // the shape the Music cards use ("Note 1 — F"): 2026 Q1(d)(ii)'s resistor table once showed whole table rows told
+  // apart only by capital letters.
+  it("a table's blank is named by its printed heading, then the scheme's answer", () => {
+    const named = (id: string) => byId(id).rows!.map(row => row.verbatim);
+    expect(named('2026-cl-q1-d-ii')).toEqual(['Band 3 — RED', 'Band 1 — BROWN', 'Value Ω — 56000 (Ω)']);
+    expect(named('2025-cl-q2-f-i')).toEqual(['Logic Gate A — NOT', 'Logic Gate B — AND']);
+    expect(named('2025-cl-q2-d-iii')).toEqual(['From — Chemical /Electrical', 'To — Heat / Light']);
   });
 
   // Applied Technology's stems are the paper's printed lines, one a line, so the card keeps them.
@@ -124,6 +142,8 @@ describe('Junior Cycle Applied Technology deck', () => {
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
     expect(keyed.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2025-cl-q1-a-ii', '2025-cl-q1-e', '2025-cl-q1-f-i', '2025-cl-q2-d-i', '2025-cl-q2-d-iv', '2025-cl-q2-f-ii',
+      '2025-cl-q2-g',
       '2026-cl-q1-a-ii', '2026-cl-q1-b-ii', '2026-cl-q1-b-v', '2026-cl-q1-c-i', '2026-cl-q1-c-iii', '2026-cl-q1-d-ii',
       '2026-cl-q2-b-v', '2026-cl-q2-c-i', '2026-cl-q2-d-iii', '2026-cl-q3-b-iii',
     ]);
@@ -154,7 +174,14 @@ describe('Junior Cycle Applied Technology deck', () => {
     expect(steps('2026-cl-q2-d-iii')).toEqual([[0, 1, 2, 3]]);         // truth table, three answers
     expect(steps('2026-cl-q4-c-ii')).toEqual([[0, 1, 2], [0, 1, 2]]);  // "2 x Sketches", "2 x Process"
     const stepped = authored.flatMap(card => (card.rows ?? []).filter(row => row.permittedMarks).map(() => card.id));
+    // 2025: a count the scheme prints one tick at a time ("1✓ 1✓", "3 x 1"), or a sum whose working it prints with
+    // "[1mk]", moves in ones; a two-mark answer with one tick does not.
+    expect(steps('2025-cl-q1-c-i')).toEqual([[0, 1, 2]]);              // "(50 ÷ 10) × (50 ÷ 10) [1mk]", "= 25 2✓"
+    expect(steps('2025-cl-q2-d-iv')).toEqual([[0, 1, 2, 3, 4]]);       // four locations, 1 mark each
+    expect(steps('2025-cl-q2-f-ii')).toEqual([undefined, [0, 1, 2, 3]]); // the symbol 2✓; three table answers
     expect(stepped.sort()).toEqual([
+      '2025-cl-q1-b-iv', '2025-cl-q1-c-i', '2025-cl-q1-c-ii', '2025-cl-q1-e', '2025-cl-q2-c-ii', '2025-cl-q2-d-i',
+      '2025-cl-q2-d-iv', '2025-cl-q2-e-iii', '2025-cl-q2-f-ii', '2025-cl-q3-c-ii', '2025-cl-q3-e-iii',
       '2026-cl-q1-c-iii', '2026-cl-q2-c-i', '2026-cl-q2-d-iii', '2026-cl-q4-c-ii', '2026-cl-q4-c-ii',
     ].map(id => `${SUBJECT}-${id}`));
   });

@@ -656,9 +656,9 @@ export const CARDS: SecCard[] = [
     questionText: "Using the resistor colour code shown opposite, complete the table below by filling in each missing colour or value in the appropriate box.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
-    { id: "red-red-red", kind: "criterion", verbatim: "Red Red RED", marks: 1, contextNote: "2200 Ω" },
-    { id: "brown", kind: "criterion", verbatim: "BROWN", marks: 1, contextNote: "Black Brown 100 Ω" },
-    { id: "green-blue-orange-56000", kind: "criterion", verbatim: "Green Blue Orange 56000 (Ω)", marks: 1, contextNote: "56k" },
+    { id: "band-3", kind: "criterion", verbatim: "Band 3 — RED", marks: 1 },
+    { id: "band-1", kind: "criterion", verbatim: "Band 1 — BROWN", marks: 1 },
+    { id: "value", kind: "criterion", verbatim: "Value Ω — 56000 (Ω)", marks: 1, contextNote: "56k" },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2270,6 +2270,1681 @@ export const CARDS: SecCard[] = [
                 }
           ],
           "attribution": "As printed in the SEC Junior Cycle Applied Technology 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-a-i", topicId: "jc-applied-technology-3-6", conceptId: "jc-applied-technology-toy-safety-features",
+    section: "Q1", questionRef: "2025 CL Q1(a)(i)",
+    stem: "A toy bubble machine is shown.",
+    questionText: "State two safety features of such toys.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "feature", kind: "anyN", verbatim: "Feature", marks: 2, group: {"claimMax":2,"perOption":1,"options":["no sharp edges","no toxic paint/soliution","no loose parts","Reference to: mechanism, housing or electrical system"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bubble machine",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6082,
+                            0.0962,
+                            0.8703,
+                            0.2815
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-a-ii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-plastics-true-false",
+    section: "Q1", questionRef: "2025 CL Q1(a)(ii)",
+    stem: "Plastics are commonly used in the manufacture of everyday products.\nUse a tick (✓) to show if each of the following statements is true or false.",
+    questionText: "Thermoplastics can be remoulded when heated\nTrue\nFalse\nAcrylic is a thermosetting plastic\nTrue\nFalse\nPVC stands for Polyvinyl Chloride\nTrue\nFalse\nDrinks bottles are generally made from PET type plastic\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "thermoplastics-can-be-remoulded", kind: "criterion", verbatim: "Thermoplastics can be remoulded when heated — True", marks: 1 },
+    { id: "acrylic-thermosetting-plastic", kind: "criterion", verbatim: "Acrylic is a thermosetting plastic — False", marks: 1 },
+    { id: "pvc-stands-polyvinyl-chloride", kind: "criterion", verbatim: "PVC stands for Polyvinyl Chloride — True", marks: 1 },
+    { id: "drinks-bottles-generally-made", kind: "criterion", verbatim: "Drinks bottles are generally made from PET type plastic — True", marks: 1 },
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2025-CL-scheme-q1-a-ii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q1-a-ii.png",
+          "srcHash": "f444220a03c665e72f46923c21399d46",
+          "alt": "The scheme’s ticks. Thermoplastics can be remoulded when heated: True. Acrylic is a thermosetting plastic: False. PVC stands for Polyvinyl Chloride: True. Drinks bottles are generally made from PET type plastic: True.",
+          "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-a-iii", topicId: "jc-applied-technology-3-6", conceptId: "jc-applied-technology-toys-young-children",
+    section: "Q1", questionRef: "2025 CL Q1(a)(iii)",
+    questionText: "List two important things that a designer must consider when designing toys for very young children.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "important-things-designer-must", kind: "anyN", verbatim: "important things that a designer must consider", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["attractive colours","sound","easy access moving parts","robust","easy clean","educational","safety","age appropriate"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "A toy for a very young child",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.1562,
+                            0.6496,
+                            0.4755,
+                            0.8753
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-b-i", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-hardwood-bubble-blower",
+    section: "Q1", questionRef: "2025 CL Q1(b)(i)",
+    stem: "The front and rear views of a student design for a bubble blower are shown.\nThe main column and the base are made from hardwood.",
+    questionText: "Name a suitable hardwood and give a reason for your choice.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "hardwood-any-valid", kind: "criterion", verbatim: "Hardwood: any valid", marks: 1 },
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["durable","colour","attractive","easy shaped"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Bubble blower: front and rear views, with the motor and trough",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.4032,
+                            0.0641,
+                            0.9375,
+                            0.3207
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-b-ii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-mdf-letters",
+    section: "Q1", questionRef: "2025 CL Q1(b)(ii)",
+    stem: "The main column and the base are made from hardwood.",
+    questionText: "The plug (mould) used to vacuum-form the trough for holding the bubble solution is made from MDF.\nWhat do the letters MDF stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "m-medium", kind: "criterion", verbatim: "M: Medium", marks: 1 },
+    { id: "d-density", kind: "criterion", verbatim: "D: Density", marks: 1 },
+    { id: "f-fiberboard", kind: "criterion", verbatim: "F: Fiberboard", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "MDF plug",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.6771,
+                            0.348,
+                            0.9055,
+                            0.4667
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-b-iii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-mdf-plug-layers",
+    section: "Q1", questionRef: "2025 CL Q1(b)(iii)",
+    stem: "The main column and the base are made from hardwood.",
+    questionText: "In the space below describe, using notes and sketches, the processes required to make the plug from three layers of MDF.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 2 },
+    { id: "process-x-2", kind: "anyN", verbatim: "Process x 2", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Cut MDF to size","Glue layers","Sand (shape) layers","Finish (paint) plug"]} },
+    { id: "using-notes-sketches", kind: "anyN", verbatim: "using notes and sketches", marks: 1, group: {"claimMax":1,"perOption":1,"options":["2 sketches & 1 process","2 processes & 1 sketch"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "MDF plug",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.6771,
+                            0.348,
+                            0.9055,
+                            0.4667
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-b-iv", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-cnc-cutting-acrylic",
+    section: "Q1", questionRef: "2025 CL Q1(b)(iv)",
+    questionText: "The rotating ‘dipper’, made from acrylic, is complex in shape and detail.\nName a suitable computer controlled machine that could be used to cut out this shape and briefly describe the process.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "machine", kind: "anyN", verbatim: "Name of machine", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Laser cutter","3D printer","CNC router / milling machine"]} },
+    { id: "process-2-valid-steps", kind: "criterion", verbatim: "Process: 2 valid steps", marks: 2, permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Acrylic dipper",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.588,
+                            0.0713,
+                            0.9072,
+                            0.285
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-c-i", topicId: "jc-applied-technology-2-1", conceptId: "jc-applied-technology-gear-train-vr",
+    section: "Q1", questionRef: "2025 CL Q1(c)(i)",
+    stem: "The dipper is rotated by the final driven gear of the gear train shown.\nThe smaller gears have 10 teeth and the larger gears have 50 teeth.",
+    questionText: "Using the formula below, calculate the Velocity Ratio (VR) of this gear train.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "25", kind: "criterion", verbatim: "25", marks: 2, contextNote: "(50 ÷ 10) × (50 ÷ 10) [1mk]\n= 5 ×5", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Compound gear train",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5679,
+                            0.3278,
+                            0.9173,
+                            0.7268
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "The formula for the velocity ratio",
+                "pages": [
+                      5
+                ],
+                "regions": [
+                      {
+                            "p": 5,
+                            "r": [
+                                  0.121,
+                                  0.4418,
+                                  0.5628,
+                                  0.4751
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-c-ii", topicId: "jc-applied-technology-2-1", conceptId: "jc-applied-technology-dipper-speed",
+    section: "Q1", questionRef: "2025 CL Q1(c)(ii)",
+    stem: "The dipper is rotated by the final driven gear of the gear train shown.\nThe smaller gears have 10 teeth and the larger gears have 50 teeth.",
+    questionText: "If the motor shaft rotates at 500 RPM, calculate the rotational speed of the dipper.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "20-rpm", kind: "criterion", verbatim: "20 (RPM)", marks: 2, contextNote: "500 ÷ 25 [1mk]", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Compound gear train",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.5679,
+                            0.3278,
+                            0.9173,
+                            0.7268
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-d-i", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-joining-column-base",
+    section: "Q1", questionRef: "2025 CL Q1(d)(i)",
+    questionText: "In the space provided, describe with the aid of sketches, a suitable method of joining the wooden column and base.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 1 },
+    { id: "method", kind: "anyN", verbatim: "Method", marks: 1, group: {"claimMax":1,"perOption":1,"options":["Mark out","Drill","Screw / Dowels / Glue"]} },
+    { id: "aid-sketches", kind: "anyN", verbatim: "with the aid of sketches", marks: 1, group: {"claimMax":1,"perOption":1,"options":["2 sketch & 1 process","2 process & 1 sketch"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Wooden column and base",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.1092,
+                            0.1603,
+                            0.4452,
+                            0.3824
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-d-ii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-wood-finish-preparation",
+    section: "Q1", questionRef: "2025 CL Q1(d)(ii)",
+    questionText: "Name a suitable protective finish for the wood and briefly describe two processes required to prepare the wood for this finish.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "protective-finish", kind: "anyN", verbatim: "Protective finish", marks: 1, group: {"claimMax":1,"perOption":1,"options":["varnish","lacquer","oil","stain","paint"]} },
+    { id: "process", kind: "anyN", verbatim: "Process", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["sand","clean (wipe down)/dust removal"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-d-iii", topicId: "jc-applied-technology-1-11", conceptId: "jc-applied-technology-drilling-precautions",
+    section: "Q1", questionRef: "2025 CL Q1(d)(iii)",
+    questionText: "Name a suitable machine to use when drilling the hole for the motor and list two precautions that should be observed when operating this machine.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "machine-pillar-hand-drill", kind: "criterion", verbatim: "Machine name: Pillar/hand Drill", marks: 1 },
+    { id: "precaution", kind: "anyN", verbatim: "Precaution", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Safety glasses","no loose hair /clothes","clamp piece"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Hole for the motor in the wooden column",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.6619,
+                            0.6223,
+                            0.9089,
+                            0.8349
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-e", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-bubble-blower-wiring",
+    section: "Q1", questionRef: "2025 CL Q1(e)",
+    questionText: "Draw in the three wires required to connect the components of the control circuit to operate the bubble blower.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "draw-three-wires-required", kind: "criterion", verbatim: "Draw in the three wires required to connect the components of the control circuit to operate the bubble blower.", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The components of the control circuit: battery clip, switch and motor",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.1294,
+                            0.1081,
+                            0.8938,
+                            0.3599
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2025-CL-scheme-q1-e",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q1-e.png",
+          "srcHash": "7a2e12031ca2e9441e6135aa41d02851",
+          "alt": "The scheme’s wiring: three dotted wires drawn in, one joining the switch to a lead of the battery clip, one joining the switch to the motor, and one joining the battery clip’s other lead to the motor, 1 mark each.",
+          "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-f-i", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-switch-panel-development",
+    section: "Q1", questionRef: "2025 CL Q1(f)(i)",
+    questionText: "The acrylic mounting panel for the on/off switch is shown.\nIn the space below make a sketch of the complete development (flat pattern) for this panel showing all holes and bend lines.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "flat-view", kind: "criterion", verbatim: "Flat view", marks: 1 },
+    { id: "curved-edges", kind: "criterion", verbatim: "Curved edges", marks: 1 },
+    { id: "2-holes", kind: "criterion", verbatim: "2 holes", marks: 1 },
+    { id: "fold-lines-3", kind: "criterion", verbatim: "Fold lines (3)", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Acrylic mounting panel for the on/off switch",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.672,
+                            0.3753,
+                            0.8971,
+                            0.5024
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2025-CL-scheme-q1-f-i",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q1-f-i.png",
+          "srcHash": "414503ab3b91bd51cfee16fd235f7e52",
+          "alt": "The scheme’s development (flat pattern): a long strip with rounded ends, dashed fold lines across it, a round hole in the middle section and a small hole near the right-hand end. Its marks: Flat view, Curved edges, 2 holes and Fold lines (3), 1 mark each.",
+          "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q1-f-ii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-acrylic-edge-finish-order",
+    section: "Q1", questionRef: "2025 CL Q1(f)(ii)",
+    questionText: "Number the following steps in their correct sequence (order) to produce a good quality finish on the edges of the switch panel.\nThe first step is numbered for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "firmly-rub-all-edges", kind: "criterion", verbatim: "Firmly rub all the edges with a fine grade steel wool — Step 2", marks: 1 },
+    { id: "burnish-edges-using-cloth", kind: "criterion", verbatim: "Burnish the edges using a cloth and a suitable polish — Step 3", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "The steps in the process, with Sand all the edges with a suitable sandpaper numbered 1",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.1478,
+                            0.7577,
+                            0.9072,
+                            0.8812
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-a-i", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-f1-design-terms",
+    section: "Q2", questionRef: "2025 CL Q2(a)(i)",
+    stem: "Modern Formula 1 cars are designed to operate at an extremely high level of performance.\nTwo important considerations in the design of Formula 1 cars are aerodynamics and a low centre of gravity.",
+    questionText: "Explain the following terms.\nAerodynamic:\nLow centre of gravity:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "aerodynamic", kind: "anyN", verbatim: "Aerodynamic", marks: 2, group: {"claimMax":1,"perOption":2,"options":["low air resistance","shape which reduces drag from moving air"]} },
+    { id: "low-centre-gravity", kind: "anyN", verbatim: "Low centre of gravity", marks: 2, group: {"claimMax":1,"perOption":2,"options":["mass of car low (to the ground)","balance point close to the ground"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "2023 RB19 Formula 1 Car",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.3646,
+                            0.0879,
+                            0.9072,
+                            0.2162
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-a-ii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-carbon-fibre-properties",
+    section: "Q2", questionRef: "2025 CL Q2(a)(ii)",
+    stem: "Modern Formula 1 cars are designed to operate at an extremely high level of performance.\nTwo important considerations in the design of Formula 1 cars are aerodynamics and a low centre of gravity.",
+    questionText: "The body of a Formula 1 car is typically made from carbon fibre composites.\nList two properties of carbon fibre that make it suitable for this purpose.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "property", kind: "anyN", verbatim: "Property", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["lightweight","strong","chemical/corrosion resistance","can be moulded","rigid","high strength to weight ratio"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "2023 RB19 Formula 1 Car",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.3646,
+                            0.0879,
+                            0.9072,
+                            0.2162
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-b-i", topicId: "jc-applied-technology-2-3", conceptId: "jc-applied-technology-rc-letters",
+    section: "Q2", questionRef: "2025 CL Q2(b)(i)",
+    stem: "RC toys are a popular source of entertainment for all ages.",
+    questionText: "What do the letters RC stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "r-radio-remote", kind: "criterion", verbatim: "R: radio / remote", marks: 1 },
+    { id: "c-control", kind: "criterion", verbatim: "C: control", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "An RC toy car",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.5544,
+                            0.5724,
+                            0.919,
+                            0.7779
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-b-ii", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-rc-other-device",
+    section: "Q2", questionRef: "2025 CL Q2(b)(ii)",
+    stem: "RC toys are a popular source of entertainment for all ages.",
+    questionText: "Name one other device that uses RC technology.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "device", kind: "anyN", verbatim: "Device", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["drones","munitions","robots","other toys","mars rover"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "An RC toy car",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.5544,
+                            0.5724,
+                            0.919,
+                            0.7779
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-c-i", topicId: "jc-applied-technology-2-8", conceptId: "jc-applied-technology-forward-reverse-switch",
+    section: "Q2", questionRef: "2025 CL Q2(c)(i)",
+    stem: "A student design for a motorised toy car with manual steering is shown.\nThe car has forward and reverse motion control and LED headlights that operate automatically in low light conditions.",
+    questionText: "Use a tick (✓) to identify the type of switch used to control the motor.\nDPST\nDPDT\nSPDT",
+    questionChoices: ["DPST","DPDT","SPDT"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "dpdt", kind: "criterion", verbatim: "DPDT", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Motorised toy car, with its lighting switch and forward/reverse slide switch",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.4066,
+                            0.0653,
+                            0.919,
+                            0.3563
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-c-ii", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-steering-mechanism-name",
+    section: "Q2", questionRef: "2025 CL Q2(c)(ii)",
+    stem: "The car has forward and reverse motion control and LED headlights that operate automatically in low light conditions.",
+    questionText: "The steering system uses a two-part mechanism as shown.\nName the mechanism.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "rack-pinion", kind: "criterion", verbatim: "Name: rack & pinion", marks: 2, permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Steering system, with components A and B",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.4923,
+                            0.4822,
+                            0.9156,
+                            0.7114
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-c-iii", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-steering-motion-types",
+    section: "Q2", questionRef: "2025 CL Q2(c)(iii)",
+    stem: "The car has forward and reverse motion control and LED headlights that operate automatically in low light conditions.",
+    questionText: "Component A changes one type of motion into another type of motion at component B.\nName each type of motion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "motion-at-rotary", kind: "criterion", verbatim: "Motion at A: rotary", marks: 1 },
+    { id: "motion-at-b-linear", kind: "criterion", verbatim: "Motion at B: linear", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Steering system, with components A and B",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.4923,
+                            0.4822,
+                            0.9156,
+                            0.7114
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-c-iv", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-universal-joint-why",
+    section: "Q2", questionRef: "2025 CL Q2(c)(iv)",
+    stem: "The car has forward and reverse motion control and LED headlights that operate automatically in low light conditions.",
+    questionText: "A special coupling is used to connect the steering column to the steering mechanism.\nIt is called a Universal Joint.\nExplain why this joint is a necessary part of the steering system.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "why-joint-necessary-part", kind: "anyN", verbatim: "why this joint is a necessary part of the steering system", marks: 2, group: {"claimMax":1,"perOption":2,"options":["steering wheel not in line with pinion gear","allows rotary motion between two axes (steering column & pinion gear ) which are Inclined to each other","direct motion through an angle"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Steering column and universal joint",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.4167,
+                            0.0665,
+                            0.9072,
+                            0.2589
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-c-v", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-lock-nut",
+    section: "Q2", questionRef: "2025 CL Q2(c)(v)",
+    stem: "The car has forward and reverse motion control and LED headlights that operate automatically in low light conditions.",
+    questionText: "The steering mechanism is assembled using a specific type of nut, as shown.\nName this type of nut and explain why it is used in this situation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "type-nut", kind: "anyN", verbatim: "Type of nut", marks: 2, group: {"claimMax":1,"perOption":2,"options":["lock (nut)","Nylock nut"]} },
+    { id: "prevent-parts-coming-apart", kind: "criterion", verbatim: "Prevent parts coming apart", marks: 1, contextNote: "(loosening)" },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Steering mechanism assembly, with the nut",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.2587,
+                            0.4917,
+                            0.8299,
+                            0.7458
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-d-i", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-leds-in-parallel",
+    section: "Q2", questionRef: "2025 CL Q2(d)(i)",
+    questionText: "As part of the control circuit for the automatic lighting, the LED headlights are connected in parallel.\nIn the image opposite, sketch in the two wire connections necessary to connect the LEDs in parallel.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "image-opposite-sketch-wire", kind: "criterion", verbatim: "In the image opposite, sketch in the two wire connections necessary to connect the LEDs in parallel.", marks: 2, permittedMarks: [0,1,2], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Two LED headlights",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.5376,
+                            0.0724,
+                            0.9072,
+                            0.2838
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2025-CL-scheme-q2-d-i",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q2-d-i.png",
+          "srcHash": "31fcc23d90d6feef04bf63cd48633a7b",
+          "alt": "The scheme’s wiring: two wires drawn across, one joining the two LEDs’ right-hand legs and one joining their left-hand legs, 1 mark each.",
+          "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-d-ii", topicId: "jc-applied-technology-2-3", conceptId: "jc-applied-technology-ldr-letters",
+    section: "Q2", questionRef: "2025 CL Q2(d)(ii)",
+    questionText: "An LDR is used as an input for the sensing circuit to switch on the LEDs when light levels are low.\nWhat do the letters LDR stand for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "l-light", kind: "criterion", verbatim: "L: Light", marks: 1 },
+    { id: "d-dependent", kind: "criterion", verbatim: "D: Dependent", marks: 1 },
+    { id: "r-resistor", kind: "criterion", verbatim: "R: Resistor", marks: 1 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-d-iii", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-battery-lighting-energy",
+    section: "Q2", questionRef: "2025 CL Q2(d)(iii)",
+    questionText: "A battery is used to power the lighting circuit.\nName an energy conversion taking place when the lighting circuit is switched on.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "criterion", kind: "criterion", verbatim: "From — Chemical /Electrical", marks: 1 },
+    { id: "criterion-2", kind: "criterion", verbatim: "To — Heat / Light", marks: 1 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-d-iv", topicId: "jc-applied-technology-2-3", conceptId: "jc-applied-technology-pcb-component-locations",
+    section: "Q2", questionRef: "2025 CL Q2(d)(iv)",
+    questionText: "The circuit board for the lighting circuit is shown below.\nComplete the table opposite indicating the position of each of the components on the circuit board.\nThree components have been completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "complete-table-opposite-indicating", kind: "criterion", verbatim: "Complete the table opposite indicating the position of each of the components on the circuit board.", marks: 4, permittedMarks: [0,1,2,3,4], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Printed Circuit Board",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.1361,
+                            0.6306,
+                            0.5326,
+                            0.8266
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "The table of components and their locations, B, A and D completed",
+                "pages": [
+                      11
+                ],
+                "regions": [
+                      {
+                            "p": 11,
+                            "r": [
+                                  0.5527,
+                                  0.4905,
+                                  0.9072,
+                                  0.886
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2025-CL-scheme-q2-d-iv",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q2-d-iv.png",
+          "srcHash": "5b0450ff7ce32d051f76f7135b097242",
+          "alt": "The scheme’s table, each component with its location on the circuit board: the resistor with red bands, E; the resistor with brown and orange bands, B (printed); the toggle switch, A (printed); the transistor, F; the light dependent resistor, G; the LED, D (printed); the variable resistor, C. E, F, G and C 1 mark each.",
+          "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-e-i", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-steering-wheel-cam",
+    section: "Q2", questionRef: "2025 CL Q2(e)(i)",
+    questionText: "Name a suitable computer aided manufacturing process that could be used to produce the plastic steering wheel.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "process-3d-printing", kind: "criterion", verbatim: "Process: 3D printing", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Plastic steering wheel",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.3209,
+                            0.1069,
+                            0.6771,
+                            0.2696
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-e-ii", topicId: "jc-applied-technology-1-1", conceptId: "jc-applied-technology-shell-structures",
+    section: "Q2", questionRef: "2025 CL Q2(e)(ii)",
+    questionText: "The steering wheel is an example of a shell structure.\nList two other examples of a shell structure.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "example", kind: "anyN", verbatim: "Example", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["domes","shells (plants & animals)","ball","lunch box"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Plastic steering wheel",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.3209,
+                            0.1069,
+                            0.6771,
+                            0.2696
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-e-iii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-bending-plastic-seat",
+    section: "Q2", questionRef: "2025 CL Q2(e)(iii)",
+    questionText: "Name the machine used to bend the plastic seat and briefly describe three steps in the bending process.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "machine", kind: "anyN", verbatim: "Machine", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Strip Heater","line bender"]} },
+    { id: "3-valid-consecutive-steps", kind: "criterion", verbatim: "3 valid consecutive steps", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Plastic seat",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.6317,
+                            0.5914,
+                            0.8971,
+                            0.8539
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-f-i", topicId: "jc-applied-technology-2-4", conceptId: "jc-applied-technology-logic-gates-a-b",
+    section: "Q2", questionRef: "2025 CL Q2(f)(i)",
+    stem: "An alternative method of controlling the automatic LED lighting is to use Logic Gates.\nThe block diagram below shows the control system and the different logic level inputs.",
+    questionText: "Name the Logic Gates at A and B.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "logic-gate", kind: "criterion", verbatim: "Logic Gate A — NOT", marks: 1 },
+    { id: "logic-gate-b", kind: "criterion", verbatim: "Logic Gate B — AND", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Block diagram of the lighting control system",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.1478,
+                            0.1235,
+                            0.8803,
+                            0.2637
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-f-ii", topicId: "jc-applied-technology-2-4", conceptId: "jc-applied-technology-and-gate-symbol-truth-table",
+    section: "Q2", questionRef: "2025 CL Q2(f)(ii)",
+    stem: "An alternative method of controlling the automatic LED lighting is to use Logic Gates.\nThe block diagram below shows the control system and the different logic level inputs.",
+    questionText: "Draw the symbol for Logic Gate B and complete the Truth Table for this gate.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "draw-symbol-logic-gate", kind: "criterion", verbatim: "Draw the symbol for Logic Gate B", marks: 2, ask: true },
+    { id: "complete-truth-table-gate", kind: "criterion", verbatim: "complete the Truth Table for this gate", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Block diagram of the lighting control system",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.1478,
+                            0.1235,
+                            0.8803,
+                            0.2637
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "The truth table for Logic Gate B",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.5343,
+                                  0.399,
+                                  0.9156,
+                                  0.5606
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2025-CL-scheme-q2-f-ii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q2-f-ii.png",
+          "srcHash": "f0b3d7ca00e403697f87e67d63695670",
+          "alt": "The scheme’s answer. Logic Gate B Symbol: the AND gate, drawn two ways, a D shape with two inputs and one output, and a box marked &, 2 marks. The truth table completed, Input 1, Input 2, Output: 1, 1, 1; 1, 0, 0; 0, 1, 0; 0, 0, 0. The three inputs filled in 1 mark each.",
+          "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q2-g", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-universal-joint-elevation",
+    section: "Q2", questionRef: "2025 CL Q2(g)",
+    questionText: "In the space opposite, sketch the elevation of the universal joint part shown, when looking in the direction of arrow A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "correct-view", kind: "criterion", verbatim: "Correct view", marks: 1 },
+    { id: "top", kind: "criterion", verbatim: "Top", marks: 1 },
+    { id: "body", kind: "criterion", verbatim: "Body", marks: 1 },
+    { id: "opening", kind: "criterion", verbatim: "Opening", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Universal joint part, with arrow A",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.1512,
+                            0.6508,
+                            0.4738,
+                            0.8741
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2025-CL-scheme-q2-g",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2025-CL-scheme-q2-g.png",
+          "srcHash": "62abe7d055b1bbae34561b61fa48a5e1",
+          "alt": "The scheme’s elevation, looking in the direction of arrow A: a short rectangle on top of a body that tapers to a rounded bottom, with a round opening near the bottom. Its marks: Correct view, Top, Body and Opening, 1 mark each.",
+          "attribution": "SEC Junior Cycle Applied Technology 2025 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-a", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-robotics-in-industry",
+    section: "Q3", questionRef: "2025 CL Q3(a)",
+    stem: "For centuries man has experimented with robotics.\nThe earliest robots were purely mechanical creations referred to as automatons.\nThe automaton in the picture was designed to make a specific drawing repeatedly.",
+    questionText: "Outline one way in which modern robotics has changed industry in recent decades.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "way-which-modern-robotics", kind: "anyN", verbatim: "one way in which modern robotics has changed industry", marks: 2, openList: true, group: {"claimMax":1,"perOption":2,"options":["Safety","improved quality","dangerous tasks","Increased rate of production","Lower cost of production","efficiency","Complex accurate tasks"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "An automaton",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.5309,
+                            0.0962,
+                            0.9089,
+                            0.3931
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-b", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-robotic-insects-advance",
+    section: "Q3", questionRef: "2025 CL Q3(b)",
+    questionText: "German company Festo have created a bionic ant as part of their work in the area of Biomimicry.\nMany engineering companies are now involved in biomimicry where they research how natural creatures move, swim, navigate, fly etc. and try to reproduce this in man-made animatronics.\nName one technological advance that makes it possible to produce robotic insects such as that shown above.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "technological-advance", kind: "anyN", verbatim: "technological advance", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["smart materials","smaller chips size","machine manufacture at small scale","3D printing","nano technology"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Festo’s bionic ant",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.4469,
+                            0.4477,
+                            0.9072,
+                            0.6829
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-c-i", topicId: "jc-applied-technology-1-5", conceptId: "jc-applied-technology-insect-surface",
+    section: "Q3", questionRef: "2025 CL Q3(c)(i)",
+    stem: "A solution to a student design brief for an animatronic insect is shown.\nThe solution uses a motor, gearbox, and three crankshafts.\nOne crankshaft is driven by the motor and gearbox.\nThe result is a forward or reverse motion where the main body and side supports are constantly rising and falling as the insect moves.\nThe progression of movement is shown below.",
+    questionText: "Suggest a suitable surface on which to operate this insect and give a reason for your choice.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "suitable-surface", kind: "criterion", verbatim: "Suitable surface — Non slip surface", marks: 1 },
+    { id: "reason", kind: "criterion", verbatim: "Reason — Friction / grip", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Animatronic insect, with its crankshaft locations",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.4234,
+                            0.0641,
+                            0.9257,
+                            0.4097
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Progression of forward movement of the insect",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.0857,
+                                  0.405,
+                                  0.9123,
+                                  0.5202
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-c-ii", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-worm-wheel-drive",
+    section: "Q3", questionRef: "2025 CL Q3(c)(ii)",
+    stem: "The solution uses a motor, gearbox, and three crankshafts.\nOne crankshaft is driven by the motor and gearbox.\nThe result is a forward or reverse motion where the main body and side supports are constantly rising and falling as the insect moves.",
+    questionText: "Name the drive mechanism shown and give two reasons for its selection in this design.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "mechanism-worm-worm-wheel", kind: "criterion", verbatim: "Mechanism name: worm & (worm) wheel", marks: 2, permittedMarks: [0,1,2] },
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 3, openList: true, group: {"claimMax":2,"perOption":2,"options":["Torque","size","space","large speed reduction","VR","motion through 90°","lock mechanism","Can be used I reverse"],"perOptionSteps":[2,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Drive mechanism",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.5225,
+                            0.133,
+                            0.9106,
+                            0.3195
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-c-iii", topicId: "jc-applied-technology-3-3", conceptId: "jc-applied-technology-rechargeable-batteries",
+    section: "Q3", questionRef: "2025 CL Q3(c)(iii)",
+    stem: "The solution uses a motor, gearbox, and three crankshafts.\nOne crankshaft is driven by the motor and gearbox.\nThe result is a forward or reverse motion where the main body and side supports are constantly rising and falling as the insect moves.",
+    questionText: "It was decided to power the insect using rechargeable batteries.\nGive two advantages of using rechargeable batteries over standard single use batteries.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "advantage", kind: "anyN", verbatim: "Advantage", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["environment","cost"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Rechargeable batteries",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.5763,
+                            0.4798,
+                            0.8955,
+                            0.7138
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-d-i", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-side-support-board",
+    section: "Q3", questionRef: "2025 CL Q3(d)(i)",
+    questionText: "Name a suitable manufactured board from which to make the side supports.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "manufactured-board", kind: "anyN", verbatim: "Manufactured board", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["Fiberboard","Plywood","MDF"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Side support",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.5595,
+                            0.0641,
+                            0.9089,
+                            0.2494
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-d-ii", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-cutting-side-support",
+    section: "Q3", questionRef: "2025 CL Q3(d)(ii)",
+    questionText: "In the space below describe, with the aid of sketches, the processes involved in cutting and shaping a side support.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "sketch", kind: "criterion", verbatim: "Sketch", marks: 2 },
+    { id: "process-x-2", kind: "anyN", verbatim: "Process x 2", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Marking out","Cutting out","Finishing","Drilling"]} },
+    { id: "aid-sketches", kind: "anyN", verbatim: "with the aid of sketches", marks: 1, group: {"claimMax":1,"perOption":1,"options":["2 sketches & 1 process","2 process & 1 sketch"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Side support",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.5595,
+                            0.0641,
+                            0.9089,
+                            0.2494
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-d-iii", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-cutting-acrylic-slot",
+    section: "Q3", questionRef: "2025 CL Q3(d)(iii)",
+    questionText: "Name a machine or tool that could be used when cutting out the rectangular slot in the acrylic control panel.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "machine-tool", kind: "anyN", verbatim: "Machine or tool", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Laser","CNC router","drill & file","Saw (Fret, Scroll, Coping, Piercing, Jig)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Acrylic control panel",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.5981,
+                            0.7031,
+                            0.8938,
+                            0.8658
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-e-i", topicId: "jc-applied-technology-1-2", conceptId: "jc-applied-technology-turning-force-name",
+    section: "Q3", questionRef: "2025 CL Q3(e)(i)",
+    questionText: "The driver crankshaft highlighted below must have enough turning force to move the insect.\nWhat is the name for this turning force?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "anyN", kind: "anyN", verbatim: "Name", marks: 1, group: {"claimMax":1,"perOption":1,"options":["torque","torsion"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "View of the insect from underneath, with the driver crankshaft",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.3831,
+                            0.1057,
+                            0.9089,
+                            0.5487
+                      ],
+                      "h": [
+                            [
+                                  0.3797,
+                                  0.1057,
+                                  0.5763,
+                                  0.285
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-e-ii", topicId: "jc-applied-technology-1-2", conceptId: "jc-applied-technology-tool-using-torque",
+    section: "Q3", questionRef: "2025 CL Q3(e)(ii)",
+    questionText: "The driver crankshaft highlighted below must have enough turning force to move the insect.\nName a machine or tool that uses this same force when operating.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "machine-tool", kind: "anyN", verbatim: "Machine or tool", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["wrench","screwdriver","spanner"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "View of the insect from underneath, with the driver crankshaft",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.3831,
+                            0.1057,
+                            0.9089,
+                            0.5487
+                      ],
+                      "h": [
+                            [
+                                  0.3797,
+                                  0.1057,
+                                  0.5763,
+                                  0.285
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2025 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2025-cl-q3-e-iii", topicId: "jc-applied-technology-2-1", conceptId: "jc-applied-technology-main-gear-speed",
+    section: "Q3", questionRef: "2025 CL Q3(e)(iii)",
+    questionText: "The main gear of the drive mechanism has 40 teeth.\nThe motor speed is 2000 RPM.\nCalculate the rotational speed of the main gear.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "50-rpm", kind: "criterion", verbatim: "50 (RPM)", marks: 2, contextNote: "2000 ÷ 40 [1mk]", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Main gear, 40 teeth",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.5763,
+                            0.6865,
+                            0.924,
+                            0.8789
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2025 Common Level paper — © State Examinations Commission.",
           "presentationNote": "The picture as the examination printed it, with its labels."
     },
   } as SecCard,

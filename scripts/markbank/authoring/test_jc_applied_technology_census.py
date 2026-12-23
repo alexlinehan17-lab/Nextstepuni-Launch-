@@ -79,6 +79,39 @@ class JcAppliedTechnologyCensusTest(unittest.TestCase):
         for tamper in (marks, words, part, dropped, placeholder):
             self.assertTrue(build_tampered(2026, tamper), tamper.__name__)
 
+    def test_2025_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_applied_technology('jc-applied-technology', 2025, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 45)
+        self.assertEqual([sum(1 for k in keys if k[0] == q) for q in (1, 2, 3)], [15, 19, 11])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (2, 'c')), ['i', 'ii', 'iii', 'iv', 'v'])
+        self.assertTrue(papers[0].endswith('2025-cl-paper.pdf'))
+
+    def test_2025_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2025)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 45)
+        self.assertEqual([sum(c['totalMarks'] for c in cards if c['section'] == f'Q{q}') for q in (1, 2, 3)],
+                         [44, 49, 27])
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-applied-technology.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2025], sorted(cards, key=lambda c: c['id']))
+
+    # 2025 Q2(c)(i): the scheme ticks DPDT of the three printed switches.
+    def test_a_choice_the_scheme_does_not_tick_is_refused(self):
+        def says(sit):
+            card(sit, 2, ['c-i'])['tick']['says'] = ['Tick', None, None]
+        self.assertTrue(build_tampered(2025, says))
+
+    # A blank of a fill-in table names the paper's column heading, then the scheme's answer (desk, 22 Dec 2026):
+    # 2026 Q1(d)(ii)'s "Band 3 — RED". A heading the paper does not print, or a whole table row, is refused.
+    def test_a_blank_names_a_printed_heading_and_the_schemes_answer(self):
+        def heading(sit):
+            card(sit, 1, ['d-ii'])['rows'][0]['verbatim'] = 'Colour 3 — RED'
+        def whole_row(sit):
+            card(sit, 1, ['d-ii'])['rows'][0]['verbatim'] = 'Red Red RED'
+        for tamper in (heading, whole_row):
+            self.assertTrue(any('column heading' in r for r in build_tampered(2026, tamper)), tamper.__name__)
+
 
 if __name__ == '__main__':
     unittest.main()
