@@ -17,9 +17,9 @@
  * History (2022 to 2026), Irish (2022 to 2026, its listening still to come),
  * Home Economics (2022 to 2026), Science (2019 to 2026), Business Studies (2019
  * to 2026), French, German, Spanish and Italian (2022 to 2026, listening still
- * to come in all four).
+ * to come in all four), Geography, Graphics and Engineering (2022 to 2026).
  */
-export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian'];
+export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-geography', 'jc-graphics', 'jc-engineering'];
 
 /**
  * Released subjects whose listening questions are still to come, with how many
