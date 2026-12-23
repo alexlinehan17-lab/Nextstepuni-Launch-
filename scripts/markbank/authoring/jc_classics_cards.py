@@ -233,6 +233,12 @@ def check_rows(cid, spec, rows_out, pforms, sforms, refusals):
                 claims.remove(o)
                 if not found(o.rsplit(SEP, 1)[0], pforms):
                     refusals.append(f'{cid}: not in the paper: {o[:80]}')
+        if r.get('paperWords'):
+            # A part the scheme gives marks for but prints no answer words to (2025 Q26(i): "(i) 6 marks: (2+2+2)"):
+            # the row is named by the paper's own ask ("Write the case, gender and number"), the marks by the scheme.
+            claims = [c for c in claims if c != r['verbatim']]
+            if not found(r['verbatim'], pforms):
+                refusals.append(f'{cid}: not in the paper: {r["verbatim"][:80]}')
         claims += r.get('contextNote', [])
         for c in claims:
             if not found(c, sforms):

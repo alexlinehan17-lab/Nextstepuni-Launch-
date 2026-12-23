@@ -111,6 +111,40 @@
   "20": {"schemeTotal": 57, "intro": [],
     "sources": {
      "passage20": {"kind": "source-text", "label": "Passage", "title": "The passage to translate, with its glossary", "p": 36, "box": [53, 123, 546, 333]}
+    }},
+  "21": {"schemeTotal": 21, "intro": [],
+    "sources": {
+     "table21": {"kind": "source-table", "label": "Words", "title": "The six English words and the six Ancient Greek words, with a box beside each Ancient Greek word", "p": 37, "box": [52, 196, 300, 350], "inline": true},
+     "table21g": {"kind": "source-table", "label": "Phobias", "title": "The four phobias, with the first one completed as an example", "p": 37, "box": [82, 548, 498, 716], "inline": true}
+    }},
+  "22": {"schemeTotal": 14, "intro": ["Sentence A contains English words that derive from Ancient Greek words.", "Read Sentence A, and use the words in Box A to answer the following questions."],
+    "sources": {
+     "boxA": {"kind": "source-text", "label": "Sentence A and Box A", "title": "Sentence A, and the Ancient Greek words of Box A with their meanings", "p": 38, "box": [52, 118, 545, 322], "inline": true}
+    }},
+  "23": {"schemeTotal": 20, "intro": [],
+    "sources": {
+     "images23": {"kind": "source-illustration", "label": "Images 1–5", "title": "Five images of illness and healing", "p": 39, "box": [55, 120, 541, 456]},
+     "table23": {"kind": "source-table", "label": "Descriptions", "title": "The five descriptions printed with Question 23", "p": 39, "box": [40, 481, 570, 671], "inline": true}
+    }},
+  "24": {"schemeTotal": 15, "intro": ["The following sentences tell the story of a Persian king and a Greek doctor."],
+    "sources": {
+     "items24": {"kind": "source-text", "label": "Sentences", "title": "The five sentences of Question 24, with the word or phrase to translate in bold and the three translations offered for each", "boxes": [[40, [53, 135, 330, 232]], [40, [53, 258, 330, 352]], [40, [53, 381, 400, 476]], [40, [53, 490, 410, 585]], [40, [50, 612, 455, 708]]], "inline": true}
+    }},
+  "25": {"schemeTotal": 10, "intro": ["The following sentences tell a story about Achilles and Patroklos."],
+    "sources": {}},
+  "26": {"schemeTotal": 33, "intro": ["Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.", "All underlined words are listed alphabetically in the vocabulary glossary below."],
+    "sources": {
+     "passage26": {"kind": "source-text", "label": "Passage", "title": "The passage about the birth and upbringing of Asklepios, with its glossary", "p": 42, "box": [52, 131, 546, 558]},
+     "sent26i": {"kind": "source-text", "label": "Question 26(i)", "title": "The sentence printed with Question 26(i), with its words in bold, and the answer space", "p": 43, "box": [54, 610, 541, 716], "inline": true}
+    }},
+  "27": {"schemeTotal": 54, "intro": [],
+    "sources": {
+     "passage27": {"kind": "source-text", "label": "Passage", "title": "The passage to translate, with its glossary", "p": 44, "box": [52, 113, 557, 411]}
+    }},
+  "28": {"schemeTotal": 13, "intro": ["Text A is from an oath by the ancient Greek doctor Hippocrates.", "All underlined words are listed alphabetically in the vocabulary glossary below."],
+    "sources": {
+     "textA": {"kind": "source-text", "label": "Text A", "title": "Text A: Hippocratic Oath, with its glossary", "p": 45, "box": [50, 250, 541, 449]},
+     "tf28": {"kind": "source-illustration", "label": "Statements", "title": "Statements: the table printed with Question 28(a)", "p": 45, "box": [82, 474, 536, 588], "inline": true}
     }}
  },
  "cards": [
@@ -428,6 +462,119 @@
     {"kind": "criterion", "verbatim": "Philēmōn … cupimus.”", "marks": 8, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8]},
     {"kind": "criterion", "verbatim": "vir … custōdiēbant.", "marks": 8, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8]},
     {"kind": "criterion", "verbatim": "tandem … mūtāvit.", "marks": 6, "steps": [0, 1, 2, 3, 4, 5, 6]}
+   ]},
+  {"q": 21, "parts": ["a", "b", "c", "d", "e", "f"], "sources": ["table21"], "schemePages": [14], "topic": "jc-classics-8-6", "also": ["jc-classics-8-16"], "intro": [], "text": ["The following six medical conditions are transliterations of Ancient Greek words.", "Match each English word to its original Ancient Greek spelling by writing its letter in the box of the equivalent Ancient Greek word."], "matching": ["(c) ἀσθμα", "(e) χολερα", "(f) ἀναιμια", "(a) γλαυκωμα", "(b) ἐκζεμα", "(d) ἀρθριτις"],
+   "rows": [
+    {"kind": "point", "verbatim": "asthma — ἀσθμα", "marks": 2, "contextNote": ["12 marks: 2 marks each"]},
+    {"kind": "point", "verbatim": "cholera — χολερα", "marks": 2},
+    {"kind": "point", "verbatim": "anaemia — ἀναιμια", "marks": 2},
+    {"kind": "point", "verbatim": "glaucoma — γλαυκωμα", "marks": 2},
+    {"kind": "point", "verbatim": "eczema — ἐκζεμα", "marks": 2},
+    {"kind": "point", "verbatim": "arthritis — ἀρθριτις", "marks": 2}
+   ]},
+  {"q": 21, "parts": ["g-i", "g-ii", "g-iii", "g-iv"], "sources": ["table21g"], "schemePages": [14], "topic": "jc-classics-8-16", "intro": [], "text": ["(g) The following phobias (fears) are derived from Ancient Greek words. Explain what each phobia means in English. The first one has been completed for you."], "matching": ["(i) fear of water", "(ii) fear of men", "(iii) fear of trees"],
+   "rows": [
+    {"kind": "point", "verbatim": "hydrophobia — fear of water", "marks": 3, "contextNote": ["(g) 9 marks: 3 marks each."]},
+    {"kind": "point", "verbatim": "anthropophobia — fear of men", "marks": 3},
+    {"kind": "point", "verbatim": "dendrophobia — fear of trees", "marks": 3}
+   ]},
+  {"q": 22, "parts": ["a"], "sources": ["boxA"], "schemePages": [14], "topic": "jc-classics-8-16", "also": ["jc-classics-8-15"], "text": ["(a) Choose one English word from Sentence A, and write down one Ancient Greek word in Box A that it derives from."],
+   "rows": [
+    {"kind": "point", "verbatim": "Correct Ancient Greek word", "marks": 4, "contextNote": ["(a) Correct Ancient Greek word (4 marks)"]}
+   ]},
+  {"q": 22, "parts": ["b"], "sources": ["boxA"], "schemePages": [14], "topic": "jc-classics-8-16", "also": ["jc-classics-8-15"], "text": ["(b) Choose a different English word from Sentence A, and write down two Ancient Greek words in Box A that it derives from."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "Correct Ancient Greek words", "marks": 5, "slide": [3, 2], "steps": [[0, 3], [0, 2]], "partLabel": "Greek word", "contextNote": ["(b) Correct Ancient Greek words (5 marks, 3+2)", "* No marks awarded if the words are not from Sentence A"]}
+   ]},
+  {"q": 22, "parts": ["c"], "sources": ["boxA"], "schemePages": [14], "topic": "jc-classics-8-16", "also": ["jc-classics-8-15"], "text": ["(c) Two Ancient Greek words in Box A, γερων and ἰατρευω, combine to make the English word ‘geriatrics’. What do you think the English word ‘geriatrics’ means? Explain your answer with reference to the meaning of both Ancient Greek words."],
+   "rows": [
+    {"kind": "point", "verbatim": "Correct meaning of English word", "marks": 3, "contextNote": ["(c) 5 marks (3+1+1)", "Correct meaning of English word: 3 marks", "Reference to meaning of each Greek word: 1 mark each"]},
+    {"kind": "criterion", "verbatim": "Reference to meaning of each Greek word", "marks": 2, "slide": [1, 1], "steps": [[0, 1], [0, 1]], "partLabel": "Greek word"}
+   ]},
+  {"q": 23, "parts": [], "sources": ["images23", "table23"], "schemePages": [14], "topic": "jc-classics-8-2", "also": ["jc-classics-8-3"], "intro": [], "text": ["Match these images of illness and healing to their descriptions below.", "Write the number of each image in the box beside its description."], "matching": "3, 4, 1, 2, 5.",
+   "rows": [
+    {"kind": "point", "verbatim": "ἡ Σφιγξ λεγει, “την νοσον παυσεις.” ὁ ἀνηρ, ὀνοματι Οἰδιπους, ἀκουει το της Σφιγγος αἰνιγμα. — 3", "marks": 4, "contextNote": ["20 marks: 4 marks each"]},
+    {"kind": "point", "verbatim": "Ἀσκληπιος θεραπευει το σωμα της γυναικος, ἥ ἐπι κλινης ἐστιν. ἡ ἀλλη γυνη προς αὐτους βλεπει. — 4", "marks": 4},
+    {"kind": "point", "verbatim": "ὁ νεανιας τον του ἀνδρος βραχιονα ἰατρευει. ὁ μεν νεανιας μενει, ὁ δε ἀνηρ φευγειν ἐθελει. — 1", "marks": 4},
+    {"kind": "point", "verbatim": "εἰσι τρεις φιλοι μετα του ἀνδρος, ὅ ἐπι κλινης ἐστιν. ὁ γερων αὐτον ἰατρευει. — 2", "marks": 4},
+    {"kind": "point", "verbatim": "οἱ πολλοι ἀνδρες ἐν τῳ ἱερῳ καθευδουσιν. ὁ γερων προς την σεληνην βλεπει και λεγει, “ὠ θεοι, παυετε την των τουτων ἀνδρων νοσον.” — 5", "marks": 4}
+   ]},
+  {"q": 24, "parts": ["a", "b", "c", "d", "e"], "sources": ["items24"], "schemePages": [14], "topic": "jc-classics-8-11", "also": ["jc-classics-8-5"], "text": ["Identify the correct translation of the word or phrase in bold in the following sentences by putting a tick (✓) in the appropriate box. Tick one box only in each case."], "matching": ["(a) the king fell", "(b) I harmed", "(c) him", "(d) who", "(e) from"],
+   "rows": [
+    {"kind": "point", "verbatim": "ὁ των Περσων βασιλευς ἐπεσεν ἀπο του ἰππου. — the king fell", "marks": 3, "contextNote": ["15 marks: 3 marks each"]},
+    {"kind": "point", "verbatim": "“τον ποδα ἐμον ἐβλαψα,” ὁ βασιλευς εἰπεν. — I harmed", "marks": 3},
+    {"kind": "point", "verbatim": "“οὐχ οἱος τ’ εἰμι αὐτον κομιζειν,” ὁ των Περσων ἰατρος εἰπεν. — him", "marks": 3},
+    {"kind": "point", "verbatim": "ὁ ἑτερος ἰατρος, ὁς Ἑλληνικος δουλος ἠν, τον βασιλεα ἐκομισεν. — who", "marks": 3},
+    {"kind": "point", "verbatim": "ἐπειτα ὁ δουλος ἐκ της Ἑλλαδος και ὁ των Περσων βασιλευς φιλοι ἠσαν. — from", "marks": 3}
+   ]},
+  {"q": 25, "parts": ["a", "b", "c", "d", "e"], "sources": [], "schemePages": [14], "topic": "jc-classics-8-8", "also": ["jc-classics-8-11"], "text": ["Put a tick (✓) in the box of the correct form needed to complete the sentence. Tick one box in each case. Do not write the answers in the blank space.", "(a) Πατροκλος, ὁς στρατιωτης ἠν, τον ___________ ἐν τῃ μαχῃ ἐβλαψεν.", "βραχιονα; βραχιονος; βραχιονι.", "(b) “οὐκ ἐθελω ______________,” Πατροκλος εἰπεν.", "ἀποθνῃσκω; ἀποθνῃσκουσιν; ἀποθανειν.", "(c) “μη φροντιζε. ἐξεστι ___________ σε ἰατρευειν,” Ἀχιλλευς εἰπεν.", "μου; με; μοι.", "(d) “____________, δυο, τρεις,” Ἀχιλλευς εἰπε και ἐκ του βραχιονος το τοξευμα ἐλαβεν.", "ἐκ; εἱς; εἰς.", "(e) “ὠ φιλε, _______ μεν στρατιωτης εἶ, καλος δε ἰατρος,” Πατροκλος εἰπεν.", "ἀνδρειος; ἀνδρεια; ἀνδρειας."], "matching": ["(a) βραχιονα", "(b) ἀποθανειν", "(c) μοι", "(d) εἱς", "(e) ἀνδρειος"],
+   "rows": [
+    {"kind": "point", "verbatim": "Πατροκλος, ὁς στρατιωτης ἠν, τον ___________ ἐν τῃ μαχῃ ἐβλαψεν. — βραχιονα", "marks": 2, "contextNote": ["10 marks: 2 marks each"]},
+    {"kind": "point", "verbatim": "“οὐκ ἐθελω ______________,” Πατροκλος εἰπεν. — ἀποθανειν", "marks": 2},
+    {"kind": "point", "verbatim": "“μη φροντιζε. ἐξεστι ___________ σε ἰατρευειν,” Ἀχιλλευς εἰπεν. — μοι", "marks": 2},
+    {"kind": "point", "verbatim": "“____________, δυο, τρεις,” Ἀχιλλευς εἰπε και ἐκ του βραχιονος το τοξευμα ἐλαβεν. — εἱς", "marks": 2},
+    {"kind": "point", "verbatim": "“ὠ φιλε, _______ μεν στρατιωτης εἶ, καλος δε ἰατρος,” Πατροκλος εἰπεν. — ἀνδρειος", "marks": 2}
+   ]},
+  {"q": 26, "parts": ["a"], "sources": ["passage26"], "schemePages": [15], "topic": "jc-classics-8-3", "text": ["(a) What do we learn about Koronis in the first sentence? Give two pieces of information."],
+   "rows": [
+    {"kind": "anyN", "verbatim": "She is a girl / Apollo loves her / daughter of Phlegas", "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 1], "options": ["She is a girl", "Apollo loves her", "daughter of Phlegas"]}, "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(a) 3 marks: (2+1) any two valid points; She is a girl, Apollo loves her, daughter of Phlegas"]}
+   ]},
+  {"q": 26, "parts": ["b"], "sources": ["passage26"], "schemePages": [15], "topic": "jc-classics-8-3", "text": ["(b) At the beginning of this story, why is Apollo happy?"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "Koronis is pregnant with his son/child", "marks": 3, "steps": [0, 1, 2, 3], "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(b) 3 marks: (2+1) Koronis is pregnant with his son/child"]}
+   ]},
+  {"q": 26, "parts": ["c"], "sources": ["passage26"], "schemePages": [15], "topic": "jc-classics-8-3", "text": ["(c) Do you think that Koronis loves Apollo? Give a reason for your answer."], "also": ["jc-classics-8-12"],
+   "rows": [
+    {"kind": "point", "verbatim": "opinion", "marks": 1, "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(c) 3 marks: (1 opinion + 2 reason) she loves/ lives with another man; 1 mark for not happy"]},
+    {"kind": "criterion", "verbatim": "she loves/ lives with another man", "marks": 2, "steps": [0, 1, 2]}
+   ]},
+  {"q": 26, "parts": ["d"], "sources": ["passage26"], "schemePages": [15], "topic": "jc-classics-8-3", "text": ["(d) What does Apollo do to the crow after he hears its announcement?"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "changes the crow from black to white", "marks": 3, "steps": [0, 1, 2, 3], "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(d) 3 marks: (2+1) changes the crow from black to white"]}
+   ]},
+  {"q": 26, "parts": ["e"], "sources": ["passage26"], "schemePages": [15], "topic": "jc-classics-8-3", "text": ["(e) How is Asklepios saved when his mother is killed?"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "Apollo takes Asklepios from his mother’s belly", "marks": 3, "steps": [0, 1, 2, 3], "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(e) 3 marks: (2+ 1) Apollo takes Asklepios from his mother’s belly"]}
+   ]},
+  {"q": 26, "parts": ["f"], "sources": ["passage26"], "schemePages": [15], "topic": "jc-classics-8-3", "text": ["(f) Where does Apollo bring Asklepios?"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "to Chiron the centaur", "marks": 3, "steps": [0, 1, 2, 3], "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(f) 3 marks: (2+1) to Chiron the centaur"]}
+   ]},
+  {"q": 26, "parts": ["g"], "sources": ["passage26"], "schemePages": [15], "topic": "jc-classics-8-3", "text": ["(g) What two things does Asklepios learn?"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "wisdom of medicine and animals", "marks": 3, "steps": [0, 1, 2, 3], "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(g) 3 marks: (1+1+1) wisdom of medicine and animals"]}
+   ]},
+  {"q": 26, "parts": ["h"], "sources": ["passage26"], "schemePages": [15], "topic": "jc-classics-8-3", "text": ["(h) What two things is Asklepios able to do for mortals?"],
+   "rows": [
+    {"kind": "point", "verbatim": "prevents their death", "marks": 3, "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(h) 6 marks: (3+3) prevents their death + leads them out of Hades; any valid interpretation of both points"]},
+    {"kind": "point", "verbatim": "leads them out of Hades", "marks": 3}
+   ]},
+  {"q": 26, "parts": ["i"], "sources": ["passage26", "sent26i"], "schemePages": [15], "topic": "jc-classics-8-11", "text": ["(i) The sentence below is taken from the first paragraph of this passage. Write the case, gender and number of one of the words in bold."],
+   "rows": [
+    {"kind": "point", "verbatim": "case", "marks": 2, "paperWords": true, "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(i) 6 marks: (2+2+2)"]},
+    {"kind": "point", "verbatim": "gender", "marks": 2, "paperWords": true},
+    {"kind": "point", "verbatim": "number", "marks": 2, "paperWords": true}
+   ]},
+  {"q": 27, "parts": [], "sources": ["passage27"], "schemePages": [15, 16], "topic": "jc-classics-8-5", "text": ["Translate the following passage into English. It continues the story from the previous question. All underlined words are listed alphabetically in the vocabulary glossary below."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "Ἀσκληπιος... εἰπεν·", "marks": 8, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8], "contextNote": ["Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.", "Award full marks per sentence when at least synonymous with overall meaning.", "Award 1 mark per word when translation is at least synonymous.", "Award partial marks per word when there is one minor error. (See Appendix)", "Award 0 marks per word for more than two minor errors or one major error. (See Appendix)", "Award 0 marks per significant word that has been omitted from the translation.", "Appendix: Examples of minor and major errors in translation", "Translation of Ancient Greek into English/Irish", "Examples of a ‘minor error’:", "- when translation indicates incomplete understanding of:", "tense, mood, or subject of verb", "case or number of a noun", "adjective agreement or degree (e.g. comparative instead of superlative)", "number, person or gender of pronoun (e.g. him instead of it)", "relationship between subject and object of verb", "translation of dative or genitive case", "meaning/ definition of word", "Example of a ‘major error’:", "- when translation indicates insufficient understanding of:", "meaning/ definition of word"]},
+    {"kind": "criterion", "verbatim": "“φοβον... φαρμακα.”", "marks": 7, "steps": [0, 1, 2, 3, 4, 5, 6, 7]},
+    {"kind": "criterion", "verbatim": "οὐν... κεραυνῳ.", "marks": 5, "steps": [0, 1, 2, 3, 4, 5]},
+    {"kind": "criterion", "verbatim": "Ἀπολλων... ἐποιησαν.", "marks": 8, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8], "contextNote": ["(1 mark for ὠργισθη Διι)"]},
+    {"kind": "criterion", "verbatim": "Ζευς... ἠθελησεν,", "marks": 6, "steps": [0, 1, 2, 3, 4, 5, 6]},
+    {"kind": "criterion", "verbatim": "ἀλλα... ἐκελευσεν.", "marks": 9, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9], "contextNote": ["(1 mark for ἀντι τουτου)"]},
+    {"kind": "criterion", "verbatim": "ὁ μεν Ἀπολλων... ἐπαθεν.", "marks": 11, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]}
+   ]},
+  {"q": 28, "parts": ["a-i", "a-ii", "a-iii", "a-iv"], "sources": ["textA", "tf28"], "schemePages": [15], "topic": "jc-classics-8-11", "also": ["jc-classics-8-5"], "text": ["(a) Read the following statements about Text A. Place a tick (✓) in the box to indicate whether each statement is true or false."], "matching": ["(i) True", "(ii) False", "(iii) True", "(iv) True"],
+   "rows": [
+    {"kind": "point", "verbatim": "The names of Apollo, Asklepios and Hygeia are all in the accusative case. — True", "marks": 2, "contextNote": ["(a) 8 marks: 2 marks each"]},
+    {"kind": "point", "verbatim": "ἁγνως and ὁσιως are adjectives. — False", "marks": 2},
+    {"kind": "point", "verbatim": "διατηρησω is in the future tense. — True", "marks": 2},
+    {"kind": "point", "verbatim": "βιον τον ἐμον translates as ‘my life’. — True", "marks": 2}
+   ]},
+  {"q": 28, "parts": ["b"], "sources": ["textA"], "schemePages": [15], "topic": "jc-classics-8-9", "also": ["jc-classics-8-12"], "text": ["(b) Why do you think that doctors today still swear by a modern version of this ancient Greek oath? Explain your answer."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "very good explanation", "marks": 5, "steps": [0, 1, 3, 5], "contextNote": ["(b) 5 marks: banded", "5 marks: very good explanation", "3 marks: good explanation", "1 mark: explanation lacking"]}
    ]}
  ]
 }

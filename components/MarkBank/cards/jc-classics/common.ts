@@ -3858,6 +3858,832 @@ export const CARDS: SecCard[] = [
     },
   } as SecCard,
   {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q21-a-b-c-d-e-f", topicId: "jc-classics-8-6", additionalTopicIds: ["jc-classics-8-16"], conceptId: "jc-classics-match-english-word-original-ancient-greek",
+    section: "Q21", questionRef: "2025 CL Q21(a)–(f)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "The following six medical conditions are transliterations of Ancient Greek words.\nMatch each English word to its original Ancient Greek spelling by writing its letter in the box of the equivalent Ancient Greek word.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "asthma", kind: "point", verbatim: "asthma — ἀσθμα", marks: 2, contextNote: "12 marks: 2 marks each" },
+    { id: "cholera", kind: "point", verbatim: "cholera — χολερα", marks: 2 },
+    { id: "anaemia", kind: "point", verbatim: "anaemia — ἀναιμια", marks: 2 },
+    { id: "glaucoma", kind: "point", verbatim: "glaucoma — γλαυκωμα", marks: 2 },
+    { id: "eczema", kind: "point", verbatim: "eczema — ἐκζεμα", marks: 2 },
+    { id: "arthritis", kind: "point", verbatim: "arthritis — ἀρθριτις", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Words",
+          "title": "The six English words and the six Ancient Greek words, with a box beside each Ancient Greek word",
+          "pages": [
+                37
+          ],
+          "regions": [
+                {
+                      "p": 37,
+                      "r": [
+                            0.087,
+                            0.233,
+                            0.504,
+                            0.416
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q21-g-i-iv", topicId: "jc-classics-8-16", conceptId: "jc-classics-arachnophobia-fear-spiders",
+    section: "Q21", questionRef: "2025 CL Q21(g)(i)–(iv)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "(g) The following phobias (fears) are derived from Ancient Greek words. Explain what each phobia means in English. The first one has been completed for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "hydrophobia", kind: "point", verbatim: "hydrophobia — fear of water", marks: 3, contextNote: "(g) 9 marks: 3 marks each." },
+    { id: "anthropophobia", kind: "point", verbatim: "anthropophobia — fear of men", marks: 3 },
+    { id: "dendrophobia", kind: "point", verbatim: "dendrophobia — fear of trees", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Phobias",
+          "title": "The four phobias, with the first one completed as an example",
+          "pages": [
+                37
+          ],
+          "regions": [
+                {
+                      "p": 37,
+                      "r": [
+                            0.138,
+                            0.651,
+                            0.837,
+                            0.85
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q22-a", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-choose-english-word-sentence-ancient-greek",
+    section: "Q22", questionRef: "2025 CL Q22(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nSentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
+    questionText: "(a) Choose one English word from Sentence A, and write down one Ancient Greek word in Box A that it derives from.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "correct-ancient-greek-word", kind: "point", verbatim: "Correct Ancient Greek word", marks: 4, contextNote: "(a) Correct Ancient Greek word (4 marks)" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentence A and Box A",
+          "title": "Sentence A, and the Ancient Greek words of Box A with their meanings",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.087,
+                            0.14,
+                            0.916,
+                            0.382
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q22-b", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-choose-different-english-word-sentence-ancient",
+    section: "Q22", questionRef: "2025 CL Q22(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nSentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
+    questionText: "(b) Choose a different English word from Sentence A, and write down two Ancient Greek words in Box A that it derives from.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "correct-ancient-greek-words", kind: "criterion", verbatim: "Correct Ancient Greek words", marks: 5, contextNote: "(b) Correct Ancient Greek words (5 marks, 3+2)\n* No marks awarded if the words are not from Sentence A", permittedMarks: [0,2,3,5], parts: [{"id":"greek word-1","verbatim":"Greek word 1","marks":3,"permittedMarks":[0,3]},{"id":"greek word-2","verbatim":"Greek word 2","marks":2,"permittedMarks":[0,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentence A and Box A",
+          "title": "Sentence A, and the Ancient Greek words of Box A with their meanings",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.087,
+                            0.14,
+                            0.916,
+                            0.382
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q22-c", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-ancient-greek-words-box-combine-make",
+    section: "Q22", questionRef: "2025 CL Q22(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nSentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
+    questionText: "(c) Two Ancient Greek words in Box A, γερων and ἰατρευω, combine to make the English word ‘geriatrics’. What do you think the English word ‘geriatrics’ means? Explain your answer with reference to the meaning of both Ancient Greek words.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "correct-meaning-english-word", kind: "point", verbatim: "Correct meaning of English word", marks: 3, contextNote: "(c) 5 marks (3+1+1)\nCorrect meaning of English word: 3 marks\nReference to meaning of each Greek word: 1 mark each" },
+    { id: "reference-meaning-greek-word", kind: "criterion", verbatim: "Reference to meaning of each Greek word", marks: 2, permittedMarks: [0,1,2], parts: [{"id":"greek word-1","verbatim":"Greek word 1","marks":1,"permittedMarks":[0,1]},{"id":"greek word-2","verbatim":"Greek word 2","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentence A and Box A",
+          "title": "Sentence A, and the Ancient Greek words of Box A with their meanings",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.087,
+                            0.14,
+                            0.916,
+                            0.382
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q23", topicId: "jc-classics-8-2", additionalTopicIds: ["jc-classics-8-3"], conceptId: "jc-classics-match-images-illness-healing-their-descriptions",
+    section: "Q23", questionRef: "2025 CL Q23",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "Match these images of illness and healing to their descriptions below.\nWrite the number of each image in the box beside its description.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "point", kind: "point", verbatim: "ἡ Σφιγξ λεγει, “την νοσον παυσεις.” ὁ ἀνηρ, ὀνοματι Οἰδιπους, ἀκουει το της Σφιγγος αἰνιγμα. — 3", marks: 4, contextNote: "20 marks: 4 marks each" },
+    { id: "point-2", kind: "point", verbatim: "Ἀσκληπιος θεραπευει το σωμα της γυναικος, ἥ ἐπι κλινης ἐστιν. ἡ ἀλλη γυνη προς αὐτους βλεπει. — 4", marks: 4 },
+    { id: "point-3", kind: "point", verbatim: "ὁ νεανιας τον του ἀνδρος βραχιονα ἰατρευει. ὁ μεν νεανιας μενει, ὁ δε ἀνηρ φευγειν ἐθελει. — 1", marks: 4 },
+    { id: "point-4", kind: "point", verbatim: "εἰσι τρεις φιλοι μετα του ἀνδρος, ὅ ἐπι κλινης ἐστιν. ὁ γερων αὐτον ἰατρευει. — 2", marks: 4 },
+    { id: "point-5", kind: "point", verbatim: "οἱ πολλοι ἀνδρες ἐν τῳ ἱερῳ καθευδουσιν. ὁ γερων προς την σεληνην βλεπει και λεγει, “ὠ θεοι, παυετε την των τουτων ἀνδρων νοσον.” — 5", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–5",
+          "title": "Five images of illness and healing",
+          "pages": [
+                39
+          ],
+          "regions": [
+                {
+                      "p": 39,
+                      "r": [
+                            0.092,
+                            0.143,
+                            0.909,
+                            0.542
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Descriptions",
+                "title": "The five descriptions printed with Question 23",
+                "pages": [
+                      39
+                ],
+                "regions": [
+                      {
+                            "p": 39,
+                            "r": [
+                                  0.067,
+                                  0.571,
+                                  0.958,
+                                  0.797
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q24-a-b-c-d-e", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-5"], conceptId: "jc-classics-identify-correct-translation-word-phrase-bold",
+    section: "Q24", questionRef: "2025 CL Q24(a)–(e)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nThe following sentences tell the story of a Persian king and a Greek doctor.",
+    questionText: "Identify the correct translation of the word or phrase in bold in the following sentences by putting a tick (✓) in the appropriate box. Tick one box only in each case.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "point", kind: "point", verbatim: "ὁ των Περσων βασιλευς ἐπεσεν ἀπο του ἰππου. — the king fell", marks: 3, contextNote: "15 marks: 3 marks each" },
+    { id: "point-2", kind: "point", verbatim: "“τον ποδα ἐμον ἐβλαψα,” ὁ βασιλευς εἰπεν. — I harmed", marks: 3 },
+    { id: "point-3", kind: "point", verbatim: "“οὐχ οἱος τ’ εἰμι αὐτον κομιζειν,” ὁ των Περσων ἰατρος εἰπεν. — him", marks: 3 },
+    { id: "point-4", kind: "point", verbatim: "ὁ ἑτερος ἰατρος, ὁς Ἑλληνικος δουλος ἠν, τον βασιλεα ἐκομισεν. — who", marks: 3 },
+    { id: "point-5", kind: "point", verbatim: "ἐπειτα ὁ δουλος ἐκ της Ἑλλαδος και ὁ των Περσων βασιλευς φιλοι ἠσαν. — from", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentences",
+          "title": "The five sentences of Question 24, with the word or phrase to translate in bold and the three translations offered for each",
+          "pages": [
+                40
+          ],
+          "regions": [
+                {
+                      "p": 40,
+                      "r": [
+                            0.089,
+                            0.16,
+                            0.554,
+                            0.276
+                      ]
+                },
+                {
+                      "p": 40,
+                      "r": [
+                            0.089,
+                            0.306,
+                            0.554,
+                            0.418
+                      ]
+                },
+                {
+                      "p": 40,
+                      "r": [
+                            0.089,
+                            0.453,
+                            0.672,
+                            0.565
+                      ]
+                },
+                {
+                      "p": 40,
+                      "r": [
+                            0.089,
+                            0.582,
+                            0.689,
+                            0.695
+                      ]
+                },
+                {
+                      "p": 40,
+                      "r": [
+                            0.084,
+                            0.727,
+                            0.764,
+                            0.841
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q25-a-b-c-d-e", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-",
+    section: "Q25", questionRef: "2025 CL Q25(a)–(e)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nThe following sentences tell a story about Achilles and Patroklos.",
+    questionText: "Put a tick (✓) in the box of the correct form needed to complete the sentence. Tick one box in each case. Do not write the answers in the blank space.\n(a) Πατροκλος, ὁς στρατιωτης ἠν, τον ___________ ἐν τῃ μαχῃ ἐβλαψεν.\nβραχιονα; βραχιονος; βραχιονι.\n(b) “οὐκ ἐθελω ______________,” Πατροκλος εἰπεν.\nἀποθνῃσκω; ἀποθνῃσκουσιν; ἀποθανειν.\n(c) “μη φροντιζε. ἐξεστι ___________ σε ἰατρευειν,” Ἀχιλλευς εἰπεν.\nμου; με; μοι.\n(d) “____________, δυο, τρεις,” Ἀχιλλευς εἰπε και ἐκ του βραχιονος το τοξευμα ἐλαβεν.\nἐκ; εἱς; εἰς.\n(e) “ὠ φιλε, _______ μεν στρατιωτης εἶ, καλος δε ἰατρος,” Πατροκλος εἰπεν.\nἀνδρειος; ἀνδρεια; ἀνδρειας.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "point", kind: "point", verbatim: "Πατροκλος, ὁς στρατιωτης ἠν, τον ___________ ἐν τῃ μαχῃ ἐβλαψεν. — βραχιονα", marks: 2, contextNote: "10 marks: 2 marks each" },
+    { id: "point-2", kind: "point", verbatim: "“οὐκ ἐθελω ______________,” Πατροκλος εἰπεν. — ἀποθανειν", marks: 2 },
+    { id: "point-3", kind: "point", verbatim: "“μη φροντιζε. ἐξεστι ___________ σε ἰατρευειν,” Ἀχιλλευς εἰπεν. — μοι", marks: 2 },
+    { id: "point-4", kind: "point", verbatim: "“____________, δυο, τρεις,” Ἀχιλλευς εἰπε και ἐκ του βραχιονος το τοξευμα ἐλαβεν. — εἱς", marks: 2 },
+    { id: "point-5", kind: "point", verbatim: "“ὠ φιλε, _______ μεν στρατιωτης εἶ, καλος δε ἰατρος,” Πατροκλος εἰπεν. — ἀνδρειος", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q26-a", topicId: "jc-classics-8-3", conceptId: "jc-classics-we-learn-about-koronis-first-sentence",
+    section: "Q26", questionRef: "2025 CL Q26(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(a) What do we learn about Koronis in the first sentence? Give two pieces of information.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "she-girl-apollo-loves", kind: "anyN", verbatim: "She is a girl / Apollo loves her / daughter of Phlegas", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(a) 3 marks: (2+1) any two valid points; She is a girl, Apollo loves her, daughter of Phlegas", group: {"claimMax":2,"perOption":2,"perOptionSteps":[2,1],"options":["She is a girl","Apollo loves her","daughter of Phlegas"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the birth and upbringing of Asklepios, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.087,
+                            0.156,
+                            0.917,
+                            0.663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q26-b", topicId: "jc-classics-8-3", conceptId: "jc-classics-at-beginning-story-apollo-happy",
+    section: "Q26", questionRef: "2025 CL Q26(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(b) At the beginning of this story, why is Apollo happy?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "koronis-pregnant-son-child", kind: "criterion", verbatim: "Koronis is pregnant with his son/child", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(b) 3 marks: (2+1) Koronis is pregnant with his son/child", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the birth and upbringing of Asklepios, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.087,
+                            0.156,
+                            0.917,
+                            0.663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q26-c", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-12"], conceptId: "jc-classics-koronis-loves-apollo-reason-answer",
+    section: "Q26", questionRef: "2025 CL Q26(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(c) Do you think that Koronis loves Apollo? Give a reason for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "opinion", kind: "point", verbatim: "opinion", marks: 1, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(c) 3 marks: (1 opinion + 2 reason) she loves/ lives with another man; 1 mark for not happy" },
+    { id: "she-loves-lives-another", kind: "criterion", verbatim: "she loves/ lives with another man", marks: 2, permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the birth and upbringing of Asklepios, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.087,
+                            0.156,
+                            0.917,
+                            0.663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q26-d", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-apollo-crow-after-he-hears",
+    section: "Q26", questionRef: "2025 CL Q26(d)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(d) What does Apollo do to the crow after he hears its announcement?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "changes-crow-black-white", kind: "criterion", verbatim: "changes the crow from black to white", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(d) 3 marks: (2+1) changes the crow from black to white", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the birth and upbringing of Asklepios, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.087,
+                            0.156,
+                            0.917,
+                            0.663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q26-e", topicId: "jc-classics-8-3", conceptId: "jc-classics-asklepios-saved-when-mother-killed",
+    section: "Q26", questionRef: "2025 CL Q26(e)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(e) How is Asklepios saved when his mother is killed?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "apollo-takes-asklepios-mothers", kind: "criterion", verbatim: "Apollo takes Asklepios from his mother’s belly", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(e) 3 marks: (2+ 1) Apollo takes Asklepios from his mother’s belly", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the birth and upbringing of Asklepios, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.087,
+                            0.156,
+                            0.917,
+                            0.663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q26-f", topicId: "jc-classics-8-3", conceptId: "jc-classics-where-does-apollo-bring-asklepios",
+    section: "Q26", questionRef: "2025 CL Q26(f)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(f) Where does Apollo bring Asklepios?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "chiron-centaur", kind: "criterion", verbatim: "to Chiron the centaur", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(f) 3 marks: (2+1) to Chiron the centaur", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the birth and upbringing of Asklepios, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.087,
+                            0.156,
+                            0.917,
+                            0.663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q26-g", topicId: "jc-classics-8-3", conceptId: "jc-classics-things-does-asklepios-learn",
+    section: "Q26", questionRef: "2025 CL Q26(g)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(g) What two things does Asklepios learn?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "wisdom-medicine-animals", kind: "criterion", verbatim: "wisdom of medicine and animals", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(g) 3 marks: (1+1+1) wisdom of medicine and animals", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the birth and upbringing of Asklepios, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.087,
+                            0.156,
+                            0.917,
+                            0.663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q26-h", topicId: "jc-classics-8-3", conceptId: "jc-classics-things-asklepios-able-mortals",
+    section: "Q26", questionRef: "2025 CL Q26(h)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(h) What two things is Asklepios able to do for mortals?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "prevents-their-death", kind: "point", verbatim: "prevents their death", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(h) 6 marks: (3+3) prevents their death + leads them out of Hades; any valid interpretation of both points" },
+    { id: "leads-them-out-hades", kind: "point", verbatim: "leads them out of Hades", marks: 3 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the birth and upbringing of Asklepios, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.087,
+                            0.156,
+                            0.917,
+                            0.663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q26-i", topicId: "jc-classics-8-11", conceptId: "jc-classics-sentence-taken-first-paragraph-passage-case",
+    section: "Q26", questionRef: "2025 CL Q26(i)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(i) The sentence below is taken from the first paragraph of this passage. Write the case, gender and number of one of the words in bold.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "case", kind: "point", verbatim: "case", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(i) 6 marks: (2+2+2)" },
+    { id: "gender", kind: "point", verbatim: "gender", marks: 2 },
+    { id: "number", kind: "point", verbatim: "number", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the birth and upbringing of Asklepios, with its glossary",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.087,
+                            0.156,
+                            0.917,
+                            0.663
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Question 26(i)",
+                "title": "The sentence printed with Question 26(i), with its words in bold, and the answer space",
+                "pages": [
+                      43
+                ],
+                "regions": [
+                      {
+                            "p": 43,
+                            "r": [
+                                  0.091,
+                                  0.725,
+                                  0.909,
+                                  0.85
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q27", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-into-english-it-continues",
+    section: "Q27", questionRef: "2025 CL Q27",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "Translate the following passage into English. It continues the story from the previous question. All underlined words are listed alphabetically in the vocabulary glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 54,
+    rows: [
+    { id: "criterion", kind: "criterion", verbatim: "Ἀσκληπιος... εἰπεν·", marks: 8, contextNote: "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks per significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation\nTranslation of Ancient Greek into English/Irish\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative or genitive case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "criterion-2", kind: "criterion", verbatim: "“φοβον... φαρμακα.”", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "criterion-3", kind: "criterion", verbatim: "οὐν... κεραυνῳ.", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "criterion-4", kind: "criterion", verbatim: "Ἀπολλων... ἐποιησαν.", marks: 8, contextNote: "(1 mark for ὠργισθη Διι)", permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "criterion-5", kind: "criterion", verbatim: "Ζευς... ἠθελησεν,", marks: 6, permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "criterion-6", kind: "criterion", verbatim: "ἀλλα... ἐκελευσεν.", marks: 9, contextNote: "(1 mark for ἀντι τουτου)", permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "criterion-7", kind: "criterion", verbatim: "ὁ μεν Ἀπολλων... ἐπαθεν.", marks: 11, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage to translate, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.087,
+                            0.134,
+                            0.936,
+                            0.488
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q28-a-i-iv", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-5"], conceptId: "jc-classics-names-apollo-asklepios-hygeia-all-accusative",
+    section: "Q28", questionRef: "2025 CL Q28(a)(i)–(iv)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nText A is from an oath by the ancient Greek doctor Hippocrates.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(a) Read the following statements about Text A. Place a tick (✓) in the box to indicate whether each statement is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "names-apollo-asklepios-hygeia", kind: "point", verbatim: "The names of Apollo, Asklepios and Hygeia are all in the accusative case. — True", marks: 2, contextNote: "(a) 8 marks: 2 marks each" },
+    { id: "adjectives", kind: "point", verbatim: "ἁγνως and ὁσιως are adjectives. — False", marks: 2 },
+    { id: "future-tense", kind: "point", verbatim: "διατηρησω is in the future tense. — True", marks: 2 },
+    { id: "translates-as-my-life", kind: "point", verbatim: "βιον τον ἐμον translates as ‘my life’. — True", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A: Hippocratic Oath, with its glossary",
+          "pages": [
+                45
+          ],
+          "regions": [
+                {
+                      "p": 45,
+                      "r": [
+                            0.084,
+                            0.297,
+                            0.909,
+                            0.533
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Statements",
+                "title": "Statements: the table printed with Question 28(a)",
+                "pages": [
+                      45
+                ],
+                "regions": [
+                      {
+                            "p": 45,
+                            "r": [
+                                  0.138,
+                                  0.563,
+                                  0.9,
+                                  0.698
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2025, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2025-cl-q28-b", topicId: "jc-classics-8-9", additionalTopicIds: ["jc-classics-8-12"], conceptId: "jc-classics-doctors-today-still-swear-modern-version",
+    section: "Q28", questionRef: "2025 CL Q28(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nText A is from an oath by the ancient Greek doctor Hippocrates.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    questionText: "(b) Why do you think that doctors today still swear by a modern version of this ancient Greek oath? Explain your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "very-good-explanation", kind: "criterion", verbatim: "very good explanation", marks: 5, contextNote: "(b) 5 marks: banded\n5 marks: very good explanation\n3 marks: good explanation\n1 mark: explanation lacking", permittedMarks: [0,1,3,5] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A: Hippocratic Oath, with its glossary",
+          "pages": [
+                45
+          ],
+          "regions": [
+                {
+                      "p": 45,
+                      "r": [
+                            0.084,
+                            0.297,
+                            0.909,
+                            0.533
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
     year: 2025, level: "common",
     paperFileid: "JC106CLP000EV",
