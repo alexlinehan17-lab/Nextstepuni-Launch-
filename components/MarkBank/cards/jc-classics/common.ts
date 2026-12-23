@@ -5339,7 +5339,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Describe two architectural features of the building named in part (a).",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "2-correct-architectural-feature", kind: "criterion", verbatim: "2 marks each correct name of architectural feature", marks: 4, contextNote: "Name:", permittedMarks: [0,2,4], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":2,"permittedMarks":[0,2]},{"id":"feature-2","verbatim":"Feature 2","marks":2,"permittedMarks":[0,2]}] },
+    { id: "2-correct-architectural-feature", kind: "criterion", verbatim: "2 marks each correct name of architectural feature", marks: 4, permittedMarks: [0,2,4], parts: [{"id":"feature-1","verbatim":"Feature 1","marks":2,"permittedMarks":[0,2]},{"id":"feature-2","verbatim":"Feature 2","marks":2,"permittedMarks":[0,2]}] },
     { id: "3-2-accurate-points", kind: "criterion", verbatim: "3 marks – 2 accurate points about the appearance or function of the feature", marks: 6, contextNote: "Description:\n• 3 marks – 2 accurate points about the appearance or function of the feature\n• 1 marks – 1 accurate points about the appearance or function of the feature", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"description-1","verbatim":"Description 1","marks":3,"permittedMarks":[0,1,3]},{"id":"description-2","verbatim":"Description 2","marks":3,"permittedMarks":[0,1,3]}] },
     ],
   } as SecCard,
@@ -5754,7 +5754,7 @@ export const CARDS: SecCard[] = [
     questionText: "The vanity of Narcissus gives us the English word ‘narcissist’, meaning somebody who is very vain and self-obsessed. Choose two other expressions which come from other myths and explain their meaning.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "1-e-g-achilles", kind: "anyN", verbatim: "1 mark for name of each (e.g. Achilles’ heel; sword of Damocles; Pandora’s box; Herculean strength/effort; Arachnid; Echo; “Don’t fly too close to the sun”)", marks: 2, contextNote: "Expression:", openList: true, group: {"claimMax":2,"perOption":1,"options":["Achilles’ heel","sword of Damocles","Pandora’s box","Herculean strength/effort","Arachnid","Echo","“Don’t fly too close to the sun”"]} },
+    { id: "1-e-g-achilles", kind: "anyN", verbatim: "1 mark for name of each (e.g. Achilles’ heel; sword of Damocles; Pandora’s box; Herculean strength/effort; Arachnid; Echo; “Don’t fly too close to the sun”)", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Achilles’ heel","sword of Damocles","Pandora’s box","Herculean strength/effort","Arachnid","Echo","“Don’t fly too close to the sun”"]} },
     { id: "detailed-description", kind: "criterion", verbatim: "detailed description", marks: 4, contextNote: "Explanation:\n• 2 marks: detailed description\n• 1 mark: basic description\n• No marks awarded for words that do not come from an ancient Greek or Roman myth.", permittedMarks: [0,1,2,3,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
   } as SecCard,
@@ -7243,7 +7243,7 @@ export const CARDS: SecCard[] = [
     questionText: "Image A identifies two objects commonly used in education in ancient Rome. Give the names of the two objects and explain what they were used for.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "1-cera-wax-tablet", kind: "anyN", verbatim: "1 mark for each name; cera /wax tablet /tabula /wax board and stylus", marks: 2, contextNote: "Name:", group: {"claimMax":2,"perOption":1,"options":["cera /wax tablet /tabula /wax board","stylus"]} },
+    { id: "1-cera-wax-tablet", kind: "anyN", verbatim: "1 mark for each name; cera /wax tablet /tabula /wax board and stylus", marks: 2, group: {"claimMax":2,"perOption":1,"options":["cera /wax tablet /tabula /wax board","stylus"]} },
     { id: "detailed-answer", kind: "criterion", verbatim: "detailed answer", marks: 4, contextNote: "Explanation:\n• 2 marks: detailed answer\n• 1 mark: basic answer, i.e. “pen”", permittedMarks: [0,1,2,3,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
     sourceMaterial: {
@@ -7332,7 +7332,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Image A shows a diagram of a Roman domus.\n(i) Write the name and a description of room 1 and room 2 which are labelled in Image A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "1-atrium-4-formal", kind: "anyN", verbatim: "1: atrium (4 marks); formal / entrance hall (2 marks); hall (1 mark).", marks: 4, contextNote: "(b) 16 marks: 4 marks each name and each description.\nName:", group: {"claimMax":1,"perOption":4,"optionMarks":[4,2,1],"options":["atrium","formal / entrance hall","hall"]} },
+    { id: "1-atrium-4-formal", kind: "anyN", verbatim: "1: atrium (4 marks); formal / entrance hall (2 marks); hall (1 mark).", marks: 4, contextNote: "(b) 16 marks: 4 marks each name and each description.", group: {"claimMax":1,"perOption":4,"optionMarks":[4,2,1],"options":["atrium","formal / entrance hall","hall"]} },
     { id: "2-triclinium-4-dining", kind: "anyN", verbatim: "2: triclinium (4 marks); dining room/exedra (2 marks).", marks: 4, group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["triclinium","dining room/exedra"]} },
     { id: "2-details-included", kind: "criterion", verbatim: "2 details included", marks: 8, contextNote: "Description (of design and/or use):\n• 4 marks: 2 details included\n• 2 marks: 1 detail included", permittedMarks: [0,2,4,6,8], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],
@@ -7368,7 +7368,7 @@ export const CARDS: SecCard[] = [
     questionText: "(b) Image B shows a diagram of a Greek oikos.\n(ii) Write the name and a description of room 1 and room 2 which are labelled in Image B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "1-gynaceum-4-womens", kind: "anyN", verbatim: "1: gynaceum (4 marks); women’s quarters (2 marks).", marks: 4, contextNote: "(b) 16 marks: 4 marks each name and each description.\nName:", group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["gynaceum","women’s quarters"]} },
+    { id: "1-gynaceum-4-womens", kind: "anyN", verbatim: "1: gynaceum (4 marks); women’s quarters (2 marks).", marks: 4, contextNote: "(b) 16 marks: 4 marks each name and each description.", group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["gynaceum","women’s quarters"]} },
     { id: "2-andron-4-mens", kind: "anyN", verbatim: "2: andron (4 marks); men’s quarter (2 marks).", marks: 4, group: {"claimMax":1,"perOption":4,"optionMarks":[4,2],"options":["andron","men’s quarter"]} },
     { id: "2-details-included", kind: "criterion", verbatim: "2 details included", marks: 8, contextNote: "Description (of design and/or use):\n• 4 marks: 2 details included\n• 2 marks: 1 detail included", permittedMarks: [0,2,4,6,8], parts: [{"id":"description-1","verbatim":"Description 1","marks":4,"permittedMarks":[0,2,4]},{"id":"description-2","verbatim":"Description 2","marks":4,"permittedMarks":[0,2,4]}] },
     ],

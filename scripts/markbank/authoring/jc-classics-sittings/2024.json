@@ -1089,10 +1089,7 @@
        "Echo",
        "“Don’t fly too close to the sun”"
       ]
-     },
-     "contextNote": [
-      "Expression:"
-     ]
+     }
     },
     {
      "kind": "criterion",
@@ -1397,10 +1394,7 @@
        "cera /wax tablet /tabula /wax board",
        "stylus"
       ]
-     },
-     "contextNote": [
-      "Name:"
-     ]
+     }
     },
     {
      "kind": "criterion",
@@ -1613,8 +1607,7 @@
       ]
      },
      "contextNote": [
-      "(b) 16 marks: 4 marks each name and each description.",
-      "Name:"
+      "(b) 16 marks: 4 marks each name and each description."
      ]
     },
     {
@@ -1692,8 +1685,7 @@
       ]
      },
      "contextNote": [
-      "(b) 16 marks: 4 marks each name and each description.",
-      "Name:"
+      "(b) 16 marks: 4 marks each name and each description."
      ]
     },
     {
@@ -2361,9 +2353,6 @@
      "steps": [
       0,
       2
-     ],
-     "contextNote": [
-      "Name:"
      ],
      "slide": [
       2,

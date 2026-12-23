@@ -12241,7 +12241,6 @@
     "kind": "criterion",
     "verbatim": "2 marks each correct name of architectural feature",
     "marks": 4,
-    "contextNote": "Name:",
     "permittedMarks": [
      0,
      2,
@@ -13248,8 +13247,7 @@
       "Echo",
       "“Don’t fly too close to the sun”"
      ]
-    },
-    "contextNote": "Expression:"
+    }
    },
    {
     "id": "detailed-description",
@@ -16341,8 +16339,7 @@
       "cera /wax tablet /tabula /wax board",
       "stylus"
      ]
-    },
-    "contextNote": "Name:"
+    }
    },
    {
     "id": "detailed-answer",
@@ -16665,7 +16662,7 @@
       "hall"
      ]
     },
-    "contextNote": "(b) 16 marks: 4 marks each name and each description.\nName:"
+    "contextNote": "(b) 16 marks: 4 marks each name and each description."
    },
    {
     "id": "2-triclinium-4-dining",
@@ -16792,7 +16789,7 @@
       "women’s quarters"
      ]
     },
-    "contextNote": "(b) 16 marks: 4 marks each name and each description.\nName:"
+    "contextNote": "(b) 16 marks: 4 marks each name and each description."
    },
    {
     "id": "2-andron-4-mens",

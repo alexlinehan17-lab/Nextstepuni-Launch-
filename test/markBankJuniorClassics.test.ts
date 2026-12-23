@@ -148,6 +148,15 @@ describe('Junior Cycle Classics deck', () => {
     expect(abbreviating.filter(card => sectionOf(card) !== 'C').map(card => card.id)).toEqual([]);
   });
 
+  // A scheme layout label ("Name:", "Description:") heads the points under it; left at the end of a note it labels
+  // nothing (desk, 23 Dec: 2024 Q4(e) and Q6(b)(ii) ended in a lone "Name:").
+  it('no scheme note ends in a label with nothing after it', () => {
+    const dangling = authored.flatMap(card => card.rows
+      .filter(row => /(?:^|\n)[A-Z][A-Za-z /]{1,25}:\s*$/.test((row as { contextNote?: string }).contextNote ?? ''))
+      .map(row => `${card.id} ${row.verbatim.slice(0, 30)}`));
+    expect(dangling).toEqual([]);
+  });
+
   // The paper letters its true-or-false lines itself (2026 Q24), and the scheme pays 2 for the first right and 1 for
   // each other: one set with falling steps, whichever lines are right, never a fixed mark per line.
   it('a true-or-false set pays its steps in falling order, whichever statements are right', () => {
