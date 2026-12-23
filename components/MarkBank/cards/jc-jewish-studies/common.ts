@@ -3855,9 +3855,9 @@ export const CARDS: SecCard[] = [
                       "p": 3,
                       "r": [
                             0.121,
-                            0.311,
+                            0.315,
                             0.85,
-                            0.382
+                            0.38
                       ]
                 }
           ],
@@ -5084,9 +5084,17 @@ export const CARDS: SecCard[] = [
                             "p": 23,
                             "r": [
                                   0.161,
-                                  0.485,
+                                  0.48,
                                   0.816,
                                   0.792
+                            ],
+                            "h": [
+                                  [
+                                        0.161,
+                                        0.48,
+                                        0.816,
+                                        0.489
+                                  ]
                             ]
                       }
                 ],
@@ -5234,7 +5242,7 @@ export const CARDS: SecCard[] = [
     questionText: "Particular places have importance for the members of a Jewish community.\nBelow is a drawing of some religious objects that can be found inside a synagogue.\nMatch the letters of the objects labelled in the above drawing to their correct names listed in the table below. One object has been matched to its correct name as an example for you.",
     tariffModel: {"kind":"fixed"}, totalMarks: 16,
     rows: [
-    { id: "e-bimah-1", kind: "point", verbatim: "E Bimah", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the importance of places and religious items in a Jewish community by accurately matching the letters B, C, D, E and items indicated in the table shown – Religious Objects Name (Write the letter below for each object given above) E Bimah C Holy Ark B Menorah A Ten Commandments D Torah Scrolls" },
+    { id: "e-bimah-1", kind: "point", verbatim: "E Bimah", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the importance of places and religious items in a Jewish community by accurately matching the letters B, C, D, E and items indicated in the table shown" },
     { id: "c-holy-ark-2", kind: "point", verbatim: "C Holy Ark", marks: 4 },
     { id: "b-menorah-3", kind: "point", verbatim: "B Menorah", marks: 4 },
     { id: "d-torah-scrolls-4", kind: "point", verbatim: "D Torah Scrolls", marks: 4 },
@@ -5779,7 +5787,7 @@ export const CARDS: SecCard[] = [
     questionText: "Match the words listed in the box above with the correct description, in the table below, of different roles that people had during the Holocaust (Shoah). One word has been matched to its correct description as an example for you.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "bystanders-people-who-present-1", kind: "point", verbatim: "Bystanders People who were present when the Nazis harmed others but did nothing to stop others being harmed etc.", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show an understanding of the key words listed by accurately matching each word, given in the question, to the meaning it has in relation to the roles people played in the persecution of Jewish people during the Holocaust (Shoah) e.g. Roles people had during the Descriptions Holocaust (Shoah) Bystanders People who were present when the Nazis harmed others but did nothing to stop others being harmed etc. Perpetrators People who showed no respect for the rights of others, harmed others or committed crimes etc. Resisters People who refused to allow the Nazis harm themselves or others and took action to prevent harm being done etc." },
+    { id: "bystanders-people-who-present-1", kind: "point", verbatim: "Bystanders People who were present when the Nazis harmed others but did nothing to stop others being harmed etc.", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show an understanding of the key words listed by accurately matching each word, given in the question, to the meaning it has in relation to the roles people played in the persecution of Jewish people during the Holocaust (Shoah) e.g." },
     { id: "perpetrators-people-who-showed-2", kind: "point", verbatim: "Perpetrators People who showed no respect for the rights of others, harmed others or committed crimes etc.", marks: 4 },
     ],
     sourceMaterial: {
@@ -6534,7 +6542,7 @@ export const CARDS: SecCard[] = [
                       "p": 11,
                       "r": [
                             0.131,
-                            0.211,
+                            0.213,
                             0.388,
                             0.887
                       ]

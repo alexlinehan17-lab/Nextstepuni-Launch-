@@ -643,8 +643,15 @@ def answer_rows(spec, part):
     "split":  the scheme's own table or list after spec["after"], cell by cell (split_items);
     "oneOf":  any one of the scheme's examples, its bullets, the list after its "e.g." or its split list (split_items),
               earns the part's marks;
-    "match":  any of the scheme's bullets, as many as the part has answers (Religious Education's matching)."""
-    context = [x for x in [part['criteriaHead'], part['criteria']] + part['notes'] if x]
+    "match":  any of the scheme's bullets, as many as the part has answers (Religious Education's matching).
+    spec["contextUntil"]: the criteria shown with the answers stop after these words, when what follows is the scheme's
+    own example table read across its columns (2022 2(a) and 4(b)): the rows carry that table's answers cell by cell."""
+    criteria = part['criteria']
+    if spec.get('contextUntil'):
+        if (criteria or '').count(spec['contextUntil']) != 1:
+            raise ValueError(f'part {part["key"]}: {spec["contextUntil"]!r} is not in its criteria once')
+        criteria = criteria.split(spec['contextUntil'], 1)[0] + spec['contextUntil']
+    context = [x for x in [part['criteriaHead'], criteria] + part['notes'] if x]
     kind = spec.get('answers') or ('match' if spec.get('match') else 'points')
     each, n = part['marks'], part['times']
     if kind in ('match', 'oneOf'):

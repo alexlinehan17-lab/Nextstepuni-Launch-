@@ -381,6 +381,7 @@
    ],
    "answers": "split",
    "after": "(Write the letter below for each object given above)",
+   "contextUntil": "items indicated in the table shown",
    "split": "letters",
    "example": "A Ten Commandments"
   },
@@ -514,6 +515,7 @@
    ],
    "answers": "split",
    "after": "Descriptions Holocaust (Shoah)",
+   "contextUntil": "during the Holocaust (Shoah) e.g.",
    "split": "etc",
    "example": "Resisters",
    "also": [
