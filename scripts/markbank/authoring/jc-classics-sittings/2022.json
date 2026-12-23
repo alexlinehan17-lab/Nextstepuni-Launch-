@@ -344,6 +344,316 @@
    "schemeTotal": 40,
    "intro": [],
    "sources": {}
+  },
+  "17": {
+   "schemeTotal": 16,
+   "intro": [],
+   "sources": {}
+  },
+  "18": {
+   "schemeTotal": 8,
+   "intro": [],
+   "sources": {
+    "diagram": {
+     "kind": "source-illustration",
+     "label": "Diagram",
+     "title": "The diagram: scribere (to write) in the central circle, with transcribe given as the example and two definitions to complete",
+     "p": 26,
+     "box": [
+      56,
+      140,
+      525,
+      406
+     ]
+    },
+    "box1": {
+     "kind": "source-table",
+     "label": "Box 1",
+     "title": "Box 1: the Latin number words and their meanings",
+     "p": 26,
+     "box": [
+      56,
+      492,
+      540,
+      560
+     ],
+     "inline": true
+    }
+   }
+  },
+  "19": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "pictures": {
+     "kind": "source-illustration",
+     "label": "Pictures 1–5",
+     "title": "The five numbered pictures",
+     "p": 27,
+     "box": [
+      58,
+      136,
+      530,
+      432
+     ]
+    },
+    "descriptions": {
+     "kind": "source-table",
+     "label": "Descriptions",
+     "title": "The five Latin descriptions, with a box beside each",
+     "p": 27,
+     "box": [
+      55,
+      458,
+      541,
+      732
+     ],
+     "inline": true
+    }
+   }
+  },
+  "20": {
+   "schemeTotal": 20,
+   "intro": [
+    "The following sentences describe life in the Roman army."
+   ],
+   "sources": {}
+  },
+  "21": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {
+    "items": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The five sentences of Question 21, with the words to translate in bold and the three translations offered for each",
+     "boxes": [
+      [
+       29,
+       [
+        55,
+        133,
+        380,
+        222
+       ]
+      ],
+      [
+       29,
+       [
+        55,
+        255,
+        380,
+        345
+       ]
+      ],
+      [
+       29,
+       [
+        55,
+        371,
+        380,
+        460
+       ]
+      ],
+      [
+       29,
+       [
+        55,
+        497,
+        380,
+        586
+       ]
+      ],
+      [
+       29,
+       [
+        55,
+        612,
+        380,
+        702
+       ]
+      ]
+     ],
+     "inline": true
+    }
+   }
+  },
+  "22": {
+   "schemeTotal": 40,
+   "intro": [
+    "Read the following passage carefully and answer the questions below in English. All underlined words are listed alphabetically in the vocabulary glossary below.",
+    "In this adapted passage from Pliny the Younger, the writer tells a story about a friendly dolphin in the African colony of Hippo."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "Pliny the Younger, adapted: the dolphin of Hippo, with its vocabulary glossary",
+     "p": 30,
+     "box": [
+      54,
+      283,
+      545,
+      680
+     ]
+    }
+   }
+  },
+  "23": {
+   "schemeTotal": 38,
+   "intro": [],
+   "sources": {
+    "lyre": {
+     "kind": "source-illustration",
+     "label": "Picture",
+     "title": "A lyre",
+     "p": 32,
+     "box": [
+      216,
+      229,
+      371,
+      399
+     ]
+    },
+    "items": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The four sentences of part (a), with the words in bold and the three answers offered for each",
+     "boxes": [
+      [
+       32,
+       [
+        55,
+        453,
+        420,
+        542
+       ]
+      ],
+      [
+       32,
+       [
+        55,
+        551,
+        500,
+        640
+       ]
+      ],
+      [
+       32,
+       [
+        55,
+        650,
+        545,
+        743
+       ]
+      ],
+      [
+       33,
+       [
+        80,
+        55,
+        545,
+        145
+       ]
+      ]
+     ],
+     "inline": true
+    },
+    "passage": {
+     "kind": "source-text",
+     "label": "Text",
+     "title": "The text to translate: Apollo and Mercury, with its vocabulary glossary",
+     "p": 33,
+     "box": [
+      54,
+      358,
+      545,
+      546
+     ]
+    }
+   }
+  },
+  "24": {
+   "schemeTotal": 18,
+   "intro": [],
+   "sources": {
+    "mosaicA": {
+     "kind": "source-illustration",
+     "label": "Mosaic A",
+     "title": "Mosaic A, with a pair of sandals",
+     "p": 34,
+     "box": [
+      238,
+      126,
+      368,
+      244
+     ]
+    },
+    "textA": {
+     "kind": "source-text",
+     "label": "Mosaic A",
+     "title": "The words of Mosaic A, with their glossary",
+     "p": 34,
+     "box": [
+      174,
+      249,
+      412,
+      315
+     ],
+     "inline": true
+    },
+    "textB": {
+     "kind": "source-text",
+     "label": "Graffito B",
+     "title": "The words of Graffito B, with their glossary",
+     "p": 34,
+     "box": [
+      180,
+      555,
+      418,
+      652
+     ],
+     "inline": true
+    },
+    "graffitoC": {
+     "kind": "source-illustration",
+     "label": "Graffito C",
+     "title": "Graffito C on the wall outside the inn of Sittius, beside a photograph of the inn",
+     "p": 35,
+     "box": [
+      82,
+      84,
+      511,
+      230
+     ]
+    },
+    "textC": {
+     "kind": "source-text",
+     "label": "Graffito C",
+     "title": "The words of Graffito C, with their glossary",
+     "p": 35,
+     "box": [
+      166,
+      231,
+      455,
+      344
+     ],
+     "inline": true
+    },
+    "textD": {
+     "kind": "source-text",
+     "label": "Extract D",
+     "title": "Extract D, with its glossary",
+     "p": 35,
+     "box": [
+      158,
+      577,
+      430,
+      678
+     ],
+     "inline": true
+    }
+   }
   }
  },
  "cards": [
@@ -1921,6 +2231,1129 @@
       "0 marks: Answers on a building/structure that is not from ancient Rome",
       "- Answers on aqueducts in general (shown in this section of paper)",
       "- Not attempted"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-classics-8-1",
+   "also": [
+    "jc-classics-8-16"
+   ],
+   "matching": [
+    "(a) something which happens yearly",
+    "(b) actors in a theatre",
+    "(c) arriving on land",
+    "(d) how luck favours brave people"
+   ],
+   "text": [
+    "Match the following Latin phrases with the situations they describe by placing a tick (✓) in the correct box. Tick one box only in each case.",
+    "(a) per annum",
+    "something which happens weekly; something which happens yearly; something which happens daily.",
+    "(b) drāmatis persōnae",
+    "soldiers on a battlefield; gladiators in an amphitheatre; actors in a theatre.",
+    "(c) terra firma",
+    "arriving on land; launching into the air; going out to sea.",
+    "(d) fortūna favet fortibus",
+    "how luck favours brave people; how luck favours cautious people; how luck favours people in their forties."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "per annum — something which happens yearly",
+     "marks": 4,
+     "contextNote": [
+      "Question 17: 16 Marks (4 x 4). Four marks each."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "drāmatis persōnae — actors in a theatre",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "terra firma — arriving on land",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "fortūna favet fortibus — how luck favours brave people",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "diagram"
+   ],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-classics-8-16",
+   "text": [
+    "Using the definition provided, complete the diagram below with English words derived from the Latin verb inside the central circle. An example is given."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "to write into/onto: inscribe",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "Question 18: 8 Marks (4 x 2)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "to write about: describe",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "box1"
+   ],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-classics-8-16",
+   "also": [
+    "jc-classics-8-1"
+   ],
+   "text": [
+    "(b) Complete the following questions using the Latin words in Box 1.",
+    "Choose one Latin word from Box 1 and write down one English word that derives from it.",
+    "Choose a different Latin word from Box 1 and write down one English word that derives from it."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Relevant English derivative 1",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "- Latin words are not marked, but instead used to verify if English word is correct derivation."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Relevant English derivative 2",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 19,
+   "parts": [
+    ""
+   ],
+   "sources": [
+    "pictures",
+    "descriptions"
+   ],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-classics-8-2",
+   "also": [
+    "jc-classics-8-9"
+   ],
+   "matching": "5, 4, 1, 2, 3",
+   "text": [
+    "Match the pictures to the descriptions below. Write the number of the picture in the box beside its description."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "quattuor equī imperātōrem per viās urbis portant. imperātor togam purpuream habet. — 5",
+     "marks": 4,
+     "contextNote": [
+      "Question 19: 20 Marks (5 x 4). Four marks each."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "flammae urbem Rōmae dēlent dum imperātor cantat et mūsicam facit. — 4",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "omnēs nōs audīre possunt. cantāmus et mūsicam facimus. — 1",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "necesse est mihi et quīnque fēminīs aliīs custōdīre flammam Vestae. haec flamma est in templō deae. — 2",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "equī aurīgās in Circō Maximō trahunt. virī spectant et clāmant dum aurīga ē currū cadit. — 3",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 20,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-classics-8-8",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "matching": [
+    "(a) duxit",
+    "(b) captivos",
+    "(c) hostium",
+    "(d) fortes",
+    "(e) defendere"
+   ],
+   "text": [
+    "In each sentence, pick the correct option to fill the blank space by putting a tick (✓) in the correct box. Tick one box only in each case. Do not write the answer in the blank space.",
+    "(a) imperātor cōpiās trāns flūmen ___________.",
+    "dūxistī; dūxit; dūxērunt.",
+    "(b) Rōmānī ___________ per viās trāxērunt.",
+    "captīvus; captīvīs; captīvōs.",
+    "(c) mīlitēs flammās in mūrōs ___________ mīserunt.",
+    "hostium; hostem; hostī.",
+    "(d) virī _______________ auxilium dabant.",
+    "fortēs; fortis; fortia.",
+    "(e) mīlitēs scūtīs sē _____________ poterant.",
+    "dēfendō; dēfendere; dēfendērunt."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "imperātor cōpiās trāns flūmen ___________. — duxit",
+     "marks": 4,
+     "contextNote": [
+      "Question 20: 20 Marks (5 x 4). Four marks each."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Rōmānī ___________ per viās trāxērunt. — captivos",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "mīlitēs flammās in mūrōs___________mīserunt. — hostium",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "virī _______________ auxilium dabant. — fortes",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "mīlitēs scūtīs sē _____________ poterant. — defendere",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 21,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [
+    "items"
+   ],
+   "schemePages": [
+    21
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-11"
+   ],
+   "matching": [
+    "(a) three heads of the dog",
+    "(b) more beautiful than the other goddesses",
+    "(c) whom the gladiators were pleasing",
+    "(d) the citizens hurried happily",
+    "(e) bread and money to the clients"
+   ],
+   "text": [
+    "Choose the correct translation of the words in bold in each of the sentences below by placing a tick (✓) in the appropriate box. Tick one box only in each case."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "tria capita canis omnēs terrent. — three heads of the dog",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "Question 21: 20 Marks (5 x 4).",
+      "- Four marks for each fully correct answer.",
+      "- Two marks for each partially correct answer.",
+      "(a) the heads of the three dogs"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Paris dīxit Venerem pulchriōrem esse quam cēterās deās. — more beautiful than the other goddesses",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "- Two marks for each partially correct answer.",
+      "(b) more beautiful than the other gods"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "spectātōrēs, quōs gladiātōrēs dēlectābant, plausērunt. — whom the gladiators were pleasing",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "- Two marks for each partially correct answer.",
+      "(c) whom the gladiators are pleasing"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "cīvēs ad amphitheātrum laetē festīnāvērunt. — the citizens hurried happily",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "- Two marks for each partially correct answer.",
+      "(d) the happy citizens hurried"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "senātor pānem et pecūniam clientibus trādidit. — bread and money to the clients",
+     "marks": 4,
+     "steps": [
+      0,
+      2,
+      4
+     ],
+     "contextNote": [
+      "- Two marks for each partially correct answer.",
+      "(e) bread and money to the client"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(a) Where is the colony of Hippo located?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "In Africa / near the sea",
+     "marks": 4,
+     "slide": [
+      4
+     ],
+     "contextNote": [
+      "Question 22: 40 Marks (10 x 4). Four marks each.",
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "also": [
+    "jc-classics-8-2"
+   ],
+   "text": [
+    "(b) Give two reasons why all the citizens love to go to the lake."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Any two of these points",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "to fish",
+       "to swim",
+       "to sail",
+       "to have contests"
+      ]
+     },
+     "contextNote": [
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(c) The boys used to have contests every day. Explain how they chose the winner of these contests."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The boy who swims farthest from the land.",
+     "marks": 4,
+     "slide": [
+      4
+     ],
+     "contextNote": [
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "also": [
+    "jc-classics-8-2"
+   ],
+   "text": [
+    "(d) In what way was one boy different from the others?"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Any one of these points:",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "options": [
+       "He was braver",
+       "a dolphin appeared to him."
+      ]
+     },
+     "contextNote": [
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(e) What did the dolphin do when he first appeared to the boy?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The dolphin began to swim in front of the boy.",
+     "marks": 4,
+     "slide": [
+      4
+     ],
+     "contextNote": [
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "f"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(f) What did the dolphin finally do?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The dolphin carried the boy to the shore.",
+     "marks": 4,
+     "slide": [
+      4
+     ],
+     "contextNote": [
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "g"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "also": [
+    "jc-classics-8-2"
+   ],
+   "text": [
+    "(g) Why did a great crowd rush to the shore on the next day?"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Any one of these points:",
+     "group": {
+      "claimMax": 1,
+      "perOption": 4,
+      "options": [
+       "They wanted to see the animal",
+       "rumour spread about the dolphin."
+      ]
+     },
+     "contextNote": [
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "h"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(h) What did the boy do when the dolphin returned on the next day?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "He fled with the others.",
+     "marks": 4,
+     "slide": [
+      4
+     ],
+     "contextNote": [
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "i"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(i) What did the citizens say the dolphin was doing when they saw him playing in the water?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The dolphin was inviting the boy into the water.",
+     "marks": 4,
+     "slide": [
+      4
+     ],
+     "contextNote": [
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 22,
+   "parts": [
+    "j"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-3",
+   "text": [
+    "(j) What two things did the citizens finally do after the dolphin had returned many days in a row?"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "They entered the water and played with the dolphin.",
+     "marks": 4,
+     "slide": [
+      4
+     ],
+     "contextNote": [
+      "- Candidates will not be penalised for including additional incorrect information",
+      "- Candidates may be awarded partial credit for answers that include:",
+      "- Relevant information based on their understanding of individual words/ phrases",
+      "- Relevant information based on their general understanding of the passage",
+      "Indicative answers"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 23,
+   "parts": [
+    "a-i",
+    "a-ii",
+    "a-iii",
+    "a-iv"
+   ],
+   "sources": [
+    "lyre",
+    "items"
+   ],
+   "schemePages": [
+    22
+   ],
+   "topic": "jc-classics-8-11",
+   "also": [
+    "jc-classics-8-8"
+   ],
+   "intro": [
+    "The god Phoebus Apollo watches from the sky as Mercury makes the first lyre. A lyre is a stringed musical instrument like the one in the picture above."
+   ],
+   "matching": [
+    "(a) ablative",
+    "(b) perfect",
+    "(c) placed strings across the tortoise shell",
+    "(d) superlative adjective"
+   ],
+   "text": [
+    "(a) Choose the correct grammatical description or translation of the words in bold below by placing a tick (✓) in the appropriate box. Sentences i – iv are repeated in part b of this question. Tick one box only in each case."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Phoebus Apollō parvum deum Mercurium ex caelō spectābat. — ablative",
+     "marks": 2,
+     "contextNote": [
+      "Question 23 (a): 8 Marks (4 x 2). Two marks each."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "in silvā parvus deus testūdinem vīdit, celeriter eam necāvit; testam servāvit. — perfect",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Mercurius trāns testam chordās posuit et mūsicam grātam fēcit. — placed strings across the tortoise shell",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Apollō mūsicam audīvit et ad terram volāvit; dīxit Mercuriō, “lyra tua est pulcherrima!” — superlative adjective",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 23,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    22,
+    26
+   ],
+   "topic": "jc-classics-8-5",
+   "intro": [],
+   "text": [
+    "(b) Translate the text below. All underlined words are listed alphabetically in the vocabulary glossary below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Phoebus…spectabat.",
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "contextNote": [
+      "Question 23 (b): 30 Marks",
+      "- Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "- Award full marks per sentence when at least synonymous with overall meaning.",
+      "- Award marks per word when translation is at least synonymous.",
+      "- Award partial marks per word when there is one minor error.",
+      "- Award 0 marks per word for more than two minor errors or one major error.",
+      "- Award 0 marks per significant word that has been omitted from the translation.",
+      "- See Appendix A for examples of minor and major errors.",
+      "Appendix A: Examples of minor and major errors in Translation.",
+      "Translation of Latin into English/Irish",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive and ablative cases",
+      "meaning/definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/definition of word"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "in… servavit.",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Mercurius… volavit;",
+     "marks": 8,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "dixit… pulcherrima!",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Apollo… dabo.”",
+     "marks": 9,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "q": 24,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "mosaicA",
+    "textA"
+   ],
+   "schemePages": [
+    23,
+    26
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-9"
+   ],
+   "text": [
+    "(a) Mosaic A was found at the entrance to a villa in Thamugadi in the Roman province of Africa. The villa may have had its own private bath as seen from the sandals in the picture. Write a translation of it below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "bene lava",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "Question 24 (18 Marks)",
+      "- Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "- Award full marks per sentence when at least synonymous with overall meaning.",
+      "- Award marks per word/phrase when translation is at least synonymous.",
+      "- Award partial marks per word/phrase when there is one minor error.",
+      "- Award 0 marks per word/phrase for more than two minor errors or one major error.",
+      "- Award 0 marks per significant word/phrase that has been omitted from the translation.",
+      "- See Appendix A for examples of minor and major errors.",
+      "Appendix A: Examples of minor and major errors in Translation.",
+      "Translation of Latin into English/Irish",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive and ablative cases",
+      "meaning/definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/definition of word"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 24,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "textB"
+   ],
+   "schemePages": [
+    23,
+    26
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-9"
+   ],
+   "text": [
+    "(b) Graffito B was found in Pompeii; it was perhaps written by one of the town’s many bakers. Write a translation of it below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "XIII Kalendas Maias panem feci",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "- Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "- Award full marks per sentence when at least synonymous with overall meaning.",
+      "- Award marks per word/phrase when translation is at least synonymous.",
+      "- Award partial marks per word/phrase when there is one minor error.",
+      "- Award 0 marks per word/phrase for more than two minor errors or one major error.",
+      "- Award 0 marks per significant word/phrase that has been omitted from the translation.",
+      "- See Appendix A for examples of minor and major errors.",
+      "Appendix A: Examples of minor and major errors in Translation.",
+      "Translation of Latin into English/Irish",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive and ablative cases",
+      "meaning/definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/definition of word"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 24,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "graffitoC",
+    "textC"
+   ],
+   "schemePages": [
+    23,
+    26
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-9"
+   ],
+   "text": [
+    "(c) Graffito C was found on a wall outside the inn of Sittius in Pompeii. Write a translation of it below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "hospitium hic locatur, triclinium cum tribus lectis",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "contextNote": [
+      "- Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "- Award full marks per sentence when at least synonymous with overall meaning.",
+      "- Award marks per word/phrase when translation is at least synonymous.",
+      "- Award partial marks per word/phrase when there is one minor error.",
+      "- Award 0 marks per word/phrase for more than two minor errors or one major error.",
+      "- Award 0 marks per significant word/phrase that has been omitted from the translation.",
+      "- See Appendix A for examples of minor and major errors.",
+      "Appendix A: Examples of minor and major errors in Translation.",
+      "Translation of Latin into English/Irish",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive and ablative cases",
+      "meaning/definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/definition of word"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 24,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "textD"
+   ],
+   "schemePages": [
+    23,
+    26
+   ],
+   "topic": "jc-classics-8-5",
+   "also": [
+    "jc-classics-8-4"
+   ],
+   "text": [
+    "(d) Extract D is taken from a poem by the Roman writer Ovid. In this poem he tells the myth of the father and son Daedalus and Icarus. In the extract Daedalus is searching the water for his son. Write a translation of it below."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "at pater infelix, nec iam pater ‘Icare’ dixit, ‘Icare’ dixit, ‘ubi es?’",
+     "marks": 7,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "contextNote": [
+      "- Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.",
+      "- Award full marks per sentence when at least synonymous with overall meaning.",
+      "- Award marks per word/phrase when translation is at least synonymous.",
+      "- Award partial marks per word/phrase when there is one minor error.",
+      "- Award 0 marks per word/phrase for more than two minor errors or one major error.",
+      "- Award 0 marks per significant word/phrase that has been omitted from the translation.",
+      "- See Appendix A for examples of minor and major errors.",
+      "Appendix A: Examples of minor and major errors in Translation.",
+      "Translation of Latin into English/Irish",
+      "Examples of a ‘minor error’:",
+      "- when translation indicates incomplete understanding of:",
+      "tense, mood, or subject of verb",
+      "case or number of a noun",
+      "adjective agreement or degree (e.g. comparative instead of superlative)",
+      "number, person or gender of pronoun (e.g. him instead of it)",
+      "relationship between subject and object of verb",
+      "translation of dative, genitive and ablative cases",
+      "meaning/definition of word",
+      "Example of a ‘major error’:",
+      "- when translation indicates insufficient understanding of:",
+      "meaning/definition of word"
      ]
     }
    ]
