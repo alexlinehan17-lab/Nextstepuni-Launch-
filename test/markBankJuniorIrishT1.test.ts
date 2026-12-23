@@ -108,6 +108,17 @@ describe('Junior Cycle Irish T1', () => {
     expect(byId('jc-irish-t1-2026-ol-q8-a').questionChoices).toEqual(['Anuraidh', 'Le linn ré an Ghorta Mhóir', 'Sa bhliain 2007']);
   });
 
+  it('prints in the question every statement or sentence a tick or circle answer is about', () => {
+    // A row's note names the printed statement it marks; the student must see that statement before the reveal.
+    const ticks = all.filter(card => ((card.rows ?? []) as { contextNote?: string }[]).some(row => /^(\(\w+\)|\d+\.) /.test(row.contextNote ?? '')));
+    expect(ticks.map(card => card.id).sort()).toEqual(['jc-irish-t1-2026-hl-q4-a', 'jc-irish-t1-2026-hl-q6-a', 'jc-irish-t1-2026-ol-q4-a', 'jc-irish-t1-2026-ol-q9-a']);
+    for (const card of ticks) {
+      for (const row of card.rows as { contextNote?: string }[]) {
+        if (row.contextNote) expect(card.questionText, card.id).toContain(row.contextNote);
+      }
+    }
+  });
+
   it('draws on the card the picture a question asks about', () => {
     expect(Object.keys(PICTURES.cards)).toEqual(['jc-irish-t1-2026-hl-q8']);
     expect(PICTURES.cuts).toEqual([]);

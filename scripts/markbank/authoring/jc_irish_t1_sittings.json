@@ -134,7 +134,10 @@
     "stem": "Léigh an sliocht seo a leanas agus freagair na ceisteanna ar fad a ghabhann leis.",
     "question": [
      "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas. (Alt 1)",
-     "Cuir tic (✓) sa bhosca ceart."
+     "Cuir tic (✓) sa bhosca ceart.",
+     "(i) Is é dearcadh Ghlúin Z ar an saol atá le fáil sa tsraith theilifíse seo.",
+     "(ii) D’fhás Glúin Z aníos sula raibh an teicneolaíocht go forleathan sa domhan.",
+     "(iii) Ní fhaighimid mórán léargais ar an todhchaí ó Ghlúin Z."
     ],
     "rows": [
      {
@@ -434,7 +437,12 @@
     "stem": "Oíche Chultúir – imeachtaí ar siúl ó cheann ceann na tíre",
     "question": [
      "I ngach ceann de na habairtí thíos tá trí fhocal i gcló trom. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart. Tá (1) déanta mar shampla duit.",
-     "1. Bhí Oíche Chultúir na bliana / bhliana / bliain 2025 ar siúl ar an 19 Meán Fómhair 2025."
+     "1. Bhí Oíche Chultúir na bliana / bhliana / bliain 2025 ar siúl ar an 19 Meán Fómhair 2025.",
+     "2. Tá Oíche Chultúir os cionn 20 bliain ar an fód / fóid / bhfód anois.",
+     "3. Is / An / Tá ócáid náisiúnta í ina gceiliúrtar saibhreas agus éagsúlacht an chultúir in Éirinn.",
+     "4. Cuirtear an-chuid imeachtaí ar bun ar fud na tír / tíre / tíortha gach bliain.",
+     "5. D’fhreastail / Freastal / Freastalaíodh suas le 1.2 milliún duine ar imeachtaí Oíche Chultúir anuraidh.",
+     "6. Bhí / Bíonn / Beidh an-éagsúlacht sna himeachtaí Gaeilge a bhíonn ar siúl mar chuid d’Oíche Chultúir gach bliain."
     ],
     "rows": [
      {
@@ -825,7 +833,12 @@
     "stem": "Déan staidéar ar an bpóstaer thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
     "question": [
      "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas.",
-     "Cuir tic (✓) sa bhosca ceart."
+     "Cuir tic (✓) sa bhosca ceart.",
+     "(i) Beidh Fleadh Cheoil na hÉireann ar siúl i mBéal Feirste.",
+     "(ii) Tá rogha ann an fheadóg mhór a sheinm sna comórtais cheoil.",
+     "(iii) Is féidir páirt a ghlacadh i gcomórtais trí Ghaeilge ag an bhFleadh.",
+     "(iv) Ní bheidh comórtas scéalaíochta ar siúl ag an bhFleadh i mBéal Feirste.",
+     "(v) Ní bheidh TG4 ag craoladh beo ón bhFleadh."
     ],
     "rows": [
      {
@@ -1359,7 +1372,12 @@
      [
       "1. Rugadh Catherine Connolly ar an taobh thiar de chathair /",
       "gcathair / cathair na Gaillimhe sa bhliain 1957."
-     ]
+     ],
+     "2. Rugadh a seanathair in Inis Bearachain i / sa / ina gConamara agus iascaire a bhí ann.",
+     "3. Bhain / mBain / Bain Catherine Connolly céim amach sa tsíceolaíocht in Ollscoil na Gaillimhe.",
+     "5. Toghadh Catherine ina Teachta Dála den chéad uair sa bliain / mbliana / bhliain 2016.",
+     "6. Bhí Catherine Connolly ar dhuine de na daoine is mór / mó / móire a labhair Gaeilge sa Dáil.",
+     "6. Is í Catherine Connolly an 10ú huachtarán ar hÉirinn / Éireann / Éirinn anois."
     ],
     "rows": [
      {

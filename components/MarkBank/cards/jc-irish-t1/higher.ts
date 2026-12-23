@@ -35,7 +35,7 @@ export const CARDS: SecCard[] = [
     id: "jc-irish-t1-2026-hl-q4-a", topicId: "jc-irish-t1-5-9", conceptId: "jc-irish-t1-cuir-iul-fior-breagach-habairti-leanas",
     section: "B", questionRef: "2026 HL Q4(a)",
     stem: "Léigh an sliocht seo a leanas agus freagair na ceisteanna ar fad a ghabhann leis.",
-    questionText: "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas. (Alt 1)\nCuir tic (✓) sa bhosca ceart.",
+    questionText: "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas. (Alt 1)\nCuir tic (✓) sa bhosca ceart.\n(i) Is é dearcadh Ghlúin Z ar an saol atá le fáil sa tsraith theilifíse seo.\n(ii) D’fhás Glúin Z aníos sula raibh an teicneolaíocht go forleathan sa domhan.\n(iii) Ní fhaighimid mórán léargais ar an todhchaí ó Ghlúin Z.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
     { id: "q4-a-1", kind: "point", verbatim: "Fíor", marks: 4, contextNote: "(i) Is é dearcadh Ghlúin Z ar an saol atá le fáil sa tsraith theilifíse seo." },
@@ -444,7 +444,7 @@ export const CARDS: SecCard[] = [
     id: "jc-irish-t1-2026-hl-q6-a", topicId: "jc-irish-t1-6-2", conceptId: "jc-irish-t1-ngach-ceann-habairti-tri-fhocal-gclo",
     section: "B", questionRef: "2026 HL Q6(a)",
     stem: "Oíche Chultúir – imeachtaí ar siúl ó cheann ceann na tíre",
-    questionText: "I ngach ceann de na habairtí thíos tá trí fhocal i gcló trom. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart. Tá (1) déanta mar shampla duit.\n1. Bhí Oíche Chultúir na bliana / bhliana / bliain 2025 ar siúl ar an 19 Meán Fómhair 2025.",
+    questionText: "I ngach ceann de na habairtí thíos tá trí fhocal i gcló trom. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart. Tá (1) déanta mar shampla duit.\n1. Bhí Oíche Chultúir na bliana / bhliana / bliain 2025 ar siúl ar an 19 Meán Fómhair 2025.\n2. Tá Oíche Chultúir os cionn 20 bliain ar an fód / fóid / bhfód anois.\n3. Is / An / Tá ócáid náisiúnta í ina gceiliúrtar saibhreas agus éagsúlacht an chultúir in Éirinn.\n4. Cuirtear an-chuid imeachtaí ar bun ar fud na tír / tíre / tíortha gach bliain.\n5. D’fhreastail / Freastal / Freastalaíodh suas le 1.2 milliún duine ar imeachtaí Oíche Chultúir anuraidh.\n6. Bhí / Bíonn / Beidh an-éagsúlacht sna himeachtaí Gaeilge a bhíonn ar siúl mar chuid d’Oíche Chultúir gach bliain.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "q6-a-1", kind: "point", verbatim: "bhfód", marks: 1, contextNote: "2. Tá Oíche Chultúir os cionn 20 bliain ar an fód / fóid / bhfód anois." },

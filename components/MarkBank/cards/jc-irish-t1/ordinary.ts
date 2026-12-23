@@ -35,7 +35,7 @@ export const CARDS: SecCard[] = [
     id: "jc-irish-t1-2026-ol-q4-a", topicId: "jc-irish-t1-5-9", conceptId: "jc-irish-t1-cuir-iul-fior-breagach-habairti-leanas-2026-ol-q4-a",
     section: "B", questionRef: "2026 OL Q4(a)",
     stem: "Déan staidéar ar an bpóstaer thíos agus freagair na ceisteanna ar fad a ghabhann leis.",
-    questionText: "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas.\nCuir tic (✓) sa bhosca ceart.",
+    questionText: "Cuir in iúl cé acu fíor nó bréagach atá na habairtí seo a leanas.\nCuir tic (✓) sa bhosca ceart.\n(i) Beidh Fleadh Cheoil na hÉireann ar siúl i mBéal Feirste.\n(ii) Tá rogha ann an fheadóg mhór a sheinm sna comórtais cheoil.\n(iii) Is féidir páirt a ghlacadh i gcomórtais trí Ghaeilge ag an bhFleadh.\n(iv) Ní bheidh comórtas scéalaíochta ar siúl ag an bhFleadh i mBéal Feirste.\n(v) Ní bheidh TG4 ag craoladh beo ón bhFleadh.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "q4-a-1", kind: "point", verbatim: "Fíor", marks: 2, contextNote: "(i) Beidh Fleadh Cheoil na hÉireann ar siúl i mBéal Feirste." },
@@ -737,7 +737,7 @@ export const CARDS: SecCard[] = [
     id: "jc-irish-t1-2026-ol-q9-a", topicId: "jc-irish-t1-6-2", conceptId: "jc-irish-t1-tri-fhocal-gclo-trom-ngach-ceann",
     section: "B", questionRef: "2026 OL Q9(a)",
     stem: "Catherine Connolly – Uachtarán na hÉireann",
-    questionText: "Tá trí fhocal i gcló trom i ngach ceann de na habairtí thíos. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart.\nTá (1) déanta mar shampla duit.\n1. Rugadh Catherine Connolly ar an taobh thiar de chathair / gcathair / cathair na Gaillimhe sa bhliain 1957.",
+    questionText: "Tá trí fhocal i gcló trom i ngach ceann de na habairtí thíos. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart.\nTá (1) déanta mar shampla duit.\n1. Rugadh Catherine Connolly ar an taobh thiar de chathair / gcathair / cathair na Gaillimhe sa bhliain 1957.\n2. Rugadh a seanathair in Inis Bearachain i / sa / ina gConamara agus iascaire a bhí ann.\n3. Bhain / mBain / Bain Catherine Connolly céim amach sa tsíceolaíocht in Ollscoil na Gaillimhe.\n5. Toghadh Catherine ina Teachta Dála den chéad uair sa bliain / mbliana / bhliain 2016.\n6. Bhí Catherine Connolly ar dhuine de na daoine is mór / mó / móire a labhair Gaeilge sa Dáil.\n6. Is í Catherine Connolly an 10ú huachtarán ar hÉirinn / Éireann / Éirinn anois.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "q9-a-1", kind: "point", verbatim: "i", marks: 1, contextNote: "2. Rugadh a seanathair in Inis Bearachain i / sa / ina gConamara agus iascaire a bhí ann." },
