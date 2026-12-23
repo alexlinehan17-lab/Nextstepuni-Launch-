@@ -1832,6 +1832,7 @@ export const JUNIOR_SUBJECTS = [
   { id: 'jc-home-economics', title: 'Home Economics', strands: legacyCatalogueStrands('jc-home-economics'), spec: 'Junior Cycle Home Economics specification' },
   { id: 'jc-science', title: 'Science', strands: legacyCatalogueStrands('jc-science'), spec: 'Junior Cycle Science specification' },
   { id: 'jc-business-studies', title: 'Business Studies', strands: legacyCatalogueStrands('jc-business-studies'), spec: 'Junior Cycle Business Studies specification' },
+  { id: 'jc-geography', title: 'Geography', strands: legacyCatalogueStrands('jc-geography'), spec: 'Junior Cycle Geography specification' },
 ] as const;
 
 /** The one released list lives in ./juniorRelease (the landing page reads it without this module). */

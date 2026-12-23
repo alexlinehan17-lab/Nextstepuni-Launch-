@@ -251,6 +251,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-business-studies',
     blocked: new Set(),
   },
+  'jc-geography': {
+    title: 'Junior Cycle Geography',
+    specVersion: 'jc-geography-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Geography specification.\n * One Common Level paper a sitting, with its Ordnance Survey map and legend.',
+    figureDir: 'public/exam-figures/jc-geography',
+    blocked: new Set(),
+  },
   chemistry: {
     title: 'Chemistry',
     /* The syllabus examined before the 2027 redevelopment. Named by what it is
@@ -2485,7 +2492,12 @@ for (const c of cards) {
   const wordLabelledEngineering = SUBJECT_ID === 'engineering' && Boolean(c.questionFigureKey)
     && /\blabelled\s+parts\b/.test(c.questionText)
     && !/\blabelled [A-Z]\b|\bstructures? [A-Z](,| and )|\bparts? [A-Z](,| and )/.test(c.questionText);
-  const namesLetters = !invitesDrawing && !selfNamingMathsPoints && !wordLabelledEngineering
+  // Junior Cycle Geography letters a place on the map or photograph it prints whole beside the question ("an
+  // example of linear settlement can be seen in the rectangle labelled X"): the letter is on the material the card
+  // carries, and there is no part for a key to decode.
+  const printedPlaceLetterGeography = SUBJECT_ID === 'jc-geography'
+    && c.sourceMaterial?.kind === 'source-illustration' && Boolean(c.sourceMaterial.regions?.length);
+  const namesLetters = !invitesDrawing && !selfNamingMathsPoints && !wordLabelledEngineering && !printedPlaceLetterGeography
     && /\blabelled [A-Z]\b|\bstructures? [A-Z](,| and )|\bparts? [A-Z](,| and )|\blabelled\s+(parts|structures)\b/.test(c.questionText);
   // Not merely "has a figure": a question about labelled parts needs those
   // labels DECODED, so it must carry a label key as well as the picture.

@@ -196,6 +196,10 @@ const TEXT_ONLY_COMPANION = {
   // In 2016 the official filenames use O00/O16, so numeric component fallback
   // cannot replace these explicit, unique document labels.
   lcvp: /^Case Study$/i,
+  // Junior Cycle Geography sets its Ordnance Survey map and the map's legend
+  // beside the paper, indexed "Map" and "Source Paper"; every question is in
+  // the Exam Paper. The map cards bind the sheets through sourceFileid.
+  'jc-geography': /^(Map|Source Paper)$/i,
 };
 
 /**
