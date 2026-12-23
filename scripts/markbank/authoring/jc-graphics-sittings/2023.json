@@ -1,0 +1,1712 @@
+{
+ "year": 2023,
+ "_note": "Boxes are in the page's points as displayed: the paper is A3 landscape (1191 x 842, stored rotated 90), the scheme A4 portrait (595 x 842). A hole (h) blanks print inside a box that belongs to another part or to a picture shown on its own. Every line of a card's words is looked for in the paper's own text, every step in the scheme's. Q1(a) and Q4(a): the scheme prints each answer table as a picture (the ticks and the red letters are pictures, not text), so the part's own instruction is an ask row priced as the scheme prices it, (4 x 2 marks) and (3 x 2 marks), and the answer is the scheme's table shown after the reveal. Q1(b): the statements and the True and False headers are text but the boxes and ticks are pictures, so the ticks are read in the cells the tickGrids entry gives (the True and False columns and the three rows, in the scheme page's points).",
+ "stems": {
+  "given": [
+   "All measurements are in millimetres",
+   "The graphics presented are not necessarily drawn to scale"
+  ],
+  "q1b": [
+   "Shown below is a clock based on a regular polygon."
+  ],
+  "q1c": [
+   "The image on the right shows a design for a computer game character based on circles.",
+   "Complete the drawing of the computer game character below by:"
+  ],
+  "q3": [
+   "Shown below is a 3D model of a coffee machine.",
+   "Also shown is an enlarged view of the control panel of the coffee machine."
+  ],
+  "q3d": [
+   "The image shows the design of a similar coffee machine.",
+   "Draw:"
+  ],
+  "q5": [
+   "The image below shows a toy submarine.",
+   "The body of the submarine is based on an ellipse."
+  ]
+ },
+ "_stemPictures": "For each sentence of an introduction that points at a picture, in order, the picture it is about (null: it points at none). A card that does not carry that picture leaves the sentence out (desk ruling, 22 Dec 2026).",
+ "stemPictures": {
+  "q1b": [
+   "1b-clock"
+  ],
+  "q1c": [
+   "1c-photo",
+   "1c-draw"
+  ],
+  "q3": [
+   "3-machine",
+   "3-machine"
+  ],
+  "q3d": [
+   "3d"
+  ],
+  "q5": [
+   "5-sub"
+  ]
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 41,
+   "sources": {
+    "1a": {
+     "p": 3,
+     "box": [
+      58,
+      196,
+      566,
+      312
+     ],
+     "title": "The four angles to label"
+    },
+    "1b-clock": {
+     "p": 3,
+     "box": [
+      392,
+      476,
+      627,
+      760
+     ],
+     "title": "The clock based on a regular polygon, with angle A, length L and radius R"
+    },
+    "1b-measure": {
+     "p": 3,
+     "box": [
+      392,
+      476,
+      627,
+      760
+     ],
+     "title": "The clock to measure (angle A, length L, radius R)",
+     "measure": true
+    },
+    "1c-photo": {
+     "p": 3,
+     "box": [
+      968,
+      52,
+      1154,
+      230
+     ],
+     "title": "The design for the computer game character"
+    },
+    "1c-draw": {
+     "p": 3,
+     "box": [
+      778,
+      236,
+      1052,
+      488
+     ],
+     "title": "The circle C to complete"
+    },
+    "1d-photo": {
+     "p": 3,
+     "box": [
+      1070,
+      482,
+      1150,
+      588
+     ],
+     "title": "The bowling ball on its stand"
+    },
+    "1d-draw": {
+     "p": 3,
+     "box": [
+      655,
+      626,
+      1157,
+      781
+     ],
+     "title": "The elevation of the ball on its stand, and the stand with points P and Q"
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 24,
+   "sources": {
+    "2a-photo": {
+     "p": 4,
+     "box": [
+      349,
+      72,
+      597,
+      214
+     ],
+     "title": "The arrangement of Lego blocks"
+    },
+    "2a-options": {
+     "p": 4,
+     "box": [
+      45,
+      216,
+      597,
+      353
+     ],
+     "title": "The three arrangements to choose from, each with its box"
+    },
+    "2b": {
+     "p": 4,
+     "box": [
+      77,
+      497,
+      560,
+      781
+     ],
+     "title": "The incomplete Lego wall"
+    },
+    "2c": {
+     "p": 4,
+     "box": [
+      643,
+      176,
+      832,
+      330
+     ],
+     "title": "The elevation and plan of the Lego block"
+    },
+    "2d": {
+     "p": 4,
+     "box": [
+      688,
+      578,
+      1047,
+      732
+     ],
+     "title": "The elevation of the Lego block, with the length ab and the new length ab₁"
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 76,
+   "sources": {
+    "3-machine": {
+     "p": 5,
+     "box": [
+      94,
+      84,
+      549,
+      305
+     ],
+     "title": "The coffee machine and the enlarged control panel, with the line ab",
+     "h": [
+      [
+       94,
+       84,
+       158,
+       89
+      ]
+     ],
+     "hNote": "The end of the stem's own line runs into the top left corner; it is blanked, the machine is not touched."
+    },
+    "3a": {
+     "p": 5,
+     "box": [
+      171,
+      376,
+      459,
+      469
+     ],
+     "title": "The outline of the control panel, with the line ab"
+    },
+    "3b-plan": {
+     "p": 5,
+     "box": [
+      90,
+      619,
+      255,
+      753
+     ],
+     "title": "The plan of the drip tray, with the parabola aob"
+    },
+    "3b-rect": {
+     "p": 5,
+     "box": [
+      317,
+      571,
+      579,
+      773
+     ],
+     "title": "The rectangle abcd, with the vertex o"
+    },
+    "3c-box": {
+     "p": 5,
+     "box": [
+      994,
+      75,
+      1146,
+      395
+     ],
+     "title": "The pod box and the 3D graphic of the box"
+    },
+    "3c-draw": {
+     "p": 5,
+     "box": [
+      586,
+      170,
+      990,
+      690
+     ],
+     "title": "The elevation, end view and incomplete surface development of the box"
+    },
+    "3d": {
+     "p": 6,
+     "box": [
+      38,
+      234,
+      412,
+      584
+     ],
+     "title": "The coffee machine design, with arrows A and B"
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 62,
+   "sources": {
+    "4a": {
+     "p": 7,
+     "box": [
+      45,
+      118,
+      264,
+      341
+     ],
+     "title": "The garden lantern, with arrow A"
+    },
+    "4b-bulb": {
+     "p": 7,
+     "box": [
+      58,
+      493,
+      305,
+      763
+     ],
+     "title": "The outline drawing of the bulb, with its dimensions"
+    },
+    "4b-line": {
+     "p": 7,
+     "box": [
+      400,
+      419,
+      527,
+      774
+     ],
+     "title": "The given centreline and the base of the bulb"
+    },
+    "4c": {
+     "p": 7,
+     "box": [
+      618,
+      115,
+      1160,
+      330
+     ],
+     "title": "The incomplete perspective drawing with its two vanishing points, and the 3D graphic of the lantern"
+    },
+    "4d-photo": {
+     "p": 7,
+     "box": [
+      977,
+      354,
+      1158,
+      489
+     ],
+     "title": "The roof of the garden lantern"
+    },
+    "4d-draw": {
+     "p": 7,
+     "box": [
+      754,
+      480,
+      1021,
+      762
+     ],
+     "title": "The elevation and plan of the roof, with the plan lettered a, b, c, d and o"
+    },
+    "4e": {
+     "p": 8,
+     "box": [
+      74,
+      148,
+      1132,
+      754
+     ],
+     "title": "The axonometric axes, the elevation and end view, the incomplete projection and the 3D graphic of the lantern"
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 77,
+   "sources": {
+    "5-sub": {
+     "p": 9,
+     "box": [
+      188,
+      96,
+      432,
+      292
+     ],
+     "title": "The toy submarine"
+    },
+    "5a": {
+     "p": 9,
+     "box": [
+      82,
+      353,
+      484,
+      764
+     ],
+     "title": "The table of terms, and the ellipses with the parts the arrows point to"
+    },
+    "5b-design": {
+     "p": 9,
+     "box": [
+      998,
+      38,
+      1150,
+      194
+     ],
+     "title": "The periscope design in the square ABCD"
+    },
+    "5b-square": {
+     "p": 9,
+     "box": [
+      739,
+      126,
+      946,
+      325
+     ],
+     "title": "The square ABCD to draw in"
+    },
+    "5c-design": {
+     "p": 9,
+     "box": [
+      980,
+      332,
+      1154,
+      506
+     ],
+     "title": "The design for the porthole window",
+     "h": [
+      [
+       980,
+       332,
+       991,
+       368
+      ]
+     ],
+     "hNote": "The end of the question's own line runs into the top left corner; it is blanked, the design is not touched."
+    },
+    "5c-draw": {
+     "p": 9,
+     "box": [
+      647,
+      420,
+      1012,
+      781
+     ],
+     "title": "The incomplete drawing of the porthole window",
+     "h": [
+      [
+       982,
+       420,
+       1013,
+       508
+      ]
+     ],
+     "hNote": "The design for the porthole window, shown on its own, reaches into the top right corner; it is blanked, the drawing to complete is not touched."
+    },
+    "5d-sub": {
+     "p": 10,
+     "box": [
+      768,
+      48,
+      1124,
+      290
+     ],
+     "title": "The dimensioned drawing of the toy submarine"
+    },
+    "5d-axes": {
+     "p": 10,
+     "box": [
+      256,
+      396,
+      704,
+      668
+     ],
+     "title": "The major axis AC and the minor axis BD"
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "types-of-angle",
+   "about": "Naming angles: acute, obtuse, reflex and supplementary.",
+   "text": [
+    "Using the list below, label each angle in the space provided.",
+    "• Acute",
+    "• Reflex",
+    "• Obtuse",
+    "• Supplementary"
+   ],
+   "sources": [
+    "1a"
+   ],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Using the list below, label each angle in the space provided.",
+     "marks": 12,
+     "each": 3,
+     "ask": true
+    }
+   ],
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     171,
+     125,
+     549,
+     220
+    ],
+    "alt": "The scheme's four angles, labelled from left to right: Obtuse, Supplementary, Reflex and Acute."
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-i"
+   ],
+   "stem": [
+    "q1b"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "naming-regular-polygons",
+   "about": "Naming the regular polygon a design is based on.",
+   "text": [
+    "(i) Name the polygon used in the clock."
+   ],
+   "sources": [
+    "1b-clock"
+   ],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Hexagon",
+     "marks": 3,
+     "single": true
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-ii"
+   ],
+   "stem": [
+    "q1b"
+   ],
+   "topic": "jc-graphics-1-7",
+   "concept": "measuring-angle-length-radius",
+   "about": "Measuring an angle, a length and a radius with drawing instruments.",
+   "text": [
+    "(ii) Use your drawing instruments to measure the following:",
+    "Angle A =",
+    "Length L =",
+    "Radius R ="
+   ],
+   "sources": [
+    "1b-measure"
+   ],
+   "schemePages": [
+    4
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A = 140°",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "L = 39mm",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "R = 26mm",
+     "marks": 3,
+     "single": true
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "stem": [
+    "q1c",
+    "given"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "centre-of-a-circle-and-arcs",
+   "about": "Finding the centre of a given circle, then completing a design of circles and lines from a picture.",
+   "text": [
+    "(i) Locating the centre of the circle C.",
+    "(ii) Completing the drawing as shown in the image on the right.",
+    "Show all constructions clearly."
+   ],
+   "sources": [
+    "1c-photo",
+    "1c-draw"
+   ],
+   "schemePages": [
+    4
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct centre-point (4 marks)",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2 lines (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Circle (3 marks)",
+     "marks": 3
+    }
+   ],
+   "why": "(ii) completes the drawing around the centre (i) finds, and the scheme marks the two together under one heading with one drawing.",
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     342,
+     412,
+     535,
+     601
+    ],
+    "alt": "The scheme's completed game character: the constructions for the centre of circle C, the eye and the two lines of the mouth."
+   }
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "circle-through-two-points",
+   "about": "Placing a circle of a given size so that it passes through two points: the ball resting on its stand at P and Q.",
+   "text": [
+    "The image across shows a bowling ball sitting on a stand.",
+    "Shown on the left below is the elevation of a similar ball on a stand.",
+    "Complete the elevation on the right below by drawing the bowling ball sitting on the stand so that the ball is in contact with points P and Q.",
+    "Show all constructions clearly."
+   ],
+   "sources": [
+    "1d-photo",
+    "1d-draw"
+   ],
+   "schemePages": [
+    4
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Construction (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Circle (2 marks)",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 4,
+    "box": [
+     349,
+     618,
+     547,
+     768
+    ],
+    "alt": "The scheme's ball drawn on the stand, touching it at p and q, with the construction for its centre."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-2-1",
+   "concept": "matching-a-plan-to-a-3d-image",
+   "about": "Picking the plan that matches a 3D arrangement of blocks.",
+   "text": [
+    "The image across shows an arrangement of Lego blocks.",
+    "Shown below are similar arrangements of the same Lego blocks.",
+    "Using a ✔ indicate which one of the arrangements below matches the arrangement across."
+   ],
+   "sources": [
+    "2a-photo",
+    "2a-options"
+   ],
+   "schemePages": [
+    5
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct arrangement (3 marks)",
+     "marks": 3,
+     "single": true
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     173,
+     118,
+     545,
+     223
+    ],
+    "alt": "The scheme's three arrangements, with the third ticked as the match."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-graphics-2-1",
+   "concept": "counting-blocks-in-a-stack",
+   "about": "Counting the blocks needed to complete a wall.",
+   "text": [
+    "Shown below is an incomplete wall, built from Lego blocks.",
+    "How many blocks will it take to complete the wall?",
+    "Number of blocks ="
+   ],
+   "sources": [
+    "2b"
+   ],
+   "schemePages": [
+    5
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Correct number of blocks = 10 Blocks",
+     "marks": 3,
+     "single": true
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-graphics-2-5",
+   "concept": "freehand-pictorial-sketch-and-render",
+   "about": "A freehand pictorial sketch of an object drawn from its elevation and plan, coloured or shaded.",
+   "text": [
+    "The elevation and plan of a Lego block are shown below.",
+    "In the space provided, draw a freehand pictorial sketch of this Lego block.",
+    "Colour or shade the sketch."
+   ],
+   "sources": [
+    "2c"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch (6 marks)",
+     "marks": 6
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Appropriate rendering (2 marks)",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     258,
+     351,
+     463,
+     522
+    ],
+    "alt": "The scheme's shaded freehand pictorial sketch of the Lego block."
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "similar-figures-enlargement",
+   "about": "Enlarging a figure to a new length by radiating lines from a corner.",
+   "text": [
+    "The elevation of the same Lego block is shown below.",
+    "Draw a new Lego block similar to the given block, with the length ab increased to ab₁."
+   ],
+   "sources": [
+    "2d"
+   ],
+   "schemePages": [
+    5
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct vertical at b₁ (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Radiating lines (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion (6 marks)",
+     "marks": 6
+    }
+   ],
+   "answerPicture": {
+    "p": 5,
+    "box": [
+     223,
+     584,
+     497,
+     740
+    ],
+    "alt": "The scheme's enlarged Lego block, drawn with radiating lines from a to the new length ab1.",
+    "h": [
+     [
+      223,
+      584,
+      336,
+      624
+     ]
+    ],
+    "hNote": "The scheme's marking column (Radiating lines, Completion and their marks) runs into the top left corner; it is blanked, the drawing is not touched."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "stem": [
+    "q3"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "dividing-a-line-into-equal-parts",
+   "about": "Dividing a line into five equal parts and completing a panel from it, coloured or shaded.",
+   "text": [
+    "The outline of the control panel is shown below.",
+    "Complete the drawing of the control panel by dividing the line ab into five equal parts.",
+    "Colour or shade the completed drawing."
+   ],
+   "sources": [
+    "3-machine",
+    "3a"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Division of line (3 marks)",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion (4 marks)",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Colour or shading (2 marks)",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     343,
+     76,
+     524,
+     205
+    ],
+    "alt": "The scheme's control panel, with the line ab divided into five equal parts by the construction below it."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "parabola-in-a-rectangle",
+   "about": "Drawing a parabola in a rectangle from its vertex.",
+   "text": [
+    "Shown on the left below is the plan of the drip tray.",
+    "The design of the drip tray is based on a parabola aob with vertex at o.",
+    "Complete the drawing of the drip tray in the given rectangle abcd."
+   ],
+   "sources": [
+    "3b-plan",
+    "3b-rect"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Parabola construction (1,1,2,2)",
+     "marks": 6,
+     "list": [
+      1,
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw curve (3 marks)",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2 lines (1 mark)",
+     "marks": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     338,
+     218,
+     554,
+     407
+    ],
+    "alt": "The scheme's parabola aob constructed in the rectangle abcd, with the drip tray completed."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-graphics-2-13",
+   "concept": "surface-development-of-a-square-prism",
+   "about": "Completing the surface development of an open square-based prism, with its fold lines and the circle in one face.",
+   "text": [
+    "Shown across is a box used to package the pods for the coffee machine.",
+    "The elevation, end view, and incomplete surface development of a similar box are shown below.",
+    "This box is based on a square-based prism and has the lid removed.",
+    "A 3D graphic of this box is also shown.",
+    "Complete the surface development of the box."
+   ],
+   "sources": [
+    "3c-box",
+    "3c-draw"
+   ],
+   "schemePages": [
+    6
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Stepping out/down correct distance (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion – 7 lines (7 x 1 mark)",
+     "marks": 7,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Fold lines (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Circle (2 marks)",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 6,
+    "box": [
+     172,
+     509,
+     555,
+     764
+    ],
+    "alt": "The scheme's completed surface development of the box, with the fold lines dashed and the circle in one face.",
+    "h": [
+     [
+      172,
+      509,
+      260,
+      531
+     ]
+    ],
+    "hNote": "The scheme's marking column (Circle (2 marks)) runs into the top left corner; it is blanked, the drawing is not touched."
+   }
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d-i",
+    "d-ii",
+    "d-iii",
+    "d-iv"
+   ],
+   "stem": [
+    "q3d",
+    "given"
+   ],
+   "topic": "jc-graphics-1-9",
+   "concept": "orthographic-views-and-true-shape",
+   "about": "An elevation, a plan projected from it and an end view, and finding the surface that is a true shape in elevation.",
+   "text": [
+    "(i) An elevation in the direction of arrow A.",
+    "(ii) A plan projected from the elevation.",
+    "(iii) An end view in the direction of arrow B.",
+    "(iv) In elevation, colour or shade the surface which is a true shape."
+   ],
+   "sources": [
+    "3d"
+   ],
+   "schemePages": [
+    7
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: 5 vertical lines (5 x 1 mark)",
+     "claim": "5 vertical lines (5 x 1 mark)",
+     "marks": 5,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: 5 horizontal lines (5 x 1 mark)",
+     "claim": "5 horizontal lines (5 x 1 mark)",
+     "marks": 5,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Elevation: 1 sloping line (1 mark)",
+     "claim": "1 sloping line (1 mark)",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Outline – 6 lines (6 x 1 mark)",
+     "claim": "Outline – 6 lines (6 x 1 mark)",
+     "marks": 6,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Internal lines – 4 lines (4 x 1 mark)",
+     "claim": "Internal lines – 4 lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Plan: Hidden detail (1 mark)",
+     "claim": "Hidden detail (1 mark)",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: 4 vertical lines (4 x 1 mark)",
+     "claim": "4 vertical lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: 4 horizontal lines (4 x 1 mark)",
+     "claim": "4 horizontal lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: 4 sloping lines (4 x 1 mark)",
+     "claim": "4 sloping lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "End View: Semi-circle (2 marks)",
+     "claim": "Semi-circle (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "True Shape: Identification of true shape in elevation",
+     "claim": "Identification of true shape in elevation",
+     "marks": 3,
+     "single": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation (3 marks)",
+     "marks": 3
+    }
+   ],
+   "why": "One drawing: the plan is projected from the elevation, the end view from both, and (iv) shades a surface of that elevation; Presentation is one mark for the set.",
+   "answerPicture": {
+    "p": 7,
+    "box": [
+     383,
+     90,
+     557,
+     750
+    ],
+    "alt": "The scheme's elevation in the direction of arrow A, the plan projected from it, the end view in the direction of arrow B, and the elevation with the true-shape surface shaded.",
+    "h": [
+     [
+      383,
+      241,
+      557,
+      264
+     ],
+     [
+      383,
+      388,
+      557,
+      411
+     ],
+     [
+      383,
+      573,
+      557,
+      596
+     ]
+    ],
+    "hNote": "The scheme's grey heading bands between the views (Plan, End View, True Shape) run across the picture; they are blanked, the drawings are not touched."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "topic": "jc-graphics-1-5",
+   "concept": "freehand-sketch-elevation",
+   "about": "A well proportioned freehand sketch of the elevation of an object, looking in the direction of an arrow.",
+   "text": [
+    "Shown below is a garden lantern.",
+    "In the space provided, draw a well-proportioned freehand sketch of the elevation of the lantern looking in the direction of arrow A."
+   ],
+   "sources": [
+    "4a"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch (6 marks)",
+     "marks": 6
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     383,
+     82,
+     539,
+     218
+    ],
+    "alt": "The scheme's freehand sketch of the elevation of the lantern."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "tangents-and-points-of-contact",
+   "about": "Completing a bulb outline of arcs from its dimensions, finding an arc centre and the points of contact.",
+   "text": [
+    "Shown below is an outline drawing of a bulb to be used in the lantern.",
+    "Using the dimensions given, complete the drawing of the bulb on the given centreline.",
+    "Show all construction lines and points of contact."
+   ],
+   "sources": [
+    "4b-bulb",
+    "4b-line"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "3 lines (3 x 1 mark)",
+     "marks": 3,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "R45 arcs (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Locate centre of R34 arc (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw R34 arc (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Points of contact (2 marks)",
+     "marks": 2
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     351,
+     243,
+     555,
+     420
+    ],
+    "alt": "The scheme's bulb drawn on the centreline, with the construction for the arc centres and the points of contact."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-graphics-2-8",
+   "concept": "perspective-drawing",
+   "about": "Completing a two-point perspective drawing from its vanishing points.",
+   "text": [
+    "Shown below is the incomplete perspective drawing of the lantern without the circular window.",
+    "A 3D graphic is also shown. Complete the perspective drawing of the lantern."
+   ],
+   "sources": [
+    "4c"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Completion – 10 lines (10 x 1 mark)",
+     "marks": 10,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     168.5,
+     460,
+     551,
+     592
+    ],
+    "alt": "The scheme's completed perspective drawing of the lantern, with its lines run to VP1 and VP2."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "d-i",
+    "d-ii"
+   ],
+   "topic": "jc-graphics-1-9",
+   "concept": "indexing-and-true-length",
+   "about": "Indexing an elevation from its plan, then finding the true length of a sloping edge of a pyramid.",
+   "text": [
+    "Shown on the right is the roof of the garden lantern.",
+    "The roof is based on a square-based pyramid.",
+    "Shown below are the elevation and plan of the roof.",
+    "(i) Complete the indexing of the elevation from the given plan.",
+    "(ii) Find the true length of the line oc."
+   ],
+   "sources": [
+    "4d-photo",
+    "4d-draw"
+   ],
+   "schemePages": [
+    8
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct indexing (5 marks)",
+     "marks": 5
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "True length of line (3 marks)",
+     "marks": 3
+    }
+   ],
+   "why": "(ii) finds the true length of oc from the elevation (i) indexes, and the scheme shows both on one drawing.",
+   "answerPicture": {
+    "p": 8,
+    "box": [
+     345,
+     602,
+     545,
+     770
+    ],
+    "alt": "The scheme's elevation indexed d,a, c,b and o, and the plan with oc turned to find its true length."
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "e"
+   ],
+   "topic": "jc-graphics-2-8",
+   "concept": "axonometric-projection",
+   "about": "Completing an isometric (axonometric) projection from an elevation and end view, with a curve carried across point by point.",
+   "text": [
+    "The axonometric axes required for the isometric projection of the garden lantern are shown.",
+    "The elevation, end view, and incomplete axonometric projection of the lantern are given.",
+    "A 3D graphic of the lantern is also shown.",
+    "Complete the axonometric projection of the lantern."
+   ],
+   "sources": [
+    "4e"
+   ],
+   "schemePages": [
+    9
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "2 vertical lines (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "4 horizontal lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Locate apex (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "4 sloping lines (4 x 1 mark)",
+     "marks": 4,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Additional points on curve in elevation (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Projection of points to axonometric (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Locate points for curve in axonometric (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Draw curve (2 marks)",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation (3 marks)",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 9,
+    "box": [
+     64,
+     80,
+     557,
+     440
+    ],
+    "alt": "The scheme's completed axonometric projection of the lantern, with the roof's apex and the circular window carried across from the elevation and end view."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "stem": [
+    "q5"
+   ],
+   "topic": "jc-graphics-1-10",
+   "concept": "parts-of-an-ellipse",
+   "about": "Naming the parts of an ellipse: the focal points, the major and minor axes and the minor circle.",
+   "text": [
+    "The table below shows a number of parts of the ellipse indicated by arrows.",
+    "Complete the table by matching each term with the correct letter.",
+    "The first term is completed for you."
+   ],
+   "sources": [
+    "5-sub",
+    "5a"
+   ],
+   "schemePages": [
+    10
+   ],
+   "claimsFollow": "Q5 (a) 12 (4 x 3 marks)",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "FOCAL POINTS: C",
+     "marks": 3,
+     "claim": "C",
+     "labelFrom": "paper",
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "MAJOR AXIS: B",
+     "marks": 3,
+     "claim": "B",
+     "labelFrom": "paper",
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "MINOR CIRCLE: D",
+     "marks": 3,
+     "claim": "D",
+     "labelFrom": "paper",
+     "single": true
+    },
+    {
+     "kind": "point",
+     "verbatim": "MINOR AXIS: A",
+     "marks": 3,
+     "claim": "A",
+     "labelFrom": "paper",
+     "single": true
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     273,
+     71,
+     518,
+     320
+    ],
+    "alt": "The scheme's table, each term matched with its letter."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "enlarging-a-design-in-a-square",
+   "about": "Enlarging a design drawn in a square by keeping its proportions in a bigger square.",
+   "text": [
+    "Shown on the right is the outline of the periscope design inscribed in the square ABCD.",
+    "Draw the enlarged design in the square ABCD below."
+   ],
+   "sources": [
+    "5b-design",
+    "5b-square"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Outline (2 marks, 6 x 1 mark)",
+     "marks": 8,
+     "list": [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Arc (3 marks)",
+     "marks": 3
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     345,
+     335,
+     524,
+     508
+    ],
+    "alt": "The scheme's enlarged periscope design drawn in the square abcd."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "circles-on-a-regular-hexagon",
+   "about": "Locating circle centres on the corners of a regular hexagon and drawing the circles.",
+   "text": [
+    "Shown on the right is a design for a porthole window based on circles and a regular hexagon.",
+    "The incomplete drawing of a similar porthole window is shown below.",
+    "Complete the drawing of the porthole window."
+   ],
+   "sources": [
+    "5c-design",
+    "5c-draw"
+   ],
+   "schemePages": [
+    10
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Construction to locate centres (5 marks)",
+     "marks": 5
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Circles (5 x 1 mark)",
+     "marks": 5,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 10,
+    "box": [
+     333,
+     556,
+     551,
+     772
+    ],
+    "alt": "The scheme's completed porthole window, with the six small circles centred on the corners of a regular hexagon."
+   }
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d-i",
+    "d-ii"
+   ],
+   "stem": [
+    "given"
+   ],
+   "topic": "jc-graphics-1-12",
+   "concept": "ellipse-tangent-and-normal",
+   "about": "An ellipse from its major and minor axes, its focal points, tangents at two points and a normal, in a drawing of a submarine.",
+   "text": [
+    "Shown on the right is a dimensioned drawing of the toy submarine.",
+    "The curve ABCD is an ellipse. AC is the major axis and BD is the minor axis of the ellipse.",
+    "The lines PT and RS are tangents to the ellipse at points P and R on the curve.",
+    "The line PQ is a normal to the tangent PT.",
+    "(i) Given the lengths of the major axis AC and the minor axis BD below, draw the ellipse.",
+    "(ii) Using the dimensions given, complete the drawing of the submarine."
+   ],
+   "sources": [
+    "5d-sub",
+    "5d-axes"
+   ],
+   "schemePages": [
+    11
+   ],
+   "drawing": true,
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Draw major circle, Draw minor circle (2, 2)",
+     "claim": "Draw major circle, Draw minor circle (2, 2)",
+     "marks": 4,
+     "list": [
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Locating additional points on the curve (2, 2, 2)",
+     "claim": "Locating additional points on the curve (2, 2, 2)",
+     "marks": 6,
+     "list": [
+      2,
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Ellipse: Draw Curve",
+     "claim": "Draw Curve",
+     "marks": 4
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tangents: Correct location of F₁ and F₂ (2 x 2 marks)",
+     "claim": "Correct location of F₁ and F₂ (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tangents: Vertical at F₁ (1 mark)",
+     "claim": "Vertical at F₁ (1 mark)",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tangents: Tangent construction (5 marks)",
+     "claim": "Tangent construction (5 marks)",
+     "marks": 5
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tangents: Tangents (2 x 2 marks)",
+     "claim": "Tangents (2 x 2 marks)",
+     "marks": 4,
+     "each": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tangents: Normal PQ (2 marks), R25 arc (2 marks), line (1 mark)",
+     "claim": "Normal PQ (2 marks), R25 arc (2 marks), line (1 mark)",
+     "marks": 5,
+     "list": [
+      2,
+      2,
+      1
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: R40 semi-circle (2 marks), line (1 mark)",
+     "claim": "R40 semi-circle (2 marks), line (1 mark)",
+     "marks": 3,
+     "list": [
+      2,
+      1
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Completion: R12 circles (1 x 1 mark, 2 x 2 marks)",
+     "claim": "R12 circles (1 x 1 mark, 2 x 2 marks)",
+     "marks": 5,
+     "list": [
+      1,
+      2,
+      2
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Presentation (3 marks)",
+     "marks": 3
+    }
+   ],
+   "why": "(ii) completes the submarine on the ellipse (i) draws, and the scheme shows one drawing with one Presentation mark.",
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     128,
+     71.5,
+     484,
+     347
+    ],
+    "alt": "The scheme's completed submarine: the ellipse from its major and minor circles, the focal points F1 and F2, the tangents at P and R, the normal PQ and the circles."
+   }
+  }
+ ]
+}

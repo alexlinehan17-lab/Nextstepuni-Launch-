@@ -30,9 +30,16 @@ export const stemWithListBreaks = (stem: string): string =>
  * heading are separate printed lines, as are a Q5 B essay's two printed
  * lines. Classical Studies also records source-verified passage paragraphs and
  * headings. Physics also retains source-reviewed passage paragraphs. Junior
- * Cycle Engineering's stems are the paper's printed lines, one a line
- * (scripts/markbank/authoring/jc_engineering_cards.py), and so are Junior
- * Cycle Applied Technology's (jc_applied_technology_cards.py).
+ * Cycle Graphics prints its two general instructions ("All measurements are in
+ * millimetres", "The graphics presented are not necessarily drawn to scale")
+ * as lines of their own, and starts each sentence of a lead-in on a new line
+ * (scripts/markbank/authoring/jc_graphics_cards.py).
+ * Junior Cycle Engineering's stems are the paper's printed lines, one a line
+ * (scripts/markbank/authoring/jc_engineering_cards.py).
+ * Junior Cycle Music keeps a printed heading ("Composing task") on its own
+ * line above the sentence that sets the task.
+ * Junior Cycle Applied Technology's stems are printed lines too
+ * (scripts/markbank/authoring/jc_applied_technology_cards.py).
  * These readers record breaks like these, so their stems
  * are shown through this (stemKeepsPrintedBreaks); every other subject keeps
  * stemWithListBreaks, unchanged.
@@ -44,5 +51,8 @@ export const stemWithPrintedBreaks = (stem: string): string =>
 /** The subjects whose stems record the paper's own line breaks. */
 export const stemKeepsPrintedBreaks = (subjectId: string): boolean =>
   subjectId === 'history' || subjectId === 'music' || subjectId === 'classical-studies' || subjectId === 'physics'
-  || subjectId === 'jc-business-studies' || subjectId === 'jc-engineering'
+  || subjectId === 'jc-business-studies'
+  || subjectId === 'jc-graphics'
+  || subjectId === 'jc-engineering'
+  || subjectId === 'jc-music'
   || subjectId === 'jc-applied-technology';

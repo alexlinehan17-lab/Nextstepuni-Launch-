@@ -31,8 +31,14 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-french': {
     common: () => import('./jc-french/common'),
   },
+  'jc-geography': {
+    common: () => import('./jc-geography/common'),
+  },
   'jc-german': {
     common: () => import('./jc-german/common'),
+  },
+  'jc-graphics': {
+    common: () => import('./jc-graphics/common'),
   },
   'jc-history': {
     common: () => import('./jc-history/common'),
@@ -50,6 +56,12 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-mathematics': {
     higher: () => import('./jc-mathematics/higher'),
     ordinary: () => import('./jc-mathematics/ordinary'),
+  },
+  'jc-music': {
+    common: () => import('./jc-music/common'),
+  },
+  'jc-religious-education': {
+    common: () => import('./jc-religious-education/common'),
   },
   'jc-science': {
     common: () => import('./jc-science/common'),

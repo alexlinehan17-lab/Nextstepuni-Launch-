@@ -1,0 +1,469 @@
+{
+ "year": 2025,
+ "sheets": {
+  "Map": "JC005CLP003EV",
+  "Source Paper": "JC005CLPC00EV"
+ },
+ "sources": {
+  "legend": {
+   "sheet": "Source Paper",
+   "kind": "source-illustration",
+   "label": "LEGEND",
+   "title": "Ordnance Survey legend, supplied separately to this paper",
+   "box": null
+  },
+  "scale": {
+   "sheet": "Source Paper",
+   "kind": "source-illustration",
+   "label": "SCALE",
+   "title": "The scale bar printed on the Ordnance Survey legend",
+   "box": [
+    70,
+    542.5,
+    772,
+    582
+   ]
+  },
+  "map": {
+   "sheet": "Map",
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon",
+   "box": [
+    0.7,
+    0,
+    733.5,
+    564.1
+   ],
+   "fills": true
+  },
+  "map-measure": {
+   "sheet": "Map",
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon",
+   "box": [
+    0.7,
+    0,
+    733.5,
+    564.1
+   ],
+   "measure": true,
+   "fills": true
+  },
+  "map-town": {
+   "sheet": "Map",
+   "kind": "source-illustration",
+   "label": "OS MAP",
+   "title": "Ordnance Survey map, supplied separately to this paper: Ballyshannon town and Cathaleen’s Fall",
+   "box": [
+    330,
+    250,
+    733.5,
+    564.1
+   ],
+   "fills": true
+  }
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 33,
+   "intro": {
+    "a": [
+     "Greta Thunberg is an environmental activist. Read her tweet below on deforestation."
+    ],
+    "b": [
+     "Examine the table below showing the weight of fish landed (in tonnes) at selected Irish ports in 2019, 2020 and 2021 and answer the questions which follow."
+    ]
+   },
+   "sources": {
+    "tweet": {
+     "kind": "source-text",
+     "label": "TWEET",
+     "title": "Greta Thunberg’s tweet on deforestation",
+     "p": 3,
+     "box": [
+      83,
+      106,
+      512,
+      381
+     ]
+    },
+    "fish": {
+     "kind": "source-data",
+     "label": "TABLE",
+     "title": "Weight of Fish Landed (in tonnes) at Selected Irish Ports in 2019, 2020 and 2021",
+     "p": 4,
+     "box": [
+      120,
+      96,
+      475,
+      230
+     ]
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 45,
+   "intro": {
+    "b": [
+     "The aerial photograph below shows the Cathaleen’s Fall Generating Station (Hydro Electric Power HEP) that can be found on the 1:50 000 Ordnance Survey map supplied with this paper.",
+     "Examine both the photograph and map and tick (✓) the correct box for each of the following questions."
+    ]
+   },
+   "sources": {
+    "cycle": {
+     "kind": "source-illustration",
+     "label": "DIAGRAM",
+     "title": "The water cycle",
+     "p": 5,
+     "box": [
+      74,
+      506,
+      543,
+      689
+     ]
+    },
+    "aerial": {
+     "kind": "source-illustration",
+     "label": "AERIAL PHOTOGRAPH",
+     "title": "Cathaleen’s Fall Generating Station",
+     "p": 6,
+     "box": [
+      112,
+      123,
+      497,
+      381
+     ]
+    },
+    "outline": {
+     "kind": "source-illustration",
+     "label": "SKETCH MAP",
+     "title": "Sketch Map of Ballyshannon",
+     "p": 8,
+     "box": [
+      56,
+      210,
+      543,
+      741
+     ]
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 45,
+   "intro": {
+    "a": [
+     "Examine the diagram below, which shows a cross-section of an earthquake and answer each of the following questions."
+    ]
+   },
+   "sources": {
+    "quake": {
+     "kind": "source-illustration",
+     "label": "DIAGRAM",
+     "title": "A cross-section of an earthquake",
+     "p": 9,
+     "box": [
+      82,
+      151,
+      543,
+      366
+     ]
+    },
+    "responses": {
+     "kind": "source-illustration",
+     "label": "PHOTOGRAPHS",
+     "title": "Photographs A, B, C and D: responses to earthquakes",
+     "p": 10,
+     "box": [
+      86,
+      89,
+      500,
+      329
+     ]
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 48,
+   "intro": {
+    "a": [
+     "Examine the report below from when Donncha O’Callaghan visited a refugee camp in Syria with the charity UNICEF."
+    ],
+    "c": [
+     "Examine the pie charts below which show the percentage of people employed in different economic activities in Country A and Country B and answer each of the following questions."
+    ]
+   },
+   "sources": {
+    "report": {
+     "kind": "source-text",
+     "label": "REPORT",
+     "title": "Donncha O’Callaghan’s visit to a refugee camp with UNICEF",
+     "p": 12,
+     "box": [
+      55,
+      111,
+      555,
+      275
+     ]
+    },
+    "pies": {
+     "kind": "source-data",
+     "label": "PIE CHARTS",
+     "title": "Percentage of people employed in economic activities: Country A and Country B",
+     "p": 13,
+     "box": [
+      83,
+      361,
+      546,
+      560
+     ]
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 26,
+   "intro": {
+    "c": [
+     "Glaciers are melting at a rapid rate around the world with studies suggesting that in some mountain ranges glaciers could virtually disappear before the end of the century."
+    ]
+   },
+   "sources": {
+    "glacial": {
+     "kind": "source-illustration",
+     "label": "DIAGRAM AND TABLE",
+     "title": "Glacial features A, B, C and D",
+     "p": 14,
+     "box": [
+      132,
+      390,
+      436,
+      743
+     ]
+    },
+    "melting": {
+     "kind": "source-illustration",
+     "label": "PHOTOGRAPHS",
+     "title": "Melting glaciers",
+     "p": 16,
+     "box": [
+      70,
+      93,
+      526,
+      264
+     ]
+    }
+   }
+  },
+  "6": {
+   "schemeTotal": 30,
+   "intro": {
+    "a": [
+     "Examine Figures 1 to 4 below which show the formation of a developed soil profile."
+    ],
+    "c": [
+     "Read the article below and answer each of the following questions."
+    ]
+   },
+   "sources": {
+    "figures": {
+     "kind": "source-illustration",
+     "label": "FIGURES",
+     "title": "Figures 1 to 4: the formation of a developed soil profile",
+     "p": 17,
+     "box": [
+      93,
+      97,
+      523,
+      296
+     ]
+    },
+    "article": {
+     "kind": "source-text",
+     "label": "ARTICLE",
+     "title": "The world needs topsoil to grow 95% of its food",
+     "p": 18,
+     "box": [
+      54,
+      75,
+      541,
+      236
+     ]
+    }
+   }
+  },
+  "7": {
+   "schemeTotal": 49,
+   "intro": {
+    "a": [
+     "Examine the diagrams below which show different factors that influence climate."
+    ],
+    "b": [
+     "Examine the Met Éireann weather chart below and tick (✓) the correct box for each of the following questions."
+    ]
+   },
+   "sources": {
+    "factors": {
+     "kind": "source-illustration",
+     "label": "DIAGRAMS",
+     "title": "Diagrams A, B, C and D: factors that influence climate",
+     "p": 19,
+     "box": [
+      50,
+      95,
+      544,
+      217
+     ]
+    },
+    "chart": {
+     "kind": "source-illustration",
+     "label": "WEATHER CHART",
+     "title": "Met Éireann weather chart",
+     "p": 20,
+     "box": [
+      85,
+      94,
+      533,
+      307
+     ]
+    }
+   }
+  },
+  "8": {
+   "schemeTotal": 44,
+   "intro": {
+    "b": [
+     "Examine the graph below and indicate whether each of the following statements are true or false by ticking (✓) the correct box."
+    ]
+   },
+   "sources": {
+    "patterns": {
+     "kind": "source-illustration",
+     "label": "DIAGRAM",
+     "title": "Settlement patterns",
+     "p": 22,
+     "box": [
+      80,
+      115,
+      539,
+      436
+     ]
+    },
+    "graph": {
+     "kind": "source-data",
+     "label": "GRAPH",
+     "title": "Urban and Rural Population Change in Developed Regions",
+     "p": 23,
+     "box": [
+      60,
+      86,
+      525,
+      325
+     ]
+    }
+   }
+  },
+  "9": {
+   "schemeTotal": 40,
+   "intro": {
+    "b": [
+     "Examine the 1:50 000 Ordnance Survey map extract and legend which accompany this paper and answer each of the following questions."
+    ]
+   },
+   "sources": {
+    "images": {
+     "kind": "source-illustration",
+     "label": "IMAGES",
+     "title": "Images A, B and C: economic activities",
+     "p": 24,
+     "box": [
+      75,
+      121,
+      557,
+      211
+     ]
+    },
+    "tourism": {
+     "kind": "source-illustration",
+     "label": "PHOTOGRAPHS",
+     "title": "Three tourist landscapes",
+     "p": 25,
+     "box": [
+      110,
+      336,
+      501,
+      416
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {"q": 1, "parts": ["a-i"], "sources": ["tweet"], "schemePages": [4], "topic": "jc-geography-2-3", "text": ["According to the above post, how many square kilometres of forest have been destroyed?", "Tick (✓) the correct box.", "1,482 km²", "2,548 km²", "3,974 km²"], "rows": [{"kind": "point", "verbatim": "2,548 km²", "marks": 3}]},
+  {"q": 1, "parts": ["a-ii"], "sources": ["tweet"], "schemePages": [4], "topic": "jc-geography-2-3", "text": ["By what percentage did deforestation in the Amazon increase compared to May 2020?"], "rows": [{"kind": "point", "verbatim": "67%", "marks": 3}]},
+  {"q": 1, "parts": ["a-iii"], "sources": [], "schemePages": [4], "topic": "jc-geography-2-3", "stem": [], "text": ["Briefly explain one reason why deforestation is still happening in many places, including in the Amazon Rainforest."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 3, "contextNote": ["N3 + VP3", "Clearing land for agriculture, cash crops, palm oil"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 1, "perOption": 3, "perOptionSteps": [3], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 1, "parts": ["b-i"], "sources": ["fish"], "schemePages": [4], "topic": "jc-geography-2-3", "also": ["jc-geography-0-4"], "text": ["Which fishing port recorded the heaviest weight of fish landed in all three years?"], "rows": [{"kind": "point", "verbatim": "Killybegs", "marks": 3}]},
+  {"q": 1, "parts": ["b-ii"], "sources": ["fish"], "schemePages": [4], "topic": "jc-geography-0-4", "also": ["jc-geography-2-3"], "text": ["Calculate the total weight of fish landed at Dingle Port for the years 2019, 2020 and 2021.", "Use the correct unit of measurement in your answer."], "rows": [{"kind": "point", "verbatim": "27, 780 tonnes", "marks": 4, "contextNote": ["4 marks for calculation"]}, {"kind": "criterion", "verbatim": "1 mark for unit", "marks": 1}]},
+  {"q": 1, "parts": ["b-iii"], "sources": [], "schemePages": [4], "topic": "jc-geography-2-3", "stem": [], "text": ["Which of the following sentences best describes overfishing?", "Tick (✓) the correct box.", "Overfishing occurs when fish are taken from the water faster than they can reproduce.", "Overfishing occurs when trawlers only take enough fish so they are not at risk of becoming extinct in an area."], "rows": [{"kind": "point", "verbatim": "Overfishing occurs when fish are taken from the water faster than they can reproduce.", "marks": 3}]},
+  {"q": 1, "parts": ["b-iv"], "sources": [], "schemePages": [4], "topic": "jc-geography-2-3", "stem": [], "text": ["Explain two ways governments could reduce overfishing."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 3, "contextNote": ["(N3 + VP2) + (N3 + VP2)", "Quotas, limit the amount of fish caught", "Exclusion Zones, allow fish to reproduce"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 1, "perOption": 2, "perOptionSteps": [2], "options": [], "responseSlotsOnly": true}}, {"kind": "point", "verbatim": "Naming", "marks": 3}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 1, "perOption": 2, "perOptionSteps": [2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 2, "parts": ["a"], "sources": ["cycle"], "schemePages": [5], "topic": "jc-geography-1-4", "sequence": ["D", "B", "C", "A"], "text": ["Match each of the letters A, B, C and D on the water cycle diagram with the correct term in the table."], "rows": [{"kind": "point", "verbatim": "Evaporation — D", "marks": 2}, {"kind": "point", "verbatim": "Runoff — B", "marks": 2}, {"kind": "point", "verbatim": "Precipitation — C", "marks": 2}, {"kind": "point", "verbatim": "Condensation — A", "marks": 2}]},
+  {"q": 2, "parts": ["b-i"], "sources": ["aerial"], "schemePages": [5], "topic": "jc-geography-0-3", "also": ["jc-geography-1-6"], "choices": 3, "text": ["In which of the following locations of the aerial photograph above can the lake be found?", "Left foreground", "Right foreground", "Left background"], "rows": [{"kind": "point", "verbatim": "Left background", "marks": 4}]},
+  {"q": 2, "parts": ["b-ii"], "sources": ["map-town", "legend"], "schemePages": [5], "topic": "jc-geography-0-0", "also": ["jc-geography-1-6"], "choices": 3, "text": ["Which of the following is the correct six-figure grid reference for Cathaleen’s Fall Generating Station?", "G 898 634", "G 888 613", "G 834 593"], "rows": [{"kind": "point", "verbatim": "G 888 613", "marks": 4}]},
+  {"q": 2, "parts": ["b-iii"], "sources": ["aerial"], "schemePages": [5], "topic": "jc-geography-1-6", "also": ["jc-geography-1-4"], "choices": 3, "text": ["Assaroe Lake is an example of a manmade lake formed behind the Hydroelectric Generating Station.", "Which of the following is the correct name for this type of lake?", "Reservoir", "Ribbon", "Corrie"], "rows": [{"kind": "point", "verbatim": "Reservoir", "marks": 3}]},
+  {"q": 2, "parts": ["b-iv"], "sources": [], "schemePages": [5], "topic": "jc-geography-1-6", "choices": 2, "stem": [], "text": ["Which type of energy is hydroelectric power (HEP)?", "Renewable", "Non-Renewable"], "rows": [{"kind": "point", "verbatim": "Renewable", "marks": 3}]},
+  {"q": 2, "parts": ["b-v"], "sources": [], "schemePages": [5], "topic": "jc-geography-1-6", "choices": 2, "stem": [], "text": ["Solar energy is a type of renewable energy.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 3}]},
+  {"q": 2, "parts": ["c"], "sources": [], "schemePages": [5], "topic": "jc-geography-2-1", "also": ["jc-geography-1-6"], "stem": [], "text": ["The building of a dam on a river can have positive and negative impacts on the area around it.", "Discuss two impacts of building of a new dam and HEP station."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["(N2 + VP2 + VP2) + (N2 + VP2 + VP2)", "Can be positive or negative impact.", "Recreational area, boating activities, tourism, floods land, people lose their homes, forced to migrate."]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}, {"kind": "point", "verbatim": "Naming", "marks": 2}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 2, "parts": ["d"], "sources": ["map", "outline", "legend"], "schemePages": [5], "topic": "jc-geography-0-2", "stem": [], "text": ["Examine the 1:50 000 Ordnance Survey map and legend supplied with this paper.", "In the space provided below complete the sketch map of the Ballyshannon area by showing and naming each of the following:", "Assaroe Lake", "The N15 north of the River Erne", "Cathaleen’s Fall Generating Station", "Belalt Strand"], "rows": [{"kind": "criterion", "verbatim": "Show = 1m", "marks": 4, "contextNote": ["For each of the four items:"], "parts": [{"name": "Assaroe Lake", "marks": 1, "permitted": [0, 1]}, {"name": "The N15 north of the River Erne", "marks": 1, "permitted": [0, 1]}, {"name": "Cathaleen’s Fall Generating Station", "marks": 1, "permitted": [0, 1]}, {"name": "Belalt Strand", "marks": 1, "permitted": [0, 1]}]}, {"kind": "criterion", "verbatim": "Label = 1m", "marks": 4, "parts": [{"name": "Assaroe Lake", "marks": 1, "permitted": [0, 1]}, {"name": "The N15 north of the River Erne", "marks": 1, "permitted": [0, 1]}, {"name": "Cathaleen’s Fall Generating Station", "marks": 1, "permitted": [0, 1]}, {"name": "Belalt Strand", "marks": 1, "permitted": [0, 1]}]}]},
+  {"q": 3, "parts": ["a-i"], "sources": ["quake"], "schemePages": [6], "topic": "jc-geography-1-0", "sequence": ["D", "B", "C", "A"], "text": ["Match each of the features labelled A, B, C and D on the diagram with the correct feature in the table."], "rows": [{"kind": "point", "verbatim": "Epicentre — D", "marks": 2}, {"kind": "point", "verbatim": "Fault line — B", "marks": 2}, {"kind": "point", "verbatim": "Focus — C", "marks": 2}, {"kind": "point", "verbatim": "Shock waves — A", "marks": 2}]},
+  {"q": 3, "parts": ["a-ii"], "sources": ["quake"], "schemePages": [6], "topic": "jc-geography-1-0", "text": ["Which of the following types of movement can be seen at the plate boundary in the diagram?", "Tick (✓) the correct box.", "Sliding", "Separating", "Colliding"], "rows": [{"kind": "point", "verbatim": "Sliding", "marks": 3}]},
+  {"q": 3, "parts": ["a-iii"], "sources": [], "schemePages": [6], "topic": "jc-geography-1-0", "stem": [], "text": ["Name one scale used to measure earthquakes."], "rows": [{"kind": "anyN", "verbatim": "Richter/ Mercalli / Modified Mercalli / Moment Magnitude Scale (MMS)", "group": {"claimMax": 1, "perOption": 3, "options": ["Richter", "Mercalli", "Modified Mercalli", "Moment Magnitude Scale (MMS)"]}}]},
+  {"q": 3, "parts": ["a-iv"], "sources": [], "schemePages": [6], "topic": "jc-geography-1-0", "stem": [], "text": ["What is the name given to the small tremors that follow the main earthquake?"], "rows": [{"kind": "point", "verbatim": "Aftershocks", "marks": 3}]},
+  {"q": 3, "parts": ["a-v"], "sources": [], "schemePages": [6], "topic": "jc-geography-1-0", "stem": [], "text": ["Briefly explain the term epicentre."], "rows": [{"kind": "criterion", "verbatim": "The point on the surface of the earth, directly above the focus", "marks": 4, "permitted": [0, 2, 4]}]},
+  {"q": 3, "parts": ["b"], "sources": ["responses"], "schemePages": [6], "topic": "jc-geography-2-0", "sequence": ["B", "C", "A", "D"], "example": ["D"], "stem": [], "text": ["Examine the photographs below of different ways that people have responded to earthquakes and answer the question below.", "Match each of the photographs A, B, C and D with the response that best matches it in the table below. One has been completed for you.", "Earthquake Drills", "Search and Rescue Crews", "Emergency Shelter", "Tsunami Walls"], "rows": [{"kind": "point", "verbatim": "Earthquake Drills — B", "marks": 2}, {"kind": "point", "verbatim": "Search and Rescue Crews — C", "marks": 2}, {"kind": "point", "verbatim": "Emergency Shelter — A", "marks": 2}]},
+  {"q": 3, "parts": ["c-i"], "sources": [], "schemePages": [6], "topic": "jc-geography-2-0", "stem": [], "text": ["Name a location that you have studied where an earthquake or volcanic eruption has occurred."], "rows": [{"kind": "anyN", "verbatim": "Named location", "openList": true, "group": {"claimMax": 1, "perOption": 2, "options": [], "unlistedAnswersOnly": true}}]},
+  {"q": 3, "parts": ["c-ii"], "sources": [], "schemePages": [6], "topic": "jc-geography-2-0", "stem": [], "text": ["Name and explain one economic and one social impact of volcanoes and/or earthquakes."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["(N2 + VP2 + VP2) + (N2 + VP2 + VP2)", "Economic – Damage to businesses, loss of employment, loss of income", "Social – homes destroyed, forced migration, people live in refugee camps"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}, {"kind": "point", "verbatim": "Naming", "marks": 2}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 3, "parts": ["c-iii"], "sources": [], "schemePages": [6], "topic": "jc-geography-1-2", "also": ["jc-geography-2-0"], "stem": [], "text": ["Briefly explain how earthquakes or volcanic activity can cause mass movement."], "rows": [{"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 2, "perOptionSteps": [2, 2], "options": [], "responseSlotsOnly": true}, "contextNote": ["VP2 + VP2"]}]},
+  {"q": 4, "parts": ["a-i"], "sources": ["report"], "schemePages": [7], "topic": "jc-geography-3-6", "text": ["According to the report, what country did Donncha O’Callaghan visit?"], "rows": [{"kind": "point", "verbatim": "Syria", "marks": 3}]},
+  {"q": 4, "parts": ["a-ii"], "sources": ["report"], "schemePages": [7], "topic": "jc-geography-3-1", "text": ["List the two push factors stated in the article."], "rows": [{"kind": "point", "verbatim": "Natural Disasters", "marks": 3}, {"kind": "point", "verbatim": "War", "marks": 3}]},
+  {"q": 4, "parts": ["a-iii"], "sources": [], "schemePages": [7], "topic": "jc-geography-3-6", "stem": [], "text": ["Name the type of aid offered to people immediately following a natural disaster or war.", "Tick (✓) the correct box.", "Development aid", "Emergency aid"], "rows": [{"kind": "point", "verbatim": "Emergency aid", "marks": 3}]},
+  {"q": 4, "parts": ["a-iv"], "sources": [], "schemePages": [7], "topic": "jc-geography-3-1", "also": ["jc-geography-3-6"], "stem": [], "text": ["Choose the correct term from the box below to complete each of the following sentences. One has been completed for you.", "work", "asylum seeker", "emigration", "multilateral", "barrier", "(a) Leaving a country to live in another country is known as __________________.", "(b) Moving to a new location in search of ___________________ is an economic factor.", "(c) A person who has been forced to leave their home in search of safety or security is known as an asylum seeker.", "(d) Something that prevents or discourages a person from migrating is known as a ___________________ to migration.", "(e) UNICEF is an example of a ____________________ aid agency."], "rows": [{"kind": "point", "verbatim": "Leaving a country to live in another country is known as __________________. — Emigration", "marks": 3}, {"kind": "point", "verbatim": "Moving to a new location in search of ___________________ is an economic factor. — Work", "marks": 3}, {"kind": "point", "verbatim": "Something that prevents or discourages a person from migrating is known as a ___________________ to migration. — Barrier", "marks": 3}, {"kind": "point", "verbatim": "UNICEF is an example of a ____________________ aid agency. — Multilateral", "marks": 3}]},
+  {"q": 4, "parts": ["b"], "sources": [], "schemePages": [7], "topic": "jc-geography-3-5", "also": ["jc-geography-3-4"], "stem": [], "text": ["Donncha O’Callaghan states in the article that “These children badly need our help.”", "Explain how improving access to healthcare can benefit young people in the developing world."], "rows": [{"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 3, "perOption": 3, "perOptionSteps": [3, 3, 2], "options": [], "responseSlotsOnly": true}, "contextNote": ["VP3 + VP3 + VP2", "Increase life expectancy, vaccinations, TB"]}]},
+  {"q": 4, "parts": ["c-i"], "sources": ["pies"], "schemePages": [7], "topic": "jc-geography-0-4", "also": ["jc-geography-3-4"], "text": ["Name the sector with the lowest percentage (%) employment in economic activities in Country B?"], "rows": [{"kind": "point", "verbatim": "Secondary", "marks": 3}]},
+  {"q": 4, "parts": ["c-ii"], "sources": ["pies"], "schemePages": [7], "topic": "jc-geography-0-4", "also": ["jc-geography-3-4"], "text": ["Calculate X the percentage of people employed in primary economic activities in Country A."], "rows": [{"kind": "point", "verbatim": "4%", "marks": 5}]},
+  {"q": 4, "parts": ["c-iii"], "sources": ["pies"], "schemePages": [7], "topic": "jc-geography-3-4", "also": ["jc-geography-0-4"], "text": ["Which of the two countries in the pie charts on the previous page is more economically developed?", "Tick (✓) the correct box.", "Country A", "Country B", "Explain one reason for your answer."], "rows": [{"kind": "point", "verbatim": "Country A", "marks": 2}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 3, "perOption": 2, "perOptionSteps": [2, 2, 2], "options": [], "responseSlotsOnly": true}, "contextNote": ["VP2 + VP2 + VP2", "More employed in tertiary, higher-level education"]}]},
+  {"q": 5, "parts": ["a"], "sources": ["glacial"], "schemePages": [8], "topic": "jc-geography-1-4", "sequence": ["D", "A", "C", "B"], "example": ["C"], "text": ["Complete the grid below matching the letter with the glacial feature named in the table. One has been completed for you."], "rows": [{"kind": "point", "verbatim": "Esker — D", "marks": 2}, {"kind": "point", "verbatim": "Drumlin — A", "marks": 2}, {"kind": "point", "verbatim": "Moraine — B", "marks": 2}]},
+  {"q": 5, "parts": ["b"], "sources": [], "schemePages": [8], "topic": "jc-geography-1-4", "stem": [], "text": ["Name one feature of glacial erosion and explain, with the aid of a labelled diagram, how it was formed."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 3, "contextNote": ["N3 + VP3 + VP2 + VP2 + Dg2", "Accept valid features of erosion only.", "One VP reserved for a named process of glacial erosion. [Plucking, Abrasion, Freeze-thaw action]"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 3, "perOption": 3, "perOptionSteps": [3, 2, 2], "options": [], "responseSlotsOnly": true}}, {"kind": "point", "verbatim": "Diagram", "marks": 2}]},
+  {"q": 5, "parts": ["c"], "sources": ["melting"], "schemePages": [8], "topic": "jc-geography-2-5", "also": ["jc-geography-1-4"], "text": ["Discuss one reason why glaciers are melting at a worrying speed."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 2, "contextNote": ["N2 + VP2 + VP2 + VP2", "Increase in temperature, human activity, etc."]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 3, "perOption": 2, "perOptionSteps": [2, 2, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 6, "parts": ["a-i"], "sources": ["figures"], "schemePages": [9], "topic": "jc-geography-1-3", "sequence": ["3", "1", "4", "2"], "example": ["3"], "text": ["Match each of the Figures 1 to 4 above with the stage of formation in the table below that best matches it. One has been completed for you.", "Horizons begin to form", "Bedrock begins to break down", "Defined horizons in a developed soil", "Organic matter starts to decay"], "rows": [{"kind": "point", "verbatim": "Bedrock begins to break down — 1", "marks": 2}, {"kind": "point", "verbatim": "Defined horizons in a developed soil — 4", "marks": 2}, {"kind": "point", "verbatim": "Organic matter starts to decay — 2", "marks": 2}]},
+  {"q": 6, "parts": ["a-ii"], "sources": [], "schemePages": [9], "topic": "jc-geography-1-3", "also": ["jc-geography-1-2"], "stem": [], "text": ["Name a type of weathering that can have an influence on soil formation."], "rows": [{"kind": "anyN", "verbatim": "Named type of weathering: Physical, Chemical, Biological", "group": {"claimMax": 1, "perOption": 3, "options": ["Physical", "Chemical", "Biological"]}}]},
+  {"q": 6, "parts": ["b"], "sources": [], "schemePages": [9], "topic": "jc-geography-1-3", "stem": [], "text": ["Explain how one of the following factors influences soil formation.", "Climate", "Vegetation", "Parent material"], "rows": [{"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 3, "perOption": 2, "perOptionSteps": [2, 2, 2], "options": [], "responseSlotsOnly": true}, "contextNote": ["VP2 + VP2 + VP2", "Climate: rate of weathering depends on temperature and precipitation", "Vegetation: creates plant litter which breaks down to form humus", "Parent Material: weathered rock provides minerals and nutrients"]}]},
+  {"q": 6, "parts": ["c-i"], "sources": ["article"], "schemePages": [9], "topic": "jc-geography-2-3", "also": ["jc-geography-1-3"], "text": ["How much of the world’s soil is moderately or highly degraded?"], "rows": [{"kind": "point", "verbatim": "A third", "marks": 3}]},
+  {"q": 6, "parts": ["c-ii"], "sources": ["article"], "schemePages": [9], "topic": "jc-geography-2-3", "also": ["jc-geography-1-3"], "text": ["List two causes of soil erosion mentioned in the article."], "rows": [{"kind": "point", "verbatim": "Intensive agriculture", "marks": 2}, {"kind": "point", "verbatim": "Industrial activity", "marks": 2}]},
+  {"q": 6, "parts": ["c-iii"], "sources": [], "schemePages": [9], "topic": "jc-geography-2-3", "also": ["jc-geography-1-3"], "stem": [], "text": ["Describe one impact of soil erosion."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 3, "contextNote": ["N3 + VP3 + VP2", "Soil is no longer fertile, crop failure, famine"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 2, "perOption": 3, "perOptionSteps": [3, 2], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 7, "parts": ["a-i"], "sources": ["factors"], "schemePages": [10], "topic": "jc-geography-1-5", "sequence": ["D", "A", "B", "C"], "text": ["Match each of the diagrams labelled A to D to the factor affecting climate that best matches it by writing the correct letter in the table below.", "Aspect", "Latitude", "Prevailing Winds", "Altitude"], "rows": [{"kind": "point", "verbatim": "Aspect — D", "marks": 2}, {"kind": "point", "verbatim": "Latitude — A", "marks": 2}, {"kind": "point", "verbatim": "Prevailing Winds — B", "marks": 2}, {"kind": "point", "verbatim": "Altitude — C", "marks": 2}]},
+  {"q": 7, "parts": ["a-ii"], "sources": [], "schemePages": [10], "topic": "jc-geography-1-5", "stem": [], "text": ["Name Ireland’s climate."], "rows": [{"kind": "point", "verbatim": "Cool Temperate Oceanic", "marks": 3}]},
+  {"q": 7, "parts": ["a-iii"], "sources": ["factors"], "schemePages": [10], "topic": "jc-geography-1-5", "text": ["Which factor listed in the table in part (i) has the biggest impact on Ireland’s climate? Justify your answer.", "Aspect", "Latitude", "Prevailing Winds", "Altitude"], "rows": [{"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 3, "perOption": 2, "perOptionSteps": [2, 2, 2], "options": [], "responseSlotsOnly": true}, "contextNote": ["VP2 + VP2 + VP2", "Aspect: south facing slopes are warmer for crops to grow", "Latitude: summer tilted towards the sun and warmer temperatures", "Prevailing wind: south westerly warm moist air from the Atlantic Ocean", "Altitude: western mountains cause relief rainfall"]}]},
+  {"q": 7, "parts": ["b-i"], "sources": ["chart"], "schemePages": [10], "topic": "jc-geography-1-5", "also": ["jc-geography-0-4"], "choices": 2, "text": ["Which of the following is Ireland under the influence of?", "High Pressure", "Low Pressure"], "rows": [{"kind": "point", "verbatim": "High Pressure", "marks": 3}]},
+  {"q": 7, "parts": ["b-ii"], "sources": ["chart"], "schemePages": [10], "topic": "jc-geography-1-5", "also": ["jc-geography-0-4"], "choices": 3, "text": ["What is the atmospheric pressure over the area marked X?", "1028 mb", "1024 mb", "1032 mb"], "rows": [{"kind": "point", "verbatim": "1032 mb", "marks": 3}]},
+  {"q": 7, "parts": ["b-iii"], "sources": ["chart"], "schemePages": [10], "topic": "jc-geography-1-5", "choices": 2, "text": ["On the chart above, in which area of pressure will there be higher precipitation?", "High Pressure", "Low Pressure"], "rows": [{"kind": "point", "verbatim": "Low Pressure", "marks": 3}]},
+  {"q": 7, "parts": ["b-iv"], "sources": ["chart"], "schemePages": [10], "topic": "jc-geography-1-5", "also": ["jc-geography-0-4"], "choices": 3, "chosen": "3 mm – 6 mm", "text": ["Which of the following levels of precipitation is forecast to fall in the area marked Y?", "0.3 mm – 0.5 mm", "3 mm – 6 mm", "12 mm – 20 mm"], "rows": [{"kind": "point", "verbatim": "3-6 mm", "marks": 3}]},
+  {"q": 7, "parts": ["b-v"], "sources": [], "schemePages": [10], "topic": "jc-geography-1-5", "choices": 2, "stem": [], "text": ["Which of the following is the unit of measurement for precipitation?", "Millimetres (mm)", "Millibars (mb)"], "rows": [{"kind": "point", "verbatim": "Millimetres (mm)", "marks": 3}]},
+  {"q": 7, "parts": ["b-vi"], "sources": [], "schemePages": [10], "topic": "jc-geography-1-5", "choices": 3, "stem": [], "text": ["Which of the following is the instrument used to measure precipitation?", "Barometer", "Rain gauge", "Anemometer"], "rows": [{"kind": "point", "verbatim": "Rain gauge", "marks": 3}]},
+  {"q": 7, "parts": ["c-i", "c-ii", "c-iii"], "sources": [], "schemePages": [10], "topic": "jc-geography-1-5", "stem": [], "text": ["(i) Name one example of a significant weather event that you have studied.", "(ii) Name a location that was affected by the weather event named in part (i).", "(iii) Explain how the weather event named in part (i) was formed. Use at least one diagram in your answer."], "rows": [{"kind": "criterion", "verbatim": "Accurate named significant weather event", "marks": 2}, {"kind": "criterion", "verbatim": "Accurate named location", "marks": 2}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 3, "perOption": 3, "perOptionSteps": [3, 3, 2], "options": [], "responseSlotsOnly": true}, "contextNote": ["VP3 + VP3 + VP2 + Dg2"]}, {"kind": "point", "verbatim": "Diagram", "marks": 2}]},
+  {"q": 8, "parts": ["a-i"], "sources": ["patterns"], "schemePages": [11], "topic": "jc-geography-3-2", "text": ["Match each of the terms in the table below with the settlement pattern in the diagram that best matches it. One has been completed for you."], "rows": [{"kind": "point", "verbatim": "Linear", "marks": 3}, {"kind": "point", "verbatim": "Dispersed", "marks": 3}, {"kind": "point", "verbatim": "Clustered/Nucleated", "marks": 3}]},
+  {"q": 8, "parts": ["a-ii"], "sources": ["map", "legend"], "schemePages": [11], "topic": "jc-geography-0-0", "also": ["jc-geography-3-2"], "stem": [], "text": ["Examine the 1:50 000 Ordnance Survey map of Ballyshannon supplied with this paper.", "Give a four-figure grid reference for an example of a linear settlement pattern that can be seen on the map."], "rows": [{"kind": "criterion", "verbatim": "Accurate Grid Reference", "marks": 5, "contextNote": ["Includes subzone letter and coordinates in easting and northing order"]}]},
+  {"q": 8, "parts": ["a-iii"], "sources": [], "schemePages": [11], "topic": "jc-geography-3-2", "stem": [], "text": ["Explain briefly why linear settlement patterns develop."], "rows": [{"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 3, "perOption": 2, "perOptionSteps": [2, 2, 2], "options": [], "responseSlotsOnly": true}, "contextNote": ["VP2 + VP2 + VP2", "Linear: in a line along a road, access to services such as electricity"]}]},
+  {"q": 8, "parts": ["b-i"], "sources": ["graph"], "schemePages": [11], "topic": "jc-geography-0-4", "also": ["jc-geography-3-3"], "choices": 2, "text": ["Since 1960 more people have been living in urban areas than rural areas.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 3}]},
+  {"q": 8, "parts": ["b-ii"], "sources": ["graph"], "schemePages": [11], "topic": "jc-geography-0-4", "also": ["jc-geography-3-3"], "choices": 2, "text": ["There were over 1 billion people living in urban areas in developed regions in 2010.", "True", "False"], "rows": [{"kind": "point", "verbatim": "False", "marks": 3}]},
+  {"q": 8, "parts": ["b-iii"], "sources": ["graph"], "schemePages": [11], "topic": "jc-geography-0-4", "also": ["jc-geography-3-3"], "choices": 2, "text": ["Rural population is set to decrease between 2010 and 2040.", "True", "False"], "rows": [{"kind": "point", "verbatim": "True", "marks": 3}]},
+  {"q": 8, "parts": ["b-iv"], "sources": ["graph"], "schemePages": [11], "topic": "jc-geography-0-4", "also": ["jc-geography-3-3"], "choices": 2, "text": ["From 1950 to 2000 the overall trends showed a decline in the number of people living in rural areas and a rise in people living in urban areas.", "True", "False"], "rows": [{"kind": "point", "verbatim": "False", "marks": 3}]},
+  {"q": 8, "parts": ["c"], "sources": [], "schemePages": [11], "topic": "jc-geography-3-3", "stem": [], "text": ["Explain two reasons why more people are living in urban areas than rural areas."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 3, "contextNote": ["(N3 + VP3) + (N3 + VP3)"]}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 1, "perOption": 3, "perOptionSteps": [3], "options": [], "responseSlotsOnly": true}}, {"kind": "point", "verbatim": "Naming", "marks": 3}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 1, "perOption": 3, "perOptionSteps": [3], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 9, "parts": ["a"], "sources": ["images"], "schemePages": [12], "topic": "jc-geography-2-2", "also": ["jc-geography-2-4", "jc-geography-2-7"], "text": ["Examine the images below of different economic activities. State in the table below whether each image shows an example of a primary, secondary or tertiary economic activity."], "rows": [{"kind": "point", "verbatim": "A Secondary", "marks": 3}, {"kind": "point", "verbatim": "B Primary", "marks": 3}, {"kind": "point", "verbatim": "C Tertiary", "marks": 3}]},
+  {"q": 9, "parts": ["b-i"], "sources": ["map-town", "legend"], "schemePages": [12], "topic": "jc-geography-0-2", "also": ["jc-geography-2-7"], "text": ["The Tourist Information Office in Ballyshannon has regular opening times.", "Tick (✓) the correct box.", "True", "False"], "rows": [{"kind": "point", "verbatim": "False", "marks": 3}]},
+  {"q": 9, "parts": ["b-ii"], "sources": ["map-town", "legend"], "schemePages": [12], "topic": "jc-geography-0-0", "text": ["Give a six-figure grid reference for the Tourist Information Office in Ballyshannon."], "rows": [{"kind": "point", "verbatim": "G 878 614", "marks": 5}]},
+  {"q": 9, "parts": ["b-iii"], "sources": ["map", "legend"], "schemePages": [12], "topic": "jc-geography-0-2", "also": ["jc-geography-2-7"], "text": ["What type of road is the R231?"], "rows": [{"kind": "point", "verbatim": "Regional", "marks": 3}]},
+  {"q": 9, "parts": ["b-iv"], "sources": ["map-measure", "scale", "legend"], "schemePages": [12], "topic": "jc-geography-0-0", "text": ["Calculate the area, in km², shown on the map."], "rows": [{"kind": "point", "verbatim": "108 km²", "marks": 4}]},
+  {"q": 9, "parts": ["b-v"], "sources": ["map", "legend"], "schemePages": [12], "topic": "jc-geography-2-7", "also": ["jc-geography-0-1"], "text": ["Explain one way that the physical geography of the Ballyshannon area influenced the route of the N15 national primary road. Use map evidence to support your answer."], "rows": [{"kind": "point", "verbatim": "Naming", "marks": 3, "contextNote": ["N3 + Ev2 + VP3", "Low lying area"]}, {"kind": "point", "verbatim": "Evidence", "marks": 2}, {"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 1, "perOption": 3, "perOptionSteps": [3], "options": [], "responseSlotsOnly": true}}]},
+  {"q": 9, "parts": ["c"], "sources": ["tourism"], "schemePages": [12], "topic": "jc-geography-2-7", "text": ["Discuss how the physical geography of an area helps to attract tourists."], "rows": [{"kind": "anyN", "verbatim": "Valid point", "openList": true, "group": {"claimMax": 4, "perOption": 2, "perOptionSteps": [2, 2, 2, 2], "options": [], "responseSlotsOnly": true}, "contextNote": ["VP2 + VP2 + VP2 + VP2", "Reference to climate, geomorphology, terrain etc."]}]}
+ ]
+}

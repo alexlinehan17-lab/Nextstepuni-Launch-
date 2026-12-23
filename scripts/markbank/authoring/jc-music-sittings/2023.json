@@ -1,0 +1,886 @@
+{
+ "year": 2023,
+ "about": "Every printed part of the 2023 paper is on a card below or waits in the lane's LISTENING.md. A part waits when any of its marks depend on what is heard; a part whose whole scheme answer can be read from what the paper prints (the score, a grid, a picture) is a card (desk ruling, 22 Dec 2026).",
+ "sources": {
+  "flute": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The flute melody with its six empty chord boxes, and the chord bank grid, printed with Question 3(d)",
+   "p": 12,
+   "box": [
+    55,
+    160,
+    545,
+    655
+   ]
+  },
+  "triadX": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The score printed with Question 4(c), its three notes under X, and the choices printed for Question 4(c)(iii) and (iv)",
+   "p": 14,
+   "box": [
+    55,
+    70,
+    545,
+    335
+   ],
+   "more": [
+    {
+     "p": 14,
+     "box": [
+      55,
+      515,
+      545,
+      735
+     ]
+    }
+   ]
+  },
+  "rhythm": {
+   "kind": "source-illustration",
+   "label": "Score",
+   "ownTitle": true,
+   "title": "The given rhythm, bars 1–4, and the empty melody stave in C major, printed with Question 5(c)",
+   "p": 18,
+   "box": [
+    55,
+    205,
+    545,
+    355
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "b-i",
+    "b-ii",
+    "b-iii"
+   ],
+   "kind": "question",
+   "topic": "3-8",
+   "marks": 12,
+   "schemePage": 5,
+   "about": "An advertisement the student has studied: two features of its music, and how the music supports the message and promotes the product.",
+   "joinReason": "(ii) and (iii) ask about the music of the advertisement named in (i): they cannot be answered without it.",
+   "stem": "Music is used in advertising to support the message and promote the product.",
+   "question": [
+    "(i) Name an advertisement you have studied.",
+    "(ii) Describe two features of the music used in this advertisement.",
+    "(iii) Describe how the music helps to support the message and promote the product in this advertisement."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "v": "Naming the advertisement = 2 marks",
+     "schemeNote": [
+      "If the music used in the advertisement cannot be identified, the candidate cannot get any marks for parts (ii) and (iii). If the ad cannot be found - give marks for naming the ad only"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Feature 1:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": "Valid Description",
+     "schemeNote": [
+      "Candidates can get full marks for correct features if the piece of music can be identified from their answer.",
+      "Mood/lyrics without reference to the music = 1",
+      "In open questions mark the overall quality of the statement as below.",
+      "Fully correct = 3",
+      "Not fully correct/General statement = 2",
+      "Some Merit = 1"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Feature 2:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": "Valid Description"
+    },
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "openList": true,
+     "v": "Answer must reference the music, the message in the ad and how it promotes the product.",
+     "schemeNote": [
+      "May include: style/genre, mood, lyrics, tempo, dynamics, instruments.",
+      "Candidates who do not answer part (i) can still get full marks for (ii) and (iii) if the piece of music in the advertisement can be identified at this point (but they still cannot get any marks for (i)).",
+      "In open questions mark the overall quality of the statement as below.",
+      "Fully correct = 4",
+      "Not fully correct = 3",
+      "General statement = 2",
+      "Some Merit = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "topic": "3-11",
+   "marks": 6,
+   "schemePage": 8,
+   "about": "Irish musicians on Irish radio: two ways more airplay would help them.",
+   "question": [
+    "The media is very important to Irish songwriters and musicians.",
+    "Give two ways in which Irish musicians would benefit from more airplay on Irish radio."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer 1:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": [
+      "more royalties",
+      "more recognition",
+      "more streaming",
+      "nominations/awards",
+      "More opportunities to promote the artist - interviews.",
+      "More work for the songwriters and musicians",
+      "Any other valid answer"
+     ],
+     "schemeNote": [
+      "Any 2 of the following (or similar): 3+3",
+      "In open questions mark the overall quality of the statement as below.",
+      "Fully correct = 3",
+      "Not fully correct/General statement = 2",
+      "Some Merit = 1"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Answer 2:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": [
+      "more royalties",
+      "more recognition",
+      "more streaming",
+      "nominations/awards",
+      "More opportunities to promote the artist - interviews.",
+      "More work for the songwriters and musicians",
+      "Any other valid answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-i",
+    "c-ii"
+   ],
+   "kind": "question",
+   "topic": "2-8",
+   "marks": 7,
+   "schemePage": 10,
+   "about": "Two songs the student has studied with similar chord progressions, and how the progressions are similar.",
+   "joinReason": "(ii) describes how the chord progressions of the two songs named in (i) are similar: it cannot be answered without them.",
+   "question": [
+    "(i) Name two songs you have studied that use chord progressions that are similar to each other.",
+    "(ii) Describe how the chord progressions in the songs you have named are similar."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Song 1:",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "openList": true,
+     "v": "… 2",
+     "schemeNote": [
+      "1 song named = 0m.",
+      "song title not fully correct = 1m"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Song 2:",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "openList": true,
+     "v": "… 2"
+    },
+    {
+     "t": "criterion",
+     "head": "Description:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": "Progressions must be similar in both songs for at least one phrase",
+     "schemeNote": [
+      "For example. I-vi-ii-V ; I-vi-IV-V",
+      "upper or lower case chords/symbols acceptable here",
+      "Generic statements = 1m – e.g. uses primary triads",
+      "If the candidate uses “cadences” in the description without any other similarity between the songs, allow 1m for each song.",
+      "In open questions mark the overall quality of the statement as below.",
+      "Fully correct = 3",
+      "Not fully correct/General statement = 2",
+      "Some Merit = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "topic": "1-4",
+   "marks": 30,
+   "schemePage": 11,
+   "source": "flute",
+   "about": "Composing: chord symbols for six empty boxes under a melody in G major, with the chord bank grid.",
+   "question": [
+    "Composing Task",
+    "A friend who plays the flute has asked you to add backing chords to a melody they are practising for a school show.",
+    "Insert suitable chord symbols in the boxes provided. The first chord has been inserted for you."
+   ],
+   "answerPicture": {
+    "p": 11,
+    "box": [
+     50,
+     135,
+     560,
+     395
+    ],
+    "alt": "The scheme's chords for the six boxes of the flute melody, with the chords it gives 3 marks and 1 mark."
+   },
+   "practice": [
+    "Box 1 to Box 6 are the six empty boxes in the order the score prints them, numbered as the scheme's picture of the answer numbers them."
+   ],
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Box 1",
+     "options": [
+      "C",
+      "Am",
+      "if Am to G is used - Am = 3 marks"
+     ],
+     "optionMarks": [
+      5,
+      5,
+      3
+     ],
+     "optionOf": [
+      null,
+      null,
+      1
+     ],
+     "claim": 1,
+     "per": 5,
+     "schemeNote": [
+      "5 marks per suitable chord",
+      "In boxes 1-2 and 3-4 if Am to G is used - Am = 3 marks, G = 5 marks.",
+      "Where the root of a chord is correct but the suffix is missing: 0 marks",
+      "Allow 2 marks for each suitable chord that is notated in Roman Numerals.",
+      "As above in box 1-2 and 3-4 if ii-I is used - ii = 1 mark, I = 2 marks.",
+      "Chords must be fully correct to be awarded this mark. Roman numeral notation must be completely accurate: Upper case for major chords (i.e. no dots on the “I”s); Lower case for minor chords (i.e. dots on the “i”s)."
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Box 2",
+     "options": [
+      "G",
+      "D",
+      "D7",
+      "Bm"
+     ],
+     "optionMarks": [
+      5,
+      5,
+      3,
+      1
+     ],
+     "claim": 1,
+     "per": 5
+    },
+    {
+     "t": "anyN",
+     "label": "Box 3",
+     "options": [
+      "Am",
+      "D7",
+      "F#°",
+      "if Am to G is used - Am = 3 marks"
+     ],
+     "optionMarks": [
+      5,
+      5,
+      1,
+      3
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      0
+     ],
+     "claim": 1,
+     "per": 5
+    },
+    {
+     "t": "anyN",
+     "label": "Box 4",
+     "options": [
+      "G",
+      "Em"
+     ],
+     "claim": 1,
+     "per": 5
+    },
+    {
+     "t": "anyN",
+     "label": "Box 5",
+     "options": [
+      "D",
+      "D7"
+     ],
+     "claim": 1,
+     "per": 5,
+     "schemeNote": [
+      "The last two chords must be D or D7 and G."
+     ]
+    },
+    {
+     "t": "point",
+     "box": "Box 6",
+     "v": "G",
+     "m": 5
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c-ii",
+    "c-iii",
+    "c-iv"
+   ],
+   "kind": "question",
+   "topic": "1-5",
+   "marks": 11,
+   "schemePage": 13,
+   "source": "triadX",
+   "about": "Reading a score: the three notes at X, the triad they form, and a bar where that triad fits the melody.",
+   "joinReason": "(iii) and (iv) ask about the three notes named in (ii): they cannot be answered without them.",
+   "question": [
+    "(ii) Name the three notes at X on the score.",
+    "(iii) These notes form the triad of:",
+    "(iv) Select one of the following bars where the same triad fits the melody."
+   ],
+   "answerPicture": {
+    "p": 13,
+    "box": [
+     70,
+     440,
+     550,
+     735
+    ],
+    "alt": "The scheme's answers to Question 4(c)(ii) to (iv): the notes C, A and F, F major ticked, and bar 6 ticked."
+   },
+   "practice": [
+    "In the exam, Excerpt 3 is played twice for part (c). The answer here can be read from the printed score."
+   ],
+   "rows": [
+    {
+     "t": "point",
+     "box": "Note 1",
+     "v": "C",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "box": "Note 2",
+     "v": "A",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "box": "Note 3",
+     "v": "F",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "F major",
+     "m": 4
+    },
+    {
+     "t": "point",
+     "v": "bar 6",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c-i"
+   ],
+   "kind": "rubric",
+   "topic": "1-1",
+   "marks": 28,
+   "schemePage": 15,
+   "source": "rhythm",
+   "about": "Composing: a four-bar melody in C major to a given rhythm, ending on the keynote.",
+   "stem": [
+    "Composing task",
+    "A member of the school band has asked you to compose a melody to a rhythm they composed and to suggest a processing effect that could be added to the music."
+   ],
+   "question": [
+    "(i) Compose a melody in the key of C major to the given rhythm. End on the keynote/doh."
+   ],
+   "criteria": [
+    {
+     "id": "melody",
+     "label": "Quality of melody, including ending on doh.",
+     "max": 28,
+     "guidance": [],
+     "bands": [
+      {
+       "label": [
+        "Excellent shape, flow, sense of key and sense of direction in",
+        "melody."
+       ],
+       "range": "25—28"
+      },
+      {
+       "label": [
+        "Very good shape, flow, sense of key and sense of direction in",
+        "melody"
+       ],
+       "range": "20—24"
+      },
+      {
+       "label": [
+        "Good shape, flow, sense of key and sense of direction in",
+        "melody"
+       ],
+       "range": "15—19"
+      },
+      {
+       "label": [
+        "Fair shape, flow, sense of key and sense of direction in",
+        "melody, rhythm mostly accurate"
+       ],
+       "range": "10—14"
+      },
+      {
+       "label": [
+        "Poor shape, flow and sense of direction, poor sense of key,",
+        "rhythm somewhat accurate"
+       ],
+       "range": "5—9"
+      },
+      {
+       "label": [
+        "Little or no attempt, erratic melodic shape, given rhythm not",
+        "used"
+       ],
+       "range": "0—4"
+      }
+     ]
+    }
+   ],
+   "notes": [],
+   "practice": [
+    "Play or sing your melody to the given rhythm, then place it in the band whose description fits it, and at a mark inside it."
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c-ii"
+   ],
+   "kind": "question",
+   "topic": "3-9",
+   "marks": 6,
+   "schemePage": 15,
+   "about": "Processing effects: one that could be added to a melody, and what it does to the music.",
+   "stem": "A member of the school band has asked you to compose a melody to a rhythm they composed and to suggest a processing effect that could be added to the music.",
+   "question": [
+    "Name a processing effect that could be added to the melody and describe its effect on the music."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Processing effect:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "openList": true,
+     "v": "panning; overdubbing; reverberation; multitracking; echo; compression;",
+     "schemeNote": [
+      "Any 1 of the following (or similar): 3 + 3",
+      "Any other valid answer",
+      "Layers =1"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Description:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": "up to … 3",
+     "schemeNote": [
+      "If no effect is named but description is of a valid effect allow up to 3 marks for the description.",
+      "In open questions mark the overall quality of the statement as below.",
+      "Fully correct = 3",
+      "Not fully correct/General statement = 2",
+      "Some Merit = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c-iii"
+   ],
+   "kind": "question",
+   "topic": "2-11",
+   "marks": 4,
+   "schemePage": 15,
+   "about": "Sharing music online: how a school band could do it.",
+   "stem": "A member of the school band has asked you to compose a melody to a rhythm they composed and to suggest a processing effect that could be added to the music.",
+   "question": [
+    "Explain how the band could share their music online."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "openList": true,
+     "v": "Platform must be named.",
+     "schemeNote": [
+      "Social media/share online/email =1m",
+      "In open questions mark the overall quality of the statement as below.",
+      "Fully correct = 4",
+      "Not fully correct = 3",
+      "General statement = 2",
+      "Some Merit = 1"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c-i",
+    "c-ii",
+    "c-iii",
+    "c-iv"
+   ],
+   "kind": "question",
+   "topic": "3-3",
+   "marks": 15,
+   "schemePage": 17,
+   "about": "A contemporary or historical style the student has studied: two features of it, a piece in it, and one feature of that piece.",
+   "joinReason": "(ii) to (iv) are about the style named in (i), and (iv) about the piece named in (iii): none can be answered without (i).",
+   "question": [
+    "(i) Name a contemporary or historical style of music that you have studied.",
+    "(ii) Describe two features of this style.",
+    "(iii) Name a piece of music from this style.",
+    "(iv) Describe one musical feature of this piece of music."
+   ],
+   "rows": [
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 3,
+     "steps": [
+      0,
+      3
+     ],
+     "openList": true,
+     "v": "Contemporary/historical style of music: 3m",
+     "schemeNote": [
+      "Irish music, Irish trad music, Sean Nós = 3m",
+      "Irish style/traditional music = 0m"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Feature 1:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": "valid description.",
+     "schemeNote": [
+      "A generic feature that is valid for many styles = 0m",
+      "In open questions mark the overall quality of the statement as below.",
+      "Fully correct = 3",
+      "Not fully correct/General statement = 2",
+      "Some Merit = 1"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Feature 2:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": "valid description.",
+     "schemeNote": [
+      "A generic feature that is valid for many styles = 0m"
+     ]
+    },
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 3,
+     "steps": [
+      0,
+      3
+     ],
+     "openList": true,
+     "v": "… 3"
+    },
+    {
+     "t": "criterion",
+     "head": "Answer:",
+     "m": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "openList": true,
+     "v": "up to …3",
+     "schemeNote": [
+      "Where a candidate does not answer part (i), they cannot get any marks for parts (ii), (iii) and (iv) unless they name the style in these parts of the question.",
+      "NB - Marks cannot be awarded for correct features of a piece unless a style has been named and that piece is valid for the style."
+     ]
+    }
+   ]
+  }
+ ],
+ "waiting": [
+  {
+   "parts": [
+    "Q1(a)(i)",
+    "Q1(a)(ii)"
+   ],
+   "marks": 24,
+   "why": "listening",
+   "needs": "Three excerpts, played twice; each matched to one of three printed film titles, with a reason for each choice",
+   "topic": "3-6"
+  },
+  {
+   "parts": [
+    "Q2(a)"
+   ],
+   "marks": 22,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times; stems and beams added to the printed noteheads at X to complete the rhythm",
+   "topic": "1-6"
+  },
+  {
+   "parts": [
+    "Q2(b)(i)",
+    "Q2(b)(ii)",
+    "Q2(b)(iii)"
+   ],
+   "marks": 12,
+   "why": "listening",
+   "needs": "Excerpt 2, played four times; the voice that sings the melody and the instrument in the background, chosen, and two new features of the music from line 5 on",
+   "topic": "2-9"
+  },
+  {
+   "parts": [
+    "Q2(c)"
+   ],
+   "marks": 6,
+   "why": "listening",
+   "needs": "Excerpt 3, played twice; two ways its arrangement of the song differs from Excerpt 2's",
+   "topic": "1-13"
+  },
+  {
+   "parts": [
+    "Q3(a)(i)",
+    "Q3(a)(ii)"
+   ],
+   "marks": 8,
+   "why": "listening",
+   "needs": "Excerpt 1, played twice; the pulse and the tonality, chosen",
+   "topic": "1-9"
+  },
+  {
+   "parts": [
+    "Q3(b)(i)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 2, played three times; the texture of lines 1–4, chosen",
+   "topic": "1-8"
+  },
+  {
+   "parts": [
+    "Q3(b)(ii)"
+   ],
+   "marks": 6,
+   "why": "listening",
+   "needs": "Excerpt 2, played three times; two features of the vocal music, described",
+   "topic": "2-9"
+  },
+  {
+   "parts": [
+    "Q4(a)"
+   ],
+   "marks": 28,
+   "why": "listening",
+   "needs": "Excerpt 1, played four times; the seven missing melody notes in bars 3–4, written to the given rhythm",
+   "topic": "1-6"
+  },
+  {
+   "parts": [
+    "Q4(b)"
+   ],
+   "marks": 9,
+   "why": "listening",
+   "needs": "Excerpt 2, played three times; three words circled in line 3 where a chord change is heard",
+   "topic": "1-12"
+  },
+  {
+   "parts": [
+    "Q4(c)(i)"
+   ],
+   "marks": 6,
+   "why": "listening",
+   "needs": "Excerpt 3, played twice; the two families of instruments heard",
+   "topic": "2-9"
+  },
+  {
+   "parts": [
+    "Q5(a)"
+   ],
+   "marks": 4,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times; which of three printed graphics best matches the melody line",
+   "topic": "1-5"
+  },
+  {
+   "parts": [
+    "Q5(b)"
+   ],
+   "marks": 12,
+   "why": "listening",
+   "needs": "Excerpt 2, played three times; the order in which three printed musical ideas are heard",
+   "topic": "1-11"
+  },
+  {
+   "parts": [
+    "Q6(a)(i)",
+    "Q6(a)(ii)",
+    "Q6(a)(iii)"
+   ],
+   "marks": 12,
+   "why": "listening",
+   "needs": "Excerpt 1, played three times; the instruments that play the melody and how they play it, chosen, and one feature of the melody",
+   "topic": "2-9"
+  },
+  {
+   "parts": [
+    "Q6(b)(i)",
+    "Q6(b)(ii)"
+   ],
+   "marks": 8,
+   "why": "listening",
+   "needs": "Excerpt 2, played three times; the form of its four 8-bar phrases, and that form's name, chosen",
+   "topic": "1-8"
+  }
+ ]
+}
