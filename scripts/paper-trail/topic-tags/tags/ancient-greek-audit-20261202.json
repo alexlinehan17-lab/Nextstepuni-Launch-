@@ -13,6 +13,10 @@
         "secondary": "ancient-greek-4-1"
       },
       {
+        "n": "2",
+        "primary": "ancient-greek-4-2"
+      },
+      {
         "n": "3",
         "primary": "ancient-greek-4-3"
       },
@@ -34,6 +38,10 @@
         "n": "1",
         "primary": "ancient-greek-4-0",
         "secondary": "ancient-greek-4-1"
+      },
+      {
+        "n": "2",
+        "primary": "ancient-greek-4-2"
       },
       {
         "n": "3",

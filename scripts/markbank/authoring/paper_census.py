@@ -3644,7 +3644,7 @@ def agr_flags(P, S):
         # is what keeps its asks from looking like a reader failure.
         flags.append({'type': 'no-scheme', 'where': f'{P.year} {P.level}',
                       'detail': 'the SEC published no marking scheme for this '
-                                'sitting; every ask on it is excluded'})
+                                'sitting; use question-only cards'})
         return flags
     entries = S.entries()
     paper_keys = {a.key for a in asks}

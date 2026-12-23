@@ -27,24 +27,8 @@ it. Each of those cards binds `sourceMaterial` to the exact pages of its own
 passage in the QUESTION paper — never the scheme, which is where the answers
 are. Question 4's photograph parts bind the plate pages the same way.
 
-THE THREE REFUSALS, AND WHY EACH IS THE SCHEME'S OWN DOING
-----------------------------------------------------------
-**Translation into Greek** (Question 1 Section A). The scheme prices the
-ENGLISH the candidate is given, cut into units with a mark after each, and
-never prints the Greek that would be the answer. That is Latin's finding in
-Greek.
-
-**Translation into English** (Question 2 everywhere, Question 3(i) at Higher,
-Questions 1 and 2(i) at Ordinary). The scheme prices the GREEK the candidate
-is given, cut into units with a mark after each — "ἔπειτα δὲ γίγνεται ……
-πορεύεσθαι· 7" — and prints no English at all. Its own note says why: "Each
-mark allocation represents a complete unit of meaning to be translated."
-
-**No marking scheme at all.** The SEC published none for eleven of the 27
-sittings the corpus holds a paper for — every Ordinary sitting but 2015, 2019
-and 2023, and 2021 Higher. Those papers are censused all the same, so the
-denominator stays the paper, and every ask on them is excluded with the file
-listing as its evidence.
+agr_remaining handles the printed translation units, the two early
+scansion diagrams and the papers without model answers or published schemes.
 """
 import argparse
 import collections
@@ -96,59 +80,14 @@ def question_ref(year, level, key):
     return f'{year} {level.upper()} {key_label(key, SUBJECT)}'
 
 
-# --------------------------------------------------------------- evidence ---
-COMPOSITION_EVIDENCE = (
-    'the scheme states no Greek for this ask. It prints the ENGLISH the '
-    'candidate is given, cut into the units it prices — "The philosopher '
-    '................................................ unlocked. 6", "One '
-    'night ........................................... valuable. 7" — and '
-    'the Greek that would be the answer appears nowhere in the document. Its '
-    'only other line on the ask is "Apply Positive Credit Marking system." '
-    'Measured across the sixteen schemes on disk: the 81 priced lines under '
-    'Question 1 Section A carry 0 Greek characters between them and 1.36 '
-    'English function words each.')
-
-UNSEEN_EVIDENCE = (
-    'the scheme states no English for this ask. It prints the GREEK the '
-    'candidate is given, cut into units with a mark after each — "ἔπειτα δὲ '
-    'γίγνεται ....................... πορεύεσθαι· 7", "οὐ γὰρ '
-    '............................ ἐπιτήδεια. 4" — and no translation of any '
-    'of it. The scheme says so itself under Qu. 2: "Each mark allocation '
-    'represents a complete unit of meaning to be translated. Full marks are '
-    'awarded per unit of meaning based on demonstrating thorough '
-    'understanding of syntax and vocabulary." Measured across the sixteen '
-    'schemes on disk: 707 priced translation lines carry 12,507 Greek '
-    'characters and 26 English function words between them — 17.8 Greek '
-    'characters and 0.03 English function words per line at Higher, against '
-    '0 and 1.36 on the composition, which is the same measurement the other '
-    'way round.')
-
-NO_SCHEME_EVIDENCE = (
-    'the State Examinations Commission published no marking scheme for this '
-    'sitting. The corpus holds 27 Ancient Greek question papers and 16 '
-    'marking schemes: Higher for every year on disk except 2021, and Ordinary '
-    'for 2015, 2019 and 2023 only. With no scheme there is no stated answer '
-    'and no printed tariff, so no card can be made from the paper alone.')
-
-# PLAN-2026-11-18 R4, the treatments lane's prototype: ONE sitting with no
-# published scheme is carded as question-only, every ask of it. Every other
-# no-scheme sitting stays excluded until Alex approves the treatment (review
-# pack 1). The archive evidence for this sitting is in the lane's
-# work/greek/archive-check-2022-ol.md: the SEC lists the paper and no scheme.
+# The first no-scheme sitting shipped in the treatment review.
 NO_SCHEME_CARDED = {(2022, 'ol')}
 NO_SCHEME_PUBLISHED = 'The SEC published no marking scheme for this paper.'
 NO_SCHEME_NOTE = ('The SEC archive holds this paper and no marking scheme for '
                   'it (checked 18 November 2026).')
 
-TARIFF_ONLY_EVIDENCE = (
-    'the scheme prints its tariff table and stops. 2019 and 2023 Ordinary '
-    'carry no "ADDITIONAL NOTES" section at all — where every Higher scheme '
-    'and 2015 Ordinary print one — so this ask has a price ({note}) and no '
-    'stated answer anywhere in the document.')
-
-
 def build():
-    cards, excluded = [], []
+    cards, excluded, extra = [], [], []
     refused = collections.Counter()
     examples = collections.defaultdict(list)
 
@@ -172,24 +111,15 @@ def build():
         # letters beneath it, because that is what the card holds.
         rolled = _rolled_up(asks, entries)
         done = set()
+        from agr_remaining import complete_sitting
+        additions = complete_sitting(P, S, asks, year, level)
         for ask in asks:
-            ref = question_ref(year, level, ask.key)
+            if ask.key in additions:
+                if additions[ask.key]:
+                    extra.append(additions[ask.key])
+                continue
             if S is None:
-                if (year, level) in NO_SCHEME_CARDED:
-                    _no_scheme_card(P, ask, year, level, cards)
-                    continue
-                refuse('the SEC published no marking scheme for this sitting',
-                       ref, f'{stamp}: {NO_SCHEME_EVIDENCE}')
-                continue
-            if ask.kind == 'translate-into-greek':
-                refuse('the scheme prices the English the candidate is given, '
-                       'not the Greek that would be the answer', ref,
-                       f'{stamp} scheme, Qu. 1A: {COMPOSITION_EVIDENCE}')
-                continue
-            if ask.kind == 'translate-into-english':
-                refuse('the scheme prices the Greek the candidate is given, '
-                       'not the English that would be the answer', ref,
-                       f'{stamp} scheme, Qu. 2: {UNSEEN_EVIDENCE}')
+                _no_scheme_card(P, ask, year, level, cards)
                 continue
             group = (ask.section, ask.q, ask.roman)
             if group in rolled:
@@ -201,7 +131,15 @@ def build():
                               if (a.section, a.q, a.roman) == group])
                 continue
             _card(P, S, ask, year, level, cards, refuse)
-    return cards, refused, examples, excluded
+    # Preserve the reviewed split from the original audit, including its id.
+    with open(os.path.join(DIR, '..', 'audit-20261130',
+                           'ancient-greek-original-issues.json')) as fh:
+        audit = json.load(fh)
+    for item in audit['cards']:
+        if item.get('authoredAddition'):
+            at = next(i for i,c in enumerate(cards) if c['id'] == audit['split']['originalId'])
+            cards.insert(at+1,item['authoredAddition'])
+    return cards + extra, refused, examples, excluded
 
 
 def _rolled_up(asks, entries):
@@ -279,8 +217,6 @@ def _card(P, S, ask, year, level, cards, refuse, covers=None):
     marks = ask.marks if isinstance(ask, _Parent) else entry.marks
     if not entry.answer:
         refuse('the scheme prices this ask and states no answer for it', ref,
-               TARIFF_ONLY_EVIDENCE.format(note=entry.note or f'{marks} marks')
-               if not S.states_answers else
                f'{stamp} scheme, {key_label(ask.key, SUBJECT)} priced '
                f'{entry.note or marks!r} with no answer printed under it')
         return
