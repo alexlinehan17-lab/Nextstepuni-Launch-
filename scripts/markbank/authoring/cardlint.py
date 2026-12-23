@@ -292,6 +292,20 @@ def lint(subject):
     if os.path.exists(bindings_path):
         with open(bindings_path) as fh:
             bound = set(json.load(fh).get(subject, {}))
+    if subject == 'physics-and-chemistry':
+        # The picture builder adds printed question extracts after authoring.
+        # Only count an extract when each cut has a preview for its own page.
+        pictures = os.path.join(DECKS, 'pictures', subject + '.json')
+        if os.path.exists(pictures):
+            with open(pictures) as fh:
+                printed = json.load(fh)
+            for cid, sources in printed['cards'].items():
+                for source, cuts, *preview in sources:
+                    if source != -1 or not cuts or not preview:
+                        continue
+                    pages = {str(printed['cuts'][i][0]) for i in cuts}
+                    if all(0 <= preview[0].get(p, -1) < len(printed['previews']) for p in pages):
+                        bound.add(cid)
     if subject == 'maths':
         # Every reviewed Mathematics card is built with its SEC question page
         # attached (build-deck applyMathematicsReview: a source-question page,
