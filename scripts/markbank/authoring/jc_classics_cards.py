@@ -318,6 +318,11 @@ def check_table(year, cid, spec, sforms, refusals):
         # a table's row of answers has no commas, only spaces ("3. 2. 1.", 2025 Q7(a)).
         printed = [t.strip(' .') for t in (match.split(',') if ',' in match else match.split()) if t.strip(' .')]
     answers = [a for _, a in given]
+    if isinstance(match, list) and len(match) == len(given) and all(
+            norm(line) == norm(f'{a} {s}') for line, (s, a) in zip(match, given)):
+        # A letter written beside each definition, the scheme printing letter and definition together
+        # ("(c) a commemorative structure with an arched passage way", 2024 Q12): row "definition — (c)".
+        return
     if [norm(t) for t in printed] != [norm(a) for a in answers]:
         refusals.append(f'{cid}: answers {answers} are not the scheme\'s {printed}')
 

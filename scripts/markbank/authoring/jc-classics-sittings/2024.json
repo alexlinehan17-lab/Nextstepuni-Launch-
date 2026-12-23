@@ -186,6 +186,111 @@
      ]
     }
    }
+  },
+  "7": {
+   "schemeTotal": 28,
+   "intro": [
+    "Image A is a mosaic depicting the Judgement of Paris."
+   ],
+   "sources": {
+    "mosaic": {
+     "kind": "source-illustration",
+     "label": "Image A",
+     "title": "Image A: a mosaic depicting the Judgement of Paris",
+     "p": 18,
+     "box": [
+      100,
+      132,
+      497,
+      524
+     ]
+    }
+   }
+  },
+  "8": {
+   "schemeTotal": 30,
+   "intro": [
+    "Read the following extract and answer the following questions."
+   ],
+   "sources": {
+    "extract": {
+     "kind": "source-text",
+     "label": "Extract",
+     "title": "Book 3 of the Iliad: Paris faces Menelaus in battle",
+     "p": 20,
+     "box": [
+      53,
+      100,
+      543,
+      296
+     ]
+    }
+   }
+  },
+  "9": {
+   "schemeTotal": 22,
+   "sources": {
+    "table9": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "The four ancient Greek concepts and the table of English meanings",
+     "p": 22,
+     "box": [
+      108,
+      95,
+      420,
+      262
+     ],
+     "inline": true
+    }
+   }
+  },
+  "10": {
+   "schemeTotal": 20,
+   "sources": {}
+  },
+  "11": {
+   "schemeTotal": 10,
+   "sources": {
+    "map": {
+     "kind": "source-illustration",
+     "label": "Map A",
+     "title": "Map A: the ancient city of Pompeii, with three arrows",
+     "p": 24,
+     "box": [
+      53,
+      121,
+      529,
+      433
+     ]
+    }
+   }
+  },
+  "12": {
+   "schemeTotal": 12,
+   "sources": {
+    "terms": {
+     "kind": "source-table",
+     "label": "Terms and definitions",
+     "title": "The four Roman architectural terms and the four definitions, with a box beside each definition",
+     "p": 24,
+     "box": [
+      98,
+      638,
+      545,
+      745
+     ],
+     "inline": true
+    }
+   }
+  },
+  "13": {
+   "schemeTotal": 34,
+   "sources": {}
+  },
+  "14": {
+   "schemeTotal": 24,
+   "sources": {}
   }
  },
  "cards": [
@@ -1134,6 +1239,707 @@
      ],
      "partLabel": "Description"
     }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "mosaic"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-5",
+   "also": [
+    "jc-classics-6-1"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "• 2 marks each correct name (Aphrodite, Hera, Athena, Paris Hermes)",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Aphrodite",
+       "Hera",
+       "Athena",
+       "Paris",
+       "Hermes"
+      ]
+     },
+     "contextNote": [
+      "Characters: 4 marks"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2 marks for any valid point for each character",
+     "marks": 4,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "Explanations: 4 marks"
+     ],
+     "slide": [
+      2,
+      2
+     ],
+     "partLabel": "Explanation"
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "mosaic"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-1",
+   "also": [
+    "jc-classics-6-5"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "2 marks for an understanding of each of the following:",
+     "group": {
+      "claimMax": 6,
+      "perOption": 2,
+      "options": [
+       "Opinion, yes/no",
+       "Valid reference to image detail",
+       "Golden apple",
+       "Three goddesses in beauty contest",
+       "Paris the Trojan shepherd to judge",
+       "Hermes sent by Zeus to Paris"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-1",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good explanation, includes at least 2 specific details to support answer",
+     "marks": 8,
+     "steps": [
+      0,
+      3,
+      6,
+      8
+     ],
+     "contextNote": [
+      "8 marks: very good explanation, includes at least 2 specific details to support answer",
+      "6 marks: good explanation, at least 1 detail included",
+      "3 marks: very basic or inaccurate explanation, no details to support answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "extract"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-2",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "simile",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "extract"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good explanation, includes at least 2 accurate examples of use in the Iliad",
+     "marks": 8,
+     "steps": [
+      0,
+      3,
+      6,
+      8
+     ],
+     "contextNote": [
+      "8 marks: very good explanation, includes at least 2 accurate examples of use in the Iliad",
+      "6 marks: good explanation, includes at least 1 accurate example of use in the Iliad",
+      "3 marks: very basic or inaccurate explanation"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "extract"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good analysis, supported or developed with evidence from extract and Iliad.",
+     "marks": 10,
+     "steps": [
+      0,
+      1,
+      4,
+      7,
+      10
+     ],
+     "contextNote": [
+      "10 marks: very good analysis, supported or developed with evidence from extract and Iliad.",
+      "7 marks: good analysis, supported or developed with evidence from extract or Iliad.",
+      "4 marks: very basic analysis",
+      "1 mark: basic/short answer given with no analysis"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "extract"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-6-4",
+   "also": [
+    "jc-classics-6-7"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good answer, supported or developed with evidence from extract and/ or Iliad.",
+     "marks": 8,
+     "steps": [
+      0,
+      3,
+      6,
+      8
+     ],
+     "contextNote": [
+      "8 marks: very good answer, supported or developed with evidence from extract and/ or Iliad.",
+      "6 marks: good answer, includes some evidence from extract or Iliad",
+      "3 marks: very basic answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "table9"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-6-8",
+   "matching": "pairs",
+   "text": [
+    "(a) Write each of the ancient Greek concepts next to its English meaning in the table below:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "shame — aidós",
+     "marks": 2,
+     "contextNote": [
+      "(4 x 2 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "glory — kleos",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "honour — timé",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "excellence — areté",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "table9"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-6-8",
+   "also": [
+    "jc-classics-6-7"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good explanation of link, describes relevant action, clearly defines concept",
+     "marks": 14,
+     "steps": [
+      0,
+      3,
+      6,
+      10,
+      14
+     ],
+     "contextNote": [
+      "14 marks: very good explanation of link, describes relevant action, clearly defines concept",
+      "10 marks: good explanation of link, definition of concept or description of action lacks clarity",
+      "6 marks: basic or inaccurate explanation",
+      "3 marks: very basic or inaccurate statement with no explanation"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-6-6",
+   "also": [
+    "jc-classics-6-4"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good account/ description/ discussion, supported by at least 3 facts/ details, refers to scene",
+     "marks": 14,
+     "steps": [
+      0,
+      1,
+      3,
+      6,
+      9,
+      12,
+      14
+     ],
+     "contextNote": [
+      "14 marks: very good account/ description/ discussion, supported by at least 3 facts/ details, refers to scene",
+      "12 marks: good account/ description/ discussion, includes at least 2 facts/ details, refers to scene though slightly inaccurate",
+      "9 marks: good account/ description/ discussion, includes at least 1 facts/ details",
+      "6 marks: very basic or inaccurate account/ description/ discussion, includes at least 1 fact/detail",
+      "3 marks: very basic or inaccurate statement, no details or facts included",
+      "1 mark: name of character only"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-6-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good answer, clear explanation supported by at least 2 points",
+     "marks": 6,
+     "steps": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "contextNote": [
+      "6 marks: very good answer, clear explanation supported by at least 2 points",
+      "4 marks: good answer, explanation or at least 1 point, lacks clarity",
+      "2 marks: very basic answer, no explanation or points made"
+     ]
+    }
+   ],
+   "intro": [
+    "(a) Write about one character from the Iliad who does not participate in the fighting. In your answer, refer to least one scene from the Iliad which includes this character."
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    ""
+   ],
+   "sources": [
+    "map"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-7-1",
+   "matching": "pairs",
+   "text": [
+    "Map A shows the ancient city of Pompeii. Write the names of the three types of Roman public spaces identified by the arrows in the Map A."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "1. — forum / 2. — theatre / 3. — amphitheatre",
+     "group": {
+      "claimMax": 3,
+      "perOption": 4,
+      "perOptionSteps": [
+       4,
+       3,
+       3
+      ],
+      "options": [
+       "1. — forum",
+       "2. — theatre",
+       "3. — amphitheatre"
+      ]
+     },
+     "contextNote": [
+      "Question 11: 10 marks, (4+3+3, in any order)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    ""
+   ],
+   "sources": [
+    "terms"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-7-5",
+   "also": [
+    "jc-classics-7-1"
+   ],
+   "text": [
+    "Match each Roman architectural term with its definition by writing the correct letter in each box."
+   ],
+   "matching": [
+    "(c) a commemorative structure with an arched passage way",
+    "(a) bathhouse",
+    "(d) a structure for transporting water",
+    "(b) an oblong shaped race-track"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "a commemorative structure with an arched passage way — (c)",
+     "marks": 3,
+     "contextNote": [
+      "Question 12: 12 marks, 4 x 3 marks"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "bathhouse — (a)",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "a structure for transporting water — (d)",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "an oblong shaped race-track — (b)",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-7-7",
+   "text": [
+    "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of person — 3 marks name",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ],
+     "contextNote": [
+      "• 3 marks name and 3 marks building, structure, or space."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Name of public building, structure or space — 3 marks building, structure, or space.",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-7-7",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good explanation, includes at least 3 reasons with some key facts/ details",
+     "marks": 14,
+     "steps": [
+      0,
+      3,
+      6,
+      10,
+      14
+     ],
+     "contextNote": [
+      "14 marks: very good explanation, includes at least 3 reasons with some key facts/ details",
+      "10 marks: good explanation, includes at least 2 reasons with some key facts/ details",
+      "6 marks: basic or inaccurate explanation, includes at least 1 correct fact/ detail",
+      "3 marks: very basic or inaccurate statement, no reference to facts or details"
+     ]
+    }
+   ],
+   "intro": [
+    "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome."
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-7-3",
+   "also": [
+    "jc-classics-7-2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good description, including at least 3 correct activities with some facts/ details/ key terms",
+     "marks": 14,
+     "steps": [
+      0,
+      3,
+      6,
+      10,
+      14
+     ],
+     "contextNote": [
+      "14 marks: very good description, including at least 3 correct activities with some facts/ details/ key terms",
+      "10 marks: good description, includes at least 2 correct activities with some facts/ details/ key terms",
+      "6 marks: basic or inaccurate description of what took place, includes at least 1 correct fact/ detail",
+      "3 marks: very basic or inaccurate statement, no reference to facts or details"
+     ]
+    }
+   ],
+   "intro": [
+    "(a) Give the name of the person who was responsible for funding one public building, structure or space in ancient Rome."
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-7-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Any valid public building in Ireland (i.e. not someone’s home)",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-7-8",
+   "also": [
+    "jc-classics-7-5"
+   ],
+   "text": [
+    "(b) Describe two architectural features of the building named in part (a)."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "2 marks each correct name of architectural feature",
+     "marks": 4,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "Name:"
+     ],
+     "slide": [
+      2,
+      2
+     ],
+     "partLabel": "Feature"
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "3 marks – 2 accurate points about the appearance or function of the feature",
+     "marks": 6,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "Description:",
+      "• 3 marks – 2 accurate points about the appearance or function of the feature",
+      "• 1 marks – 1 accurate points about the appearance or function of the feature"
+     ],
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Description"
+    }
+   ],
+   "intro": [
+    "(a) Name a public building in your local area that has features of Roman architecture."
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-7-8",
+   "also": [
+    "jc-classics-7-6"
+   ],
+   "text": [
+    "(c) Why do you think that this building in Ireland was made with features of Roman architecture? Give reasons for your answer."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "very good analysis, supported or developed with at least 2-3 points/ examples which refer to the building from part a.",
+     "marks": 12,
+     "steps": [
+      0,
+      1,
+      5,
+      8,
+      12
+     ],
+     "contextNote": [
+      "12 marks: very good analysis, supported or developed with at least 2-3 points/ examples which refer to the building from part a.",
+      "8 marks: good analysis, includes some points/ examples (at least 1-2) which refer to the building from part a.",
+      "5 marks: very basic analysis; no specific reference to a feature from the building in part a; no description of a specific feature; does not provide enough detail about the building in part a.",
+      "1 mark: very basic statement; no specific reference to the building chosen in part a; mostly incorrect"
+     ]
+    }
+   ],
+   "intro": [
+    "(a) Name a public building in your local area that has features of Roman architecture."
    ]
   }
  ]
