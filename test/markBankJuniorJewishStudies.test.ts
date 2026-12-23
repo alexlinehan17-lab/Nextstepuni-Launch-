@@ -21,13 +21,14 @@ import { rubricLanguage } from '../components/MarkBank/frenchRubric';
 const ROOT = resolve(__dirname, '..');
 type Band = { label: string; marks: number[]; guidance: string[] };
 type Criterion = { id: string; label: string; maxMarks: number; permittedMarks?: number[]; guidance: string[]; bands: Band[] };
-type Row = { kind: string; verbatim: string; marks: number; group?: { claimMax: number; perOption: number; options: string[] } };
+type Row = { kind: string; verbatim: string; marks: number; contextNote?: string; group?: { claimMax: number; perOption: number; options: string[] } };
 type Region = { p: number; r: number[] };
+type Source = { label?: string; displayInline?: boolean; regions?: Region[] };
 type Authored = {
   id: string; year: number; section: string; kind?: string; totalMarks: number; topicId: string; additionalTopicIds?: string[];
   questionText: string; stem?: string; rows?: Row[]; questionChoices?: string[];
   rubric?: { criteria: Criterion[]; practiceNotes?: string[] };
-  sourceMaterial?: { regions?: Region[] }; additionalSourceMaterials?: { regions?: Region[] }[];
+  sourceMaterial?: Source; additionalSourceMaterials?: Source[];
 };
 const authored: Authored[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/markbank/authored/jc-jewish-studies.json'), 'utf8'));
 const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filings/jc-jewish-studies.json'), 'utf8'));
@@ -89,6 +90,36 @@ describe('Junior Cycle Jewish Studies deck', () => {
       [[4], [3], [2], [1], [0]], [[4], [3], [2], [1], [0]]]);
   });
 
+  // The desk, 23 Dec 2026 (07:56): a card marked on several grids says how many in its practice note, and the note's
+  // number is the number of grids (2022 Q6 and Q11(b) print "6 Marks x5" and said two).
+  it("a card marked on more than one grid says in its practice note how many answers, the number of its grids", () => {
+    const WORD: Record<string, number> = { two: 2, three: 3, four: 4, five: 5 };
+    const many = authored.filter(c => c.rubric && c.rubric.criteria.length > 1);
+    expect(many.map(c => c.id.replace('jc-jewish-studies-', ''))).toEqual(
+      ['2023-cl-q1', '2023-cl-q10-d', '2023-cl-q7-b', '2022-cl-q11-b', '2022-cl-q12-b', '2022-cl-q14-c', '2022-cl-q3-b', '2022-cl-q6']);
+    for (const c of many) {
+      const said = c.rubric!.practiceNotes!.map(note => note.match(/each of your (\w+) answers/)?.[1]).filter(Boolean);
+      expect(said.map(word => WORD[word!]), c.id).toEqual([c.rubric!.criteria.length]);
+    }
+    expect(card('2022-cl-q6').rubric!.practiceNotes![0]).toContain('and so on to the fifth');
+  });
+
+  // The desk, 23 Dec 2026 (06:27): a column of the scheme's grid that prints a dash, not a mark, is left off the card
+  // and the practice note says so (2023 Q10(d)'s GOOD column).
+  it("a grid column the scheme gives no mark is named in the practice note, and only then left off", () => {
+    const ALL = ['EXCELLENT', 'VERY GOOD', 'GOOD', 'FAIR', 'WEAK'];
+    for (const c of authored.filter(a => a.rubric)) {
+      for (const criterion of c.rubric!.criteria) {
+        const shown = new Set(criterion.bands.map(b => b.label));
+        for (const label of ALL.filter(l => !shown.has(l))) {
+          expect(c.rubric!.practiceNotes, `${c.id} ${label}`)
+            .toContain(`The scheme’s ${label} column gives no mark for this question, so it is not shown.`);
+        }
+      }
+    }
+    expect(card('2023-cl-q10-d').rubric!.practiceNotes).toContain('The scheme’s GOOD column gives no mark for this question, so it is not shown.');
+  });
+
   // A tick part pays its one right box; the boxes are the last lines of the card's words, as the paper prints them.
   it("each tick part's boxes are the last lines of its words, and one right box earns the part's marks", () => {
     const ticks = authored.filter(c => c.questionChoices);
@@ -107,6 +138,35 @@ describe('Junior Cycle Jewish Studies deck', () => {
     const one = (id: string) => card(id).rows!.map(row => [row.kind, row.marks, row.group!.claimMax, row.group!.options.length]);
     expect(one('2023-cl-q12-b')).toEqual([['anyN', 6, 1, 8]]);
     expect(one('2023-cl-q15-b')).toEqual([['anyN', 8, 1, 2]]);
+  });
+
+  // The desk, 23 Dec 2026: the scheme's "An excellent answer will show ..." is the row's words above the answers;
+  // the note under them never prints it again (2023 12(b), 15(b); 2022 15(a)).
+  it("a one-of-these row prints the scheme's criteria once, above its answers", () => {
+    const anyN = authored.flatMap(c => (c.rows ?? []).filter(row => row.kind === 'anyN').map(row => [c.id, row] as const));
+    expect(anyN.map(([id]) => id.replace('jc-jewish-studies-', ''))).toEqual(['2023-cl-q12-b', '2023-cl-q15-b', '2022-cl-q15-a']);
+    for (const [id, row] of anyN) {
+      expect(row.verbatim.startsWith('An excellent answer'), id).toBe(true);
+      expect(row.contextNote ?? '', id).not.toContain('An excellent answer');
+    }
+  });
+
+  // The desk, 23 Dec 2026 (06:27): a box of choices the question points at ("the countries listed in the box above")
+  // is drawn on the card under the question, as 2023 Q2(b) draws its table; a map or a picture may stay a row.
+  it('a box of choices the question points at is drawn on the card', () => {
+    const drawn = (id: string) => [card(id).sourceMaterial, ...(card(id).additionalSourceMaterials ?? [])]
+      .filter(Boolean).map(s => [s!.label, Boolean(s!.displayInline)]);
+    expect(drawn('2023-cl-q14-a')).toEqual([['The countries', true], ['The map', false]]);
+    expect(drawn('2023-cl-q14-c')).toEqual([['The festivals', true]]);
+    expect(drawn('2023-cl-q14-d')).toEqual([['The festivals', true]]);
+    expect(drawn('2023-cl-q6-a')).toEqual([['The events', true], ['The table', true]]);
+    expect(drawn('2023-cl-q6-b')).toEqual([['The events', false]]);
+    expect(drawn('2022-cl-q15-a')).toEqual([['The issues', true], ['The texts', true]]);
+    expect(drawn('2022-cl-q15-b')).toEqual([['The story and the issues', true]]);
+    const LISTED = /\blisted (?:in the (?:box|table) )?(?:above|below)\b/;
+    for (const c of authored.filter(a => LISTED.test(a.questionText))) {
+      expect([c.sourceMaterial, ...(c.additionalSourceMaterials ?? [])].some(s => s?.displayInline), c.id).toBe(true);
+    }
   });
 
   // The ordering, matching and finish-the-sentence parts pay each answer the scheme prints; the paper's worked

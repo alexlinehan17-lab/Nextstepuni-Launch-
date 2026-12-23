@@ -1064,6 +1064,9 @@
     "is",
     "t"
    ],
+   "inline": [
+    "t"
+   ],
    "answers": "oneOf",
    "after": "most closely associated e.g.",
    "split": "dash-letters",
@@ -1084,6 +1087,9 @@
     "Describe another example of how an instruction from a Jewish sacred text on one of the above issues could influence the behaviour of a Jewish person today."
    ],
    "sources": [
+    "s"
+   ],
+   "inline": [
     "s"
    ],
    "also": [

@@ -752,7 +752,8 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
-                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist.",
+                "The scheme’s GOOD column gives no mark for this question, so it is not shown."
           ]
     },
   } as SecCard,
@@ -993,7 +994,7 @@ export const CARDS: SecCard[] = [
     questionText: "Jewish people today include different traditional foods when celebrating the Passover Seder meal.\nName one traditional food that is included by Jewish people today in a Passover Seder meal.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
-    { id: "excellent-answer-will-show", kind: "anyN", verbatim: "An excellent answer will show knowledge of the Passover Seder meal by accurately naming one traditional food that is included by Jewish people today in a Passover Seder meal e.g.", marks: 6, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the Passover Seder meal by accurately naming one traditional food that is included by Jewish people today in a Passover Seder meal e.g.", group: {"claimMax":1,"perOption":6,"options":["Charoset (a mix of wine, apple, pears, and nuts), etc.","Zeroa (Lamb bone), etc.","Beitzah (A boiled egg), etc.","Maror (Bitter herbs/horseradish), etc.","Karpas (a vegetable), etc.","Chazeret (Bitter herbs/romaine lettuce), etc.","Matzah (unleavened bread), etc.","Etc."]} },
+    { id: "excellent-answer-will-show", kind: "anyN", verbatim: "An excellent answer will show knowledge of the Passover Seder meal by accurately naming one traditional food that is included by Jewish people today in a Passover Seder meal e.g.", marks: 6, group: {"claimMax":1,"perOption":6,"options":["Charoset (a mix of wine, apple, pears, and nuts), etc.","Zeroa (Lamb bone), etc.","Beitzah (A boiled egg), etc.","Maror (Bitter herbs/horseradish), etc.","Karpas (a vegetable), etc.","Chazeret (Bitter herbs/romaine lettuce), etc.","Matzah (unleavened bread), etc.","Etc."]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -1286,6 +1287,7 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-text",
+          "displayInline": true,
           "label": "The countries",
           "title": "The box of countries printed with Question 14(a)",
           "pages": [
@@ -1442,6 +1444,7 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-text",
+          "displayInline": true,
           "label": "The festivals",
           "title": "The festivals printed with Question 14(c)",
           "pages": [
@@ -1560,6 +1563,7 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
+          "displayInline": true,
           "label": "The festivals",
           "title": "The festivals printed with Question 14(c)",
           "pages": [
@@ -1651,7 +1655,7 @@ export const CARDS: SecCard[] = [
     questionText: "This is a photograph of a ration card that was issued to Jewish people during the Holocaust (Shoah).\nGive one example of a type of food for which ration cards were issued to Jewish people.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
-    { id: "excellent-answer-will-show", kind: "anyN", verbatim: "An excellent answer will show knowledge of the persecution of the Jewish people during the Holocaust by correctly stating one example of a foodstuff for which ration cards were issued to Jewish people e.g. Sugar, Bread, etc.", marks: 8, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the persecution of the Jewish people during the Holocaust by correctly stating one example of a foodstuff for which ration cards were issued to Jewish people e.g. Sugar, Bread, etc.", group: {"claimMax":1,"perOption":8,"options":["Sugar","Bread"]} },
+    { id: "excellent-answer-will-show", kind: "anyN", verbatim: "An excellent answer will show knowledge of the persecution of the Jewish people during the Holocaust by correctly stating one example of a foodstuff for which ration cards were issued to Jewish people e.g. Sugar, Bread, etc.", marks: 8, group: {"claimMax":1,"perOption":8,"options":["Sugar","Bread"]} },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -2868,6 +2872,7 @@ export const CARDS: SecCard[] = [
     ],
     sourceMaterial: {
           "kind": "source-text",
+          "displayInline": true,
           "label": "The events",
           "title": "The list of events printed with Question 6(a)",
           "pages": [
@@ -4422,7 +4427,7 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
-                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+                "The scheme marks each of your five answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid, your second in one band of the second, and so on to the fifth. Its points of reference are examples of what can earn credit, not a checklist."
           ]
     },
     sourceMaterial: {
@@ -5047,7 +5052,7 @@ export const CARDS: SecCard[] = [
     questionText: "Match one issue listed in the box above to the instruction most relevant to it from a Jewish sacred text given below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
-    { id: "excellent-answer-will-show", kind: "anyN", verbatim: "An excellent answer will show an understanding of Jewish ethical instruction by accurately matching one of the texts listed above with the ethical issue with which is it most closely associated e.g. A – Sacredness of human life B – Care for the environment C – Kashrut D – Animal Welfare", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show an understanding of Jewish ethical instruction by accurately matching one of the texts listed above with the ethical issue with which is it most closely associated e.g. A – Sacredness of human life B – Care for the environment C – Kashrut D – Animal Welfare", group: {"claimMax":1,"perOption":4,"options":["A – Sacredness of human life","B – Care for the environment","C – Kashrut","D – Animal Welfare"]} },
+    { id: "excellent-answer-will-show", kind: "anyN", verbatim: "An excellent answer will show an understanding of Jewish ethical instruction by accurately matching one of the texts listed above with the ethical issue with which is it most closely associated e.g. A – Sacredness of human life B – Care for the environment C – Kashrut D – Animal Welfare", marks: 4, group: {"claimMax":1,"perOption":4,"options":["A – Sacredness of human life","B – Care for the environment","C – Kashrut","D – Animal Welfare"]} },
     ],
     sourceMaterial: {
           "kind": "source-text",
@@ -5074,6 +5079,7 @@ export const CARDS: SecCard[] = [
     additionalSourceMaterials: [
           {
                 "kind": "source-text",
+                "displayInline": true,
                 "label": "The texts",
                 "title": "The four texts from a Jewish sacred text, A to D, printed with Question 15(a)",
                 "pages": [
@@ -5203,6 +5209,7 @@ export const CARDS: SecCard[] = [
     },
     sourceMaterial: {
           "kind": "source-text",
+          "displayInline": true,
           "label": "The story and the issues",
           "title": "The account of Rabbi Benayon and the box of issues printed with Question 15(b)",
           "pages": [
@@ -6518,7 +6525,7 @@ export const CARDS: SecCard[] = [
           ],
           "markingGuideNote": "",
           "practiceNotes": [
-                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+                "The scheme marks each of your five answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid, your second in one band of the second, and so on to the fifth. Its points of reference are examples of what can earn credit, not a checklist."
           ]
     },
     sourceMaterial: {

@@ -102,6 +102,14 @@ PRACTICE_ROWS = ('The scheme marks this answer by impression on one grid that pr
 PRACTICE_TWO = ('The scheme marks each of your two answers by impression on the grid it prints, once for each: place '
                 'your first answer in one band of the first grid and your second in one band of the second. Its points '
                 'of reference are examples of what can earn credit, not a checklist.')
+# 2022 Q6 and Q11(b) print "6 Marks x5": five answers, five grids (the desk, 23 Dec 07:56: the note must say five).
+PRACTICE_MANY = ('The scheme marks each of your {n} answers by impression on the grid it prints, once for each: place '
+                 'your first answer in one band of the first grid, your second in one band of the second, and so on '
+                 'to the {nth}. Its points of reference are examples of what can earn credit, not a checklist.')
+NTH = {3: 'third', 4: 'fourth', 5: 'fifth'}
+# A column of the scheme's grid that prints a dash for this question, not a mark, is left off the card: say so
+# (2023 Q10(d)'s GOOD column; the desk, 23 Dec 06:27).
+PRACTICE_NO_COLUMN = 'The scheme’s {label} column gives no mark for this question, so it is not shown.'
 
 
 def norm(text):
@@ -665,6 +673,11 @@ def answer_rows(spec, part):
             listed = re.search(r'\be\.g\. (.*?)(?:,? etc\.)?$', part['criteria'])
             options = [o.strip() for o in listed[1].split(',')] if listed else []
         verbatim = spec['match']['verbatim'] if kind == 'match' else part['criteria']
+        # The row prints the criteria above its answers: the note under them does not print the sentence again,
+        # and the scheme's heading is not left there alone (2023 Q12(b), Q15(b); 2022 Q15(a); the desk, 23 Dec).
+        context = [x for x in context if x != verbatim]
+        if context == [part['criteriaHead']]:
+            context = []
         return [{'id': slug(verbatim, 4), 'kind': 'anyN', 'verbatim': verbatim, 'marks': each * n,
                  'group': {'claimMax': n, 'perOption': each, 'options': options},
                  'contextNote': '\n'.join(context)}]
@@ -711,7 +724,13 @@ def practice(spec, used):
     elif graded and spec.get('sentences'):
         notes.append(PRACTICE_SENTENCES)
     elif graded:
-        notes.append(PRACTICE_TWO if graded[0][0]['times'] > 1 else PRACTICE_ONE)
+        times = graded[0][0]['times']
+        notes.append(PRACTICE_ONE if times == 1 else PRACTICE_TWO if times == 2
+                     else PRACTICE_MANY.format(n=NUMBER[times], nth=NTH[times]))
+    for _, g in graded:
+        for col in g['cols']:
+            if col['marks'] is None and all(m is None for m in col.get('marksRows') or [None]):
+                notes.append(PRACTICE_NO_COLUMN.format(label=col['label']))
     return notes
 
 
@@ -810,7 +829,13 @@ def build(year):
             if spec['text'][-len(spec['choices']):] != spec['choices']:
                 refusals.append(f'{cid}: the choices are not the last lines of the question')
             card['questionChoices'] = list(spec['choices'])
-        srcs = [source_material(year, sit['questions'][str(q)]['sources'][s]) for s in spec.get('sources', [])]
+        # spec["inline"]: the sources this card draws under its question, a box of choices it points at ("the
+        # countries listed in the box above"), as Q2(b) draws its table; a source other cards share stays a row there.
+        for s in spec.get('inline', []):
+            if s not in spec.get('sources', []):
+                refusals.append(f'{cid}: inline source {s} is not one of its sources')
+        srcs = [source_material(year, dict(sit['questions'][str(q)]['sources'][s], **({'inline': True} if s in spec.get('inline', []) else {})))
+                for s in spec.get('sources', [])]
         if srcs:
             card['sourceMaterial'] = srcs[0]
         if len(srcs) > 1:

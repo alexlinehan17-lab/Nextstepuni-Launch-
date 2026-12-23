@@ -606,6 +606,9 @@
     "e",
     "o"
    ],
+   "inline": [
+    "e"
+   ],
    "answers": "points",
    "concept": "write-the-letters-given-for-the-events"
   },
@@ -1003,6 +1006,9 @@
     "c",
     "m"
    ],
+   "inline": [
+    "c"
+   ],
    "answers": "quoted"
   },
   {
@@ -1033,6 +1039,9 @@
    "sources": [
     "f"
    ],
+   "inline": [
+    "f"
+   ],
    "answers": "quoted",
    "also": [
     "jc-jewish-studies-0-0"
@@ -1052,6 +1061,9 @@
     "(d) Describe one example of how Jewish people having to live away from their homes is recalled in the festival that you have named in part (c) above."
    ],
    "sources": [
+    "f"
+   ],
+   "inline": [
     "f"
    ],
    "also": [
