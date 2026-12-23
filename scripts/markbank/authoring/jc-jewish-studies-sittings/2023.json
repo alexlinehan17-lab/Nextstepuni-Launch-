@@ -1,0 +1,1142 @@
+{
+ "year": 2023,
+ "reviewed": "2026-12-23",
+ "questions": {
+  "2": {
+   "sources": {
+    "b": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph of a building printed with Question 2(a)",
+     "p": 3,
+     "box": [
+      300,
+      534,
+      539,
+      737
+     ]
+    },
+    "o": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph of religious objects in a synagogue, labelled A to D, printed with Question 2(b)",
+     "p": 4,
+     "box": [
+      57,
+      92,
+      539,
+      516
+     ]
+    },
+    "t": {
+     "kind": "source-text",
+     "label": "The table",
+     "title": "The table of names printed with Question 2(b), with its example",
+     "p": 4,
+     "box": [
+      54,
+      572,
+      542,
+      735
+     ],
+     "inline": true
+    }
+   }
+  },
+  "3": {
+   "sources": {
+    "m": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph of the object printed with Question 3",
+     "p": 6,
+     "box": [
+      415,
+      76,
+      538,
+      330
+     ]
+    }
+   }
+  },
+  "4": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "The photographs",
+     "title": "The photographs printed with Question 4(b)",
+     "p": 7,
+     "box": [
+      404,
+      192,
+      537,
+      397
+     ]
+    }
+   }
+  },
+  "5": {
+   "sources": {
+    "pc": {
+     "kind": "source-text",
+     "label": "The postcard, and the photograph",
+     "title": "The postcard printed with Question 5, and the photograph printed with part (a)",
+     "p": 7,
+     "boxes": [
+      [
+       70,
+       444,
+       524,
+       580
+      ],
+      [
+       432,
+       610,
+       527,
+       734
+      ]
+     ]
+    },
+    "c": {
+     "kind": "source-text",
+     "label": "The postcard",
+     "title": "The postcard printed with Question 5",
+     "p": 7,
+     "box": [
+      70,
+      444,
+      524,
+      580
+     ]
+    },
+    "a": {
+     "kind": "source-illustration",
+     "label": "The pictures",
+     "title": "The pictures of two activities printed with Question 5(b)",
+     "p": 8,
+     "box": [
+      110,
+      99,
+      430,
+      243
+     ]
+    }
+   }
+  },
+  "6": {
+   "sources": {
+    "e": {
+     "kind": "source-text",
+     "label": "The events",
+     "title": "The list of events printed with Question 6(a)",
+     "p": 11,
+     "box": [
+      82,
+      167,
+      532,
+      249
+     ]
+    },
+    "o": {
+     "kind": "source-text",
+     "label": "The table",
+     "title": "The table of the order of events printed with Question 6(a), with its example",
+     "p": 11,
+     "box": [
+      80,
+      304,
+      535,
+      402
+     ],
+     "inline": true
+    }
+   }
+  },
+  "7": {
+   "sources": {
+    "n": {
+     "kind": "source-illustration",
+     "label": "The pictures",
+     "title": "The pictures of four people, with their names, printed with Question 7(b)",
+     "p": 12,
+     "box": [
+      84,
+      250,
+      530,
+      392
+     ]
+    }
+   }
+  },
+  "8": {
+   "sources": {
+    "pt": {
+     "kind": "source-illustration",
+     "label": "The painting",
+     "title": "The painting printed with Question 8",
+     "p": 13,
+     "box": [
+      283,
+      98,
+      529,
+      267
+     ]
+    }
+   }
+  },
+  "9": {
+   "sources": {
+    "w": {
+     "kind": "source-illustration",
+     "label": "The picture",
+     "title": "The picture printed with Question 9(a)",
+     "p": 13,
+     "box": [
+      430,
+      636,
+      540,
+      732
+     ]
+    },
+    "pr": {
+     "kind": "source-illustration",
+     "label": "The pictures",
+     "title": "The pictures of two people printed with Question 9(c)",
+     "p": 14,
+     "box": [
+      99,
+      393,
+      540,
+      472
+     ]
+    }
+   }
+  },
+  "10": {
+   "sources": {
+    "t": {
+     "kind": "source-illustration",
+     "label": "The picture",
+     "title": "The picture of the Temple printed with Question 10(a)",
+     "p": 15,
+     "box": [
+      327,
+      117,
+      539,
+      339
+     ]
+    },
+    "s": {
+     "kind": "source-text",
+     "label": "Solomon’s Temple",
+     "title": "The passage printed with Question 10(b)",
+     "p": 15,
+     "box": [
+      61,
+      375,
+      535,
+      469
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 10(b)",
+     "p": 15,
+     "box": [
+      55,
+      524,
+      543,
+      557
+     ],
+     "inline": true
+    }
+   }
+  },
+  "12": {
+   "sources": {
+    "h": {
+     "kind": "source-illustration",
+     "label": "The picture",
+     "title": "The picture of a Passover Seder meal printed with Question 12",
+     "p": 20,
+     "box": [
+      321,
+      79,
+      537,
+      271
+     ]
+    }
+   }
+  },
+  "13": {
+   "sources": {
+    "r": {
+     "kind": "source-illustration",
+     "label": "The picture",
+     "title": "The picture printed with Question 13(a)",
+     "p": 21,
+     "box": [
+      401,
+      88,
+      534,
+      204
+     ]
+    }
+   }
+  },
+  "14": {
+   "sources": {
+    "c": {
+     "kind": "source-text",
+     "label": "The countries",
+     "title": "The box of countries printed with Question 14(a)",
+     "p": 21,
+     "box": [
+      81,
+      563,
+      375,
+      597
+     ]
+    },
+    "m": {
+     "kind": "source-illustration",
+     "label": "The map",
+     "title": "The map printed with Question 14(a)",
+     "p": 21,
+     "box": [
+      376,
+      569,
+      536,
+      700
+     ]
+    },
+    "f": {
+     "kind": "source-text",
+     "label": "The festivals",
+     "title": "The festivals printed with Question 14(c)",
+     "p": 22,
+     "box": [
+      84,
+      284,
+      528,
+      353
+     ]
+    }
+   }
+  },
+  "15": {
+   "sources": {
+    "pp": {
+     "kind": "source-text",
+     "label": "The persecution of Jewish people",
+     "title": "The passage printed with Question 15(a), with its photograph",
+     "p": 23,
+     "box": [
+      79,
+      103,
+      538,
+      347
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 15(a)",
+     "p": 23,
+     "box": [
+      55,
+      386,
+      543,
+      419
+     ],
+     "inline": true
+    },
+    "rc": {
+     "kind": "source-illustration",
+     "label": "The ration card",
+     "title": "The photograph of a ration card printed with Question 15(b)",
+     "p": 23,
+     "box": [
+      302,
+      566,
+      531,
+      730
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [],
+   "scheme": [
+    "1"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Imagine you are planning a display stand for history week in your library. You have been asked to provide information cards about an Irish Jewish community. State the information about an Irish Jewish community that you would provide on each of the cards below:",
+    "Card 1. Location of Jewish community in Ireland −",
+    "Card 2. Date this Jewish community was first established −",
+    "Card 3. Name of person/persons involved in establishing this Jewish community −",
+    "Card 4. A reason why this Jewish community was first established in Ireland −"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "2a"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "State one reason why the building in the photograph opposite is associated with a Jewish community."
+   ],
+   "sources": [
+    "b"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "2b"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Particular buildings have importance for the members of a Jewish community.",
+    "Below is a photograph of some religious objects that can be found within a synagogue.",
+    "Match the letters of the religious objects labelled above to their correct names listed in the table below. One religious object has been matched to its correct name as an example for you."
+   ],
+   "sources": [
+    "o",
+    "t"
+   ],
+   "answers": "listed",
+   "after": "accurately match"
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "2c"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "State the purpose of one religious object that is placed within a synagogue."
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "2d"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Outline one difference in the way Orthodox and non-Orthodox Jewish people worship within a synagogue."
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "3a"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "In a Jewish home, the object photographed opposite is known by which one of the following names?",
+    "Tick (✓) the correct box.",
+    "Ketubah",
+    "Mezuzah"
+   ],
+   "sources": [
+    "m"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Ketubah",
+    "Mezuzah"
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "3b"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Describe one ritual performed by Jewish people that is associated with the object pictured opposite."
+   ],
+   "sources": [
+    "m"
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "4a"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Indicate whether the following statement is true or false by ticking (✓) the correct box.",
+    "Bar Mitzvah, Bat Mitzvah and Bat Chayil are religious rituals that celebrate a Jewish person’s entry into adult life.",
+    "True",
+    "False"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "True",
+    "False"
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "4b"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Explain how the photographs below are connected with a key moment in the life of young Jewish people."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "5a"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Read the postcard below and answer the questions that follow.",
+    "Why are candles lit before nightfall on the Sabbath in an Orthodox Jewish home?"
+   ],
+   "sources": [
+    "pc"
+   ],
+   "concept": "why-are-candles-lit-before-nightfall-on"
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "5b"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Read the postcard below and answer the questions that follow.",
+    "Which one of the following activities is not allowed on the Sabbath within an Orthodox Jewish home?",
+    "Tick (✓) the correct box.",
+    "Baking",
+    "Reading a book"
+   ],
+   "sources": [
+    "c",
+    "a"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Baking",
+    "Reading a book"
+   ],
+   "concept": "which-one-of-the-following-activities-is"
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "5c"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Read the postcard below and answer the questions that follow.",
+    "Outline another difference between the way the Sabbath Day is marked in Orthodox and non-Orthodox Jewish homes."
+   ],
+   "sources": [
+    "c"
+   ],
+   "practice": [
+    "Another difference: one other than the one the postcard printed with Question 5 describes."
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "6a"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Imagine that you are helping to put together a timeline about key events in the story of the Jewish people.",
+    "In the table below, write the letters given for the events listed above in the order in which they occurred during the history of the Jewish people.",
+    "The letter given for one event has been placed in its correct order as an example for you."
+   ],
+   "sources": [
+    "e",
+    "o"
+   ],
+   "answers": "points",
+   "concept": "write-the-letters-given-for-the-events"
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "6b"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Explain why one moment in their history has importance for Jewish people today."
+   ],
+   "sources": [
+    "e"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "7a"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "State what is meant by the term ‘Covenant’ in the Hebrew Bible."
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "7b"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Explain why the ‘Covenant’ between God and the Jewish people is associated with two of the people named above."
+   ],
+   "sources": [
+    "n"
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "8a"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "This is a painting about the Jewish people searching for a ‘Promised Land’.",
+    "According to the Hebrew Bible, who was the first Jewish person to be told about a ‘Promised Land'?",
+    "Tick (✓) the correct box.",
+    "Aaron",
+    "Abbayei",
+    "Abraham"
+   ],
+   "sources": [
+    "pt"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Aaron",
+    "Abbayei",
+    "Abraham"
+   ],
+   "concept": "who-was-the-first-jewish-person-to"
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "8b"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "This is a painting about the Jewish people searching for a ‘Promised Land’.",
+    "Describe one incident from the Hebrew Bible that happened during the Jewish people’s search for a ‘Promised Land'."
+   ],
+   "sources": [
+    "pt"
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "9a"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Which one of the following terms refers to women who played a key part in the story of the Jewish people?",
+    "Tick (✓) the correct box.",
+    "Matriarch",
+    "Patriarch"
+   ],
+   "sources": [
+    "w"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Matriarch",
+    "Patriarch"
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "9b"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Sarah, the wife of Abraham, played a part in the founding story of the Jewish people.",
+    "Describe an example of how another woman played a key part in the founding story of the Jewish people."
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "9c"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Which one of the following people is described as a prophet in the Hebrew Bible?",
+    "Tick (✓) the correct box.",
+    "Jeremiah",
+    "Job"
+   ],
+   "sources": [
+    "pr"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Jeremiah",
+    "Job"
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "9d"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Outline a key message preached by one of the prophets described in the Hebrew Bible."
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "10a"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "State one reason why, according to the Hebrew Bible, the Temple in Jerusalem was first built."
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "10b"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Read the passage below and answer the question that follows.",
+    "From your reading of the above passage, complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "The first Temple in Jerusalem was built in the … 10th century",
+    "The Temple in Jerusalem was built by …",
+    "To the front of the building there was a …",
+    "The Holy of Holies contained the …",
+    "The Temple was surrounded by a …",
+    "Jewish people came to the Temple to …"
+   ],
+   "sources": [
+    "s",
+    "w"
+   ],
+   "answers": "points"
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "10c"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Outline what caused the destruction of the first Jerusalem Temple in 586 BCE."
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "10d"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Give two reasons why the Temple in Jerusalem was rebuilt after its destruction in 586 BCE."
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "11a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Outline one story about the liberation of Jewish people that is contained in the Hebrew Bible."
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "11b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Describe an example of how a liberation story, from the Hebrew Bible, is presented in a film or a piece of art."
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "12a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Which one of the following books from the Hebrew Bible outlines what happened during the first Passover?",
+    "Tick (✓) the correct box.",
+    "Exodus",
+    "Genesis"
+   ],
+   "sources": [
+    "h"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Exodus",
+    "Genesis"
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "12b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Jewish people today include different traditional foods when celebrating the Passover Seder meal.",
+    "Name one traditional food that is included by Jewish people today in a Passover Seder meal."
+   ],
+   "sources": [
+    "h"
+   ],
+   "answers": "oneOf",
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "12c"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "(b) Jewish people today include different traditional foods when celebrating the Passover Seder meal.",
+    "Name one traditional food that is included by Jewish people today in a Passover Seder meal.",
+    "(c) Explain one reason why the food that you have named in part (b) above is included in a traditional Passover Seder meal."
+   ],
+   "sources": [
+    "h"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ],
+   "concept": "explain-one-reason-why-the-food-that",
+   "practice": [
+    "Part (c) is about the food you name for part (b), which has its own card: name the food in your answer here."
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "13a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "The Jewish philosopher and rabbi Maimonides is often known today by which one of the following short names?",
+    "Tick (✓) the correct box.",
+    "Rambam",
+    "Ramban"
+   ],
+   "sources": [
+    "r"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Rambam",
+    "Ramban"
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "13b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "The teachings of Jewish writers from past centuries are still valued today.",
+    "Maimonides",
+    "Moses Mendelssohn",
+    "Rashi",
+    "Explain the reason why one of the above is considered a great Jewish teacher."
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "14a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Persecution forced a large number of Jewish people to leave which two of the countries listed in the box above during past centuries?"
+   ],
+   "sources": [
+    "c",
+    "m"
+   ],
+   "answers": "quoted"
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "14b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Outline one effect that being forced to flee their homes had on a Jewish community outside of Ireland."
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "14c"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Which one of the festivals listed above recalls a time when Jewish people were forced to live away from their homes?"
+   ],
+   "sources": [
+    "f"
+   ],
+   "answers": "quoted",
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "14d"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "(c) Which one of the festivals listed above recalls a time when Jewish people were forced to live away from their homes?",
+    "(d) Describe one example of how Jewish people having to live away from their homes is recalled in the festival that you have named in part (c) above."
+   ],
+   "sources": [
+    "f"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ],
+   "practice": [
+    "Part (d) is about the festival you name for part (c), which has its own card: name the festival in your answer here."
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "15a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Read the passage below and answer the question that follows.",
+    "From your reading of the above passage complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "The persecution of Jewish people in … Nazi occupied countries",
+    "Jewish and Christian voluntary organisations raised …",
+    "Nicholas Winton, arranged for …",
+    "Each child was collected by a …",
+    "Jewish adults and children settled and worked on a farm in …"
+   ],
+   "sources": [
+    "pp",
+    "w"
+   ],
+   "answers": "points"
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "15b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "This is a photograph of a ration card that was issued to Jewish people during the Holocaust (Shoah).",
+    "Give one example of a type of food for which ration cards were issued to Jewish people."
+   ],
+   "sources": [
+    "rc"
+   ],
+   "answers": "oneOf",
+   "concept": "give-one-example-of-a-type-of"
+  },
+  {
+   "q": 15,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "15c"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "This is a photograph of a ration card that was issued to Jewish people during the Holocaust (Shoah).",
+    "Describe another example of the difficult conditions in which the Jewish people were forced to live during the Holocaust (Shoah)."
+   ],
+   "sources": [
+    "rc"
+   ],
+   "practice": [
+    "Another example: one other than the food rationing shown by the ration card printed with part (b)."
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "15d"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Providing shelter for Jewish children is one way that people resisted Nazi anti-Jewish policies during the Holocaust (Shoah).",
+    "Outline another way that people resisted Nazi anti-Jewish policies during the Holocaust (Shoah)."
+   ]
+  }
+ ]
+}

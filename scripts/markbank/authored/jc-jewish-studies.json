@@ -1,0 +1,5328 @@
+[
+ {
+  "id": "jc-jewish-studies-2023-cl-q1",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2023 CL Q1",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-imagine-planning-display-stand-history-week",
+  "questionText": "Imagine you are planning a display stand for history week in your library. You have been asked to provide information cards about an Irish Jewish community. State the information about an Irish Jewish community that you would provide on each of the cards below:\nCard 1. Location of Jewish community in Ireland −\nCard 2. Date this Jewish community was first established −\nCard 3. Name of person/persons involved in establishing this Jewish community −\nCard 4. A reason why this Jewish community was first established in Ireland −",
+  "kind": "rubric",
+  "totalMarks": 30,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "knowledge-irish-jewish-communities-1",
+     "label": "Card 1. Location of Jewish community in Ireland",
+     "maxMarks": 7,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of an Irish Jewish community by accurately identifying in a concise statement the required information on an Irish Jewish community in each of the following the cards e.g.",
+      "• Card 1. Location of Jewish community in Ireland - Dublin / Cork, etc.",
+      "• Card 2. Date this Jewish community was first established - 1892/ 1772, etc.",
+      "• Card 3. Name of person/persons involved in establishing this Jewish community - Dr. Adler, Chief Rabbi/ William Annyas, etc.",
+      "• Card 4. A reason why this Jewish community was first established in Ireland - The Cork Jewish community is thought to have originated with Sephardic Jews who were expelled from Spain and Portugal, such as William Annyas (the first mayor of Youghal) etc.",
+      "Use of skill(s) – accurately identifying in a concise statement"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        6,
+        7
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        5
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "knowledge-irish-jewish-communities-2",
+     "label": "Card 2. Date this Jewish community was first established",
+     "maxMarks": 7,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        6,
+        7
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        5
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "knowledge-irish-jewish-communities-3",
+     "label": "Card 3. Name of person/persons involved in establishing this Jewish community",
+     "maxMarks": 7,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        6,
+        7
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        5
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "knowledge-irish-jewish-communities-4",
+     "label": "Card 4. A reason why this Jewish community was first established in Ireland",
+     "maxMarks": 9,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        8,
+        9
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        7
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks each of your four answers by impression on the grid it prints, once for each: answers 1 to 3 on its row of 7 marks and answer 4 on its row of 9 marks. Place each answer in one band of its row. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q10-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2023 CL Q10(a)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-reason-hebrew-bible-temple-jerusalem-first",
+  "questionText": "State one reason why, according to the Hebrew Bible, the Temple in Jerusalem was first built.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The picture",
+   "title": "The picture of the Temple printed with Question 10(a)",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.549,
+      0.139,
+      0.905,
+      0.403
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 6,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-knowledge-building-first-temple",
+     "label": "Evidence of knowledge of the building of the First Temple",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show understanding of the importance of the first Temple by accurately identifying in a concise statement one reason why the Temple was first built in Jerusalem according to the Hebrew Bible e.g.",
+      "• Built by King Solomon as a home for the Ark of the Covenant that his father, David, had brought to Jerusalem, etc.",
+      "• As a House and earthly dwelling place for God, etc.",
+      "• As a place of assembly for pilgrimage festivals, etc.",
+      "• Etc.",
+      "Use of skill(s) – accurately identifying in a concise statement one reason"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        1
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q10-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2023 CL Q10(b)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-reading-passage-complete-sentences-words-box",
+  "questionText": "Read the passage below and answer the question that follows.\nFrom your reading of the above passage, complete the following sentences using the words from the box below. One sentence has been completed as an example for you.\nThe first Temple in Jerusalem was built in the … 10th century\nThe Temple in Jerusalem was built by …\nTo the front of the building there was a …\nThe Holy of Holies contained the …\nThe Temple was surrounded by a …\nJewish people came to the Temple to …",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Solomon’s Temple",
+   "title": "The passage printed with Question 10(b)",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.102,
+      0.445,
+      0.899,
+      0.557
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "The words",
+    "title": "The box of words printed with Question 10(b)",
+    "pages": [
+     15
+    ],
+    "regions": [
+     {
+      "p": 15,
+      "r": [
+       0.092,
+       0.622,
+       0.912,
+       0.662
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "temple-jerusalem-built-solomon-1",
+    "kind": "point",
+    "verbatim": "Temple in Jerusalem was built by Solomon.",
+    "marks": 2,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show application of knowledge of the Temple in Jerusalem by correctly completing the sentences given in the question as follows:"
+   },
+   {
+    "id": "front-building-there-porch-2",
+    "kind": "point",
+    "verbatim": "To the front of the building there was a Porch.",
+    "marks": 2
+   },
+   {
+    "id": "holy-holies-contained-ark-3",
+    "kind": "point",
+    "verbatim": "The Holy of Holies contained the Ark of the Covenant.",
+    "marks": 2
+   },
+   {
+    "id": "temple-surrounded-courtyard-4",
+    "kind": "point",
+    "verbatim": "The Temple was surrounded by a Courtyard.",
+    "marks": 2
+   },
+   {
+    "id": "jewish-people-came-temple-5",
+    "kind": "point",
+    "verbatim": "Jewish people came to the Temple to pray.",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   17
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q10-c",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2023 CL Q10(c)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-caused-destruction-first-jerusalem-temple-586",
+  "questionText": "Outline what caused the destruction of the first Jerusalem Temple in 586 BCE.",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "c-knowledge-history-first-temple",
+     "label": "Evidence of knowledge of the history of the First Temple",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show understanding of the First Temple by setting out accurate information on the causes of the destruction of the first Jerusalem Temple in 586 BCE e.g.",
+      "• The King of Babylon, Nebuchadnezzar, destroyed the Temple when he conquered the city of Jerusalem, etc.",
+      "• Nebuchadnezzar wanted to inflict harm upon the Jewish people and upon King Zedekiah in return for their rebellion, etc.",
+      "• The people of Judah had turned away from the Lord, etc.",
+      "• Etc",
+      "Use of skill(s) - setting out accurate information"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   18
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q10-d",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q10",
+  "questionRef": "2023 CL Q10(d)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-reasons-temple-jerusalem-rebuilt-after-destruction",
+  "questionText": "Give two reasons why the Temple in Jerusalem was rebuilt after its destruction in 586 BCE.",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "d-knowledge-history-second-temple-1",
+     "label": "Evidence of knowledge of the history of the Second Temple",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge and understanding of the importance of the Temple in Jerusalem by providing two accurate reasons why the Temple was rebuilt after its destruction in 586 BCE e.g.",
+      "• King Cyrus of Persia was tolerant of Judaism and paid toward the rebuilding, etc.",
+      "• The Persians allowed exiles to return to Judah, etc.",
+      "• It made Judah loyal to the Persian empire, etc.",
+      "• Returning exiles such as Ezra and Nehemiah motivated the Judeans to rebuild, etc.",
+      "• Rebuilding the Temple allowed full sacrificial services to restart, etc.",
+      "• Etc.",
+      "Use of skill(s) – providing two accurate reasons"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        1
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-knowledge-history-second-temple-2",
+     "label": "Evidence of knowledge of the history of the Second Temple",
+     "maxMarks": 4,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        1
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   18,
+   19
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q11-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2023 CL Q11(a)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-story-about-liberation-jewish-people-contained",
+  "questionText": "Outline one story about the liberation of Jewish people that is contained in the Hebrew Bible.",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-knowledge-stories-liberation-hebrew",
+     "label": "Evidence of knowledge of stories of liberation in the Hebrew bible",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show an understanding of Jewish liberation stories by setting out accurate information on how the liberation of Jewish people is connected with a story from the Hebrew Bible.",
+      "• The Exodus: Moses liberated the Jewish people from slavery in Egypt, etc.",
+      "• Purim: Esther stopped the massacre of Jews in the Persian empire planned by the wicked vizier Haman, etc.",
+      "• Etc.",
+      "Use of skill(s) - setting out accurate information"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   20
+  ],
+  "additionalTopicIds": [
+   "jc-jewish-studies-1-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q11-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q11",
+  "questionRef": "2023 CL Q11(b)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-liberation-story-hebrew-bible-presented-film",
+  "questionText": "Describe an example of how a liberation story, from the Hebrew Bible, is presented in a film or a piece of art.",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "b-knowledge-stories-liberation-hebrew",
+     "label": "Evidence of knowledge of stories of liberation in the Hebrew bible",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show analysis of film/art presenting a liberation story by giving an accurate account of an example of how a liberation story, from the Hebrew Bible, is shown in the film or piece of art e.g.",
+      "• The Prince of Egypt – the life of Moses is portrayed in this animated film, showing the struggle faced by the Hebrews as slaves in Egypt before being liberated by Moses with the aid of God, etc.",
+      "• 'The Delivery of Israel out of Egypt' by Francis Danby - a piece of art contrasting light and dark showing the power of God as he comes to the aid of the Hebrew people as they leave Egypt, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving an accurate account"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent account",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good account",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good account",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some account",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little account",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no account",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   20,
+   21
+  ],
+  "additionalTopicIds": [
+   "jc-jewish-studies-1-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q12-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2023 CL Q12(a)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-tick-correct-box",
+  "questionText": "Which one of the following books from the Hebrew Bible outlines what happened during the first Passover?\nTick (✓) the correct box.\nExodus\nGenesis",
+  "questionChoices": [
+   "Exodus",
+   "Genesis"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The picture",
+   "title": "The picture of a Passover Seder meal printed with Question 12",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.539,
+      0.094,
+      0.902,
+      0.322
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "exodus",
+    "kind": "point",
+    "verbatim": "Exodus",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the first Passover by correctly ticking ‘Exodus’ as the answer relevant to the question."
+   }
+  ],
+  "schemePages": [
+   21
+  ],
+  "additionalTopicIds": [
+   "jc-jewish-studies-1-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q12-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2023 CL Q12(b)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-traditional-food-included-jewish-people-today",
+  "questionText": "Jewish people today include different traditional foods when celebrating the Passover Seder meal.\nName one traditional food that is included by Jewish people today in a Passover Seder meal.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The picture",
+   "title": "The picture of a Passover Seder meal printed with Question 12",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.539,
+      0.094,
+      0.902,
+      0.322
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "excellent-answer-will-show",
+    "kind": "anyN",
+    "verbatim": "An excellent answer will show knowledge of the Passover Seder meal by accurately naming one traditional food that is included by Jewish people today in a Passover Seder meal e.g.",
+    "marks": 6,
+    "group": {
+     "claimMax": 1,
+     "perOption": 6,
+     "options": [
+      "Charoset (a mix of wine, apple, pears, and nuts), etc.",
+      "Zeroa (Lamb bone), etc.",
+      "Beitzah (A boiled egg), etc.",
+      "Maror (Bitter herbs/horseradish), etc.",
+      "Karpas (a vegetable), etc.",
+      "Chazeret (Bitter herbs/romaine lettuce), etc.",
+      "Matzah (unleavened bread), etc.",
+      "Etc."
+     ]
+    },
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the Passover Seder meal by accurately naming one traditional food that is included by Jewish people today in a Passover Seder meal e.g."
+   }
+  ],
+  "schemePages": [
+   22
+  ],
+  "additionalTopicIds": [
+   "jc-jewish-studies-0-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q12-c",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q12",
+  "questionRef": "2023 CL Q12(c)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-explain-one-reason-why-the-food-that",
+  "questionText": "(b) Jewish people today include different traditional foods when celebrating the Passover Seder meal.\nName one traditional food that is included by Jewish people today in a Passover Seder meal.\n(c) Explain one reason why the food that you have named in part (b) above is included in a traditional Passover Seder meal.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The picture",
+   "title": "The picture of a Passover Seder meal printed with Question 12",
+   "pages": [
+    20
+   ],
+   "regions": [
+    {
+     "p": 20,
+     "r": [
+      0.539,
+      0.094,
+      0.902,
+      0.322
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "c-knowledge-passover-seder-meal",
+     "label": "Evidence of knowledge of the Passover Seder meal",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the traditional Seder meal by giving an account of one accurate reason why the food named in part (b) above is included in a traditional Passover Seder meal e.g.",
+      "• Charoset (paste of wine, apples, pears, nuts) – represents the mortar the Hebrews needed to work with during their enslavement, etc.",
+      "• Lamb bone/ Zeroa- reminds the Jewish people of the tenth plague in Egypt, when all the firstborns were killed – the Pesach sacrifice, etc.",
+      "• Beitzah (A boiled egg), - represents the pre-holiday offering brought to the Temple, etc.",
+      "• Maror (Bitter herbs/horseradish) and Chazeret (Bitter herbs/romaine lettuce) – a reminder of the bitterness of slavery in Egypt, etc.",
+      "• Karpas (a vegetable), - represents the hard labour of slavery, etc.",
+      "• Matzah (inleavened bread) – Three pieces of matzot represent the three ancient divisions of Jews: priests, Levites and Israelites, the haste with which Israel left Egypt, and the three measures of fine flour that Sarah baked into matzah when Abraham was visited by the angels, etc.",
+      "• Etc.",
+      "Use of skill(s) – give an accurate account of a reason"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Part (c) is about the food you name for part (b), which has its own card: name the food in your answer here.",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   22,
+   23
+  ],
+  "additionalTopicIds": [
+   "jc-jewish-studies-0-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q13-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2023 CL Q13(a)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-tick-correct-box",
+  "questionText": "The Jewish philosopher and rabbi Maimonides is often known today by which one of the following short names?\nTick (✓) the correct box.\nRambam\nRamban",
+  "questionChoices": [
+   "Rambam",
+   "Ramban"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The picture",
+   "title": "The picture printed with Question 13(a)",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.674,
+      0.105,
+      0.897,
+      0.242
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "rambam",
+    "kind": "point",
+    "verbatim": "Rambam",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the Jewish philosophers by correctly ticking ‘Rambam’ as the answer relevant to the question."
+   }
+  ],
+  "schemePages": [
+   23
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q13-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2023 CL Q13(b)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-reason-considered-great-jewish-teacher",
+  "questionText": "The teachings of Jewish writers from past centuries are still valued today.\nMaimonides\nMoses Mendelssohn\nRashi\nExplain the reason why one of the above is considered a great Jewish teacher.",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "b-knowledge-great-jewish-thinkers",
+     "label": "Evidence of knowledge of great Jewish thinkers",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of great Jewish thinkers by giving an accurate account of one or more reasons why one Jewish thinker from those listed in the question is considered a great Jewish teacher e.g.",
+      "• Maimonides- explained Jewish law to the people in a simpler fashion by creating the thirteen articles of faith and commenting on the significant Jewish texts in one book - the Mishneh, Torah, etc.",
+      "• Moses Mendelssohn- the first attempt to present Judaism as a religion compatible with the ideas of the Enlightenment, etc.",
+      "• Rashi- he was a huge influence on establishing the correct text of the Talmud, etc.",
+      "• Etc.",
+      "Use of skill(s) – give an accurate account of a reason"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   23,
+   24
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q14-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2023 CL Q14(a)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-persecution-forced-large-number-jewish-people",
+  "questionText": "Persecution forced a large number of Jewish people to leave which two of the countries listed in the box above during past centuries?",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "The countries",
+   "title": "The box of countries printed with Question 14(a)",
+   "pages": [
+    21
+   ],
+   "regions": [
+    {
+     "p": 21,
+     "r": [
+      0.136,
+      0.669,
+      0.63,
+      0.709
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "The map",
+    "title": "The map printed with Question 14(a)",
+    "pages": [
+     21
+    ],
+    "regions": [
+     {
+      "p": 21,
+      "r": [
+       0.632,
+       0.676,
+       0.9,
+       0.831
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "spain-1",
+    "kind": "point",
+    "verbatim": "Spain",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the forced migration of the Jewish people by accurately identifying 'Spain' and 'Hungary' as the answers relevant to the question."
+   },
+   {
+    "id": "hungary-2",
+    "kind": "point",
+    "verbatim": "Hungary",
+    "marks": 6
+   }
+  ],
+  "schemePages": [
+   24
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q14-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2023 CL Q14(b)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-effect-being-forced-flee-their-homes",
+  "questionText": "Outline one effect that being forced to flee their homes had on a Jewish community outside of Ireland.",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "b-impact-forced-migration-community",
+     "label": "Evidence of the impact of forced migration on a community",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of forced migration by setting out accurate information on one effect that being forced to flee had on a Jewish community outside of Ireland e.g.",
+      "• Marginalisation in a new country, community becoming very insular and introverted, etc.",
+      "• Feelings of displacement, etc.",
+      "• Losing their native language in a new country, etc.",
+      "• The Spanish community being subjected to expulsion in the Middle Ages from Grenada and fleeing to live in other areas of the Muslim world, and further expulsion after the Reconquista, or being forced to convert to Christianity, etc.",
+      "• The Hungarian community facing Austro-Hungarian anti-Semitism and becoming part of the greater European and American diaspora, etc.",
+      "• Etc.",
+      "Use of skill(s) – setting out accurate information"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   24,
+   25
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q14-c",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2023 CL Q14(c)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-festivals-listed-recalls-time-when-jewish",
+  "questionText": "Which one of the festivals listed above recalls a time when Jewish people were forced to live away from their homes?",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "The festivals",
+   "title": "The festivals printed with Question 14(c)",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.141,
+      0.337,
+      0.887,
+      0.419
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "succot",
+    "kind": "point",
+    "verbatim": "Succot",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the festivals of Judaism by accurately identifying 'Succot' as the answer relevant to the question."
+   }
+  ],
+  "schemePages": [
+   25
+  ],
+  "additionalTopicIds": [
+   "jc-jewish-studies-0-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q14-d",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2023 CL Q14(d)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-jewish-people-having-live-away-their",
+  "questionText": "(c) Which one of the festivals listed above recalls a time when Jewish people were forced to live away from their homes?\n(d) Describe one example of how Jewish people having to live away from their homes is recalled in the festival that you have named in part (c) above.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "The festivals",
+   "title": "The festivals printed with Question 14(c)",
+   "pages": [
+    22
+   ],
+   "regions": [
+    {
+     "p": 22,
+     "r": [
+      0.141,
+      0.337,
+      0.887,
+      0.419
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "d-knowledge-history-major-festivals",
+     "label": "Evidence of knowledge of the history of the major festivals",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the Jewish festivals by giving an accurate account of one example of how Jewish people having to live away from their homes is recalled in the festival that was named in part (c) above e.g.",
+      "• Jewish people build, decorate and spend time inside a hut called a sukkah, etc.",
+      "• Welcoming guests into the sukkah, enjoying food and giving thanks for what they have, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving an accurate account"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent account",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good account",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good account",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some account",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little account",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no account",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Part (d) is about the festival you name for part (c), which has its own card: name the festival in your answer here.",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   25,
+   26
+  ],
+  "additionalTopicIds": [
+   "jc-jewish-studies-0-0"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q15-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2023 CL Q15(a)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-reading-passage-complete-sentences-words-box",
+  "questionText": "Read the passage below and answer the question that follows.\nFrom your reading of the above passage complete the following sentences using the words from the box below. One sentence has been completed as an example for you.\nThe persecution of Jewish people in … Nazi occupied countries\nJewish and Christian voluntary organisations raised …\nNicholas Winton, arranged for …\nEach child was collected by a …\nJewish adults and children settled and worked on a farm in …",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "The persecution of Jewish people",
+   "title": "The passage printed with Question 15(a), with its photograph",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.133,
+      0.122,
+      0.904,
+      0.412
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "The words",
+    "title": "The box of words printed with Question 15(a)",
+    "pages": [
+     23
+    ],
+    "regions": [
+     {
+      "p": 23,
+      "r": [
+       0.092,
+       0.458,
+       0.912,
+       0.498
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "jewish-christian-voluntary-organisations-1",
+    "kind": "point",
+    "verbatim": "Jewish and Christian voluntary organisations raised … money.",
+    "marks": 2,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the Holocaust by correctly completing the sentences as follows:"
+   },
+   {
+    "id": "nicholas-winton-arranged-eight-2",
+    "kind": "point",
+    "verbatim": "Nicholas Winton, arranged for … eight trains.",
+    "marks": 2
+   },
+   {
+    "id": "each-child-collected-foster-3",
+    "kind": "point",
+    "verbatim": "Each child was collected by a … foster parent.",
+    "marks": 2
+   },
+   {
+    "id": "jewish-adults-children-settled-4",
+    "kind": "point",
+    "verbatim": "Jewish adults and children settled and worked on a farm in … County Down.",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   26
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q15-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2023 CL Q15(b)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-give-one-example-of-a-type-of",
+  "questionText": "This is a photograph of a ration card that was issued to Jewish people during the Holocaust (Shoah).\nGive one example of a type of food for which ration cards were issued to Jewish people.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The ration card",
+   "title": "The photograph of a ration card printed with Question 15(b)",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.507,
+      0.672,
+      0.892,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "excellent-answer-will-show",
+    "kind": "anyN",
+    "verbatim": "An excellent answer will show knowledge of the persecution of the Jewish people during the Holocaust by correctly stating one example of a foodstuff for which ration cards were issued to Jewish people e.g. Sugar, Bread, etc.",
+    "marks": 8,
+    "group": {
+     "claimMax": 1,
+     "perOption": 8,
+     "options": [
+      "Sugar",
+      "Bread"
+     ]
+    },
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the persecution of the Jewish people during the Holocaust by correctly stating one example of a foodstuff for which ration cards were issued to Jewish people e.g. Sugar, Bread, etc."
+   }
+  ],
+  "schemePages": [
+   26
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q15-c",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2023 CL Q15(c)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-another-difficult-conditions-jewish-people-forced",
+  "questionText": "This is a photograph of a ration card that was issued to Jewish people during the Holocaust (Shoah).\nDescribe another example of the difficult conditions in which the Jewish people were forced to live during the Holocaust (Shoah).",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The ration card",
+   "title": "The photograph of a ration card printed with Question 15(b)",
+   "pages": [
+    23
+   ],
+   "regions": [
+    {
+     "p": 23,
+     "r": [
+      0.507,
+      0.672,
+      0.892,
+      0.867
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "c-treatment-jewish-people-during",
+     "label": "Evidence of the treatment of Jewish people during the Holocaust",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the Holocaust by giving an accurate account of one example of the persecution Jewish people experienced during the Holocaust other than food rationing e.g.",
+      "• Forced to live in ghettos, etc.",
+      "• Not allowed to use public parks/ benches etc",
+      "• Not allowed to marry non-Jewish people, etc.",
+      "• Not allowed to work in gentile owned businesses, etc.",
+      "• Beaten by soldiers and police, etc.",
+      "• Transported to death camps, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving an accurate account"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent account",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good account",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good account",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some account",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little account",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/no account",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Another example: one other than the food rationing shown by the ration card printed with part (b).",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   27
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q15-d",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2023 CL Q15(d)",
+  "topicId": "jc-jewish-studies-2-0",
+  "conceptId": "jc-jewish-studies-another-way-people-resisted-nazi-anti",
+  "questionText": "Providing shelter for Jewish children is one way that people resisted Nazi anti-Jewish policies during the Holocaust (Shoah).\nOutline another way that people resisted Nazi anti-Jewish policies during the Holocaust (Shoah).",
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "d-resistance-nazis-during-holocaust",
+     "label": "Evidence of resistance to the Nazis during the Holocaust (Shoah)",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the Holocaust by setting out accurate information on one way in which people resisted Nazi anti-Jewish policies during the Holocaust (Shoah) e.g.",
+      "• A campaign by the White Rose movement (a non-violent German resistance group led by students such as Hans and Sophie Scholl) to directly expose the atrocities committed by German forces, etc.",
+      "• The Dutch population mounted a general strike in protest of arrests and brutal treatment of Jews, etc.",
+      "• The Danish resistance and population smuggled the Jewish population to safety in Sweden, etc.",
+      "• Etc.",
+      "Use of skill(s) - setting out accurate information"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): Some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   28
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q2-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(a)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-reason-building-photograph-opposite-associated-jewish",
+  "questionText": "State one reason why the building in the photograph opposite is associated with a Jewish community.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The photograph",
+   "title": "The photograph of a building printed with Question 2(a)",
+   "pages": [
+    3
+   ],
+   "regions": [
+    {
+     "p": 3,
+     "r": [
+      0.504,
+      0.634,
+      0.905,
+      0.875
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 6,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-building-given-associated-jewish",
+     "label": "Evidence why the building given is associated with a Jewish community",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of places associated with Jewish communities by identifying in a concise statement one accurate reason why the building pictured in the question is associated with a Jewish community e.g.",
+      "• Star of David, etc.",
+      "• Hebrew writing above the door, etc.",
+      "• Community gather there for Sabbath services, etc.",
+      "• Etc.",
+      "Use of skill(s) – identifying in a concise statement one accurate reason"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        1
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q2-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(b)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-match-letters-religious-objects-labelled-their",
+  "questionText": "Particular buildings have importance for the members of a Jewish community.\nBelow is a photograph of some religious objects that can be found within a synagogue.\nMatch the letters of the religious objects labelled above to their correct names listed in the table below. One religious object has been matched to its correct name as an example for you.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The photograph",
+   "title": "The photograph of religious objects in a synagogue, labelled A to D, printed with Question 2(b)",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.096,
+      0.109,
+      0.905,
+      0.613
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "The table",
+    "title": "The table of names printed with Question 2(b), with its example",
+    "pages": [
+     4
+    ],
+    "regions": [
+     {
+      "p": 4,
+      "r": [
+       0.091,
+       0.679,
+       0.91,
+       0.873
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "letter-b-rabbis-pulpit-1",
+    "kind": "point",
+    "verbatim": "the letter B to Rabbi’s pulpit",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will accurately match the letter B to Rabbi’s pulpit; the letter C to Parokhet; the letter D to Star of David."
+   },
+   {
+    "id": "letter-c-parokhet-2",
+    "kind": "point",
+    "verbatim": "the letter C to Parokhet",
+    "marks": 6
+   },
+   {
+    "id": "letter-d-star-david-3",
+    "kind": "point",
+    "verbatim": "the letter D to Star of David",
+    "marks": 6
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q2-c",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(c)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-purpose-religious-object-placed-within-synagogue",
+  "questionText": "State the purpose of one religious object that is placed within a synagogue.",
+  "kind": "rubric",
+  "totalMarks": 6,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "c-understanding-synagogue",
+     "label": "Understanding of a synagogue",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show understanding of a synagogue by accurately identifying in a concise statement the purpose of one religious object found in a synagogue e.g.",
+      "• Eternal light – light that is always burning before or near the ark of the covenant representing God’s eternal presence, etc.",
+      "• Parokhet − the curtain covering the Holy Ark from view as a mark of respect for the Holy Ark, etc.",
+      "• Rabbi’s Pulpit – raised area on which the Rabbi stands to deliver a sermon, etc.",
+      "• Etc.",
+      "Use of skill(s) – accurately identifying in a concise statement"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        1
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q2-d",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2023 CL Q2(d)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-difference-way-orthodox-non-orthodox-jewish",
+  "questionText": "Outline one difference in the way Orthodox and non-Orthodox Jewish people worship within a synagogue.",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "d-knowledge-differences-between-orthodox",
+     "label": "Evidence of knowledge of the differences between Orthodox/non-Orthodox Jewish practices",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of orthodox and non-orthodox Jewish worship by setting out accurate information on one difference in the way Orthodox and non-Orthodox Jewish people worship, e.g.",
+      "• In an Orthodox synagogue men and women are separated for worship, while in a non-Orthodox synagogue they can sit together, etc.",
+      "• In an Orthodox synagogue the service is led by a male rabbi and is said in Hebrew. In a non-Orthodox synagogue, the service may be led by a female rabbi and can be said in Hebrew or any other language, etc.",
+      "• Etc.",
+      "Use of skill(s) - setting out accurate information"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent information",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good information",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good information",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some information",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little information",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no information",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   6,
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q3-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(a)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-tick-correct-box",
+  "questionText": "In a Jewish home, the object photographed opposite is known by which one of the following names?\nTick (✓) the correct box.\nKetubah\nMezuzah",
+  "questionChoices": [
+   "Ketubah",
+   "Mezuzah"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The photograph",
+   "title": "The photograph of the object printed with Question 3",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.697,
+      0.09,
+      0.904,
+      0.392
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "mezuzah",
+    "kind": "point",
+    "verbatim": "Mezuzah",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference:\nAn excellent answer will show knowledge of religious objects in the Jewish home by correctly ticking 'Mezuzah' as the answer relevant to the question."
+   }
+  ],
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q3-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2023 CL Q3(b)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-ritual-performed-jewish-people-associated-object",
+  "questionText": "Describe one ritual performed by Jewish people that is associated with the object pictured opposite.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The photograph",
+   "title": "The photograph of the object printed with Question 3",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.697,
+      0.09,
+      0.904,
+      0.392
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "b-knowledge-mezuzah",
+     "label": "Evidence of knowledge of use of the Mezuzah",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show a knowledge of Jewish rituals by giving an accurate account of one ritual performed by Jewish people associated with the object pictured in part (a) of the question e.g.",
+      "• A Jewish person may kiss two fingers and touch their fingers to the Mezuzah, etc.",
+      "• Touch the Mezuzah, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving an accurate account"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent account",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good account",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good account",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some account",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little account",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no account",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   7
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q4-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(a)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-indicate-whether-statement-true-false-ticking",
+  "questionText": "Indicate whether the following statement is true or false by ticking (✓) the correct box.\nBar Mitzvah, Bat Mitzvah and Bat Chayil are religious rituals that celebrate a Jewish person’s entry into adult life.\nTrue\nFalse",
+  "questionChoices": [
+   "True",
+   "False"
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "true",
+    "kind": "point",
+    "verbatim": "True",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of key moments in the life of a Jewish person by correctly ticking ‘True’ as the answer relevant to the question."
+   }
+  ],
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q4-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2023 CL Q4(b)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-photographs-connected-key-moment-life-young",
+  "questionText": "Explain how the photographs below are connected with a key moment in the life of young Jewish people.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The photographs",
+   "title": "The photographs printed with Question 4(b)",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.679,
+      0.228,
+      0.902,
+      0.472
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "b-show-knowledge-jewish-rituals",
+     "label": "Show knowledge of Jewish rituals",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of Jewish rituals associated with a key moment in the life of a Jewish young person by giving one or more accurate reasons why the photographs are connected with a key moment in the life of a young Jewish person e.g.",
+      "• The Yad is being used with the Torah Scroll which indicates these are formal readings of the Torah by young people, etc.",
+      "• The young people are wearing adult religious dress – prayer shawl, etc.",
+      "• The microphones pictured indicate that this is not a private ceremony; the young person is reading to an assembled group of hearers, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving one or more accurate reasons"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   8
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q5-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2023 CL Q5(a)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-why-are-candles-lit-before-nightfall-on",
+  "questionText": "Read the postcard below and answer the questions that follow.\nWhy are candles lit before nightfall on the Sabbath in an Orthodox Jewish home?",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "The postcard, and the photograph",
+   "title": "The postcard printed with Question 5, and the photograph printed with part (a)",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.118,
+      0.527,
+      0.88,
+      0.689
+     ]
+    },
+    {
+     "p": 7,
+     "r": [
+      0.726,
+      0.725,
+      0.885,
+      0.872
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-knowledge-celebration-sabbath",
+     "label": "Evidence of knowledge of the celebration of the Sabbath",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the celebrations of the Sabbath day by accurately giving a reason why the candles are lit before nightfall e.g.",
+      "• Because the candles must be lit before the official start of the Sabbath as lighting fire is work, which is prohibited on the Sabbath, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving an accurate reason"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent giving an accurate reason",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good giving an accurate reason",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good giving an accurate reason",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some giving an accurate reason",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little giving an accurate reason",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no giving an accurate reason",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q5-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2023 CL Q5(b)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-which-one-of-the-following-activities-is",
+  "questionText": "Read the postcard below and answer the questions that follow.\nWhich one of the following activities is not allowed on the Sabbath within an Orthodox Jewish home?\nTick (✓) the correct box.\nBaking\nReading a book",
+  "questionChoices": [
+   "Baking",
+   "Reading a book"
+  ],
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "The postcard",
+   "title": "The postcard printed with Question 5",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.118,
+      0.527,
+      0.88,
+      0.689
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "label": "The pictures",
+    "title": "The pictures of two activities printed with Question 5(b)",
+    "pages": [
+     8
+    ],
+    "regions": [
+     {
+      "p": 8,
+      "r": [
+       0.185,
+       0.118,
+       0.722,
+       0.289
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "baking",
+    "kind": "point",
+    "verbatim": "Baking",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the Sabbath day by correctly ticking ‘Baking’ as the answer relevant to the question."
+   }
+  ],
+  "schemePages": [
+   9
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q5-c",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2023 CL Q5(c)",
+  "topicId": "jc-jewish-studies-0-0",
+  "conceptId": "jc-jewish-studies-another-difference-between-way-sabbath-day",
+  "questionText": "Read the postcard below and answer the questions that follow.\nOutline another difference between the way the Sabbath Day is marked in Orthodox and non-Orthodox Jewish homes.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "The postcard",
+   "title": "The postcard printed with Question 5",
+   "pages": [
+    7
+   ],
+   "regions": [
+    {
+     "p": 7,
+     "r": [
+      0.118,
+      0.527,
+      0.88,
+      0.689
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "c-knowledge-differences-between-orthodox",
+     "label": "Evidence of knowledge of the differences between Orthodox and non-Orthodox practice",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the differences between Orthodox and non-Orthodox practice by setting out accurate information on one difference between the way the Sabbath Day is marked in Orthodox and non-Orthodox Jewish homes e.g.",
+      "• Orthodox Judaism: under the category of prohibited work which is prohibited are ``activities including turning electrical switches on or off, cutting, cooking, cleaning etc. In non-Orthodox Judaism: ‘work’ may only refer to the work associated with one’s occupation, etc.",
+      "• A non-Orthodox Jewish home: may begin Sabbath any time on Friday evening, whereas Orthodox Jewish homes will begin Sabbath strictly at sunset on Friday evening, etc.",
+      "• Etc.",
+      "Use of skill(s) - setting out accurate information"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "Another difference: one other than the one the postcard printed with Question 5 describes.",
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   10
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q6-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2023 CL Q6(a)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-write-the-letters-given-for-the-events",
+  "questionText": "Imagine that you are helping to put together a timeline about key events in the story of the Jewish people.\nIn the table below, write the letters given for the events listed above in the order in which they occurred during the history of the Jewish people.\nThe letter given for one event has been placed in its correct order as an example for you.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "The events",
+   "title": "The list of events printed with Question 6(a)",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.138,
+      0.198,
+      0.894,
+      0.296
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "The table",
+    "title": "The table of the order of events printed with Question 6(a), with its example",
+    "pages": [
+     11
+    ],
+    "regions": [
+     {
+      "p": 11,
+      "r": [
+       0.134,
+       0.361,
+       0.899,
+       0.477
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 20,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-noah-builds-ark-1",
+    "kind": "point",
+    "verbatim": "1. Noah builds an Ark (F)",
+    "marks": 4,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge and understanding of the timeline of Jewish history by accurately listing the events in the order in which they occurred during the history of the Jewish people as follows:"
+   },
+   {
+    "id": "2-abraham-sarah-have-2",
+    "kind": "point",
+    "verbatim": "2. Abraham and Sarah have a son (A)",
+    "marks": 4
+   },
+   {
+    "id": "3-moses-receives-ten-3",
+    "kind": "point",
+    "verbatim": "3. Moses receives the Ten Commandments (E)",
+    "marks": 4
+   },
+   {
+    "id": "4-joshua-captured-jericho-4",
+    "kind": "point",
+    "verbatim": "4. Joshua captured Jericho (D)",
+    "marks": 4
+   },
+   {
+    "id": "5-david-becomes-king-5",
+    "kind": "point",
+    "verbatim": "5. David becomes King of Israel (B)",
+    "marks": 4
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q6-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2023 CL Q6(b)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-moment-their-history-has-importance-jewish",
+  "questionText": "Explain why one moment in their history has importance for Jewish people today.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "The events",
+   "title": "The list of events printed with Question 6(a)",
+   "pages": [
+    11
+   ],
+   "regions": [
+    {
+     "p": 11,
+     "r": [
+      0.138,
+      0.198,
+      0.894,
+      0.296
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "b-knowledge-history-jewish-people",
+     "label": "Evidence of knowledge of the history of the Jewish people",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of important moments in Jewish history by giving an accurate reason why one moment in Jewish history has importance for Jewish people today e.g.",
+      "• Noah builds the Ark - Noah was chosen by God to build an Ark to save his family and animals of every species from the Flood, etc.",
+      "• Abraham and Sarah have a son - The Jewish people trace their lineage back to Abraham and Sarah’s first son, Isaac, etc.",
+      "• Moses receives the Ten Commandments - The start of the national covenant between Israel as a people and God, etc.",
+      "• Joshua captured Jericho - An important victory showing Israel’s right to the land of Canaan/the Promised Land, etc.",
+      "• David becomes King of Israel - The start of the covenant between God and David’s family, promising there would always be a king of the family in Jerusalem, etc.",
+      "• Exile in Babylonia - The end of the Kingdom of Judah. Even when Jews were allowed to return, many stayed in their new homes, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving an accurate reason"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   11,
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q7-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2023 CL Q7(a)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-meant-term-covenant-hebrew-bible",
+  "questionText": "State what is meant by the term ‘Covenant’ in the Hebrew Bible.",
+  "kind": "rubric",
+  "totalMarks": 6,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "a-knowledge-covenant",
+     "label": "Evidence of knowledge of the Covenant",
+     "maxMarks": 6,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the Covenant by accurately identifying in a concise statement how the term ‘Covenant’ in the Hebrew Bible refers to a promise or agreement, made between God and a representative of the Hebrew people etc.",
+      "Use of skill(s) – accurately identifying in a concise statement"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        1
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   12
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q7-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q7",
+  "questionRef": "2023 CL Q7(b)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-covenant-between-god-jewish-people-associated",
+  "questionText": "Explain why the ‘Covenant’ between God and the Jewish people is associated with two of the people named above.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The pictures",
+   "title": "The pictures of four people, with their names, printed with Question 7(b)",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.141,
+      0.297,
+      0.89,
+      0.466
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "b-knowledge-concept-history-covenant-1",
+     "label": "Evidence of knowledge of the concept and history of the Covenant",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the Covenant by giving an accurate reason why the ‘Covenant’ between God and the Hebrew people is associated with two people listed in the question e.g.",
+      "• Abraham - God would offer protection and land to Abraham and his descendants. Circumcision would be a physical sign of this agreement, etc.",
+      "• David – God gave him success in battles; David established the Kingdom and was promised by God that there would always be a descendant of his on the throne in Jerusalem, etc.",
+      "• Moses – He renewed the covenant made with Abraham, which was now with all Jewish people as a nation. God gave the Torah; keeping its regulations shows Jewish people’s adherence to the Covenant, etc.",
+      "• Noah – having saved life during the Flood by building the ark at God’s command, God made a Covenant with him and all creation that the world would never again be destroyed via a Flood, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving an accurate reason"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        5
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        1
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "b-knowledge-concept-history-covenant-2",
+     "label": "Evidence of knowledge of the concept and history of the Covenant",
+     "maxMarks": 5,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "guidance": [],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        5
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        1
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q8-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2023 CL Q8(a)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-who-was-the-first-jewish-person-to",
+  "questionText": "This is a painting about the Jewish people searching for a ‘Promised Land’.\nAccording to the Hebrew Bible, who was the first Jewish person to be told about a ‘Promised Land'?\nTick (✓) the correct box.\nAaron\nAbbayei\nAbraham",
+  "questionChoices": [
+   "Aaron",
+   "Abbayei",
+   "Abraham"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The painting",
+   "title": "The painting printed with Question 8",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.475,
+      0.116,
+      0.889,
+      0.317
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "abraham",
+    "kind": "point",
+    "verbatim": "Abraham",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the promised land by correctly ticking ‘Abraham’ as the answer relevant to the question."
+   }
+  ],
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q8-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q8",
+  "questionRef": "2023 CL Q8(b)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-incident-hebrew-bible-happened-during-jewish",
+  "questionText": "This is a painting about the Jewish people searching for a ‘Promised Land’.\nDescribe one incident from the Hebrew Bible that happened during the Jewish people’s search for a ‘Promised Land'.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The painting",
+   "title": "The painting printed with Question 8",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.475,
+      0.116,
+      0.889,
+      0.317
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "b-link-between-covenant-promise",
+     "label": "Evidence of link between the Covenant and the promise of land",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show an understanding of the stories of the search for the Promised Land by giving an accurate account of one incident from the Hebrew Bible that happened during the Jewish people’s search for a ‘Promised Land’ e.g.",
+      "• The Hebrews started to worship a false idol - a golden calf, etc.",
+      "• The people were fed by God with a mysterious substance called ‘manna’ which appeared on the ground for them to collect, etc.",
+      "• Moses was given the Ten Commandments and the entire Torah in his Covenant with God, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving an accurate account"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent account",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good account",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good account",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some account",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little account",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no account",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   14
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q9-a",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2023 CL Q9(a)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-tick-correct-box",
+  "questionText": "Which one of the following terms refers to women who played a key part in the story of the Jewish people?\nTick (✓) the correct box.\nMatriarch\nPatriarch",
+  "questionChoices": [
+   "Matriarch",
+   "Patriarch"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The picture",
+   "title": "The picture printed with Question 9(a)",
+   "pages": [
+    13
+   ],
+   "regions": [
+    {
+     "p": 13,
+     "r": [
+      0.722,
+      0.755,
+      0.907,
+      0.869
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "matriarch",
+    "kind": "point",
+    "verbatim": "Matriarch",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the women in the Hebrew bible by correctly ticking ‘Matriarch’ as the answer relevant to the question."
+   }
+  ],
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q9-b",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2023 CL Q9(b)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-another-woman-played-key-part-founding",
+  "questionText": "Sarah, the wife of Abraham, played a part in the founding story of the Jewish people.\nDescribe an example of how another woman played a key part in the founding story of the Jewish people.",
+  "kind": "rubric",
+  "totalMarks": 10,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "b-knowledge-role-women-foundation",
+     "label": "Evidence of knowledge of the role of women in the foundation of the Jewish people",
+     "maxMarks": 10,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the role of women in the Hebrew bible by giving an accurate account of how one woman played a key part in the founding story of the Jewish people e.g.",
+      "• Rebekah, the mother of Jacob, who was destined to become ancestor of all Israel. She was her husband Isaac’s cousin, and was brought from the family home in Mesopotamia to marry him, etc.",
+      "• Leah, Rachel, Bilhah and Zilpah, the wives of Jacob and mothers of the twelve tribes. Leah and Rachel’s father (Rebekah’s brother) tricked Jacob into marrying Leah, when he was in love with Rachel; the sisters were rivals etc.",
+      "• Miriam, the sister of Moses; led Jewish women in a victory song after crossing the Red Sea; described as a prophet in the Book of Exodus, etc.",
+      "• Etc.",
+      "Use of skill(s) – giving an accurate account"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        9,
+        10
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent giving an accurate account",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good giving an accurate account",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        5,
+        6
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good giving an accurate account",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        4
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some giving an accurate account",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little giving an accurate account",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1,
+        2
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no giving an accurate account",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   15
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q9-c",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2023 CL Q9(c)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-tick-correct-box",
+  "questionText": "Which one of the following people is described as a prophet in the Hebrew Bible?\nTick (✓) the correct box.\nJeremiah\nJob",
+  "questionChoices": [
+   "Jeremiah",
+   "Job"
+  ],
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "The pictures",
+   "title": "The pictures of two people printed with Question 9(c)",
+   "pages": [
+    14
+   ],
+   "regions": [
+    {
+     "p": 14,
+     "r": [
+      0.166,
+      0.467,
+      0.907,
+      0.561
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2023 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "jeremiah",
+    "kind": "point",
+    "verbatim": "Jeremiah",
+    "marks": 6,
+    "contextNote": "Marking criteria and points of reference\nAn excellent answer will show knowledge of the prophets in the Hebrew Bible by correctly ticking ‘Jeremiah’ as the answer relevant to the question."
+   }
+  ],
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-jewish-studies-2023-cl-q9-d",
+  "subjectId": "jc-jewish-studies",
+  "year": 2023,
+  "level": "common",
+  "section": "Q9",
+  "questionRef": "2023 CL Q9(d)",
+  "topicId": "jc-jewish-studies-1-0",
+  "conceptId": "jc-jewish-studies-key-message-preached-prophets-described-hebrew",
+  "questionText": "Outline a key message preached by one of the prophets described in the Hebrew Bible.",
+  "kind": "rubric",
+  "totalMarks": 8,
+  "rubric": {
+   "system": "french",
+   "taskRequirements": [],
+   "criteria": [
+    {
+     "id": "d-knowledge-prophets-hebrew-bible",
+     "label": "Evidence of knowledge of the prophets in the Hebrew Bible",
+     "maxMarks": 8,
+     "permittedMarks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "guidance": [
+      "Marking criteria and points of reference",
+      "An excellent answer will show knowledge of the prophets in the Hebrew Bible by setting out accurate information on one key message of a prophet found in the Hebrew Bible e.g.",
+      "• Amos – prophesised against the rich who oppressed the poor. He said that God wanted social justice more than elaborate Temple services, etc.",
+      "• Ezekiel- prophesised that the exiles from both Judah and Israel would return to Palestine, leaving none in the Diaspora, etc.",
+      "• Huldah – prophesied that all of Judah had stopped following God’s commands and would be destroyed. Because the young King Josiah was willing to obey a book of the Torah discovered in the temple, she prophesied that destruction would fall only after his peaceful death, etc.",
+      "• Jeremiah - pronounced God’s judgement upon the people of his time. He was especially concerned with false and insincere worship and failure to trust Yahweh, etc.",
+      "• Etc.",
+      "Use of skill(s) - setting out accurate information"
+     ],
+     "bands": [
+      {
+       "label": "EXCELLENT",
+       "marks": [
+        7,
+        8
+       ],
+       "guidance": [
+        "substantial evidence",
+        "Relevance: completely & clearly relevant",
+        "Use of skill(s): Excellent",
+        "Factual Accuracy: no major errors(s)"
+       ]
+      },
+      {
+       "label": "VERY GOOD",
+       "marks": [
+        6
+       ],
+       "guidance": [
+        "very good evidence",
+        "Relevance: clearly relevant",
+        "Use of skill(s): very good",
+        "Factual Accuracy: very little errors(s)"
+       ]
+      },
+      {
+       "label": "GOOD",
+       "marks": [
+        4,
+        5
+       ],
+       "guidance": [
+        "good evidence",
+        "Relevance: generally relevant",
+        "Use of skill(s): good",
+        "Factual Accuracy: little major errors(s)"
+       ]
+      },
+      {
+       "label": "FAIR",
+       "marks": [
+        3
+       ],
+       "guidance": [
+        "adequate evidence",
+        "Relevance: limited relevance",
+        "Use of skill(s): some",
+        "Factual Accuracy: some major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        2
+       ],
+       "guidance": [
+        "inadequate evidence",
+        "Relevance: little relevance",
+        "Use of skill(s): little",
+        "Factual Accuracy: many major errors(s)"
+       ]
+      },
+      {
+       "label": "WEAK",
+       "marks": [
+        0,
+        1
+       ],
+       "guidance": [
+        "very little/no evidence",
+        "Relevance: Not relevant",
+        "Use of skill(s): very little/ no",
+        "Factual Accuracy: substantial errors(s)"
+       ]
+      }
+     ]
+    }
+   ],
+   "markingGuideNote": "",
+   "practiceNotes": [
+    "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+   ]
+  },
+  "schemePages": [
+   16
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ }
+]

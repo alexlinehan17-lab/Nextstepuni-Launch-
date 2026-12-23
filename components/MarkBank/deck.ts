@@ -1834,6 +1834,7 @@ export const JUNIOR_SUBJECTS = [
   { id: 'jc-engineering', title: 'Engineering', strands: legacyCatalogueStrands('jc-engineering'), spec: 'Junior Cycle Engineering specification' },
   { id: 'jc-applied-technology', title: 'Applied Technology', strands: legacyCatalogueStrands('jc-applied-technology'), spec: 'Junior Cycle Applied Technology specification' },
   { id: 'jc-religious-education', title: 'Religious Education', strands: legacyCatalogueStrands('jc-religious-education'), spec: 'Junior Cycle Religious Education specification' },
+  { id: 'jc-jewish-studies', title: 'Jewish Studies', strands: legacyCatalogueStrands('jc-jewish-studies'), spec: 'Junior Cycle Jewish Studies specification' },
   { id: 'jc-science', title: 'Science', strands: legacyCatalogueStrands('jc-science'), spec: 'Junior Cycle Science specification' },
   { id: 'jc-business-studies', title: 'Business Studies', strands: legacyCatalogueStrands('jc-business-studies'), spec: 'Junior Cycle Business Studies specification' },
   { id: 'jc-geography', title: 'Geography', strands: legacyCatalogueStrands('jc-geography'), spec: 'Junior Cycle Geography specification' },
