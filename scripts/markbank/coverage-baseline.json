@@ -498,19 +498,19 @@
     "refsHash": "999ffad1ef9e4b50"
   },
   "jc-applied-technology": {
-    "cards": 180,
-    "contentHash": "9f4ea8a2a6d8648b",
-    "coveragePct": 81.1,
-    "covered": 184,
+    "cards": 209,
+    "contentHash": "1615e0733a0b882a",
+    "coveragePct": 100.0,
+    "covered": 229,
     "excluded": 0,
-    "leaves": 227,
-    "open": 43,
+    "leaves": 229,
+    "open": 0,
     "orphans": 0,
     "papers": {
       "count": 5,
       "hash": "bed3aba85b4955f4"
     },
-    "refsHash": "447ab500fbc6b565"
+    "refsHash": "131a1d7269c8e30f"
   },
   "jc-business-studies": {
     "cards": 221,
