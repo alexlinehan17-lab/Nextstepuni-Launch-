@@ -330,7 +330,8 @@ class Sitting:
         known = {unit_label(a.key) for a in asks}
         for label in sorted(used - known):
             self.flag('ledger-orphan', label, 'the ledger names a part the paper does not print')
-        return out
+        from clt_contracts import apply_reviewed_contracts
+        return apply_reviewed_contracts(out, self.year, self.level)
 
     # -- one part, before the provenance check
     def _draft(self, ask, siblings):

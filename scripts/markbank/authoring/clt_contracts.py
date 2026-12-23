@@ -1,6 +1,5 @@
 """Apply reviewed Classical scoring only after the source reader has finished.
 
-This module is not connected to clt_all until the shared source contract lands.
 The catalog binds each complete reader card before replacing scoring fields.
 Questions, context, photographs and identities cannot be changed by an overlay.
 """

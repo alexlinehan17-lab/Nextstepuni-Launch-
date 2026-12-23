@@ -15957,10 +15957,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 1(i)", questionRef: "2020 HL Topic 1(i) Q(a)",
     stem: "In 427 BC the Athenian Assembly debated a motion to cancel the death sentence imposed on the people of Mytilene.",
     questionText: "Outline the arguments made in the debate by Cleon.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Cleon was responsible for proposing the original motion for putting the Mytilenians to death. He was remarkable for the violence of his character and very influential.\n\nFirst, he says that a democracy is incapable of ruling others, as he can see from how the people are now thinking of changing their minds. Because fear and conspiracy do not feature in their dealings with each other, they do not realise how they form part of their allies’ way of thinking. He says that compassion is a form of weakness, dangerous to the city and it will not make you more popular with your allies who are ruled by force, not because they want to be. Leadership depends on strength, not goodwill.\n\nHis argument is that the worst thing to do is to pass measures, and not abide by them. Laws that are constantly being altered are bad. Cleverness that gets out of hand is dangerous, better to have common sense along with lack of learning. States are better run by the “man in the street” than by intellectuals. Intellectuals are dangerous because they want to show off and seem better than the laws.\n\nThis delay is bad because a delay makes the injured party less angry. Reprisal for a crime should be immediate. Anyone who argues against this will have to either persuade you that the original decision was not made at all or else he has been bribed to lead you off the right track.\n\nHe says it is your own fault for allowing these speech competitions, relying on clever speeches instead of on the facts to make your decisions. Anything novel or fancy persuades you and you are more interested in the style of an argument than its content. You are more like an audience at a lecture than a parliament discussing matters of state.\n\nMytilene has done you more harm than any other city. They had their independence and were never badly treated by us. So, they committed an act of “calculated aggression” rather than a revolt against unfair rule.\n\nNor did they learn their lesson from others who had revolted, they were just greedy and attacked us unprovoked, arrogant on account of their sudden great prosperity. We treated them too well and so they grew arrogant. As a rule, people despise those who treat them well and look up to those who make no concession. Let them be punished as they deserve. They all took part in the revolt too, not just the aristocracy and it was not just a mistake, it was a deliberate act. You must make an example of these people otherwise, all your subjects will think that they have nothing to lose by attacking you and we will have to cope with war against all our allies. You are an imperial power and cannot afford the pleasures of listening to a clever argument, listen to claims of decency or to feel pity. A sense of decency is owed only to our friends.\n\nIf you are going to pardon the Mytilenians, then you should really give up your empire so that you can go in for philanthropy. How would they have treated you if they had won? They would have shown no mercy. Do not be traitors to your own selves. Remember how you felt when you first heard they had rebelled and pay them back for it. Make an example of them for your other allies and do not grow soft.\n\nAt least three arguments. (7, 7, 6.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Cleon was responsible for proposing the original motion for putting the Mytilenians to death. He was remarkable for the violence of his character and very influential.\n\nFirst, he says that a democracy is incapable of ruling others, as he can see from how the people are now thinking of changing their minds. Because fear and conspiracy do not feature in their dealings with each other, they do not realise how they form part of their allies’ way of thinking. He says that compassion is a form of weakness, dangerous to the city and it will not make you more popular with your allies who are ruled by force, not because they want to be. Leadership depends on strength, not goodwill.\n\nHis argument is that the worst thing to do is to pass measures, and not abide by them. Laws that are constantly being altered are bad. Cleverness that gets out of hand is dangerous, better to have common sense along with lack of learning. States are better run by the “man in the street” than by intellectuals. Intellectuals are dangerous because they want to show off and seem better than the laws.\n\nThis delay is bad because a delay makes the injured party less angry. Reprisal for a crime should be immediate. Anyone who argues against this will have to either persuade you that the original decision was not made at all or else he has been bribed to lead you off the right track.\n\nHe says it is your own fault for allowing these speech competitions, relying on clever speeches instead of on the facts to make your decisions. Anything novel or fancy persuades you and you are more interested in the style of an argument than its content. You are more like an audience at a lecture than a parliament discussing matters of state.\n\nMytilene has done you more harm than any other city. They had their independence and were never badly treated by us. So, they committed an act of “calculated aggression” rather than a revolt against unfair rule.\n\nNor did they learn their lesson from others who had revolted, they were just greedy and attacked us unprovoked, arrogant on account of their sudden great prosperity. We treated them too well and so they grew arrogant. As a rule, people despise those who treat them well and look up to those who make no concession. Let them be punished as they deserve. They all took part in the revolt too, not just the aristocracy and it was not just a mistake, it was a deliberate act. You must make an example of these people otherwise, all your subjects will think that they have nothing to lose by attacking you and we will have to cope with war against all our allies. You are an imperial power and cannot afford the pleasures of listening to a clever argument, listen to claims of decency or to feel pity. A sense of decency is owed only to our friends.\n\nIf you are going to pardon the Mytilenians, then you should really give up your empire so that you can go in for philanthropy. How would they have treated you if they had won? They would have shown no mercy. Do not be traitors to your own selves. Remember how you felt when you first heard they had rebelled and pay them back for it. Make an example of them for your other allies and do not grow soft.\n\nAt least three arguments. (7, 7, 6.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -15972,10 +15971,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 1(i)", questionRef: "2020 HL Topic 1(i) Q(b)",
     stem: "In 427 BC the Athenian Assembly debated a motion to cancel the death sentence imposed on the people of Mytilene.",
     questionText: "Outline the arguments made in the debate by Diodotus.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Diodotus then speaks. He had already opposed the motion.\n\nA debate on matters of importance is a good thing. Haste and anger are obstacles to wise counsel, they are the mark of primitive and narrow minds. Words are the only way to deal with actions. He who says not is a fool or has a personal interest at stake. It is wrong to accuse speakers of greed / looking for his own gain; people will end up afraid to speak. Though maybe we would be better off without some speakers. The point of a debate is not for popularity it is to persuade the people what you believe is best and right. We have reached the state where if a good proposal is made, it is seen as suspect and possibly lies.\n\nThe question is not whether Mytilene is guilty, but whether we are making the right decision for ourselves. Our discussion concerns the future – Cleon says that the death penalty will be useful to us in the future as it will deter others from revolting. This argument probably appeals to you in your anger. The death penalty is not a deterrent, crimes still are carried out because people think they will succeed. Men will always commit crimes, no matter what the deterrent. Hope, desire, over‐confidence in one’s luck all lead to crimes including those by whole states. We must not put too much faith in the death penalty. We must not make rebels desperate by depriving them of the chance of atoning for what they have done. If Cleon’s way is followed any state that rebels will never surrender because it will not be worth their while. They will hold out to the very end. That is not in our interests.\n\nWe are not like a judge, judging a criminal, rather we ought to see how we can turn this situation to our advantage. The only way to prevent revolt is to treat people fairly and if we must use force, to use it on as few people as possible.\n\nLook at the situation now in the cities – in most cases the democracies are loyal to us and do not join with the oligarchies in revolting. If you destroy the democrats of Mytilene who did not want to revolt, you will be guilty of killing your friends and also doing what the oligarchs want. You will be proving them right. In this case vengeance is not in our interest. I do not argue for pity or compassion, rather try the guilty men, not the innocent ones. The wise are always more feared by their enemies.\n\nAt least three arguments. (7, 7, 6.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Diodotus then speaks. He had already opposed the motion.\n\nA debate on matters of importance is a good thing. Haste and anger are obstacles to wise counsel, they are the mark of primitive and narrow minds. Words are the only way to deal with actions. He who says not is a fool or has a personal interest at stake. It is wrong to accuse speakers of greed / looking for his own gain; people will end up afraid to speak. Though maybe we would be better off without some speakers. The point of a debate is not for popularity it is to persuade the people what you believe is best and right. We have reached the state where if a good proposal is made, it is seen as suspect and possibly lies.\n\nThe question is not whether Mytilene is guilty, but whether we are making the right decision for ourselves. Our discussion concerns the future – Cleon says that the death penalty will be useful to us in the future as it will deter others from revolting. This argument probably appeals to you in your anger. The death penalty is not a deterrent, crimes still are carried out because people think they will succeed. Men will always commit crimes, no matter what the deterrent. Hope, desire, over‐confidence in one’s luck all lead to crimes including those by whole states. We must not put too much faith in the death penalty. We must not make rebels desperate by depriving them of the chance of atoning for what they have done. If Cleon’s way is followed any state that rebels will never surrender because it will not be worth their while. They will hold out to the very end. That is not in our interests.\n\nWe are not like a judge, judging a criminal, rather we ought to see how we can turn this situation to our advantage. The only way to prevent revolt is to treat people fairly and if we must use force, to use it on as few people as possible.\n\nLook at the situation now in the cities – in most cases the democracies are loyal to us and do not join with the oligarchies in revolting. If you destroy the democrats of Mytilene who did not want to revolt, you will be guilty of killing your friends and also doing what the oligarchs want. You will be proving them right. In this case vengeance is not in our interest. I do not argue for pity or compassion, rather try the guilty men, not the innocent ones. The wise are always more feared by their enemies.\n\nAt least three arguments. (7, 7, 6.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16001,10 +15999,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 1(ii)", questionRef: "2020 HL Topic 1(ii) Q(a)",
     stem: "The Battle of Amphipolis took place in 422 BC.",
     questionText: "Give an account of the Battle of Amphipolis.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The city had first surrended to Brasidas and the Spartans. Later the Athenians had sent an expedition under Cleon with 300 cavalry and 1,200 hoplites along with some allied troops, to recover the city. First the Athenians took Torone and then moved on to Amphipolis, camping at Eion and sending for reinforcements. Brasidas took up a position on high ground at Cerdylium and waited for Cleon to move first. Cleon’s troops did not really have faith in him and became impatient, so he moved them close to Amphipolis. Brasidas, aware that his army was big enough, but not good enough, rushed out of the gates and attacked with 150 hoplites. He explained to his army that the enemy was unready and would be taken by surprise, especially by the second wave of troops. While the Athenians were moving away slowly and unprepared, Brasidas attacked their exposed right wing and routed their centre. Clearidas led the second attack and the Athenians, unprepared for battle, panicked and fled. Cleon was killed while fleeing and 600 Athenian hoplites were lost fighting bravely. The enemy suffered only 7 casualties. However, Brasidas was fatally wounded, living only long enough to hear news of his victory.\n\nA coherent account of the battle. (12, 12, 11.) (35)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The city had first surrended to Brasidas and the Spartans. Later the Athenians had sent an expedition under Cleon with 300 cavalry and 1,200 hoplites along with some allied troops, to recover the city. First the Athenians took Torone and then moved on to Amphipolis, camping at Eion and sending for reinforcements. Brasidas took up a position on high ground at Cerdylium and waited for Cleon to move first. Cleon’s troops did not really have faith in him and became impatient, so he moved them close to Amphipolis. Brasidas, aware that his army was big enough, but not good enough, rushed out of the gates and attacked with 150 hoplites. He explained to his army that the enemy was unready and would be taken by surprise, especially by the second wave of troops. While the Athenians were moving away slowly and unprepared, Brasidas attacked their exposed right wing and routed their centre. Clearidas led the second attack and the Athenians, unprepared for battle, panicked and fled. Cleon was killed while fleeing and 600 Athenian hoplites were lost fighting bravely. The enemy suffered only 7 casualties. However, Brasidas was fatally wounded, living only long enough to hear news of his victory.\n\nA coherent account of the battle. (12, 12, 11.) (35)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16016,10 +16013,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 1(ii)", questionRef: "2020 HL Topic 1(ii) Q(b)",
     stem: "The Battle of Amphipolis took place in 422 BC.",
     questionText: "How did the outcome of this battle affect the course of the war?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Both sides now considered how to make peace. The Athenians had suffered a serious blow and had lost confidence. They were now ready to accept terms that they would not have accepted before. They feared defection of their allies and were anxious to come to terms. Although the Spartans had won at Amphipolis, they had lost Brasidas and were also keen to make peace.\n\nTwo points. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Both sides now considered how to make peace. The Athenians had suffered a serious blow and had lost confidence. They were now ready to accept terms that they would not have accepted before. They feared defection of their allies and were anxious to come to terms. Although the Spartans had won at Amphipolis, they had lost Brasidas and were also keen to make peace.\n\nTwo points. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16030,10 +16026,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t1iii", topicId: "classical-studies-legacy-1", conceptId: "leadership-shown-gylippus-spartan-general-nicias",
     section: "Topic 1(iii)", questionRef: "2020 HL Topic 1(iii)",
     questionText: "Compare the leadership shown by Gylippus, the Spartan general and Nicias, the Athenian commander in the defeat of the Athenians at Syracuse.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
+    tariffModel: {"kind":"fixed"}, totalMarks: 50,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Nicias was the Athenian general and Gylippus the Spartan general during the Syracusan war. Nicias, who ended up leading the Sicilian Expedition, was against it from the start and had spoken out against it in the Assembly. Undoubtedly, the expedition stretched Athenian resources much too far. During the expedition, Nicias felt ill and asked to be recalled. He was indecisive and constantly changed his mind. He left the wall at Epipolae incomplete which gave the Spartans a chance to break their defences. He had a chance to escape but did not take it for fear of ruining his reputation and later when there was a chance to retreat by sea, he was too superstitious to do so because of an eclipse of the moon. His men had lost faith in him and his style of leadership did not do anything to bolster their confidence. The expedition required a bold, determined approach and he was cautious and dithering.\n\nGylippus arrived from Sparta when things were going badly for the Spartans at Syracuse, yet he quickly succeeded in instilling a new determination and confidence although he brought few extra forces. In contrast to Nicias, he was decisive, had the support of his men. He quickly judged the importance of the gap in the Athenians’ defensive wall and took advantage of it. He had more initiative and was very decisive, following up on the breach of the wall with a solid attack, driving back the Athenians to an ever‐increasingly defensive position. Finally, he got the reinforcements he had demanded and defeated the Athenians under Demosthenes. The decisiveness, judgement, inspirational leadership and follow‐through exhibited by Gylippus are in stark contrast to the dithering, time‐wasting and failure to follow through of Nicias.\n\nA range of similarities and/or differences. (10, 10, 10, 10, 10.) (50)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Nicias was the Athenian general and Gylippus the Spartan general during the Syracusan war. Nicias, who ended up leading the Sicilian Expedition, was against it from the start and had spoken out against it in the Assembly. Undoubtedly, the expedition stretched Athenian resources much too far. During the expedition, Nicias felt ill and asked to be recalled. He was indecisive and constantly changed his mind. He left the wall at Epipolae incomplete which gave the Spartans a chance to break their defences. He had a chance to escape but did not take it for fear of ruining his reputation and later when there was a chance to retreat by sea, he was too superstitious to do so because of an eclipse of the moon. His men had lost faith in him and his style of leadership did not do anything to bolster their confidence. The expedition required a bold, determined approach and he was cautious and dithering.\n\nGylippus arrived from Sparta when things were going badly for the Spartans at Syracuse, yet he quickly succeeded in instilling a new determination and confidence although he brought few extra forces. In contrast to Nicias, he was decisive, had the support of his men. He quickly judged the importance of the gap in the Athenians’ defensive wall and took advantage of it. He had more initiative and was very decisive, following up on the breach of the wall with a solid attack, driving back the Athenians to an ever‐increasingly defensive position. Finally, he got the reinforcements he had demanded and defeated the Athenians under Demosthenes. The decisiveness, judgement, inspirational leadership and follow‐through exhibited by Gylippus are in stark contrast to the dithering, time‐wasting and failure to follow through of Nicias.\n\nA range of similarities and/or differences. (10, 10, 10, 10, 10.) (50)", marks: 50, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-4","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-5","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16045,10 +16040,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 1(iv)", questionRef: "2020 HL Topic 1(iv) Q(a)",
     stem: "In the introduction to his History of the Peloponnesian War, Thucydides wrote that the Peloponnesian War was, “more worth writing about than any of those which had taken place in the past”.",
     questionText: "How did Thucydides justify this view of the Peloponnesian War?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The reasons given by Thucydides are as follows: The previous greatest war was The Persian War, but its outcome was resolved by two naval and two land battles, so it was quite brief whereas the Peloponnesian War lasted for much longer and brought with it unprecedented suffering for Hellas. In other words, it was a much “greater” or more substantial war than any that had happened before. Obviously, his Greek‐centred view comes through in that the world, for him, is of course, the Greek world. There is no other.\n\nHe says that never before had so many cities been captured and destroyed, never so many exiles or such loss of life. In this respect, he seems to view the Peloponnesian War in a similar way to that in which World War 1 was called the “Great War”. Its sheer scale gave it a significance beyond all others.\n\nHe says that old stories which had seemed exaggerated now seemed possible. So, in this way, the war changed the very possibilities of existence, all previous assumptions had to be altered. He adds that to make the whole event even more catastrophic, there were many earthquakes, more eclipses and droughts, famines and of course the plague which destroyed more life than almost any other factor. All in all, he feels that it was a war which altered everything.\n\nThree developed points. (10, 10, 10.) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The reasons given by Thucydides are as follows: The previous greatest war was The Persian War, but its outcome was resolved by two naval and two land battles, so it was quite brief whereas the Peloponnesian War lasted for much longer and brought with it unprecedented suffering for Hellas. In other words, it was a much “greater” or more substantial war than any that had happened before. Obviously, his Greek‐centred view comes through in that the world, for him, is of course, the Greek world. There is no other.\n\nHe says that never before had so many cities been captured and destroyed, never so many exiles or such loss of life. In this respect, he seems to view the Peloponnesian War in a similar way to that in which World War 1 was called the “Great War”. Its sheer scale gave it a significance beyond all others.\n\nHe says that old stories which had seemed exaggerated now seemed possible. So, in this way, the war changed the very possibilities of existence, all previous assumptions had to be altered. He adds that to make the whole event even more catastrophic, there were many earthquakes, more eclipses and droughts, famines and of course the plague which destroyed more life than almost any other factor. All in all, he feels that it was a war which altered everything.\n\nThree developed points. (10, 10, 10.) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16060,10 +16054,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 1(iv)", questionRef: "2020 HL Topic 1(iv) Q(b)",
     stem: "In the introduction to his History of the Peloponnesian War, Thucydides wrote that the Peloponnesian War was, “more worth writing about than any of those which had taken place in the past”.",
     questionText: "Do you find his arguments convincing? Give reasons for your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates could agree using the parameters of Thucydides’ argument and expanding on the greatness of the battles and other events of the War, particularly if they argue cogently that major factors in warfare, for instance the causes, people’s behaviour and so on, do not really change, even if weapons do. Candidates should back up their arguments with examples from the text. It would also be acceptable to argue against the statement using modern examples of warfare (particularly the two World Wars). Evidence of genuine engagement with the question is crucial here.\n\nTwo explained reasons. (10, 10.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Candidates could agree using the parameters of Thucydides’ argument and expanding on the greatness of the battles and other events of the War, particularly if they argue cogently that major factors in warfare, for instance the causes, people’s behaviour and so on, do not really change, even if weapons do. Candidates should back up their arguments with examples from the text. It would also be acceptable to argue against the statement using modern examples of warfare (particularly the two World Wars). Evidence of genuine engagement with the question is crucial here.\n\nTwo explained reasons. (10, 10.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16075,10 +16068,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 2(i)", questionRef: "2020 HL Topic 2(i) Q(a)",
     stem: "In 331 BC Alexander fought his final battle against Darius at Gaugamela.",
     questionText: "Describe the preparations of both leaders for the battle.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Darius prepared a wide, open site for the battle near the River Bumodus. He ordered his engineers to level the area for the better use of Scythian cavalry and scythe‐chariots. He had an army of 40,000 cavalry, 1 million infantry and 200 chariots. He also had 15 elephants. He mistakenly felt that this would prevent a similar defeat as at Issus. He also kept his troops standing all night in case of a night attack which left them demoralised and exhausted. Darius placed himself in the centre with the Persian bodyguards. 50 chariots and 15 elephants were in front as well as Bactrian cavalry on the left wing with Scythian horsemen. On the right he positioned more cavalry and mounted archers. On the other hand, Alexander brought his troops to within 4 miles of the enemy and then took Parmenio’s advice to encamp and scout out the land. He did not accept his advice to run a night attack as he felt that this would be way too risky and that it might mean that a victory would not be seen as valid later. He spoke to his men about their past glories and how courage was in their hearts from birth. He emphasised how the success of all depended on the valour of each and that this was the battle which would determine who would rule all Asia. Alexander put the Companion cavalry on his right, the Guards in the centre with the heavy infantry and the Thessalian cavalry on the left.\n\nA coherent description of each leader’s preparations. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Darius prepared a wide, open site for the battle near the River Bumodus. He ordered his engineers to level the area for the better use of Scythian cavalry and scythe‐chariots. He had an army of 40,000 cavalry, 1 million infantry and 200 chariots. He also had 15 elephants. He mistakenly felt that this would prevent a similar defeat as at Issus. He also kept his troops standing all night in case of a night attack which left them demoralised and exhausted. Darius placed himself in the centre with the Persian bodyguards. 50 chariots and 15 elephants were in front as well as Bactrian cavalry on the left wing with Scythian horsemen. On the right he positioned more cavalry and mounted archers. On the other hand, Alexander brought his troops to within 4 miles of the enemy and then took Parmenio’s advice to encamp and scout out the land. He did not accept his advice to run a night attack as he felt that this would be way too risky and that it might mean that a victory would not be seen as valid later. He spoke to his men about their past glories and how courage was in their hearts from birth. He emphasised how the success of all depended on the valour of each and that this was the battle which would determine who would rule all Asia. Alexander put the Companion cavalry on his right, the Guards in the centre with the heavy infantry and the Thessalian cavalry on the left.\n\nA coherent description of each leader’s preparations. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16090,10 +16082,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 2(i)", questionRef: "2020 HL Topic 2(i) Q(b)",
     stem: "In 331 BC Alexander fought his final battle against Darius at Gaugamela.",
     questionText: "Explain how Alexander won the battle.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Alexander led the Companions at an oblique angle screened by light troops which forced Darius’s army to move across with him. Afraid of getting onto uneven ground, Darius ordered the chariots to outflank Alexander’s right wing, but he was waiting for this and sent the cavalry against them. The overall plan seems to have been the formation of a hollow rectangle which meant that even if they were outflanked, they were still not defeated. This was a very clever tactic facing an army of superior size, but poorer quality soldiers. The Scythian chariots were met with the Agrianians and javelin throwers and their drivers were pulled down by the reins also the lines parted to allow some of them through. Meanwhile Alexander’s infantry advanced on Darius’ centre and the cavalry companions launched a swift attack on Darius’s own position. When the Persian left was scattered Darius turned and fled. Meanwhile, Parmenio’s wing was drawn back onto the defensive and was falling back badly, but Alexander turned and came to their aid, routing the Persian army. His tactics here: the hollow rectangle, the advance at an oblique angle, the tactics for disabling the chariots and the flexibility of his troops, able to move quickly to trouble‐shoot (e.g. on the left wing) all won this battle for Alexander.\n\nA coherent account of Alexander’s actions in the battle. (9, 8, 8.) (25)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Alexander led the Companions at an oblique angle screened by light troops which forced Darius’s army to move across with him. Afraid of getting onto uneven ground, Darius ordered the chariots to outflank Alexander’s right wing, but he was waiting for this and sent the cavalry against them. The overall plan seems to have been the formation of a hollow rectangle which meant that even if they were outflanked, they were still not defeated. This was a very clever tactic facing an army of superior size, but poorer quality soldiers. The Scythian chariots were met with the Agrianians and javelin throwers and their drivers were pulled down by the reins also the lines parted to allow some of them through. Meanwhile Alexander’s infantry advanced on Darius’ centre and the cavalry companions launched a swift attack on Darius’s own position. When the Persian left was scattered Darius turned and fled. Meanwhile, Parmenio’s wing was drawn back onto the defensive and was falling back badly, but Alexander turned and came to their aid, routing the Persian army. His tactics here: the hollow rectangle, the advance at an oblique angle, the tactics for disabling the chariots and the flexibility of his troops, able to move quickly to trouble‐shoot (e.g. on the left wing) all won this battle for Alexander.\n\nA coherent account of Alexander’s actions in the battle. (9, 8, 8.) (25)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16105,10 +16096,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 2(i)", questionRef: "2020 HL Topic 2(i) Q(c)",
     stem: "In 331 BC Alexander fought his final battle against Darius at Gaugamela.",
     questionText: "What were the immediate consequences of the battle?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Darius was pursued by Alexander once he was defeated but he escaped. All of his possessions were taken, money, shield, chariot and bow. Alexander had lost 100 men and about 1,000 horses. The Persian dead were reckoned at 300,000. Alexander now took the great city of Babylon. Darius was captured by Bessus and eventually left for dead.\n\nTwo consequences. (5, 5.) (10)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Darius was pursued by Alexander once he was defeated but he escaped. All of his possessions were taken, money, shield, chariot and bow. Alexander had lost 100 men and about 1,000 horses. The Persian dead were reckoned at 300,000. Alexander now took the great city of Babylon. Darius was captured by Bessus and eventually left for dead.\n\nTwo consequences. (5, 5.) (10)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16119,10 +16109,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t2iia", topicId: "classical-studies-legacy-2", conceptId: "alexander-eager-visit-shrine-zeus-ammon",
     section: "Topic 2(ii)", questionRef: "2020 HL Topic 2(ii) Q(a)",
     questionText: "Why was Alexander so eager to visit the shrine of Zeus Ammon at Siwah in Egypt?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Alexander visits the shrine of Zeus Ammon at Siwah because it was a major shrine at which both Greeks and Egyptians worshipped. It was reputed to have oracular powers and Alexander wished to consult the oracle, as Perseus and Heracles had done so.\n\nTwo explained reasons. (5, 5.) (10)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Alexander visits the shrine of Zeus Ammon at Siwah because it was a major shrine at which both Greeks and Egyptians worshipped. It was reputed to have oracular powers and Alexander wished to consult the oracle, as Perseus and Heracles had done so.\n\nTwo explained reasons. (5, 5.) (10)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16134,10 +16123,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 2(ii)", questionRef: "2020 HL Topic 2(ii) Q(b)",
     stem: "(a) Why was Alexander so eager to visit the shrine of Zeus Ammon at Siwah in Egypt?",
     questionText: "Describe what happened during Alexander’s time at the shrine. (Refer to the prescribed texts in your answer.)",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "His arrival at the oasis was aided by snakes / birds sent by the gods. Alexander entered the shrine and when he came out, announced that he had heard what he had come to hear, as he put it. Although this was very vague, the speculation was that he had it confirmed that he was son of Zeus Ammon and it had answered several other questions which Alexander had posed regarding his father’s assassins and his future glories. Plutarch has the story of the priest at the shrine addressing him, by mistake as “Son of Zeus” instead of “My child”. The event is shrouded in mystery as we get few details, but of course, that short statement of his hearing what he had come to hear spoke volumes and allowed his supporters to take from it what they wished. For many, it was the notion that Alexander was descended from Zeus Ammon.\n\nA coherent description of what happened at the shrine. (10, 10, 10.) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "His arrival at the oasis was aided by snakes / birds sent by the gods. Alexander entered the shrine and when he came out, announced that he had heard what he had come to hear, as he put it. Although this was very vague, the speculation was that he had it confirmed that he was son of Zeus Ammon and it had answered several other questions which Alexander had posed regarding his father’s assassins and his future glories. Plutarch has the story of the priest at the shrine addressing him, by mistake as “Son of Zeus” instead of “My child”. The event is shrouded in mystery as we get few details, but of course, that short statement of his hearing what he had come to hear spoke volumes and allowed his supporters to take from it what they wished. For many, it was the notion that Alexander was descended from Zeus Ammon.\n\nA coherent description of what happened at the shrine. (10, 10, 10.) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16149,10 +16137,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 2(ii)", questionRef: "2020 HL Topic 2(ii) Q(c)",
     stem: "(a) Why was Alexander so eager to visit the shrine of Zeus Ammon at Siwah in Egypt?\n\n(b) Describe what happened during Alexander’s time at the shrine. (Refer to the prescribed texts in your answer.)",
     questionText: "What does this episode reveal about Alexander’s character?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Firstly, we can see that Alexander was punctilious about worship of the gods, Olympian and local wherever he went. Siwah was not easy to reach. Secondly, he comes across as a master of propaganda in his making such a cryptic statement about the visit. He does not come out and claim to be the son of Zeus Ammon, but he certainly does imply that there is a connection there (supported by his later minting of coins with the ram’s horns of the god). The whole episode adds to his mystique and the aura of divinity which had surrounded him even from birth. This episode does seem to indicate that he had the common sense not to push the claim too far. The real mystery is whether he believed it himself which we will never know. Undertaking such a needless and dangerous expedition reflects uncharacteristically poor judgement by Alexander. The trek could have been disastrous.\n\nTwo explained aspects of his character. (5, 5.) (10)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Firstly, we can see that Alexander was punctilious about worship of the gods, Olympian and local wherever he went. Siwah was not easy to reach. Secondly, he comes across as a master of propaganda in his making such a cryptic statement about the visit. He does not come out and claim to be the son of Zeus Ammon, but he certainly does imply that there is a connection there (supported by his later minting of coins with the ram’s horns of the god). The whole episode adds to his mystique and the aura of divinity which had surrounded him even from birth. This episode does seem to indicate that he had the common sense not to push the claim too far. The real mystery is whether he believed it himself which we will never know. Undertaking such a needless and dangerous expedition reflects uncharacteristically poor judgement by Alexander. The trek could have been disastrous.\n\nTwo explained aspects of his character. (5, 5.) (10)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16163,10 +16150,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t2iiia", topicId: "classical-studies-legacy-2", conceptId: "account-events-led-death-cleitus",
     section: "Topic 2(iii)", questionRef: "2020 HL Topic 2(iii) Q(a)",
     questionText: "Give an account of the events which led to the death of Cleitus.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The events began at a party where there was too much drink consumed by everyone. But even before this, Arrian tells us that Cleitus deplored Alexander’s increasingly oriental style of leadership. General flattery was going on and Alexander was being compared to a god. Cleitus could not stand this. He talked about Philip and how his achievements were much greater than Alexander’s. According to Plutarch, Cleitus complained about the access the Persians had to the king, but that the only happy Macedonians were the dead. He raised his hand and reminded Alexander that he had saved his life at the Granicus. According to Plutarch Alexander first threw an apple at Cleitus. Arrian has it that Cleitus was removed from the scene, but came back in, taunting Alexander. Alexander called out for him to be captured, but no one reacted, and he ran Cleitus through with a spear.\n\nA coherent account of the events. (10, 10, 10.) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The events began at a party where there was too much drink consumed by everyone. But even before this, Arrian tells us that Cleitus deplored Alexander’s increasingly oriental style of leadership. General flattery was going on and Alexander was being compared to a god. Cleitus could not stand this. He talked about Philip and how his achievements were much greater than Alexander’s. According to Plutarch, Cleitus complained about the access the Persians had to the king, but that the only happy Macedonians were the dead. He raised his hand and reminded Alexander that he had saved his life at the Granicus. According to Plutarch Alexander first threw an apple at Cleitus. Arrian has it that Cleitus was removed from the scene, but came back in, taunting Alexander. Alexander called out for him to be captured, but no one reacted, and he ran Cleitus through with a spear.\n\nA coherent account of the events. (10, 10, 10.) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16191,25 +16177,119 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t2iiic", topicId: "classical-studies-legacy-2", conceptId: "view-attempts-made-arrian-plutarch-excuse",
     section: "Topic 2(iii)", questionRef: "2020 HL Topic 2(iii) Q(c)",
     questionText: "What is your view of the attempts made by Arrian and Plutarch to excuse Alexander’s killing of Cleitus? Support your answer by reference to the texts.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should express a personal view of the accounts of Arrian and Plutarch. They could argue that Alexander was king and that, as Arrian says, Cleitus owed him more respect and should not have belittled him in company. You could argue that Cleitus should have voiced his complaints in private and that he provoked Alexander beyond endurance by making him seem ridiculous in public. Also, if true, Plutarch’s account of how Cleitus is pulled away, but gets back in to escalate the row would feature here. This would validate the excuses made by the two writers to some extent. Candidates could also include Arrian’s assertion that Alexander’s extreme remorse after the event reflects well on him. On the other hand, Cleitus was the brother of Alexander’s nanny and he had saved Alexander’s life at the Granicus. Nothing could excuse the drunken murder of an old friend, even if he were being disrespectful and insulting. It is a blight on Alexander’s kingship that he allowed himself to get so out of control as to do this. His own grief afterwards is evidence of his guilt. Candidates could argue that Arrian and Plutarch’s attempts to mitigate Alexander’s guilt reflects their bias in his favour and marks their lack of objectivity.\n\nView to be substantiated by two references. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Candidates should express a personal view of the accounts of Arrian and Plutarch. They could argue that Alexander was king and that, as Arrian says, Cleitus owed him more respect and should not have belittled him in company. You could argue that Cleitus should have voiced his complaints in private and that he provoked Alexander beyond endurance by making him seem ridiculous in public. Also, if true, Plutarch’s account of how Cleitus is pulled away, but gets back in to escalate the row would feature here. This would validate the excuses made by the two writers to some extent. Candidates could also include Arrian’s assertion that Alexander’s extreme remorse after the event reflects well on him. On the other hand, Cleitus was the brother of Alexander’s nanny and he had saved Alexander’s life at the Granicus. Nothing could excuse the drunken murder of an old friend, even if he were being disrespectful and insulting. It is a blight on Alexander’s kingship that he allowed himself to get so out of control as to do this. His own grief afterwards is evidence of his guilt. Candidates could argue that Arrian and Plutarch’s attempts to mitigate Alexander’s guilt reflects their bias in his favour and marks their lack of objectivity.\n\nView to be substantiated by two references. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t2iv", topicId: "classical-studies-legacy-2", conceptId: "perhaps-scale-his-achievements-alexander-great",
     section: "Topic 2(iv)", questionRef: "2020 HL Topic 2(iv)",
     questionText: "“Perhaps in the scale of his achievements Alexander was great but in his nature he was terrible.” (J. D. Romm) Discuss this view of Alexander with reference to the prescribed texts.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should give a good overview of the scale of Alexander’s achievements including the consolidation of his control of the Greek world and his borders; his expedition east where he conquered Asia Minor so very quickly and by 331 BC had beaten the Persian king Darius to gain control over the Persian Empire. His military successes are almost unparalleled in history. His extending of the boundaries of the Persian Empire as far as modern day India and Pakistan makes his expedition quite remarkable. His army was almost completely successful and remained unbeaten in pitched battle. His mastery of siege warfare was second to none as shown in Tyre, Gaza and Aornos. The devotion of his men to the very end (with a few hiccups) was also notable. The achievement of all of this at such a young age makes his career quite an extraordinary one. Most of the answer will probably focus on the second part of the question – his character. Candidates could argue either way, that his personality was terrible or that his faults could be excused, on the basis of his overall greatness and that you have to weigh up his achievements against the minor nature of his flaws. Either case is fine, as long as the candidate backs up their case with reference to the texts. Alexander’s main faults could be described as cruelty, violent temper, over indulgence in alcohol, and in latter years, a tendency to paranoia and hasty judgement, as well as a dictatorial streak. References here could include the destruction of Thebes and the slaughter of its citizens; the barbaric treatment of Bessus; the brutal punishment of Hermolaus and the killing of Philotas and Parmenio. Also, relevant here are the Cleitus episode, the demand for proskynesis and the treatment of Callisthenes; his behaviour after the death of Hephaestion and the burning of the palace at Persepolis. His rupture of the truce in India, his appalling judgement in the crossing of the Gedrosian desert and his treatment of Abulites who had failed to get food for his horses; his excessive reaction to the death of Hephaestion, including the slaughter of the tribe of Cossaeans; his misreading of the situation at Opis when he tries to send home the Macedonians (even sending 13 of them for execution); his increasing willingness to listen to accusations of treachery and his increasing wild reliance on superstitions and omens, “he was a slave to his fears”; also, over the years, it seems that his drinking had certainly increased and contributed to his poor judgement. Candidates should mention a range of these references to back up the theory that his character was “terrible”, the list does not need to be exhaustive. Some candidates may not agree that his character was terrible. Arguments that they might use here include the basic argument of Arrian, that no one is in a position to criticise Alexander owing to the extraordinary nature of his achievements, that he was so remarkable that the standards applying to ordinary men do not apply to him. You could argue that his very nature, including his wild ambition, ego and even violence, was what enabled him to achieve all that he did. Also, one could argue that, yes, he had lapses in judgement, he did have flaws and made terrible mistakes, but that to describe his nature as “terrible” is not accurate. References here might include: his loyalty and generosity to his men; his willingness to suffer as they did (helmet of water in the desert); the men’s reaction to his injury at the Mallian Siege; his treatment of Porus after the Hydaspes; his repayment of his men’s debts. Again, a selection of references will be enough here to back up the main argument. Candidates should show a genuine engagement with the thesis and be rewarded for their own opinion, as long as it is backed up with reference to the texts.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates should give a good overview of the scale of Alexander’s achievements including the consolidation of his control of the Greek world and his borders; his expedition east where he conquered Asia Minor so very quickly and by 331 BC had beaten the Persian king Darius to gain control over the Persian Empire. His military successes are almost unparalleled in history. His extending of the boundaries of the Persian Empire as far as modern day India and Pakistan makes his expedition quite remarkable. His army was almost completely successful and remained unbeaten in pitched battle. His mastery of siege warfare was second to none as shown in Tyre, Gaza and Aornos. The devotion of his men to the very end (with a few hiccups) was also notable. The achievement of all of this at such a young age makes his career quite an extraordinary one. Most of the answer will probably focus on the second part of the question – his character. Candidates could argue either way, that his personality was terrible or that his faults could be excused, on the basis of his overall greatness and that you have to weigh up his achievements against the minor nature of his flaws. Either case is fine, as long as the candidate backs up their case with reference to the texts. Alexander’s main faults could be described as cruelty, violent temper, over indulgence in alcohol, and in latter years, a tendency to paranoia and hasty judgement, as well as a dictatorial streak. References here could include the destruction of Thebes and the slaughter of its citizens; the barbaric treatment of Bessus; the brutal punishment of Hermolaus and the killing of Philotas and Parmenio. Also, relevant here are the Cleitus episode, the demand for proskynesis and the treatment of Callisthenes; his behaviour after the death of Hephaestion and the burning of the palace at Persepolis. His rupture of the truce in India, his appalling judgement in the crossing of the Gedrosian desert and his treatment of Abulites who had failed to get food for his horses; his excessive reaction to the death of Hephaestion, including the slaughter of the tribe of Cossaeans; his misreading of the situation at Opis when he tries to send home the Macedonians (even sending 13 of them for execution); his increasing willingness to listen to accusations of treachery and his increasing wild reliance on superstitions and omens, “he was a slave to his fears”; also, over the years, it seems that his drinking had certainly increased and contributed to his poor judgement. Candidates should mention a range of these references to back up the theory that his character was “terrible”, the list does not need to be exhaustive. Some candidates may not agree that his character was terrible. Arguments that they might use here include the basic argument of Arrian, that no one is in a position to criticise Alexander owing to the extraordinary nature of his achievements, that he was so remarkable that the standards applying to ordinary men do not apply to him. You could argue that his very nature, including his wild ambition, ego and even violence, was what enabled him to achieve all that he did. Also, one could argue that, yes, he had lapses in judgement, he did have flaws and made terrible mistakes, but that to describe his nature as “terrible” is not accurate. References here might include: his loyalty and generosity to his men; his willingness to suffer as they did (helmet of water in the desert); the men’s reaction to his injury at the Mallian Siege; his treatment of Porus after the Hydaspes; his repayment of his men’s debts. Again, a selection of references will be enough here to back up the main argument. Candidates should show a genuine engagement with the thesis and be rewarded for their own opinion, as long as it is backed up with reference to the texts.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16219,10 +16299,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t3ia", topicId: "classical-studies-legacy-3", conceptId: "catullus-treatment-principal-themes-his-poetry",
     section: "Topic 3(i)", questionRef: "2020 HL Topic 3(i) Q(a)",
     questionText: "Outline Catullus’s treatment of two principal themes in his poetry.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Possible themes to focus on are: love (maybe as a sickness rather than a joy); the intensity of his passion and his suffering; the fickleness of women; the importance of friendship; sympathy for those who mourn; the pain of the loss of a brother; the importance of generosity of spirit. Candidates should use at least four of the poems for quotations or references to back up their ideas.\n\nTwo developed points on each theme. (7, 6, 6, 6.) (25)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Possible themes to focus on are: love (maybe as a sickness rather than a joy); the intensity of his passion and his suffering; the fickleness of women; the importance of friendship; sympathy for those who mourn; the pain of the loss of a brother; the importance of generosity of spirit. Candidates should use at least four of the poems for quotations or references to back up their ideas.\n\nTwo developed points on each theme. (7, 6, 6, 6.) (25)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]},{"id":"allocation-4","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16233,10 +16312,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t3ib", topicId: "classical-studies-legacy-3", conceptId: "reading-his-poems-did-learn-character",
     section: "Topic 3(i)", questionRef: "2020 HL Topic 3(i) Q(b)",
     questionText: "From your reading of his poems what did you learn about the character of Catullus?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Catullus shows himself to be a man of very extreme emotions, when he loves, it is with all his being as the Lesbia poems reveal. His feelings are all consuming and it is all or nothing for him. He reveals his devotion, doubts and uncertainty, especially his capacity to feel both love and irritation at the same time. He often describes love as being almost like an illness or an addiction. He even describes the painful determination to be cured in A Prayer. Catullus’s wonderful range of emotions from bleak to ecstatic is revealed in his love poems. Catullus’s poem to his dead brother is extremely touching and speaks of a close bond with his brother. His kind, compassionate and loyal qualities as a friend are evident in Consolation, The Same and At a Brother’s Grave. He obviously feels acutely the grief of loss and empathises with others who are in that situation. Candidates should mention his own losses (of Lesbia and of his brother) and his sympathy for others.\n\nTwo developed points. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Catullus shows himself to be a man of very extreme emotions, when he loves, it is with all his being as the Lesbia poems reveal. His feelings are all consuming and it is all or nothing for him. He reveals his devotion, doubts and uncertainty, especially his capacity to feel both love and irritation at the same time. He often describes love as being almost like an illness or an addiction. He even describes the painful determination to be cured in A Prayer. Catullus’s wonderful range of emotions from bleak to ecstatic is revealed in his love poems. Catullus’s poem to his dead brother is extremely touching and speaks of a close bond with his brother. His kind, compassionate and loyal qualities as a friend are evident in Consolation, The Same and At a Brother’s Grave. He obviously feels acutely the grief of loss and empathises with others who are in that situation. Candidates should mention his own losses (of Lesbia and of his brother) and his sympathy for others.\n\nTwo developed points. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16248,25 +16326,119 @@ export const CARDS: SecCard[] = [
     section: "Topic 3(i)", questionRef: "2020 HL Topic 3(i) Q(c)",
     stem: "(a) Outline Catullus’s treatment of two principal themes in his poetry.",
     questionText: "In your opinion do his poems have any appeal for today’s reader? Give reasons for your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The themes of Catullus are universal and timeless. His poems are deeply personal and very emotional. In treating of love, loss, friendship and family, they are as relevant now as they were when he wrote them. All of his themes are current. If a candidate wishes to argue to the contrary, they might make the point that his ways of treating the themes are dated and alien to modern sensibilities in some ways. Candidates would need to refer to at least one specific poem in this answer.\n\nTwo explained reasons. (5, 5.) (10)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The themes of Catullus are universal and timeless. His poems are deeply personal and very emotional. In treating of love, loss, friendship and family, they are as relevant now as they were when he wrote them. All of his themes are current. If a candidate wishes to argue to the contrary, they might make the point that his ways of treating the themes are dated and alien to modern sensibilities in some ways. Candidates would need to refer to at least one specific poem in this answer.\n\nTwo explained reasons. (5, 5.) (10)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t3ii", topicId: "classical-studies-legacy-3", conceptId: "his-description-treatment-cicero-mark-antony",
     section: "Topic 3(ii)", questionRef: "2020 HL Topic 3(ii)",
     questionText: "In his description of the treatment of Cicero by Mark Antony and Octavian (Augustus), Plutarch says that, “No wild beast is more savage than man when his passions are armed with power.” (Plutarch, Life of Cicero) Discuss this statement with reference to the downfall of Cicero.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Plutarch is critical of the treatment of Cicero by Mark Antony and Octavian, as is evident in this quote. He seems to be referring to Mark Antony, in particular in these words. He was the one with the real grudge against Cicero and it appears that the two men had always been “suspicious of each other because of the very wide difference in their ways of living.” Theirs was a quintessential clash of styles. Cicero feared that Antony would seek supreme power after Caesar’s murder while Antony knew that Cicero was in sympathy with Brutus and the conspirators. The immediate cause of Antony’s hatred was Cicero’s failure to attend a crucial meeting of the senate called by Antony who almost sent soldiers to bring Cicero by force. Cicero subsequently backed the young Octavian against Antony as well, of course, as delivering the vicious Philippics against Antony. Cicero blamed Antony for the loss of three Roman armies and the destruction of the Senate. Cicero’s main charge against Antony was that Antony had tried several times to force a crown on Julius Caesar and make him king and thus had behaved like a slave. It was during the festival of the Lupercalia when Antony was naked. Antony insisted on recording his efforts in the public record. Next, he condemned Antony for using force to intimidate his opponents. He said that Antony had surrounded the Senate with armed men and that the Forum was full of ‘the world’s most savage people.’ He claimed that Antony had shunned Rome and consorted with thieves and riff‐raff. He said that his ambition was to reign in Rome and that he was trying to replace law and courts by tyranny. So, Antony, despite the apparent pleading of Octavian bore a terrible grudge on account of these accusations from such a pre‐eminent public figure and would not rest until he had his revenge. Once reunited with Octavian, he was in a position to push for it. Plutarch makes it clear that he feels that Cicero did not deserve the treatment he received and that it was the disastrous combination of power with Antony’s passionate loathing of Cicero that allowed it to happen. In short, Cicero was doomed, even though Octavian supposedly argued against his proscription. He was hunted down and caught leaving his villa at Formiae in a litter. When his killers Herennius and Popilius arrived, his own slaves refused to give him away, but he was betrayed by a freed slave of his brother’s. He died with dignity, offering his throat to the killers, and asking them to give him a proper death, even though what they were doing was not proper. His grace under extreme duress here is remarkable and contrasts with the brutality of Antony’s power and passion.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Plutarch is critical of the treatment of Cicero by Mark Antony and Octavian, as is evident in this quote. He seems to be referring to Mark Antony, in particular in these words. He was the one with the real grudge against Cicero and it appears that the two men had always been “suspicious of each other because of the very wide difference in their ways of living.” Theirs was a quintessential clash of styles. Cicero feared that Antony would seek supreme power after Caesar’s murder while Antony knew that Cicero was in sympathy with Brutus and the conspirators. The immediate cause of Antony’s hatred was Cicero’s failure to attend a crucial meeting of the senate called by Antony who almost sent soldiers to bring Cicero by force. Cicero subsequently backed the young Octavian against Antony as well, of course, as delivering the vicious Philippics against Antony. Cicero blamed Antony for the loss of three Roman armies and the destruction of the Senate. Cicero’s main charge against Antony was that Antony had tried several times to force a crown on Julius Caesar and make him king and thus had behaved like a slave. It was during the festival of the Lupercalia when Antony was naked. Antony insisted on recording his efforts in the public record. Next, he condemned Antony for using force to intimidate his opponents. He said that Antony had surrounded the Senate with armed men and that the Forum was full of ‘the world’s most savage people.’ He claimed that Antony had shunned Rome and consorted with thieves and riff‐raff. He said that his ambition was to reign in Rome and that he was trying to replace law and courts by tyranny. So, Antony, despite the apparent pleading of Octavian bore a terrible grudge on account of these accusations from such a pre‐eminent public figure and would not rest until he had his revenge. Once reunited with Octavian, he was in a position to push for it. Plutarch makes it clear that he feels that Cicero did not deserve the treatment he received and that it was the disastrous combination of power with Antony’s passionate loathing of Cicero that allowed it to happen. In short, Cicero was doomed, even though Octavian supposedly argued against his proscription. He was hunted down and caught leaving his villa at Formiae in a litter. When his killers Herennius and Popilius arrived, his own slaves refused to give him away, but he was betrayed by a freed slave of his brother’s. He died with dignity, offering his throat to the killers, and asking them to give him a proper death, even though what they were doing was not proper. His grace under extreme duress here is remarkable and contrasts with the brutality of Antony’s power and passion.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16279,7 +16451,7 @@ export const CARDS: SecCard[] = [
     answerPresentation: "reference",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Sallust is a fierce critic of the Rome of his day. He thinks that Rome has become corrupted by leisure and wealth. Lust for money has grown and this avarice is the root of all evils, according to him. He says that arrogance, insolence and disrespect for the gods now prevails, lies and hypocrisy abound and the desire for money has made men effeminate and cruel to their fellow men. Avarice unchecked, demoralised people and Asian influence has led the Romans to women and drink. Then a love of art and luxury followed and disrespect for sacred things. Every man is out for himself.\n\nThree developed points. (7, 6, 6.) (20)", marks: null },
+    { id: "guidance", kind: "point", verbatim: "Sallust is a fierce critic of the Rome of his day. He thinks that Rome has become corrupted by leisure and wealth. Lust for money has grown and this avarice is the root of all evils, according to him. He says that arrogance, insolence and disrespect for the gods now prevails, lies and hypocrisy abound and the desire for money has made men effeminate and cruel to their fellow men. Avarice unchecked, demoralised people and Asian influence has led the Romans to women and drink. Then a love of art and luxury followed and disrespect for sacred things. Every man is out for himself.\n\nThree developed points. (7, 6, 6.) (20)", marks: null, contextNote: "Unscored practice: The scheme prints “Three developed points. (7, 6, 6.)” and a total of 20 marks. The three allocations add to 19, so the printed scoring conflicts. The paper’s 20-mark total and the original guidance are retained." },
     ],
   } as SecCard,
   {
@@ -16290,10 +16462,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t3iiib", topicId: "classical-studies-legacy-3", conceptId: "analyse-factors-led-decline-rome-sallust",
     section: "Topic 3(iii)", questionRef: "2020 HL Topic 3(iii) Q(b)",
     questionText: "Analyse the factors that led to the decline of Rome, according to Sallust.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "In Sallust’s “Greatness and Decline of Rome”, he blames the lust for power and money as the root of all evils. Avarice and ambition were like a plague spreading though the state. Sulla allowed his followers to rob and pillage without restraint. His armies in Asia learned of licence and luxury. He says that when Rome feared a common enemy, all was well amongst them, but then when peace reigned, problems occurred. In the city of Rome the institution of parties and factions created strife among the citizens. The nobles abused their position. A small elite ruled to their own advantage and were very hard on the ordinary people. The community split and tore the state to pieces. Anyone who opposed the power of the aristocracy was killed, such as Tiberius and Gaius Gracchus. Sallust says that this is the usual way when nations divide into factions, the winning faction fails to act with moderation and terrible bitterness ensues.\n\nA treatment of at least three factors. (10, 10, 10.) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "In Sallust’s “Greatness and Decline of Rome”, he blames the lust for power and money as the root of all evils. Avarice and ambition were like a plague spreading though the state. Sulla allowed his followers to rob and pillage without restraint. His armies in Asia learned of licence and luxury. He says that when Rome feared a common enemy, all was well amongst them, but then when peace reigned, problems occurred. In the city of Rome the institution of parties and factions created strife among the citizens. The nobles abused their position. A small elite ruled to their own advantage and were very hard on the ordinary people. The community split and tore the state to pieces. Anyone who opposed the power of the aristocracy was killed, such as Tiberius and Gaius Gracchus. Sallust says that this is the usual way when nations divide into factions, the winning faction fails to act with moderation and terrible bitterness ensues.\n\nA treatment of at least three factors. (10, 10, 10.) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16305,10 +16476,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 3(iv)", questionRef: "2020 HL Topic 3(iv) Q(a)",
     stem: "In 56 BC Cicero wrote a letter to Lucceius.",
     questionText: "Outline the contents of this letter.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Cicero’s letter to Lucceius is a letter of appeal to the historian Lucceius to immortalise Cicero’s name. He says that he was too embarrassed to speak to him about it face to face. “A letter does not blush”. He praises his friend’s genius and hopes that he will be the subject of his writing while he is still alive. He suggests the way Lucceius might treat the subject, in singling out his role in unmasking and destroying the Catiline Conspiracy. He says that he might as well be completely shameless in asking to be celebrated now that he has begun. He reminds Lucceius that he has already referred to him very favourably. He justifies his own presumption in his claims and urges Lucceius not to hold back on Cicero’s own greatness in the affair. He explains to Lucceius why the episode itself is so important and interesting and that he himself has been the object of much unfair treachery in connection with it. He argues that it is a great and dramatic story which will interest everyone who will be moved much as readers are moved by the great stories of Thucydides and Herodotus. The uncertainty in the fortunes of men is always interesting to us.\n\nA coherent description of the contents of the letter. (12, 12, 11.) (35)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Cicero’s letter to Lucceius is a letter of appeal to the historian Lucceius to immortalise Cicero’s name. He says that he was too embarrassed to speak to him about it face to face. “A letter does not blush”. He praises his friend’s genius and hopes that he will be the subject of his writing while he is still alive. He suggests the way Lucceius might treat the subject, in singling out his role in unmasking and destroying the Catiline Conspiracy. He says that he might as well be completely shameless in asking to be celebrated now that he has begun. He reminds Lucceius that he has already referred to him very favourably. He justifies his own presumption in his claims and urges Lucceius not to hold back on Cicero’s own greatness in the affair. He explains to Lucceius why the episode itself is so important and interesting and that he himself has been the object of much unfair treachery in connection with it. He argues that it is a great and dramatic story which will interest everyone who will be moved much as readers are moved by the great stories of Thucydides and Herodotus. The uncertainty in the fortunes of men is always interesting to us.\n\nA coherent description of the contents of the letter. (12, 12, 11.) (35)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16320,10 +16490,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 3(iv)", questionRef: "2020 HL Topic 3(iv) Q(b)",
     stem: "In 56 BC Cicero wrote a letter to Lucceius.",
     questionText: "What does this letter reveal about Cicero’s character?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "From this letter we learn that Cicero is vain and rather needy in terms of public recognition. He is pushy and very self‐important, playing up his own outstanding place in Roman history. He is very unsubtle and quite blatant in his self‐promotion and boasting.\n\nTwo explained aspects of his character. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "From this letter we learn that Cicero is vain and rather needy in terms of public recognition. He is pushy and very self‐important, playing up his own outstanding place in Roman history. He is very unsubtle and quite blatant in his self‐promotion and boasting.\n\nTwo explained aspects of his character. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16335,10 +16504,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 4(i)", questionRef: "2020 HL Topic 4(i) Q(a)",
     stem: "“Then there was much discussion of Augustus himself.” (Tacitus, The Annals of Imperial Rome)",
     questionText: "Explain the views of those who praised and those who criticised the recently dead emperor after his funeral.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Those for Augustus argued that he had been driven to civil war by filial duty. Rule by one man had cured the distracted country. He had ruled continuously for longer than any other. The borders were safe, citizens were protected by law and Rome had been beautified. There was rule of law and respect for Rome’s allies. Those against Augustus claimed that filial duty was a pretext for his own ambition and that the real motive was a lust for power. They said that he had been ruthless in tricking people, getting the army on his side, and had treated badly anyone who was not on his side, including proscriptions and land confiscations. They also said that peace was won at a terrible price, a peace stained with blood. The disasters of Lollius and Varus were mentioned and the judicial murders. The validity of his marriage was questioned, and it was suggested that Livia had been a terrible choice. He had not shown honour to the gods in having himself so worshipped and he had appointed Tiberius as his successor, knowing his faults, in order to heighten his own glory.\n\nFour points to include a combination of praise and criticism. (10, 10, 10, 10.) (40)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Those for Augustus argued that he had been driven to civil war by filial duty. Rule by one man had cured the distracted country. He had ruled continuously for longer than any other. The borders were safe, citizens were protected by law and Rome had been beautified. There was rule of law and respect for Rome’s allies. Those against Augustus claimed that filial duty was a pretext for his own ambition and that the real motive was a lust for power. They said that he had been ruthless in tricking people, getting the army on his side, and had treated badly anyone who was not on his side, including proscriptions and land confiscations. They also said that peace was won at a terrible price, a peace stained with blood. The disasters of Lollius and Varus were mentioned and the judicial murders. The validity of his marriage was questioned, and it was suggested that Livia had been a terrible choice. He had not shown honour to the gods in having himself so worshipped and he had appointed Tiberius as his successor, knowing his faults, in order to heighten his own glory.\n\nFour points to include a combination of praise and criticism. (10, 10, 10, 10.) (40)", marks: 40, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-4","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16365,10 +16533,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 4(ii)", questionRef: "2020 HL Topic 4(ii) Q(a)",
     stem: "Soon after Tiberius came to power, mutinies broke out in the Roman army in Pannonia and in Germany.",
     questionText: "Outline the principal grievances and demands of the mutineers.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The men’s grievances were related to their demands. They included the anger of the troops at the failure to pay their dues; brutal treatment by officers; over‐long length of service and that they had not been discharged when they were supposed to be. There was also jealousy of the Praetorian Guards, whose pay and conditions were much better. They also found the country they were serving in harsh and remote. They demanded a sixteen‐year term of service with bonuses at the end, pay of four sesterces per day and no call‐back to service after discharge. Punishments were to be eased and work was to be easier.\n\nThree points to include grievances and demands. (10, 10, 10.) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The men’s grievances were related to their demands. They included the anger of the troops at the failure to pay their dues; brutal treatment by officers; over‐long length of service and that they had not been discharged when they were supposed to be. There was also jealousy of the Praetorian Guards, whose pay and conditions were much better. They also found the country they were serving in harsh and remote. They demanded a sixteen‐year term of service with bonuses at the end, pay of four sesterces per day and no call‐back to service after discharge. Punishments were to be eased and work was to be easier.\n\nThree points to include grievances and demands. (10, 10, 10.) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16380,10 +16547,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 4(ii)", questionRef: "2020 HL Topic 4(ii) Q(b)",
     stem: "Soon after Tiberius came to power, mutinies broke out in the Roman army in Pannonia and in Germany.",
     questionText: "Describe either how Drusus handled the mutiny in Pannonia or how Germanicus handled the mutiny in Germany.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "In Pannonia, Tiberius’ son Drusus first read out a letter from his father granting some concessions but postponing others. This did not satisfy the mutineers. However, the strange appearance of the moon that night caused the men to think that “heaven was sickened by their crimes”. Drusus took advantage of this lucky event to undermine the unity of the soldiers and to persuade many of them to bow to authority. He promised to send a delegation to Rome and to recommend a favourable hearing from the emperor. He followed up with the execution of the ring leaders.\n\nOR\n\nIn Germania, Germanicus urged the men to return to proper discipline, he did have quite a lot of support among them, but when this failed, he went as if to kill himself with his sword, he was taken back to his tent by his friends. He promised discharge after 20 years with the last 4 years on defence duties only and double bonuses. Germanicus had to pay out of his own money. In Upper Germany he was criticised for not sending his wife Agrippina and his son, Caligula out of danger. In the end, Germanicus made an eloquent appeal to the men there and they rounded on the ringleaders of the mutiny and killed them.\n\nTwo points of explanation of either man’s handling of the mutiny. (10, 10.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "In Pannonia, Tiberius’ son Drusus first read out a letter from his father granting some concessions but postponing others. This did not satisfy the mutineers. However, the strange appearance of the moon that night caused the men to think that “heaven was sickened by their crimes”. Drusus took advantage of this lucky event to undermine the unity of the soldiers and to persuade many of them to bow to authority. He promised to send a delegation to Rome and to recommend a favourable hearing from the emperor. He followed up with the execution of the ring leaders.\n\nOR\n\nIn Germania, Germanicus urged the men to return to proper discipline, he did have quite a lot of support among them, but when this failed, he went as if to kill himself with his sword, he was taken back to his tent by his friends. He promised discharge after 20 years with the last 4 years on defence duties only and double bonuses. Germanicus had to pay out of his own money. In Upper Germany he was criticised for not sending his wife Agrippina and his son, Caligula out of danger. In the end, Germanicus made an eloquent appeal to the men there and they rounded on the ringleaders of the mutiny and killed them.\n\nTwo points of explanation of either man’s handling of the mutiny. (10, 10.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16394,10 +16560,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t4iiia", topicId: "classical-studies-legacy-4", conceptId: "factors-made-early-years-nero-reign",
     section: "Topic 4(iii)", questionRef: "2020 HL Topic 4(iii) Q(a)",
     questionText: "What factors made the early years of Nero’s reign successful for Rome?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Early in his reign, Nero was much under the influence of his mother, Agrippina, his tutor, Seneca, and his adviser, Burrus. He promised to model himself on Augustus. At first, he was merciful and generous, he kept personal and state matters separate and boosted the power of the Senate. Seneca and Burrus “collaborated in controlling the emperor’s perilous adolescence”. Nero ended secret trials and tried to cut down on the corruption of court favourites and freedmen.\n\nTwo explained factors. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Early in his reign, Nero was much under the influence of his mother, Agrippina, his tutor, Seneca, and his adviser, Burrus. He promised to model himself on Augustus. At first, he was merciful and generous, he kept personal and state matters separate and boosted the power of the Senate. Seneca and Burrus “collaborated in controlling the emperor’s perilous adolescence”. Nero ended secret trials and tried to cut down on the corruption of court favourites and freedmen.\n\nTwo explained factors. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16408,25 +16573,119 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t4iiib", topicId: "classical-studies-legacy-4", conceptId: "aspects-nero-character-made-latter-years",
     section: "Topic 4(iii)", questionRef: "2020 HL Topic 4(iii) Q(b)",
     questionText: "What aspects of Nero’s character made the latter years of his reign so disastrous for Rome? In your answer refer to specific events.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "As time went on, the deterioration in his behaviour and the emergence of the worst aspects of his personality affected the mood and morale of the city. His personal vanity became an obsession and far more important to him than matters of state. This was coupled with a vicious determination to get rid of anyone he saw as obstructing him. He murdered his mother, wreaked horrible vengeance on the Christians after the fire and took over a huge area of the centre of Rome for his personal estate. His monstrous ego which seemed to know no bounds took over which caused a great deal of resentment. He decimated the senatorial class with a series of murder / forced suicides and there was a conspiracy against him which failed. This was followed by a revolt in Gaul which spread to other provinces. Rome was now like a rudderless city which contained a personal fiefdom. There was an air of fear because of the number of deaths and anyone who tried to speak sensibly to him was suspected of disloyalty and disposed of. He surrounded himself with sycophants and so the rule of the city was neglected while he obsessed about his poetry competitions. He had grandiose plans which came to nothing and the people rejoiced when he died.\n\nThree aspects of his character explained by specific events. (12, 12, 11.) (35)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "As time went on, the deterioration in his behaviour and the emergence of the worst aspects of his personality affected the mood and morale of the city. His personal vanity became an obsession and far more important to him than matters of state. This was coupled with a vicious determination to get rid of anyone he saw as obstructing him. He murdered his mother, wreaked horrible vengeance on the Christians after the fire and took over a huge area of the centre of Rome for his personal estate. His monstrous ego which seemed to know no bounds took over which caused a great deal of resentment. He decimated the senatorial class with a series of murder / forced suicides and there was a conspiracy against him which failed. This was followed by a revolt in Gaul which spread to other provinces. Rome was now like a rudderless city which contained a personal fiefdom. There was an air of fear because of the number of deaths and anyone who tried to speak sensibly to him was suspected of disloyalty and disposed of. He surrounded himself with sycophants and so the rule of the city was neglected while he obsessed about his poetry competitions. He had grandiose plans which came to nothing and the people rejoiced when he died.\n\nThree aspects of his character explained by specific events. (12, 12, 11.) (35)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t4iv", topicId: "classical-studies-legacy-4", conceptId: "tacitus-serious-writer-who-made-accurate",
     section: "Topic 4(iv)", questionRef: "2020 HL Topic 4(iv)",
     questionText: "Tacitus is a serious writer who has made an accurate contribution to history. Suetonius is purely entertaining. Do you agree with this assessment of the two historians on your course? Support your answer by reference to the prescribed texts.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "This is an open question. Much will depend on how the individual candidate responds to it. Candidates may agree or disagree with the sentiment, as but they must back up their arguments with reference to the texts. There should be evidence of a genuine personal engagement with the statement. Some key points might include:\n\nThere is no doubting that Tacitus is a serious historian with a strong moral purpose in writing history. His accuracy is more difficult to ascertain, but overall, he does, as he states, attempt to be objective and impartial in his treatment of his subjects. His powerful dramatic sense (as seen in such set pieces as the rise and fall of Sejanus, the deaths of Agrippina, Seneca and Messalina which are powerfully described), the sweep of his narrative that ranges across much of the Roman Empire. He has a generally impartial attitude to his subjects (though he is subtly biased against Tiberius). It must also be said that his facts are almost always accurate. Tacitus is also fascinated by the psychology not just of individuals but also of groups (the senate, the army during the mutinies in Germany and Pannonia). He is much more informative than Suetonius on the major arenas of the provinces, the legions and legislation and his history has a broader sweep with more of what we would recognise as historical analysis.\n\nAs for Suetonius, who is undoubtedly the more entertaining writer, he is also generally trustworthy in the recording of facts and often goes so far as to give conflicting evidence without bias. In addition he does include a lot of rumour and anecdotes, which makes his account much more lively, if not as reliable. He does not match Tacitus’s high moral tone nor does he have that historian’s biting judgment of human failings. He is very readable and entertaining with a wealth of gossip and scandalous stories about the Caesars. He gives us great insights into the private lives of the emperors, where Tacitus takes a much wider and more analytical view.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "This is an open question. Much will depend on how the individual candidate responds to it. Candidates may agree or disagree with the sentiment, as but they must back up their arguments with reference to the texts. There should be evidence of a genuine personal engagement with the statement. Some key points might include:\n\nThere is no doubting that Tacitus is a serious historian with a strong moral purpose in writing history. His accuracy is more difficult to ascertain, but overall, he does, as he states, attempt to be objective and impartial in his treatment of his subjects. His powerful dramatic sense (as seen in such set pieces as the rise and fall of Sejanus, the deaths of Agrippina, Seneca and Messalina which are powerfully described), the sweep of his narrative that ranges across much of the Roman Empire. He has a generally impartial attitude to his subjects (though he is subtly biased against Tiberius). It must also be said that his facts are almost always accurate. Tacitus is also fascinated by the psychology not just of individuals but also of groups (the senate, the army during the mutinies in Germany and Pannonia). He is much more informative than Suetonius on the major arenas of the provinces, the legions and legislation and his history has a broader sweep with more of what we would recognise as historical analysis.\n\nAs for Suetonius, who is undoubtedly the more entertaining writer, he is also generally trustworthy in the recording of facts and often goes so far as to give conflicting evidence without bias. In addition he does include a lot of rumour and anecdotes, which makes his account much more lively, if not as reliable. He does not match Tacitus’s high moral tone nor does he have that historian’s biting judgment of human failings. He is very readable and entertaining with a wealth of gossip and scandalous stories about the Caesars. He gives us great insights into the private lives of the emperors, where Tacitus takes a much wider and more analytical view.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16436,10 +16695,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t5ia", topicId: "classical-studies-legacy-5", conceptId: "aristophanes-portrayal-aeschylus-frogs",
     section: "Topic 5(i)", questionRef: "2020 HL Topic 5(i) Q(a)",
     questionText: "Describe Aristophanes’ portrayal of Aeschylus in Frogs.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "From the start, Aristophanes’ attitude to Aeschylus is clear. He is portrayed as the champion of old‐fashioned virtues such as honesty, justice and courage. All of these are qualities required by Athens in its time of trial (the Peloponnesian War). He inspires loyalty and trust. Although he is shown as angry, it is a fine and noble anger which is justified. The much‐admired Sophocles takes his side too. The characters in the plays of Aeschylus are noble heroes and so are good role models for the people of the city. His language is grand and formal, not cheap, everyday language. He speaks for the gods, not for strange abstract ideas. His values are those of old‐fashioned patriotism, duty and respect and he states his ideas clearly and wisely.\n\nA coherent description of the poet’s portrayal. (10, 10, 10.) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "From the start, Aristophanes’ attitude to Aeschylus is clear. He is portrayed as the champion of old‐fashioned virtues such as honesty, justice and courage. All of these are qualities required by Athens in its time of trial (the Peloponnesian War). He inspires loyalty and trust. Although he is shown as angry, it is a fine and noble anger which is justified. The much‐admired Sophocles takes his side too. The characters in the plays of Aeschylus are noble heroes and so are good role models for the people of the city. His language is grand and formal, not cheap, everyday language. He speaks for the gods, not for strange abstract ideas. His values are those of old‐fashioned patriotism, duty and respect and he states his ideas clearly and wisely.\n\nA coherent description of the poet’s portrayal. (10, 10, 10.) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16451,25 +16709,119 @@ export const CARDS: SecCard[] = [
     section: "Topic 5(i)", questionRef: "2020 HL Topic 5(i) Q(b)",
     stem: "(a) Describe Aristophanes’ portrayal of Aeschylus in Frogs.",
     questionText: "Why do you think Euripides was not chosen to save the city?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "On the other hand, he makes it clear why Euripides is not chosen. Euripides is unclear because his ideas are expressed in a rather confusing fashion. He is portrayed as being too clever for his own good and is described as a “slippery customer”, unlike the grand, austere, and straight Aeschylus. There are too many doubts in his plays and instead of clear instruction recommending loyalty and decency; there is too much cleverness and sophistry in his ideas. His language is often crude, and his subject matter frequently deals with the darker side of human nature. He puts criminals and mean characters on stage who are corrupt, immoral, idle and disloyal. He apparently does not prioritise love of country. He is popular with the low life in Hades. He is portrayed as petulant and having notions about his own intellectual superiority. There is no doubt about his brilliance as a poet, but he is not described as the man who can save Athens in its time of need. Compared to the answers of Aeschylus, his answers are useless.\n\nTwo explained points. (10, 10.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "On the other hand, he makes it clear why Euripides is not chosen. Euripides is unclear because his ideas are expressed in a rather confusing fashion. He is portrayed as being too clever for his own good and is described as a “slippery customer”, unlike the grand, austere, and straight Aeschylus. There are too many doubts in his plays and instead of clear instruction recommending loyalty and decency; there is too much cleverness and sophistry in his ideas. His language is often crude, and his subject matter frequently deals with the darker side of human nature. He puts criminals and mean characters on stage who are corrupt, immoral, idle and disloyal. He apparently does not prioritise love of country. He is popular with the low life in Hades. He is portrayed as petulant and having notions about his own intellectual superiority. There is no doubt about his brilliance as a poet, but he is not described as the man who can save Athens in its time of need. Compared to the answers of Aeschylus, his answers are useless.\n\nTwo explained points. (10, 10.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t5ii", topicId: "classical-studies-legacy-5", conceptId: "view-aeschylus-play-prometheus-bound-prometheus",
     section: "Topic 5(ii)", questionRef: "2020 HL Topic 5(ii)",
     questionText: "Discuss the view that in Aeschylus’ play, Prometheus Bound, Prometheus is a flawed hero.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should deal with both aspects of this question: Firstly, do they agree that he is a hero and secondly, that he is flawed? Some may choose to argue that he is not heroic at all, merely stupid and willful, which is perfectly valid if backed up with reference to the text. Most will probably agree with the statement. Prometheus has risked his own well‐being for the sake of others (humans) and there is a strong case to be made for his heroic status. Also, as a character he dominates the play from start to finish. Prometheus had nothing to gain personally from his disobedience to Zeus and a great deal to lose. Everyone in the play fears the tyrant Zeus except for him. His punishment is hideous and long‐lasting, but he remains firm in his belief that he has done the right thing. As for his flaws, one could argue that he is unnecessarily confrontational in his dealings with Zeus and might have negotiated in a more reasonable and successful way with him. His boasting that he knows how Zeus might be overthrown and his refusal to divulge the means results in his punishment worsening. He is high‐handed and rude even in his dealings with his friends (particularly Oceanus) and is criticised by them, including the Chorus who are on his side. He is described as a bad doctor fallen ill who cannot cure himself and as a good counsellor of others, but not of himself. He is intransigent and stubborn. Hermes points out that he might be an even worse tyrant than Zeus if he had power. But his one soft spot is for humankind who are disregarded as worthless by the other immortals “man, whose life is but a day”. It is difficult not to concede his heroic status in the way he stands up for the underdog whose fate was to be annihilated if Zeus had his way. So, candidates may argue that he is not a hero at all, merely flawed, or that he is a flawed hero, as long as their arguments are backed up with references to the text.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates should deal with both aspects of this question: Firstly, do they agree that he is a hero and secondly, that he is flawed? Some may choose to argue that he is not heroic at all, merely stupid and willful, which is perfectly valid if backed up with reference to the text. Most will probably agree with the statement. Prometheus has risked his own well‐being for the sake of others (humans) and there is a strong case to be made for his heroic status. Also, as a character he dominates the play from start to finish. Prometheus had nothing to gain personally from his disobedience to Zeus and a great deal to lose. Everyone in the play fears the tyrant Zeus except for him. His punishment is hideous and long‐lasting, but he remains firm in his belief that he has done the right thing. As for his flaws, one could argue that he is unnecessarily confrontational in his dealings with Zeus and might have negotiated in a more reasonable and successful way with him. His boasting that he knows how Zeus might be overthrown and his refusal to divulge the means results in his punishment worsening. He is high‐handed and rude even in his dealings with his friends (particularly Oceanus) and is criticised by them, including the Chorus who are on his side. He is described as a bad doctor fallen ill who cannot cure himself and as a good counsellor of others, but not of himself. He is intransigent and stubborn. Hermes points out that he might be an even worse tyrant than Zeus if he had power. But his one soft spot is for humankind who are disregarded as worthless by the other immortals “man, whose life is but a day”. It is difficult not to concede his heroic status in the way he stands up for the underdog whose fate was to be annihilated if Zeus had his way. So, candidates may argue that he is not a hero at all, merely flawed, or that he is a flawed hero, as long as their arguments are backed up with references to the text.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16479,10 +16831,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t5iiia", topicId: "classical-studies-legacy-5", conceptId: "role-jocasta-sophocles-oedipus-king",
     section: "Topic 5(iii)", questionRef: "2020 HL Topic 5(iii) Q(a)",
     questionText: "Describe the role of Jocasta in Sophocles’ Oedipus the King.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Jocasta enters the play quite late, in the middle of the row between Oedipus and Creon. We learn that she is Oedipus’s trusted wife and confidante, the mother of his four children as well as the sister of Creon. She is the widow of Laius, the slain king. She has, along with the two men, effectively one third of the power in Thebes and seems to be the voice of reason and calm, urging Oedipus to drop the charges against her brother and to settle down. He plainly thinks very highly of her advice and says that he rates it much higher than that of the others. Her character is that of the peacemaker and the devoted wife. She is a strong woman too, not afraid to attack prophets (including Tiresias) and taking a very firm line with her quarreling husband and brother.\n\nJocasta is not a believer in oracles or prophecies. When she hears that it is such a thing that is worrying Oedipus, she dismisses them as “neither here nor there”. She explains to him that life is a matter of chance, no one can tell anything about the future and there is no point even thinking about it. As proof, she tells him the story about the baby son of herself and Laius and how he was supposed to kill his father, and couple with his mother, and that in consequence he was left out to die on Mount Cithaeron. A feature of the story (that Laius died where three roads met), shakes Oedipus into a memory which worries him even more. So, while trying to reassure him, she is, in fact, the one who begins to confirm his worst suspicions. This of course, leads to the terrible discovery of who he is. As the facts start to emerge, Jocasta’s attitude is one of denial. She begs Oedipus not to pursue the question of his parentage and runs into the palace to end her own life before the terrible truth emerges. Of course, her main role in the play is that she is both Oedipus’s mother and his wife, the mother of his children.\n\nA coherent description of Jocasta’s role. (14, 13, 13.) (40)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Jocasta enters the play quite late, in the middle of the row between Oedipus and Creon. We learn that she is Oedipus’s trusted wife and confidante, the mother of his four children as well as the sister of Creon. She is the widow of Laius, the slain king. She has, along with the two men, effectively one third of the power in Thebes and seems to be the voice of reason and calm, urging Oedipus to drop the charges against her brother and to settle down. He plainly thinks very highly of her advice and says that he rates it much higher than that of the others. Her character is that of the peacemaker and the devoted wife. She is a strong woman too, not afraid to attack prophets (including Tiresias) and taking a very firm line with her quarreling husband and brother.\n\nJocasta is not a believer in oracles or prophecies. When she hears that it is such a thing that is worrying Oedipus, she dismisses them as “neither here nor there”. She explains to him that life is a matter of chance, no one can tell anything about the future and there is no point even thinking about it. As proof, she tells him the story about the baby son of herself and Laius and how he was supposed to kill his father, and couple with his mother, and that in consequence he was left out to die on Mount Cithaeron. A feature of the story (that Laius died where three roads met), shakes Oedipus into a memory which worries him even more. So, while trying to reassure him, she is, in fact, the one who begins to confirm his worst suspicions. This of course, leads to the terrible discovery of who he is. As the facts start to emerge, Jocasta’s attitude is one of denial. She begs Oedipus not to pursue the question of his parentage and runs into the palace to end her own life before the terrible truth emerges. Of course, her main role in the play is that she is both Oedipus’s mother and his wife, the mother of his children.\n\nA coherent description of Jocasta’s role. (14, 13, 13.) (40)", marks: 40, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], parts: [{"id":"allocation-1","verbatim":"14","marks":14,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]},{"id":"allocation-2","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-3","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16501,18 +16852,113 @@ export const CARDS: SecCard[] = [
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t5iv", topicId: "classical-studies-legacy-5", conceptId: "reading-euripides-medea-analyse-view-medea",
     section: "Topic 5(iv)", questionRef: "2020 HL Topic 5(iv)",
     questionText: "From your reading of Euripides’ Medea, analyse the view that Medea’s capacity to manipulate others makes her both fascinating and horrible.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should explain how Medea’s powers of manipulation evoke reactions of fascination and horror as well as describing how she does manipulate the other characters in the play. Medea first gets the Chorus to promise their silence by her powerful speech making common cause with them as a woman; she tricks Creon into allowing her and the boys to stay one more day by appealing to his one weak point, his fatherhood; she manipulates Aegeus into promising an oath that will guarantee her sanctuary in Athens by promising him help to have a child; worst of all she uses the two children to give the gifts to Glauce to persuade her to let them stay; she manipulates Jason in their second encounter where she plays on his conceited and gullible nature in order to get him to think that she has been “foolish” and now is sorry and has come around to his view. All of these are valid examples of her astonishing power to manipulate others. The sheer cleverness of her scheming, the accomplishment with which she persuades these characters is fascinating. The fact that she, a mere woman, and a foreigner, outwits them all, adds to our fascination. She evokes great revulsion by her horrific deeds: the killing of Glauce and Creon; the slaughter of her own two children, a crime just as appalling today as it was when Euripides described it. Another factor, which candidates might add to the horror evoked, is revealed by her complete lack of remorse, even triumphalism, once she has committed her crimes.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates should explain how Medea’s powers of manipulation evoke reactions of fascination and horror as well as describing how she does manipulate the other characters in the play. Medea first gets the Chorus to promise their silence by her powerful speech making common cause with them as a woman; she tricks Creon into allowing her and the boys to stay one more day by appealing to his one weak point, his fatherhood; she manipulates Aegeus into promising an oath that will guarantee her sanctuary in Athens by promising him help to have a child; worst of all she uses the two children to give the gifts to Glauce to persuade her to let them stay; she manipulates Jason in their second encounter where she plays on his conceited and gullible nature in order to get him to think that she has been “foolish” and now is sorry and has come around to his view. All of these are valid examples of her astonishing power to manipulate others. The sheer cleverness of her scheming, the accomplishment with which she persuades these characters is fascinating. The fact that she, a mere woman, and a foreigner, outwits them all, adds to our fascination. She evokes great revulsion by her horrific deeds: the killing of Glauce and Creon; the slaughter of her own two children, a crime just as appalling today as it was when Euripides described it. Another factor, which candidates might add to the horror evoked, is revealed by her complete lack of remorse, even triumphalism, once she has committed her crimes.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16522,10 +16968,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t6ia", topicId: "classical-studies-legacy-6", conceptId: "goddess-athene-helps-odysseus-homer-odyssey",
     section: "Topic 6(i)", questionRef: "2020 HL Topic 6(i) Q(a)",
     questionText: "Describe how the goddess Athene helps Odysseus in Homer’s Odyssey.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Athene, throughout Homer’s Odyssey, provides support and help to the hero Odysseus and to his family. Candidates may include the guidance given to Telemachus and Penelope here, but most of the answer should focus on the help Athene gives to Odysseus himself. The first five books of the Odyssey feature Athene’s prompting, guidance and practical help given to the depressed and hapless Telemachus, ensuring that he stands up to the Suitors and goes on a journey to find out if his father is still alive. Athene also helps Penelope who prays to her often and receives guidance about what to do. Frequently Athene enhances the beauty of Odysseus, Penelope and Telemachus for greater effect. As for Odysseus himself, it is Athene who prompts Zeus to send down Hermes to order Calypso to let him go. She ensures that he does not die as he swims to the Phaeacian coast. She inspires Nausicaa to go to the river to wash clothes and gives her the courage to deal with Odysseus when she meets him. She shrouds him in mist to protect him. Athene’s most significant help occurs once Odysseus is back in Ithaca. She speaks to him and disguises him as a beggar in order that he might see who is loyal and good in his palace, and who is not. She prompts Penelope to set up the competition with the bow and the axes. Crucially, she helps Odysseus and Telemachus in the Battle in the Hall, ensuring that the Suitors’ spears do not hit their mark and that the hero and his son (and Laertes, given extra strength), are successful. Finally, she faces down the families of the Suitors and orders them not to seek revenge.\n\nA coherent description of the help which the goddess gives. (12, 12, 11.) (35)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Athene, throughout Homer’s Odyssey, provides support and help to the hero Odysseus and to his family. Candidates may include the guidance given to Telemachus and Penelope here, but most of the answer should focus on the help Athene gives to Odysseus himself. The first five books of the Odyssey feature Athene’s prompting, guidance and practical help given to the depressed and hapless Telemachus, ensuring that he stands up to the Suitors and goes on a journey to find out if his father is still alive. Athene also helps Penelope who prays to her often and receives guidance about what to do. Frequently Athene enhances the beauty of Odysseus, Penelope and Telemachus for greater effect. As for Odysseus himself, it is Athene who prompts Zeus to send down Hermes to order Calypso to let him go. She ensures that he does not die as he swims to the Phaeacian coast. She inspires Nausicaa to go to the river to wash clothes and gives her the courage to deal with Odysseus when she meets him. She shrouds him in mist to protect him. Athene’s most significant help occurs once Odysseus is back in Ithaca. She speaks to him and disguises him as a beggar in order that he might see who is loyal and good in his palace, and who is not. She prompts Penelope to set up the competition with the bow and the axes. Crucially, she helps Odysseus and Telemachus in the Battle in the Hall, ensuring that the Suitors’ spears do not hit their mark and that the hero and his son (and Laertes, given extra strength), are successful. Finally, she faces down the families of the Suitors and orders them not to seek revenge.\n\nA coherent description of the help which the goddess gives. (12, 12, 11.) (35)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16537,25 +16982,119 @@ export const CARDS: SecCard[] = [
     section: "Topic 6(i)", questionRef: "2020 HL Topic 6(i) Q(b)",
     stem: "(a) Describe how the goddess Athene helps Odysseus in Homer’s Odyssey.",
     questionText: "In your opinion, is Odysseus less heroic because he receives her help? Give reasons for your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates might argue that it would have been more impressive if Odysseus had succeeded by his wits alone, but key to the significance of the role of Athene is the moment when the two characters meet. Then Pallas Athene speaks of how they are both shrewd and cunning and that they have a lot in common. She plainly admires Odysseus greatly and it is impressive that he is singled out for special help by one of the major Olympian gods. This is a mark of how great a hero he is and of the justice of his mission, rather than a sign of his weakness.\n\nTwo explained reasons. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Candidates might argue that it would have been more impressive if Odysseus had succeeded by his wits alone, but key to the significance of the role of Athene is the moment when the two characters meet. Then Pallas Athene speaks of how they are both shrewd and cunning and that they have a lot in common. She plainly admires Odysseus greatly and it is impressive that he is singled out for special help by one of the major Olympian gods. This is a mark of how great a hero he is and of the justice of his mission, rather than a sign of his weakness.\n\nTwo explained reasons. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t6ii", topicId: "classical-studies-legacy-6", conceptId: "easier-admire-aeneas-than-like-him",
     section: "Topic 6(ii)", questionRef: "2020 HL Topic 6(ii)",
     questionText: "“It is easier to admire Aeneas than to like him.” Discuss this view of the hero of Virgil’s Aeneid.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates may agree or disagree with this statement, as long as they back up their arguments with reference to the text. If they are agreeing, they might use the following arguments:\n\nHis admirable qualities could include his bravery in battle (in Troy and against the Rutulians); his loyalty to his men, killing stags for them when they arrive in Africa, keeping up their morale in Book 1 even though he is sick at heart, his refusal to run from Troy despite the advice to save himself, his devotion to his father and how he carries him out of the city, his refusal to feast with Dido till his son is fetched from the ship, his leaving Dido when instructed by the gods, his devotion to his father’s memory in Sicily, his brave descent into the Underworld; his devotion as a son (his visit to the Underworld) and as a father (calls for Ascanius when he is in Carthage); his devastation at the loss of Creusa and when he meets Dido in the Underworld; his steadfastness against all odds; the devotion of his men to him as shown in Idomeneus’s speech at Carthage; his fight against the Latins and Italians to win his kingdom; his revenge for the death of Pallas. Throughout, his goal is his mission to reach Italy and to set up a new kingdom for the Trojans. His loyalty to the gods and to his people underpins everything he does. Above all, his pietas / devotion to duty is admirable, he does not let anything stand in the way of his mission which is willed by the gods, including his own feelings. He carries a huge burden of destiny. It often means that he cannot always be spontaneous in his actions and seems almost like a puppet of destiny than a freely acting character.\n\nWhether or not he is likeable is a personal response, the obvious areas that a candidate might criticise include: his devotion to duty making him a bit of an automaton, always putting his destiny first rather than his feelings; his lack of emotion and warmth when dealing with Dido; his lack of humour and light‐heartedness – he is quite dull; his tendency to despair and depression at times. In addition, his killing of Turnus at the very end seems cruel. Candidates may also argue that his mission and sense of duty give Aeneas a whole other dimension as a hero. He is not just a killing machine who fights and triumphs without thinking of what he is doing. The fact that he has been given a mission and that he must step up and take it on even when it doesn’t suit him personally, makes him a more believable character. We see that he has moments of doubt and uncertainty, even moments of despair and at times he is compelled do things he does not want to in order to carry out his duty.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates may agree or disagree with this statement, as long as they back up their arguments with reference to the text. If they are agreeing, they might use the following arguments:\n\nHis admirable qualities could include his bravery in battle (in Troy and against the Rutulians); his loyalty to his men, killing stags for them when they arrive in Africa, keeping up their morale in Book 1 even though he is sick at heart, his refusal to run from Troy despite the advice to save himself, his devotion to his father and how he carries him out of the city, his refusal to feast with Dido till his son is fetched from the ship, his leaving Dido when instructed by the gods, his devotion to his father’s memory in Sicily, his brave descent into the Underworld; his devotion as a son (his visit to the Underworld) and as a father (calls for Ascanius when he is in Carthage); his devastation at the loss of Creusa and when he meets Dido in the Underworld; his steadfastness against all odds; the devotion of his men to him as shown in Idomeneus’s speech at Carthage; his fight against the Latins and Italians to win his kingdom; his revenge for the death of Pallas. Throughout, his goal is his mission to reach Italy and to set up a new kingdom for the Trojans. His loyalty to the gods and to his people underpins everything he does. Above all, his pietas / devotion to duty is admirable, he does not let anything stand in the way of his mission which is willed by the gods, including his own feelings. He carries a huge burden of destiny. It often means that he cannot always be spontaneous in his actions and seems almost like a puppet of destiny than a freely acting character.\n\nWhether or not he is likeable is a personal response, the obvious areas that a candidate might criticise include: his devotion to duty making him a bit of an automaton, always putting his destiny first rather than his feelings; his lack of emotion and warmth when dealing with Dido; his lack of humour and light‐heartedness – he is quite dull; his tendency to despair and depression at times. In addition, his killing of Turnus at the very end seems cruel. Candidates may also argue that his mission and sense of duty give Aeneas a whole other dimension as a hero. He is not just a killing machine who fights and triumphs without thinking of what he is doing. The fact that he has been given a mission and that he must step up and take it on even when it doesn’t suit him personally, makes him a more believable character. We see that he has moments of doubt and uncertainty, even moments of despair and at times he is compelled do things he does not want to in order to carry out his duty.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16565,10 +17104,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t6iiia", topicId: "classical-studies-legacy-6", conceptId: "account-role-aeneas-father-anchises-virgil",
     section: "Topic 6(iii)", questionRef: "2020 HL Topic 6(iii) Q(a)",
     questionText: "Give an account of the role of Aeneas’s father, Anchises in Virgil’s Aeneid.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Anchises has a crucial role in the Aeneid. He is the father of Aeneas, lover of the goddess Venus and the object of Aeneas’s deep devotion. He is like a lodestar to the hero who seems to look to his father for guidance and inspiration in all important matters. We first encounter him in Aeneas’s account to Dido of the fall of Troy. We see that Aeneas will not leave the city without his old father and would rather die than desert him. When Anchises, convinced by the signs from the gods, agrees to leave, Aeneas carries him out of the city, one of the great images of filial devotion in the ancient world. The hero’s father acts as a guide and advisor to Aeneas in the early part of his voyage. When Anchises dies in Sicily, Aeneas is devastated by his loss and makes every kind of sacrifice and ritual to honour his father. Of course, Anchises has asked him to visit him in the Underworld and that is the other part of the epic where he features largely. Virgil describes Aeneas’s determined struggle to get to the Underworld and then the poignant meeting between father and son, where Aeneas tries to hug him but cannot. Anchises points out his son’s future descendants which he names for Aeneas. This is proof positive for the hero that he holds a great destiny in his hands and must proceed with it, no matter what. Another role that Anchises fulfills in this book is the promotion of the greatness of Rome. He tells Aeneas that other states may be more clever, more artistic, more eloquent, but that Rome is destined to rule the world and to impose civilisation on lesser nations.\n\nA coherent account of Anchises’ role. (12, 12, 11.) (35)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Anchises has a crucial role in the Aeneid. He is the father of Aeneas, lover of the goddess Venus and the object of Aeneas’s deep devotion. He is like a lodestar to the hero who seems to look to his father for guidance and inspiration in all important matters. We first encounter him in Aeneas’s account to Dido of the fall of Troy. We see that Aeneas will not leave the city without his old father and would rather die than desert him. When Anchises, convinced by the signs from the gods, agrees to leave, Aeneas carries him out of the city, one of the great images of filial devotion in the ancient world. The hero’s father acts as a guide and advisor to Aeneas in the early part of his voyage. When Anchises dies in Sicily, Aeneas is devastated by his loss and makes every kind of sacrifice and ritual to honour his father. Of course, Anchises has asked him to visit him in the Underworld and that is the other part of the epic where he features largely. Virgil describes Aeneas’s determined struggle to get to the Underworld and then the poignant meeting between father and son, where Aeneas tries to hug him but cannot. Anchises points out his son’s future descendants which he names for Aeneas. This is proof positive for the hero that he holds a great destiny in his hands and must proceed with it, no matter what. Another role that Anchises fulfills in this book is the promotion of the greatness of Rome. He tells Aeneas that other states may be more clever, more artistic, more eloquent, but that Rome is destined to rule the world and to impose civilisation on lesser nations.\n\nA coherent account of Anchises’ role. (12, 12, 11.) (35)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16579,25 +17117,119 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t6iiib", topicId: "classical-studies-legacy-6", conceptId: "agree-devotion-between-fathers-sons-theme",
     section: "Topic 6(iii)", questionRef: "2020 HL Topic 6(iii) Q(b)",
     questionText: "Would you agree that the devotion between fathers and sons is a theme that is central to the Aeneid? Explain your answer with reference to the text.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Fatherly devotion is apparent in The Aeneid in several instances. Firstly, Anchises’ devotion to his son and his support in his fulfilment of his great destiny are clear (see above, candidates need not repeat relevant points here). Secondly, we see Aeneas’s devotion to his son, Ascanius. He holds him by the hand as they run from Troy and will not dine with Dido, until he is fetched from the ships. It is the reminder from Mercury that he must not deprive his son of his rightful inheritance that causes him to leave Carthage. The other example of fatherly devotion is the story of Evander and his son Pallas who is tragically killed in the Latin wars, described with great pathos by Virgil.\n\nA treatment of the devotion of one father and one son. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Fatherly devotion is apparent in The Aeneid in several instances. Firstly, Anchises’ devotion to his son and his support in his fulfilment of his great destiny are clear (see above, candidates need not repeat relevant points here). Secondly, we see Aeneas’s devotion to his son, Ascanius. He holds him by the hand as they run from Troy and will not dine with Dido, until he is fetched from the ships. It is the reminder from Mercury that he must not deprive his son of his rightful inheritance that causes him to leave Carthage. The other example of fatherly devotion is the story of Evander and his son Pallas who is tragically killed in the Latin wars, described with great pathos by Virgil.\n\nA treatment of the devotion of one father and one son. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t6iv", topicId: "classical-studies-legacy-6", conceptId: "character-turnus-aeneid-character-ferdia",
     section: "Topic 6(iv)", questionRef: "2020 HL Topic 6(iv)",
     questionText: "Compare the character of Turnus in the Aeneid with the character of Ferdia in the Táin.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should show a good knowledge of both characters. Both men are doomed to die at the hands of the heroes of the epics, (Cuchulainn and Aeneas). Both fight and die in single combat. Both men have a great sense of personal honour. Both are worthy of respect and admiration. However, there is more to say on the character of Turnus than on that of Ferdia. Ferdia’s main feature is that he is the close friend, almost brother of Cuchulainn. The tending of each other’s wounds is very touching. The key feature of Ferdia is that he grew up with Cuchulainn and is killed by him because of a nasty trick. Turnus is a more rounded character. Virgil uses powerful similes (boulder / volcano / lion) to describe his heroic and passionate character. He is very Homeric. We witness his deep love for Lavinia (in contrast to Aeneas whose feelings about her are not described), and his personal pride, his prowess in battle and his leadership qualities. He is brought down by Fate and by his seizing of the sword ‐ belt of Pallas. When both men die, the reader is sorry for them for different reasons.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates should show a good knowledge of both characters. Both men are doomed to die at the hands of the heroes of the epics, (Cuchulainn and Aeneas). Both fight and die in single combat. Both men have a great sense of personal honour. Both are worthy of respect and admiration. However, there is more to say on the character of Turnus than on that of Ferdia. Ferdia’s main feature is that he is the close friend, almost brother of Cuchulainn. The tending of each other’s wounds is very touching. The key feature of Ferdia is that he grew up with Cuchulainn and is killed by him because of a nasty trick. Turnus is a more rounded character. Virgil uses powerful similes (boulder / volcano / lion) to describe his heroic and passionate character. He is very Homeric. We witness his deep love for Lavinia (in contrast to Aeneas whose feelings about her are not described), and his personal pride, his prowess in battle and his leadership qualities. He is brought down by Fate and by his seizing of the sword ‐ belt of Pallas. When both men die, the reader is sorry for them for different reasons.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16607,10 +17239,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t7ia", topicId: "classical-studies-legacy-7", conceptId: "reading-livy-account-battle-cannae-hannibal",
     section: "Topic 7(i)", questionRef: "2020 HL Topic 7(i) Q(a)",
     questionText: "From your reading of Livy’s account of the Battle of Cannae, explain how Hannibal defeated the Romans.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Tactics used by Hannibal in his victory at Cannae included: his using the Numidian cavalry to provoke the Romans into a battle which caused strife in the camp; sending them to attack the Romans collecting water from the small camp which stirred them into action; when Varro led the Romans out, Hannibal sent in the Balearic slingers first with other light‐armed troops. The main line up was the Spanish and Gallic cavalry on the left wing by the river; the Numidian cavalry on the right wing and the centre composed of infantry with the Gauls and Spaniards in the middle, but heavily weighted African units at each side. 40,000 infantry and 10,000 horsemen. Hannibal and his brother Mago were in the centre, Hasdrubal on the left flank and Maharbal on the right. First the light armed troops engaged, then the Carthaginian left engaged with the Roman cavalry on the right in a close‐quarter action. When the main infantry collision took place, the Gallic and Spanish centre (in a curved shape), fell back, drawing in the enemy who rushed towards the centre. Then the African infantry moved in from each side, encircling the Romans who could not use their superior numbers. Thus, the Romans were shut in and exhausted as well as fighting fresh troops. Another tactic was his trick of the 500 Numidian horsemen who feigned surrender, but had swords concealed in their breastplates. The Romans disarmed them and placed them in the rear. But when the battle was at its height, the Numidians took out their swords and attacked the Romans from the rear, targeting their hamstrings and backs. This caused panic and now Hasdrubal sent the African cavalry in pursuit of the fleeing Romans, replacing them in the centre with Gallic and Spanish cavalry. Candidates may use a diagram to help them to illustrate their answer.\n\nA coherent explanation of Hannibal’s defeat of the Romans. (10, 10, 10.) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Tactics used by Hannibal in his victory at Cannae included: his using the Numidian cavalry to provoke the Romans into a battle which caused strife in the camp; sending them to attack the Romans collecting water from the small camp which stirred them into action; when Varro led the Romans out, Hannibal sent in the Balearic slingers first with other light‐armed troops. The main line up was the Spanish and Gallic cavalry on the left wing by the river; the Numidian cavalry on the right wing and the centre composed of infantry with the Gauls and Spaniards in the middle, but heavily weighted African units at each side. 40,000 infantry and 10,000 horsemen. Hannibal and his brother Mago were in the centre, Hasdrubal on the left flank and Maharbal on the right. First the light armed troops engaged, then the Carthaginian left engaged with the Roman cavalry on the right in a close‐quarter action. When the main infantry collision took place, the Gallic and Spanish centre (in a curved shape), fell back, drawing in the enemy who rushed towards the centre. Then the African infantry moved in from each side, encircling the Romans who could not use their superior numbers. Thus, the Romans were shut in and exhausted as well as fighting fresh troops. Another tactic was his trick of the 500 Numidian horsemen who feigned surrender, but had swords concealed in their breastplates. The Romans disarmed them and placed them in the rear. But when the battle was at its height, the Numidians took out their swords and attacked the Romans from the rear, targeting their hamstrings and backs. This caused panic and now Hasdrubal sent the African cavalry in pursuit of the fleeing Romans, replacing them in the centre with Gallic and Spanish cavalry. Candidates may use a diagram to help them to illustrate their answer.\n\nA coherent explanation of Hannibal’s defeat of the Romans. (10, 10, 10.) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16622,39 +17253,228 @@ export const CARDS: SecCard[] = [
     section: "Topic 7(i)", questionRef: "2020 HL Topic 7(i) Q(b)",
     stem: "(a) From your reading of Livy’s account of the Battle of Cannae, explain how Hannibal defeated the Romans.",
     questionText: "From this account, what are the leadership qualities that Livy most admires? Explain your answer with reference to the text.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The leadership qualities most admired by Livy are apparent in the characters of Hannibal and of Paulus, one of the Roman consuls. Livy certainly does admire Hannibal as a military commander, his description of Cannae shows that he is impressed with how Hannibal cleverly defeats a superior‐sized army by luring them into a trap and fooling them in such a way that their larger numbers count for nothing. His control of his varied battalions is evident from the effective way he deploys them and the trick he gets one unit to play on the Roman cavalry. He describes also how Scipio, even though he defeated Hannibal at Zama, still greatly admired his deployment of his troops there. However, he does suggest that Hannibal’s nerve failed him when he did not follow up his great victory at Cannae by marching straight to Rome as suggested by Maharbal. Livy suggests that this idea was too great for Hannibal’s mind to grasp, implying that while he was a superb general, perhaps there were limits to his imagination and verve. He has unconditional admiration for the leadership qualities of Paulus and contrasts them with the boastful arrogance and cowardice he ascribes to Varro. He highlights Paulus’s desire to minimize the loss of life to his armies. He points out that even when he disagrees with Varro’s decision, Paulus is a team player who continues to cooperate with the doomed plan. He describes how Paulus fights bravely himself, setting an example to his men, and gives up only when he was gravely wounded. He is selfless and refuses the offer of a horse to make his escape, preferring to die with his men. Livy clearly sees these actions as those of a noble military leader.\n\nTwo qualities supported by references. (10, 10.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The leadership qualities most admired by Livy are apparent in the characters of Hannibal and of Paulus, one of the Roman consuls. Livy certainly does admire Hannibal as a military commander, his description of Cannae shows that he is impressed with how Hannibal cleverly defeats a superior‐sized army by luring them into a trap and fooling them in such a way that their larger numbers count for nothing. His control of his varied battalions is evident from the effective way he deploys them and the trick he gets one unit to play on the Roman cavalry. He describes also how Scipio, even though he defeated Hannibal at Zama, still greatly admired his deployment of his troops there. However, he does suggest that Hannibal’s nerve failed him when he did not follow up his great victory at Cannae by marching straight to Rome as suggested by Maharbal. Livy suggests that this idea was too great for Hannibal’s mind to grasp, implying that while he was a superb general, perhaps there were limits to his imagination and verve. He has unconditional admiration for the leadership qualities of Paulus and contrasts them with the boastful arrogance and cowardice he ascribes to Varro. He highlights Paulus’s desire to minimize the loss of life to his armies. He points out that even when he disagrees with Varro’s decision, Paulus is a team player who continues to cooperate with the doomed plan. He describes how Paulus fights bravely himself, setting an example to his men, and gives up only when he was gravely wounded. He is selfless and refuses the offer of a horse to make his escape, preferring to die with his men. Livy clearly sees these actions as those of a noble military leader.\n\nTwo qualities supported by references. (10, 10.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t7ii", topicId: "classical-studies-legacy-7", conceptId: "ovid-poem-baucis-philemon-touching-love",
     section: "Topic 7(ii)", questionRef: "2020 HL Topic 7(ii)",
     questionText: "Ovid’s poem Baucis and Philemon is both a touching love story and a highly moral tale. Discuss this statement with reference to the poem.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should deal with two elements here. One is the quality of Ovid’s storytelling, the other is the moral purpose of the tale. The story is a simple one, beginning with a description of two trees intertwined. Ovid describes the gods, Jupiter and Mercury visiting the people of Phrygia and receiving no welcome. They are warmly received by Baucis and Philemon, an elderly couple. Most of the story is taken up with a lovingly detailed account of the very plain, but generous hospitality of the old couple, complete with homely touches about the food and furnishings. The twist in the tale is when the couple notice that the wine‐jug keeps refilling itself and they realise that the pair are gods. They go to kill their goose, but the gods stop them. They lead the pair to the top of the hill and they watch the whole plain being flooded but their own humble cottage is turned into a magnificent temple. The gods offer the old couple a wish and they confer. In keeping with their humility, they just wish to serve the gods, and, in a lovely, romantic touch, they wish to die together, so neither must go to the other’s funeral. It is a simply told tale, which has great charm and love at its heart.\n\nIts moral element lies in the couple’s acceptance of their humble condition and making the best of it and especially in their willingness to offer hospitality “beyond their means”. The two gods have had the doors of the other locals slammed in their faces. This lack of hospitality has been brutally punished with a flood. But the simple kindness and willingness to share what little the old couple had is rewarded handsomely by the gods. Ovid’s power to engage the reader while making a moral point should be emphasised.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates should deal with two elements here. One is the quality of Ovid’s storytelling, the other is the moral purpose of the tale. The story is a simple one, beginning with a description of two trees intertwined. Ovid describes the gods, Jupiter and Mercury visiting the people of Phrygia and receiving no welcome. They are warmly received by Baucis and Philemon, an elderly couple. Most of the story is taken up with a lovingly detailed account of the very plain, but generous hospitality of the old couple, complete with homely touches about the food and furnishings. The twist in the tale is when the couple notice that the wine‐jug keeps refilling itself and they realise that the pair are gods. They go to kill their goose, but the gods stop them. They lead the pair to the top of the hill and they watch the whole plain being flooded but their own humble cottage is turned into a magnificent temple. The gods offer the old couple a wish and they confer. In keeping with their humility, they just wish to serve the gods, and, in a lovely, romantic touch, they wish to die together, so neither must go to the other’s funeral. It is a simply told tale, which has great charm and love at its heart.\n\nIts moral element lies in the couple’s acceptance of their humble condition and making the best of it and especially in their willingness to offer hospitality “beyond their means”. The two gods have had the doors of the other locals slammed in their faces. This lack of hospitality has been brutally punished with a flood. But the simple kindness and willingness to share what little the old couple had is rewarded handsomely by the gods. Ovid’s power to engage the reader while making a moral point should be emphasised.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t7iii", topicId: "classical-studies-legacy-7", conceptId: "despite-fact-there-dark-intensity-many",
     section: "Topic 7(iii)", questionRef: "2020 HL Topic 7(iii)",
     questionText: "Despite the fact that there is dark intensity in many of the poems of Propertius, there is also considerable humour in them. Discuss this view of the poetry of Propertius.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should deal with both the dark intensity of Propertius and his humour. In terms of the dark intensity, probably the best references will include: “you who were born to hurt me” from Two Requests; the comparison of his lover leaving him to the demolition of Thebes or the fall of Troy in Gone; his implication of stalking of Cynthia on her visit to Clitumnus. But the two most obvious examples here are Cynthia and Cynthia is dead. One, with its blatant expression of sexual violence and terror of death and the other with its gothic imagery of the dead Cynthia which is quite disturbing also. Finally, in The God of Love, Propertius describes the arrows of Cupid and how “once hit we’re never free from pain”. Thus, his view of love is a negative one, for him, love hurts.\n\nAs for his humour, this is best revealed in Susceptibility where Propertius light‐heartedly jokes to his friend about how he cannot resist love. Anywhere he sees a pretty girl, he falls in love and although he knows it is a form of madness, he cannot help it. To some degree his lighter side is evident in Love and Peace where he advises others who are battle‐crazy to go off and fight, he intends to drink wine, dance and fall in love. There is humour too in Gone to Clitumnus where Propertius sends up the country life as unbearably dull. He intends to follow Cynthia and go hunting (for birds and hares, not anything scary) which is a laugh at himself as a city dweller.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates should deal with both the dark intensity of Propertius and his humour. In terms of the dark intensity, probably the best references will include: “you who were born to hurt me” from Two Requests; the comparison of his lover leaving him to the demolition of Thebes or the fall of Troy in Gone; his implication of stalking of Cynthia on her visit to Clitumnus. But the two most obvious examples here are Cynthia and Cynthia is dead. One, with its blatant expression of sexual violence and terror of death and the other with its gothic imagery of the dead Cynthia which is quite disturbing also. Finally, in The God of Love, Propertius describes the arrows of Cupid and how “once hit we’re never free from pain”. Thus, his view of love is a negative one, for him, love hurts.\n\nAs for his humour, this is best revealed in Susceptibility where Propertius light‐heartedly jokes to his friend about how he cannot resist love. Anywhere he sees a pretty girl, he falls in love and although he knows it is a form of madness, he cannot help it. To some degree his lighter side is evident in Love and Peace where he advises others who are battle‐crazy to go off and fight, he intends to drink wine, dance and fall in love. There is humour too in Gone to Clitumnus where Propertius sends up the country life as unbearably dull. He intends to follow Cynthia and go hunting (for birds and hares, not anything scary) which is a laugh at himself as a city dweller.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -16664,10 +17484,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t7iva", topicId: "classical-studies-legacy-7", conceptId: "reading-poems-horace-course-opinion-his",
     section: "Topic 7(iv)", questionRef: "2020 HL Topic 7(iv) Q(a)",
     questionText: "From your reading of the poems by Horace on your course, what, in your opinion, is his attitude to death?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Horace thinks about death a good deal. He constantly reminds us that it awaits us all and that it cannot be avoided or even postponed. We will have died, our goods cannot come with us and our heirs will not grieve for long. Our expensive wine will be spilt on the marble floor. When we reach the Underworld, our pedigree, good character or eloquence will not make any difference. It doesn’t matter, which gods we worship, it is inevitable and will happen. When it happens, no one can buy even an extra minute. Even Diana or Theseus could not bring back their loved ones from the dead. This day’s thine own, the next may be denied, To‐morrow and her works defy. Gather Ye Rosebuds and Enjoy the Present Hour are the poems featuring the theme that death is certain, so we might as well enjoy today. One of the pieces of advice that he gives is to stop hoarding for the future as in We All Must Die, Ode to Spring and Enjoy Your Possessions…. as it is pointless. We should therefore enjoy each day and make the most of friends, wine and what we own. Horace’s view of the afterlife is a gloomy one. There is no sense of there being any happiness in the underworld.\n\nThree developed points. (9, 8, 8.) (25)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Horace thinks about death a good deal. He constantly reminds us that it awaits us all and that it cannot be avoided or even postponed. We will have died, our goods cannot come with us and our heirs will not grieve for long. Our expensive wine will be spilt on the marble floor. When we reach the Underworld, our pedigree, good character or eloquence will not make any difference. It doesn’t matter, which gods we worship, it is inevitable and will happen. When it happens, no one can buy even an extra minute. Even Diana or Theseus could not bring back their loved ones from the dead. This day’s thine own, the next may be denied, To‐morrow and her works defy. Gather Ye Rosebuds and Enjoy the Present Hour are the poems featuring the theme that death is certain, so we might as well enjoy today. One of the pieces of advice that he gives is to stop hoarding for the future as in We All Must Die, Ode to Spring and Enjoy Your Possessions…. as it is pointless. We should therefore enjoy each day and make the most of friends, wine and what we own. Horace’s view of the afterlife is a gloomy one. There is no sense of there being any happiness in the underworld.\n\nThree developed points. (9, 8, 8.) (25)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16678,10 +17497,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t7ivb", topicId: "classical-studies-legacy-7", conceptId: "does-horace-seem-like-person-who",
     section: "Topic 7(iv)", questionRef: "2020 HL Topic 7(iv) Q(b)",
     questionText: "Does Horace seem like a person who enjoyed life? Explain your answer with reference to the prescribed poems.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Despite his preoccupation with death, Horace certainly comes across as a person who knows how to enjoy life. Indeed, the two aspects of his philosophy are linked. “Thou wast not meant for aye” so you might as well enjoy life to the full. It is clear from his poems that he loves his friends very much and enjoys good company, and flirting. “Be wise! Drink free!” and “lay hold upon the present hour and snatch the pleasures passing by.” He does not believe that dwelling on the future is any good and sings the praises of simple pleasures, a sunny day by a river, sitting with friends by a warm fire. “Long as I live, I shall prefer a gay, good‐natured, easy friend to every blessing Heaven can send”. The very ephemeral nature of life’s pleasures seems to give him more reason to enjoy them. His great appreciation of the beauty of nature is evident in his poems and his good humour, including his ability to laugh at himself is clear in The Bore and Journey to Brundisium.\n\nThree developed points. (9, 8, 8.) (25)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Despite his preoccupation with death, Horace certainly comes across as a person who knows how to enjoy life. Indeed, the two aspects of his philosophy are linked. “Thou wast not meant for aye” so you might as well enjoy life to the full. It is clear from his poems that he loves his friends very much and enjoys good company, and flirting. “Be wise! Drink free!” and “lay hold upon the present hour and snatch the pleasures passing by.” He does not believe that dwelling on the future is any good and sings the praises of simple pleasures, a sunny day by a river, sitting with friends by a warm fire. “Long as I live, I shall prefer a gay, good‐natured, easy friend to every blessing Heaven can send”. The very ephemeral nature of life’s pleasures seems to give him more reason to enjoy them. His great appreciation of the beauty of nature is evident in his poems and his good humour, including his ability to laugh at himself is clear in The Bore and Journey to Brundisium.\n\nThree developed points. (9, 8, 8.) (25)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -16729,10 +17547,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(i)", questionRef: "2020 HL Topic 8(i) Q(b)",
     stem: "(a) Identify the type of vase shown in Photograph A on Paper X and say what it was used for.",
     questionText: "Describe the scenes depicted on the vase.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The scene shown is the prothesis (or lying in state), probably of a noble figure. There is a funeral procession with the dead person lying on a bier; mourners with their arms raised; horse‐drawn chariots and their charioteers; armed warriors and animals along with geometric patterns.\n\nA brief description of the scenes. (7, 7, 6.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The scene shown is the prothesis (or lying in state), probably of a noble figure. There is a funeral procession with the dead person lying on a bier; mourners with their arms raised; horse‐drawn chariots and their charioteers; armed warriors and animals along with geometric patterns.\n\nA brief description of the scenes. (7, 7, 6.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16766,10 +17583,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(i)", questionRef: "2020 HL Topic 8(i) Q(c)",
     stem: "(a) Identify the type of vase shown in Photograph A on Paper X and say what it was used for.",
     questionText: "To which period of vase painting does it belong? Give reasons for your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "It belongs to the Geometric Period (nineth and eighth Century BC). The typical features include: a profusion of geometric ornament (including meander, chequerboard, stripes and other patterns) arranged in tiers; stylised animal and human figures in silhouette (very two‐dimensional), heads in profile with a dot for the eye; glazed with a dark brown wash. All of these features, along with the shape and size of the vessel, are typical of the period.\n\nTwo explained reasons. (10, 10.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "It belongs to the Geometric Period (nineth and eighth Century BC). The typical features include: a profusion of geometric ornament (including meander, chequerboard, stripes and other patterns) arranged in tiers; stylised animal and human figures in silhouette (very two‐dimensional), heads in profile with a dot for the eye; glazed with a dark brown wash. All of these features, along with the shape and size of the vessel, are typical of the period.\n\nTwo explained reasons. (10, 10.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -16849,10 +17665,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(ii)", questionRef: "2020 HL Topic 8(ii) Q(b)",
     stem: "Photograph B on Paper X shows the reconstruction of a famous building in Athens. Photograph C shows the building’s floor plan.",
     questionText: "Describe the design and decoration of the building using the correct architectural terms.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The design of the building is unique in that it is built on three levels and has two porches. On the east side is a portico of 6 Ionic columns, a very tall Ionic porch with elegant columns on the north side, and a porch with 6 karyatids on a low wall instead of columns on the south side. On the west side, there is a high wall with engaged columns above. The central chamber was divided lengthways into two rooms. There were windows on the east and west sides. The north porch probably contained the spot where Poseidon’s trident was supposed to have landed. There is an unusual feature in the frieze which is made of white marble figures attached to a background of black marble. The decorative features are remarkable in their delicacy especially the guilloche patterns on the column bases in the north porch and the necking decoration on the column capitals. The north porch has a very decorative doorway as well as an ornate coffered ceiling.\n\nA description to include both elements of the design and decoration. (10, 10, 10) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The design of the building is unique in that it is built on three levels and has two porches. On the east side is a portico of 6 Ionic columns, a very tall Ionic porch with elegant columns on the north side, and a porch with 6 karyatids on a low wall instead of columns on the south side. On the west side, there is a high wall with engaged columns above. The central chamber was divided lengthways into two rooms. There were windows on the east and west sides. The north porch probably contained the spot where Poseidon’s trident was supposed to have landed. There is an unusual feature in the frieze which is made of white marble figures attached to a background of black marble. The decorative features are remarkable in their delicacy especially the guilloche patterns on the column bases in the north porch and the necking decoration on the column capitals. The north porch has a very decorative doorway as well as an ornate coffered ceiling.\n\nA description to include both elements of the design and decoration. (10, 10, 10) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17066,10 +17881,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(iii)", questionRef: "2020 HL Topic 8(iii) Q(d)",
     stem: "Photographs D and E on Paper X show two relief sculptures.",
     questionText: "Describe the developments in sculpture which have occurred between Photograph D and Photograph E.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The main developments here concern the depiction of the human form and the rendering of drapery. In D the figure of Europa, shown in bas or low relief, is quite stylized. She is almost cartoon‐like, sitting in a three quarters position with her head in profile, one hand on the bull’s head, the other resting on its haunch. Her face is not realistic, a very generic profile and her legs are barely indicated under the drapery. Her hair is highly stylized, with curls in a pattern across her forehead and a big plait straight out from her head, down her back. In Photograph E, the figure of Asclepius from the 4th century is shown in a similar pose, but there the similarity ends. He is rendered in high relief. His languid figure looks very lifelike, even down to the little folds in his belly. His legs are clearly delineated and there is wonderful detail on the sandal straps at his crossed ankles. One of the most dramatic developments is in the rendering of his clothing. His robe falls in a dramatic swathe below his right side and is pulled tight across his lap, tucked up between his knees in a naturalistic way. His face is also quite generic, but not stylized, with hair and beard in realistic waves. The execution of anatomy, drapery, posture, hair and the face has all become far more natural and realistic.\n\nA description of three developments. (7, 7, 6.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The main developments here concern the depiction of the human form and the rendering of drapery. In D the figure of Europa, shown in bas or low relief, is quite stylized. She is almost cartoon‐like, sitting in a three quarters position with her head in profile, one hand on the bull’s head, the other resting on its haunch. Her face is not realistic, a very generic profile and her legs are barely indicated under the drapery. Her hair is highly stylized, with curls in a pattern across her forehead and a big plait straight out from her head, down her back. In Photograph E, the figure of Asclepius from the 4th century is shown in a similar pose, but there the similarity ends. He is rendered in high relief. His languid figure looks very lifelike, even down to the little folds in his belly. His legs are clearly delineated and there is wonderful detail on the sandal straps at his crossed ankles. One of the most dramatic developments is in the rendering of his clothing. His robe falls in a dramatic swathe below his right side and is pulled tight across his lap, tucked up between his knees in a naturalistic way. His face is also quite generic, but not stylized, with hair and beard in realistic waves. The execution of anatomy, drapery, posture, hair and the face has all become far more natural and realistic.\n\nA description of three developments. (7, 7, 6.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17184,10 +17998,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(iv)", questionRef: "2020 HL Topic 8(iv) Q(c)",
     stem: "Photograph F on Paper X shows a sculpture from the Hellenistic period.",
     questionText: "Explain how this sculpture is typical of the Hellenistic period.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "This sculpture is typical of the Hellenistic style in many ways. Firstly, its subject matter is novel. These figures are not Greek, which is indicated by the hairstyles and by the clothing of the dead woman. Secondly, the sheer drama of the subject matter is very Hellenistic. This is the very moment that the husband has killed his wife, as we look, her dead weight is slipping from his grasp, in contrast he is full of life and vigour, striding forward as he looks back at the approaching enemy. But, of course just at this moment, his sword has pierced the skin of his chest and is about to plunge into his heart. The Pergamene School of sculpture was all about high drama and tension, you could not find a better example of that than in this piece. The contrast between the taut, muscular, straining body of the man, with every muscle and vein standing out and the limp, lifeless body of his wife with her swooning drapery could not be greater. It is a thoroughly Hellenistic piece of work, with the depiction of human anatomy in extremis and full of high drama and emotion.\n\nThree points of explanation. (9, 8, 8.) (25)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "This sculpture is typical of the Hellenistic style in many ways. Firstly, its subject matter is novel. These figures are not Greek, which is indicated by the hairstyles and by the clothing of the dead woman. Secondly, the sheer drama of the subject matter is very Hellenistic. This is the very moment that the husband has killed his wife, as we look, her dead weight is slipping from his grasp, in contrast he is full of life and vigour, striding forward as he looks back at the approaching enemy. But, of course just at this moment, his sword has pierced the skin of his chest and is about to plunge into his heart. The Pergamene School of sculpture was all about high drama and tension, you could not find a better example of that than in this piece. The contrast between the taut, muscular, straining body of the man, with every muscle and vein standing out and the limp, lifeless body of his wife with her swooning drapery could not be greater. It is a thoroughly Hellenistic piece of work, with the depiction of human anatomy in extremis and full of high drama and emotion.\n\nThree points of explanation. (9, 8, 8.) (25)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17221,10 +18034,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(iv)", questionRef: "2020 HL Topic 8(iv) Q(d)",
     stem: "Photograph F on Paper X shows a sculpture from the Hellenistic period.",
     questionText: "Do you prefer the Classical or Hellenistic style of sculpture? Give reasons for your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates may choose either one. Either way they should be able to give one or two examples to illustrate their points. If Classical, they might mention the purity, restraint and the elegance of Classical sculpture. They might prefer the calm elegance, the perfection of proportions and the simplicity of much of it. If Hellenistic, candidates may prefer the power and drama of much Hellenistic sculpture with its vivid storytelling, its turbulent and exciting quality and its powerful depiction of the human form at moments of high tension and emotional extremes.\n\nTwo reasons. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Candidates may choose either one. Either way they should be able to give one or two examples to illustrate their points. If Classical, they might mention the purity, restraint and the elegance of Classical sculpture. They might prefer the calm elegance, the perfection of proportions and the simplicity of much of it. If Hellenistic, candidates may prefer the power and drama of much Hellenistic sculpture with its vivid storytelling, its turbulent and exciting quality and its powerful depiction of the human form at moments of high tension and emotional extremes.\n\nTwo reasons. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17257,10 +18069,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t9ia", topicId: "classical-studies-legacy-9", conceptId: "simile-cave-plato-republic",
     section: "Topic 9(i)", questionRef: "2020 HL Topic 9(i) Q(a)",
     questionText: "Outline the Simile of the Cave in Plato’s Republic.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The simile of the cave involves Socrates explaining to Glaucon the image of a cave full of people chained to the wall and facing away from the entrance. There is a fire behind them and therefore shadows on the wall. So, they assign names to the shadows on the wall, which are all of the world they can see. Therefore, they assign great importance to the shadows and their analysis. This is as close to reality as they get. The philosopher is the man who is freed from the cave, he therefore can see that the shadows are not reality, that there is more outside, even though he often reaches this awareness with difficulty (blinded by the light and drawn back to what he has always thought was reality). But eventually he realises that the sun is the source of all light. The philosopher returns to the cave with the news that there is a reality outside that the prisoners have not seen. They, of course, are sceptical about his new “reality” and turn on him.\n\nA coherent account of the simile. (10, 10, 10) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The simile of the cave involves Socrates explaining to Glaucon the image of a cave full of people chained to the wall and facing away from the entrance. There is a fire behind them and therefore shadows on the wall. So, they assign names to the shadows on the wall, which are all of the world they can see. Therefore, they assign great importance to the shadows and their analysis. This is as close to reality as they get. The philosopher is the man who is freed from the cave, he therefore can see that the shadows are not reality, that there is more outside, even though he often reaches this awareness with difficulty (blinded by the light and drawn back to what he has always thought was reality). But eventually he realises that the sun is the source of all light. The philosopher returns to the cave with the news that there is a reality outside that the prisoners have not seen. They, of course, are sceptical about his new “reality” and turn on him.\n\nA coherent account of the simile. (10, 10, 10) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -17272,25 +18083,119 @@ export const CARDS: SecCard[] = [
     section: "Topic 9(i)", questionRef: "2020 HL Topic 9(i) Q(b)",
     stem: "(a) Outline the Simile of the Cave in Plato’s Republic.",
     questionText: "What, in your opinion, is the meaning of the simile?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The philosopher must free himself from the cave, no matter how difficult this journey to the truth is. He must try to enlighten his fellow men as to the truth, even though it will not enrich him or make him at all popular. He must try to draw the “prisoners” away from false reality (shadows) to the real truth (the sun).\n\nOpinion to be supported by two points. (10, 10.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The philosopher must free himself from the cave, no matter how difficult this journey to the truth is. He must try to enlighten his fellow men as to the truth, even though it will not enrich him or make him at all popular. He must try to draw the “prisoners” away from false reality (shadows) to the real truth (the sun).\n\nOpinion to be supported by two points. (10, 10.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2020, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2020 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2020 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2020-hl-t9ii", topicId: "classical-studies-legacy-9", conceptId: "reading-plutarch-life-dion-impression-character",
     section: "Topic 9(ii)", questionRef: "2020 HL Topic 9(ii)",
     questionText: "From your reading of Plutarch’s Life of Dion, what is your impression of the character of Plato?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Firstly, it is obvious that Plato was very idealistic and perhaps naïve in his aspiration to apply his philosophical principles in a real ruler of a state. Also, one could argue that he is to be admired for wishing to put into action the theories in which he strongly believed. On his first visit to Syracuse, Plato felt that it was now or never that he might achieve what he wished because his friend, Dion was there and Dion, along with other friends, had urged him to visit to try to inculcate a philosophical view in the ruler of Syracuse. He felt that it was a unique opportunity to put his ideas into practice and feared being a man of words and no actions. He felt that this trip offered him a chance of having more self‐respect which concerned him deeply. He also worried that Dion, who was his friend, was in danger and might need help. On his second visit, Dionysius assured Plato that, if he arrived, Dion’s affairs would be settled satisfactorily, whereas, if he did not they might not. He was a good friend and was prepared to put himself at risk out of loyalty. Plato seems to have been quite naïve in his aspirations for influencing Dionysus to rule as a philosopher king. He did influence Dionysus to some degree, but the two men quarrelled when Dionysius was insulted by what he had to say about tyranny. His close friendship with Dionysus’s brother‐in‐law, Dion complicated matters. Dionysus did not trust Dion. Indeed, he tried to have Plato assassinated, which did not happen, though he was sold as a slave in Athens. When he returned to Syracuse for the second time, he tried to instruct Dionysius II in philosophy. The young king had a wild lifestyle and was not much given to a philosophical turn of mind. But Plato seems to have had some success in firing him with great ideas, at least initially. But enemies of Plato poisoned the young tyrant’s mind against him and he exiled Plato’s friend Dion. Plato intervened on Dion’s behalf and got himself into trouble. He demanded his friend’s recall, but this did not happen. Furthermore, Plato was not allowed to leave Sicily for some time. Eventually after a while back at his Academy in Athens, Plato was persuaded to return by Dionysius on the basis that his presence might help to sort out Dion’s affairs, but it did not. Dion was never allowed to return by Dionysius, and his property was confiscated. Again, Plato was not allowed to leave until Archytas intervened and he left. Later, Dionysius captured the town of Syracuse, but was killed in a plot. All of this was far from the lofty ambitions of the ideal state which Plato had hoped to bring to fruition in Syracuse when he first visited there but in terms of his character, it reveals a somewhat idealistic and even innocent man with very noble impulses and a great deal of loyalty. He lacked the hard‐nosed realism that might have served him in the arena of politics.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Firstly, it is obvious that Plato was very idealistic and perhaps naïve in his aspiration to apply his philosophical principles in a real ruler of a state. Also, one could argue that he is to be admired for wishing to put into action the theories in which he strongly believed. On his first visit to Syracuse, Plato felt that it was now or never that he might achieve what he wished because his friend, Dion was there and Dion, along with other friends, had urged him to visit to try to inculcate a philosophical view in the ruler of Syracuse. He felt that it was a unique opportunity to put his ideas into practice and feared being a man of words and no actions. He felt that this trip offered him a chance of having more self‐respect which concerned him deeply. He also worried that Dion, who was his friend, was in danger and might need help. On his second visit, Dionysius assured Plato that, if he arrived, Dion’s affairs would be settled satisfactorily, whereas, if he did not they might not. He was a good friend and was prepared to put himself at risk out of loyalty. Plato seems to have been quite naïve in his aspirations for influencing Dionysus to rule as a philosopher king. He did influence Dionysus to some degree, but the two men quarrelled when Dionysius was insulted by what he had to say about tyranny. His close friendship with Dionysus’s brother‐in‐law, Dion complicated matters. Dionysus did not trust Dion. Indeed, he tried to have Plato assassinated, which did not happen, though he was sold as a slave in Athens. When he returned to Syracuse for the second time, he tried to instruct Dionysius II in philosophy. The young king had a wild lifestyle and was not much given to a philosophical turn of mind. But Plato seems to have had some success in firing him with great ideas, at least initially. But enemies of Plato poisoned the young tyrant’s mind against him and he exiled Plato’s friend Dion. Plato intervened on Dion’s behalf and got himself into trouble. He demanded his friend’s recall, but this did not happen. Furthermore, Plato was not allowed to leave Sicily for some time. Eventually after a while back at his Academy in Athens, Plato was persuaded to return by Dionysius on the basis that his presence might help to sort out Dion’s affairs, but it did not. Dion was never allowed to return by Dionysius, and his property was confiscated. Again, Plato was not allowed to leave until Archytas intervened and he left. Later, Dionysius captured the town of Syracuse, but was killed in a plot. All of this was far from the lofty ambitions of the ideal state which Plato had hoped to bring to fruition in Syracuse when he first visited there but in terms of his character, it reveals a somewhat idealistic and even innocent man with very noble impulses and a great deal of loyalty. He lacked the hard‐nosed realism that might have served him in the arena of politics.\n\nEngagement: 20, Development: 20, Overall Evaluation: 10. (50)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -17300,10 +18205,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t9iiia", topicId: "classical-studies-legacy-9", conceptId: "does-socrates-justify-equal-treatment-men",
     section: "Topic 9(iii)", questionRef: "2020 HL Topic 9(iii) Q(a)",
     questionText: "How does Socrates justify the equal treatment of men and women in his ideal state?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Socrates states that the only really important difference between men and women is that men beget children and women bear them. Thus, he says, there is no real reason why they cannot be fully educated, contribute to the state in the same way and generally do the same jobs. He bases his argument on the observation of guard dogs who can be both male and female. Difference in gender does not affect their performance of the job. Likewise, bald and long‐haired men do not perform tasks noticeably differently. The main difference, he maintains, is in how they are educated and trained.\n\nThree points. (9, 8, 8.) (25)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Socrates states that the only really important difference between men and women is that men beget children and women bear them. Thus, he says, there is no real reason why they cannot be fully educated, contribute to the state in the same way and generally do the same jobs. He bases his argument on the observation of guard dogs who can be both male and female. Difference in gender does not affect their performance of the job. Likewise, bald and long‐haired men do not perform tasks noticeably differently. The main difference, he maintains, is in how they are educated and trained.\n\nThree points. (9, 8, 8.) (25)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -17315,10 +18219,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 9(iii)", questionRef: "2020 HL Topic 9(iii) Q(b)",
     stem: "(a) How does Socrates justify the equal treatment of men and women in his ideal state?",
     questionText: "Does Socrates think that men and women are equal in every respect? Explain your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "No, Socrates does not believe that they are equal in every respect. He does say that in general, men will perform duties better than women do. He seems to accept that within each category, men are superior to women and he does also mention the superior physical strength of men. So full equality in every way is not suggested here.\n\nTwo points of explanation. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "No, Socrates does not believe that they are equal in every respect. He does say that in general, men will perform duties better than women do. He seems to accept that within each category, men are superior to women and he does also mention the superior physical strength of men. So full equality in every way is not suggested here.\n\nTwo points of explanation. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -17344,10 +18247,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2020-hl-t9iva", topicId: "classical-studies-legacy-9", conceptId: "socrates-views-importance-physical-education-his",
     section: "Topic 9(iv)", questionRef: "2020 HL Topic 9(iv) Q(a)",
     questionText: "Outline Socrates’ views on the importance of physical education in his ideal state.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Physical education is seen as essential for the development of balanced people. The mind is more important than the body, but when it is properly trained, physical training will follow naturally. It will result in discipline and resilience. Drunkenness (and girlfriends and the wrong kinds of music) will be avoided. Men will be fitter, more energetic and alert. Guardians should not train like ordinary athletes. A better‐adjusted training regime is needed for soldier‐athletes to make them watchful, observant, healthy and able to endure the inevitable changes of diet and temperature on campaign. There is a big emphasis on training for war. Socrates urges people to look after their health. He warns against the idle life. Socrates sees the intellectual and moral development of the individual as paramount and physical education must contribute to it. He is keenly aware of the dangers of an education which is devoted exclusively to sports – it produces people who are dull and philistine, uncivilised and rough. Likewise, he warns against a purely literary training because it makes men soft, over‐sensitive and ineffective. There must be a balance, “the perfect blend of the physical and intellectual sides of education”.\n\nThree points. (10, 10, 10.) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Physical education is seen as essential for the development of balanced people. The mind is more important than the body, but when it is properly trained, physical training will follow naturally. It will result in discipline and resilience. Drunkenness (and girlfriends and the wrong kinds of music) will be avoided. Men will be fitter, more energetic and alert. Guardians should not train like ordinary athletes. A better‐adjusted training regime is needed for soldier‐athletes to make them watchful, observant, healthy and able to endure the inevitable changes of diet and temperature on campaign. There is a big emphasis on training for war. Socrates urges people to look after their health. He warns against the idle life. Socrates sees the intellectual and moral development of the individual as paramount and physical education must contribute to it. He is keenly aware of the dangers of an education which is devoted exclusively to sports – it produces people who are dull and philistine, uncivilised and rough. Likewise, he warns against a purely literary training because it makes men soft, over‐sensitive and ineffective. There must be a balance, “the perfect blend of the physical and intellectual sides of education”.\n\nThree points. (10, 10, 10.) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -17359,10 +18261,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 9(iv)", questionRef: "2020 HL Topic 9(iv) Q(b)",
     stem: "(a) Outline Socrates’ views on the importance of physical education in his ideal state.",
     questionText: "What types of food does Socrates recommend for those in training?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Food should be supplied by the other, lower classes to the Guardians who should not have to waste their time on supplying it. They should eat together in barracks or messes, there should always be enough, but not too much of it. Drunkeness is out completely. Roasted meat is best and there should not be any luxuries such as seasoning or fancy foods. Plain food is best for the body but filling our bodies with gases and fluids, like a stagnant pool, drives the medical profession to invent names for our diseases like flatulence and catarrh.\n\nTwo points. (5, 5.) (10)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Food should be supplied by the other, lower classes to the Guardians who should not have to waste their time on supplying it. They should eat together in barracks or messes, there should always be enough, but not too much of it. Drunkeness is out completely. Roasted meat is best and there should not be any luxuries such as seasoning or fancy foods. Plain food is best for the body but filling our bodies with gases and fluids, like a stagnant pool, drives the medical profession to invent names for our diseases like flatulence and catarrh.\n\nTwo points. (5, 5.) (10)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -17374,10 +18275,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 9(iv)", questionRef: "2020 HL Topic 9(iv) Q(c)",
     stem: "(a) Outline Socrates’ views on the importance of physical education in his ideal state.",
     questionText: "Do you think that Socrates’ views on physical education have any relevance in today’s world? Give reasons for your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates may argue either way for the relevance of Socrates’ ideas on physical education today. They will probably make the point that his notion of a healthy mind in a healthy body is still strongly held today and that, if anything, in recent times even more scientific connections have been made between physical health and mental health. The cult of the gym in the 21st century is very much in tune with a lot of what he has to say about physical fitness.\n\nTwo explained reasons. (5, 5.) (10)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Candidates may argue either way for the relevance of Socrates’ ideas on physical education today. They will probably make the point that his notion of a healthy mind in a healthy body is still strongly held today and that, if anything, in recent times even more scientific connections have been made between physical health and mental health. The cult of the gym in the 21st century is very much in tune with a lot of what he has to say about physical fitness.\n\nTwo explained reasons. (5, 5.) (10)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -17429,10 +18329,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(i)", questionRef: "2020 HL Topic 10(i) Q(b)",
     stem: "Photograph G on Paper X shows the plan of Lepcis Magna in North Africa.",
     questionText: "Use this plan to trace the development of Lepcis Magna from the time of the Emperor Augustus to the reign of Septimius Severus.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The city of Lepcis Magna in modern day Libya was built on a Phoenician settlement at the time of Augustus in a chessboard pattern. The forum lay at the base of the promontory and the basilica was beside it on one side and three temples on the other, the central one dedicated to Jupiter and Augustus. South west of this was the market and the theatre both built by the same benefactor. The market is splendid with two circular halls and the stones with the standard measures inscribed on them. The later part of the city is further south in line with the bending main road (cardo). The insulae are elongated here to fit the site. Tacitus says there were fortifications here in 69 AD. In 109 AD the city received the rank of colonia and shortly afterwards, under Hadrian got a huge bath building. But the greatest of its buildings date from the reign of Septimius Severus who came from here. There was a new colonnaded street built near the baths, a magnificent new forum and basilica which are outstanding. The forum is enormous (1,000 X 600 ft.) surrounded with colonnades and arches springing from eastern style leafy capitals. The basilica had three aisles with an apse at each end, over 100 ft. high. Its columns were of red Egyptian granite and green Euboean marble with pilasters of white marble decorated with carvings of Heracles and Dionysus. Caracalla completed the building. Severus’s reign also saw the addition of a highly decorative four‐way monumental arch at the meeting of the cardo and the decumanus.\n\nTreat three stages of the town’s development. (10, 10, 10.) (30)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The city of Lepcis Magna in modern day Libya was built on a Phoenician settlement at the time of Augustus in a chessboard pattern. The forum lay at the base of the promontory and the basilica was beside it on one side and three temples on the other, the central one dedicated to Jupiter and Augustus. South west of this was the market and the theatre both built by the same benefactor. The market is splendid with two circular halls and the stones with the standard measures inscribed on them. The later part of the city is further south in line with the bending main road (cardo). The insulae are elongated here to fit the site. Tacitus says there were fortifications here in 69 AD. In 109 AD the city received the rank of colonia and shortly afterwards, under Hadrian got a huge bath building. But the greatest of its buildings date from the reign of Septimius Severus who came from here. There was a new colonnaded street built near the baths, a magnificent new forum and basilica which are outstanding. The forum is enormous (1,000 X 600 ft.) surrounded with colonnades and arches springing from eastern style leafy capitals. The basilica had three aisles with an apse at each end, over 100 ft. high. Its columns were of red Egyptian granite and green Euboean marble with pilasters of white marble decorated with carvings of Heracles and Dionysus. Caracalla completed the building. Severus’s reign also saw the addition of a highly decorative four‐way monumental arch at the meeting of the cardo and the decumanus.\n\nTreat three stages of the town’s development. (10, 10, 10.) (30)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17538,10 +18437,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(ii)", questionRef: "2020 HL Topic 10(ii) Q(b)",
     stem: "Photograph H on Paper X shows the reconstructed interior of the Basilica Nova in Rome.",
     questionText: "Give a full description of the Basilica Nova.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The Basilica Nova is in the Roman Forum. It was started by the emperor Maxentius and finished, sometime after 313 A.D. by Constantine. The three enormous cross vaults of the nave rise to 114 feet (almost 35 metres). The side aisles consist of three arched bays. At the western end there is an apse (rounded end), at the east end there is an entrance hall with five doorways. It was roofed with bronze tiles. It had a magnificent interior: Its floors and walls were decorated with mosaics of multi‐ coloured marble. The ceiling featured octagonal coffers and the many windows allowed the whole space to glow with “kaleidescopic light”. Constantine added another apse on the north side and another entrance on the south side.\n\nA full description. (9, 8, 8.) (25)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The Basilica Nova is in the Roman Forum. It was started by the emperor Maxentius and finished, sometime after 313 A.D. by Constantine. The three enormous cross vaults of the nave rise to 114 feet (almost 35 metres). The side aisles consist of three arched bays. At the western end there is an apse (rounded end), at the east end there is an entrance hall with five doorways. It was roofed with bronze tiles. It had a magnificent interior: Its floors and walls were decorated with mosaics of multi‐ coloured marble. The ceiling featured octagonal coffers and the many windows allowed the whole space to glow with “kaleidescopic light”. Constantine added another apse on the north side and another entrance on the south side.\n\nA full description. (9, 8, 8.) (25)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17649,10 +18547,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iii)", questionRef: "2020 HL Topic 10(iii) Q(a)",
     stem: "Photograph I on Paper X shows a wall painting from Pompeii.",
     questionText: "Describe what is going on in this painting.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "In this painting the central event is four Trojans, highlighted in bright colour, dragging the massive wooden horse of the Greeks into the town, thus ensuring Troy’s destruction. The focus is on them as they haul the great weight of the horse. Children dance about in celebration. The soldiers stand still holding banners or weapons in the distance. Other Trojans are looking on, more obscure in the background. There is a lone figure running towards the horse and on the left, Cassandra rushes in from the battlements to warn them. The gods (Minerva and Neptune) watch from a height on the left of the painting, waiting for the city to be destroyed.\n\nA description of what is going on. (5, 5, 5.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "In this painting the central event is four Trojans, highlighted in bright colour, dragging the massive wooden horse of the Greeks into the town, thus ensuring Troy’s destruction. The focus is on them as they haul the great weight of the horse. Children dance about in celebration. The soldiers stand still holding banners or weapons in the distance. Other Trojans are looking on, more obscure in the background. There is a lone figure running towards the horse and on the left, Cassandra rushes in from the battlements to warn them. The gods (Minerva and Neptune) watch from a height on the left of the painting, waiting for the city to be destroyed.\n\nA description of what is going on. (5, 5, 5.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-3","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17686,10 +18583,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iii)", questionRef: "2020 HL Topic 10(iii) Q(b)",
     stem: "Photograph I on Paper X shows a wall painting from Pompeii.",
     questionText: "Discuss Wheeler’s comment that, “the scene is little more than a sketch, but it vividly displays the episode.”",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The artist conveys the drama of the scene in several ways, through what is a very fresh, spontaneous, quite simple looking painting. Firstly, the almost impressionistic brushstrokes are very vigorous and lively with a great sense of motion and energy in their simplicity. The leaning Trojan figures are impressive, conveying the slog involved in hauling the horse. The splayed legs of the horse imply it is heavy with the weight of Greeks. The strong diagonals are dramatic, especially the men dragging the horse, highlighted in the foreground. The use of light and shade, while uncomplicated is very striking and doom‐laden. The stillness of the soldiers in the background suggests they believe the conflict is over and makes a great contrast with the urgency of the running figure (possibly Laocoon) warning of doom. There is the suggestion too that the gods watch the unfolding drama, powerless to prevent the impending fate of Troy, or even relishing it. You could speculate that one of the figures sitting to our left in the foreground is a smug Sinon observing as his schemes have the desired effect. Although it is little more than a sketch the painting captures all the main elements and characters in Troy’s fall.\n\nA discussion to include three elements of the painting. (9, 8, 8.) (25)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The artist conveys the drama of the scene in several ways, through what is a very fresh, spontaneous, quite simple looking painting. Firstly, the almost impressionistic brushstrokes are very vigorous and lively with a great sense of motion and energy in their simplicity. The leaning Trojan figures are impressive, conveying the slog involved in hauling the horse. The splayed legs of the horse imply it is heavy with the weight of Greeks. The strong diagonals are dramatic, especially the men dragging the horse, highlighted in the foreground. The use of light and shade, while uncomplicated is very striking and doom‐laden. The stillness of the soldiers in the background suggests they believe the conflict is over and makes a great contrast with the urgency of the running figure (possibly Laocoon) warning of doom. There is the suggestion too that the gods watch the unfolding drama, powerless to prevent the impending fate of Troy, or even relishing it. You could speculate that one of the figures sitting to our left in the foreground is a smug Sinon observing as his schemes have the desired effect. Although it is little more than a sketch the painting captures all the main elements and characters in Troy’s fall.\n\nA discussion to include three elements of the painting. (9, 8, 8.) (25)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17759,10 +18655,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iv)", questionRef: "2020 HL Topic 10(iv) Q(a)",
     stem: "Photograph J on Paper X shows a relief from the Ara Pacis of Augustus in Rome. (13 BC) Photograph K on Paper X shows a relief from the Arch of Septimius Severus in Lepcis Magna. (200 AD)",
     questionText: "In what ways is the Ara Pacis relief more naturalistic than the scene from the Arch of Septimius Severus?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The main point of difference here is the stiff formality of the Septimius relief compared to the relaxed nature of the Ara Pacis. The figures in the Ara Pacis relief are standing in poses which are very naturalistic and subtly different. They are facing slightly different directions. Their togas are varied in the way they are swathed aroung the bodies and the faces are extremely individual and distinctive. The Septimius Severus panel figures are almost lifeless and without variety. The poses are artificial, and the drapery folds are quite stylized. The Ara Pacis gives each character his individual personality.\n\nTwo developed points. (10, 10.) (20)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The main point of difference here is the stiff formality of the Septimius relief compared to the relaxed nature of the Ara Pacis. The figures in the Ara Pacis relief are standing in poses which are very naturalistic and subtly different. They are facing slightly different directions. Their togas are varied in the way they are swathed aroung the bodies and the faces are extremely individual and distinctive. The Septimius Severus panel figures are almost lifeless and without variety. The poses are artificial, and the drapery folds are quite stylized. The Ara Pacis gives each character his individual personality.\n\nTwo developed points. (10, 10.) (20)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17805,10 +18700,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iv)", questionRef: "2020 HL Topic 10(iv) Q(b)",
     stem: "Photograph K on Paper X shows a relief from the Arch of Septimius Severus in Lepcis Magna. (200 AD)",
     questionText: "Comment on the attempt at perspective in the relief from the Arch of Septimius Severus.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "There is no coherent perspective in this relief of Septimius. Candidates may point to extraordinary position of the chariot (so high up) and horses (which do not seem to be connected with the chariot) and to the way in which figures are placed more or less on top of one another.\n\nComment to include two references. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "There is no coherent perspective in this relief of Septimius. Candidates may point to extraordinary position of the chariot (so high up) and horses (which do not seem to be connected with the chariot) and to the way in which figures are placed more or less on top of one another.\n\nComment to include two references. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17842,10 +18736,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iv)", questionRef: "2020 HL Topic 10(iv) Q(c)",
     stem: "Photograph J on Paper X shows a relief from the Ara Pacis of Augustus in Rome. (13 BC) Photograph K on Paper X shows a relief from the Arch of Septimius Severus in Lepcis Magna. (200 AD)",
     questionText: "What do these sculptures reveal about the difference in the way the Emperor is portrayed between the time of Augustus and the time of Septimius Severus?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The best answers will show an understanding of how the portrayal of the emperor Augustus underlines his wish to be treated as ‘first among equals’. It is impossible to pick out one figure from this group who is an obvious leader. He is not marked out from the other figures in any way. In contrast, Septimius is the centre of the relief. He faces the viewer directly in the middle of the chariot. His head dress means that he is above all the other figures in the relief. It is clear that the cult of the emperor has changed and grown dramatically. Augustus as the first emperor was at pains to convey his humility and wanted to come across as “primus inter pares”. Severus, however, was cultivating the cult of personality of the emperor which is clear in these two panels.\n\nTwo points. (8, 7.) (15)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The best answers will show an understanding of how the portrayal of the emperor Augustus underlines his wish to be treated as ‘first among equals’. It is impossible to pick out one figure from this group who is an obvious leader. He is not marked out from the other figures in any way. In contrast, Septimius is the centre of the relief. He faces the viewer directly in the middle of the chariot. His head dress means that he is above all the other figures in the relief. It is clear that the cult of the emperor has changed and grown dramatically. Augustus as the first emperor was at pains to convey his humility and wanted to come across as “primus inter pares”. Severus, however, was cultivating the cult of personality of the emperor which is clear in these two panels.\n\nTwo points. (8, 7.) (15)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -17888,10 +18781,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 1(i)", questionRef: "2019 HL Topic 1(i) Q(a)",
     stem: "‘In the same winter the Athenians, following their annual custom, gave a public funeral for those who had been the first to die in the war.’ (Thucydides, History of the Peloponnesian War)",
     questionText: "Give an account of the funeral oration delivered by Pericles on this occasion.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "This was the speech to honour those who had been first to die in the war. Standing on a high platform, Pericles begins by saying that these men do not really need a farewell speech, their actions speak for themselves. Their courage and honour does not depend on one man’s speech. He says how difficult it is to get everything right when there are people here who know the person so well and feel that they have not been honoured enough, while there are others who feel that the praise is overdone. People like to hear others praised only in so far as they feel they might have earned similar praise, but after that people become jealous and incredulous. I will do my best. Firstly, our ancestors who handed on to us a free country deserve our praise, also our fathers and even ourselves who have added to our state. It is the spirit in which this has been done, and our way of life that have made us great. Our system of government is unique. We are a model to others. Everyone has equal power and everyone is equal before the law. No one is kept in obscurity because of poverty and we are free and tolerant in our private lives. We obey our laws and we know how to enjoy life, to pursue beauty and good taste. We import the good things from abroad. Our city is open to the world. We don’t rely on secret weapons but on our own courage and loyalty. Although we don’t have the Spartan approach to vigorous military training, we are just as brave. We have natural, rather than state-induced courage. Our love of beauty does not lead to extravagance, but we use wealth well rather than boasting about it. Everyone in our city is involved in politics, we believe in words and deeds together. We believe in kindness to others. Our city is an education to Greece. Mighty are the marks of our empire. “Future ages will wonder at us as the present age wonders at us now”. This, then, is the kind of city that these men died for so nobly. It is the bravery of men such as these that has made our city great. They have done great good, whatever their faults were. Instead of fear and flight, they faced down the enemy and gave their lives for their city. Fix your eyes on the city and fall in love with her. Its greatness lies in men who died so nobly and whose memorial is the whole earth remembering their bravery. “Happiness depends on being free and being free depends on being courageous”. Humiliation and fear are worse than death. I won’t commiserate with the parents of the dead, but try to comfort them, these men have ended their lives with honour. Of course there is real grief in their loss, those who can, should have more children. For those who are too old, remember the happiness you had, you might not have that long to live and think of the fair fame of the dead and your honour which does not grow old. For those sons and brothers, try to live up to the dead even if it is hard. For the widows, try to be “least talked about by men” in praise or criticism. The children of the dead will be supported by the City till they come of age.\n\nA coherent account of the oration. (10, 10, 10, 10.) (40 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "This was the speech to honour those who had been first to die in the war. Standing on a high platform, Pericles begins by saying that these men do not really need a farewell speech, their actions speak for themselves. Their courage and honour does not depend on one man’s speech. He says how difficult it is to get everything right when there are people here who know the person so well and feel that they have not been honoured enough, while there are others who feel that the praise is overdone. People like to hear others praised only in so far as they feel they might have earned similar praise, but after that people become jealous and incredulous. I will do my best. Firstly, our ancestors who handed on to us a free country deserve our praise, also our fathers and even ourselves who have added to our state. It is the spirit in which this has been done, and our way of life that have made us great. Our system of government is unique. We are a model to others. Everyone has equal power and everyone is equal before the law. No one is kept in obscurity because of poverty and we are free and tolerant in our private lives. We obey our laws and we know how to enjoy life, to pursue beauty and good taste. We import the good things from abroad. Our city is open to the world. We don’t rely on secret weapons but on our own courage and loyalty. Although we don’t have the Spartan approach to vigorous military training, we are just as brave. We have natural, rather than state-induced courage. Our love of beauty does not lead to extravagance, but we use wealth well rather than boasting about it. Everyone in our city is involved in politics, we believe in words and deeds together. We believe in kindness to others. Our city is an education to Greece. Mighty are the marks of our empire. “Future ages will wonder at us as the present age wonders at us now”. This, then, is the kind of city that these men died for so nobly. It is the bravery of men such as these that has made our city great. They have done great good, whatever their faults were. Instead of fear and flight, they faced down the enemy and gave their lives for their city. Fix your eyes on the city and fall in love with her. Its greatness lies in men who died so nobly and whose memorial is the whole earth remembering their bravery. “Happiness depends on being free and being free depends on being courageous”. Humiliation and fear are worse than death. I won’t commiserate with the parents of the dead, but try to comfort them, these men have ended their lives with honour. Of course there is real grief in their loss, those who can, should have more children. For those who are too old, remember the happiness you had, you might not have that long to live and think of the fair fame of the dead and your honour which does not grow old. For those sons and brothers, try to live up to the dead even if it is hard. For the widows, try to be “least talked about by men” in praise or criticism. The children of the dead will be supported by the City till they come of age.\n\nA coherent account of the oration. (10, 10, 10, 10.) (40 marks)", marks: 40, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-4","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -17918,10 +18810,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 1(ii)", questionRef: "2019 HL Topic 1(ii) Q(a)",
     stem: "In 421 BC the Spartans and the Athenians agreed to the Peace of Nicias.",
     questionText: "Why did both sides make peace at this time?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The reasons why Athens and Sparta agreed to the Peace of Nicias in 421BC were as follows: Firstly, the two men most in favour of war in the cities (Cleon and Brasidas) were now dead. Secondly the Spartans wanted their prisoners back from Pylos. Next, Athens’ confidence was shaken by their defeats at Delium and Amphipolis. The Spartans felt threatened by Athenian bases at Pylos and Cythera and feared an attack from there. Sparta had had a truce with Argos and this was now due to expire which meant a further threat. Pleistoanax, King of Sparta did not feel secure from internal attacks and felt that he would be more popular if there was peace. Nicias greatly favoured peace and was very influential in Athens at this time.\n\nFour reasons. (10, 10, 10, 10.) (40 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The reasons why Athens and Sparta agreed to the Peace of Nicias in 421BC were as follows: Firstly, the two men most in favour of war in the cities (Cleon and Brasidas) were now dead. Secondly the Spartans wanted their prisoners back from Pylos. Next, Athens’ confidence was shaken by their defeats at Delium and Amphipolis. The Spartans felt threatened by Athenian bases at Pylos and Cythera and feared an attack from there. Sparta had had a truce with Argos and this was now due to expire which meant a further threat. Pleistoanax, King of Sparta did not feel secure from internal attacks and felt that he would be more popular if there was peace. Nicias greatly favoured peace and was very influential in Athens at this time.\n\nFour reasons. (10, 10, 10, 10.) (40 marks)", marks: 40, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-4","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -17977,25 +18868,119 @@ export const CARDS: SecCard[] = [
     section: "Topic 1(iii)", questionRef: "2019 HL Topic 1(iii) Q(c)",
     stem: "Just before the Sicilian Expedition set sail, a large number of Hermae were mutilated in Athens.",
     questionText: "Explain how this episode affected the subsequent course of the war.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The destruction of the Hermae affected the course of the war in that an investigation was launched into the crime and charges were brought against Alcibiades, a prominent politician in the city who was to join the expedition to Sicily. The trial was postponed and Alcibiades went to Sicily but at home, rumours were rife about him, fuelled by his enemies and there was a general air of hysteria. Eventually he was called back to face trial in a ship sent by the city. But he travelled in his own ship and defected to the enemy, Sparta, via Italy. Astonishingly, he was later accepted back by the Athenians. This contributed to the overall air of shambles which surrounded the Sicilian expedition and caused Athenian morale to plummet.\n\nA coherent explanation. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The destruction of the Hermae affected the course of the war in that an investigation was launched into the crime and charges were brought against Alcibiades, a prominent politician in the city who was to join the expedition to Sicily. The trial was postponed and Alcibiades went to Sicily but at home, rumours were rife about him, fuelled by his enemies and there was a general air of hysteria. Eventually he was called back to face trial in a ship sent by the city. But he travelled in his own ship and defected to the enemy, Sparta, via Italy. Astonishingly, he was later accepted back by the Athenians. This contributed to the overall air of shambles which surrounded the Sicilian expedition and caused Athenian morale to plummet.\n\nA coherent explanation. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t1iv", topicId: "classical-studies-legacy-1", conceptId: "his-history-peloponnesian-war-thucydides-presents",
     section: "Topic 1(iv)", questionRef: "2019 HL Topic 1(iv)",
     questionText: "In his History of the Peloponnesian War, Thucydides presents us with a very dark view of human nature. Do you agree with this statement? Give reasons for your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates may answer either way on this question, but will probably agree with the statement. If agreeing, there are several characters and episodes which could be described as exemplars of the darker side of humanity. Good choices might include: the behaviour of some Athenians during the Plague; the Mytilenian Debate; the behaviour of Alcibiades; the Melian Dialogue and the actions of Cleon. If arguing against, candidates might refer to Pericles’ funeral speech; the defence speeches at the Mytilenian Debate; the reasonable approach of Nicias before the Sicilian Expedition; the Melian Dialogue. Candidates should be able to use references to both actions and speeches from Thucydides to support their view on the statement.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates may answer either way on this question, but will probably agree with the statement. If agreeing, there are several characters and episodes which could be described as exemplars of the darker side of humanity. Good choices might include: the behaviour of some Athenians during the Plague; the Mytilenian Debate; the behaviour of Alcibiades; the Melian Dialogue and the actions of Cleon. If arguing against, candidates might refer to Pericles’ funeral speech; the defence speeches at the Mytilenian Debate; the reasonable approach of Nicias before the Sicilian Expedition; the Melian Dialogue. Candidates should be able to use references to both actions and speeches from Thucydides to support their view on the statement.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -18005,10 +18990,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t2ia", topicId: "classical-studies-legacy-2", conceptId: "alexander-his-army-defeated-persians-granicus",
     section: "Topic 2(i)", questionRef: "2019 HL Topic 2(i) Q(a)",
     questionText: "Describe how Alexander and his army defeated the Persians at the Granicus River.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Students may deal with both Alexander and the army as a collective effort. Alexander gauges the current of the river and tells his men to cross at an angle to the current. He puts Parmenio in charge of the left wing with the Thessalian Cavalry on the extreme left, Philotas on the right with Nicanor and Coenus near him. Alexander goes towards the right at the head of a wedge-shaped unit of the Cavalry Companions. Across the centre were the infantry phalanx. He charges first along with a few cavalry units, who initially did badly, trying to climb up the river bank against the enemy. But once Alexander’s forces got the upper hand, they could come to the rescue of the units in trouble, who rallied. Alexander found himself confronted by two Persian commanders and could have been killed but for the intervention of Cleitus. Alexander, as the Persians were routed went for the Greek mercenaries who were lined up behind, still unsure of what was happening. He was determined to make an example of them to deter others with similar ideas of fighting against him. Many were slaughtered, about 2,000 taken alive. The rejection by the satraps of Memnon’s scorched earth policy and the fact that the Persian cavalry was restricted by the infantry positioned immediately behind it were also factors in Alexander’s victory in this battle.\n\nA coherent account of the battle. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Students may deal with both Alexander and the army as a collective effort. Alexander gauges the current of the river and tells his men to cross at an angle to the current. He puts Parmenio in charge of the left wing with the Thessalian Cavalry on the extreme left, Philotas on the right with Nicanor and Coenus near him. Alexander goes towards the right at the head of a wedge-shaped unit of the Cavalry Companions. Across the centre were the infantry phalanx. He charges first along with a few cavalry units, who initially did badly, trying to climb up the river bank against the enemy. But once Alexander’s forces got the upper hand, they could come to the rescue of the units in trouble, who rallied. Alexander found himself confronted by two Persian commanders and could have been killed but for the intervention of Cleitus. Alexander, as the Persians were routed went for the Greek mercenaries who were lined up behind, still unsure of what was happening. He was determined to make an example of them to deter others with similar ideas of fighting against him. Many were slaughtered, about 2,000 taken alive. The rejection by the satraps of Memnon’s scorched earth policy and the fact that the Persian cavalry was restricted by the infantry positioned immediately behind it were also factors in Alexander’s victory in this battle.\n\nA coherent account of the battle. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18020,10 +19004,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 2(i)", questionRef: "2019 HL Topic 2(i) Q(b)",
     stem: "(a) Describe how Alexander and his army defeated the Persians at the Granicus River.",
     questionText: "What did you learn about Alexander’s leadership qualities from the lead up to the battle, the battle itself and its aftermath?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "In the lead up to the battle, there are several indicators of Alexander’s leadership qualities. He refuses the advice of Parmenio to wait before attacking as it would look weak, claiming: “…but I should be ashamed of myself if a little trickle of water like this were too much for us to cross… when I had no difficulty whatever in crossing the Hellespont”. Plutarch says that to allay the fears of his men, he changes the name of the month when he realizes that they feel nervous about fighting in a traditionally unlucky month. Arrian stresses how, visible to his men, Alexander was going into this battle and indeed his personal bravery almost leads to his death here, he has a very narrow escape due to the timely intervention by Cleitus. This tells us that he underwent all the dangers just as his men did, a great sign in a leader. However Plutarch claims that Alexander was an easy target for many of the enemy because of his distinctive shield and tall white plumes on his helmet, suggesting a certain naivety. He was the first to charge where the Persians were at their most numerous. From his behaviour after the battle, we see another element of Alexander’s leadership: He gave ceremonial burials with their arms to the dead and exempted their families from local taxes. This was very clever in that any man who fought for him knew now that, should he die, he would have a fine burial and memorial and his family would be helped. He also visited the wounded and spoke to the men, asking how they had received their wounds and even allowing them to exaggerate their stories. This shows his mastery of personal relations and how he knew how to relate to his men and get the best out of them. He even buried the Persians and the Greek mercenaries showing his humanity and fairness. But he was harsh towards the surviving mercenaries whom he sent back to Macedonia in chains, he was not a soft enemy. His admiration of Athens is shown by the sending of 300 suits of armour for display there. His tact is shown in calling himself “son of Philip” and mentioning “the Greeks” in the message which was sent back with the armour.\n\nThree points. (7, 7, 6.) (20 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "In the lead up to the battle, there are several indicators of Alexander’s leadership qualities. He refuses the advice of Parmenio to wait before attacking as it would look weak, claiming: “…but I should be ashamed of myself if a little trickle of water like this were too much for us to cross… when I had no difficulty whatever in crossing the Hellespont”. Plutarch says that to allay the fears of his men, he changes the name of the month when he realizes that they feel nervous about fighting in a traditionally unlucky month. Arrian stresses how, visible to his men, Alexander was going into this battle and indeed his personal bravery almost leads to his death here, he has a very narrow escape due to the timely intervention by Cleitus. This tells us that he underwent all the dangers just as his men did, a great sign in a leader. However Plutarch claims that Alexander was an easy target for many of the enemy because of his distinctive shield and tall white plumes on his helmet, suggesting a certain naivety. He was the first to charge where the Persians were at their most numerous. From his behaviour after the battle, we see another element of Alexander’s leadership: He gave ceremonial burials with their arms to the dead and exempted their families from local taxes. This was very clever in that any man who fought for him knew now that, should he die, he would have a fine burial and memorial and his family would be helped. He also visited the wounded and spoke to the men, asking how they had received their wounds and even allowing them to exaggerate their stories. This shows his mastery of personal relations and how he knew how to relate to his men and get the best out of them. He even buried the Persians and the Greek mercenaries showing his humanity and fairness. But he was harsh towards the surviving mercenaries whom he sent back to Macedonia in chains, he was not a soft enemy. His admiration of Athens is shown by the sending of 300 suits of armour for display there. His tact is shown in calling himself “son of Philip” and mentioning “the Greeks” in the message which was sent back with the armour.\n\nThree points. (7, 7, 6.) (20 marks)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18034,10 +19017,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t2iia", topicId: "classical-studies-legacy-2", conceptId: "did-alexander-army-mutiny-hyphasis-river",
     section: "Topic 2(ii)", questionRef: "2019 HL Topic 2(ii) Q(a)",
     questionText: "Why did Alexander’s army mutiny at the Hyphasis River?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Alexander wanted to explore the region beyond the Hyphasis as he had heard reports that it was rich and productive, that its inhabitants were excellent farmers and soldiers and that its rulers were aristocratic and not at all oppressive. However his men’s appetite for further adventure was waning. At meetings in the camp the men aired their grievances fuelled by reports that the river to be crossed was four miles wide, one hundred fathoms deep and that the opposite bank swarmed with an army of two hundred thousand infantry, eight thousand chariots and numerous elephants. Coenus, who spoke on behalf of the common soldiers, outlines the men’s concerns: He said that there were very few of the original Macedonians left now and that many are wounded. They are not as vigorous as they once were and long to see their homes and families and to enjoy their wealth and fame. He said that they would not fight as well if they were led on unwillingly and that Alexander should organise another expedition with fresh troops from home who would be eager to follow him. Other facts which influenced the men’s feelings were the hard won victory at the Hydaspes River and the incessant rain.\n\nA detailed explanation. (9, 8, 8.) (25 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Alexander wanted to explore the region beyond the Hyphasis as he had heard reports that it was rich and productive, that its inhabitants were excellent farmers and soldiers and that its rulers were aristocratic and not at all oppressive. However his men’s appetite for further adventure was waning. At meetings in the camp the men aired their grievances fuelled by reports that the river to be crossed was four miles wide, one hundred fathoms deep and that the opposite bank swarmed with an army of two hundred thousand infantry, eight thousand chariots and numerous elephants. Coenus, who spoke on behalf of the common soldiers, outlines the men’s concerns: He said that there were very few of the original Macedonians left now and that many are wounded. They are not as vigorous as they once were and long to see their homes and families and to enjoy their wealth and fame. He said that they would not fight as well if they were led on unwillingly and that Alexander should organise another expedition with fresh troops from home who would be eager to follow him. Other facts which influenced the men’s feelings were the hard won victory at the Hydaspes River and the incessant rain.\n\nA detailed explanation. (9, 8, 8.) (25 marks)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18049,10 +19031,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 2(ii)", questionRef: "2019 HL Topic 2(ii) Q(b)",
     stem: "(a) Why did Alexander’s army mutiny at the Hyphasis River?",
     questionText: "How did Alexander react to this mutiny?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates may include the first meeting and the speech in which he tried to entice them to continue to follow him. On the next day he called the officers together again and said he would go on without his Macedonians who could abandon him here amidst his enemies but his men refused to budge. He then withdrew to his tent, seeing no one for three days assuming they would relent. But his men were angry at his behaviour. Finally, realising that they would not change their minds, he offered sacrifice and when the omens were unfavourable he decided on withdrawal, leaving behind twelve altars to the gods. After more sacrifices he held games and they departed.\n\nAt least two elements of his reaction. (5, 5.) (10 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Candidates may include the first meeting and the speech in which he tried to entice them to continue to follow him. On the next day he called the officers together again and said he would go on without his Macedonians who could abandon him here amidst his enemies but his men refused to budge. He then withdrew to his tent, seeing no one for three days assuming they would relent. But his men were angry at his behaviour. Finally, realising that they would not change their minds, he offered sacrifice and when the omens were unfavourable he decided on withdrawal, leaving behind twelve altars to the gods. After more sacrifices he held games and they departed.\n\nAt least two elements of his reaction. (5, 5.) (10 marks)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18064,10 +19045,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 2(ii)", questionRef: "2019 HL Topic 2(ii) Q(c)",
     stem: "(a) Why did Alexander’s army mutiny at the Hyphasis River?",
     questionText: "What did this incident reveal about Alexander’s relationship with his men?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "This is an interesting episode in that it shows that although his men were devoted to him and had literally followed him to the ends of the earth, their patience was wearing thin and there was a limit to their willingness to follow him. His initial statement that he will persuade them or be persuaded sounds very reasonable, but he throws a tantrum when they are not persuaded by him and sulks for three days. It shows that his men have the upper hand here, but, although he shows respect to them by conceding, he seems to give a lot of significance to the unfavourable omens, thus saving face. Overall, the incident suggests a strained but not broken relationship with his men.\n\nTwo developed points. (8, 7.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "This is an interesting episode in that it shows that although his men were devoted to him and had literally followed him to the ends of the earth, their patience was wearing thin and there was a limit to their willingness to follow him. His initial statement that he will persuade them or be persuaded sounds very reasonable, but he throws a tantrum when they are not persuaded by him and sulks for three days. It shows that his men have the upper hand here, but, although he shows respect to them by conceding, he seems to give a lot of significance to the unfavourable omens, thus saving face. Overall, the incident suggests a strained but not broken relationship with his men.\n\nTwo developed points. (8, 7.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18078,10 +19058,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t2iiia", topicId: "classical-studies-legacy-2", conceptId: "prescribed-texts-signs-omens-there-approaching",
     section: "Topic 2(iii)", questionRef: "2019 HL Topic 2(iii) Q(a)",
     questionText: "According to the prescribed texts, what signs and omens were there of the approaching death of Alexander?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The signs and omens of Alexander’s death are mostly described in Plutarch’s account. The earliest seems to be the words of the philosopher, Calanus, who committed suicide and climbed on a pyre. As he did, he told Alexander that he would see him at Bablylon. Arrian tells of how at one stage, Alexander got up from his throne as he was thirsty and that a commoner, some even say, a prisoner, went up and sat on the throne. The Persians were distraught as this was taken as a very bad omen and Plutarch says that he was prompted by the god Serapis. He was later executed. According to Plutarch, some Chaldaeans had warned Alexander to stay away from Babylon. As he entered the city, some ravens flying about and pecking one another. Then Apollodorus commissioned the soothsayer Pythagoras to conduct a sacrifice to discover Alexander’s fate. When it was revealed that the sacrificed animal had no liver lobe, the king began to regret that he had not taken the Chaldaeans’ advice. A tame donkey attacked a lion and kicked it to death.\n\nA brief description of three signs/omens. (7, 7, 6.) (20 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The signs and omens of Alexander’s death are mostly described in Plutarch’s account. The earliest seems to be the words of the philosopher, Calanus, who committed suicide and climbed on a pyre. As he did, he told Alexander that he would see him at Bablylon. Arrian tells of how at one stage, Alexander got up from his throne as he was thirsty and that a commoner, some even say, a prisoner, went up and sat on the throne. The Persians were distraught as this was taken as a very bad omen and Plutarch says that he was prompted by the god Serapis. He was later executed. According to Plutarch, some Chaldaeans had warned Alexander to stay away from Babylon. As he entered the city, some ravens flying about and pecking one another. Then Apollodorus commissioned the soothsayer Pythagoras to conduct a sacrifice to discover Alexander’s fate. When it was revealed that the sacrificed animal had no liver lobe, the king began to regret that he had not taken the Chaldaeans’ advice. A tame donkey attacked a lion and kicked it to death.\n\nA brief description of three signs/omens. (7, 7, 6.) (20 marks)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18092,25 +19071,119 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t2iiib", topicId: "classical-studies-legacy-2", conceptId: "alexander-final-illness-death",
     section: "Topic 2(iii)", questionRef: "2019 HL Topic 2(iii) Q(b)",
     questionText: "Describe Alexander’s final illness and death.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "According to Plutarch, the events leading to his death started with a splendid banquet in honour of Nearchus, followed by a bath and then a drinking party at the house of Medius which went on into the next day. Then he started to feel feverish, got very thirsty and drank more wine. He played dice and took more baths, sacrificed to the gods and listened to Nearchus’s story of his voyage. His bed was moved to beside the bath as his fever worsened. Eventually he had to be carried outside to sacrifice. On the 25th day he was moved to a palace across the river, but the fever got worse and he could not speak. The Macedonians were distraught and wanted to see him, they filed past his bed slowly one by one in a moving farewell. He raised his hand and recognized each man. The god Serapis was asked if he should be moved, but the answer was no. Was he poisoned? Rumours surrounded a donkey’s hoof filled with poison by Iolas, son of Antipater, possibly encouraged by Aristotle, but these rumours are not largely believed. Heavy drinking was probably a contributory factor. Possibly the cause was the effect on his constitution of the many ordeals he had endured multiple wounds especially at the hands of the Mallians.\n\nA treatment of both his illness and his death. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "According to Plutarch, the events leading to his death started with a splendid banquet in honour of Nearchus, followed by a bath and then a drinking party at the house of Medius which went on into the next day. Then he started to feel feverish, got very thirsty and drank more wine. He played dice and took more baths, sacrificed to the gods and listened to Nearchus’s story of his voyage. His bed was moved to beside the bath as his fever worsened. Eventually he had to be carried outside to sacrifice. On the 25th day he was moved to a palace across the river, but the fever got worse and he could not speak. The Macedonians were distraught and wanted to see him, they filed past his bed slowly one by one in a moving farewell. He raised his hand and recognized each man. The god Serapis was asked if he should be moved, but the answer was no. Was he poisoned? Rumours surrounded a donkey’s hoof filled with poison by Iolas, son of Antipater, possibly encouraged by Aristotle, but these rumours are not largely believed. Heavy drinking was probably a contributory factor. Possibly the cause was the effect on his constitution of the many ordeals he had endured multiple wounds especially at the hands of the Mallians.\n\nA treatment of both his illness and his death. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t2iv", topicId: "classical-studies-legacy-2", conceptId: "legendary-heroes-heracles-achilles-big-influence",
     section: "Topic 2(iv)", questionRef: "2019 HL Topic 2(iv)",
     questionText: "The legendary heroes Heracles and Achilles had a big influence on the actions of Alexander. What evidence is there in the prescribed texts to support this view?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "There is ample evidence for the influence of both legendary heroes on the thinking of Alexander. Firstly it was believed that he was descended from Achilles through his mother’s side and from Heracles through his father’s side. When he was young, his tutor, Aristotle gave him a gift of The Iliad which was his most treasured possession. Later when he was given a beautiful casket, he used it as a “handbook” of war. When he arrived in Asia Minor, the first thing he did was to visit Troy where he and his companion Hephaestion paid respects at the graves of Achilles and Patroclus, leaving offerings and taking their shields with them. This suggests that he identifies with Achilles in some way. At the Mallian Siege, Arrian says that the sacred shield that he had taken from Troy was carried before him, as at all battles. Before the siege of Tyre, he has a dream that he is led into the city by Heracles and he uses the pretext of wanting to visit the shrine of Heracles to try to enter the city. After the victory there, he offers sacrifices to Heracles. There is mention of his behaviour at Gaza where he is said to have treated Batis in the same way as Achilles treated the body of Hector after their duel. This is not substantiated, but it is a significant story. As for Heracles, Alexander frequently makes sacrifices to him. He dreams of him before the Siege of Tyre, leading him in to the city and thanks him for his victory afterwards. Both on the occasion of the row with Cleitus and the row with Callisthenes, the flatterers of Alexander compare him to Heracles and mention his connection to him. This is in an attempt to either have Alexander worshipped as a god or get men to bow down to him. On several occasions, notably at the Rock of Aornos, Alexander takes note of the fact that Heracles had failed to take the citadel. This seems to spur him on, as if he was in competition with the hero. Interestingly, when his flatterers were praising him just before the death of Cleitus, they argue that, if Heracles was deified, then surely Alexander should be worshipped as a god too. This would suggest that he saw him basically as a rival, someone who he wanted to live up to and even surpass.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "There is ample evidence for the influence of both legendary heroes on the thinking of Alexander. Firstly it was believed that he was descended from Achilles through his mother’s side and from Heracles through his father’s side. When he was young, his tutor, Aristotle gave him a gift of The Iliad which was his most treasured possession. Later when he was given a beautiful casket, he used it as a “handbook” of war. When he arrived in Asia Minor, the first thing he did was to visit Troy where he and his companion Hephaestion paid respects at the graves of Achilles and Patroclus, leaving offerings and taking their shields with them. This suggests that he identifies with Achilles in some way. At the Mallian Siege, Arrian says that the sacred shield that he had taken from Troy was carried before him, as at all battles. Before the siege of Tyre, he has a dream that he is led into the city by Heracles and he uses the pretext of wanting to visit the shrine of Heracles to try to enter the city. After the victory there, he offers sacrifices to Heracles. There is mention of his behaviour at Gaza where he is said to have treated Batis in the same way as Achilles treated the body of Hector after their duel. This is not substantiated, but it is a significant story. As for Heracles, Alexander frequently makes sacrifices to him. He dreams of him before the Siege of Tyre, leading him in to the city and thanks him for his victory afterwards. Both on the occasion of the row with Cleitus and the row with Callisthenes, the flatterers of Alexander compare him to Heracles and mention his connection to him. This is in an attempt to either have Alexander worshipped as a god or get men to bow down to him. On several occasions, notably at the Rock of Aornos, Alexander takes note of the fact that Heracles had failed to take the citadel. This seems to spur him on, as if he was in competition with the hero. Interestingly, when his flatterers were praising him just before the death of Cleitus, they argue that, if Heracles was deified, then surely Alexander should be worshipped as a god too. This would suggest that he saw him basically as a rival, someone who he wanted to live up to and even surpass.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -18121,10 +19194,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 3(i)", questionRef: "2019 HL Topic 3(i) Q(a)",
     stem: "“For if we each of us propose to rob or injure one another for our personal gain, then we are clearly going to demolish what is more completely natural than anything else in this world: the link that unites every human being with every other.” (Cicero, How to make the right decisions)",
     questionText: "What arguments does Cicero make to support this statement?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Cicero is building his case that everyone must avoid injuring anybody else for his or her own advantage. He sees our common humanity as reason in itself for making ‘the interest of each the same as the interest of all.’ Cicero’s basic principle is that of the Stoics based on the brotherhood of man. He believes that natural law and international practice combine to show that one must never injure anyone else for one’s own selfish ends. How else can society function? It is truly natural to model oneself on Hercules and undergo the most terrible labours and troubles to help and save all nations of the earth than (however superior you are in strength and looks) to live a secluded, untroubled life with plenty of money and pleasures. Mankind was grateful to Hercules for his services, and popular belief gave him a place among the gods. Behaving justly towards others conforms to the rational principle in nature. To do otherwise is to take away from man all that makes him man. He goes on to dismiss the notion that it is acceptable to harm those outside one’s family and friends or those of a different nationality. Cicero is clear that ‘holding things back does not always amount to concealment, but it does when you want people, for your advantage, not to know something which you know and it would benefit them to know.’ Cicero is quite unequivocal in his condemnation of such a practice.\n\nAt least three arguments. (10, 10, 10) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Cicero is building his case that everyone must avoid injuring anybody else for his or her own advantage. He sees our common humanity as reason in itself for making ‘the interest of each the same as the interest of all.’ Cicero’s basic principle is that of the Stoics based on the brotherhood of man. He believes that natural law and international practice combine to show that one must never injure anyone else for one’s own selfish ends. How else can society function? It is truly natural to model oneself on Hercules and undergo the most terrible labours and troubles to help and save all nations of the earth than (however superior you are in strength and looks) to live a secluded, untroubled life with plenty of money and pleasures. Mankind was grateful to Hercules for his services, and popular belief gave him a place among the gods. Behaving justly towards others conforms to the rational principle in nature. To do otherwise is to take away from man all that makes him man. He goes on to dismiss the notion that it is acceptable to harm those outside one’s family and friends or those of a different nationality. Cicero is clear that ‘holding things back does not always amount to concealment, but it does when you want people, for your advantage, not to know something which you know and it would benefit them to know.’ Cicero is quite unequivocal in his condemnation of such a practice.\n\nAt least three arguments. (10, 10, 10) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18136,39 +19208,228 @@ export const CARDS: SecCard[] = [
     section: "Topic 3(i)", questionRef: "2019 HL Topic 3(i) Q(b)",
     stem: "“For if we each of us propose to rob or injure one another for our personal gain, then we are clearly going to demolish what is more completely natural than anything else in this world: the link that unites every human being with every other.” (Cicero, How to make the right decisions)",
     questionText: "Cicero gives us examples of two men, one selling corn to Rhodes and the other selling his house without revealing its defects. Do you agree with Cicero’s views on these men? Give reasons for your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates need to base their opinion on a good knowledge of each of the two situations mentioned. The most detailed example used by Cicero is that of Gaius Canius, the Roman who wanted to buy a house in Syracuse. The owner Pythius tricks him into believing that the waters around are teeming with fish. Canius buys the property and soon finds out that he has been duped. However, there is nothing he can do. Other cases include the high price of corn in Rhodes due to a famine on the island; should an honest man getting information of this take advantage of the situation to sell corn before the Rhodians find out that a large supply of corn is on its way? Likewise, is it right to sell a house full of hidden defects? The argument can be made that Cicero is setting the standard of behaviour too high in one or both cases. Cicero gives the two sides of the argument in the form of a dialogue. One side would claim that one should never harm another to benefit oneself while the other insists that not revealing certain information is not the same as lying and is therefore acceptable. Candidates should engage with the arguments and state clearly why they agree or disagree with Cicero.\n\nOne reason for agreement/disagreement with both examples. (10, 10.) (20 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Candidates need to base their opinion on a good knowledge of each of the two situations mentioned. The most detailed example used by Cicero is that of Gaius Canius, the Roman who wanted to buy a house in Syracuse. The owner Pythius tricks him into believing that the waters around are teeming with fish. Canius buys the property and soon finds out that he has been duped. However, there is nothing he can do. Other cases include the high price of corn in Rhodes due to a famine on the island; should an honest man getting information of this take advantage of the situation to sell corn before the Rhodians find out that a large supply of corn is on its way? Likewise, is it right to sell a house full of hidden defects? The argument can be made that Cicero is setting the standard of behaviour too high in one or both cases. Cicero gives the two sides of the argument in the form of a dialogue. One side would claim that one should never harm another to benefit oneself while the other insists that not revealing certain information is not the same as lying and is therefore acceptable. Candidates should engage with the arguments and state clearly why they agree or disagree with Cicero.\n\nOne reason for agreement/disagreement with both examples. (10, 10.) (20 marks)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t3ii", topicId: "classical-studies-legacy-3", conceptId: "statement-his-poems-catullus-reveals-himself",
     section: "Topic 3(ii)", questionRef: "2019 HL Topic 3(ii)",
     questionText: "Discuss the statement that, in his poems, Catullus reveals himself to be a good friend, a devoted brother and a passionate lover. Support your answer by reference to poems on your course.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "The poems of Catullus show him to be a man of very strong emotions. He feels both love and hatred very intensely and human relationships are very important to him. He is a man who takes love and friendship very seriously and is very open about expressing his feelings.\n\nCatullus is a loyal friend and is very open and expressive in his love for his friends. This is evident in his poems Evening With Licinius, and Consolation. He is loyal and generous in his praise of his friends (Calvus) and kind in his condolences. His nature is very spontaneous and he was probably a good companion with a fine sense of humour (Evening with Licinius), which his friends must have appreciated.\n\nAs a brother he seems to have had a very close bond with his brother and this is evident in the poem At a Brother’s Grave. He is capable of deep empathy which is clear in his expressions of sympathy on loss (Consolation, The Same and At A Brother’s Grave). His poem to his dead brother is very touching.\n\nIn terms of love, Catullus shows himself to be a man of very extreme emotions, when he loves, it is with all his being as the Lesbia poems reveal. His feelings are all-consuming and it is all or nothing for him. He is passionate both as a lover and as a hater and, indeed, he swings from one emotion to the other. Lesbia seems to have taken him over completely and almost deprives him of the use of his senses. This is no ordinary lover but one who can think of nothing but his mistress. In Happiness, he is tongue-tied and almost in a dream world as he gazes on his girl. A Prayer is the poem of a man trying desperately to come safely out of a love which has been thrown back in his face. Just as he gave everything in love he is now in danger of losing everything. Catullus is a highly passionate lover, he feels things very acutely and often in a contradictory way, so he feels both pleasure and pain in his poems to Lesbia. He is very honest in his displays of emotion and very intense.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "The poems of Catullus show him to be a man of very strong emotions. He feels both love and hatred very intensely and human relationships are very important to him. He is a man who takes love and friendship very seriously and is very open about expressing his feelings.\n\nCatullus is a loyal friend and is very open and expressive in his love for his friends. This is evident in his poems Evening With Licinius, and Consolation. He is loyal and generous in his praise of his friends (Calvus) and kind in his condolences. His nature is very spontaneous and he was probably a good companion with a fine sense of humour (Evening with Licinius), which his friends must have appreciated.\n\nAs a brother he seems to have had a very close bond with his brother and this is evident in the poem At a Brother’s Grave. He is capable of deep empathy which is clear in his expressions of sympathy on loss (Consolation, The Same and At A Brother’s Grave). His poem to his dead brother is very touching.\n\nIn terms of love, Catullus shows himself to be a man of very extreme emotions, when he loves, it is with all his being as the Lesbia poems reveal. His feelings are all-consuming and it is all or nothing for him. He is passionate both as a lover and as a hater and, indeed, he swings from one emotion to the other. Lesbia seems to have taken him over completely and almost deprives him of the use of his senses. This is no ordinary lover but one who can think of nothing but his mistress. In Happiness, he is tongue-tied and almost in a dream world as he gazes on his girl. A Prayer is the poem of a man trying desperately to come safely out of a love which has been thrown back in his face. Just as he gave everything in love he is now in danger of losing everything. Catullus is a highly passionate lover, he feels things very acutely and often in a contradictory way, so he feels both pleasure and pain in his poems to Lesbia. He is very honest in his displays of emotion and very intense.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t3iii", topicId: "classical-studies-legacy-3", conceptId: "study-plutarch-lives-consider-most-important",
     section: "Topic 3(iii)", questionRef: "2019 HL Topic 3(iii)",
     questionText: "From your study of Plutarch’s Lives, what do you consider to have been the most important factors in the gaining of power in Rome at the time of the late Republic? Support your answer by reference to specific events.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "The important thing is that candidates be able to support their points by reference to Plutarch’s Lives, (Caesar, Pompey and Cicero). Factors of importance included family tradition and connections. (Cicero, being son of a freedman suffered from a lack of these). Caesar and Pompey were both from political families. Pompey’s father had been a general and Caesar’s connection through his aunt with the great general Marius gave him a support base particularly among the plebeians. There are many examples of ambitious men using marriage to further their careers. Winning the support of the people – as Caesar did when aedile and Clodius did throughout his public life – was also helpful as the mob could be inflamed to violence very easily. Being able to put on lavish games and spectacles always gained support. Having large sums of money at one’s disposal was always important for bribery and to buy off the support of various interests. The powers of the tribunes (veto and the right to put laws before the popular assembly) made it vital for ambitious men such as Caesar and Pompey to have tribunes supporting them. For example, when Caesar was in Gaul, his interests were looked after by tribunes such as Curio and Mark Antony. Election to high office brought power and prestige and opened the way to governorship of provinces. The latter was crucial to becoming wealthy and to building up a loyal army. The careers of Caesar and Pompey show the importance of military successes in gaining popularity in Rome and when it came to conflict it was vital to have the loyal support of your soldiers. Being able to stage a huge triumph after your military victories also raised a man’s profile. Another factor of note is success in the law courts which brought fame and fortune to Cicero.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "The important thing is that candidates be able to support their points by reference to Plutarch’s Lives, (Caesar, Pompey and Cicero). Factors of importance included family tradition and connections. (Cicero, being son of a freedman suffered from a lack of these). Caesar and Pompey were both from political families. Pompey’s father had been a general and Caesar’s connection through his aunt with the great general Marius gave him a support base particularly among the plebeians. There are many examples of ambitious men using marriage to further their careers. Winning the support of the people – as Caesar did when aedile and Clodius did throughout his public life – was also helpful as the mob could be inflamed to violence very easily. Being able to put on lavish games and spectacles always gained support. Having large sums of money at one’s disposal was always important for bribery and to buy off the support of various interests. The powers of the tribunes (veto and the right to put laws before the popular assembly) made it vital for ambitious men such as Caesar and Pompey to have tribunes supporting them. For example, when Caesar was in Gaul, his interests were looked after by tribunes such as Curio and Mark Antony. Election to high office brought power and prestige and opened the way to governorship of provinces. The latter was crucial to becoming wealthy and to building up a loyal army. The careers of Caesar and Pompey show the importance of military successes in gaining popularity in Rome and when it came to conflict it was vital to have the loyal support of your soldiers. Being able to stage a huge triumph after your military victories also raised a man’s profile. Another factor of note is success in the law courts which brought fame and fortune to Cicero.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -18178,10 +19439,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t3iva", topicId: "classical-studies-legacy-3", conceptId: "account-circumstances-led-formation-first-triumvirate",
     section: "Topic 3(iv)", questionRef: "2019 HL Topic 3(iv) Q(a)",
     questionText: "Give an account of the circumstances which led to the formation of the First Triumvirate of Caesar, Pompey and Crassus in 60 BC.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The immediate reason was the Senate taking a stand against both Caesar and Pompey which gave them common cause. The hardline stance of the Senate encouraged the three men to unite in search of power. Each man had something to gain from uniting at this point. The Senate had refused Caesar the right to stay outside the city (to claim his triumph) and to be appointed consul in absentia. They had frustrated Pompey in his attempts to settle his army and ratify his eastern conquests. Crassus was jealous of Pompey and hungry for power and had vast sums of money which the other two men knew would be useful. Each of the three men believed they could use the others for his own advantage.\n\nA coherent account. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The immediate reason was the Senate taking a stand against both Caesar and Pompey which gave them common cause. The hardline stance of the Senate encouraged the three men to unite in search of power. Each man had something to gain from uniting at this point. The Senate had refused Caesar the right to stay outside the city (to claim his triumph) and to be appointed consul in absentia. They had frustrated Pompey in his attempts to settle his army and ratify his eastern conquests. Crassus was jealous of Pompey and hungry for power and had vast sums of money which the other two men knew would be useful. Each of the three men believed they could use the others for his own advantage.\n\nA coherent account. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18192,25 +19452,119 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t3ivb", topicId: "classical-studies-legacy-3", conceptId: "first-triumvirate-fell-apart",
     section: "Topic 3(iv)", questionRef: "2019 HL Topic 3(iv) Q(b)",
     questionText: "Explain how the First Triumvirate fell apart.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Crassus and his money had been a major factor in cementing the Triumvirate. When Crassus died, the dynamic of the alliance was upset. Then the other major bond between Pompey and Caesar, Julia, who was Caesar’s only child and Pompeii’s wife, died in childbirth. The deaths of Julia and Crassus were the catalysts for the rift between Pompey and Caesar. The personal bond between them was now broken and other factors included Pompey’s jealousy of Caesar’s series of successes in Gaul and the attempt by the senatorial party to win Pompey away from Caesar by playing on his fears and jealousy and by flattering him.\n\nTwo explained reasons. (10, 10.) (20 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Crassus and his money had been a major factor in cementing the Triumvirate. When Crassus died, the dynamic of the alliance was upset. Then the other major bond between Pompey and Caesar, Julia, who was Caesar’s only child and Pompeii’s wife, died in childbirth. The deaths of Julia and Crassus were the catalysts for the rift between Pompey and Caesar. The personal bond between them was now broken and other factors included Pompey’s jealousy of Caesar’s series of successes in Gaul and the attempt by the senatorial party to win Pompey away from Caesar by playing on his fears and jealousy and by flattering him.\n\nTwo explained reasons. (10, 10.) (20 marks)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t4i", topicId: "classical-studies-legacy-4", conceptId: "part-played-mark-antony-events-death",
     section: "Topic 4(i)", questionRef: "2019 HL Topic 4(i)",
     questionText: "Describe the part played by Mark Antony in events from 44 BC (the death of Julius Caesar) to 31 BC (the Battle of Actium).",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates would have to start with the formation of the Second Triumvirate in 43 BC by the Treaty of Brundisium, with Lepidus and Octavian after the assassination of Julius Caesar and their war against the “Liberators” led by Brutus. After their victory at the Battle of Philippi, Octavian went back to Rome and Antony went to govern the east where he met Cleopatra. Severe proscriptions now resulted in many deaths, including that of Antony’s bitter enemy Cicero. He and Cleopatra allied and became lovers in the winter of 41-40 BC. There was war between Antony’s wife Fulvia who supported his brother against Octavian but they were defeated at the Battle of Perusia. Fulvia died in exile leaving Antony free to marry again. The alliance with Octavian was cemented by his marriage to Octavian’s sister, Octavia. But the alliance did not last, the two men fell out over resources to deal with the Parthians whom Anthony wanted to attack and things were settled only with the intervention of Octavia. But there was tension now and leaving Octavia pregnant, Antony rejoined Cleopatra in Alexandria. There followed a disastrous campaign against the Parthians where Antony lost a huge section of his army. Meanwhile back in Rome, Octavian had got rid of Lepidus and ran a very successful propaganda campaign against Antony, highlighting the immorality and treachery of his liaison with Cleopatra. After a new, more successful campaign against the Parthians, Antony announced the end of the alliance with Octavian in Alexandria. (Octavian had recalled him to Rome but he had refused to go.) After a propaganda war in which Antony called into question the legitimacy of Octavian’s succession, a civil war was inevitable. This culminated in the Battle of Actium. It was a disaster for Antony and Cleopatra who escaped to Egypt. They were pursued by Octavian. Eventually Antony committed suicide in the mistaken belief that Cleopatra had already done so. This was in accordance with a pact they had made that one would not live on without the other.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates would have to start with the formation of the Second Triumvirate in 43 BC by the Treaty of Brundisium, with Lepidus and Octavian after the assassination of Julius Caesar and their war against the “Liberators” led by Brutus. After their victory at the Battle of Philippi, Octavian went back to Rome and Antony went to govern the east where he met Cleopatra. Severe proscriptions now resulted in many deaths, including that of Antony’s bitter enemy Cicero. He and Cleopatra allied and became lovers in the winter of 41-40 BC. There was war between Antony’s wife Fulvia who supported his brother against Octavian but they were defeated at the Battle of Perusia. Fulvia died in exile leaving Antony free to marry again. The alliance with Octavian was cemented by his marriage to Octavian’s sister, Octavia. But the alliance did not last, the two men fell out over resources to deal with the Parthians whom Anthony wanted to attack and things were settled only with the intervention of Octavia. But there was tension now and leaving Octavia pregnant, Antony rejoined Cleopatra in Alexandria. There followed a disastrous campaign against the Parthians where Antony lost a huge section of his army. Meanwhile back in Rome, Octavian had got rid of Lepidus and ran a very successful propaganda campaign against Antony, highlighting the immorality and treachery of his liaison with Cleopatra. After a new, more successful campaign against the Parthians, Antony announced the end of the alliance with Octavian in Alexandria. (Octavian had recalled him to Rome but he had refused to go.) After a propaganda war in which Antony called into question the legitimacy of Octavian’s succession, a civil war was inevitable. This culminated in the Battle of Actium. It was a disaster for Antony and Cleopatra who escaped to Egypt. They were pursued by Octavian. Eventually Antony committed suicide in the mistaken belief that Cleopatra had already done so. This was in accordance with a pact they had made that one would not live on without the other.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -18220,10 +19574,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t4iia", topicId: "classical-studies-legacy-4", conceptId: "account-revolt-boudicca-queen-iceni-against",
     section: "Topic 4(ii)", questionRef: "2019 HL Topic 4(ii) Q(a)",
     questionText: "Give an account of the revolt of Boudicca, queen of the Iceni, against the Romans in 61 AD.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "There were two main factors involved in the cause of the revolt. Firstly, Boudicca’s husband, Prasutagus had made the emperor (Nero) co-heir to his kingdom with his own two daughters. He hoped thereby to preserve his kingdom. However, things did not go in the way that he had hoped. The kingdom and the royal household were “plundered like prizes of war” by Roman officers and Roman slaves. Secondly, Boudicca herself was flogged and her daughters raped. In addition, the chiefs of the Iceni lost their estates and the royal family was treated like slaves. Essential features of the first part of the revolt include the storming and destruction of the completely unprepared town of Camulodunum, the capture of Londinium which the Roman Commander, Suetonius had abandoned, and the similar fate of Verulamium. Tacitus goes on to describe the wholesale plunder and killing indulged in by the Britons. There followed the inevitable recovery by the Romans. Led by Suetonius, they utterly defeated the Britons in a set battle. Boudicca took poison.\n\nA coherent account. (14, 13, 13.) (40 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "There were two main factors involved in the cause of the revolt. Firstly, Boudicca’s husband, Prasutagus had made the emperor (Nero) co-heir to his kingdom with his own two daughters. He hoped thereby to preserve his kingdom. However, things did not go in the way that he had hoped. The kingdom and the royal household were “plundered like prizes of war” by Roman officers and Roman slaves. Secondly, Boudicca herself was flogged and her daughters raped. In addition, the chiefs of the Iceni lost their estates and the royal family was treated like slaves. Essential features of the first part of the revolt include the storming and destruction of the completely unprepared town of Camulodunum, the capture of Londinium which the Roman Commander, Suetonius had abandoned, and the similar fate of Verulamium. Tacitus goes on to describe the wholesale plunder and killing indulged in by the Britons. There followed the inevitable recovery by the Romans. Led by Suetonius, they utterly defeated the Britons in a set battle. Boudicca took poison.\n\nA coherent account. (14, 13, 13.) (40 marks)", marks: 40, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], parts: [{"id":"allocation-1","verbatim":"14","marks":14,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]},{"id":"allocation-2","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-3","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18242,60 +19595,440 @@ export const CARDS: SecCard[] = [
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t4iii", topicId: "classical-studies-legacy-4", conceptId: "though-often-mocked-foolish-useless-claudius",
     section: "Topic 4(iii)", questionRef: "2019 HL Topic 4(iii)",
     questionText: "Though often mocked as foolish and useless, Claudius proved himself a good and capable ruler of Rome. Do you agree with this statement? Refer to the prescribed texts in your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should be able to mention how he was considered incompetent from an early age, due to his various ailments from which seemed to grow dull-witted. This also meant that he had little physical strength. In adulthood he still had a tutor; He was given no public office as a young man despite his application to literature; His mother called him a monster and would accuse a person of stupidity by saying: “He is a bigger fool than Claudius.” He was shunned in dining halls and was often the butt of practical jokes. Further evidence of his incompetence is very clear in his later years when he allowed himself to fall under the influence of his freedmen and wives. However, a study of the sources shows quite a range of good legislation and sensible measures. Examples include the insuring of grain importers against loss and his public works, the draining of the Fucine Marsh, the new harbour at Ostia, the completion of temples and especially the provision of a better water supply. He was anxious that the State be run well and took various measures to improve the efficiency of the Senate and at the same time built up a civil service of competent freedmen. He showed interest in the affairs of the provinces (notably the rioting between Greeks and Jews in Alexandria). He extended citizenship to parts of Gaul and of course, his invasion of Britain. If candidates wish to argue that he was, in fact foolish and useless, they could mention that he was cruel, timid and suspicious and too influenced by scheming wives and ambitious freedmen. His paranoia led him to execute thirty five senators and three hundred knights. Candidates may agree or disagree as long as they back up their opinion with references to the text.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates should be able to mention how he was considered incompetent from an early age, due to his various ailments from which seemed to grow dull-witted. This also meant that he had little physical strength. In adulthood he still had a tutor; He was given no public office as a young man despite his application to literature; His mother called him a monster and would accuse a person of stupidity by saying: “He is a bigger fool than Claudius.” He was shunned in dining halls and was often the butt of practical jokes. Further evidence of his incompetence is very clear in his later years when he allowed himself to fall under the influence of his freedmen and wives. However, a study of the sources shows quite a range of good legislation and sensible measures. Examples include the insuring of grain importers against loss and his public works, the draining of the Fucine Marsh, the new harbour at Ostia, the completion of temples and especially the provision of a better water supply. He was anxious that the State be run well and took various measures to improve the efficiency of the Senate and at the same time built up a civil service of competent freedmen. He showed interest in the affairs of the provinces (notably the rioting between Greeks and Jews in Alexandria). He extended citizenship to parts of Gaul and of course, his invasion of Britain. If candidates wish to argue that he was, in fact foolish and useless, they could mention that he was cruel, timid and suspicious and too influenced by scheming wives and ambitious freedmen. His paranoia led him to execute thirty five senators and three hundred knights. Candidates may agree or disagree as long as they back up their opinion with references to the text.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t4iv", topicId: "classical-studies-legacy-4", conceptId: "prescribed-texts-tacitus-suetonius-prefer-support",
     section: "Topic 4(iv)", questionRef: "2019 HL Topic 4(iv)",
     questionText: "Of the prescribed texts by Tacitus and Suetonius which do you prefer? Support your answer with reference to the texts.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates may choose either historian as long as they show engagement with both and give good reasons for their preference with specific references to the texts. Some key points might include: Where Tacitus is chosen, examiners will look for awareness of his strong moral purpose in writing history, his powerful dramatic sense (as seen in such set pieces as the rise and fall of Sejanus, the deaths of Agrippina, Seneca and Messalina which are powerfully described); the sweep of his narrative that ranges across much of the Roman Empire. Candidates may also mention his generally impartial attitude to his subjects (though he is somewhat biased against Tiberius). It must also be said that his facts are almost always accurate. Tacitus is also fascinated by and informative about the psychology not just of individuals but also of groups (the senate, the army during the mutinies in Germany and Pannonia). He is much more informative than Suetonius on the major arenas of the provinces, the legions and legislation. Suetonius is also generally trustworthy in the recording of facts and often goes so far as to give conflicting evidence without bias, but he does include a lot of rumour and anecdotes which make his account much more lively, if not as reliable. He does not match Tacitus’ high moral sense nor does he have that historian’s biting judgment of human failings. He is very readable and entertaining with a wealth of gossip and scandalous anecdotes about the Caesars. He gives us great insights into the private lives of the emperors, where Tacitus takes a much wider view. Suetonius is probably the more readable and entertaining of the two.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates may choose either historian as long as they show engagement with both and give good reasons for their preference with specific references to the texts. Some key points might include: Where Tacitus is chosen, examiners will look for awareness of his strong moral purpose in writing history, his powerful dramatic sense (as seen in such set pieces as the rise and fall of Sejanus, the deaths of Agrippina, Seneca and Messalina which are powerfully described); the sweep of his narrative that ranges across much of the Roman Empire. Candidates may also mention his generally impartial attitude to his subjects (though he is somewhat biased against Tiberius). It must also be said that his facts are almost always accurate. Tacitus is also fascinated by and informative about the psychology not just of individuals but also of groups (the senate, the army during the mutinies in Germany and Pannonia). He is much more informative than Suetonius on the major arenas of the provinces, the legions and legislation. Suetonius is also generally trustworthy in the recording of facts and often goes so far as to give conflicting evidence without bias, but he does include a lot of rumour and anecdotes which make his account much more lively, if not as reliable. He does not match Tacitus’ high moral sense nor does he have that historian’s biting judgment of human failings. He is very readable and entertaining with a wealth of gossip and scandalous anecdotes about the Caesars. He gives us great insights into the private lives of the emperors, where Tacitus takes a much wider view. Suetonius is probably the more readable and entertaining of the two.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t5i", topicId: "classical-studies-legacy-5", conceptId: "dionysus-comical-character-but-serious-task",
     section: "Topic 5(i)", questionRef: "2019 HL Topic 5(i)",
     questionText: "Dionysus is a comical character but he has a serious task to perform. Discuss this view of Dionysus in Aristophanes’ play Frogs.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Dionysus is a comical character but he does have a serious role to play in Frogs. Dionysus is the god of wine and theatre. He holds the play together in his quest to bring the best poet back to Athens. In Frogs, the character of Dionysus is completely ridiculous especially in the first half of the play. He is a most ungodlike buffoon. He is dressed in a ludicrous fashion, a silly yellow garment. He is patently cowardly and not as smart as his slave. He is terrified of the Underworld and actually soils himself as he goes in. The irony of his Heraclean attire emphasises his cowardice. On the surface there is nothing god-like about him. He is very funny and clown-like in his behaviour. His humour is slapstick and vulgar with a lot of double meanings. Even when the contest is underway, he treats it flippantly and makes fun of everyone. It is only at the end, when he has to make a judgement that Dionysus takes on a more serious role and comes across as having genuine gravitas and dignity. His mission is a serious one, to decide which poet can save Athens in its hour of need. Candidates should be able to refer to the Peloponnesian War which was at a crucial stage when this play was performed and to the failed Oligarchic Coup. Aristophanes has important points to make about both of these issues (how unfairly the disenfranchised coup members were treated; whether or not the peace with Sparta should be accepted and if Alcibiades should be allowed to return). He is Aristophane’ vehicle for commenting on contemporary issues in Athens such as the war with Sparta, the foibles of politicians and corruption in the city. Most importantly he referees the debate between Euripides and Aeschylus. In choosing Aeschylus over Euripides, Aristophanes, through Dionysus, is making some strong political statements. Although Dionysus is a highly comical figure, by the end of the play, his task as chairman is very serious indeed.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Dionysus is a comical character but he does have a serious role to play in Frogs. Dionysus is the god of wine and theatre. He holds the play together in his quest to bring the best poet back to Athens. In Frogs, the character of Dionysus is completely ridiculous especially in the first half of the play. He is a most ungodlike buffoon. He is dressed in a ludicrous fashion, a silly yellow garment. He is patently cowardly and not as smart as his slave. He is terrified of the Underworld and actually soils himself as he goes in. The irony of his Heraclean attire emphasises his cowardice. On the surface there is nothing god-like about him. He is very funny and clown-like in his behaviour. His humour is slapstick and vulgar with a lot of double meanings. Even when the contest is underway, he treats it flippantly and makes fun of everyone. It is only at the end, when he has to make a judgement that Dionysus takes on a more serious role and comes across as having genuine gravitas and dignity. His mission is a serious one, to decide which poet can save Athens in its hour of need. Candidates should be able to refer to the Peloponnesian War which was at a crucial stage when this play was performed and to the failed Oligarchic Coup. Aristophanes has important points to make about both of these issues (how unfairly the disenfranchised coup members were treated; whether or not the peace with Sparta should be accepted and if Alcibiades should be allowed to return). He is Aristophane’ vehicle for commenting on contemporary issues in Athens such as the war with Sparta, the foibles of politicians and corruption in the city. Most importantly he referees the debate between Euripides and Aeschylus. In choosing Aeschylus over Euripides, Aristophanes, through Dionysus, is making some strong political statements. Although Dionysus is a highly comical figure, by the end of the play, his task as chairman is very serious indeed.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t5ii", topicId: "classical-studies-legacy-5", conceptId: "aeschylus-play-prometheus-bound-qualities-prometheus",
     section: "Topic 5(ii)", questionRef: "2019 HL Topic 5(ii)",
     questionText: "In Aeschylus’ play Prometheus Bound what are the qualities of Prometheus that make him worthy to be a great tragic hero? Support your answer by reference to the play.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "The qualities of Prometheus that make him a great tragic hero might include: He rises to greatness by offering Zeus the advice by which the latter becomes the new ruler of the gods. Prometheus’ forethought affords him the opportunity to be part of Zeus’ new regime. However, his actions in trying to defend and promote the interests of the human race against the tyranny of Zeus that have led to his appalling punishment. So humanity naturally sees him as a hero, stirred by compassion and willing to risk, if not his life (as he is immortal), at least his liberty and well-being for us. He is outspoken and defiant and unwilling to do a deal with Zeus. His compassion towards Io reflects that his feelings towards the human race have not been changed by his punishment. Although advised by Oceanus and warned by Hermes, Prometheus does not choose to seek deliverance by way of negotiation. Prometheus remains stubborn and exacerbates his suffering. Candidates might argue that it is impossible to be a true tragic hero without the risk of death, but Prometheus’s punishment is almost unbearable and he is unlucky enough to foresee most of it. He may be stubborn and cranky, he may be his own worst enemy, but he does have the qualities of a great tragic hero and without him, the human race would have been annihilated.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "The qualities of Prometheus that make him a great tragic hero might include: He rises to greatness by offering Zeus the advice by which the latter becomes the new ruler of the gods. Prometheus’ forethought affords him the opportunity to be part of Zeus’ new regime. However, his actions in trying to defend and promote the interests of the human race against the tyranny of Zeus that have led to his appalling punishment. So humanity naturally sees him as a hero, stirred by compassion and willing to risk, if not his life (as he is immortal), at least his liberty and well-being for us. He is outspoken and defiant and unwilling to do a deal with Zeus. His compassion towards Io reflects that his feelings towards the human race have not been changed by his punishment. Although advised by Oceanus and warned by Hermes, Prometheus does not choose to seek deliverance by way of negotiation. Prometheus remains stubborn and exacerbates his suffering. Candidates might argue that it is impossible to be a true tragic hero without the risk of death, but Prometheus’s punishment is almost unbearable and he is unlucky enough to foresee most of it. He may be stubborn and cranky, he may be his own worst enemy, but he does have the qualities of a great tragic hero and without him, the human race would have been annihilated.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -18306,10 +20039,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 5(iii)", questionRef: "2019 HL Topic 5(iii) Q(a)",
     stem: "In Euripides’ Medea, Medea reveals an extraordinary ability to manipulate people.",
     questionText: "Explain how Medea manipulates the other characters in the play.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Points to include here are: getting the Chorus to promise their silence by making common cause with them as a woman; her tricking of Creon into allowing her and the boys to stay one more day by appealing to his fatherhood; her manipulating Aegeus into promising an oath that will guarantee her sanctuary in Athens by promising him help to have a child; Medea’s securing the Nurse’s co-operation in requesting Jason to visit Medea but not alerting him as to the Colchian’s real motives; her using of the boys to give the gifts to Glauce to persuade her to let them stay and above all, her manipulation of Jason in that second encounter where she plays on his conceited and gullible nature in order to get him to think that she has been “foolish” and now is sorry and has come around to his view.\n\nAt least three examples described. (12, 12, 11.) (35 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Points to include here are: getting the Chorus to promise their silence by making common cause with them as a woman; her tricking of Creon into allowing her and the boys to stay one more day by appealing to his fatherhood; her manipulating Aegeus into promising an oath that will guarantee her sanctuary in Athens by promising him help to have a child; Medea’s securing the Nurse’s co-operation in requesting Jason to visit Medea but not alerting him as to the Colchian’s real motives; her using of the boys to give the gifts to Glauce to persuade her to let them stay and above all, her manipulation of Jason in that second encounter where she plays on his conceited and gullible nature in order to get him to think that she has been “foolish” and now is sorry and has come around to his view.\n\nAt least three examples described. (12, 12, 11.) (35 marks)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18321,25 +20053,109 @@ export const CARDS: SecCard[] = [
     section: "Topic 5(iii)", questionRef: "2019 HL Topic 5(iii) Q(b)",
     stem: "In Euripides’ Medea, Medea reveals an extraordinary ability to manipulate people.",
     questionText: "In what ways does Jason’s character contribute to his downfall?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "His character defects can be summed up as being self-serving, a social climber, gullible and foolish, arrogant and deluded as to his own importance and goodness. A serious failure is the way he underestimates his wife’s clever and vengeful nature. His arrogance is also a factor which contributes to his wretched end. He believes that he has everything under control. Medea targets this aspect of her former husband’s character, wins his confidence about her plans that the boys should be raised by him, thus facilitating her murder plans. Thus, it could be argued that his downfall is due, at least partly to his character defects. Medea cites his broken vows and his lack of duty to his sons. One could also make the point that, even though he has character defects, they hardly deserve the shocking revenge that is visited on Jason.\n\nTwo developed points. (8, 7.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "His character defects can be summed up as being self-serving, a social climber, gullible and foolish, arrogant and deluded as to his own importance and goodness. A serious failure is the way he underestimates his wife’s clever and vengeful nature. His arrogance is also a factor which contributes to his wretched end. He believes that he has everything under control. Medea targets this aspect of her former husband’s character, wins his confidence about her plans that the boys should be raised by him, thus facilitating her murder plans. Thus, it could be argued that his downfall is due, at least partly to his character defects. Medea cites his broken vows and his lack of duty to his sons. One could also make the point that, even though he has character defects, they hardly deserve the shocking revenge that is visited on Jason.\n\nTwo developed points. (8, 7.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t5iva", topicId: "classical-studies-legacy-5", conceptId: "analyse-role-played-oracle-delphi-plot",
     section: "Topic 5(iv)", questionRef: "2019 HL Topic 5(iv) Q(a)",
     questionText: "Analyse the role played by the Oracle at Delphi in the plot of Sophocles’ play Oedipus the King.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "The role of the Oracle at Delphi in Oedipus the King is central. The beginning of the whole sorry mess is with the oracle given to Laius at Delphi which, as Jocasta proudly asserts to Oedipus, came to nothing. She recounts the story of how Laius was told that he would die at the hands of his baby son so he was put out on Mt Cithaeron to die. Then later there is the message from the oracle received by Oedipus himself after he is led to doubt his parentage. This tells him that he will kill his father and sleep with his mother. It is by running away from Corinth, in order not to fulfil this terrible fate that he ends up in Thebes, solving the riddle of the Sphinx and marrying Jocasta, incidentally killing Laius at a place where three roads meet. The first mention of the Oracle in the play is at the start where, ahead of anyone suggesting it, Oedipus has sent his brother-in-law, Creon to find out from Apollo how the plague may be removed from the stricken city. The events of the play are set in motion as a result of what the Oracle has told Creon. When Creon tells him that the murderer of the previous king has to be found and expelled, Oedipus vows to do everything in his power to achieve this. The Oracle has, not only stated his fate at the beginning of his life, it has also woven a web around him to ensure that he will fulfil the prophecy and be the very detective who will find out his own crimes. Working in tandem with the Oracle are the pronouncements of Tiresias, the blind prophet who accuses Oedipus of being the murderer he seeks. At the time, it seems like a preposterous statement and is treated as such by Oedipus, who dismisses it as a vile plot to overthrow him as King of Thebes. The reaction of the chorus is significant here as they realise that either their trusted Oracle (therefore the gods themselves) or their beloved king have to be wrong. This is a terrible dilemma, they wonder if the gods are there at all or is their regime coming to an end. Who can they have faith in if the very Oracle of Apollo is not to be trusted? It is in persuading Oedipus that the sayings of the Oracle at Delphi are meaningless that she mentions Laius’s death at the place where three roads meet. The consequences of ignoring the oracle are, of course, terrible to both of them. The awful inevitability of his doom becomes clear. The moving force of the whole play is provided by the Oracle which affirms the total power of the gods and fate in contrast to the pathetic powerlessness of men, even the best of men, to control their own lives, exemplified by Oedipus himself.\n\nEngagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)", marks: null },
-    ],
+    totalMarks: 40,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "The role of the Oracle at Delphi in Oedipus the King is central. The beginning of the whole sorry mess is with the oracle given to Laius at Delphi which, as Jocasta proudly asserts to Oedipus, came to nothing. She recounts the story of how Laius was told that he would die at the hands of his baby son so he was put out on Mt Cithaeron to die. Then later there is the message from the oracle received by Oedipus himself after he is led to doubt his parentage. This tells him that he will kill his father and sleep with his mother. It is by running away from Corinth, in order not to fulfil this terrible fate that he ends up in Thebes, solving the riddle of the Sphinx and marrying Jocasta, incidentally killing Laius at a place where three roads meet. The first mention of the Oracle in the play is at the start where, ahead of anyone suggesting it, Oedipus has sent his brother-in-law, Creon to find out from Apollo how the plague may be removed from the stricken city. The events of the play are set in motion as a result of what the Oracle has told Creon. When Creon tells him that the murderer of the previous king has to be found and expelled, Oedipus vows to do everything in his power to achieve this. The Oracle has, not only stated his fate at the beginning of his life, it has also woven a web around him to ensure that he will fulfil the prophecy and be the very detective who will find out his own crimes. Working in tandem with the Oracle are the pronouncements of Tiresias, the blind prophet who accuses Oedipus of being the murderer he seeks. At the time, it seems like a preposterous statement and is treated as such by Oedipus, who dismisses it as a vile plot to overthrow him as King of Thebes. The reaction of the chorus is significant here as they realise that either their trusted Oracle (therefore the gods themselves) or their beloved king have to be wrong. This is a terrible dilemma, they wonder if the gods are there at all or is their regime coming to an end. Who can they have faith in if the very Oracle of Apollo is not to be trusted? It is in persuading Oedipus that the sayings of the Oracle at Delphi are meaningless that she mentions Laius’s death at the place where three roads meet. The consequences of ignoring the oracle are, of course, terrible to both of them. The awful inevitability of his doom becomes clear. The moving force of the whole play is provided by the Oracle which affirms the total power of the gods and fate in contrast to the pathetic powerlessness of men, even the best of men, to control their own lives, exemplified by Oedipus himself.\n\nEngagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 16,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 16,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 8,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -18350,10 +20166,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 5(iv)", questionRef: "2019 HL Topic 5(iv) Q(b)",
     stem: "(a) Analyse the role played by the Oracle at Delphi in the plot of Sophocles’ play Oedipus the King.",
     questionText: "What is Jocasta’s attitude to oracles and prophecies?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Jocasta is not a believer in oracles or prophecies. When she hears that the words of a prophet are the cause Oedipus’ anxiety, she dismisses them as “neither here nor there”. She explains to him that life is a matter of chance, no one can tell anything about the future and there is no point even thinking about it. As proof, she tells him the story about the baby son of herself and Laius and how he was supposed to kill his father, but was left out to die on Mount Cithaeron. A feature of the story (that Laius died where three roads met), shakes Oedipus into a memory which worries him even more. This of course, leads to the terrible discovery of who he is. Jocasta initially does not believe in oracles and prophecies at all, but as the facts start to emerge, her attitude is one of denial.\n\nTwo points. (5, 5.) (10 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Jocasta is not a believer in oracles or prophecies. When she hears that the words of a prophet are the cause Oedipus’ anxiety, she dismisses them as “neither here nor there”. She explains to him that life is a matter of chance, no one can tell anything about the future and there is no point even thinking about it. As proof, she tells him the story about the baby son of herself and Laius and how he was supposed to kill his father, but was left out to die on Mount Cithaeron. A feature of the story (that Laius died where three roads met), shakes Oedipus into a memory which worries him even more. This of course, leads to the terrible discovery of who he is. Jocasta initially does not believe in oracles and prophecies at all, but as the facts start to emerge, her attitude is one of denial.\n\nTwo points. (5, 5.) (10 marks)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18364,10 +20179,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t6ia", topicId: "classical-studies-legacy-6", conceptId: "character-penelope-revealed-homer-odyssey-her",
     section: "Topic 6(i)", questionRef: "2019 HL Topic 6(i) Q(a)",
     questionText: "Describe the character of Penelope as revealed in Homer’s Odyssey, up to her reunion with Odysseus in Book 23.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The character of Penelope is shown through her interactions with the Suitors and with her son, Telemachus. We hear of the impact her beauty has when she enters the hall and how she is besieged by the greedy, self-seeking Suitors. We get an idea of her ingenuity in the trick that she has played on them. She has told them that she cannot marry until she has woven a shroud for her father in law, Laertes. This also reveals her loyalty to Odysseus, her husband. Although he has been missing for 17 years, she has not given up on him. Her loyalty stands in stark contrast to the behavior of Clytemnestra and is even spoken of by Agamemnon’s ghost in the underworld. Every traveler who arrives claiming to have news of him is rewarded with warm hospitality from her. We see this when Odysseus arrives disguised as a beggar. Her reaction to the suitors’ treatment of the beggar and Irus suggests that she is a kind lady. Her endurance throughout her husband’s long absence and in the face of the unwelcome attention of the suitors is quite evident. She does stand up to the suitors on a few occasions suggesting that there is a steely side to her personality. An emotional woman, Penelope is afforded the comfort of sleep and respite from her grief by Pallas Athene. A measure of how fragile this woman is can be gleaned from Odysseus’ insistence that she not be informed of his return until the suitors have been dispatched. We assume that she tends to worry about her son as he makes Eurycleia swear not to tell her when he is going in search of his father. She seems to have a somewhat tense relationship with her son, Telemachus. On his return from Sparta he is cross with her when she tries to tell him what to do, although Homer tells us that Penelope is pleased when he stands up to the offensive suitors. She is sceptical when Eurycleia announces that Odysseus has returned and killed the suitors.\n\nThree developed points. (12, 12, 11.) (35 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The character of Penelope is shown through her interactions with the Suitors and with her son, Telemachus. We hear of the impact her beauty has when she enters the hall and how she is besieged by the greedy, self-seeking Suitors. We get an idea of her ingenuity in the trick that she has played on them. She has told them that she cannot marry until she has woven a shroud for her father in law, Laertes. This also reveals her loyalty to Odysseus, her husband. Although he has been missing for 17 years, she has not given up on him. Her loyalty stands in stark contrast to the behavior of Clytemnestra and is even spoken of by Agamemnon’s ghost in the underworld. Every traveler who arrives claiming to have news of him is rewarded with warm hospitality from her. We see this when Odysseus arrives disguised as a beggar. Her reaction to the suitors’ treatment of the beggar and Irus suggests that she is a kind lady. Her endurance throughout her husband’s long absence and in the face of the unwelcome attention of the suitors is quite evident. She does stand up to the suitors on a few occasions suggesting that there is a steely side to her personality. An emotional woman, Penelope is afforded the comfort of sleep and respite from her grief by Pallas Athene. A measure of how fragile this woman is can be gleaned from Odysseus’ insistence that she not be informed of his return until the suitors have been dispatched. We assume that she tends to worry about her son as he makes Eurycleia swear not to tell her when he is going in search of his father. She seems to have a somewhat tense relationship with her son, Telemachus. On his return from Sparta he is cross with her when she tries to tell him what to do, although Homer tells us that Penelope is pleased when he stands up to the offensive suitors. She is sceptical when Eurycleia announces that Odysseus has returned and killed the suitors.\n\nThree developed points. (12, 12, 11.) (35 marks)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18379,25 +20193,119 @@ export const CARDS: SecCard[] = [
     section: "Topic 6(i)", questionRef: "2019 HL Topic 6(i) Q(b)",
     stem: "(a) Describe the character of Penelope as revealed in Homer’s Odyssey, up to her reunion with Odysseus in Book 23.",
     questionText: "What do we learn from their reunion about the relationship between Odysseus and Penelope?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "From the story of the reunion, we learn that Penelope is a good match for her husband. She is very cool and reluctant to embrace him, suspicious that she is being tricked. This ties in with Odysseus’s shrewd, rather sceptical personality. Even when Telemachus reprimands Penelope, she holds her own and does not relent. Odysseus is infuriated and, as she had planned, is fooled into the trick about the bed. This shows us that Penelope is easily a match for Odysseus and also her deep loyalty to him (she is aware that it could be the gods who might be trying to fool her). So their love, loyalty and suitability are shown in the episode.\n\nTwo developed points. (8, 7.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "From the story of the reunion, we learn that Penelope is a good match for her husband. She is very cool and reluctant to embrace him, suspicious that she is being tricked. This ties in with Odysseus’s shrewd, rather sceptical personality. Even when Telemachus reprimands Penelope, she holds her own and does not relent. Odysseus is infuriated and, as she had planned, is fooled into the trick about the bed. This shows us that Penelope is easily a match for Odysseus and also her deep loyalty to him (she is aware that it could be the gods who might be trying to fool her). So their love, loyalty and suitability are shown in the episode.\n\nTwo developed points. (8, 7.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t6ii", topicId: "classical-studies-legacy-6", conceptId: "aeneid-virgil-celebrates-greatness-rome-does",
     section: "Topic 6(ii)", questionRef: "2019 HL Topic 6(ii)",
     questionText: "In the Aeneid, Virgil celebrates the greatness of Rome. How does Virgil bring Rome’s greatness and destiny to the attention of his readers in the Aeneid?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "The main points candidates may include here are: the mission of Aeneas to found the Roman people and its great significance; the superiority of the Romans over other races; the fact that the gods and fate have singled out the Roman race for mastery of the world. Key passages from the Aeneid which deal with these issues (some of which should feature in the answer) are: Juno’s resentment of the Trojans as they are destined to destroy Carthage, her favourite city; Creusa’s prediction to Aeneas of a divine plan; Jupiter’s speech to Venus where he spells out the future destiny and greatness of Aeneas’s descendants; the pageant of the unborn Romans in the Elysian Fields where Anchises spells out to his son the future great generations and the inevitability of Rome being the race that will pacify and civilize the world; the visit of Aeneas to Evander on the site of the future city and his display of where the future sites will be; the shield of Aeneas with the depictions of future great Romans including Augustus on it and Juno’s acceptance of Rome’s destiny in Book 12. Candidates could include the terrible cost to Aeneas and others, especially Dido and Turnus, references to the Punic wars, Julius Caesar and others and allusions to many Roman institutions and customs.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "The main points candidates may include here are: the mission of Aeneas to found the Roman people and its great significance; the superiority of the Romans over other races; the fact that the gods and fate have singled out the Roman race for mastery of the world. Key passages from the Aeneid which deal with these issues (some of which should feature in the answer) are: Juno’s resentment of the Trojans as they are destined to destroy Carthage, her favourite city; Creusa’s prediction to Aeneas of a divine plan; Jupiter’s speech to Venus where he spells out the future destiny and greatness of Aeneas’s descendants; the pageant of the unborn Romans in the Elysian Fields where Anchises spells out to his son the future great generations and the inevitability of Rome being the race that will pacify and civilize the world; the visit of Aeneas to Evander on the site of the future city and his display of where the future sites will be; the shield of Aeneas with the depictions of future great Romans including Augustus on it and Juno’s acceptance of Rome’s destiny in Book 12. Candidates could include the terrible cost to Aeneas and others, especially Dido and Turnus, references to the Punic wars, Julius Caesar and others and allusions to many Roman institutions and customs.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -18408,10 +20316,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 6(iii)", questionRef: "2019 HL Topic 6(iii) Q(a)",
     stem: "Nausicaa is one of the most appealing characters in Homer’s Odyssey.",
     questionText: "Describe the character and role of Nausicaa in the Odyssey.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Nausicaa is the lovely daughter of the King and Queen of the Phaeacians. She, as befits a young princess, goes down to the river with her friends, to wash clothes which signifies her readiness for suitors and marriage. Playing with her friends, she finds the naked and washed-up Odysseus. Unlike them, she doesn’t run away in fear (emboldened by Pallas Athene) but stands and asks him who he is. She clothes him and gives him advice about entering the city. However, she is aware of her own precious reputation and knows that she cannot enter the town with him. She is patently in love with Odysseus and her father, Alcinous, offers her hand to Odysseus in marriage, but he declines, wishing to get home to his family. Nausicaa is the saviour of Odysseus in his hour of need. She is the beautiful maiden whom he is able to resist, showing his love and devotion to Penelope. Nausicaa is portrayed as a kind, considerate, modest and hospitable young woman, perhaps the ideal of the ancient world.\n\nThree points (12, 12, 11.). (35 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Nausicaa is the lovely daughter of the King and Queen of the Phaeacians. She, as befits a young princess, goes down to the river with her friends, to wash clothes which signifies her readiness for suitors and marriage. Playing with her friends, she finds the naked and washed-up Odysseus. Unlike them, she doesn’t run away in fear (emboldened by Pallas Athene) but stands and asks him who he is. She clothes him and gives him advice about entering the city. However, she is aware of her own precious reputation and knows that she cannot enter the town with him. She is patently in love with Odysseus and her father, Alcinous, offers her hand to Odysseus in marriage, but he declines, wishing to get home to his family. Nausicaa is the saviour of Odysseus in his hour of need. She is the beautiful maiden whom he is able to resist, showing his love and devotion to Penelope. Nausicaa is portrayed as a kind, considerate, modest and hospitable young woman, perhaps the ideal of the ancient world.\n\nThree points (12, 12, 11.). (35 marks)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18423,25 +20330,119 @@ export const CARDS: SecCard[] = [
     section: "Topic 6(iii)", questionRef: "2019 HL Topic 6(iii) Q(b)",
     stem: "Nausicaa is one of the most appealing characters in Homer’s Odyssey.",
     questionText: "For what reasons does Odysseus not stay with the Phaeacians?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The Phaeacians live in a kind of fairy-tale world, away from the challenges and hardships of reality. They almost inhabit a dream-world which is luxurious and trouble free. Odysseus is very rooted in the real world and does not belong here. A parallel might be drawn with his refusal to stay with Calypso, even when she offers him immortality. Above all, it is his longing to go home to Penelope and Telemachus in Ithaca that motivates him.\n\nTwo explained reasons. (10, 5.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The Phaeacians live in a kind of fairy-tale world, away from the challenges and hardships of reality. They almost inhabit a dream-world which is luxurious and trouble free. Odysseus is very rooted in the real world and does not belong here. A parallel might be drawn with his refusal to stay with Calypso, even when she offers him immortality. Above all, it is his longing to go home to Penelope and Telemachus in Ithaca that motivates him.\n\nTwo explained reasons. (10, 5.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t6iv", topicId: "classical-studies-legacy-6", conceptId: "character-chulainn-character-aeneas-virgil-aeneid",
     section: "Topic 6(iv)", questionRef: "2019 HL Topic 6(iv)",
     questionText: "Compare the character of Cúchulainn in the Táin with the character of Aeneas in Virgil’s Aeneid.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Both Aeneas and Cuchulainn are heroes and great warriors but there the similarity ends. Cúchulainn’s aim is simple: to keep the men of Ireland out of Ulster and to defend the honour of the men of Ulster. He fights brilliantly and happily – it is what he was born to do and he has no other interest. Aeneas is a far more complex character. He is a leader of comrades to whom he is devoted, Cúchulainn is a one-man operation. Aeneas’s mission is also more onerous – he has to found a new race of people in a new land. Unlike Cúchulainn, he is weighed down by Fate which makes demands of him. He has a more complex moral universe than the Celtic hero. Aeneas is not such a willing fighter, often he fights reluctantly because he must. He is generally not a warmonger. We do not hear about Cúchulainn’s emotions in general (except on the death of Ferdia) but Aeneas’ emotions are described in detail and often throughout the poem (e.g. Dido episode; feelings towards his father; comrades etc.) Cuchulainn is a more simple, heroic figure, he has a job to do and he does it with relish. Aeneas is the product of a more sophisticated society and this shows in his more nuanced character. Candidates should be able to refer to examples from the epics, by necessity they may concentrate more on the character of Aeneas than that of Cuchulainn.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Both Aeneas and Cuchulainn are heroes and great warriors but there the similarity ends. Cúchulainn’s aim is simple: to keep the men of Ireland out of Ulster and to defend the honour of the men of Ulster. He fights brilliantly and happily – it is what he was born to do and he has no other interest. Aeneas is a far more complex character. He is a leader of comrades to whom he is devoted, Cúchulainn is a one-man operation. Aeneas’s mission is also more onerous – he has to found a new race of people in a new land. Unlike Cúchulainn, he is weighed down by Fate which makes demands of him. He has a more complex moral universe than the Celtic hero. Aeneas is not such a willing fighter, often he fights reluctantly because he must. He is generally not a warmonger. We do not hear about Cúchulainn’s emotions in general (except on the death of Ferdia) but Aeneas’ emotions are described in detail and often throughout the poem (e.g. Dido episode; feelings towards his father; comrades etc.) Cuchulainn is a more simple, heroic figure, he has a job to do and he does it with relish. Aeneas is the product of a more sophisticated society and this shows in his more nuanced character. Candidates should be able to refer to examples from the epics, by necessity they may concentrate more on the character of Aeneas than that of Cuchulainn.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -18451,10 +20452,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t7ia", topicId: "classical-studies-legacy-7", conceptId: "virgil-underworld-does-create-atmosphere-bleakness",
     section: "Topic 7(i)", questionRef: "2019 HL Topic 7(i) Q(a)",
     questionText: "In Virgil’s extract The Underworld how does he create an atmosphere of bleakness and horror?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "In this excerpt from Virgil’s Aeneid, the mood of horror and bleakness is created by Virgil’s use of language and powerful imagery. He evokes sounds, smells and sights such as the “curst light of the wavering moon” and the world “uncoloured” which makes for a sinister start. He describes the awful creatures such as disease, poverty and fear that linger at the doorway of the Underworld and the Furies with snake hair tied with blood red ribbons. There is a combination of gloom and danger in his descriptions. Terrifying beasts including Scylla, the Hydra and Briareus, the Chimaera and the Gorgons add to the mood of fear, so that even Aeneas draws his sword to fight. There is a graphic description of the stinking marsh “foul ooze…belching” where the filthy and ancient Charon in his rusty boat awaits. The bleakness is added to by the famous simile of the souls compared to autumn leaves or migrating birds. In his description of the smells and sounds from Tartarus, the horror of various kinds of torture, too awful for him to see, are evoked. His description is very vivid and atmospheric. There is a wealth of detail in the extract; the gloom, the personifications of the ills of humanity; the grotesque monsters, the countless souls crowding the bank etc. Both ‘horror’ and ‘bleakness’ should be addressed.\n\nThree points. (12, 12, 11.) (35 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "In this excerpt from Virgil’s Aeneid, the mood of horror and bleakness is created by Virgil’s use of language and powerful imagery. He evokes sounds, smells and sights such as the “curst light of the wavering moon” and the world “uncoloured” which makes for a sinister start. He describes the awful creatures such as disease, poverty and fear that linger at the doorway of the Underworld and the Furies with snake hair tied with blood red ribbons. There is a combination of gloom and danger in his descriptions. Terrifying beasts including Scylla, the Hydra and Briareus, the Chimaera and the Gorgons add to the mood of fear, so that even Aeneas draws his sword to fight. There is a graphic description of the stinking marsh “foul ooze…belching” where the filthy and ancient Charon in his rusty boat awaits. The bleakness is added to by the famous simile of the souls compared to autumn leaves or migrating birds. In his description of the smells and sounds from Tartarus, the horror of various kinds of torture, too awful for him to see, are evoked. His description is very vivid and atmospheric. There is a wealth of detail in the extract; the gloom, the personifications of the ills of humanity; the grotesque monsters, the countless souls crowding the bank etc. Both ‘horror’ and ‘bleakness’ should be addressed.\n\nThree points. (12, 12, 11.) (35 marks)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-2","verbatim":"12","marks":12,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12]},{"id":"allocation-3","verbatim":"11","marks":11,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18465,25 +20465,119 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t7ib", topicId: "classical-studies-legacy-7", conceptId: "reading-other-prescribed-poems-virgil-also",
     section: "Topic 7(i)", questionRef: "2019 HL Topic 7(i) Q(b)",
     questionText: "From your reading of other prescribed poems by Virgil, explain how he can also be a poet of happiness and light.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Other poems which reveal the light and happy side of Virgil’s writing include the two eclogues, the Song of Silenus and Birth of the Saviour. The first shows light-hearted humour where the hungover Silenus is “captured” by two satyrs and forced to tell his stories. There is a joyous atmosphere as the nymphs and woodland creatures gather to hear him tell his tales on into the gathering dusk. The Birth of the Saviour looks forward to a time of peace and plenty with beautiful descriptions of the bounty of nature including the multi-coloured lambs. Also in Rustic Happiness and A Farmer’s Calendar, we get a wholesome and happy view of a farmer’s life lived in hard work and simple pleasures. Much of Virgil’s positive view of life is linked with the loveliness of nature. While the story Hercules and Cacus is quite dark, it ends happily with the people of Evander freed from the tyranny of the terrible monster and so they rejoice in their deliverance.\n\nTwo developed points. (8, 7.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Other poems which reveal the light and happy side of Virgil’s writing include the two eclogues, the Song of Silenus and Birth of the Saviour. The first shows light-hearted humour where the hungover Silenus is “captured” by two satyrs and forced to tell his stories. There is a joyous atmosphere as the nymphs and woodland creatures gather to hear him tell his tales on into the gathering dusk. The Birth of the Saviour looks forward to a time of peace and plenty with beautiful descriptions of the bounty of nature including the multi-coloured lambs. Also in Rustic Happiness and A Farmer’s Calendar, we get a wholesome and happy view of a farmer’s life lived in hard work and simple pleasures. Much of Virgil’s positive view of life is linked with the loveliness of nature. While the story Hercules and Cacus is quite dark, it ends happily with the people of Evander freed from the tyranny of the terrible monster and so they rejoice in their deliverance.\n\nTwo developed points. (8, 7.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t7ii", topicId: "classical-studies-legacy-7", conceptId: "reading-propertius-poems-course-analyse-nature",
     section: "Topic 7(ii)", questionRef: "2019 HL Topic 7(ii)",
     questionText: "From your reading of Propertius’ poems on your course, analyse the nature of his relationship with Cynthia.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should base their answers mainly on the poems relating to Cynthia (Gone, Gone to Clitumnus, Cynthia is Dead, Cynthia). However they may draw on his other poems for additional supporting material. Candidates should deal with his conflicts with Cynthia, his intense devotion to her and his rivalry for her). His volatile relationship with Cynthia is best revealed in Cynthia which shows elements of sexual violence as well as emotional conflict. His neediness and insecurity leading to outbursts of violence are obvious here. His jealousy of her attentions from other potential lovers is clear in Gone to Clitumnus as is his desire for her. His obsession with love, but always as a source of pain is evident in Two Requests (“you who were born to hurt me”) showing that for Propertius, love is a source of pleasure but also, inevitably of pain too. He thinks that it is entirely appropriate that a little mischievous boy with a bow and arrow is the one in charge of love, which is a source of pain. His lament for Cynthia in Cynthia Is Dead is heart-wrenching and shows us his dark, gloomy side. One has to feel that as a lover, he was obsessive, demanding, possessive and very difficult.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)", marks: null },
-    ],
+    totalMarks: 50,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "Candidates should base their answers mainly on the poems relating to Cynthia (Gone, Gone to Clitumnus, Cynthia is Dead, Cynthia). However they may draw on his other poems for additional supporting material. Candidates should deal with his conflicts with Cynthia, his intense devotion to her and his rivalry for her). His volatile relationship with Cynthia is best revealed in Cynthia which shows elements of sexual violence as well as emotional conflict. His neediness and insecurity leading to outbursts of violence are obvious here. His jealousy of her attentions from other potential lovers is clear in Gone to Clitumnus as is his desire for her. His obsession with love, but always as a source of pain is evident in Two Requests (“you who were born to hurt me”) showing that for Propertius, love is a source of pleasure but also, inevitably of pain too. He thinks that it is entirely appropriate that a little mischievous boy with a bow and arrow is the one in charge of love, which is a source of pain. His lament for Cynthia in Cynthia Is Dead is heart-wrenching and shows us his dark, gloomy side. One has to feel that as a lover, he was obsessive, demanding, possessive and very difficult.\n\nEngagement, 20; Development, 20; Overall Evaluation, 10. (50 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 20,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16,
+                            17,
+                            18,
+                            19,
+                            20
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 10,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -18493,10 +20587,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t7iiia", topicId: "classical-studies-legacy-7", conceptId: "horatius-his-companions-saved-rome-livy",
     section: "Topic 7(iii)", questionRef: "2019 HL Topic 7(iii) Q(a)",
     questionText: "Describe how Horatius and his two companions saved Rome according to Livy in Horatius on the Bridge.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The story begins with Lars Porsenna and his troops coming to the aid of the ousted King Tarquin to take over Rome. Horatius, Spurio Larcius and Titus Herminius stand on the bridge holding back the attackers while the rest of the Roman soldiers escape into the city. After a while Horatius urges the other two to get away. He continues to defend the bridge on his own. Meantime the Romans are working furiously to demolish the bridge. Just as the bridge collapses he jumps into the Tiber, praying that the River God will accept him. He then manages to reach safety on the city side.\n\nA coherent description. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The story begins with Lars Porsenna and his troops coming to the aid of the ousted King Tarquin to take over Rome. Horatius, Spurio Larcius and Titus Herminius stand on the bridge holding back the attackers while the rest of the Roman soldiers escape into the city. After a while Horatius urges the other two to get away. He continues to defend the bridge on his own. Meantime the Romans are working furiously to demolish the bridge. Just as the bridge collapses he jumps into the Tiber, praying that the River God will accept him. He then manages to reach safety on the city side.\n\nA coherent description. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18537,10 +20630,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t7iva", topicId: "classical-studies-legacy-7", conceptId: "main-concerns-ovid-prescribed-poems-course",
     section: "Topic 7(iv)", questionRef: "2019 HL Topic 7(iv) Q(a)",
     questionText: "Discuss the main concerns of Ovid in the prescribed poems on your course.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "From the prescribed poems, Ovid’s main theme is probably love and flirtation, which can be seen in the Art of Love, where he discusses the foibles of love and how women can be fickle and greedy. In Unfair he is bitter about the random charges and vain suspicions of his girlfriend. In Misery in Exile, Ovid is very depressed in exile from Rome and how he feels buried in a wasteland far from home writing about no one. Another issue is the nature of the love, the good life and virtue which can be found in Baucis and Philemon. Here he praises the goodness and simplicity of the old couple and their unmaterialistic way of life which earns them the rewards of Jupiter and Mercury. Candidates should discuss at least two themes with evidence from the poems.\n\nThree developed points. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "From the prescribed poems, Ovid’s main theme is probably love and flirtation, which can be seen in the Art of Love, where he discusses the foibles of love and how women can be fickle and greedy. In Unfair he is bitter about the random charges and vain suspicions of his girlfriend. In Misery in Exile, Ovid is very depressed in exile from Rome and how he feels buried in a wasteland far from home writing about no one. Another issue is the nature of the love, the good life and virtue which can be found in Baucis and Philemon. Here he praises the goodness and simplicity of the old couple and their unmaterialistic way of life which earns them the rewards of Jupiter and Mercury. Candidates should discuss at least two themes with evidence from the poems.\n\nThree developed points. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18551,10 +20643,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t7ivb", topicId: "classical-studies-legacy-7", conceptId: "ovid-poems-appealed-most-chose-particular",
     section: "Topic 7(iv)", questionRef: "2019 HL Topic 7(iv) Q(b)",
     questionText: "Which one of Ovid’s poems appealed to you most? Explain why you chose this particular poem.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Any of Ovid’s prescribed poems is valid so long as there is a reasonably good grasp of the theme, two good reasons for picking it and a couple of references from the poem in support.\n\nTwo points of explanation. (10, 10.) (20 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Any of Ovid’s prescribed poems is valid so long as there is a reasonably good grasp of the theme, two good reasons for picking it and a couple of references from the poem in support.\n\nTwo points of explanation. (10, 10.) (20 marks)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -18674,10 +20765,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(i)", questionRef: "2019 HL Topic 8(i) Q(d)",
     stem: "Photograph A on Paper X shows a vase.",
     questionText: "Comment on the decoration of this vase.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The base colour is creamy white and there is a sun burst at the base, then a row of wild goats and a row of bulls and deer in a dark brown glaze. There are simple geometric patterns in between these rows and in between the animals. The animals are stylized but lively, drawn part in outline and part in silhouette with no incisions. They are observed from nature and not in oriental formulaic style.\n\nThree points. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The base colour is creamy white and there is a sun burst at the base, then a row of wild goats and a row of bulls and deer in a dark brown glaze. There are simple geometric patterns in between these rows and in between the animals. The animals are stylized but lively, drawn part in outline and part in silhouette with no incisions. They are observed from nature and not in oriental formulaic style.\n\nThree points. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18847,10 +20937,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(ii)", questionRef: "2019 HL Topic 8(ii) Q(d)",
     stem: "Photograph B on Paper X shows the plan of the temple of Hephaistos. Photograph C shows the temple of Hephaistos itself (also known as the “Theseum”).",
     questionText: "Using the correct architectural terms write a description of the temple.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "This is a very typical classical Doric temple with its 6 x 13 columns on a standard stylobate. It has a pronaos and an opisthodomos, each with 2 columns and it faces east as is typical. The main room is the naos or shrine for the statue of the god. It is externally very well preserved with the sharp Doric fluting on the column shafts, the echinus (quite slender in the classical style), and abacus. Unusually it has a continuous frieze over the two porches. Above the column captitals is the entablature comprised of the plain architrave, guttae, regula, taenia and the Doric frieze made up of metopes and triglyphs (some of the metopes showing Theseus and the Minotaur are still in situ and led to a wrong identification of the temple as a Theseum). Above this are the mutules and more guttae with the cornice above. At each end was a triangular pediment and there was a pitched roof with tiles. The roof line was finished off with antefixes and acroteria.\n\nThree points. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "This is a very typical classical Doric temple with its 6 x 13 columns on a standard stylobate. It has a pronaos and an opisthodomos, each with 2 columns and it faces east as is typical. The main room is the naos or shrine for the statue of the god. It is externally very well preserved with the sharp Doric fluting on the column shafts, the echinus (quite slender in the classical style), and abacus. Unusually it has a continuous frieze over the two porches. Above the column captitals is the entablature comprised of the plain architrave, guttae, regula, taenia and the Doric frieze made up of metopes and triglyphs (some of the metopes showing Theseus and the Minotaur are still in situ and led to a wrong identification of the temple as a Theseum). Above this are the mutules and more guttae with the cornice above. At each end was a triangular pediment and there was a pitched roof with tiles. The roof line was finished off with antefixes and acroteria.\n\nThree points. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -18965,10 +21054,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(iii)", questionRef: "2019 HL Topic 8(iii) Q(c)",
     stem: "Study Photograph D on Paper X.",
     questionText: "What features of this statue make it typical of its period?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The features of the statue, nicknamed “almond-eyes” that make it typical of its era are as follows: It is in a very still, formal archaic pose with stylized elements. The figure is quite stiff with the frontality of all of the archaic korai. But it has some more modern elements including a close observation of the different fabrics of the chiton (underneath and crinkly) and the himation/mantle (diagonal cloak made of heavy cloth). The varied folds and rather fussy drapery are unmistakably late archaic. Another late archaic feature is the more realistic face, with well observed deep-set eyes and contoured cheekbones. Her lips are not in the earlier standard archaic smile but are quite realistic. Also, typical of the period is her very ornate and delicate hair, piled up in the front and falling over, displaced by her shoulders. An impression of dainty elegance. They would have been richly coloured.\n\nThree features explained. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The features of the statue, nicknamed “almond-eyes” that make it typical of its era are as follows: It is in a very still, formal archaic pose with stylized elements. The figure is quite stiff with the frontality of all of the archaic korai. But it has some more modern elements including a close observation of the different fabrics of the chiton (underneath and crinkly) and the himation/mantle (diagonal cloak made of heavy cloth). The varied folds and rather fussy drapery are unmistakably late archaic. Another late archaic feature is the more realistic face, with well observed deep-set eyes and contoured cheekbones. Her lips are not in the earlier standard archaic smile but are quite realistic. Also, typical of the period is her very ornate and delicate hair, piled up in the front and falling over, displaced by her shoulders. An impression of dainty elegance. They would have been richly coloured.\n\nThree features explained. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19002,10 +21090,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(iii)", questionRef: "2019 HL Topic 8(iii) Q(d)",
     stem: "Study Photograph D on Paper X.",
     questionText: "What, in your opinion, does Richter mean when she says this statue, “shows the combination of stylisation and naturalism at its best”?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "This figure does show a lovely combination of stylization and naturalism. She is still certainly archaic in the stiffness of her stance and her rigid, forward look but elements of naturalism soften her appearance compared to that of say the Berlin Kore or the Maid of Auxerre (candidates should be able to compare her to an earlier kore to show that they can see the differences, either in this part of the question or in (b)). Her face is contoured and quite realistic and the different weights given to the folds in the drapery are another example of the observation of reality. So she is a lovely mix of the formal and the natural, a crossover from one era to the next. Also valid here would be a mention of a later female statue to show that the candidate knows how styles of sculpture developed from here.\n\nTwo brief points. (5, 5.) (10 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "This figure does show a lovely combination of stylization and naturalism. She is still certainly archaic in the stiffness of her stance and her rigid, forward look but elements of naturalism soften her appearance compared to that of say the Berlin Kore or the Maid of Auxerre (candidates should be able to compare her to an earlier kore to show that they can see the differences, either in this part of the question or in (b)). Her face is contoured and quite realistic and the different weights given to the folds in the drapery are another example of the observation of reality. So she is a lovely mix of the formal and the natural, a crossover from one era to the next. Also valid here would be a mention of a later female statue to show that the candidate knows how styles of sculpture developed from here.\n\nTwo brief points. (5, 5.) (10 marks)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19148,10 +21235,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 8(iv)", questionRef: "2019 HL Topic 8(iv) Q(d)",
     stem: "Look at the sculpture shown in Photograph E on Paper X.",
     questionText: "What features of this sculpture are typical of this period?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Particular features include total mastery of the depiction of the human body, but with a typical fourth century set of proportions – a smaller head and longer, leaner limbs than a typical male figure of the fifth century BC such as the Spear Bearer of Polykleitos. The figures are very natural and relaxed and compared to the Classical period, there is a more emotional feel to the sculptures with the connection between the adult Hermes and the baby Dionysus. The sculpting of Gods emphasizes the human rather than the divine. The caught in a moment, natural style of the composition, less formal than earlier high classical sculpture is also typical of the fourth century.\n\nThree points. (10, 10, 10.) (30 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Particular features include total mastery of the depiction of the human body, but with a typical fourth century set of proportions – a smaller head and longer, leaner limbs than a typical male figure of the fifth century BC such as the Spear Bearer of Polykleitos. The figures are very natural and relaxed and compared to the Classical period, there is a more emotional feel to the sculptures with the connection between the adult Hermes and the baby Dionysus. The sculpting of Gods emphasizes the human rather than the divine. The caught in a moment, natural style of the composition, less formal than earlier high classical sculpture is also typical of the fourth century.\n\nThree points. (10, 10, 10.) (30 marks)", marks: 30, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-3","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19184,10 +21270,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t9ia", topicId: "classical-studies-legacy-9", conceptId: "his-programme-education-children-stories-deemed",
     section: "Topic 9(i)", questionRef: "2019 HL Topic 9(i) Q(a)",
     questionText: "In his programme of education for children, which stories are deemed suitable and which stories are banned by Plato?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The two main types of stories are of gods and heroes. The stories should be edifying and should see good deeds rewarded. There should be fearlessness in the face of danger and death. Children’s minds should be shaped to only one purpose, the good of the state. So stories of gods and heroes behaving as they should are required, as in the well-known stories of Homer and Hesiod. Bravery should be encouraged by these stories. All stories should be banned that show the gods committing crimes or evil acts. They should not be shown cheating or lying or doing harm. Nor should any hero be seen fearing death or behaving in an unseemly way (no immoderate laughter!). There should be no stories which reward bad deeds. Laments should not be permitted. Stories which give children a fear of death though gloomy or frightening pictures of the Underworld should not be allowed either. Young children are impressionable; what they learn stays with them and forms their minds and characters. If they hear of gods and heroes behaving as in many of the well-known stories of Homer and Hesiod, they will think it acceptable to do likewise. Guardians must be brave and not fear death, so stories should encourage this state of mind.\n\nTwo points. (10, 5.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The two main types of stories are of gods and heroes. The stories should be edifying and should see good deeds rewarded. There should be fearlessness in the face of danger and death. Children’s minds should be shaped to only one purpose, the good of the state. So stories of gods and heroes behaving as they should are required, as in the well-known stories of Homer and Hesiod. Bravery should be encouraged by these stories. All stories should be banned that show the gods committing crimes or evil acts. They should not be shown cheating or lying or doing harm. Nor should any hero be seen fearing death or behaving in an unseemly way (no immoderate laughter!). There should be no stories which reward bad deeds. Laments should not be permitted. Stories which give children a fear of death though gloomy or frightening pictures of the Underworld should not be allowed either. Young children are impressionable; what they learn stays with them and forms their minds and characters. If they hear of gods and heroes behaving as in many of the well-known stories of Homer and Hesiod, they will think it acceptable to do likewise. Guardians must be brave and not fear death, so stories should encourage this state of mind.\n\nTwo points. (10, 5.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"10","marks":10,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -19199,10 +21284,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 9(i)", questionRef: "2019 HL Topic 9(i) Q(b)",
     stem: "(a) In his programme of education for children, which stories are deemed suitable and which stories are banned by Plato?",
     questionText: "How does Plato justify his choices and his rejections?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The central point is that education means training the mind and character for the greater good of the state. So, only stories that fit in with that aim are permitted. Young children are impressionable and so what they learn from stories stays with them and forms their minds and characters. If they hear of gods and heroes misbehaving, e.g. Cronus’ treatment of Ouranus, they will think it acceptable to behave likewise. God is the source of all good therefore, only stories that reflect this are permitted. Guardians must not be influenced by dreadful depictions from the underworld lest they become so fearful of death that they will choose defeat and surrender rather than fighting to the death. Stories in which heroes show excessive grief, e.g. Achilles and Priam, and stories of lamentation at the loss of a family member are deemed unsuitable for the training of guardians because they encourage an attitude which is more concerned with self than with community. Stories featuring overeating or too much laughter are not conducive with inculcating self-discipline. For the choices Plato suggests (few as they are) mention may be made of when Homer makes Odysseus strike himself on the chest and “call his heart to order” or of Diomedes’ words in the Iliad IV: “Be quiet, man, and take your cue from me.”\n\nThree developed points. (9, 8, 8.) (25 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The central point is that education means training the mind and character for the greater good of the state. So, only stories that fit in with that aim are permitted. Young children are impressionable and so what they learn from stories stays with them and forms their minds and characters. If they hear of gods and heroes misbehaving, e.g. Cronus’ treatment of Ouranus, they will think it acceptable to behave likewise. God is the source of all good therefore, only stories that reflect this are permitted. Guardians must not be influenced by dreadful depictions from the underworld lest they become so fearful of death that they will choose defeat and surrender rather than fighting to the death. Stories in which heroes show excessive grief, e.g. Achilles and Priam, and stories of lamentation at the loss of a family member are deemed unsuitable for the training of guardians because they encourage an attitude which is more concerned with self than with community. Stories featuring overeating or too much laughter are not conducive with inculcating self-discipline. For the choices Plato suggests (few as they are) mention may be made of when Homer makes Odysseus strike himself on the chest and “call his heart to order” or of Diomedes’ words in the Iliad IV: “Be quiet, man, and take your cue from me.”\n\nThree developed points. (9, 8, 8.) (25 marks)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -19213,10 +21297,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t9ic", topicId: "classical-studies-legacy-9", conceptId: "agree-plato-views-stories-reasons",
     section: "Topic 9(i)", questionRef: "2019 HL Topic 9(i) Q(c)",
     questionText: "Do you agree with Plato’s views on stories? Give reasons for your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates may agree or disagree as long as they engage with the question as Plato poses it and provide two reasons why they agree or disagree.\n\nTwo briefly explained reasons. (5, 5.) (10 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Candidates may agree or disagree as long as they engage with the question as Plato poses it and provide two reasons why they agree or disagree.\n\nTwo briefly explained reasons. (5, 5.) (10 marks)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -19227,10 +21310,9 @@ export const CARDS: SecCard[] = [
     id: "clas-2019-hl-t9iia", topicId: "classical-studies-legacy-9", conceptId: "does-plato-propose-select-future-philosopher",
     section: "Topic 9(ii)", questionRef: "2019 HL Topic 9(ii) Q(a)",
     questionText: "How does Plato propose to select the future Philosopher Kings for his Ideal State?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    tariffModel: {"kind":"fixed"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The philosopher declares that in his ideal state a distinction must be established between those who are to govern and those who are to be governed. Those who will govern must be the best and most just of rulers, just as the best farmers are those who have the best skill at farming. Those who are older must have authority over those who are younger. The best guardians are those who are intelligent and capable, who have the greatest skill in looking after the interests of the state and who care for these interests because people care most for what they love. Socrates is convinced that the deepest affection is based on community of interests when people feel that their own good and bad fortune is completely bound up with that of somebody else. From their earliest years, potential rulers must be watched closely and should be set tasks in the doing of which they are most likely to forget or be led astray from this principle. Only those who do not forget and are not easily misled must be chosen as rulers. These would-be rulers must also be exposed to pain and suffering to gauge their reaction. Finally, their reaction to propaganda must be observed. When they are young, rulers must be introduced to fear and given opportunities for pleasure, testing them more rigorously than gold or silver are tested in the furnace.\n\nThree developed points. (9, 8, 8.) (25 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The philosopher declares that in his ideal state a distinction must be established between those who are to govern and those who are to be governed. Those who will govern must be the best and most just of rulers, just as the best farmers are those who have the best skill at farming. Those who are older must have authority over those who are younger. The best guardians are those who are intelligent and capable, who have the greatest skill in looking after the interests of the state and who care for these interests because people care most for what they love. Socrates is convinced that the deepest affection is based on community of interests when people feel that their own good and bad fortune is completely bound up with that of somebody else. From their earliest years, potential rulers must be watched closely and should be set tasks in the doing of which they are most likely to forget or be led astray from this principle. Only those who do not forget and are not easily misled must be chosen as rulers. These would-be rulers must also be exposed to pain and suffering to gauge their reaction. Finally, their reaction to propaganda must be observed. When they are young, rulers must be introduced to fear and given opportunities for pleasure, testing them more rigorously than gold or silver are tested in the furnace.\n\nThree developed points. (9, 8, 8.) (25 marks)", marks: 25, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25], parts: [{"id":"allocation-1","verbatim":"9","marks":9,"permittedMarks":[0,1,2,3,4,5,6,7,8,9]},{"id":"allocation-2","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-3","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -19245,7 +21327,7 @@ export const CARDS: SecCard[] = [
     answerPresentation: "reference",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Their way of life included the fact that none of them should have any property beyond what was absolutely necessary they should not have a private house. Their provisions should be only very basic. They should agree to receive from the citizens what food they need, neither a surplus or deficit. They should not be allowed to own or come into contact with silver or gold at all to keep them free from corruption. Ownership of private property would destroy their loyalty to the state and would mean that they would not put the state first. The lifestyle suggested here is very draconian and regimented with no provision for private or family life.\n\nThree developed points. (9, 9, 8.) (25 marks)", marks: null },
+    { id: "guidance", kind: "point", verbatim: "Their way of life included the fact that none of them should have any property beyond what was absolutely necessary they should not have a private house. Their provisions should be only very basic. They should agree to receive from the citizens what food they need, neither a surplus or deficit. They should not be allowed to own or come into contact with silver or gold at all to keep them free from corruption. Ownership of private property would destroy their loyalty to the state and would mean that they would not put the state first. The lifestyle suggested here is very draconian and regimented with no provision for private or family life.\n\nThree developed points. (9, 9, 8.) (25 marks)", marks: null, contextNote: "Unscored practice: The scheme prints “Three developed points. (9, 9, 8.)” and a total of 25 marks. The three allocations add to 26, so the printed scoring conflicts. The paper’s 25-mark total and the original guidance are retained." },
     ],
   } as SecCard,
   {
@@ -19260,7 +21342,7 @@ export const CARDS: SecCard[] = [
     answerPresentation: "reference",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "According to Socrates all members of the community must first be persuaded that the upbringing they received happened in a dream, that in reality they were created and reared, along with their equipment and weapons, in the depths of the earth. Then, after they were complete, Mother Earth herself brought them to the surface, up to the light of day. They must regard the land where they live as their mother and protect her if she is attacked. Furthermore, they must regard their fellow citizens as brothers born of the same Mother Earth. All the citizens should be made aware that they are brothers but that in the composition of those who are qualified Rulers, Mother Earth added gold, while she put silver in the Auxiliaries and iron and bronze in the farmers and in the rest of the community. Children will usually resemble their parents, being of the same stock, however, occasionally a silver child will be born of golden parents, or a golden child from silver parents and so on. As such, Rulers must exercise their function as Guardians with particular care by watching the mixture of metals in the characters of the children. If one of their own children has bronze or iron in its make-up, they must harden their hearts and demote it to the ranks of the industrial and agricultural class where it properly belongs. Similarly, if a child of the lowest class is born with gold or silver in its nature, it is the duty of the rulers to promote it to be a Guardian. The community should be convinced of a prophecy that the state will be ruined when it has rulers of silver and bronze. Socrates is convinced that this foundation myth should eventually increase the citizen’s loyalty to the state and to each other.\n\nA coherent outline of the myth. (9, 9, 8.) (25 marks)", marks: null },
+    { id: "guidance", kind: "point", verbatim: "According to Socrates all members of the community must first be persuaded that the upbringing they received happened in a dream, that in reality they were created and reared, along with their equipment and weapons, in the depths of the earth. Then, after they were complete, Mother Earth herself brought them to the surface, up to the light of day. They must regard the land where they live as their mother and protect her if she is attacked. Furthermore, they must regard their fellow citizens as brothers born of the same Mother Earth. All the citizens should be made aware that they are brothers but that in the composition of those who are qualified Rulers, Mother Earth added gold, while she put silver in the Auxiliaries and iron and bronze in the farmers and in the rest of the community. Children will usually resemble their parents, being of the same stock, however, occasionally a silver child will be born of golden parents, or a golden child from silver parents and so on. As such, Rulers must exercise their function as Guardians with particular care by watching the mixture of metals in the characters of the children. If one of their own children has bronze or iron in its make-up, they must harden their hearts and demote it to the ranks of the industrial and agricultural class where it properly belongs. Similarly, if a child of the lowest class is born with gold or silver in its nature, it is the duty of the rulers to promote it to be a Guardian. The community should be convinced of a prophecy that the state will be ruined when it has rulers of silver and bronze. Socrates is convinced that this foundation myth should eventually increase the citizen’s loyalty to the state and to each other.\n\nA coherent outline of the myth. (9, 9, 8.) (25 marks)", marks: null, contextNote: "Unscored practice: The scheme prints “A coherent outline of the myth. (9, 9, 8.)” and a total of 25 marks. The three allocations add to 26, so the printed scoring conflicts. The paper’s 25-mark total and the original guidance are retained." },
     ],
   } as SecCard,
   {
@@ -19272,10 +21354,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 9(iii)", questionRef: "2019 HL Topic 9(iii) Q(b)",
     stem: "In Plato’s Republic, Socrates speaks of the need for a “magnificent myth”.",
     questionText: "According to Socrates, why is this myth necessary?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "It is essential for the common good that each person should be doing what they are best at and what is good for all. Common brotherhood means that each works for the good of the whole state. Belief in the myth will ensure harmony between classes in the Ideal State, and make them loyal to the State.\n\nTwo points. (5, 5.) (10 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "It is essential for the common good that each person should be doing what they are best at and what is good for all. Common brotherhood means that each works for the good of the whole state. Belief in the myth will ensure harmony between classes in the Ideal State, and make them loyal to the State.\n\nTwo points. (5, 5.) (10 marks)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
@@ -19287,25 +21368,109 @@ export const CARDS: SecCard[] = [
     section: "Topic 9(iii)", questionRef: "2019 HL Topic 9(iii) Q(c)",
     stem: "In Plato’s Republic, Socrates speaks of the need for a “magnificent myth”.",
     questionText: "Do you think that Socrates is justified in deceiving the citizens by the use of this myth? Explain your answer.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "Candidates should give a personal response here with at least two reasons why they think this stance is justified or not, reference to modern historical examples would be valid here.\n\nTwo points of explanation. (8, 7.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "Candidates should give a personal response here with at least two reasons why they think this stance is justified or not, reference to modern historical examples would be valid here.\n\nTwo points of explanation. (8, 7.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
   } as SecCard,
   {
-    ...base, kind: "question",
+    ...base, kind: "rubric",
     year: 2019, level: "higher",
     paperFileid: "LC008ALP000EV",
-    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Higher Level — © State Examinations Commission.",
+    schemeCitation: "Allocation and indicative guidance quoted from the SEC marking scheme, Classical Studies 2019 Higher Level, including Appendix 1 — © State Examinations Commission.",
     id: "clas-2019-hl-t9iva", topicId: "classical-studies-legacy-9", conceptId: "letter-vii-does-plato-justify-his",
     section: "Topic 9(iv)", questionRef: "2019 HL Topic 9(iv) Q(a)",
     questionText: "In Letter VII, how does Plato explain and justify his return to Syracuse?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
-    rows: [
-    { id: "guidance", kind: "point", verbatim: "The reasons Plato gives are: Dion begged him to go because Dionysius the king of Syracuse was said to be enthusiastic about philosophy; friends from Sicily and Italy urged the same course; Dionysius sent a letter promising to settle Dion’s affairs satisfactorily if Plato returned but threatening the reverse if he did not. Plato says that Dionysius was ashamed of how others might see him if he did not get Plato to return as he wanted the reputation of being a philosopher. Plato also wants to show that he is, indeed, a good friend to Dion and to philosophy.\n\nEngagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)", marks: null },
-    ],
+    totalMarks: 40,
+    rubric: {
+          "system": "language-writing",
+          "taskRequirements": [
+                "The reasons Plato gives are: Dion begged him to go because Dionysius the king of Syracuse was said to be enthusiastic about philosophy; friends from Sicily and Italy urged the same course; Dionysius sent a letter promising to settle Dion’s affairs satisfactorily if Plato returned but threatening the reverse if he did not. Plato says that Dionysius was ashamed of how others might see him if he did not get Plato to return as he wanted the reputation of being a philosopher. Plato also wants to show that he is, indeed, a good friend to Dion and to philosophy.\n\nEngagement, 16; Development, 16; Overall Evaluation, 8. (40 marks)"
+          ],
+          "criteria": [
+                {
+                      "id": "engagement",
+                      "label": "Engagement",
+                      "maxMarks": 16,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16
+                      ],
+                      "guidance": [
+                            "Engagement with the question",
+                            "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "development",
+                      "label": "Development",
+                      "maxMarks": 16,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8,
+                            9,
+                            10,
+                            11,
+                            12,
+                            13,
+                            14,
+                            15,
+                            16
+                      ],
+                      "guidance": [
+                            "The extent to which ideas are developed",
+                            "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy",
+                            "40%"
+                      ]
+                },
+                {
+                      "id": "overall-evaluation",
+                      "label": "Overall Evaluation",
+                      "maxMarks": 8,
+                      "permittedMarks": [
+                            0,
+                            1,
+                            2,
+                            3,
+                            4,
+                            5,
+                            6,
+                            7,
+                            8
+                      ],
+                      "guidance": [
+                            "The overall quality of the answer",
+                            "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response",
+                            "20%"
+                      ]
+                }
+          ],
+          "markingGuideNote": "Read the complete scheme guidance, then assess Engagement, Development and Overall Evaluation using the appendix’s 40%, 40% and 20% criteria. Use the full range of marks stated in the scheme introduction."
+    },
+    
   } as SecCard,
   {
     ...base, kind: "question",
@@ -19407,10 +21572,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(i)", questionRef: "2019 HL Topic 10(i) Q(c)",
     stem: "Photograph F on Paper X shows the plan of Aosta (Augusta Praetoria).",
     questionText: "Comment on the location of the amphitheatre in Aosta.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "It is unusual to see an amphitheatre inside the walls of a town (for reasons of hygiene), another example is Pompeii. Perhaps it suggests a more than usually security conscious approach to the design as it was near a frontier.\n\nTwo points. (5, 5.) (10 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "It is unusual to see an amphitheatre inside the walls of a town (for reasons of hygiene), another example is Pompeii. Perhaps it suggests a more than usually security conscious approach to the design as it was near a frontier.\n\nTwo points. (5, 5.) (10 marks)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19444,10 +21608,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(i)", questionRef: "2019 HL Topic 10(i) Q(d)",
     stem: "Photograph F on Paper X shows the plan of Aosta (Augusta Praetoria).",
     questionText: "Using the plan, what can you tell about the lives of the citizens of Aosta?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "From the plan, firstly the military layout is very clear, it is laid out just as an army camp would be, so you can see the element of the military there. The citizens have a good selection of amenities, such as theatre, baths and an amphitheatre for entertainment. They have a temple complex. Above all the plan speaks to the organized nature of life in Aosta.\n\nTwo points. (8, 7.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "From the plan, firstly the military layout is very clear, it is laid out just as an army camp would be, so you can see the element of the military there. The citizens have a good selection of amenities, such as theatre, baths and an amphitheatre for entertainment. They have a temple complex. Above all the plan speaks to the organized nature of life in Aosta.\n\nTwo points. (8, 7.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"8","marks":8,"permittedMarks":[0,1,2,3,4,5,6,7,8]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19562,10 +21725,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(ii)", questionRef: "2019 HL Topic 10(ii) Q(c)",
     stem: "Photograph G on Paper X shows the Arch of Titus. Photograph H on Paper X shows the Arch of Constantine.",
     questionText: "Using the correct architectural terms, give a full description of both arches, explaining how they differ.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    tariffModel: {"kind":"fixed"}, totalMarks: 35,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The Arch of Titus is typical of a Roman arch in that it has a single opening. The arch is flanked by composite pillars, pilasters and carved spandrels. The attic storey has an architrave with an inscription to the senate and the emperor Vespasian above. There would have been a bronze quadriga on top, now gone. Two panels featuring relief sculpture of the victory procession are to found on the inner walls of the archway. The Arch of Constantine is later and much more elaborate. It contains the same elements as the Arch of Titus, but there are several differences: It has a central opening and two smaller side-arches. It includes a wide variety of ornate sculpted panels (many taken from older monuments). The contemporary reliefs on the Triple Arch of Constantine (on the pedestals and friezes) are of an inferior quality to the older reliefs e.g. from monuments to Trajan, Hadrian and Marcus Aurelius. Instead of a plain attic storey with an inscription, the attic storey has very ornate sculpted relief panels and four free-standing statues. It is a much grander and more lavish arch.\n\nA description of both arches. (5, 5, 4. and 5 ,5, 4. and 4, 3.) (35 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The Arch of Titus is typical of a Roman arch in that it has a single opening. The arch is flanked by composite pillars, pilasters and carved spandrels. The attic storey has an architrave with an inscription to the senate and the emperor Vespasian above. There would have been a bronze quadriga on top, now gone. Two panels featuring relief sculpture of the victory procession are to found on the inner walls of the archway. The Arch of Constantine is later and much more elaborate. It contains the same elements as the Arch of Titus, but there are several differences: It has a central opening and two smaller side-arches. It includes a wide variety of ornate sculpted panels (many taken from older monuments). The contemporary reliefs on the Triple Arch of Constantine (on the pedestals and friezes) are of an inferior quality to the older reliefs e.g. from monuments to Trajan, Hadrian and Marcus Aurelius. Instead of a plain attic storey with an inscription, the attic storey has very ornate sculpted relief panels and four free-standing statues. It is a much grander and more lavish arch.\n\nA description of both arches. (5, 5, 4. and 5 ,5, 4. and 4, 3.) (35 marks)", marks: 35, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-3","verbatim":"4","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"allocation-4","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-5","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-6","verbatim":"4","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"allocation-7","verbatim":"4","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"allocation-8","verbatim":"3","marks":3,"permittedMarks":[0,1,2,3]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19608,10 +21770,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iii)", questionRef: "2019 HL Topic 10(iii) Q(a)",
     stem: "Photograph I on Paper X shows a famous Roman sculpture.",
     questionText: "In what ways is this sculpture typical of Roman portrait sculpture?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "This is a full length statue of a Roman patrician carrying two ancestral busts (possibly in a funeral procession). The copious folds of the toga are shown in brilliant detail. The clothing is, of course, typically Roman as is the wonderful realism of the faces. They look very individual and distinctive, almost like photographic portraits of the men, their features are not at all generic, there is no sense of their being “air brushed” or idealized. Their wrinkles, receding hairline and contours in the ears are all apparent. These look like lived-in faces. One could use the phrase “warts and all” to describe them. The Roman notions of dignitas and gravitas are evident in the piece. Unlike Greek portraiture wherein the faces are usually quite generic and idealized, the Romans captured the extremely realistic faces of their subjects as they were more interested in the personality than the type.\n\nThree points. (14, 13, 13.) (40 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "This is a full length statue of a Roman patrician carrying two ancestral busts (possibly in a funeral procession). The copious folds of the toga are shown in brilliant detail. The clothing is, of course, typically Roman as is the wonderful realism of the faces. They look very individual and distinctive, almost like photographic portraits of the men, their features are not at all generic, there is no sense of their being “air brushed” or idealized. Their wrinkles, receding hairline and contours in the ears are all apparent. These look like lived-in faces. One could use the phrase “warts and all” to describe them. The Roman notions of dignitas and gravitas are evident in the piece. Unlike Greek portraiture wherein the faces are usually quite generic and idealized, the Romans captured the extremely realistic faces of their subjects as they were more interested in the personality than the type.\n\nThree points. (14, 13, 13.) (40 marks)", marks: 40, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40], parts: [{"id":"allocation-1","verbatim":"14","marks":14,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]},{"id":"allocation-2","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]},{"id":"allocation-3","verbatim":"13","marks":13,"permittedMarks":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19645,10 +21806,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iii)", questionRef: "2019 HL Topic 10(iii) Q(b)",
     stem: "Photograph I on Paper X shows a famous Roman sculpture.",
     questionText: "What does this sculpture tell us about Roman family customs?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "The main figure is carrying the busts of his ancestors, perhaps at a funeral procession which was a Roman custom. We are reminded of the origins of Roman sculpture which were rooted in ancient Roman funeral customs: terra cotta images of the dead which adorned their early tombs and urns and the wax facial images worn at early Roman funerals. It tells us of the reverence and devotion shown by the Romans to their ancestors that they had portraits made of them and carried them at important occasions. Politically powerful families also used these images for propaganda purposes.\n\nTwo brief points. (5, 5.) (10 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "The main figure is carrying the busts of his ancestors, perhaps at a funeral procession which was a Roman custom. We are reminded of the origins of Roman sculpture which were rooted in ancient Roman funeral customs: terra cotta images of the dead which adorned their early tombs and urns and the wax facial images worn at early Roman funerals. It tells us of the reverence and devotion shown by the Romans to their ancestors that they had portraits made of them and carried them at important occasions. Politically powerful families also used these images for propaganda purposes.\n\nTwo brief points. (5, 5.) (10 marks)", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19682,10 +21842,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iv)", questionRef: "2019 HL Topic 10(iv) Q(a)",
     stem: "Photograph J on Paper X shows a mosaic from Pompeii.",
     questionText: "Describe what is happening in this mosaic.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "This mosaic depicts the famous Battle of Issus, fought between Alexander the Great and Darius, King of Persia in 333BC. This is the moment where Alexander is heading straight for Darius in the midst of battle. Alexander has pierced an opponent for whom Darius seems to be pleading mercy. His charioteer is furiously whipping the horses in an effort to rescue the Persian king from danger, unaware that they are about to trample on a fallen soldier whose face is reflected to us in a shield. In the foreground a chestnut coloured horse has thrown its rider who is frantically clinging to the reins.\n\nA brief description of what is happening. (5, 5, 5.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "This mosaic depicts the famous Battle of Issus, fought between Alexander the Great and Darius, King of Persia in 333BC. This is the moment where Alexander is heading straight for Darius in the midst of battle. Alexander has pierced an opponent for whom Darius seems to be pleading mercy. His charioteer is furiously whipping the horses in an effort to rescue the Persian king from danger, unaware that they are about to trample on a fallen soldier whose face is reflected to us in a shield. In the foreground a chestnut coloured horse has thrown its rider who is frantically clinging to the reins.\n\nA brief description of what is happening. (5, 5, 5.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-3","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19719,10 +21878,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iv)", questionRef: "2019 HL Topic 10(iv) Q(b)",
     stem: "Photograph J on Paper X shows a mosaic from Pompeii.",
     questionText: "Briefly explain how mosaics were made.",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "A mosaic was prepared in the artist’s workshop with thousands of tiny tesserae made of stone glass or pottery. These tiny tiles were then set in a tray or panel with a raised edge onto which the image had been etched in fine sand. It was then taken to its site and placed on a base of pounded gravel topped by a layer of fine lime mortar. A light linen cloth was glued to the surface of the tessellation. This enabled the completed image to be lifted into its location. After the tesserae were pressed down into the mortar, the linen was removed. Excess grouting was cleaned away. Sometimes grouting between the tesserae was painted and a protective coating of wax was applied to the completed mosaic.\n\nA coherent explanation of the method. (5, 5, 5.) (15 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "A mosaic was prepared in the artist’s workshop with thousands of tiny tesserae made of stone glass or pottery. These tiny tiles were then set in a tray or panel with a raised edge onto which the image had been etched in fine sand. It was then taken to its site and placed on a base of pounded gravel topped by a layer of fine lime mortar. A light linen cloth was glued to the surface of the tessellation. This enabled the completed image to be lifted into its location. After the tesserae were pressed down into the mortar, the linen was removed. Excess grouting was cleaned away. Sometimes grouting between the tesserae was painted and a protective coating of wax was applied to the completed mosaic.\n\nA coherent explanation of the method. (5, 5, 5.) (15 marks)", marks: 15, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"allocation-1","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-2","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"allocation-3","verbatim":"5","marks":5,"permittedMarks":[0,1,2,3,4,5]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",
@@ -19756,10 +21914,9 @@ export const CARDS: SecCard[] = [
     section: "Topic 10(iv)", questionRef: "2019 HL Topic 10(iv) Q(c)",
     stem: "Photograph J on Paper X shows a mosaic from Pompeii.",
     questionText: "How, in your opinion, has the artist managed to capture the personalities of the main characters and the drama of the battle?",
-    answerPresentation: "reference",
-    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
-    { id: "guidance", kind: "point", verbatim: "First, the characters, Alexander and Darius are the two figures that stand out when you look at the mosaic, their heads are both above the melee of horses and weapons. But they look very different to each other. Alexander’s excitement is reflected in his eyes, his flowing hair suggests the speed at which he enters the fray and the absence of a helmet suggests his fearlessness in battle. His ruthlessness towards his opponent is evident. His horse is taller than the others and beautifully rendered. Darius on the other hand is wearing Persian headgear and has a look of alarm on his face. He leans on his chariot with an arm stretched out seeking mercy for a fallen soldier. The drama of the battle is further emphasized by the charioteer whipping the horses to deliver Darius from danger. The action of the battle is brilliantly shown in many shades of brown, grey, black and ochre. The terror of the men and the horses, the fallen soldiers, the different angles of the spears and even the withered tree behind all convey the atmosphere of drama, fear and death.\n\nThree briefly developed points. (7, 7, 6.) (20 marks)", marks: null },
+    { id: "guidance", kind: "criterion", verbatim: "First, the characters, Alexander and Darius are the two figures that stand out when you look at the mosaic, their heads are both above the melee of horses and weapons. But they look very different to each other. Alexander’s excitement is reflected in his eyes, his flowing hair suggests the speed at which he enters the fray and the absence of a helmet suggests his fearlessness in battle. His ruthlessness towards his opponent is evident. His horse is taller than the others and beautifully rendered. Darius on the other hand is wearing Persian headgear and has a look of alarm on his face. He leans on his chariot with an arm stretched out seeking mercy for a fallen soldier. The drama of the battle is further emphasized by the charioteer whipping the horses to deliver Darius from danger. The action of the battle is brilliantly shown in many shades of brown, grey, black and ochre. The terror of the men and the horses, the fallen soldiers, the different angles of the spears and even the withered tree behind all convey the atmosphere of drama, fear and death.\n\nThree briefly developed points. (7, 7, 6.) (20 marks)", marks: 20, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20], parts: [{"id":"allocation-1","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-2","verbatim":"7","marks":7,"permittedMarks":[0,1,2,3,4,5,6,7]},{"id":"allocation-3","verbatim":"6","marks":6,"permittedMarks":[0,1,2,3,4,5,6]}], publishedAllocations: true },
     ],
     sourceMaterial: {
           "kind": "source-illustration",

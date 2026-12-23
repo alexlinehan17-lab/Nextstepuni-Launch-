@@ -3,11 +3,11 @@
   "status": "source ordering analysis; not runtime or release acceptance",
   "sourceImages": [
     {
-      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2025-ol-remaining-scheme-p7.png",
+      "file": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2025-ol-remaining-scheme-p7.png",
       "sha256": "e00bd9a895fd653dbc42c63289ab89dee8766f3e673fe9691bfc779fd40a0afc"
     },
     {
-      "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2026-ol-remaining-scheme-p8.png",
+      "file": "~/Documents/NextStepUni-MarkBank-Lanes-20261104/classical-studies/codex-review/2026-ol-remaining-scheme-p8.png",
       "sha256": "0d72fc8c3ba852a705ecba56b8ea212ecf02ee10960b5334656a8928f80d3a82"
     }
   ],

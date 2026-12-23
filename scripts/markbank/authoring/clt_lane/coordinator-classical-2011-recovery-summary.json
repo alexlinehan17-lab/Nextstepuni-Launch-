@@ -1,9 +1,9 @@
 {
   "at": "2026-12-15 00:57 UTC",
   "roots": [
-    "/Users/alexlinehan/Documents",
-    "/Users/alexlinehan/nsu-design-work",
-    "/Users/alexlinehan/Downloads"
+    "~/Documents",
+    "~/nsu-design-work",
+    "~/Downloads"
   ],
   "includedIgnoredFiles": true,
   "excluded": [
