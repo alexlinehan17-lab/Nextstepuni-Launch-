@@ -13421,12 +13421,172 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-wood-technology-0",
-        "name": "Final Examination",
+        "id": "jc-wood-technology-1",
+        "name": "Principles and practices",
         "subtopics": [
           {
-            "id": "jc-wood-technology-0-0",
-            "name": "Structured questions (wood science, processes & design)"
+            "id": "jc-wood-technology-1-1",
+            "name": "Explore key elements required for the completion of tasks"
+          },
+          {
+            "id": "jc-wood-technology-1-2",
+            "name": "Justify the selection of plans, processes and materials for the completion of tasks"
+          },
+          {
+            "id": "jc-wood-technology-1-3",
+            "name": "Collaborate effectively in a workshop learning environment"
+          },
+          {
+            "id": "jc-wood-technology-1-4",
+            "name": "Manage themselves and their resources"
+          },
+          {
+            "id": "jc-wood-technology-1-5",
+            "name": "Represent key information graphically"
+          },
+          {
+            "id": "jc-wood-technology-1-6",
+            "name": "Create sketches and working drawings to recognised standards using a variety of media"
+          },
+          {
+            "id": "jc-wood-technology-1-7",
+            "name": "Explain the function and application of a range of tools, equipment, fixtures and fittings"
+          },
+          {
+            "id": "jc-wood-technology-1-8",
+            "name": "Apply knowledge of and skills in a range of appropriate existing and emerging principles, processes and techniques"
+          },
+          {
+            "id": "jc-wood-technology-1-9",
+            "name": "Demonstrate principles of craft excellence through the design and realisation of tasks and artefacts"
+          },
+          {
+            "id": "jc-wood-technology-1-10",
+            "name": "Apply recognised health and safety practices in the use of tools, equipment and materials"
+          },
+          {
+            "id": "jc-wood-technology-1-11",
+            "name": "Investigate the environmental impacts of using wood as a natural and renewable resource"
+          },
+          {
+            "id": "jc-wood-technology-1-12",
+            "name": "Appreciate sustainable practice throughout their learning"
+          }
+        ]
+      },
+      {
+        "id": "jc-wood-technology-2",
+        "name": "Design thinking",
+        "subtopics": [
+          {
+            "id": "jc-wood-technology-2-1",
+            "name": "Explore design problems"
+          },
+          {
+            "id": "jc-wood-technology-2-2",
+            "name": "Manage information and thinking to support an iterative design process"
+          },
+          {
+            "id": "jc-wood-technology-2-3",
+            "name": "Evaluate their own progress to inform future learning"
+          },
+          {
+            "id": "jc-wood-technology-2-4",
+            "name": "Understand key principles of design and ergonomics"
+          },
+          {
+            "id": "jc-wood-technology-2-5",
+            "name": "Communicate relevant information"
+          },
+          {
+            "id": "jc-wood-technology-2-6",
+            "name": "Produce sketches, drawings and models/prototypes to explore design ideas"
+          },
+          {
+            "id": "jc-wood-technology-2-7",
+            "name": "Communicate a suitable approach to solving a problem"
+          },
+          {
+            "id": "jc-wood-technology-2-8",
+            "name": "Compile a folio through appropriate media"
+          },
+          {
+            "id": "jc-wood-technology-2-9",
+            "name": "Evolve their solutions based on critical reflection"
+          },
+          {
+            "id": "jc-wood-technology-2-10",
+            "name": "Devise templates and models using various media"
+          },
+          {
+            "id": "jc-wood-technology-2-11",
+            "name": "Produce purposeful, functional, appealing artefacts"
+          },
+          {
+            "id": "jc-wood-technology-2-12",
+            "name": "Create an artefact having considered factors such as materials, cost, time resources and skills"
+          },
+          {
+            "id": "jc-wood-technology-2-13",
+            "name": "Recognise the environmental and social impacts of design decisions"
+          },
+          {
+            "id": "jc-wood-technology-2-14",
+            "name": "Investigate how to minimise material use and manage waste"
+          }
+        ]
+      },
+      {
+        "id": "jc-wood-technology-3",
+        "name": "Wood science and materials",
+        "subtopics": [
+          {
+            "id": "jc-wood-technology-3-1",
+            "name": "Identify common species of wood"
+          },
+          {
+            "id": "jc-wood-technology-3-2",
+            "name": "Evaluate the characteristics and properties of common species of wood"
+          },
+          {
+            "id": "jc-wood-technology-3-3",
+            "name": "Understand the properties associated with a range of materials applicable to Wood Technology"
+          },
+          {
+            "id": "jc-wood-technology-3-4",
+            "name": "Evaluate the use of wood in comparison to alternative materials"
+          },
+          {
+            "id": "jc-wood-technology-3-5",
+            "name": "Explain the properties associated with the classification of wood"
+          },
+          {
+            "id": "jc-wood-technology-3-6",
+            "name": "Discuss the use of wood in comparison to alternative materials"
+          },
+          {
+            "id": "jc-wood-technology-3-7",
+            "name": "Justify the use of materials based on characteristics and properties within a context"
+          },
+          {
+            "id": "jc-wood-technology-3-8",
+            "name": "Utilise the natural aesthetics and properties of wood to enhance the appearance and function of an artefact"
+          },
+          {
+            "id": "jc-wood-technology-3-9",
+            "name": "Create an artefact that demonstrates an understanding of the properties associated with a range of materials applicable to Wood Technology"
+          },
+          {
+            "id": "jc-wood-technology-3-10",
+            "name": "Appreciate the role of forestation and wood in terms of local/global ecology and sustainability"
+          },
+          {
+            "id": "jc-wood-technology-3-11",
+            "name": "Investigate the use of wood from forest to end use"
+          },
+          {
+            "id": "jc-wood-technology-3-12",
+            "name": "Consider the impact on the natural environment when sourcing materials"
           }
         ]
       }

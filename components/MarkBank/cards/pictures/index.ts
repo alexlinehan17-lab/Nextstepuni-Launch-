@@ -29,6 +29,7 @@ export const PICTURE_CUT_FILES: Record<string, () => Promise<{ default: unknown 
   'jc-home-economics': () => import('./jc-home-economics.json'),
   'jc-irish': () => import('./jc-irish.json'),
   'jc-religious-education': () => import('./jc-religious-education.json'),
+  'jc-wood-technology': () => import('./jc-wood-technology.json'),
   'latin': () => import('./latin.json'),
   'lcvp': () => import('./lcvp.json'),
   'lithuanian': () => import('./lithuanian.json'),

@@ -26,6 +26,7 @@ import { resolve } from 'node:path';
 // two copies drifted once and reported four correct cards as untraceable.
 import { comparableScheme, claimMatches, normalise } from '../scripts/markbank/schemeText.mjs';
 import { askedText, businessStudiesRowTraces, businessStudiesSchemeForm } from '../scripts/markbank/businessStudiesScheme.mjs';
+import { woodTechnologyTickRowTraces } from '../scripts/markbank/woodTechnologyScheme.mjs';
 import { japaneseBoundBankAnswers } from '../scripts/markbank/japanese-source-answers.mjs';
 import { questionStandsAlone } from '../scripts/markbank/questionText.mjs';
 import { reviewedPhysicsSourceMetadata } from '../scripts/markbank/physicsSources.mjs';
@@ -406,6 +407,8 @@ describe('every card traces to the marking scheme on disk', () => {
           // √") inside it, so a jc-irish point also traces with the printed "N mharc" notes lifted out.
           if (!claimMatches(scheme, claim) && !boundAnswers.has(claim)
             && !businessStudiesRowTraces(card.subjectId, scheme, card, row, claim)
+            // As the build: a Wood Technology tick answer the scheme prints only in its ticked picture.
+            && !woodTechnologyTickRowTraces(card.subjectId, card, row, claim, 'figure' in card ? card.figure : null)
             && !(halves.length === 2 && halves.every(half => half.trim() && claimMatches(scheme, half)))
             && !(card.subjectId === 'jc-irish' && claimMatches(scheme.replace(/\d+mh?arc/g, ''), claim))) {
             bad.push(`${card.questionRef}: "${claim}"`);

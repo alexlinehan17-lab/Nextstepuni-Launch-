@@ -38,6 +38,8 @@ export const stemWithListBreaks = (stem: string): string =>
  * (scripts/markbank/authoring/jc_engineering_cards.py).
  * Junior Cycle Music keeps a printed heading ("Composing task") on its own
  * line above the sentence that sets the task.
+ * Junior Cycle Wood Technology's stems are the paper's printed lines, one a line
+ * (scripts/markbank/authoring/jc_wood_technology_cards.py).
  * These readers record breaks like these, so their stems
  * are shown through this (stemKeepsPrintedBreaks); every other subject keeps
  * stemWithListBreaks, unchanged.
@@ -52,4 +54,5 @@ export const stemKeepsPrintedBreaks = (subjectId: string): boolean =>
   || subjectId === 'jc-business-studies'
   || subjectId === 'jc-graphics'
   || subjectId === 'jc-engineering'
-  || subjectId === 'jc-music';
+  || subjectId === 'jc-music'
+  || subjectId === 'jc-wood-technology';
