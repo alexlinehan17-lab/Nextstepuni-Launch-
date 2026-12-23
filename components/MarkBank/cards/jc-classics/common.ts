@@ -1141,6 +1141,801 @@ export const CARDS: SecCard[] = [
     year: 2026, level: "common",
     paperFileid: "JC106CLP000EV",
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q21-a", topicId: "jc-classics-8-1", conceptId: "jc-classics-match-ancient-greek-phrases-their-english",
+    section: "Q21", questionRef: "2026 CL Q21(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "(a) Match the following Ancient Greek phrases to their English translations. Write the number of each phrase into the table beside its translation. The first one has been completed as an example.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "everything-flows-nothing-remains", kind: "point", verbatim: "Everything flows and nothing remains. — 3", marks: 2, contextNote: "10 marks: 2 marks each correct identification." },
+    { id: "war-father-all-things", kind: "point", verbatim: "War is the father of all things. — 4", marks: 2 },
+    { id: "i-have-discovered", kind: "point", verbatim: "I have discovered. — 5", marks: 2 },
+    { id: "thing-i-know-i", kind: "point", verbatim: "The one thing that I know is that I know nothing. — 2", marks: 2 },
+    { id: "know-yourself", kind: "point", verbatim: "Know yourself. — 1", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Phrases and table",
+          "title": "The six Ancient Greek phrases and the table of English translations, with its example",
+          "pages": [
+                37
+          ],
+          "regions": [
+                {
+                      "p": 37,
+                      "r": [
+                            0.134,
+                            0.197,
+                            0.462,
+                            0.399
+                      ]
+                },
+                {
+                      "p": 37,
+                      "r": [
+                            0.091,
+                            0.425,
+                            0.89,
+                            0.691
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q21-b-i-iii", topicId: "jc-classics-8-6", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-transliterate-into-english-names-ancient-greek",
+    section: "Q21", questionRef: "2026 CL Q21(b)(i)–(iii)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "(b) Transliterate into English the following names of Ancient Greek philosophers.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "thales-diogenes-pythagoras", kind: "anyN", verbatim: "Thales / Diogenes / Pythagoras", marks: 10, contextNote: "10 marks: 4+3+3 (in any order)\n4 or 3 marks: fully correct transliteration\n1 mark: partial transliteration", group: {"claimMax":3,"perOption":4,"perOptionSteps":[4,3,3],"options":["Thales","Diogenes","Pythagoras"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Names",
+          "title": "The three names of Ancient Greek philosophers printed in part (b)",
+          "pages": [
+                37
+          ],
+          "regions": [
+                {
+                      "p": 37,
+                      "r": [
+                            0.138,
+                            0.739,
+                            0.329,
+                            0.877
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q22-a-i-iii", topicId: "jc-classics-8-16", conceptId: "jc-classics-sets-english-words-ancient-greek-word",
+    section: "Q22", questionRef: "2026 CL Q22(a)(i)–(iii)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "(a) For each of these sets of English words, write the Ancient Greek word that the set derives from. The first one has been completed as an example.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "fully-correct-greek-word", kind: "criterion", verbatim: "fully correct Greek word", marks: 6, contextNote: "6 marks: 4+2 (in any order)\n4 or 2 marks: fully correct Greek word (in any order)\n1 mark: partially correct", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"greek word-1","verbatim":"Greek word 1","marks":4,"permittedMarks":[0,1,4]},{"id":"greek word-2","verbatim":"Greek word 2","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Word sets",
+          "title": "The three sets of English words, with the first one completed as an example",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.138,
+                            0.131,
+                            0.84,
+                            0.333
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q22-b-c", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-choose-english-words-ancient-greek-word",
+    section: "Q22", questionRef: "2026 CL Q22(b)–(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "(b) Choose three of the English words below and give one Ancient Greek word which each derives from.\nacoustics; philanthropist; protagonist; geography; megaphone; democracy.\n(c) Explain the connection between the meaning of one English word from parts (a) or (b) and the meaning of the Ancient Greek word which it derives from.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "fully-correct-greek-derivative", kind: "criterion", verbatim: "fully correct Greek derivative", marks: 8, contextNote: "8 marks: 4+2+2 (in any order)\n4 or 2 marks: fully correct Greek derivative\n1 mark: partially correct", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"greek word-1","verbatim":"Greek word 1","marks":4,"permittedMarks":[0,1,4]},{"id":"greek word-2","verbatim":"Greek word 2","marks":2,"permittedMarks":[0,1,2]},{"id":"greek word-3","verbatim":"Greek word 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "full-explanation-connection-between", kind: "criterion", verbatim: "full explanation of the connection between English meaning and Ancient Greek word", marks: 6, contextNote: "6 marks banded\n6 marks: full explanation of the connection between English meaning and Ancient Greek word\n4 marks: partial explanation\n2 marks: very basic statement or mostly inaccurate explanation", permittedMarks: [0,2,4,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 22(a)",
+          "title": "The three sets of English words printed in part (a), with its example",
+          "pages": [
+                38
+          ],
+          "regions": [
+                {
+                      "p": 38,
+                      "r": [
+                            0.138,
+                            0.131,
+                            0.84,
+                            0.333
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q23", topicId: "jc-classics-8-2", additionalTopicIds: ["jc-classics-8-3"], conceptId: "jc-classics-match-images-homers-odyssey-their-descriptions",
+    section: "Q23", questionRef: "2026 CL Q23",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "Match these images from Homer’s Odyssey to their descriptions below. Write the number of each image into the table beside its description.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "point", kind: "point", verbatim: "Τηλεμαχος, ὁς νεανιας ἐστι, τον ἀγαθον βασιλεα ἐν καλῃ οἰκιᾳ χαιρει. — 4", marks: 5, contextNote: "20 marks: 5 marks each correct identification." },
+    { id: "point-2", kind: "point", verbatim: "ὁ των Φαιακων βασιλευς ἐν καλῃ οἰκιᾳ τῃ θυγατρι λεγει και ἡ κορη ἀκριβως ἀκουει. — 1", marks: 5 },
+    { id: "point-3", kind: "point", verbatim: "ἡ δουλη, ἥ τους του γεροντος ποδας λουει, αὐτον γιγνωσκει. — 3", marks: 5 },
+    { id: "point-4", kind: "point", verbatim: "ἐν τῳ πλοιῳ ὁ ἀνηρ τον νεανιαν κελευει πλειν προς την γην του βασιλεως. — 2", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–4",
+          "title": "Images from Homer’s Odyssey",
+          "pages": [
+                39
+          ],
+          "regions": [
+                {
+                      "p": 39,
+                      "r": [
+                            0.109,
+                            0.143,
+                            0.857,
+                            0.549
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Descriptions",
+                "title": "The four descriptions printed with Question 23",
+                "pages": [
+                      39
+                ],
+                "regions": [
+                      {
+                            "p": 39,
+                            "r": [
+                                  0.091,
+                                  0.558,
+                                  0.91,
+                                  0.732
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q24-a-b-c-d-e", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-8"], conceptId: "jc-classics-text-text-b-both-have-verb",
+    section: "Q24", questionRef: "2026 CL Q24(a)–(e)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "Read the following statements about Text A and Text B. Place a tick (✓) in the box to indicate whether each statement is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "true-b-true-c", kind: "anyN", verbatim: "(a) true / (b) true / (c) true / (d) false / (e) false", marks: 6, contextNote: "6 marks:\n2 marks: the 1st correct answer\n1 mark: each other correct answer", group: {"claimMax":5,"perOption":2,"perOptionSteps":[2,1,1,1,1],"options":["(a) true","(b) true","(c) true","(d) false","(e) false"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A and Text B",
+          "title": "Text A and Text B, the first lines of Homer’s Iliad and Odyssey, with their glossary",
+          "pages": [
+                40
+          ],
+          "regions": [
+                {
+                      "p": 40,
+                      "r": [
+                            0.091,
+                            0.143,
+                            0.909,
+                            0.39
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Statements",
+                "title": "The statements about Text A and Text B, with their True and False boxes",
+                "pages": [
+                      40
+                ],
+                "regions": [
+                      {
+                            "p": 40,
+                            "r": [
+                                  0.091,
+                                  0.392,
+                                  0.813,
+                                  0.549
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q25-a-b-c-d-e", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-sentence-english-translation-words-bold",
+    section: "Q25", questionRef: "2026 CL Q25(a)–(e)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nThe following sentences are about Agamemnon, the leader of the Greeks in Homer’s Iliad.",
+    questionText: "For each sentence, write the English translation of the words in bold.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 18,
+    rows: [
+    { id: "accuracy-translation", kind: "criterion", verbatim: "accuracy of translation", marks: 18, contextNote: "(a) 1-4 marks based on accuracy of translation\n(b) 1-3 marks based on accuracy of translation\n(c) 1-3 marks based on accuracy of translation\n(d) 1-5 marks based on accuracy of translation\n(e) 1-3 marks based on accuracy of translation", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18], parts: [{"id":"translation-1","verbatim":"Translation 1","marks":4,"permittedMarks":[0,1,2,3,4]},{"id":"translation-2","verbatim":"Translation 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"translation-3","verbatim":"Translation 3","marks":3,"permittedMarks":[0,1,2,3]},{"id":"translation-4","verbatim":"Translation 4","marks":5,"permittedMarks":[0,1,2,3,4,5]},{"id":"translation-5","verbatim":"Translation 5","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentences",
+          "title": "The five sentences of Question 25, with the words to translate in bold",
+          "pages": [
+                41
+          ],
+          "regions": [
+                {
+                      "p": 41,
+                      "r": [
+                            0.091,
+                            0.165,
+                            0.907,
+                            0.191
+                      ]
+                },
+                {
+                      "p": 41,
+                      "r": [
+                            0.091,
+                            0.258,
+                            0.907,
+                            0.284
+                      ]
+                },
+                {
+                      "p": 41,
+                      "r": [
+                            0.091,
+                            0.352,
+                            0.907,
+                            0.378
+                      ]
+                },
+                {
+                      "p": 41,
+                      "r": [
+                            0.091,
+                            0.444,
+                            0.907,
+                            0.47
+                      ]
+                },
+                {
+                      "p": 41,
+                      "r": [
+                            0.091,
+                            0.537,
+                            0.907,
+                            0.563
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q26-a-b-c-d", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-sentence-change-ancient-greek-word-bold",
+    section: "Q26", questionRef: "2026 CL Q26(a)–(d)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "For each sentence below, change the Ancient Greek word in bold from singular to plural.\nAn example is given below.\nThese sentences are based on a comedy by Aristophanes, which tells the story of an old man who loves to go to the lawcourts and his son who wants to stop him.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "criterion", kind: "criterion", verbatim: "ΓΕΡΩΝ: ἡ οἰκια το δεσμωτηριον ἐστι και οὐκ ἐξεστι μοι λειπειν. — αἱ", marks: 3, contextNote: "3 marks for each correct transformation.\n1 mark for correct stem + 1 mark for correct breathing\n+ 1 mark for correct ending", permittedMarks: [0,1,2,3] },
+    { id: "criterion-2", kind: "criterion", verbatim: "ὙΙΟΣ: ἀλλα νυν εἶ κριτης ἐν οἰκιᾳ. — οἰκιαις", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "criterion-3", kind: "criterion", verbatim: "ΓΕΡΩΝ: τίς κακος ἀνηρ ἐστι; τίνα κρινω; — ἀνδρες", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "criterion-4", kind: "criterion", verbatim: "ὙΙΟΣ: κρινεις τον κυνα διοτι ὁ κυων ἐκλεψε τον τυρον. — ἐκλεψαν", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Example and sentences",
+          "title": "The example and the four sentences of Question 26, with the word to change in bold",
+          "pages": [
+                42
+          ],
+          "regions": [
+                {
+                      "p": 42,
+                      "r": [
+                            0.136,
+                            0.416,
+                            0.902,
+                            0.513
+                      ]
+                },
+                {
+                      "p": 42,
+                      "r": [
+                            0.091,
+                            0.537,
+                            0.907,
+                            0.562
+                      ]
+                },
+                {
+                      "p": 42,
+                      "r": [
+                            0.091,
+                            0.622,
+                            0.907,
+                            0.647
+                      ]
+                },
+                {
+                      "p": 42,
+                      "r": [
+                            0.091,
+                            0.714,
+                            0.907,
+                            0.739
+                      ]
+                },
+                {
+                      "p": 42,
+                      "r": [
+                            0.091,
+                            0.805,
+                            0.907,
+                            0.83
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q27", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-into-english-it-about",
+    section: "Q27", questionRef: "2026 CL Q27",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
+    questionText: "Translate the following passage into English. It is about the trial of Socrates in Athens. The underlined words are listed alphabetically in the glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 40,
+    rows: [
+    { id: "sentence-1", kind: "criterion", verbatim: "Sentence 1: Σωκρατης… ἐβαινεν.", marks: 6, contextNote: "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks per significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation\nTranslation of Ancient Greek into English Examples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative or genitive case\nmeaning/ definition of word Example of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "sentence-2", kind: "criterion", verbatim: "Sentence 2: Σωκρατης… ἐλεγεν.", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9] },
+    { id: "sentence-3", kind: "criterion", verbatim: "Sentence 3: οἱ πολλοι… ἐθαυμαζον.", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "sentence-4", kind: "criterion", verbatim: "Sentence 4: ἀλλα… ἐφιλησαν.", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "sentence-5", kind: "criterion", verbatim: "Sentence 5: ἐχθροι… προσεπεμψαν.", marks: 5, permittedMarks: [0,1,2,3,4,5] },
+    { id: "sentence-6", kind: "criterion", verbatim: "Sentence 6: οἱ μεν… εἰχεν.", marks: 10, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the trial of Socrates, with its glossary",
+          "pages": [
+                43
+          ],
+          "regions": [
+                {
+                      "p": 43,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.91,
+                            0.271
+                      ]
+                },
+                {
+                      "p": 43,
+                      "r": [
+                            0.111,
+                            0.297,
+                            0.477,
+                            0.386
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q28-a", topicId: "jc-classics-8-3", conceptId: "jc-classics-we-learn-about-poseidon-first-sentence",
+    section: "Q28", questionRef: "2026 CL Q28(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "What do we learn about Poseidon in the first sentence?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "god", kind: "point", verbatim: "god", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage" },
+    { id: "sea-horses", kind: "point", verbatim: "of the sea and horses", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.91,
+                            0.679
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q28-b", topicId: "jc-classics-8-3", conceptId: "jc-classics-we-learn-about-athena-first-sentence",
+    section: "Q28", questionRef: "2026 CL Q28(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "What do we learn about Athena in the first sentence?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "goddess", kind: "point", verbatim: "goddess", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage" },
+    { id: "crafts-war", kind: "point", verbatim: "of the crafts and war", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.91,
+                            0.679
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q28-c", topicId: "jc-classics-8-3", conceptId: "jc-classics-personalities-poseidon-athena-different",
+    section: "Q28", questionRef: "2026 CL Q28(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "How are the personalities of Poseidon and Athena different?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "he-hardest-please-2", kind: "anyN", verbatim: "He is the hardest to please (2) and she is the wisest (2). / They don’t like the same things (2).", marks: 4, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage", group: {"claimMax":2,"perOption":2,"options":["He is the hardest to please","she is the wisest","They don’t like the same things"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.91,
+                            0.679
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q28-d", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-poseidon-athena-want-have-honour",
+    section: "Q28", questionRef: "2026 CL Q28(d)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "Why did Poseidon and Athena want to have the honour of this particular city?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "city-beautiful", kind: "point", verbatim: "The city was beautiful", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage" },
+    { id: "famous", kind: "point", verbatim: "famous", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.91,
+                            0.679
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q28-e", topicId: "jc-classics-8-3", conceptId: "jc-classics-who-judge-competition-he-chosen",
+    section: "Q28", questionRef: "2026 CL Q28(e)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "Who was the judge of the competition and why was he chosen?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "kekrops", kind: "point", verbatim: "Kekrops", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage" },
+    { id: "because-reputation", kind: "point", verbatim: "because of his reputation", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.91,
+                            0.679
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q28-f", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-citizens-poseidons-gift",
+    section: "Q28", questionRef: "2026 CL Q28(f)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "What did the citizens think of Poseidon’s gift?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "they-didnt-like-it", kind: "point", verbatim: "They didn’t like it", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage" },
+    { id: "it-not-useful", kind: "point", verbatim: "it was not useful", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.91,
+                            0.679
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q28-g", topicId: "jc-classics-8-3", conceptId: "jc-classics-athena-chosen-as-winner",
+    section: "Q28", questionRef: "2026 CL Q28(g)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "Explain why Athena was chosen as the winner.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "athenas-olive-tree-2", kind: "anyN", verbatim: "Athena’s olive tree (2) would always provide food for the city (4). / Kekrops announced Athena was the winner. (1)", marks: 6, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage", group: {"claimMax":2,"perOption":4,"options":["Athena’s olive tree","would always provide food for the city","Kekrops announced Athena was the winner."],"optionMarks":[2,4,1]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.91,
+                            0.679
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q28-h", topicId: "jc-classics-8-3", conceptId: "jc-classics-citizens-honour-athena",
+    section: "Q28", questionRef: "2026 CL Q28(h)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "How do the citizens honour Athena?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "they-sacrifice-many-things", kind: "anyN", verbatim: "They sacrifice many things to Athena on the Acropolis (6); They named the city Athens (4).", marks: 6, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage", group: {"claimMax":1,"perOption":6,"options":["They sacrifice many things to Athena on the Acropolis","They named the city Athens"],"optionMarks":[6,4]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.91,
+                            0.679
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q28-i", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-5"], conceptId: "jc-classics-identify-ancient-greek-prepositional-phrases-passage",
+    section: "Q28", questionRef: "2026 CL Q28(i)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "(i) Identify two Ancient Greek prepositional phrases in the passage and translate them into English.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "anyN", kind: "anyN", verbatim: "μεταξυ των δυοιν θεων / δια την ἑαυτου δοξαν / ἐν τῃ ἀκροπολει / ἀπο της θαλασσης", marks: 4, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\n8 marks: 4 marks for each phrase.\n2 marks: identification of phrase: preposition (1) + noun in case taken (1).", group: {"claimMax":2,"perOption":2,"options":["μεταξυ των δυοιν θεων","δια την ἑαυτου δοξαν","ἐν τῃ ἀκροπολει","ἀπο της θαλασσης"]} },
+    { id: "translation-phrase", kind: "criterion", verbatim: "translation of phrase", marks: 4, contextNote: "2 marks: translation of phrase: preposition (1) + noun in case taken (1).", permittedMarks: [0,1,2,3,4], parts: [{"id":"translation-1","verbatim":"Translation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"translation-2","verbatim":"Translation 2","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about the contest between Athena and Poseidon, with its glossary",
+          "pages": [
+                44
+          ],
+          "regions": [
+                {
+                      "p": 44,
+                      "r": [
+                            0.089,
+                            0.154,
+                            0.91,
+                            0.679
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q3-a", topicId: "jc-classics-4-2", conceptId: "jc-classics-identify-married-couple-image-person-couple",
     section: "Q3", questionRef: "2026 CL Q3(a)",
     stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nStudy these five images of married couples from Greek and Roman mythology.",

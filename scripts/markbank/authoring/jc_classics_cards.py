@@ -139,7 +139,9 @@ def make_row(spec, ids):
     if kind == 'anyN':
         g = dict(spec['group'])
         steps = g.get('perOptionSteps')
-        row['marks'] = sum(steps) if steps else g['claimMax'] * g['perOption']
+        # As build-deck counts a group: priced options pay their best claimMax (2026 Q28(g), 2 + 4 of 2, 4, 1).
+        row['marks'] = (sum(steps) if steps else sum(sorted(g['optionMarks'], reverse=True)[:g['claimMax']])
+                        if g.get('optionMarks') else g['claimMax'] * g['perOption'])
         if spec.get('openList'):
             row['openList'] = True
         row['group'] = g
