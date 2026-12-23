@@ -7,6 +7,16 @@ import { isRubricCard, type SecRubricCard } from '../types/markBank';
 
 const proof = JSON.parse(readFileSync('scripts/markbank/serving-audit/arabic-completed-20261202/preservation.json', 'utf8'));
 const authored = JSON.parse(readFileSync('scripts/markbank/authored/arabic.json', 'utf8'));
+const release2016 = JSON.parse(readFileSync('scripts/markbank/serving-audit/arabic-2016-20261214/preservation.json', 'utf8'));
+// Keep the earlier release proofs frozen. Every later repair must match its complete
+// reviewed after-object before the historical proof is checked against its before-object.
+function before2016<T extends { id: string }>(card: T | undefined): T | undefined {
+  if (!card || !release2016.changes[card.id]) return card;
+  const change = release2016.changes[card.id];
+  expect(card, card.id).toEqual(change.after);
+  return change.before as T;
+}
+
 const canonical = (value: unknown): unknown => Array.isArray(value) ? value.map(canonical)
   : value && typeof value === 'object' ? Object.fromEntries(Object.entries(value).sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0).map(([key, val]) => [key, canonical(val)])) : value;
 const additions = CARDS.filter(card => proof.additions.some((expected: { id: string }) => expected.id === card.id));
@@ -121,7 +131,7 @@ describe('twelve recovered Arabic2024Ordinary drafts', () => {
     expect(authored.length).toBeGreaterThanOrEqual(372);
     expect(new Set(authored.map((card: { id: string }) => card.id)).size).toBe(authored.length);
     for (const [id, hash] of Object.entries(proof.retainedHashes)) {
-      const card = authored.find((c: { id: string }) => c.id === id);
+      const card = before2016(authored.find((c: { id: string }) => c.id === id));
       expect(card, id).toBeDefined();
       if (id in LATER_REVIEWED_REPAIRS) continue;
       expect(createHash('sha256').update(JSON.stringify(canonical(card))).digest('hex'), id).toBe(hash);
@@ -134,7 +144,7 @@ describe('twelve recovered Arabic2024Ordinary drafts', () => {
     const RESEATED_VOWELS = new Set(['ara-2024-ol-q15', 'ara-2024-ol-q6', 'ara-2024-ol-q7-a']);
     const withoutVowels = (value: unknown) => JSON.parse(JSON.stringify(value).replace(/[\u064B-\u0652]/g, ''));
     for (const expected of proof.additions) {
-      const card = authored.find((c: { id: string }) => c.id === expected.id);
+      const card = before2016(authored.find((c: { id: string }) => c.id === expected.id));
       if (RESEATED_VOWELS.has(expected.id)) {
         expect(withoutVowels(card)).toEqual(withoutVowels(expected));
         expect(card).not.toEqual(expected);

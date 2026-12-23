@@ -1,0 +1,103 @@
+{
+  "topicReview": {
+    "agreed": [
+      "ara-2016-hl-q1",
+      "ara-2016-hl-q2",
+      "ara-2016-hl-q3",
+      "ara-2016-hl-q4",
+      "ara-2016-hl-q5",
+      "ara-2016-hl-q6",
+      "ara-2016-ol-q1",
+      "ara-2016-ol-q2",
+      "ara-2016-ol-q3",
+      "ara-2016-ol-q4",
+      "ara-2016-ol-q5",
+      "ara-2016-ol-q6"
+    ],
+    "thirdReading": {
+      "ara-2016-hl-q13-a": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Tests the named grammatical exclamation form, أُسلوب تعجب.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      },
+      "ara-2016-hl-q13-b": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Requires an attached pronoun in the accusative direct-object position.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      },
+      "ara-2016-hl-q13-c": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Requires the grammatical construction كم الخبرية in a sentence.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      },
+      "ara-2016-hl-q13-d": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Requires noun nūn deletion for the iḍāfa construction.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      },
+      "ara-2016-hl-q13-e": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Requires the grammatical role of a second direct object.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      },
+      "ara-2016-ol-q13-a": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Requires a subjunctive present verb marked by deleting nūn.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      },
+      "ara-2016-ol-q13-b": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Requires an accusative predicate governed by أصبح.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      },
+      "ara-2016-ol-q13-c": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Requires a conditional particle within a sentence.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      },
+      "ara-2016-ol-q13-d": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Requires a subject whose nominative marker is wāw.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      },
+      "ara-2016-ol-q13-e": {
+        "codes": [
+          "arabic-5-0"
+        ],
+        "reason": "Requires a demonstrative whose nominative marker is alif.",
+        "reader": "Codex Maths terminal 01a275f9-0856-7ba0-811a-1c6aa90bbbb7 / independent third reader"
+      }
+    },
+    "status": "22 complete: 12 agreements, 10 settled by independent Maths reviewer"
+  },
+  "answerReview": {
+    "ids": [
+      "ara-2017-ol-q12-a",
+      "ara-2017-ol-q13-a",
+      "ara-2019-hl-q14",
+      "ara-2022-ol-q4",
+      "ara-2024-ol-q14"
+    ],
+    "packetSha256": "86214e94f846dc9377bc2b30753ed00bc9459a9cce486ac288bb6b4281d30b26",
+    "resultSha256": "47a53b33df82de42baf0e63c3091482fcb81b8908cb8bd3a7e51153b5bfb4562",
+    "status": "all five accepted, source and image hashes verified"
+  }
+}

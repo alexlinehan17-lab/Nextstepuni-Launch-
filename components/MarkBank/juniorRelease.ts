@@ -19,9 +19,11 @@
  * to 2026), French, German, Spanish and Italian (2022 to 2026, listening still
  * to come in all four), Geography, Graphics, Engineering and Religious
  * Education (2022 to 2026), Music (2022 to 2026, listening still to come),
- * Wood Technology and Applied Technology (2022 to 2026).
+ * Wood Technology and Applied Technology (2022 to 2026), Irish T1 (2022 to 2026,
+ * its listening still to come), Jewish Studies (2022 and 2023, the years it has
+ * papers for).
  */
-export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-geography', 'jc-graphics', 'jc-engineering', 'jc-religious-education', 'jc-music', 'jc-wood-technology', 'jc-applied-technology'];
+export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-geography', 'jc-graphics', 'jc-engineering', 'jc-religious-education', 'jc-music', 'jc-wood-technology', 'jc-applied-technology', 'jc-irish-t1', 'jc-jewish-studies'];
 
 /**
  * Released subjects whose listening questions are still to come, with how many
@@ -34,6 +36,9 @@ export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics',
  */
 export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, { parts: number; topicIds: readonly string[] }>> = {
   'jc-irish': { parts: 122, topicIds: ['jc-irish-0-0'] },
+  // Irish T1's listening parts (Questions 1 to 3) sit under the specification's own listening outcomes. These two are the
+  // ones they ask for: what a piece is about (1.1) and particular details in it (1.2).
+  'jc-irish-t1': { parts: 123, topicIds: ['jc-irish-t1-5-1', 'jc-irish-t1-5-2'] },
   'jc-french': { parts: 140, topicIds: ['jc-french-0-0', 'jc-french-0-1', 'jc-french-0-2', 'jc-french-0-3'] },
   'jc-german': { parts: 165, topicIds: ['jc-german-0-0', 'jc-german-0-1', 'jc-german-0-2', 'jc-german-0-3'] },
   'jc-spanish': { parts: 161, topicIds: ['jc-spanish-0-0', 'jc-spanish-0-1', 'jc-spanish-0-2', 'jc-spanish-0-3'] },

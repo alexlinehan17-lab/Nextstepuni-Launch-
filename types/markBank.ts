@@ -2358,7 +2358,7 @@ export function rowPartsReconcile(row: MarkRow): boolean {
  * 50 down to 5, its sub-grids Forbairt, Cúis and Míniú start at 1 or 2). Their bands cover every mark once from the
  * lowest printed band to the maximum; permittedMarks stay 0 to the maximum. Kept equal to BANDS_FROM_LOWEST in
  * scripts/markbank/gridBands.mjs, the build's same rule (test/markBankGridBands.test.ts). */
-export const BANDS_FROM_LOWEST_SUBJECTS: ReadonlySet<string> = new Set(['jc-irish']);
+export const BANDS_FROM_LOWEST_SUBJECTS: ReadonlySet<string> = new Set(['jc-irish', 'jc-irish-t1']);
 
 export function tariffReconciles(card: SecCard): boolean {
   if ('noAward' in card && card.noAward !== undefined) return isPointCard(card) && noAwardFault(card) === null;

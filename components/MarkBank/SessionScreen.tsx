@@ -132,7 +132,7 @@ import { languageMarks, languageCreditAriaLabel, languageCreditCondition, type L
 import ReligiousEducationRubricPanel, { religiousEducationMarks, type ReligiousEducationScoreId } from './ReligiousEducationRubricPanel';
 import FrenchQuestionChoices from './FrenchQuestionChoices';
 import PartQuestionChoices from './PartQuestionChoices';
-import { choicesAreBareLetters } from './partChoices';
+import { sourcesBeforeParts } from './partChoices';
 import { frenchMarks, rubricLanguage, type FrenchScoreId } from './frenchRubric';
 import HistoryEssayPanel from './HistoryEssayPanel';
 import { historyEssayMarks, historyEssayPlacementComplete, type HistoryEssayScoreId } from './historyEssayScoring';
@@ -3150,10 +3150,13 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
   const listeningQuestionReaders = sourceReaders.filter((_, index) => questionSources[index].kind === 'source-question');
   const audioMaterial = assessmentCard.audioMaterial;
   const readersSitWithRecording = Boolean(audioMaterial && !printedQuestionReplacesText && assessmentCard.subjectId !== 'french');
-  /* A, B and C mean nothing until the student has read the printed table that
-     names them, so on such a card the table comes before the choices. */
-  const sourceNamesTheChoices = !audioMaterial && !printedQuestionReplacesText && !printedWordsOnCut && onCardSourceReaders.length > 0
-    && choicesAreBareLetters(assessmentCard.partChoices);
+  /* What a card's tick parts are about is seen before the ticks (Alex, 23 December
+     2026: "picture first"): it sits under the card's opening words, ahead of the
+     first part. sourcesBeforeParts says how many of the card's pictures that is. */
+  const drawnBeforeParts = audioMaterial || printedQuestionReplacesText || printedWordsOnCut ? 0
+    : sourcesBeforeParts(assessmentCard.partChoices, assessmentCard.stem, onCardSourceReaders.length);
+  const sourceReadersBeforeParts = onCardSourceReaders.slice(0, drawnBeforeParts);
+  const sourceReadersUnderQuestion = onCardSourceReaders.slice(drawnBeforeParts);
   const labelKey = assessmentCard.kind === 'diagram' ? assessmentCard.labelKey : undefined;
 
   const banked = results.reduce((n, r) => n + r.marksClaimed, 0);
@@ -3515,7 +3518,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
               </>
             ) : assessmentCard.partChoices ? (
               <>
-                {sourceNamesTheChoices && <div style={{ marginBottom: 20 }}>{onCardSourceReaders}</div>}
+                {sourceReadersBeforeParts.length > 0 && <div data-testid="mb-sources-before-parts" style={{ marginBottom: 20 }}>{sourceReadersBeforeParts}</div>}
                 <PartQuestionChoices key={assessmentCard.id} text={assessmentCard.questionText} parts={assessmentCard.partChoices}
                   renderText={text => <QuestionText text={text} />} />
               </>
@@ -3530,7 +3533,7 @@ const SessionScreen: React.FC<SessionScreenProps> = ({
             </p>}
 
             {/* Listening cards place their readers beside the recording, above. */}
-            {!readersSitWithRecording && !printedWordsOnCut && !sourceNamesTheChoices && onCardSourceReaders}
+            {!readersSitWithRecording && !printedWordsOnCut && sourceReadersUnderQuestion}
 
             {figure && !(mathematicsCard && figure.solution) && (revealed || !figure.solution) && (
               /* The crop sits directly on the sheet — no third box competing

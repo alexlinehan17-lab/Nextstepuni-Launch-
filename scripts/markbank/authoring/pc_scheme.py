@@ -236,6 +236,7 @@ class Seg:
     math: bool = False
     cell: bool = False    # a tariff split off the end of its reprint line (older era, see GLUED)
     tail: tuple = None    # (x0, x1) of its last glyph (page_segments' `chunks`)
+    lead: bool = False    # its first glyph is a space: a word begins here (page_segments' `chunks`)
 
 
 @dataclass
@@ -340,7 +341,11 @@ def _join_chunks(segs):
     lift saw "Describe ho ow the liquid d level" and lost the ask. A segment on the same baseline whose first glyph
     stands where the one before it ends goes on in it: the same character at the same x once, or, on a page set in
     such chunks, a letter set against a letter with no gap (0.1 pt) with no space between (elsewhere a nuclide's
-    symbol may touch the next word, "⁶⁶₃₃Ga and", 2017 Ordinary paper)."""
+    symbol may touch the next word, "⁶⁶₃₃Ga and", 2017 Ordinary paper).
+    (Pass 9, 14 Dec 2026, 2011 Higher paper pp6-7.) In that no-gap rule a digit counts as a letter ("Figure 1" + "2,"
+    read "Figure 1 2,"), the chunks may overlap by a hair (0.13 pt: "chlor" + "ine"), a closing mark set against a
+    letter or digit goes on in it ("carbonate" + ", supplied"), and a chunk that OPENS on a space glyph begins a new
+    word and is never glued ("fill" + " the pipette" read "fillthe")."""
     def pairs(rows):
         for i in range(1, len(rows)):
             p, s = rows[i - 1], rows[i]
@@ -359,7 +364,8 @@ def _join_chunks(segs):
                 and p.text and s.text:
             if abs(s.x0 - p.tail[0]) < 0.6 and p.text[-1] == s.text[0] and s.text[0].strip():
                 join = p.text + s.text[1:]
-            elif abs(s.x0 - p.tail[1]) < 0.1 and p.text[-1].isalpha() and s.text[0].isalpha():
+            elif -0.2 < s.x0 - p.tail[1] < 0.1 and not s.lead and p.text[-1].isalnum() \
+                    and (s.text[0].isalnum() or s.text[0] in ',.;:?)'):
                 join = p.text + s.text
         if join is not None:
             out[-1] = Seg(**{**p.__dict__, 'x1': s.x1, 'y0': min(p.y0, s.y0), 'y1': max(p.y1, s.y1),
@@ -434,8 +440,10 @@ def page_segments(page, pno, glyphs=None, split_tariff=False, chunks=False):
                 ink = [c for sp in spans for c in sp.get('chars', [])
                        if c['c'].strip() and c['bbox'][2] - c['bbox'][0] > 0.05]
                 tail = (ink[-1]['bbox'][0], ink[-1]['bbox'][2]) if ink else None
+                first = next((c for sp in ln['spans'] for c in sp.get('chars', [])), None)
+                lead = bool(first and not first['c'].strip())
             segs.append(Seg(pno, x0, y0, x1, y1, main['origin'][1], text, _bold(spans), main['size'],
-                            math=nmath * 2 >= nall, tail=tail))
+                            math=nmath * 2 >= nall, tail=tail, lead=lead if chunks else False))
     return _join_chunks(segs) if chunks else segs
 
 
@@ -489,7 +497,7 @@ class Unit:
 
 
 
-def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, own_line=False):
+def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, own_line=False, single_line=False):
     """The text inside `clip` read as one line: every stacked fraction written
     numerator/denominator (bracketed when either holds more than one term),
     raised type as superscript, lowered as subscript. Built from the page's
@@ -510,9 +518,20 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
                 bars.append(r)
     bars = sorted({(round(b.x0, 1), round(b.y0, 1), round(b.x1, 1)): b for b in bars}.values(), key=lambda b: b.width)
     spans = []
-    for blk in _page_dict(page, glyphs, clip=rect)['blocks']:
+    for blk in _page_dict(page, glyphs, clip=rect, glyph_baselines=single_line)['blocks']:
         for ln in blk.get('lines', []):
+            region_spans = []
             for sp in ln['spans']:
+                # Equation Editor can store both parentheses in one Symbol
+                # span around an italic letter from a different span (2012
+                # Ordinary p7, '(n)'). Read those glyphs at their own x positions.
+                if single_line and sp.get('font', '').startswith('Symbol') and len(sp.get('glyphs', [])) > 1:
+                    region_spans.extend(dict(sp, text=c, bbox=ch['bbox'], origin=ch['origin'])
+                                        for ch, c in sp.get('positioned', [])
+                                        if round(ch['origin'][1], 2) == round(sp['origin'][1], 2))
+                else:
+                    region_spans.append(sp)
+            for sp in region_spans:
                 t = ''.join(PRL._GLYPHMAP.get(c, c) for c in symbol_text(sp['text'], sp.get('font', '')))
                 if not t.strip() or ('Courier' in sp.get('font', '') and t.strip() == 'o'):
                     # (... and a word-processor bullet, _word_bullet.)
@@ -531,8 +550,11 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
     def line_of(items):
         if not items:
             return ''
-        main = max(items, key=lambda s: (s['size'], len(s['t'].strip())))
+        bodies = [s for s in items if not s.get('frac')] if single_line else items
+        main = max(bodies or items, key=lambda s: (s['size'], len(s['t'].strip())))
         base, size = main['base'], main['size']
+        if single_line and bodies:
+            base = max(s['base'] for s in bodies if s['size'] >= 0.85 * size)
         out = []
         prev = None
         for s in sorted(items, key=lambda s: s['x0']):
@@ -577,7 +599,8 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
             continue
         # Only the nearest row above and below belongs to this bar.
         top = max(spans[i]['y1'] for i in num)
-        num = [i for i in num if spans[i]['y1'] >= top - 4]
+        if not single_line:
+            num = [i for i in num if spans[i]['y1'] >= top - 4]
         bot = min(spans[i]['y0'] for i in den)
         den = [i for i in den if spans[i]['y0'] <= bot + 4]
         n_text = line_of([spans[i] for i in num])
@@ -592,6 +615,29 @@ def region_text(page, clip, lines=False, inside=False, stats=None, glyphs=None, 
                       'y1': bar.y1 + 4, 'base': bar.y1 + 3.5, 'size': max(spans[i]['size'] for i in num + den) + 3,
                       'frac': True})
     rest = [s for i, s in enumerate(spans) if i not in used]
+    if single_line:
+        # Explicit ledger regions contain ONE typeset formula line. Its fraction
+        # baselines need not match the surrounding equals signs. Read in x order,
+        # keeping the fraction tokens already reconstructed from the PDF's bars.
+        # Word's Equation Editor draws a radical as three connected strokes;
+        # it has no text glyph. Recognise that shape beside a fraction only.
+        strokes = [item[1:] for d in page.get_drawings() for item in d['items']
+                   if item[0] == 'l' and rect.contains(item[1]) and rect.contains(item[2])]
+        near = lambda a, b: abs(a.x - b.x) < 0.7 and abs(a.y - b.y) < 0.7
+        for a, b in strokes:
+            if not (0 < b.x - a.x < 4 and -3 < b.y - a.y < 0):
+                continue
+            for c, d in strokes:
+                if not (near(b, c) and 0 < d.x - c.x < 5 and d.y - c.y > 4):
+                    continue
+                for e, f in strokes:
+                    if not (near(d, e) and 0 < f.x - e.x < 6 and e.y - f.y > d.y - c.y):
+                        continue
+                    for s in rest:
+                        if s.get('frac') and 0 <= s['x0'] - f.x < 5 and f.y < s['y0'] < s['y1'] < e.y:
+                            s['t'] = '√(' + s['t'] + ')'
+                            s['x0'] = a.x
+        return line_of(rest)
     # Printed lines are made by the full-size type (and the fractions); raised
     # and lowered type then joins the line whose baseline is nearest.
     big = max((s['size'] for s in rest if s.get('frac') is None), default=0)
@@ -645,10 +691,78 @@ class Scheme:
             segs = []
             for pno in range(self.doc.page_count):
                 segs += page_segments(self.doc[pno], pno + 1, glyphs, split_tariff=True)
+            # 2010 Higher, scheme p28 Q12(d): the printed tariff uses a dot between
+            # two count-by-mark groups, "2×3. 3×2". It is a list of awards, not
+            # a decimal; the five working lines beneath it print 3, 3, 2, 2, 2.
+            # Keep this source repair confined to that inspected sitting and cell.
+            if (year, level, deferred) == (2010, 'hl', False):
+                repaired = [s for s in segs if s.page == 28 and s.bold and s.x0 > 400
+                            and s.text == '2×3.3×2']
+                assert len(repaired) == 1, '2010 HL Q12(d): expected the inspected dotted tariff'
+                repaired[0].text = '2×3, 3×2'
+            if (year, level, deferred) == (2010, 'ol', False):
+                # Inspected scheme pp8/11/16: these right-hand tariffs sit too
+                # close to the reprint for the generic whitespace rule.
+                for page, text in [(8, '5×3'), (11, '2×3'), (16, '5, 2×2, 3×1')]:
+                    found = [s for s in segs if s.page == page and s.bold and s.x0 > 430 and s.text == text]
+                    assert len(found) == 1, (page, text)
+                    found[0].cell = True
+                # Q6(b)'s question and its tariff are printed in regular type.
+                found = [s for s in segs if s.page == 11 and 429 < s.y0 < 432
+                         and s.text in ('Explain the underlined term.', '6')]
+                assert len(found) == 2, '2010 OL Q6(b): expected question and tariff'
+                for s in found:
+                    s.bold = True
+                # Q6(c)(i)'s three working lines and cells use bold type, but
+                # are answers. Preserve their words and the three printed 3s.
+                found = [s for s in segs if s.page == 12 and 179 < s.y0 < 207]
+                assert len(found) == 6, '2010 OL Q6(c)(i): expected three working lines and cells'
+                for s in found:
+                    s.bold = False
+                # Q8's table instruction is likewise a regular-type reprint.
+                found = [s for s in segs if s.page == 15 and s.text.startswith('Copy the following table')]
+                assert len(found) == 1, '2010 OL Q8: expected the inspected table instruction'
+                found[0].bold = True
             self.rows = []
             for pno in range(1, self.doc.page_count + 1):
                 self.rows += rows_of([s for s in segs if s.page == pno])
         self.units = self._units()
+        if (year, level, deferred) == (2010, 'hl', False):
+            # Q8(b)(iii), scheme p20: the flame-test heading says 4×3,
+            # but exactly three answer lines carry …3. Those nine marks make
+            # the paper's Q8(b) total of 24. Expose the actual printed cells
+            # so the three separately priced asks can remain separate cards.
+            u = next(u for u in self.units if u.label == 'Q8(b)(iii)')
+            priced = [a for a in u.answers if not a.note][2:]
+            assert u.tariffs == ['3', '6', '4×3'] and [a.cell for a in priced] == ['…3'] * 3
+            u.tariffs[-1] = ', '.join(a.cell.removeprefix('…') for a in priced)
+            # Q6(d), scheme p17: the definition heading says 3, while
+            # its two answer lines each print …3. The next ask prints 3;
+            # together they make the paper's subtotal of 9.
+            u = next(u for u in self.units if u.label == 'Q6(d)')
+            priced = [a for a in u.answers if not a.note][:2]
+            assert u.tariffs[:2] == ['3', '3'] and [a.cell for a in priced] == ['…3'] * 2
+            u.tariffs[0] = ', '.join(a.cell.removeprefix('…') for a in priced)
+        if (year, level, deferred) == (2010, 'ol', False):
+            # Q8(ii) prints no heading tariff; its two definition lines each
+            # carry …3. Expose that printed run to the ledger's ask splitter.
+            u = next(u for u in self.units if u.label == 'Q8(ii)')
+            first = [a for a in u.answers if not a.note][:2]
+            assert [a.cell for a in first] == ['…3', '…3']
+            u.tariffs.insert(0, f'{len(first)}×3')
+        if (year, level, deferred) == (2011, 'ol', False):
+            # Q4 repeats (i)/(ii) for the two thermometer symbols after its
+            # earlier heat/temperature definitions. The second headings use
+            # regular maths type and were read as answer cells. Each prints
+            # its own 2×3, followed by two …3 answers (scheme p9).
+            for label, y in [('Q4(i)', 640), ('Q4(ii)', 697)]:
+                u = next(u for u in self.units if u.label == label)
+                heading = [a for a in u.answers if a.page == 9 and a.bbox
+                           and y < a.bbox[1] < y + 2 and a.cell == '2×3']
+                assert len(heading) == 1, (label, 'expected inspected symbol tariff')
+                assert [a.cell for a in u.answers if a.page == 9 and a.bbox
+                        and a.bbox[1] > y and a.cell == '…3'][-2:] == ['…3', '…3']
+                u.tariffs.append(heading[0].cell)
 
     # ------------------------------------------------------------------ era --
     def _era(self):

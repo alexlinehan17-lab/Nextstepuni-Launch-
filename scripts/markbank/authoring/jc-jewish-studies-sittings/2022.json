@@ -1,0 +1,1103 @@
+{
+ "year": 2022,
+ "reviewed": "2026-12-23",
+ "questions": {
+  "1": {
+   "sources": {
+    "s": {
+     "kind": "source-illustration",
+     "label": "The stages",
+     "title": "The stages of a community’s development printed with Question 1(b)",
+     "p": 3,
+     "box": [
+      72,
+      265.3,
+      506,
+      320
+     ]
+    }
+   }
+  },
+  "2": {
+   "sources": {
+    "d": {
+     "kind": "source-illustration",
+     "label": "The drawing",
+     "title": "The drawing of religious objects in a synagogue, labelled A to E, printed with Question 2(a)",
+     "p": 4,
+     "box": [
+      128,
+      110,
+      468,
+      408
+     ]
+    },
+    "t": {
+     "kind": "source-text",
+     "label": "The table",
+     "title": "The table of names printed with Question 2(a), with its example",
+     "p": 4,
+     "box": [
+      74,
+      444,
+      521,
+      630
+     ],
+     "inline": true
+    },
+    "g": {
+     "kind": "source-illustration",
+     "label": "The stained glass",
+     "title": "The photograph of stained glass printed with Question 2(b)",
+     "p": 4,
+     "box": [
+      374,
+      630,
+      513,
+      726
+     ]
+    },
+    "ph": {
+     "kind": "source-illustration",
+     "label": "The photographs",
+     "title": "Photographs 1 and 2, printed with Question 2(d)",
+     "p": 5,
+     "box": [
+      80,
+      224,
+      536,
+      420
+     ]
+    }
+   }
+  },
+  "4": {
+   "sources": {
+    "b": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph of shops in Berlin on 10 November 1938 printed with Question 4",
+     "p": 7,
+     "box": [
+      278,
+      71,
+      538,
+      286
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 4(b), with its example",
+     "p": 7,
+     "box": [
+      86,
+      305,
+      497,
+      345
+     ],
+     "inline": true
+    },
+    "r": {
+     "kind": "source-text",
+     "label": "The table",
+     "title": "The table of roles and descriptions printed with Question 4(b), with its example",
+     "p": 7,
+     "box": [
+      84,
+      400,
+      530,
+      553
+     ],
+     "inline": true
+    }
+   }
+  },
+  "5": {
+   "sources": {
+    "bg": {
+     "kind": "source-illustration",
+     "label": "The photographs",
+     "title": "The photographs of a boy and a girl printed with Question 5(b)",
+     "p": 8,
+     "box": [
+      326,
+      240,
+      524,
+      315
+     ]
+    }
+   }
+  },
+  "6": {
+   "sources": {
+    "fp": {
+     "kind": "source-illustration",
+     "label": "The festivals and photographs",
+     "title": "The box of festivals and the five numbered photographs printed with Question 6",
+     "p": 11,
+     "boxes": [
+      [
+       88,
+       112,
+       494,
+       152
+      ],
+      [
+       78,
+       179,
+       231,
+       747
+      ]
+     ]
+    }
+   }
+  },
+  "7": {
+   "sources": {
+    "a": {
+     "kind": "source-text",
+     "label": "The young man’s account",
+     "title": "The description printed with Question 7(a), with its photograph",
+     "p": 12,
+     "box": [
+      52,
+      112,
+      531,
+      296
+     ]
+    },
+    "i": {
+     "kind": "source-illustration",
+     "label": "The items",
+     "title": "The three items pictured with Question 7(c), with their names",
+     "p": 13,
+     "box": [
+      118,
+      86,
+      456,
+      202
+     ]
+    }
+   }
+  },
+  "8": {
+   "sources": {
+    "k": {
+     "kind": "source-illustration",
+     "label": "The sources of food",
+     "title": "The three sources of Kosher food pictured with Question 8(a), with their names",
+     "p": 14,
+     "box": [
+      120,
+      97,
+      425,
+      170
+     ]
+    }
+   }
+  },
+  "10": {
+   "sources": {
+    "ac": {
+     "kind": "source-text",
+     "label": "The account",
+     "title": "The account of a Yahrzeit ceremony printed with Question 10(c), with its photograph",
+     "p": 16,
+     "box": [
+      80,
+      322,
+      538,
+      456
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 10(c), with its example",
+     "p": 16,
+     "box": [
+      177,
+      500,
+      493,
+      535
+     ],
+     "inline": true
+    }
+   }
+  },
+  "11": {
+   "sources": {
+    "pi": {
+     "kind": "source-illustration",
+     "label": "The pictures",
+     "title": "The five numbered pictures printed with Question 11(b)",
+     "p": 19,
+     "boxes": [
+      {
+       "p": 19,
+       "box": [
+        52,
+        242,
+        223,
+        748
+       ]
+      },
+      {
+       "p": 20,
+       "box": [
+        52,
+        53,
+        226,
+        387
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "15": {
+   "sources": {
+    "is": {
+     "kind": "source-text",
+     "label": "The issues",
+     "title": "The box of issues printed with Question 15(a)",
+     "p": 23,
+     "box": [
+      95,
+      333,
+      423,
+      382
+     ],
+     "inline": true
+    },
+    "t": {
+     "kind": "source-text",
+     "label": "The texts",
+     "title": "The four texts from a Jewish sacred text, A to D, printed with Question 15(a)",
+     "p": 23,
+     "box": [
+      96,
+      404,
+      486,
+      667
+     ],
+     "holes": [
+      [
+       96,
+       404,
+       486,
+       411.9
+      ]
+     ]
+    },
+    "s": {
+     "kind": "source-text",
+     "label": "The story and the issues",
+     "title": "The account of Rabbi Benayon and the box of issues printed with Question 15(b)",
+     "p": 24,
+     "boxes": [
+      [
+       88,
+       62,
+       538,
+       169
+      ],
+      [
+       107,
+       174,
+       462,
+       226
+      ]
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "1a"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "The Jewish community in Ireland, during the 19th century, was joined by Jewish people from different parts of the world.",
+    "From which one of the following countries did a large number of Jewish people travel to Ireland, in the 19th century?",
+    "Tick (✓) the correct box.",
+    "Finland",
+    "Lithuania",
+    "Norway"
+   ],
+   "answers": "split",
+   "after": "accurately identifying",
+   "before": "as the answer",
+   "choices": [
+    "Finland",
+    "Lithuania",
+    "Norway"
+   ],
+   "also": [
+    "jc-jewish-studies-2-0"
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "1b"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "All communities go through different stages in their development.",
+    "Outline what happened during one stage in the development of a Jewish community within an Irish city."
+   ],
+   "sources": [
+    "s"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "2a"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Particular places have importance for the members of a Jewish community.",
+    "Below is a drawing of some religious objects that can be found inside a synagogue.",
+    "Match the letters of the objects labelled in the above drawing to their correct names listed in the table below. One object has been matched to its correct name as an example for you."
+   ],
+   "sources": [
+    "d",
+    "t"
+   ],
+   "answers": "split",
+   "after": "(Write the letter below for each object given above)",
+   "contextUntil": "items indicated in the table shown",
+   "split": "letters",
+   "example": "A Ten Commandments"
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "2b"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Name the Jewish symbol in the centre of the stained glass photographed opposite."
+   ],
+   "sources": [
+    "g"
+   ],
+   "answers": "split",
+   "after": "identifying the symbol shown as the"
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "2c"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "State one reason why the symbol in the photograph in part (b) above would be displayed in a synagogue."
+   ],
+   "sources": [
+    "g"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "2d"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Explain how one of the above photographs shows that a synagogue is an important place for the members of a Jewish community."
+   ],
+   "sources": [
+    "ph"
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "3a"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Which one of the following is the main purpose a 'Beit Midrash' serves within a Jewish community?",
+    "Tick (✓) the correct box.",
+    "A House of Justice",
+    "A House of Learning"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "A House of Justice",
+    "A House of Learning"
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "3b"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Describe what is involved in two activities that can take place in a ‘Beit Midrash’."
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "4a"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Photographed opposite are shops in Berlin on the morning of November 10th 1938.",
+    "Indicate whether the following statement is true or false by ticking (✓) the correct box.",
+    "The Nazi attacks that took place in Germany on the night of November 9th 1938 were aimed mainly at synagogues and businesses owned by Jewish people.",
+    "True",
+    "False"
+   ],
+   "sources": [
+    "b"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "also": [
+    "jc-jewish-studies-2-0"
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "4b"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Match the words listed in the box above with the correct description, in the table below, of different roles that people had during the Holocaust (Shoah). One word has been matched to its correct description as an example for you."
+   ],
+   "sources": [
+    "w",
+    "r"
+   ],
+   "answers": "split",
+   "after": "Descriptions Holocaust (Shoah)",
+   "contextUntil": "during the Holocaust (Shoah) e.g.",
+   "split": "etc",
+   "example": "Resisters",
+   "also": [
+    "jc-jewish-studies-2-0"
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "4c"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "Give one example of a way that people resisted Nazi anti-Jewish policies during the Holocaust (Shoah)."
+   ],
+   "also": [
+    "jc-jewish-studies-2-0"
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "5a"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "State one reason why the term ‘genocide’ is associated with what happened during the Holocaust (Shoah)."
+   ],
+   "also": [
+    "jc-jewish-studies-2-0"
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "5b"
+   ],
+   "topic": "jc-jewish-studies-0-0",
+   "text": [
+    "The boy and girl pictured opposite belong to communities where people have experienced suffering because of their race or religious beliefs.",
+    "Describe an example of how people, from non-Jewish communities, have been discriminated against because of their race or religious beliefs."
+   ],
+   "sources": [
+    "bg"
+   ],
+   "also": [
+    "jc-jewish-studies-2-0"
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [],
+   "scheme": [
+    "6"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Match each Jewish festival in the box above to the photograph most associated with it below and state why they are connected."
+   ],
+   "sources": [
+    "fp"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "7a"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Read the description below of a young man’s experience attending a Friday night dinner in an Orthodox Jewish home and answer the question that follows.",
+    "Explain why one of the actions above would be considered incorrect behaviour during a Sabbath dinner in an Orthodox Jewish home."
+   ],
+   "sources": [
+    "a"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "7b"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Indicate whether the following statement is true or false by ticking (✓) the correct box.",
+    "In an Orthodox Jewish home electrical equipment is not allowed to be turned on or off on the Sabbath Day.",
+    "True",
+    "False"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "7c"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Tick ✓ one of the items pictured below and describe how it is used in a custom that marks the Sabbath Day in a Jewish home."
+   ],
+   "sources": [
+    "i"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "7d"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "State one reason why Jewish people mark the Sabbath Day by taking part in a synagogue service."
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "8a"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Pictured below are different sources for Kosher foods —",
+    "Tick ✓ one of the above and explain why, according to the Hebrew Bible, this type of food can be regarded as in keeping with the Kosher Laws."
+   ],
+   "sources": [
+    "k"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "8b"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Imagine you are making a pizza with some friends.",
+    "Cheese and ham are listed in the recipe.",
+    "State one reason why such a pizza would not be in keeping with the Kosher Laws."
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "9a"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Indicate whether the following statement is true or false by ticking (✓) the correct box.",
+    "A Jewish boy is traditionally circumcised when he is eight days old.",
+    "True",
+    "False"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "9b"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "The circumcision of a Jewish baby boy usually takes place during which one of the following Jewish ceremonies?",
+    "Tick (✓) the correct box.",
+    "Brit Mila/Milah",
+    "Bar Mitzvah",
+    "Bat Chayil"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Brit Mila/Milah",
+    "Bar Mitzvah",
+    "Bat Chayil"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "9c"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "State one reason for the circumcision of Jewish boys that is given in the Hebrew Bible."
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "10a"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Imagine you are visiting a Jewish home just after a family funeral.",
+    "Outline one custom that would be practised in a Jewish home during the first stage of mourning after the death of a relative."
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "10b"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "Indicate whether the following statement is true or false by ticking (✓) the correct box.",
+    "In the Jewish tradition, the last stage of mourning after the death of a Jewish person is known as 'sitting shiva/shivah.'",
+    "True",
+    "False"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "10c"
+   ],
+   "topic": "jc-jewish-studies-1-0",
+   "text": [
+    "From your reading of the above account, complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "The name of the ceremony that marks the first year after the death of a Jewish person is … Yahrzeit",
+    "This ceremony is an expression of …",
+    "The mourners fast from all food and drink for the …",
+    "The prayer the mourners pray in the synagogue is called …",
+    "In memory of the person the mourners light a …"
+   ],
+   "sources": [
+    "ac",
+    "w"
+   ],
+   "answers": "split",
+   "after": "describing a Yahrzeit ceremony e.g.",
+   "split": "ellipsis",
+   "example": "The name of the ceremony",
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "11a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Which one of the following terms is used in the Hebrew Bible to describe the movement of the Jewish people out of Egypt?",
+    "Tick (✓) the correct box.",
+    "Emigration",
+    "Exodus"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Emigration",
+    "Exodus"
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "11b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "State how each of the pictures below is linked to an incident that happened during the movement of the Jewish people from Egypt to the Promised Land."
+   ],
+   "sources": [
+    "pi"
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "11c"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Describe what happened during another example of liberation, from the story of the Jewish people that is outlined in the Hebrew Bible."
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ],
+   "practice": [
+    "Another example: one other than the movement of the Jewish people out of Egypt to the Promised Land, which parts (a) and (b) are about."
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "12a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Abraham is regarded as a key person in the story of the Jewish people outlined in the Hebrew Bible.",
+    "Name another man and one woman who played key roles in the story of the Jewish people outlined in the Hebrew Bible."
+   ],
+   "answers": "points",
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "12b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "(a) Abraham is regarded as a key person in the story of the Jewish people outlined in the Hebrew Bible.",
+    "Name another man and one woman who played key roles in the story of the Jewish people outlined in the Hebrew Bible.",
+    "(b) Suggest a reason why each of the people named, in part (a) above, are important figures for Jewish people today."
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ],
+   "practice": [
+    "Part (b) is about the man and the woman you name for part (a), which has its own card: name each of them in your answer here."
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "13a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "The Second Temple in Jerusalem was built in which one of the following places?",
+    "Tick (✓) the correct box.",
+    "Mount Carmel",
+    "Mount Gerizim",
+    "Mount Zion"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Mount Carmel",
+    "Mount Gerizim",
+    "Mount Zion"
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "13b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Outline one consequence that the destruction of the Second Temple in 70 CE had for the religious practice of Jewish people at the time."
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "14a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Which one of the following terms is used in the Jewish tradition to describe the major sections in the Hebrew Bible?",
+    "Tick (✓) the correct box.",
+    "Chapters and Volumes",
+    "Law, Prophets and Writings"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "Chapters and Volumes",
+    "Law, Prophets and Writings"
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "14b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Indicate whether the following statement is true or false by ticking (✓) the correct box.",
+    "The Mishnah is a commentary on the Torah.",
+    "True",
+    "False"
+   ],
+   "answers": "quoted",
+   "choices": [
+    "True",
+    "False"
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "14c"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Identify two types of Midrash that are found in the Talmud."
+   ],
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "15a"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Match one issue listed in the box above to the instruction most relevant to it from a Jewish sacred text given below."
+   ],
+   "sources": [
+    "is",
+    "t"
+   ],
+   "inline": [
+    "t"
+   ],
+   "answers": "oneOf",
+   "after": "most closely associated e.g.",
+   "split": "dash-letters",
+   "also": [
+    "jc-jewish-studies-1-0"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "15b"
+   ],
+   "topic": "jc-jewish-studies-2-0",
+   "text": [
+    "Describe another example of how an instruction from a Jewish sacred text on one of the above issues could influence the behaviour of a Jewish person today."
+   ],
+   "sources": [
+    "s"
+   ],
+   "inline": [
+    "s"
+   ],
+   "also": [
+    "jc-jewish-studies-0-0"
+   ],
+   "practice": [
+    "Another example: one other than Rabbi Benayon’s, in the account printed with the question."
+   ]
+  }
+ ]
+}

@@ -31,7 +31,7 @@ describe('marking-grid bands', () => {
   });
 
   it('holds every other grid subject to 0 to the maximum, as before', () => {
-    expect([...BANDS_FROM_LOWEST]).toEqual(['jc-irish']);
+    expect([...BANDS_FROM_LOWEST]).toEqual(['jc-irish', 'jc-irish-t1']);
     expect(bandsCoverFault('spanish', blag, 50)).toBe('bands do not cover 0 to 50 once');
     expect(bandsCoverFault('jc-english', blag, 50)).toBe('bands do not cover 0 to 50 once');
     expect(bandsCoverFault('spanish', [...blag, { label: 'Lag', marks: range(0, 4) }], 50)).toBe('');
