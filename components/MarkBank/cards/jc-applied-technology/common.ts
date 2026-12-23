@@ -7021,4 +7021,1619 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The picture as the examination printed it, with its labels."
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q1-a-i", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-garden-tool-materials-true-false",
+    section: "Q1", questionRef: "2022 CL Q1(a)(i)",
+    stem: "Gardening tools are often made from materials such as aluminium, hardwood, thermosetting plastic, and metal alloys.\nUse a tic (✓) to show if each of the following statements is true or false.",
+    questionText: "Aluminium is a non-ferrous metal\nTrue\nFalse\nHardwood trees are usually evergreen\nTrue\nFalse\nA thermosetting plastic will soften when heated\nTrue\nFalse\nAn alloy is made from more than one metal\nTrue\nFalse",
+    partChoices: [{"part":"1","options":["True","False"]},{"part":"2","options":["True","False"]},{"part":"3","options":["True","False"]},{"part":"4","options":["True","False"]}],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "aluminium-non-ferrous-metal", kind: "criterion", verbatim: "Aluminium is a non-ferrous metal — True", marks: 1 },
+    { id: "hardwood-trees-usually-evergreen", kind: "criterion", verbatim: "Hardwood trees are usually evergreen — False", marks: 1 },
+    { id: "thermosetting-plastic-will-soften", kind: "criterion", verbatim: "A thermosetting plastic will soften when heated — False", marks: 1 },
+    { id: "alloy-made-more-than", kind: "criterion", verbatim: "An alloy is made from more than one metal — True", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Gardening tools",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6619,
+                            0.0689,
+                            0.8904,
+                            0.2304
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q1-a-i",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q1-a-i.png",
+          "srcHash": "bf139012b97d39774536feb35348c0f9",
+          "alt": "The scheme’s ticks. Aluminium is a non-ferrous metal: True. Hardwood trees are usually evergreen: False. A thermosetting plastic will soften when heated: False. An alloy is made from more than one metal: True.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q1-a-ii", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-greenhouse-automated-systems",
+    section: "Q1", questionRef: "2022 CL Q1(a)(ii)",
+    questionText: "Greenhouses use a range of automated systems.\nOutline two automated systems which could be used in a greenhouse.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "automated-system", kind: "anyN", verbatim: "Automated system", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Automatic watering","automatic feeding (nutrients)","Temperature control (open / close vents)","Humidity control (vents)","pH levels","CO2 levels","Light levels"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Greenhouse",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.6586,
+                            0.4454,
+                            0.9072,
+                            0.633
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q1-a-iii", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-pepper-picking-robot-problems",
+    section: "Q1", questionRef: "2022 CL Q1(a)(iii)",
+    questionText: "An image of a pepper-picking robot is shown.\nIdentify two problems which the robot must overcome in order to pick the peppers successfully.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "problem", kind: "anyN", verbatim: "Problem", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Correctly identify ripe peppers","not to damage peppers","Correctly position snips / cutter to cut pepper from plant","Identify when collection basket is full","Catch cut fruit & send to basket","Remain on track between plants."]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Pepper-picking robot",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.1378,
+                            0.6936,
+                            0.3495,
+                            0.8848
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q1-b-i", topicId: "jc-applied-technology-1-9", conceptId: "jc-applied-technology-vacuum-forming-plastic",
+    section: "Q1", questionRef: "2022 CL Q1(b)(i)",
+    stem: "A student’s design for a working model of a motorised gardening cart is shown.",
+    questionText: "Name a suitable plastic from which to vacuum form the tub.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "plastic", kind: "anyN", verbatim: "Plastic", marks: 1, openList: true, group: {"claimMax":1,"perOption":1,"options":["HIPS","PC","PMMA","Foamex"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Motorised garden cart",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.504,
+                            0.0641,
+                            0.9089,
+                            0.3112
+                      ],
+                      "h": [
+                            [
+                                  0.504,
+                                  0.3017,
+                                  0.5763,
+                                  0.3112
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q1-b-ii", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-castor-bracket-development",
+    section: "Q1", questionRef: "2022 CL Q1(b)(ii)",
+    stem: "A student’s design for a working model of a motorised gardening cart is shown.",
+    questionText: "Part of the castor wheel bracket is shown.\nName a suitable material from which to manufacture the bracket and draw the development of this part.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "named-metal-plastic", kind: "criterion", verbatim: "Named metal or plastic", marks: 1 },
+    { id: "outline-holes-bend-lines", kind: "criterion", verbatim: "Outline, holes, bend lines", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Motorised garden cart",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.504,
+                            0.0641,
+                            0.9089,
+                            0.3112
+                      ],
+                      "h": [
+                            [
+                                  0.504,
+                                  0.3017,
+                                  0.5763,
+                                  0.3112
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Castor bracket part",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.7039,
+                                  0.3705,
+                                  0.9106,
+                                  0.4905
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q1-b-ii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q1-b-ii.png",
+          "srcHash": "940d866cfbef69c06729a39176d35714",
+          "alt": "The scheme’s development of the bracket: a flat outline with rounded ends, a hole near each end and two dashed bend lines across the middle, marked Outline, holes, bend lines, 3 x 1 mk.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q1-c", topicId: "jc-applied-technology-1-1", conceptId: "jc-applied-technology-tub-tilt-design-change",
+    section: "Q1", questionRef: "2022 CL Q1(c)",
+    stem: "A student’s design for a working model of a motorised gardening cart is shown.",
+    questionText: "When using the cart, it was found that the tub could not tilt enough to allow the contents to fall out.\nIn the space below, sketch a design change to correct this fault.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "effectiveness-design-change", kind: "criterion", verbatim: "Effectiveness of design change", marks: 3, contextNote: "Raise tub on bracket,\nRaise bracket,\nAlter shape of tub,\nAlter shape of base.", permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Motorised garden cart",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.504,
+                            0.0641,
+                            0.9089,
+                            0.3112
+                      ],
+                      "h": [
+                            [
+                                  0.504,
+                                  0.3017,
+                                  0.5763,
+                                  0.3112
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Enlarged view of the tub on its bracket",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.5519,
+                                  0.5451,
+                                  0.9089,
+                                  0.8848
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q1-d", topicId: "jc-applied-technology-1-10", conceptId: "jc-applied-technology-acrylic-chassis-processes",
+    section: "Q1", questionRef: "2022 CL Q1(d)",
+    questionText: "Describe with the aid of sketches any two of the following manufacturing processes required to manufacture the chassis of the cart from acrylic.\nDrilling the holes\nCutting out the overall shape\nRounding the corners\nBending the material.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "suitable-sketch", kind: "criterion", verbatim: "Suitable sketch", marks: 2, permittedMarks: [0,1,2] },
+    { id: "any-valid-process", kind: "criterion", verbatim: "Any valid process", marks: 2, contextNote: "Preparation,\nSafety precautions,\nProcess steps,\nFinish.", permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Chassis",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.6317,
+                            0.0653,
+                            0.9072,
+                            0.2411
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q1-e", topicId: "jc-applied-technology-2-7", conceptId: "jc-applied-technology-cart-motor-wiring",
+    section: "Q1", questionRef: "2022 CL Q1(e)",
+    questionText: "Four wires are required to complete the circuit below which controls the motor.\nDraw in the four required wire connections.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "2-wires-connecting-motor", kind: "criterion", verbatim: "2 wires connecting motor to board", marks: 2, permittedMarks: [0,1,2] },
+    { id: "2-wires-connecting-switch", kind: "criterion", verbatim: "2 wires connecting switch to board", marks: 2, permittedMarks: [0,1,2] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Gearbox motor, toggle switch, battery snap and board",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.1411,
+                            0.6401,
+                            0.8971,
+                            0.8848
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q1-e",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q1-e.png",
+          "srcHash": "4cc6dfaa0b3adf2476d499d077fb12fd",
+          "alt": "The scheme’s wiring: two wires drawn from the gearbox motor to the board and two from the toggle switch to the board, marked 2 wires connecting motor to board: 1 mk x 2 and 2 wires connecting switch to board: 1 mk x 2.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q1-f-i-ii", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-castor-wheel-and-worm-drive",
+    section: "Q1", questionRef: "2022 CL Q1(f)(i)–(ii)",
+    stem: "A view from underneath the castor wheel assembly is shown.",
+    questionText: "(i) Explain why a castor wheel is necessary for this design of cart.\n(ii) Name the mechanism shown, which is used to drive the garden cart and give a reason for its selection.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "i-explain-why-castor", kind: "criterion", verbatim: "(i) Explain why a castor wheel is necessary for this design of cart. (ii) Name the mechanism shown, which is used to drive the garden cart and give a reason for its selection.", marks: 5, permittedMarks: [0,1,2,3,4,5], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "View from underneath the castor wheel assembly",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.3041,
+                            0.0974,
+                            0.672,
+                            0.3219
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Mechanism that drives the garden cart",
+                "pages": [
+                      6
+                ],
+                "regions": [
+                      {
+                            "p": 6,
+                            "r": [
+                                  0.5309,
+                                  0.5772,
+                                  0.9055,
+                                  0.7221
+                            ],
+                            "h": [
+                                  [
+                                        0.5275,
+                                        0.6995,
+                                        0.5595,
+                                        0.7245
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q1-f-i-f-ii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q1-f-i-f-ii.png",
+          "srcHash": "c7a7bd5719de7f2f0836cabc0c50de54",
+          "alt": "The scheme’s answers, 5 marks for the page. (i) Easy to steer, makes it possible to steer, swivel, rotate, turn. (ii) Name: Worm (& wheel). Reason: Compact size, Speed reduction, No slippage, high torque, motion thro’ 90degrees.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-a-i", topicId: "jc-applied-technology-3-3", conceptId: "jc-applied-technology-why-monorails-are-elevated",
+    section: "Q2", questionRef: "2022 CL Q2(a)(i)",
+    stem: "Elevated monorail transport systems are common in modern cities.",
+    questionText: "Suggest two reasons why these transport systems are elevated.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "reason", kind: "anyN", verbatim: "Reason", marks: 4, openList: true, group: {"claimMax":2,"perOption":2,"options":["Avoid traffic","faster","More efficient than road based systems","Quicker","Easier to build","does not interfere with road based traffic"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Elevated monorail",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.5091,
+                            0.0903,
+                            0.9072,
+                            0.3254
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-a-ii", topicId: "jc-applied-technology-3-8", conceptId: "jc-applied-technology-public-transport-pollution",
+    section: "Q2", questionRef: "2022 CL Q2(a)(ii)",
+    stem: "Elevated monorail transport systems are common in modern cities.",
+    questionText: "Outline two ways in which public transport systems, like monorails, help reduce environmental pollution.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "way", kind: "anyN", verbatim: "Way", marks: 4, group: {"claimMax":2,"perOption":2,"options":["Less energy lost","less fumes produced by monorail compared with road based traffic.","Power to monorail could use ‘clean’ electricity in place of ‘polluting’ fossil fuels","Carry large numbers of passengers quickly ( minimum delay)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Elevated monorail",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.5091,
+                            0.0903,
+                            0.9072,
+                            0.3254
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-b-i", topicId: "jc-applied-technology-2-4", conceptId: "jc-applied-technology-monorail-logic-gates",
+    section: "Q2", questionRef: "2022 CL Q2(b)(i)",
+    stem: "A working model of an electrically operated, suspended monorail transport system is shown.\nThe system is powered by an on-board electric motor and includes magnetically operated limit switches at the end of each rail.\n\nThe control system for the monorail uses the digital logic system below.\nSlide switch (forward or backward) = logic level 1\nSlide switch in centre position = logic level 0\nLimit switch open = logic level 0\nLimit switch closed = logic level 1.",
+    questionText: "Name the logic gates A, B, and C required to make the carriage stop at each end.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "logic-gate", kind: "criterion", verbatim: "Logic Gate A — OR", marks: 1 },
+    { id: "logic-gate-b", kind: "criterion", verbatim: "Logic Gate B — NOT", marks: 1 },
+    { id: "logic-gate-c", kind: "criterion", verbatim: "Logic Gate C — AND", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Working model of a suspended monorail",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.4116,
+                            0.0855,
+                            0.9089,
+                            0.4145
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Limit switch on underside of rail at each end",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.1781,
+                                  0.234,
+                                  0.4066,
+                                  0.4038
+                            ],
+                            "h": [
+                                  [
+                                        0.1781,
+                                        0.234,
+                                        0.2251,
+                                        0.2447
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Control System",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.5275,
+                                  0.5261,
+                                  0.9072,
+                                  0.7078
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-b-ii", topicId: "jc-applied-technology-2-4", conceptId: "jc-applied-technology-gate-a-symbol-truth-table",
+    section: "Q2", questionRef: "2022 CL Q2(b)(ii)",
+    stem: "A working model of an electrically operated, suspended monorail transport system is shown.\nThe system is powered by an on-board electric motor and includes magnetically operated limit switches at the end of each rail.\n\nThe control system for the monorail uses the digital logic system below.\nSlide switch (forward or backward) = logic level 1\nSlide switch in centre position = logic level 0\nLimit switch open = logic level 0\nLimit switch closed = logic level 1.",
+    questionText: "Draw the symbol for Logic Gate A and complete the Truth Table for this gate.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "draw-symbol-logic-gate", kind: "criterion", verbatim: "Draw the symbol for Logic Gate A", marks: 1, ask: true },
+    { id: "complete-truth-table-gate", kind: "criterion", verbatim: "complete the Truth Table for this gate", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Working model of a suspended monorail",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.4116,
+                            0.0855,
+                            0.9089,
+                            0.4145
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Limit switch on underside of rail at each end",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.1781,
+                                  0.234,
+                                  0.4066,
+                                  0.4038
+                            ],
+                            "h": [
+                                  [
+                                        0.1781,
+                                        0.234,
+                                        0.2251,
+                                        0.2447
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Control System",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.5275,
+                                  0.5261,
+                                  0.9072,
+                                  0.7078
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Truth Table for Logic Gate A",
+                "pages": [
+                      8
+                ],
+                "regions": [
+                      {
+                            "p": 8,
+                            "r": [
+                                  0.5376,
+                                  0.7435,
+                                  0.9072,
+                                  0.8836
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q2-b-ii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q2-b-ii.png",
+          "srcHash": "8feb1332009aeb8ea1d7dc24a52aa764",
+          "alt": "The scheme’s answer: the symbol for an OR gate drawn in the box, and the Truth Table's outputs filled in, 1 for inputs 1 and 0, 1 for inputs 0 and 1, and 0 for inputs 0 and 0, 1 mark each.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-c-i-ii-iii", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-3d-printing",
+    section: "Q2", questionRef: "2022 CL Q2(c)(i)–(iii)",
+    stem: "The image shows a 3D printer.",
+    questionText: "(i) Give one advantage and one disadvantage of using a 3D printer in the Applied Technology classroom.\n(ii) The wooden columns supporting the rail sit into plastic shoes which have been 3D printed.\nExplain why 3D printing is a suitable technology to use in the manufacture of this part.\n(iii) 3D printing is a form of Additive Manufacturing.\nExplain the meaning of this term.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "i-advantage-disadvantage-using", kind: "criterion", verbatim: "(i) Give one advantage and one disadvantage of using a 3D printer in the Applied Technology classroom. (ii) The wooden columns supporting the rail sit into plastic shoes which have been 3D printed. Explain why 3D printing is a suitable technology to use in the manufacture of this part. (iii) 3D printing is a form of Additive Manufacturing. Explain the meaning of this term.", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "3D printer",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.6435,
+                            0.0475,
+                            0.9139,
+                            0.228
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "3D Printed column shoe",
+                "pages": [
+                      9
+                ],
+                "regions": [
+                      {
+                            "p": 9,
+                            "r": [
+                                  0.6535,
+                                  0.4632,
+                                  0.9072,
+                                  0.5962
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q2-c-i-c-ii-c-iii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q2-c-i-c-ii-c-iii.png",
+          "srcHash": "6d6b8f2977e1db911f8e46d194b3d318",
+          "alt": "The scheme’s answers, 8 marks for the page. (i) Advantage: possible to make a unique / complex / original parts (for projects), parts can be produced at low cost, less waste, rapid prototyping, etc. Disadvantage: slow, can be expensive, size of parts produced limited, automated process (few skills needed). (ii) Possible to manufacture this complex shapes (in 3D) in the workshop at low cost. Exact copies can be made, quicker by this method. (iii) Layers (strands) of (hot) plastic are laid down on top of (added to) a previous layer (strand) of plastic to build up the required shape, with minimum waste.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-d-i-ii", topicId: "jc-applied-technology-1-2", conceptId: "jc-applied-technology-monorail-structure-forces",
+    section: "Q2", questionRef: "2022 CL Q2(d)(i)–(ii)",
+    stem: "An image of the main components of the monorail supporting structure is shown.",
+    questionText: "(i) Name the primary force acting in each of the components named below.\n(ii) A portion of the wooden rail on which the carriage is suspended is shown.\nThe web of this rail has a series of holes drilled through it.\nGive a reason for including these holes in the design of the rail.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "i-primary-force-acting", kind: "criterion", verbatim: "(i) Name the primary force acting in each of the components named below. (ii) A portion of the wooden rail on which the carriage is suspended is shown. The web of this rail has a series of holes drilled through it. Give a reason for including these holes in the design of the rail.", marks: 5, permittedMarks: [0,1,2,3,4,5], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Main components of the monorail supporting structure",
+          "pages": [
+                10
+          ],
+          "regions": [
+                {
+                      "p": 10,
+                      "r": [
+                            0.4755,
+                            0.0653,
+                            0.9156,
+                            0.4204
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Components named",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.1445,
+                                  0.2019,
+                                  0.4587,
+                                  0.329
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Portion of rail",
+                "pages": [
+                      10
+                ],
+                "regions": [
+                      {
+                            "p": 10,
+                            "r": [
+                                  0.4889,
+                                  0.4941,
+                                  0.9022,
+                                  0.6485
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q2-d-i-d-ii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q2-d-i-d-ii.png",
+          "srcHash": "df4dd220e9783da43babe6e806329cc8",
+          "alt": "The scheme’s answers, 5 marks for the page. (i) Beam: Bending. Column: Compression. Cables: Tension. (ii) Reason for holes: Reduce weight of rail, reduce material, reduce cost of beam, improve strength to weight ratio, reduce sagging, etc.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-e-i-ii-iii-iv", topicId: "jc-applied-technology-2-1", conceptId: "jc-applied-technology-rack-and-pinion-carriage",
+    section: "Q2", questionRef: "2022 CL Q2(e)(i)–(iv)",
+    stem: "A detail view of the mechanism used to move the carriage along the overhead rail is shown.",
+    questionText: "(i) Name this mechanism.\n(ii) Part A has 18 teeth and the distance between the teeth on Part B is 5 mm.\nCalculate the distance travelled for one full revolution of Part A.\n(iii) If Part A rotates at 10 RPM, calculate the speed at which the carriage moves in millimetres per minute.\n(iv) A belt drive is used to transfer motion from the gearbox to the upper mechanism.\nGive one advantage of using a belt drive instead of a chain and sprocket in this situation.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "i-mechanism-ii-part", kind: "criterion", verbatim: "(i) Name this mechanism. (ii) Part A has 18 teeth and the distance between the teeth on Part B is 5 mm. Calculate the distance travelled for one full revolution of Part A. (iii) If Part A rotates at 10 RPM, calculate the speed at which the carriage moves in millimetres per minute. (iv) A belt drive is used to transfer motion from the gearbox to the upper mechanism. Give one advantage of using a belt drive instead of a chain and sprocket in this situation.", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Detail view of the mechanism that moves the carriage",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.546,
+                            0.0641,
+                            0.9156,
+                            0.5
+                      ],
+                      "h": [
+                            [
+                                  0.5443,
+                                  0.0641,
+                                  0.5561,
+                                  0.0914
+                            ],
+                            [
+                                  0.5443,
+                                  0.3052,
+                                  0.6401,
+                                  0.5012
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q2-e-i-e-ii-e-iii-e-iv",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q2-e-i-e-ii-e-iii-e-iv.png",
+          "srcHash": "cc4c7c247d52cac8eba1f99b62b39bfd",
+          "alt": "The scheme’s answers, 8 marks for the page. (i) Name: Rack & Pinion. (ii) Calculation: 18 x 5 mm = 90 mm. (iii) Calculation: 10 x 90 mm = 900 mm/min (10 x 18 x 5 = 900 mm/min). (iv) Advantage: Lower cost / easy to replace / no lubrication / less weight / less noise. Allow for slippage.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-f", topicId: "jc-applied-technology-1-1", conceptId: "jc-applied-technology-carriage-alternative-design",
+    section: "Q2", questionRef: "2022 CL Q2(f)",
+    questionText: "The Elevation and End View of the carriage are shown.\nIn the space below, sketch an alternative design for the carriage.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "alternative-design", kind: "criterion", verbatim: "Alternative Design", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Elevation and End View of the carriage",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.1764,
+                            0.171,
+                            0.8887,
+                            0.3444
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-g-i-ii-iii-iv", topicId: "jc-applied-technology-2-3", conceptId: "jc-applied-technology-carriage-leds-and-beams",
+    section: "Q2", questionRef: "2022 CL Q2(g)(i)–(iv)",
+    stem: "Two LEDs are used in the control circuit to indicate that the carriage is in motion.",
+    questionText: "(i) What do the letters LED stand for?\n(ii) What name is given to the longer leg of an LED?\n(iii) It is best practice when soldering wires to LEDs to use heat shrink sleeve.\nExplain why this should be done.\n(iv) When cutting out the wooden beams, the student had a choice between beam 1 or beam 2.\nState which beam is strongest and explain why.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "i-what-do-letters", kind: "criterion", verbatim: "(i) What do the letters LED stand for? (ii) What name is given to the longer leg of an LED? (iii) It is best practice when soldering wires to LEDs to use heat shrink sleeve. Explain why this should be done. (iv) When cutting out the wooden beams, the student had a choice between beam 1 or beam 2. State which beam is strongest and explain why.", marks: 9, permittedMarks: [0,1,2,3,4,5,6,7,8,9], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "LED",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.8073,
+                            0.0653,
+                            0.9055,
+                            0.2518
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Heat Shrink Sleeve",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.6754,
+                                  0.304,
+                                  0.8955,
+                                  0.4454
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Beam 1 and Beam 2",
+                "pages": [
+                      13
+                ],
+                "regions": [
+                      {
+                            "p": 13,
+                            "r": [
+                                  0.4536,
+                                  0.5784,
+                                  0.9139,
+                                  0.848
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q2-g-i-g-ii-g-iii-g-iv",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q2-g-i-g-ii-g-iii-g-iv.png",
+          "srcHash": "3dc94fe191fbb9870ce3fac35435651d",
+          "alt": "The scheme’s answers, 9 marks for the page. (i) L: LIGHT, E: EMITTING, D: DIODE. (ii) Name: Anode (Positive leg). (iii) Prevent short circuit (legs of LED touching / leg touching metal body of carriage), tidy up cable. (iv) Strongest beam: Beam 1. Explanation: Horizontal grain, in Beam 1, is stronger in bending. Short grain in Beam 2 would snap easily.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-h-i", topicId: "jc-applied-technology-1-6", conceptId: "jc-applied-technology-power-without-horses",
+    section: "Q2", questionRef: "2022 CL Q2(h)(i)",
+    stem: "The first passenger-carrying monorail was invented by H.R. Palmer in England in 1824.\nThis monorail was horse-drawn.",
+    questionText: "Outline the first major technological development that made it possible for inventors to power machines without the use of horses.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "steam-engine-power", kind: "criterion", verbatim: "Steam engine / power", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Views of horse-drawn monorail",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.546,
+                            0.0736,
+                            0.9089,
+                            0.1983
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-h-ii", topicId: "jc-applied-technology-3-8", conceptId: "jc-applied-technology-mass-production-pioneer",
+    section: "Q2", questionRef: "2022 CL Q2(h)(ii)",
+    questionText: "Mass production became popular in the late 1910s.\nName the person who popularised this method of production.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "henry-ford", kind: "criterion", verbatim: "Henry Ford", marks: 1 },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-h-iii", topicId: "jc-applied-technology-3-8", conceptId: "jc-applied-technology-mass-production-benefits",
+    section: "Q2", questionRef: "2022 CL Q2(h)(iii)",
+    questionText: "List one benefit of mass production for the consumer and one benefit for the producer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "consumer", kind: "anyN", verbatim: "Consumer", marks: 2, group: {"claimMax":1,"perOption":2,"options":["lower cost products","wider range of products","same quality"]} },
+    { id: "producer", kind: "anyN", verbatim: "Producer", marks: 2, group: {"claimMax":1,"perOption":2,"options":["more units produced","increased productivity","consistent quality product","Higher profits","lower unit cost"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q2-h-iv", topicId: "jc-applied-technology-3-8", conceptId: "jc-applied-technology-robots-in-car-production",
+    section: "Q2", questionRef: "2022 CL Q2(h)(iv)",
+    questionText: "Outline one benefit of the use of industrial robots in the production of cars.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "benefit", kind: "anyN", verbatim: "Benefit", marks: 2, group: {"claimMax":1,"perOption":2,"options":["Faster car production","Consistently high quality","Less manpower required","Reduced accidents","24 hour working","Robots work in more extreme condt"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Industrial robots in car production",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.4654,
+                            0.6354,
+                            0.9139,
+                            0.8872
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q3-a-i-ii-iii", topicId: "jc-applied-technology-2-6", conceptId: "jc-applied-technology-solar-air-conditioning",
+    section: "Q3", questionRef: "2022 CL Q3(a)(i)–(iii)",
+    stem: "Air conditioning is necessary in hot countries but requires expensive electrical energy to operate.\nFor this reason many people are installing solar-powered air conditioning systems that make use of photovoltaic cells (PVs) on the roof of their homes.",
+    questionText: "(i) State the energy conversion associated with photovoltaic cells.\n(ii) The photovoltaic panel shown is designed to tilt and turn automatically.\nGive one reason why it is designed to do this.\n(iii) The novelty air-cooled hat shown uses a PV cell to drive a DC motor with attached fan blades.\nDC motors are polarised.\nExplain the term polarised and give a reason why this must be considered when attaching the fan blade to the motor.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "i-energy-conversion-associated", kind: "criterion", verbatim: "(i) State the energy conversion associated with photovoltaic cells. (ii) The photovoltaic panel shown is designed to tilt and turn automatically. Give one reason why it is designed to do this. (iii) The novelty air-cooled hat shown uses a PV cell to drive a DC motor with attached fan blades. DC motors are polarised. Explain the term polarised and give a reason why this must be considered when attaching the fan blade to the motor.", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Solar-powered air conditioning",
+          "pages": [
+                15
+          ],
+          "regions": [
+                {
+                      "p": 15,
+                      "r": [
+                            0.5847,
+                            0.0641,
+                            0.919,
+                            0.2589
+                      ],
+                      "h": [
+                            [
+                                  0.5813,
+                                  0.2548,
+                                  0.6149,
+                                  0.2601
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Photovoltaic panel",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.625,
+                                  0.3135,
+                                  0.9123,
+                                  0.5143
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          },
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Air-cooled hat and its DC motor",
+                "pages": [
+                      15
+                ],
+                "regions": [
+                      {
+                            "p": 15,
+                            "r": [
+                                  0.5838,
+                                  0.5344,
+                                  0.9072,
+                                  0.8848
+                            ],
+                            "h": [
+                                  [
+                                        0.583,
+                                        0.5356,
+                                        0.6065,
+                                        0.5546
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q3-a-i-a-ii-a-iii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q3-a-i-a-ii-a-iii.png",
+          "srcHash": "53241829c14d46bcaf54e9e64849410f",
+          "alt": "The scheme’s answers, 8 marks for the page. (i) From LIGHT to ELECTRICITY. (ii) Reason: Follow the sun (as it changes position in the sky over the course of the day). Points directly at the sun for more efficient solar conversion. (iii) Polarised: Depending on how the motor is connected to a power source, the motor turns clockwise or anticlockwise. Reason: The fan will either draw cold air into the hat or draw warm air out of the hat.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q3-b-i", topicId: "jc-applied-technology-2-3", conceptId: "jc-applied-technology-temperature-sensing-component",
+    section: "Q3", questionRef: "2022 CL Q3(b)(i)",
+    stem: "The image shows a student design for a study desk cooling fan with tilt and turn features.\nThe fan activates automatically at a set temperature.",
+    questionText: "Name the temperature sensing component shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 1,
+    rows: [
+    { id: "thermistor", kind: "criterion", verbatim: "Thermistor", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Study desk cooling fan",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.4721,
+                            0.0641,
+                            0.9089,
+                            0.4382
+                      ],
+                      "h": [
+                            [
+                                  0.4704,
+                                  0.1995,
+                                  0.481,
+                                  0.2352
+                            ],
+                            [
+                                  0.4704,
+                                  0.323,
+                                  0.481,
+                                  0.4394
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q3-b-ii", topicId: "jc-applied-technology-3-4", conceptId: "jc-applied-technology-devices-with-temperature-sensors",
+    section: "Q3", questionRef: "2022 CL Q3(b)(ii)",
+    stem: "The image shows a student design for a study desk cooling fan with tilt and turn features.\nThe fan activates automatically at a set temperature.",
+    questionText: "Name two other devices which use temperature sensors as part of their control system.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 2,
+    rows: [
+    { id: "device", kind: "anyN", verbatim: "Device", marks: 2, group: {"claimMax":2,"perOption":1,"options":["Fridge","Oven","Fire alarm","Central heating system","Greenhouse","Digital thermometer"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Study desk cooling fan",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.4721,
+                            0.0641,
+                            0.9089,
+                            0.4382
+                      ],
+                      "h": [
+                            [
+                                  0.4704,
+                                  0.1995,
+                                  0.481,
+                                  0.2352
+                            ],
+                            [
+                                  0.4704,
+                                  0.323,
+                                  0.481,
+                                  0.4394
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q3-b-iii-iv", topicId: "jc-applied-technology-2-10", conceptId: "jc-applied-technology-oscillating-fan-linkage",
+    section: "Q3", questionRef: "2022 CL Q3(b)(iii)–(iv)",
+    stem: "The image shows a student design for a study desk cooling fan with tilt and turn features.\nThe fan activates automatically at a set temperature.",
+    questionText: "(iii) The fan turns from side to side when in use.\nThe linkage mechanism for the fan is shown.\nName the type of motion produced by this linkage mechanism.\n(iv) Name two other devices that use this type of motion.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "oscillating", kind: "criterion", verbatim: "OSCILLATING", marks: 1 },
+    { id: "device", kind: "anyN", verbatim: "Device", marks: 2, group: {"claimMax":2,"perOption":1,"options":["Car window wiper","Swing","Metronome","Grandfather clock"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Study desk cooling fan",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.4721,
+                            0.0641,
+                            0.9089,
+                            0.4382
+                      ],
+                      "h": [
+                            [
+                                  0.4704,
+                                  0.1995,
+                                  0.481,
+                                  0.2352
+                            ],
+                            [
+                                  0.4704,
+                                  0.323,
+                                  0.481,
+                                  0.4394
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Linkage mechanism for the fan",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.4939,
+                                  0.5523,
+                                  0.9089,
+                                  0.7482
+                            ],
+                            "h": [
+                                  [
+                                        0.4923,
+                                        0.5938,
+                                        0.5015,
+                                        0.6283
+                                  ]
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q3-c-i-ii", topicId: "jc-applied-technology-1-11", conceptId: "jc-applied-technology-scroll-saw-safety-and-tools",
+    section: "Q3", questionRef: "2022 CL Q3(c)(i)–(ii)",
+    stem: "The circular top panel of the housing is to be cut out using a scroll saw.",
+    questionText: "(i) List two specific safety precautions that should be observed when using a scroll saw.\n(ii) Name one other tool which could be used to cut out the top panel.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "i-specific-safety-precautions", kind: "criterion", verbatim: "(i) List two specific safety precautions that should be observed when using a scroll saw. (ii) Name one other tool which could be used to cut out the top panel.", marks: 5, permittedMarks: [0,1,2,3,4,5], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Scroll saw and top panel",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.1982,
+                            0.0808,
+                            0.877,
+                            0.2458
+                      ],
+                      "h": [
+                            [
+                                  0.1966,
+                                  0.0713,
+                                  0.7291,
+                                  0.0903
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q3-c-i-c-ii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q3-c-i-c-ii.png",
+          "srcHash": "93d99057f3a069103e965f71371089fb",
+          "alt": "The scheme’s answers, 5 marks for (i) and (ii) together. (i) Precaution 1: Safety glasses, No loose cloths / Hair / Hands safe, Ear protection. Precaution 2: Safe work area around saw, etc. (ii) Name: Coping / Fret / Piercing / Jig / Band saw, laser, CNC, router.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q3-c-iii", topicId: "jc-applied-technology-2-9", conceptId: "jc-applied-technology-linkage-3d-sketch",
+    section: "Q3", questionRef: "2022 CL Q3(c)(iii)",
+    questionText: "The elevation and plan of the linkage (connecting-rod) are shown.\nMake a 3D sketch of this part in the space provided (include shading as appropriate).",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "make-3d-sketch-part", kind: "criterion", verbatim: "Make a 3D sketch of this part in the space provided (include shading as appropriate).", marks: 3, permittedMarks: [0,1,2,3], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Elevation and plan of the linkage",
+          "pages": [
+                17
+          ],
+          "regions": [
+                {
+                      "p": 17,
+                      "r": [
+                            0.5679,
+                            0.5582,
+                            0.9072,
+                            0.6817
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q3-c-iii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q3-c-iii.png",
+          "srcHash": "2a80b29500ac9aab8ddce570f229bf0d",
+          "alt": "The scheme’s two example sketches, marked 3/2/1 mk: the linkage drawn in 3D as a flat bar with rounded ends and a hole near each end, shaded in pencil.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-22"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC125CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Applied Technology 2022 Common Level — © State Examinations Commission.",
+    id: "jc-applied-technology-2022-cl-q3-d-i-ii-iii", topicId: "jc-applied-technology-2-3", conceptId: "jc-applied-technology-fan-circuit-components",
+    section: "Q3", questionRef: "2022 CL Q3(d)(i)–(iii)",
+    questionText: "(i) Complete the table below by naming the components of the circuit labelled A, B, C, and D.\n(ii) Name, and sketch the electronic symbol for the component labelled X in the image above.\n(iii) Explain why the wires are looped through the PCB as shown.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "i-complete-table-below", kind: "criterion", verbatim: "(i) Complete the table below by naming the components of the circuit labelled A, B, C, and D. (ii) Name, and sketch the electronic symbol for the component labelled X in the image above. (iii) Explain why the wires are looped through the PCB as shown.", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8], ask: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Image",
+          "title": "Components for fan circuit",
+          "pages": [
+                18
+          ],
+          "regions": [
+                {
+                      "p": 18,
+                      "r": [
+                            0.1445,
+                            0.0986,
+                            0.8887,
+                            0.4715
+                      ],
+                      "h": [
+                            [
+                                  0.1428,
+                                  0.0891,
+                                  0.2537,
+                                  0.1093
+                            ]
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The picture as the examination printed it, with its labels."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "label": "Image",
+                "title": "Wires looped through the PCB",
+                "pages": [
+                      18
+                ],
+                "regions": [
+                      {
+                            "p": 18,
+                            "r": [
+                                  0.546,
+                                  0.6496,
+                                  0.9089,
+                                  0.8895
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Applied Technology 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The picture as the examination printed it, with its labels."
+          }
+    ],
+    figure: {
+          "candId": "jc-applied-technology-2022-CL-scheme-q3-d-i-d-ii-d-iii",
+          "src": "/exam-figures/jc-applied-technology/markbank/jc-applied-technology-2022-CL-scheme-q3-d-i-d-ii-d-iii.png",
+          "srcHash": "55380743b36f52f0e4ade51e17b44bfc",
+          "alt": "The scheme’s answers, 8 marks for the page. (i) A: BATTERY SNAP / clip. B: SWITCH. C: MOTOR / GEARBOX. D: LED / HOLDER. (ii) Name: VARIABLE RESISTOR, with its symbol drawn: a rectangle with a diagonal arrow through it. (iii) Prevent battery snap from being accidently removed from board. Ensure battery snap is secured to PCB.",
+          "attribution": "SEC Junior Cycle Applied Technology 2022 Common Level marking scheme — © State Examinations Commission",
+          "solution": true,
+          "lettersVisible": []
+    },
+  } as SecCard,
 ];

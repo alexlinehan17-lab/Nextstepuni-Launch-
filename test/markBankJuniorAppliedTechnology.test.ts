@@ -36,6 +36,7 @@ const byId = (id: string) => authored.find(card => card.id === `${SUBJECT}-${id}
 
 // The scheme's total for each question, as its outline prints them ("Question 1 (39 marks)").
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2022: { cards: 29, questions: [33, 57, 30] },
   2023: { cards: 42, questions: [45, 45, 30] },
   2024: { cards: 42, questions: [45, 30, 22, 23] },
   2025: { cards: 45, questions: [44, 49, 27] },
@@ -65,7 +66,18 @@ describe('Junior Cycle Applied Technology deck', () => {
   // structure that uses a triangulated framework", other than the one whose triangular frames Q3(c)(i) prints. 2023
   // Q1(b)(iii) makes the front panel "from a square piece of your selected material", the board Q1(b)(ii) names, and
   // Q2(c)(iv) works the slider's speed "using your answer from the previous question", the 30 RPM of Q2(c)(iii).
+  // 2022 Q3(b)(iv) names "two other devices that use this type of motion", the motion Q3(b)(iii) names. The other 2022
+  // joins are the eight pages whose ringed marks do not add to the page's boxed total: each is one card worth the box.
   const JOINED: Record<string, string> = {
+    'jc-applied-technology-2022-cl-q1-f-i-ii': '2022 CL Q1(f)(i)–(ii)',
+    'jc-applied-technology-2022-cl-q2-c-i-ii-iii': '2022 CL Q2(c)(i)–(iii)',
+    'jc-applied-technology-2022-cl-q2-d-i-ii': '2022 CL Q2(d)(i)–(ii)',
+    'jc-applied-technology-2022-cl-q2-e-i-ii-iii-iv': '2022 CL Q2(e)(i)–(iv)',
+    'jc-applied-technology-2022-cl-q2-g-i-ii-iii-iv': '2022 CL Q2(g)(i)–(iv)',
+    'jc-applied-technology-2022-cl-q3-a-i-ii-iii': '2022 CL Q3(a)(i)–(iii)',
+    'jc-applied-technology-2022-cl-q3-b-iii-iv': '2022 CL Q3(b)(iii)–(iv)',
+    'jc-applied-technology-2022-cl-q3-c-i-ii': '2022 CL Q3(c)(i)–(ii)',
+    'jc-applied-technology-2022-cl-q3-d-i-ii-iii': '2022 CL Q3(d)(i)–(iii)',
     'jc-applied-technology-2023-cl-q1-b-ii-iii': '2023 CL Q1(b)(ii)–(iii)',
     'jc-applied-technology-2023-cl-q2-c-iii-iv': '2023 CL Q2(c)(iii)–(iv)',
     'jc-applied-technology-2026-cl-q3-b-i-ii': '2026 CL Q3(b)(i)–(ii)',
@@ -83,8 +95,8 @@ describe('Junior Cycle Applied Technology deck', () => {
     expect(authored.filter(card => card.id in JOINED).map(card => card.id).sort()).toEqual(Object.keys(JOINED).sort());
   });
 
-  // 2026 Q1(a)(ii) and 2025 Q1(a)(ii) tick True or False against printed statements: each row takes the two printed
-  // heads as its buttons, and the scheme's ticked table is the answer after the reveal. 2025 Q2(c)(i) ticks one of
+  // 2026 Q1(a)(ii), 2025 Q1(a)(ii) and 2022 Q1(a)(i) tick True or False against printed statements: each row takes the
+  // two printed heads as its buttons, and the scheme's ticked table is the answer after the reveal. 2025 Q2(c)(i) ticks one of
   // three printed switches: the three are the card's buttons. 2024 Q1(a)(ii) ticks True or False, Q1(g)(i) Deciduous or
   // Evergreen against four printed trees. 2023 Q1(d)(ii) ticks the Short Leg or Long Leg of an LED.
   it('a table the scheme ticks is answered by its picture', () => {
@@ -94,7 +106,11 @@ describe('Junior Cycle Applied Technology deck', () => {
     expect(byId('2023-cl-q1-d-ii').rows!.map(row => row.verbatim)).toEqual(['Long Leg']);
     expect(byId('2025-cl-q2-c-i').questionChoices).toEqual(['DPST', 'DPDT', 'SPDT']);
     expect(authored.filter(card => card.partChoices).map(card => card.id.replace(`${SUBJECT}-`, '')).sort())
-      .toEqual(['2024-cl-q1-a-ii', '2024-cl-q1-g-i', '2025-cl-q1-a-ii', '2026-cl-q1-a-ii']);
+      .toEqual(['2022-cl-q1-a-i', '2024-cl-q1-a-ii', '2024-cl-q1-g-i', '2025-cl-q1-a-ii', '2026-cl-q1-a-ii']);
+    expect(byId('2022-cl-q1-a-i').partChoices).toEqual(
+      [1, 2, 3, 4].map(i => ({ part: String(i), options: ['True', 'False'] })));
+    expect(figures[byId('2022-cl-q1-a-i').figureKey!].alt)
+      .toMatch(/non-ferrous metal: True\. Hardwood trees are usually evergreen: False\..*more than one metal: True\.$/);
     expect(byId('2024-cl-q1-g-i').partChoices).toEqual(
       [1, 2, 3, 4].map(i => ({ part: String(i), options: ['Deciduous', 'Evergreen'] })));
     expect(figures[byId('2024-cl-q1-g-i').figureKey!].alt)
@@ -118,6 +134,7 @@ describe('Junior Cycle Applied Technology deck', () => {
     expect(named('2026-cl-q1-d-ii')).toEqual(['Band 3 — RED', 'Band 1 — BROWN', 'Value Ω — 56000 (Ω)']);
     expect(named('2025-cl-q2-f-i')).toEqual(['Logic Gate A — NOT', 'Logic Gate B — AND']);
     expect(named('2025-cl-q2-d-iii')).toEqual(['From — Chemical /Electrical', 'To — Heat / Light']);
+    expect(named('2022-cl-q2-b-i')).toEqual(['Logic Gate A — OR', 'Logic Gate B — NOT', 'Logic Gate C — AND']);
   });
 
   // Applied Technology's stems are the paper's printed lines, one a line, so the card keeps them.
@@ -156,6 +173,9 @@ describe('Junior Cycle Applied Technology deck', () => {
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
     expect(keyed.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2022-cl-q1-a-i', '2022-cl-q1-b-ii', '2022-cl-q1-e', '2022-cl-q1-f-i-ii', '2022-cl-q2-b-ii', '2022-cl-q2-c-i-ii-iii',
+      '2022-cl-q2-d-i-ii', '2022-cl-q2-e-i-ii-iii-iv', '2022-cl-q2-g-i-ii-iii-iv', '2022-cl-q3-a-i-ii-iii', '2022-cl-q3-c-i-ii',
+      '2022-cl-q3-c-iii', '2022-cl-q3-d-i-ii-iii',
       '2023-cl-q2-d-i', '2023-cl-q2-e-iii',
       '2024-cl-q1-a-ii', '2024-cl-q1-e', '2024-cl-q1-g-i', '2024-cl-q2-a-iii', '2024-cl-q2-c-i', '2024-cl-q3-c-i',
       '2024-cl-q3-c-ii', '2024-cl-q4-b-ii',
@@ -208,7 +228,19 @@ describe('Junior Cycle Applied Technology deck', () => {
     expect(steps('2023-cl-q2-c-iii-iv')).toEqual([[0, 1, 2], [0, 1, 2]]);
     expect(steps('2023-cl-q2-e-iii')).toEqual([[0, 1, 2], [0, 1, 2], [0, 1, 2]]);
     expect(steps('2023-cl-q3-c-i')).toEqual([[0, 1, 2]]);
+    // 2022: eight pages whose ringed marks do not add to the page's boxed total are one card worth the box, any whole
+    // mark up to it (Q2(c) rings 7 in a box of 8, Q3(c)(i)-(ii) rings 12 against 5 left of the box once (iii)'s 3 is
+    // taken); "2 x Sketches", "2 x Process" and the motor's and switch's two wires each move in ones.
+    expect(steps('2022-cl-q1-d')).toEqual([[0, 1, 2], [0, 1, 2]]);
+    expect(steps('2022-cl-q1-e')).toEqual([[0, 1, 2], [0, 1, 2]]);
+    expect(steps('2022-cl-q2-c-i-ii-iii')).toEqual([[0, 1, 2, 3, 4, 5, 6, 7, 8]]);
+    expect(steps('2022-cl-q2-g-i-ii-iii-iv')).toEqual([[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]]);
+    expect(steps('2022-cl-q3-c-i-ii')).toEqual([[0, 1, 2, 3, 4, 5]]);
+    expect(steps('2022-cl-q3-c-iii')).toEqual([[0, 1, 2, 3]]);
     expect(stepped.sort()).toEqual([
+      '2022-cl-q1-b-ii', '2022-cl-q1-c', '2022-cl-q1-d', '2022-cl-q1-d', '2022-cl-q1-e', '2022-cl-q1-e', '2022-cl-q1-f-i-ii',
+      '2022-cl-q2-b-ii', '2022-cl-q2-c-i-ii-iii', '2022-cl-q2-d-i-ii', '2022-cl-q2-e-i-ii-iii-iv', '2022-cl-q2-f',
+      '2022-cl-q2-g-i-ii-iii-iv', '2022-cl-q3-a-i-ii-iii', '2022-cl-q3-c-i-ii', '2022-cl-q3-c-iii', '2022-cl-q3-d-i-ii-iii',
       '2023-cl-q1-b-ii-iii', '2023-cl-q2-c-iii-iv', '2023-cl-q2-c-iii-iv', '2023-cl-q2-e-iii', '2023-cl-q2-e-iii',
       '2023-cl-q2-e-iii', '2023-cl-q3-c-i',
       '2024-cl-q1-e', '2024-cl-q1-f', '2024-cl-q2-a-iii', '2024-cl-q3-c-i', '2024-cl-q3-c-ii', '2024-cl-q4-b-ii',

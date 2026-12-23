@@ -35,6 +35,7 @@ COVER_TOTAL = re.compile(r'\b(\d{3}) marks\b')
 LEFT = 70                  # heads and part letters sit at x 57-60
 ROMAN_X = (55, 95)         # romans at x 86-89, and once at x 60 (2026 Q2(e)(iii))
 NEXT_ROMAN = {None: 'i', 'i': 'ii', 'ii': 'iii', 'iii': 'iv', 'iv': 'v', 'v': 'vi', 'vi': None}
+NEXT_LETTER = {None: 'a', **{c: chr(ord(c) + 1) for c in 'abcdefg'}, 'h': None}
 RIGHT_ROMAN_X = (360, 380) # a roman printed in a right-hand column beside its neighbour (2026 Q3(d)(ii) at x 372)
 TEXT_X = 135               # the ask's words wrap between x 60 and x 131; captions and letters sit further right
 FOOTER_Y = 770
@@ -197,7 +198,9 @@ def summary(year, level=LEVEL):
         if q is None:
             continue
         m = LETTER.match(text)
-        if bold and x < LEFT and m:
+        # 2022 sets Q2's "(e)" (page 11) in plain type: a plain letter at the margin is a marker only when it is the
+        # next letter under its question, so an ask's words that open "(a) ..." are never taken for one.
+        if x < LEFT and m and (bold or m.group(1) == NEXT_LETTER[letter]):
             letter, roman, right = m.group(1), None, None
             node((q, letter, None), pno)
             text = m.group(2)

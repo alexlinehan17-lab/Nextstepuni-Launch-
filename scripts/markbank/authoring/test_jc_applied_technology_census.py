@@ -183,5 +183,53 @@ class JcAppliedTechnologyCensusTest(unittest.TestCase):
             card(sit, 3, ['b-i'])['rows'][1]['verbatim'] = 'Function: correctly named function linked to example'
         self.assertTrue(any('q3-b-i' in r and 'not in the scheme' in r for r in build_tampered(2023, heading)))
 
+    # 2022 prints Q2(e)'s letter in plain type (page 11): the reader takes a plain letter at the margin when it is the next
+    # letter of its question, so Q2 runs (a) to (h).
+    def test_2022_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_applied_technology('jc-applied-technology', 2022, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 45)
+        self.assertEqual([sum(1 for k in keys if k[0] == q) for q in (1, 2, 3)], [10, 22, 13])
+        self.assertEqual(sorted({l for q, l, r in keys if q == 2}), list('abcdefgh'))
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (2, 'e')), ['i', 'ii', 'iii', 'iv'])
+        self.assertTrue(papers[0].endswith('2022-cl-paper.pdf'))
+
+    def test_2022_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2022)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 29)
+        self.assertEqual([sum(c['totalMarks'] for c in cards if c['section'] == f'Q{q}') for q in (1, 2, 3)],
+                         [33, 57, 30])
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-applied-technology.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2022], sorted(cards, key=lambda c: c['id']))
+
+    # 2022 pages 8, 10 and 14 set a picture's labels level with the ask's lines: without the sitting's column the ask
+    # reads as not in the paper.
+    def test_2022_labels_level_with_the_ask_are_split_off(self):
+        def no_column(sit):
+            sit['columnX'] = {}
+        refused = build_tampered(2022, no_column)
+        for part in ('q2-b-i', 'q2-d-i-ii', 'q2-h-i'):
+            self.assertTrue(any(part in r and 'not in the paper' in r for r in refused), part)
+
+    # 2022 Q1(a)(i): the scheme ticks True, False, False, True.
+    def test_2022_a_statement_the_scheme_does_not_tick_is_refused(self):
+        def says(sit):
+            card(sit, 1, ['a-i'])['tick']['says'][1] = 'True'
+        self.assertTrue(any('q1-a-i' in r for r in build_tampered(2022, says)))
+
+    # 2022 Q2(c): the rings add to 7, the page's box to 8. The card takes the box, and the box totals make Q2's 57: a
+    # card that took the rings would leave the question a mark short.
+    def test_2022_a_page_whose_rings_miss_its_box_takes_the_box(self):
+        def rings(sit):
+            card(sit, 2, ['c-i', 'c-ii', 'c-iii'])['rows'][0]['marks'] = 7
+        self.assertIn('Q2: cards total 56, scheme 57', build_tampered(2022, rings))
+
+    # 2022 Q2(b)(i) names Logic Gates A, B and C: a heading the paper does not print is refused.
+    def test_2022_a_blank_names_the_printed_gate(self):
+        def heading(sit):
+            card(sit, 2, ['b-i'])['rows'][0]['verbatim'] = 'Gate Z — OR'
+        self.assertTrue(any('q2-b-i' in r and 'column heading' in r for r in build_tampered(2022, heading)))
+
 if __name__ == '__main__':
     unittest.main()
