@@ -113,5 +113,37 @@ class JcAppliedTechnologyCensusTest(unittest.TestCase):
             self.assertTrue(any('column heading' in r for r in build_tampered(2026, tamper)), tamper.__name__)
 
 
+    def test_2024_census_is_the_paper_checked_by_eye(self):
+        keys, texts, papers, total = census_jc_applied_technology('jc-applied-technology', 2024, 'common')
+        self.assertEqual(total, 120)
+        self.assertEqual(len(keys), 42)
+        self.assertEqual([sum(1 for k in keys if k[0] == q) for q in (1, 2, 3, 4)], [16, 10, 8, 8])
+        self.assertEqual(sorted(r for q, l, r in keys if (q, l) == (2, 'b')), ['i', 'ii', 'iii', 'iv'])
+        self.assertTrue(papers[0].endswith('2024-cl-paper.pdf'))
+
+    def test_2024_build_matches_the_authored_deck(self):
+        _, cards, refusals = C.build(2024)
+        self.assertEqual(refusals, [])
+        self.assertEqual(len(cards), 42)
+        self.assertEqual([sum(c['totalMarks'] for c in cards if c['section'] == f'Q{q}') for q in (1, 2, 3, 4)],
+                         [45, 30, 22, 23])
+        deck = json.load(open(os.path.join(ROOT, 'scripts/markbank/authored/jc-applied-technology.json')))
+        self.assertEqual([c for c in deck if c['year'] == 2024], sorted(cards, key=lambda c: c['id']))
+
+    # 2024 pages 4 and 8 set a picture's caption ("Level crossing barrier", "Grooves") level with the ask's lines,
+    # further left than the usual column: without the sitting's column the stem reads as not in the paper.
+    def test_2024_captions_level_with_the_ask_are_split_off(self):
+        def no_column(sit):
+            sit['columnX'] = {}
+        refused = build_tampered(2024, no_column)
+        self.assertTrue(any('q1-b-i' in r and 'not in the paper' in r for r in refused))
+        self.assertTrue(any('q1-g-ii' in r and 'not in the paper' in r for r in refused))
+
+    # 2024 Q1(g)(i): the scheme ticks Deciduous or Evergreen against each tree.
+    def test_2024_a_tree_the_scheme_does_not_tick_is_refused(self):
+        def says(sit):
+            card(sit, 1, ['g-i'])['tick']['says'][0] = 'Evergreen'
+        self.assertTrue(build_tampered(2024, says))
+
 if __name__ == '__main__':
     unittest.main()

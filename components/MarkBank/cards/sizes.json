@@ -247,5 +247,11 @@
  },
  "jc-italian": {
   "common": 137
+ },
+ "jc-engineering": {
+  "common": 252
+ },
+ "jc-applied-technology": {
+  "common": 138
  }
 }

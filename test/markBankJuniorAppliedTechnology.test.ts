@@ -36,6 +36,7 @@ const byId = (id: string) => authored.find(card => card.id === `${SUBJECT}-${id}
 
 // The scheme's total for each question, as its outline prints them ("Question 1 (39 marks)").
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
+  2024: { cards: 42, questions: [45, 30, 22, 23] },
   2025: { cards: 45, questions: [44, 49, 27] },
   2026: { cards: 51, questions: [39, 37, 24, 20] },
 };
@@ -79,12 +80,17 @@ describe('Junior Cycle Applied Technology deck', () => {
 
   // 2026 Q1(a)(ii) and 2025 Q1(a)(ii) tick True or False against printed statements: each row takes the two printed
   // heads as its buttons, and the scheme's ticked table is the answer after the reveal. 2025 Q2(c)(i) ticks one of
-  // three printed switches: the three are the card's buttons.
+  // three printed switches: the three are the card's buttons. 2024 Q1(a)(ii) ticks True or False, Q1(g)(i) Deciduous or
+  // Evergreen against four printed trees.
   it('a table the scheme ticks is answered by its picture', () => {
     expect(authored.filter(card => card.questionChoices).map(card => card.id.replace(`${SUBJECT}-`, ''))).toEqual(['2025-cl-q2-c-i']);
     expect(byId('2025-cl-q2-c-i').questionChoices).toEqual(['DPST', 'DPDT', 'SPDT']);
     expect(authored.filter(card => card.partChoices).map(card => card.id.replace(`${SUBJECT}-`, '')).sort())
-      .toEqual(['2025-cl-q1-a-ii', '2026-cl-q1-a-ii']);
+      .toEqual(['2024-cl-q1-a-ii', '2024-cl-q1-g-i', '2025-cl-q1-a-ii', '2026-cl-q1-a-ii']);
+    expect(byId('2024-cl-q1-g-i').partChoices).toEqual(
+      [1, 2, 3, 4].map(i => ({ part: String(i), options: ['Deciduous', 'Evergreen'] })));
+    expect(figures[byId('2024-cl-q1-g-i').figureKey!].alt)
+      .toBe('The scheme’s ticks. Oak: Deciduous. Scots Pine: Evergreen. Sycamore: Deciduous. Douglas Fir: Evergreen.');
     expect(byId('2025-cl-q1-a-ii').partChoices).toEqual(
       [1, 2, 3, 4].map(i => ({ part: String(i), options: ['True', 'False'] })));
     expect(figures[byId('2025-cl-q1-a-ii').figureKey!].alt)
@@ -142,6 +148,8 @@ describe('Junior Cycle Applied Technology deck', () => {
   it("the scheme's picture is the answer, shown only after the reveal", () => {
     const keyed = authored.filter(card => card.figureKey);
     expect(keyed.map(card => card.id.replace(`${SUBJECT}-`, '')).sort()).toEqual([
+      '2024-cl-q1-a-ii', '2024-cl-q1-e', '2024-cl-q1-g-i', '2024-cl-q2-a-iii', '2024-cl-q2-c-i', '2024-cl-q3-c-i',
+      '2024-cl-q3-c-ii', '2024-cl-q4-b-ii',
       '2025-cl-q1-a-ii', '2025-cl-q1-e', '2025-cl-q1-f-i', '2025-cl-q2-d-i', '2025-cl-q2-d-iv', '2025-cl-q2-f-ii',
       '2025-cl-q2-g',
       '2026-cl-q1-a-ii', '2026-cl-q1-b-ii', '2026-cl-q1-b-v', '2026-cl-q1-c-i', '2026-cl-q1-c-iii', '2026-cl-q1-d-ii',
@@ -179,7 +187,15 @@ describe('Junior Cycle Applied Technology deck', () => {
     expect(steps('2025-cl-q1-c-i')).toEqual([[0, 1, 2]]);              // "(50 ÷ 10) × (50 ÷ 10) [1mk]", "= 25 2✓"
     expect(steps('2025-cl-q2-d-iv')).toEqual([[0, 1, 2, 3, 4]]);       // four locations, 1 mark each
     expect(steps('2025-cl-q2-f-ii')).toEqual([undefined, [0, 1, 2, 3]]); // the symbol 2✓; three table answers
+    // 2024: the scheme prints a 1✓ for each wire, step and table answer: Q1(e) four wires, Q3(c)(i) five, Q4(c)(iii)
+    // three; Q1(f) has no drawing in the scheme, only its three ticks.
+    expect(steps('2024-cl-q1-e')).toEqual([[0, 1, 2, 3, 4]]);
+    expect(steps('2024-cl-q3-c-i')).toEqual([[0, 1, 2, 3, 4, 5]]);
+    expect(steps('2024-cl-q4-b-ii')).toEqual([[0, 1, 2, 3]]);
+    expect(byId('2024-cl-q1-f').figureKey).toBeUndefined();
     expect(stepped.sort()).toEqual([
+      '2024-cl-q1-e', '2024-cl-q1-f', '2024-cl-q2-a-iii', '2024-cl-q3-c-i', '2024-cl-q3-c-ii', '2024-cl-q4-b-ii',
+      '2024-cl-q4-c-iii',
       '2025-cl-q1-b-iv', '2025-cl-q1-c-i', '2025-cl-q1-c-ii', '2025-cl-q1-e', '2025-cl-q2-c-ii', '2025-cl-q2-d-i',
       '2025-cl-q2-d-iv', '2025-cl-q2-e-iii', '2025-cl-q2-f-ii', '2025-cl-q3-c-ii', '2025-cl-q3-e-iii',
       '2026-cl-q1-c-iii', '2026-cl-q2-c-i', '2026-cl-q2-d-iii', '2026-cl-q4-c-ii', '2026-cl-q4-c-ii',
