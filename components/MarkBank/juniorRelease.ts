@@ -37,9 +37,9 @@ export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, { parts: number; 
   'jc-german': { parts: 165, topicIds: ['jc-german-0-0', 'jc-german-0-1', 'jc-german-0-2', 'jc-german-0-3'] },
   'jc-spanish': { parts: 161, topicIds: ['jc-spanish-0-0', 'jc-spanish-0-1', 'jc-spanish-0-2', 'jc-spanish-0-3'] },
   'jc-italian': { parts: 155, topicIds: ['jc-italian-0-0', 'jc-italian-0-1', 'jc-italian-0-2', 'jc-italian-0-3'] },
-  // Music's listening parts sit under the specification's own topics, most of them beside cards or printed questions;
-  // these two hold listening parts only and show no question yet.
-  'jc-music': { parts: 148, topicIds: ['jc-music-1-13', 'jc-music-3-2'] },
+  // Music's listening parts sit under the specification's own topics, many of them beside carded parts. These six
+  // hold listening parts only: Topic Atlas has no question to show under them yet.
+  'jc-music': { parts: 148, topicIds: ['jc-music-1-6', 'jc-music-1-11', 'jc-music-1-12', 'jc-music-1-13', 'jc-music-3-2', 'jc-music-3-6'] },
 };
 
 /** Whether a Topic Atlas topic is one of a released subject's listening topics, still to come. */
