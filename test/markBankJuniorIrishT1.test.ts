@@ -23,6 +23,9 @@ const byId = (id: string) => all.find(card => card.id === id)!;
 // Per sitting: the cards at each level and the marks each Roinn B question prints on the paper (225 Higher, 210
 // Ordinary; Roinn A's 45 and 60 wait for the recordings).
 const SITTINGS = {
+  // 2022: the schemes misprint several question totals ("Ceist 4 = 55" on the Higher, "45 marc" over Ordinary Q10);
+  // the cards carry the marks the paper prints and the parts add to.
+  2022: { higher: 15, ordinary: 18, hlMarks: { 4: 65, 5: 25, 6: 10, 7: 40, 8: 50, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 25, 6: 15, 7: 35, 8: 65, 9: 20, 10: 30 } },
   // 2023 Higher Q9 is headed 10 marks on the paper and the scheme, but the scheme's items add to 9: six 1-mark
   // corrections in (a) and 1 + 1 + 1 in (b). Its cards carry the 9 the scheme prints (SCHEME_SHORT in the cards script).
   2023: { higher: 14, ordinary: 18, hlMarks: { 4: 65, 5: 25, 6: 10, 7: 40, 8: 50, 9: 9, 10: 25 }, olMarks: { 4: 20, 5: 35, 6: 15, 7: 25, 8: 65, 9: 20, 10: 30 } },
@@ -86,6 +89,11 @@ describe('Junior Cycle Irish T1', () => {
     expect(byId('jc-irish-t1-2023-hl-q7-ab').questionRef).toBe('2023 HL Q7(a)–(b)');
     expect(byId('jc-irish-t1-2023-ol-q5-abcdef').questionRef).toBe('2023 OL Q5(a)–(f)');
     expect(all.some(card => /^jc-irish-t1-2023-(hl-q7-[ab]|ol-q5-[a-f])$/.test(card.id))).toBe(false);
+    // 2022 Higher Q7 (a)-(d) and Q10 (a)-(b) are about the one novel or film named above them; Ordinary Q5 as above.
+    expect(byId('jc-irish-t1-2022-hl-q7-abcd').questionRef).toBe('2022 HL Q7(a)–(d)');
+    expect(byId('jc-irish-t1-2022-hl-q10-ab').questionRef).toBe('2022 HL Q10(a)–(b)');
+    expect(byId('jc-irish-t1-2022-ol-q5-abcd').questionRef).toBe('2022 OL Q5(a)–(d)');
+    expect(all.some(card => /^jc-irish-t1-2022-(hl-q7-[a-d]|hl-q10-[ab]|ol-q5-[a-d])$/.test(card.id))).toBe(false);
   });
 
   it('marks every grid in whole marks from 0 to its maximum, the criteria adding to the card', () => {
@@ -103,6 +111,19 @@ describe('Junior Cycle Irish T1', () => {
     }
     // The grids whose lowest printed band starts above 0 (BANDS_FROM_LOWEST, as for T2).
     expect(lowest).toEqual({
+      'jc-irish-t1-2022-hl-q6-b miniu': 2,
+      'jc-irish-t1-2022-hl-q7-abcd caineadh': 2,
+      'jc-irish-t1-2022-hl-q7-abcd ceist': 2,
+      'jc-irish-t1-2022-hl-q7-abcd miniu': 2,
+      'jc-irish-t1-2022-hl-q7-abcd moladh': 2,
+      'jc-irish-t1-2022-hl-q10-ab miniu': 2,
+      'jc-irish-t1-2022-ol-q5-abcd c': 4,
+      'jc-irish-t1-2022-ol-q5-abcd d-fath': 1,
+      'jc-irish-t1-2022-ol-q6-a cuis1': 1,
+      'jc-irish-t1-2022-ol-q6-a cuis2': 1,
+      'jc-irish-t1-2022-ol-q7 cur-sios': 10,
+      'jc-irish-t1-2022-ol-q8-i cuntas': 2,
+      'jc-irish-t1-2022-ol-q9-b fogra': 4,
       'jc-irish-t1-2023-hl-q4-f tvuit': 4,
       'jc-irish-t1-2023-hl-q6-b miniu': 2,
       'jc-irish-t1-2023-hl-q7-ab fath1': 2,
@@ -137,6 +158,20 @@ describe('Junior Cycle Irish T1', () => {
     const fogra = (byId('jc-irish-t1-2024-ol-q7').rubric as { criteria: Criterion[] }).criteria.find(c => c.id === 'fogra')!;
     const iseal = (fogra.bands as { label: string; marks: number[]; guidance?: string[] }[]).find(b => b.label === 'Íseal')!;
     expect(iseal.guidance!.slice(0, 2)).toEqual(['Iarracht ar achoimre ar 1 - 5 phointe eolais', 'Eolas bearnach nó míchruinn nó lochtach']);
+    // A bullet the scheme wraps inside its brackets is one bullet: the Íseal band on every Higher essay card once
+    // broke "(aimsirí na mbriathra, séimhiú," from "urú, ...) ar chaighdeán íseal".
+    for (const year of [2022, 2023, 2024, 2025, 2026]) {
+      const essay = (byId(`jc-irish-t1-${year}-hl-q8`).rubric as { criteria: Criterion[] }).criteria[0];
+      const low = (essay.bands as { label: string; guidance?: string[] }[]).find(b => b.label === 'Íseal')!;
+      expect(low.guidance, `${year}`).toContain('Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal');
+    }
+    for (const card of all) {
+      for (const c of ((card.rubric as { criteria?: Criterion[] } | undefined)?.criteria ?? [])) {
+        for (const b of (c.bands ?? []) as { guidance?: string[] }[]) {
+          for (const line of b.guidance ?? []) expect(line.trim(), `${card.id} ${c.id}`).not.toMatch(/[,(]$/);
+        }
+      }
+    }
   });
 
   it('carries the prescribed-text deduction on exactly the cards the Aguisín names', () => {
@@ -155,6 +190,20 @@ describe('Junior Cycle Irish T1', () => {
       'jc-irish-t1-2023-ol-q5-abcdef', 'jc-irish-t1-2023-ol-q7',
       'jc-irish-t1-2024-hl-q10-a', 'jc-irish-t1-2024-hl-q5', 'jc-irish-t1-2024-hl-q8',
     ]);
+    // 2022 Higher prints Imlitir 0035/2018. Its lead line names Ceist 5, 8 and 10, but it sets out its deductions for
+    // Ceist 5, 7 and 10, the three prescribed-text questions; the 2022 Ordinary scheme prints none.
+    const y2018 = all.filter(card => JSON.stringify(card.rubric ?? {}).includes('Imlitir 0035/2018')).map(card => card.id);
+    expect(y2018.sort()).toEqual(['jc-irish-t1-2022-hl-q10-ab', 'jc-irish-t1-2022-hl-q5', 'jc-irish-t1-2022-hl-q7-abcd']);
+  });
+
+  it('prints each item of a printed list on its own line, as the paper sets them apart', () => {
+    // 2024 Higher Q7(c) prints six items in one row, apart by wide gaps; read as one line they ran together and a
+    // student could not tell that "úsáid teanga" is one item.
+    const lines = (id: string) => String(byId(id).questionText).split('\n');
+    expect(lines('jc-irish-t1-2024-hl-q7-abc')).toEqual(expect.arrayContaining(['an t-údar', 'carachtar', 'téama', 'suíomh', 'úsáid teanga', 'teachtaireacht']));
+    expect(lines('jc-irish-t1-2023-hl-q7-ab')).toEqual(expect.arrayContaining(['tús', 'críoch', 'suíomh', 'buaicphointe', 'eachtra']));
+    expect(lines('jc-irish-t1-2023-hl-q10-a')).toEqual(expect.arrayContaining(['seatanna', 'ceol/fuaim', 'dathanna', 'soilsiú', 'feisteas']));
+    expect(lines('jc-irish-t1-2024-hl-q7-abc').some(line => line.includes('téama suíomh'))).toBe(false);
   });
 
   it('lifts the circled words and the choices exactly as printed, fadas and all', () => {
@@ -175,6 +224,18 @@ describe('Junior Cycle Irish T1', () => {
     expect(byId('jc-irish-t1-2024-ol-q10').questionText).toContain('‘An caitheamh aimsire is fearr liom\u055A.');
     expect(byId('jc-irish-t1-2025-ol-q8-a').questionChoices).toEqual(['Sa bhliain 2025', 'Thart ar dheich mbliana ó shin', 'Anuraidh']);
     expect(rows('jc-irish-t1-2023-hl-q6-a')).toEqual(['Gaeltachta', 'ar', 'Rinneadh', 'an', 'áit']);
+    // 2022 Higher (iv): the scheme circles the first of three words and prints it "d'foilsíodh"; the card keeps the
+    // scheme's answer as printed, and its practice note gives the paper's "d’fhoilsigh".
+    expect(rows('jc-irish-t1-2022-hl-q6-a')).toEqual(['do', 'bhuaigh', "d'foilsíodh", 'léi', 'bliana']);
+    expect(byId('jc-irish-t1-2022-hl-q6-a').practiceNotes![0]).toContain('d’fhoilsigh');
+    expect(rows('jc-irish-t1-2022-ol-q9-a')).toEqual(['cónaí', 'Béarla', 'Ghlac', 'uirthi', 'bliana']);
+    expect(rows('jc-irish-t1-2022-ol-q4-a')).toEqual(['Fíor', 'Fíor', 'Bréagach', 'Fíor', 'Bréagach']);
+    expect(byId('jc-irish-t1-2022-hl-q4-a').questionChoices).toEqual([
+      'Ní raibh mórán cumais tógála iontu.', 'Ba thógálaithe maithe agus innealtóirí den scoth iad.',
+      'Thaisteal siad go Sasana agus thóg siad ciorcal cloch Stonehenge.',
+    ]);
+    expect(rows('jc-irish-t1-2022-hl-q4-b')).toEqual(['Tógadh na pirimidí agus Stonehenge thart ar an am céanna.']);
+    expect(byId('jc-irish-t1-2022-ol-q8-a').questionChoices).toEqual(['Lá Ceiliúrtha na hÉireann', 'Lá Ceiliúrtha TG4', 'Cruinniú na nÓg']);
     expect(rows('jc-irish-t1-2023-ol-q9-a')).toEqual(['daoine', 'i', 'Chiarraí', 'Ghlac', 'bhí']);
     expect(rows('jc-irish-t1-2023-ol-q4-a')).toEqual(['Fíor', 'Fíor', 'Bréagach', 'Bréagach', 'Fíor']);
     expect(byId('jc-irish-t1-2023-hl-q4-a').questionChoices).toEqual([
@@ -190,6 +251,7 @@ describe('Junior Cycle Irish T1', () => {
     // A row's note names the printed statement it marks; the student must see that statement before the reveal.
     const ticks = all.filter(card => ((card.rows ?? []) as { contextNote?: string }[]).some(row => /^(\(\w+\)|\d+\.) /.test(row.contextNote ?? '')));
     expect(ticks.map(card => card.id).sort()).toEqual([
+      'jc-irish-t1-2022-hl-q6-a', 'jc-irish-t1-2022-ol-q4-a', 'jc-irish-t1-2022-ol-q9-a',
       'jc-irish-t1-2023-hl-q6-a', 'jc-irish-t1-2023-ol-q4-a', 'jc-irish-t1-2023-ol-q9-a',
       'jc-irish-t1-2024-hl-q4-a', 'jc-irish-t1-2024-hl-q6-a', 'jc-irish-t1-2024-ol-q4-a', 'jc-irish-t1-2024-ol-q9-a',
       'jc-irish-t1-2025-hl-q4-a', 'jc-irish-t1-2025-hl-q6-a', 'jc-irish-t1-2025-ol-q4-a', 'jc-irish-t1-2025-ol-q9-a',
@@ -203,15 +265,19 @@ describe('Junior Cycle Irish T1', () => {
   });
 
   it('keeps the practice note on a points card, where the scheme prints no per-item mark or falls short', () => {
-    // The cards script once wrote practice notes only for grid cards, so these three points cards lost theirs.
+    // The cards script once wrote practice notes only for grid cards, so these points cards lost theirs.
     const noted = all.filter(card => card.kind === 'question' && (card.practiceNotes ?? []).length > 0).map(card => card.id).sort();
-    expect(noted).toEqual(['jc-irish-t1-2023-hl-q9-a', 'jc-irish-t1-2023-ol-q9-a', 'jc-irish-t1-2024-hl-q6-a']);
+    expect(noted).toEqual([
+      'jc-irish-t1-2022-hl-q4-d', 'jc-irish-t1-2022-hl-q6-a', 'jc-irish-t1-2022-hl-q9-c',
+      'jc-irish-t1-2023-hl-q9-a', 'jc-irish-t1-2023-ol-q9-a', 'jc-irish-t1-2024-hl-q6-a',
+    ]);
     const q9 = all.find(card => card.id === 'jc-irish-t1-2023-hl-q9-a');
     expect(q9?.practiceNotes?.[0]).toContain('which makes 9');
   });
 
   it('draws on the card the picture a question asks about', () => {
     expect(Object.keys(PICTURES.cards)).toEqual([
+      'jc-irish-t1-2022-hl-q6-b', 'jc-irish-t1-2022-hl-q8',
       'jc-irish-t1-2023-hl-q6-b', 'jc-irish-t1-2023-hl-q8', 'jc-irish-t1-2024-hl-q8', 'jc-irish-t1-2025-hl-q8', 'jc-irish-t1-2026-hl-q8',
     ]);
     expect(PICTURES.cuts).toEqual([]);

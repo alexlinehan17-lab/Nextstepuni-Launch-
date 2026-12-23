@@ -133,10 +133,15 @@ def census(year, level):
             if m and line.x0 < MARGIN:
                 marks = [int(MARKS.match(l.text).group(1)) for l in same_row + lines[i + 1:i + 2] if MARKS.match(l.text)]
                 # An unlettered question is one ask: its text is the first
-                # printed line under the head (the census flags an empty one).
-                below = [l.text for l in lines[i + 1:] if l.y0 > line.y0 + 4 and not MARKS.match(l.text)]
+                # printed line under the head at the margin (the census flags an
+                # empty one). Not any line: 2022 Ordinary Ceist 7 prints the tab
+                # "Dráma" of its notes box above the ask, and 2024 Higher Ceist 8
+                # a "Máthair Athair Seanmháthair" picture caption.
+                below = [l for l in lines[i + 1:] if l.y0 > line.y0 + 4 and not MARKS.match(l.text)]
+                at_margin = [l.text for l in below if l.x0 < MARGIN and l.text.strip()]
+                first = at_margin[0] if at_margin else (below[0].text if below else '')
                 q = {'n': int(m.group(1)), 'marks': marks[0] if marks else None, 'section': section,
-                     'page': pno, 'y': line.y0, 'parts': [], 'first': below[0] if below else ''}
+                     'page': pno, 'y': line.y0, 'parts': [], 'first': first}
                 questions.append(q)
                 continue
             m = LABEL.match(line.text)

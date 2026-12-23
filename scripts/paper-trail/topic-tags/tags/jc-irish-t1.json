@@ -10,7 +10,7 @@
    {
     "n": "4",
     "primary": "jc-irish-t1-5-9",
-    "secondary": "jc-irish-t1-5-8"
+    "secondary": "jc-irish-t1-5-26"
    },
    {
     "n": "5",
@@ -24,7 +24,8 @@
    },
    {
     "n": "7",
-    "primary": "jc-irish-t1-5-29"
+    "primary": "jc-irish-t1-5-29",
+    "secondary": "jc-irish-t1-5-26"
    },
    {
     "n": "8",
@@ -37,7 +38,8 @@
    },
    {
     "n": "10",
-    "primary": "jc-irish-t1-5-29"
+    "primary": "jc-irish-t1-5-29",
+    "secondary": "jc-irish-t1-5-26"
    }
   ]
  },
@@ -69,7 +71,7 @@
    {
     "n": "8",
     "primary": "jc-irish-t1-5-9",
-    "secondary": "jc-irish-t1-5-26"
+    "secondary": "jc-irish-t1-5-8"
    },
    {
     "n": "9",

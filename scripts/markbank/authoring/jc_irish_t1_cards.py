@@ -98,7 +98,9 @@ def printed_range(cell):
 
 
 def descriptor_lines(cell):
-    """A grid cell's bullets, each wrapped line joined back: a word the scheme breaks at a hyphen joins whole."""
+    """A grid cell's bullets, each wrapped line joined back: a word the scheme breaks at a hyphen joins whole. A
+    bullet the scheme sets inside a bracket still open on the bullet before it is that bullet's wrapped line (2024
+    HL Q8 Íseal: "(aimsirí na mbriathra, séimhiú," then "• urú, an chlaoninsint, … srl.)"), so it joins on."""
     out = []
     for chunk in (cell or '').split('•'):
         text = ''
@@ -107,9 +109,43 @@ def descriptor_lines(cell):
             if not line:
                 continue
             text = line if not text else (text + line if text.endswith('-') and not text.endswith(' -') else text + ' ' + line)
-        if text:
+        if text and out and out[-1].count('(') > out[-1].count(')'):
+            out[-1] += ' ' + text
+        elif text:
             out.append(text)
     return out
+
+
+LIST_GAP = 10  # points: words set further apart than this on one printed row are separate items
+
+
+def printed_lists(path):
+    """Every printed row of three or more items set apart by wide gaps ("tús   críoch   suíomh", 2023 HL Q7), keyed
+    by the row's words run together. A card line that runs such a row together hides where one item ends
+    (2024 HL Q7(c): "úsáid teanga" is one item), so the build refuses it; the items are split at the paper's gaps."""
+    rows = {}
+    for page in P.open_pdf(path):
+        lines = {}
+        for w in page.get_text('words'):
+            lines.setdefault((w[5], w[6]), []).append(w)
+        merged = []
+        for ws in sorted(lines.values(), key=lambda ws: (round(ws[0][3]), ws[0][0])):
+            y = round(sum(w[3] for w in ws) / len(ws))
+            if merged and abs(merged[-1][0] - y) <= 1:
+                merged[-1][1].extend(ws)
+            else:
+                merged.append([y, list(ws)])
+        for _, ws in merged:
+            ws.sort(key=lambda w: w[0])
+            items = [[ws[0][4]]]
+            for a, b in zip(ws, ws[1:]):
+                if b[0] - a[2] > LIST_GAP:
+                    items.append([b[4]])
+                else:
+                    items[-1].append(b[4])
+            if len(items) >= 3:
+                rows[squash(' '.join(w for item in items for w in item))] = [' '.join(item) for item in items]
+    return rows
 
 
 BAND_NAMES = ('Ard', 'Meán', 'Íseal')
@@ -258,7 +294,7 @@ def build(year):
         tok = P.LEVEL_TOKEN[level]
         md = open(os.path.join(ROOT, f'examiner-reports/{SUBJECT}/schemes/{year}-{tok}.md')).read()
         texts[level] = {'paper': squash(doc_text(P.paper_path(year, level))), 'scheme': squash(md),
-                        'census': P.summary(year, level)}
+                        'census': P.summary(year, level), 'lists': printed_lists(P.paper_path(year, level))}
 
     def lifted(text, level, where, label):
         pieces = text if isinstance(text, list) else [text]
@@ -307,6 +343,9 @@ def build(year):
             covered.setdefault((level, n, p), []).append(cid)
         # --- the ask's words, from the paper
         lines = [lifted(x, level, 'paper', cid) for x in c['question']]
+        for line in lines:
+            if squash(line) in texts[level]['lists']:
+                refusals.append(f"{cid}: a printed list run together on one line; one line each: {texts[level]['lists'][squash(line)]}")
         choices = [lifted(x, level, 'paper', f'{cid} choice') for x in c.get('choices', [])]
         if len(parts) > 1:
             question_text = '\n'.join(lines)
