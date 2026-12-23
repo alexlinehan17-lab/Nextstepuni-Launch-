@@ -2474,7 +2474,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q8-c-i-ii", topicId: "jc-classics-6-11", conceptId: "jc-classics-does-source-say-about-views-values",
     section: "Q8", questionRef: "2026 CL Q8(c)(i)–(ii)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\n(b) How does the Iliad explore the theme of anger?",
     questionText: "(c) (i) Identify another ancient Greek or Roman source which deals with anger.\n(ii) What does this source say about views or values related to anger in the ancient world?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
