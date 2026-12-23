@@ -499,7 +499,7 @@
   },
   "jc-business-studies": {
     "cards": 221,
-    "contentHash": "5ad4a34520abae52",
+    "contentHash": "547adbbf2d5aedb6",
     "coveragePct": 100.0,
     "covered": 261,
     "excluded": 0,
@@ -602,6 +602,21 @@
     },
     "refsHash": "96863bec29f12acf"
   },
+  "jc-italian": {
+    "cards": 137,
+    "contentHash": "3aaedc28880c9b81",
+    "coveragePct": 56.2,
+    "covered": 199,
+    "excluded": 0,
+    "leaves": 354,
+    "open": 155,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "9d241eae3950cb87"
+    },
+    "refsHash": "92eb573f96c365f9"
+  },
   "jc-mathematics": {
     "cards": 308,
     "contentHash": "697e944c399558b4",
@@ -631,6 +646,21 @@
       "hash": "586d147fc8277b39"
     },
     "refsHash": "30dd8250bd57560c"
+  },
+  "jc-spanish": {
+    "cards": 159,
+    "contentHash": "c98cd167b2835256",
+    "coveragePct": 57.2,
+    "covered": 215,
+    "excluded": 0,
+    "leaves": 376,
+    "open": 161,
+    "orphans": 0,
+    "papers": {
+      "count": 5,
+      "hash": "51f3643f710164cb"
+    },
+    "refsHash": "64a35249e509efb6"
   },
   "latin": {
     "cards": 231,

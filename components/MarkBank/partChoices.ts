@@ -30,7 +30,9 @@ export function rowStarts(lines: readonly string[], parts: readonly PartChoice[]
 /** Where each named part starts, searched in order. A part is a letter ("a") or a letter and a roman
  *  sub-part ("a-i"). A letter, or the first sub-part named under a new letter, starts at its `(a) ` line
  *  (which may run on as `(a) (i) ` or be a lead-in above `(i) `); a later sub-part of the same letter starts
- *  at its `(ii) ` line. build-deck.mjs (partStarts) repeats this rule: change both together. */
+ *  at its `(ii) ` line. A card that holds only the later sub-parts of a letter ("a-iii", "a-iv") prints no
+ *  `(a) ` line at all: its first part starts at its own `(iii) ` line. build-deck.mjs (partStarts) repeats
+ *  this rule: change both together. */
 export function partStarts(lines: readonly string[], names: readonly string[]): number[] {
   const starts: number[] = [];
   let from = 0;
@@ -38,7 +40,8 @@ export function partStarts(lines: readonly string[], names: readonly string[]): 
   for (const name of names) {
     const [own, sub] = name.split('-');
     const mark = sub && own === letter ? `(${sub}) ` : `(${own}) `;
-    const at = lines.findIndex((line, index) => index >= from && line.startsWith(mark));
+    let at = lines.findIndex((line, index) => index >= from && line.startsWith(mark));
+    if (at < 0 && sub && letter === null) at = lines.findIndex(line => line.startsWith(`(${sub}) `));
     starts.push(at);
     from = at + 1;
     letter = own;

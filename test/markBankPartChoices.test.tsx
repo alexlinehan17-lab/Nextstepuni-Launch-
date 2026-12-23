@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/react';
 import { afterEach, describe, expect, it } from 'vitest';
 import PartQuestionChoices from '../components/MarkBank/PartQuestionChoices';
-import { choicesAreBareLetters, splitPartChoices } from '../components/MarkBank/partChoices';
+import { choicesAreBareLetters, isTableRow, partStarts, splitPartChoices } from '../components/MarkBank/partChoices';
 import { builtDecks, loadCards } from '../components/MarkBank/deck';
 import { isJuniorDeck } from '../utils/markBankSubjectFamily.mjs';
 
@@ -81,6 +81,31 @@ describe('tick-box parts that share one mark', () => {
     render(<PartQuestionChoices text={logos} parts={logoRows} renderText={value => <p>{value}</p>} />);
     expect(screen.getByText('Row 1')).toBeInTheDocument();
     expect(screen.getAllByRole('group')).toHaveLength(2);
+  });
+
+  it('starts a card that holds only later sub-parts at its own "(iii)" line: no "(a)" line is printed', () => {
+    const later = '(iii) Which mechanism is shown?\nCam\nCrank\n(iv) Name one use of it.';
+    const laterParts = [{ part: 'a-iii', options: ['Cam', 'Crank'] }, { part: 'a-iv', options: [] }];
+    expect(partStarts(later.split('\n'), ['a-iii', 'a-iv'])).toEqual([0, 3]);
+    const split = splitPartChoices(later, laterParts);
+    expect(split.map(part => part.text)).toEqual(['(iii) Which mechanism is shown?', '(iv) Name one use of it.']);
+    expect(split.flatMap(part => [part.text, ...part.options]).join('\n')).toBe(later);
+    // Only the card's first part may open inside a letter: a later letter with no line of its own is still a fault.
+    expect(partStarts(['(a) (i) One?', '(ii) Two?', '(i) Three?'], ['a-i', 'a-ii', 'b-i'])).toEqual([0, 1, -1]);
+  });
+
+  it('finds where every lettered part starts, on every junior card', async () => {
+    let seen = 0;
+    for (const { subjectId, level } of builtDecks().filter(deck => isJuniorDeck(deck.subjectId))) {
+      for (const card of await loadCards(subjectId, level)) {
+        if (!card.partChoices || card.partChoices.every(({ part }) => isTableRow(part))) continue;
+        seen += 1;
+        const starts = partStarts(card.questionText.split('\n'), card.partChoices.map(({ part }) => part));
+        expect(starts[0], card.id).toBe(0);
+        expect(starts.every((at, index) => index === 0 || at > starts[index - 1]), card.id).toBe(true);
+      }
+    }
+    expect(seen).toBeGreaterThan(0);
   });
 
   it('every card that carries part choices prints exactly those lines', async () => {
