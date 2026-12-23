@@ -20,6 +20,44 @@
   unicode-range: U+0600-06FF, U+0750-077F, U+0870-089F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
 }
 
+/*
+ * 23 December 2026: ancient Greek letters that carry a breathing or an accent (ἐν, ὁ, ᾳ).
+ * ABC Diatype has no Greek. Chrome on a Mac then drew a smooth breathing as a tick after its letter and
+ * letters with a rough breathing in a serif face (measured on Classics and Ancient Greek cards). These faces
+ * name a sans face each device already has, so the letters are drawn whole and never in a serif.
+ * Chrome joins faces to the family only when the weight setting matches exactly, so each weight setting the
+ * family is declared with (parts.css and sidebar.css: 400 600 and 700 900; landing/study-home.css: 400 and
+ * 700) gets its own. Only U+1F00-1FFF: plain Greek letters (π, θ, μ) are left as they are everywhere.
+ */
+@font-face {
+  font-family: "ABC Diatype";
+  src: local("Segoe UI"), local("Roboto"), local("Helvetica Neue"), local("HelveticaNeue"), local("Arial"), local("ArialMT");
+  font-weight: 400 600;
+  font-style: normal;
+  unicode-range: U+1F00-1FFF;
+}
+@font-face {
+  font-family: "ABC Diatype";
+  src: local("Segoe UI Bold"), local("Roboto Bold"), local("Helvetica Neue Bold"), local("HelveticaNeue-Bold"), local("Arial Bold"), local("Arial-BoldMT");
+  font-weight: 700 900;
+  font-style: normal;
+  unicode-range: U+1F00-1FFF;
+}
+@font-face {
+  font-family: "ABC Diatype";
+  src: local("Segoe UI"), local("Roboto"), local("Helvetica Neue"), local("HelveticaNeue"), local("Arial"), local("ArialMT");
+  font-weight: 400;
+  font-style: normal;
+  unicode-range: U+1F00-1FFF;
+}
+@font-face {
+  font-family: "ABC Diatype";
+  src: local("Segoe UI Bold"), local("Roboto Bold"), local("Helvetica Neue Bold"), local("HelveticaNeue-Bold"), local("Arial Bold"), local("Arial-BoldMT");
+  font-weight: 700;
+  font-style: normal;
+  unicode-range: U+1F00-1FFF;
+}
+
 :root {
   /* ── One set of values ──────────────────────────────────────────────────
      The token home: every colour in the app comes from this block and its

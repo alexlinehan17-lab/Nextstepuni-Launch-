@@ -6,6 +6,16 @@ import { CARDS as ORDINARY } from '../components/MarkBank/cards/arabic/ordinary'
 import { isPointCard, isRubricCard } from '../types/markBank';
 
 const folder = 'scripts/markbank/serving-audit/release-union/boundaries-20261201/';
+const release2016 = JSON.parse(readFileSync('scripts/markbank/serving-audit/arabic-2016-20261214/preservation.json', 'utf8'));
+// Keep the earlier release proofs frozen. Every later repair must match its complete
+// reviewed after-object before the historical proof is checked against its before-object.
+function before2016<T extends { id: string }>(card: T | undefined): T | undefined {
+  if (!card || !release2016.changes[card.id]) return card;
+  const change = release2016.changes[card.id];
+  expect(card, card.id).toEqual(change.after);
+  return change.before as T;
+}
+
 
 describe('Arabic printed question boundaries', () => {
   it.each([
@@ -68,7 +78,7 @@ print(json.dumps({'count': len(p.leaves), 'asks': {str(a.question) + (a.letter o
   it('preserves every released Arabic field except the reviewed source repairs', () => {
     const proof = JSON.parse(readFileSync(`${folder}arabic-preservation-proposal.json`, 'utf8'));
     const cards = JSON.parse(readFileSync('scripts/markbank/authored/arabic.json', 'utf8'));
-    const byId = new Map(cards.map((card: { id: string }) => [card.id, card]));
+    const byId = new Map(cards.map((card: { id: string }) => [card.id, before2016(card)]));
     // 372 when this proof was made; later releases only add (2023 grid asks, 8 Dec 2026, #547).
     expect(cards.length).toBeGreaterThanOrEqual(372);
     expect(byId.size).toBe(cards.length);

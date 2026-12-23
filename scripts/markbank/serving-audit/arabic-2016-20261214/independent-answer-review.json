@@ -1,0 +1,132 @@
+{
+  "ara-2017-ol-q12-a": {
+    "verdict": "accept",
+    "reason": "The printed verb has the restored final fatha: يحضرَ. The three-mark answer is unchanged otherwise.",
+    "reviewer": "Codex coordinator / existing root session",
+    "reviewedAt": "2026-12-14T23:51:49.914313+00:00",
+    "marksBefore": 3,
+    "marksAfter": 3,
+    "source": [
+      {
+        "kind": "scheme",
+        "file": "/Users/alexlinehan/nsu-design-work/arabic/examiner-reports/arabic/schemes/2017-ol.pdf",
+        "sha256": "9081e473c78b9f8e02dccf845339e42d7c252fbef6738685f685df6ee3f48c63",
+        "physicalPage": 8
+      }
+    ],
+    "viewedImages": [
+      {
+        "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/arabic/work/2016-stage/mark-review/27-ara-2017-ol-q12-a.png",
+        "sha256": "16f4d80540933915e861df13d4fdc5b15b73b9c29b9d46489f3d2e0532225c0f"
+      }
+    ],
+    "scope": "The one changed answer word/diacritic and unchanged row metadata in this exact before/after packet; no whole-release approval.",
+    "packetSha256": "86214e94f846dc9377bc2b30753ed00bc9459a9cce486ac288bb6b4281d30b26"
+  },
+  "ara-2017-ol-q13-a": {
+    "verdict": "accept",
+    "reason": "The printed name carries shadda and dammatan: عليٌّ. The existing three marks and following words are preserved.",
+    "reviewer": "Codex coordinator / existing root session",
+    "reviewedAt": "2026-12-14T23:51:49.914313+00:00",
+    "marksBefore": 3,
+    "marksAfter": 3,
+    "source": [
+      {
+        "kind": "scheme",
+        "file": "/Users/alexlinehan/nsu-design-work/arabic/examiner-reports/arabic/schemes/2017-ol.pdf",
+        "sha256": "9081e473c78b9f8e02dccf845339e42d7c252fbef6738685f685df6ee3f48c63",
+        "physicalPage": 9
+      }
+    ],
+    "viewedImages": [
+      {
+        "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/arabic/work/2016-stage/mark-review/28-ara-2017-ol-q13-a.png",
+        "sha256": "2202d41964f678c45a3ac7b9a7c5b53381bb0c66df4cc7d9fe95f45883a1c6a7"
+      }
+    ],
+    "scope": "The one changed answer word/diacritic and unchanged row metadata in this exact before/after packet; no whole-release approval.",
+    "packetSha256": "86214e94f846dc9377bc2b30753ed00bc9459a9cce486ac288bb6b4281d30b26"
+  },
+  "ara-2019-hl-q14": {
+    "verdict": "accept",
+    "reason": "The scheme prints a madda on the alif in آخره in the four-mark second row. Other rows and the 20-mark total remain unchanged.",
+    "reviewer": "Codex coordinator / existing root session",
+    "reviewedAt": "2026-12-14T23:51:49.914313+00:00",
+    "marksBefore": 20,
+    "marksAfter": 20,
+    "source": [
+      {
+        "kind": "scheme",
+        "file": "/Users/alexlinehan/nsu-design-work/arabic/examiner-reports/arabic/schemes/2019-hl.pdf",
+        "sha256": "3fab2871fe6df2300a849506773b7879352871b9e2394e4fcbb1dd32afeac521",
+        "physicalPage": 13
+      }
+    ],
+    "viewedImages": [
+      {
+        "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/coordinator-20261214/arabic-answer-review/2019-hl-scheme-p13.png",
+        "sha256": "7b7b80cd466d147cb9ff197f0eaaf49a9a41f9592a23d13484af70ebf9d518cf"
+      }
+    ],
+    "scope": "The one changed answer word/diacritic and unchanged row metadata in this exact before/after packet; no whole-release approval.",
+    "packetSha256": "86214e94f846dc9377bc2b30753ed00bc9459a9cce486ac288bb6b4281d30b26"
+  },
+  "ara-2022-ol-q4": {
+    "verdict": "accept",
+    "reason": "Paper page 5 option (ج) and scheme physical page 3 both print الجهة اليمنى. The broken extracted gap is removed; five marks remain.",
+    "reviewer": "Codex coordinator / existing root session",
+    "reviewedAt": "2026-12-14T23:51:49.914313+00:00",
+    "marksBefore": 5,
+    "marksAfter": 5,
+    "source": [
+      {
+        "kind": "paper",
+        "file": "/Users/alexlinehan/nsu-design-work/arabic/examiner-reports/arabic/papers/2022-ol-paper.pdf",
+        "sha256": "f6232fe8cfdb3fb91b9e37c3690a2262d2fb7360abb910c19078a5db1e706651",
+        "physicalPage": 5
+      },
+      {
+        "kind": "scheme",
+        "file": "/Users/alexlinehan/nsu-design-work/arabic/examiner-reports/arabic/schemes/2022-ol.pdf",
+        "sha256": "6a66abee0fccac988d88de031c42a67a7269e6434f8da0b7cd2fad701d6720c7",
+        "physicalPage": 3
+      }
+    ],
+    "viewedImages": [
+      {
+        "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/arabic/work/2016-stage/source-review/paper-2022-ol-p5.png",
+        "sha256": "676159673b9b49ede6b23fa888c392c2693665ce513ba0f55bb40287bdd1b6da"
+      },
+      {
+        "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/coordinator-20261214/arabic-answer-review/2022-ol-scheme-p3.png",
+        "sha256": "4fdf7882d8d6a6035fccc02aa01c751d666574d94d79387c8b280dd361ef9700"
+      }
+    ],
+    "scope": "The one changed answer word/diacritic and unchanged row metadata in this exact before/after packet; no whole-release approval.",
+    "packetSha256": "86214e94f846dc9377bc2b30753ed00bc9459a9cce486ac288bb6b4281d30b26"
+  },
+  "ara-2024-ol-q14": {
+    "verdict": "accept",
+    "reason": "The printed verb has the restored final damma: نأكلُ. The eight-mark first row and 20-mark total are preserved.",
+    "reviewer": "Codex coordinator / existing root session",
+    "reviewedAt": "2026-12-14T23:51:49.914313+00:00",
+    "marksBefore": 20,
+    "marksAfter": 20,
+    "source": [
+      {
+        "kind": "scheme",
+        "file": "/Users/alexlinehan/nsu-design-work/arabic/examiner-reports/arabic/schemes/2024-ol.pdf",
+        "sha256": "9c10aaf4b2217e6a9364937624d914a92b99b828b91aede67131c55fa7f52191",
+        "physicalPage": 16
+      }
+    ],
+    "viewedImages": [
+      {
+        "file": "/Users/alexlinehan/Documents/NextStepUni-MarkBank-Lanes-20261104/arabic/work/2016-stage/mark-review/43-ara-2024-ol-q14.png",
+        "sha256": "b40689845fc52e286aec41f3b6da5d4a92a4c73a912f42670ba980ea5e96312a"
+      }
+    ],
+    "scope": "The one changed answer word/diacritic and unchanged row metadata in this exact before/after packet; no whole-release approval.",
+    "packetSha256": "86214e94f846dc9377bc2b30753ed00bc9459a9cce486ac288bb6b4281d30b26"
+  }
+}

@@ -14530,64 +14530,228 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-irish-t1-0",
-        "name": "An Chluastuiscint (Listening)",
+        "id": "jc-irish-t1-5",
+        "name": "Snáithe 1: Cumas cumarsáide",
         "subtopics": [
           {
-            "id": "jc-irish-t1-0-0",
-            "name": "Míreanna raidió (radio clips)"
-          }
-        ]
-      },
-      {
-        "id": "jc-irish-t1-1",
-        "name": "An Léamhthuiscint (Reading)",
-        "subtopics": [
-          {
-            "id": "jc-irish-t1-1-0",
-            "name": "Príomhshliocht léitheoireachta (main reading passage)"
+            "id": "jc-irish-t1-5-1",
+            "name": "1.1 ábhair agus teachtaireachtaí na cumarsáide ar ghnáthluas a thuiscint"
           },
           {
-            "id": "jc-irish-t1-1-1",
-            "name": "Póstaer / fógra (poster & notice comprehension)"
-          }
-        ]
-      },
-      {
-        "id": "jc-irish-t1-2",
-        "name": "Litríocht — Téacsanna Dualgais T1",
-        "subtopics": [
-          {
-            "id": "jc-irish-t1-2-0",
-            "name": "Dán / amhrán (poem / song)"
+            "id": "jc-irish-t1-5-2",
+            "name": "1.2 éisteacht chun brí nó sonraí faoi leith agus argóintí comhleanúnacha a thuiscint"
           },
           {
-            "id": "jc-irish-t1-2-1",
-            "name": "Úrscéal / dráma (novel / drama)"
+            "id": "jc-irish-t1-5-3",
+            "name": "1.3 seasamh agus meon cainteoirí (go díreach/go hindíreach) a aithint"
           },
           {
-            "id": "jc-irish-t1-2-2",
-            "name": "Gearrscéal / scannán / gearrscannán (short story / film)"
+            "id": "jc-irish-t1-5-4",
+            "name": "1.4 teanga labhartha chruinn, shaibhir, chanúnach a thuiscint"
+          },
+          {
+            "id": "jc-irish-t1-5-5",
+            "name": "1.5 idirdhealú a dhéanamh idir chanúintí na Gaeilge"
+          },
+          {
+            "id": "jc-irish-t1-5-6",
+            "name": "1.6 píosaí éisteachta a roghnú go criticiúil agus iad a roinnt ag baint úsáide as teicneolaíochtaí digiteacha"
+          },
+          {
+            "id": "jc-irish-t1-5-7",
+            "name": "1.7 úsáid a bhaint as raon straitéisí léitheoireachta, straitéisí dí‑chódaithe san áireamh"
+          },
+          {
+            "id": "jc-irish-t1-5-8",
+            "name": "1.8 dul i ngleic go criticiúil le raon leathan téacsanna Gaeilge ag úsáid stór focal agus teanga chuí"
+          },
+          {
+            "id": "jc-irish-t1-5-9",
+            "name": "1.9 conclúidí/impleachtaí a bhaineann go díreach nó go hindíreach le hábhar téacs a fhiosrú"
+          },
+          {
+            "id": "jc-irish-t1-5-10",
+            "name": "1.10 léiriú ar thaitneamh a bhaint as raon leathan téacsanna ábhartha dílse chun cumas léitheoireachta a fhorbairt"
+          },
+          {
+            "id": "jc-irish-t1-5-11",
+            "name": "1.11 rogha pearsanta de théacsanna a aimsiú, a fhiosrú agus a roinnt ar son taighde agus taitnimh"
+          },
+          {
+            "id": "jc-irish-t1-5-12",
+            "name": "1.12 saintéarmaíocht a aithint agus a thuiscint i réimse éagsúla téacsanna agus seánraí scríbhneoireachta"
+          },
+          {
+            "id": "jc-irish-t1-5-13",
+            "name": "1.13 difríochtaí idirthéacsúla a fhiosrú agus a phlé i réimse téacsanna"
+          },
+          {
+            "id": "jc-irish-t1-5-14",
+            "name": "1.14 téacsanna ó bhéal a chruthú agus a chur i láthair mar dhuine aonair agus/nó mar bhall de ghrúpa"
+          },
+          {
+            "id": "jc-irish-t1-5-15",
+            "name": "1.15 comhrá a fhorbairt agus smaointe pearsanta a leathnú amach ar réimse leathan ábhar"
+          },
+          {
+            "id": "jc-irish-t1-5-16",
+            "name": "1.16 focail a fhuaimniú go nádúrtha le tuin chruinn shothuigthe agus béim chuí"
+          },
+          {
+            "id": "jc-irish-t1-5-17",
+            "name": "1.17 Gaeilge shaibhir chruinn a úsáid (an teanga bheo agus leaganacha canúnacha teanga san áireamh) ag úsáid a chanúna féin, mar is cuí"
+          },
+          {
+            "id": "jc-irish-t1-5-18",
+            "name": "1.18 a stór focal pearsanta agus stór focal comhaimseartha ar ábhar ginearálta agus ábhar ar spéis leis féin a fhorbairt agus a shaibhriú"
+          },
+          {
+            "id": "jc-irish-t1-5-19",
+            "name": "1.19 páirt ghníomhach a ghlacadh i gcomhráite (obair ghrúpa san áireamh) ag fiosrú, ag ceistiú agus ag forbairt tuairimí pearsanta agus ag freagairt go cuí le linn an chomhrá"
+          },
+          {
+            "id": "jc-irish-t1-5-20",
+            "name": "1.20 idirghníomhú go muiníneach agus go cuí i suíomhanna difriúla agus ar mhaithe le spriocanna éagsúla"
+          },
+          {
+            "id": "jc-irish-t1-5-21",
+            "name": "1.21 eolas, tuairimí agus dearcthaí a sheiceáil, a dheimhniú agus a mhalartú ag athinsint nó ag míniú mioneolais, mar is gá"
+          },
+          {
+            "id": "jc-irish-t1-5-22",
+            "name": "1.22 dearcthaí agus eolas ó fhoinsí éagsúla a thuairisciú agus a tharraingt le chéile"
+          },
+          {
+            "id": "jc-irish-t1-5-23",
+            "name": "1.23 smaointe a bhaineann le heispéiris phearsanta a mhíniú le samplaí agus/nó le hargóintí cuí chun dul i bhfeidhm ar dhuine"
+          },
+          {
+            "id": "jc-irish-t1-5-24",
+            "name": "1.24 cumarsáid ó bhéal a dhéanamh ag úsáid teicneolaíochtaí digiteacha"
+          },
+          {
+            "id": "jc-irish-t1-5-25",
+            "name": "1.25 déileáil le deacrachtaí tuisceana ar mhaithe le cumarsáid a choimeád sa siúl"
+          },
+          {
+            "id": "jc-irish-t1-5-26",
+            "name": "1.26 téacsanna pearsanta agus foirmeálta, cruthaitheacha agus ilmhódacha san áireamh, a chruthú i réimse de stíleanna, réimeanna teanga, ag úsáid teanga agus stór focal cuí agus tuiscint á léiriú ar lucht a léite"
+          },
+          {
+            "id": "jc-irish-t1-5-27",
+            "name": "1.27 úsáid sholúbtha, chruthaitheach, spraíúil a bhaint as an teanga"
+          },
+          {
+            "id": "jc-irish-t1-5-28",
+            "name": "1.28 úsáid a bhaint as scileanna eagarthóireachta mar chuid de phróiseas na scríbhneoireachta, dréachtú agus athdhréachtú san áireamh"
+          },
+          {
+            "id": "jc-irish-t1-5-29",
+            "name": "1.29 freagairt phearsanta do théacsanna ag léiriú tuiscint chriticiúil ar stíl, ábhar, tuin, íomhánna an téacs"
+          },
+          {
+            "id": "jc-irish-t1-5-30",
+            "name": "1.30 gnásanna na scríbhneoireachta m.sh litriú, poncaíocht, a aithint agus a úsáid"
+          },
+          {
+            "id": "jc-irish-t1-5-31",
+            "name": "1.31 píosaí scríofa a chruthú agus a roinnt i bhformáidí éagsúla ag baint úsáide as teicneolaíochtaí digiteacha"
+          },
+          {
+            "id": "jc-irish-t1-5-32",
+            "name": "1.32 stíl scríbhneoireachta féin a fhorbairt ag baint úsáide as teanga chruinn, shaibhir (ag úsáid a chanúna féin, mar is cuí)"
           }
         ]
       },
       {
-        "id": "jc-irish-t1-3",
-        "name": "Scríobh (Writing)",
+        "id": "jc-irish-t1-6",
+        "name": "Snáithe 2: Feasacht teanga agus chultúrtha",
         "subtopics": [
           {
-            "id": "jc-irish-t1-3-0",
-            "name": "Tasc scríbhneoireachta (aiste / blag / alt / ríomhphost)"
+            "id": "jc-irish-t1-6-1",
+            "name": "2.1 ionchur saibhir cruinn a thabhairt faoi deara sna scileanna teanga uile agus eiseamláirí den dea‑úsáid teanga a athúsáid"
+          },
+          {
+            "id": "jc-irish-t1-6-2",
+            "name": "2.2 patrúin ghramadaí agus chomhréire na teanga a aithint agus a shealbhú"
+          },
+          {
+            "id": "jc-irish-t1-6-3",
+            "name": "2.3 difríochtaí suntasacha gramadaí agus comhréire idir an Ghaeilge, an Béarla agus teangacha eile a thabhairt faoi deara chun míchruinneas trasteanga a sheachaint"
+          },
+          {
+            "id": "jc-irish-t1-6-4",
+            "name": "2.4 an réim chuí teanga a úsáid don ócáid, spriocghrúpa nó cineál cumarsáide"
+          },
+          {
+            "id": "jc-irish-t1-6-5",
+            "name": "2.5 earráidí pearsanta i labhairt agus i scríobh na teanga a thabhairt faoi deara agus a thuiscint agus machnamh a dhéanamh ar na cúiseanna leo"
+          },
+          {
+            "id": "jc-irish-t1-6-6",
+            "name": "2.6 litriú agus poncaíocht chruinn a aithint agus a úsáid"
+          },
+          {
+            "id": "jc-irish-t1-6-7",
+            "name": "2.7 saibhreas canúnach na Gaeilge a aithint agus idirdhealú a dhéanamh idir chanúintí na Gaeilge ag tabhairt difríochtaí foghraíochta agus leaganacha canúnacha faoi deara"
+          },
+          {
+            "id": "jc-irish-t1-6-8",
+            "name": "2.8 gné(ithe) de chultúr na Gaeilge a roghnú agus taighde a dhéanamh uirthi agus í a chur i láthair ar shlí nuálach chruthaitheach"
+          },
+          {
+            "id": "jc-irish-t1-6-9",
+            "name": "2.9 tionscnaimh/cuir i láthair ó bhéal a dhéanamh ar ghnéithe de bheochultúr na Gaeilge"
+          },
+          {
+            "id": "jc-irish-t1-6-10",
+            "name": "2.10 tuiscint a léiriú ar a bhfuil i gceist le bheith ilteangach"
+          },
+          {
+            "id": "jc-irish-t1-6-11",
+            "name": "2.11 cultúir theangacha neamhfhorleathana a fhiosrú agus comparáid a dhéanamh idir theangacha"
           }
         ]
       },
       {
-        "id": "jc-irish-t1-4",
-        "name": "Feasacht Teanga (Language Awareness)",
+        "id": "jc-irish-t1-7",
+        "name": "Snáithe 3: Féinfheasacht an fhoghlaimeora",
         "subtopics": [
           {
-            "id": "jc-irish-t1-4-0",
-            "name": "Cruinneas gramadaí (choose / rewrite correct forms)"
+            "id": "jc-irish-t1-7-1",
+            "name": "3.1 stíl phearsanta foghlama a aithint agus straitéisí foghlama pearsanta a fhorbairt chun sealbhú scileanna inaistrithe teanga a éascú"
+          },
+          {
+            "id": "jc-irish-t1-7-2",
+            "name": "3.2 déileáil go héifeachtach le haiseolas"
+          },
+          {
+            "id": "jc-irish-t1-7-3",
+            "name": "3.3 deiseanna úsáide teanga sa phobal teanga a thapú"
+          },
+          {
+            "id": "jc-irish-t1-7-4",
+            "name": "3.4 cinntí neamhspleácha a dhéanamh mar fhoghlaimeoir"
+          },
+          {
+            "id": "jc-irish-t1-7-5",
+            "name": "3.5 féinmheasúnú a dhéanamh ar dhul chun cinn sna scileanna teanga ar fad"
+          },
+          {
+            "id": "jc-irish-t1-7-6",
+            "name": "3.6 aiseolas a roinnt le comhscoláirí ar an bhfoghlaim phearsanta sna scileanna teanga agus foghlama"
+          },
+          {
+            "id": "jc-irish-t1-7-7",
+            "name": "3.7 acmhainní teanga a úsáid (foclóirí, ríomhfhoclóirí, graiméir, seiceálaithe gramadaí agus litrithe, srl.) chun cruinneas agus saibhreas teanga a bhaint amach sa labhairt agus sa scríobh"
+          },
+          {
+            "id": "jc-irish-t1-7-8",
+            "name": "3.8 tuiscint a léiriú ar a spreagadh pearsanta i leith úsáid na teanga sa phobal teanga"
+          },
+          {
+            "id": "jc-irish-t1-7-9",
+            "name": "3.9 céimeanna a ghlacadh a léiríonn spreagadh pearsanta chun cur le cruinneas agus le saibhreas na teanga"
           }
         ]
       }
