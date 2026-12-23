@@ -5980,5 +5980,1166 @@
    "humanReviewedBy": "agent-verified",
    "humanReviewedAt": "2026-12-23"
   }
+ },
+ {
+  "id": "jc-classics-2025-cl-q1-a",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2025 CL Q1(a)",
+  "topicId": "jc-classics-4-2",
+  "conceptId": "jc-classics-filling-hero-above-images",
+  "questionText": "Complete the following table by filling in the name of the hero in each of the above images.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about ancient Greek / Roman heroes.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images 1–4",
+   "title": "Four images of ancient Greek and Roman heroes",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.091,
+      0.184,
+      0.904,
+      0.631
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "1-perseus-2-aeneas",
+    "kind": "anyN",
+    "verbatim": "1. Perseus / 2. Aeneas / 3. Hercules / 4. Jason / Medea",
+    "marks": 10,
+    "group": {
+     "claimMax": 4,
+     "perOption": 4,
+     "perOptionSteps": [
+      4,
+      3,
+      2,
+      1
+     ],
+     "options": [
+      "1. Perseus",
+      "2. Aeneas",
+      "3. Hercules",
+      "4. Jason / Medea"
+     ]
+    },
+    "contextNote": "10 marks: 4+3+2+1 (1st correct answer gets 4 marks)"
+   }
+  ],
+  "schemePages": [
+   3
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q1-b",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2025 CL Q1(b)",
+  "topicId": "jc-classics-4-2",
+  "conceptId": "jc-classics-choose-image-part-list-details-image",
+  "questionText": "Choose one image from part (a), and list three details from the image which helped you identify the hero.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about ancient Greek / Roman heroes.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images 1–4",
+   "title": "Four images of ancient Greek and Roman heroes",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.091,
+      0.184,
+      0.904,
+      0.631
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-detail",
+    "kind": "criterion",
+    "verbatim": "any valid detail",
+    "marks": 8,
+    "contextNote": "8 marks: 3+3+2 (any valid detail)",
+    "permittedMarks": [
+     0,
+     2,
+     3,
+     5,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "detail-1",
+      "verbatim": "Detail 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       3
+      ]
+     },
+     {
+      "id": "detail-2",
+      "verbatim": "Detail 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       3
+      ]
+     },
+     {
+      "id": "detail-3",
+      "verbatim": "Detail 3",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   3
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q1-c",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2025 CL Q1(c)",
+  "topicId": "jc-classics-4-8",
+  "conceptId": "jc-classics-choose-myth-about-hero-have-studied",
+  "questionText": "(c) Choose a myth about a hero you have studied, and describe the role of any female character in that myth. You may choose a myth about a hero shown in Images 1-4.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about ancient Greek / Roman heroes.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images 1–4",
+   "title": "Four images of ancient Greek and Roman heroes",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.091,
+      0.184,
+      0.904,
+      0.631
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "full-description-role-detailed",
+    "kind": "criterion",
+    "verbatim": "full description of role, detailed information, must name character",
+    "marks": 12,
+    "contextNote": "12 marks: banded\n• Role = part played in story, actions taken, more than description of the character\n12 marks: full description of role, detailed information, must name character\n9 marks: partial description of role, mostly general information, must name character\n6 marks: tells the story, reference to role, reference to character (e.g. princess of Crete)\n4 marks: very basic description (role /character); not a hero myth but role described well\n2 marks: only gives name of myth or of female character",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     9,
+     12
+    ]
+   }
+  ],
+  "schemePages": [
+   3
+  ],
+  "additionalTopicIds": [
+   "jc-classics-4-7"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q2-a-i-v",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2025 CL Q2(a)(i)–(v)",
+  "topicId": "jc-classics-4-8",
+  "conceptId": "jc-classics-romulus-father-remus",
+  "questionText": "(a) Read the following statements about the passage. Place a tick (✓) in the box to indicate whether each statement is true or false.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about the myth of Romulus and Remus, and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The myth of Romulus and Remus",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.089,
+      0.124,
+      0.909,
+      0.397
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Statements",
+    "title": "Statements: the table printed with Question 2(a)",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.134,
+       0.65,
+       0.874,
+       0.879
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "romulus-father-remus",
+    "kind": "point",
+    "verbatim": "Romulus was the father of Remus. — False",
+    "marks": 2
+   },
+   {
+    "id": "remus-saw-twelve-vultures",
+    "kind": "point",
+    "verbatim": "Remus saw twelve vultures. — False",
+    "marks": 2
+   },
+   {
+    "id": "romulus-built-walls-palatine",
+    "kind": "point",
+    "verbatim": "Romulus built walls on the Palatine Hill. — True",
+    "marks": 2
+   },
+   {
+    "id": "remus-tried-kill-romulus",
+    "kind": "point",
+    "verbatim": "Remus tried to kill Romulus. — False",
+    "marks": 2
+   },
+   {
+    "id": "romulus-first-king-rome",
+    "kind": "point",
+    "verbatim": "Romulus was the first king of Rome. — True",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   3
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q2-b",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2025 CL Q2(b)",
+  "topicId": "jc-classics-4-8",
+  "conceptId": "jc-classics-identify-actions-taken-romulus-remus-passage",
+  "questionText": "Identify two actions taken by Romulus or Remus in the passage above, and explain why each action was taken.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about the myth of Romulus and Remus, and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The myth of Romulus and Remus",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.089,
+      0.124,
+      0.909,
+      0.397
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-action-detailed-explanation",
+    "kind": "criterion",
+    "verbatim": "valid action and detailed explanation",
+    "marks": 8,
+    "contextNote": "8 marks: 4 marks each action\n4 marks: valid action and detailed explanation\n2 marks: valid action and some explanation\n1 mark: valid action only named",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "action-1",
+      "verbatim": "Action 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "action-2",
+      "verbatim": "Action 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       1,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   3
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q2-c",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2025 CL Q2(c)",
+  "topicId": "jc-classics-4-6",
+  "conceptId": "jc-classics-based-version-myth-romulus-remus-values",
+  "questionText": "Based on this version of the myth of Romulus and Remus, what are two values which you think were important to the Romans? Explain your answer.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about the myth of Romulus and Remus, and answer the following questions.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The myth of Romulus and Remus",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.089,
+      0.124,
+      0.909,
+      0.397
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-value-detailed-explanation",
+    "kind": "criterion",
+    "verbatim": "valid value and detailed explanation",
+    "marks": 12,
+    "contextNote": "12 marks: 6 marks each value\n6 marks: valid value and detailed explanation\n3 marks: valid value and some explanation\n1 mark: valid value only named",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     9,
+     12
+    ],
+    "parts": [
+     {
+      "id": "value-1",
+      "verbatim": "Value 1",
+      "marks": 6,
+      "permittedMarks": [
+       0,
+       1,
+       3,
+       6
+      ]
+     },
+     {
+      "id": "value-2",
+      "verbatim": "Value 2",
+      "marks": 6,
+      "permittedMarks": [
+       0,
+       1,
+       3,
+       6
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   3
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q3-a",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(a)",
+  "topicId": "jc-classics-4-9",
+  "conceptId": "jc-classics-differences-between-versions-myth-text-text",
+  "questionText": "Give two differences between the versions of the myth in Text A and Text B.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nText A and Text B are different versions of the myth of Orpheus and Eurydice. Read both texts, and answer the questions below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Text A and Text B",
+   "title": "Two versions of the myth of Orpheus and Eurydice",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.089,
+      0.138,
+      0.909,
+      0.552
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-difference",
+    "kind": "criterion",
+    "verbatim": "any valid difference",
+    "marks": 5,
+    "contextNote": "5 marks: 3+2 (any valid difference)",
+    "permittedMarks": [
+     0,
+     2,
+     3,
+     5
+    ],
+    "parts": [
+     {
+      "id": "difference-1",
+      "verbatim": "Difference 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       3
+      ]
+     },
+     {
+      "id": "difference-2",
+      "verbatim": "Difference 2",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q3-b",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(b)",
+  "topicId": "jc-classics-4-9",
+  "conceptId": "jc-classics-version-myth-prefer-text-text-b",
+  "questionText": "Which version of the myth do you prefer, Text A or Text B? Explain your answer by analysing details from both texts.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nText A and Text B are different versions of the myth of Orpheus and Eurydice. Read both texts, and answer the questions below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Text A and Text B",
+   "title": "Two versions of the myth of Orpheus and Eurydice",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.089,
+      0.138,
+      0.909,
+      0.552
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-explanation-preference",
+    "kind": "criterion",
+    "verbatim": "very good explanation of preference, developed analysis using details from both texts",
+    "marks": 15,
+    "contextNote": "15 marks: banded\n15 marks: very good explanation of preference, developed analysis using details from both texts\n12 marks: very good explanation of preference, some analysis using details from both texts\n9 marks good explanation of preference, some analysis, details from one text\n5 marks: very basic statement or explanation of preference",
+    "permittedMarks": [
+     0,
+     5,
+     9,
+     12,
+     15
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-classics-4-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q3-c",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2025 CL Q3(c)",
+  "topicId": "jc-classics-4-9",
+  "conceptId": "jc-classics-there-different-versions-ancient-greek-roman",
+  "questionText": "Explain why there are different versions of ancient Greek / Roman myths.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-explanation-detailed",
+    "kind": "criterion",
+    "verbatim": "very good explanation, detailed information",
+    "marks": 10,
+    "contextNote": "10 marks: banded\n10 marks: very good explanation, detailed information\n7 marks: good explanation, mostly general information\n4 marks: basic explanation\n2 marks: very basic explanation",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     7,
+     10
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q4-a",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2025 CL Q4(a)",
+  "topicId": "jc-classics-5-2",
+  "conceptId": "jc-classics-can-we-learn-about-diet-dining",
+  "questionText": "What can we learn about diet and dining in ancient Greece and Rome from these images? In your answer refer to at least one detail from each image.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nStudy these three images of archaeological artefacts from the ancient world.\nAnswer the questions that follow.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images A–C",
+   "title": "A Roman mosaic, a Roman wall-painting and a Greek wall-painting",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.101,
+      0.131,
+      0.894,
+      0.647
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-point-using",
+    "kind": "criterion",
+    "verbatim": "very good point, using specific detail in image",
+    "marks": 15,
+    "contextNote": "15 marks: 5 marks each image\n5 marks: very good point, using specific detail in image\n3 marks: good point, general reference to image\n1 mark: very basic point",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13,
+     15
+    ],
+    "parts": [
+     {
+      "id": "image-1",
+      "verbatim": "Image 1",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       1,
+       3,
+       5
+      ]
+     },
+     {
+      "id": "image-2",
+      "verbatim": "Image 2",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       1,
+       3,
+       5
+      ]
+     },
+     {
+      "id": "image-3",
+      "verbatim": "Image 3",
+      "marks": 5,
+      "permittedMarks": [
+       0,
+       1,
+       3,
+       5
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-classics-5-8"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q4-b",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2025 CL Q4(b)",
+  "topicId": "jc-classics-5-1",
+  "conceptId": "jc-classics-young-people-today-experience-food-same",
+  "questionText": "Do young people today experience food in the same way as young people did in ancient Greece or Rome? Give reasons for your answer, including specific details.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "developed-points-supported-very",
+    "kind": "criterion",
+    "verbatim": "developed points, supported by very detailed evidence, good examples",
+    "marks": 15,
+    "contextNote": "15 marks: banded\n15 marks: developed points, supported by very detailed evidence, good examples\n12 marks: good points, supported by some detailed evidence\n9 marks: explanation of at least one good point or states several brief points, specific evidence\n6 marks: partial explanation, generic evidence, comparison lacking\n3 marks: very basic statement, no reasons",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12,
+     15
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-classics-5-8"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q5",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2025 CL Q5",
+  "topicId": "jc-classics-5-5",
+  "conceptId": "jc-classics-choose-person-list-choose-person-list",
+  "questionText": "Choose one person from List A and choose one person from List B.\nGive four pieces of information about each person’s experience in society. You should include specific details about topics, such as: daily routine, home life, social status, and occupation.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "List A and List B",
+   "title": "List A and List B: the people to choose from",
+   "pages": [
+    12
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.155,
+      0.15,
+      0.845,
+      0.264
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+  },
+  "kind": "question",
+  "totalMarks": 32,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "person-list",
+    "kind": "criterion",
+    "verbatim": "Person from List A — for each detailed point",
+    "marks": 16,
+    "contextNote": "32 marks: 16 marks (4x4) for each person\n4 marks: for each detailed point\n2 marks: for each valid point",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-3",
+      "verbatim": "Point 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-4",
+      "verbatim": "Point 4",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   },
+   {
+    "id": "person-list-b",
+    "kind": "criterion",
+    "verbatim": "Person from List B — for each detailed point",
+    "marks": 16,
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "parts": [
+     {
+      "id": "point-1",
+      "verbatim": "Point 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-2",
+      "verbatim": "Point 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-3",
+      "verbatim": "Point 3",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "point-4",
+      "verbatim": "Point 4",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q6-a",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2025 CL Q6(a)",
+  "topicId": "jc-classics-5-6",
+  "conceptId": "jc-classics-opinion-strangest-custom-practice-people-living",
+  "questionText": "In your opinion, what was the strangest custom or practice of people living in ancient Greece or Rome? Give reasons for your answer.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "developed-points-about-strangeness",
+    "kind": "criterion",
+    "verbatim": "developed points about the strangeness of a custom or practice, supported by very specific/ detailed evidence",
+    "marks": 14,
+    "contextNote": "14 marks: banded\n14 marks: developed points about the strangeness of a custom or practice, supported by very specific/ detailed evidence\n12 marks: good points about strangeness of a custom or practice, supported by some specific/ detailed evidence\n9 marks: discussion of the strangeness of a custom or practice, generic evidence\n6 marks: engagement with questions, attempt at explanation\n3 marks: very basic statement about a custom or practice, no reasons",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12,
+     14
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q6-b",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2025 CL Q6(b)",
+  "topicId": "jc-classics-5-1",
+  "conceptId": "jc-classics-has-learning-about-ancient-greece-rome",
+  "questionText": "(b) How has learning about ancient Greece and Rome helped you to understand the world we live in today? In your answer, you may discuss your study of myth and/ or daily life.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "developed-points-supported-very",
+    "kind": "criterion",
+    "verbatim": "developed points, supported by very specific/ detailed evidence",
+    "marks": 14,
+    "contextNote": "14 marks: banded\n14 marks: developed points, supported by very specific/ detailed evidence\n12 marks: good points, supported by some specific/ detailed evidence\n9 marks: explanation of one good point, generic evidence\n6 marks: engagement with questions, attempt at explanation\n3 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12,
+     14
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
  }
 ]

@@ -1,0 +1,163 @@
+{
+ "year": 2025,
+ "reviewedAt": "2026-12-23",
+ "rubric": {
+  "A": [
+   "All candidates must answer Section A: Myth and Daily Life.",
+   "Attempt all questions"
+  ],
+  "B": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section B: The World of Achilles, Rome – Classical Studies",
+   "Attempt all questions"
+  ],
+  "C": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section C*: Latin – Classical Language",
+   "Attempt all questions",
+   "* In Section C, the vocabulary glossaries use the following abbreviations:",
+   "m. = masculine f. = feminine n. = neuter pl. = plural"
+  ],
+  "D": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section D: Ancient Greek – Classical Language",
+   "Attempt all questions"
+  ]
+ },
+ "questions": {
+  "1": {"schemeTotal": 30, "intro": ["Answer the following questions about ancient Greek / Roman heroes."],
+   "sources": {
+    "heroes": {"kind": "source-illustration", "label": "Images 1–4", "title": "Four images of ancient Greek and Roman heroes", "p": 4, "box": [54, 155, 538, 531]}
+   }},
+  "2": {"schemeTotal": 30, "intro": ["Read this passage about the myth of Romulus and Remus, and answer the following questions."],
+   "sources": {
+    "passage": {"kind": "source-text", "label": "Passage", "title": "The myth of Romulus and Remus", "p": 6, "box": [53, 104, 541, 334]},
+    "tf": {"kind": "source-illustration", "label": "Statements", "title": "Statements: the table printed with Question 2(a)", "p": 6, "box": [80, 547, 520, 740], "inline": true}
+   }},
+  "3": {"schemeTotal": 30, "intro": ["Text A and Text B are different versions of the myth of Orpheus and Eurydice. Read both texts, and answer the questions below."],
+   "sources": {
+    "texts": {"kind": "source-text", "label": "Text A and Text B", "title": "Two versions of the myth of Orpheus and Eurydice", "p": 8, "box": [53, 116, 541, 465]}
+   }},
+  "4": {"schemeTotal": 30, "intro": ["Study these three images of archaeological artefacts from the ancient world.", "Answer the questions that follow."],
+   "sources": {
+    "artefacts": {"kind": "source-illustration", "label": "Images A–C", "title": "A Roman mosaic, a Roman wall-painting and a Greek wall-painting", "p": 10, "box": [60, 110, 532, 545]}
+   }},
+  "5": {"schemeTotal": 32, "intro": [],
+   "sources": {
+    "lists": {"kind": "source-table", "label": "List A and List B", "title": "List A and List B: the people to choose from", "p": 12, "box": [92, 126, 503, 222], "inline": true}
+   }},
+  "6": {"schemeTotal": 28, "intro": [], "sources": {}}
+ },
+ "cards": [
+  {"q": 1, "parts": ["a"], "sources": ["heroes"], "schemePages": [3], "topic": "jc-classics-4-2",
+   "rows": [
+    {"kind": "anyN", "verbatim": "1. Perseus / 2. Aeneas / 3. Hercules / 4. Jason / Medea",
+     "group": {"claimMax": 4, "perOption": 4, "perOptionSteps": [4, 3, 2, 1], "options": ["1. Perseus", "2. Aeneas", "3. Hercules", "4. Jason / Medea"]},
+     "contextNote": ["10 marks: 4+3+2+1 (1st correct answer gets 4 marks)"]}
+   ]},
+  {"q": 1, "parts": ["b"], "sources": ["heroes"], "schemePages": [3], "topic": "jc-classics-4-2",
+   "rows": [
+    {"kind": "criterion", "verbatim": "any valid detail", "marks": 8, "slide": [3, 3, 2], "steps": [[0, 3], [0, 3], [0, 2]], "partLabel": "Detail",
+     "contextNote": ["8 marks: 3+3+2 (any valid detail)"]}
+   ]},
+  {"q": 1, "parts": ["c"], "sources": ["heroes"], "schemePages": [3], "topic": "jc-classics-4-8", "also": ["jc-classics-4-7"],
+   "text": ["(c) Choose a myth about a hero you have studied, and describe the role of any female character in that myth. You may choose a myth about a hero shown in Images 1-4."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "full description of role, detailed information, must name character", "marks": 12, "steps": [0, 2, 4, 6, 9, 12],
+     "contextNote": ["12 marks: banded", "• Role = part played in story, actions taken, more than description of the character",
+      "12 marks: full description of role, detailed information, must name character",
+      "9 marks: partial description of role, mostly general information, must name character",
+      "6 marks: tells the story, reference to role, reference to character (e.g. princess of Crete)",
+      "4 marks: very basic description (role /character); not a hero myth but role described well",
+      "2 marks: only gives name of myth or of female character"]}
+   ]},
+  {"q": 2, "parts": ["a-i", "a-ii", "a-iii", "a-iv", "a-v"], "sources": ["passage", "tf"], "schemePages": [3], "topic": "jc-classics-4-8",
+   "text": ["(a) Read the following statements about the passage. Place a tick (✓) in the box to indicate whether each statement is true or false."],
+   "matching": ["(i) False", "(ii) False", "(iii) True", "(iv) False", "(v) True"],
+   "rows": [
+    {"kind": "point", "verbatim": "Romulus was the father of Remus. — False", "marks": 2},
+    {"kind": "point", "verbatim": "Remus saw twelve vultures. — False", "marks": 2},
+    {"kind": "point", "verbatim": "Romulus built walls on the Palatine Hill. — True", "marks": 2},
+    {"kind": "point", "verbatim": "Remus tried to kill Romulus. — False", "marks": 2},
+    {"kind": "point", "verbatim": "Romulus was the first king of Rome. — True", "marks": 2}
+   ]},
+  {"q": 2, "parts": ["b"], "sources": ["passage"], "schemePages": [3], "topic": "jc-classics-4-8",
+   "rows": [
+    {"kind": "criterion", "verbatim": "valid action and detailed explanation", "marks": 8, "slide": [4, 4], "steps": [0, 1, 2, 4], "partLabel": "Action",
+     "contextNote": ["8 marks: 4 marks each action", "4 marks: valid action and detailed explanation", "2 marks: valid action and some explanation", "1 mark: valid action only named"]}
+   ]},
+  {"q": 2, "parts": ["c"], "sources": ["passage"], "schemePages": [3], "topic": "jc-classics-4-6",
+   "rows": [
+    {"kind": "criterion", "verbatim": "valid value and detailed explanation", "marks": 12, "slide": [6, 6], "steps": [0, 1, 3, 6], "partLabel": "Value",
+     "contextNote": ["12 marks: 6 marks each value", "6 marks: valid value and detailed explanation", "3 marks: valid value and some explanation", "1 mark: valid value only named"]}
+   ]},
+  {"q": 3, "parts": ["a"], "sources": ["texts"], "schemePages": [4], "topic": "jc-classics-4-9",
+   "rows": [
+    {"kind": "criterion", "verbatim": "any valid difference", "marks": 5, "slide": [3, 2], "steps": [[0, 3], [0, 2]], "partLabel": "Difference",
+     "contextNote": ["5 marks: 3+2 (any valid difference)"]}
+   ]},
+  {"q": 3, "parts": ["b"], "sources": ["texts"], "schemePages": [4], "topic": "jc-classics-4-9", "also": ["jc-classics-4-3"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "very good explanation of preference, developed analysis using details from both texts", "marks": 15, "steps": [0, 5, 9, 12, 15],
+     "contextNote": ["15 marks: banded",
+      "15 marks: very good explanation of preference, developed analysis using details from both texts",
+      "12 marks: very good explanation of preference, some analysis using details from both texts",
+      "9 marks good explanation of preference, some analysis, details from one text",
+      "5 marks: very basic statement or explanation of preference"]}
+   ]},
+  {"q": 3, "parts": ["c"], "sources": [], "intro": [], "schemePages": [4], "topic": "jc-classics-4-9",
+   "rows": [
+    {"kind": "criterion", "verbatim": "very good explanation, detailed information", "marks": 10, "steps": [0, 2, 4, 7, 10],
+     "contextNote": ["10 marks: banded", "10 marks: very good explanation, detailed information", "7 marks: good explanation, mostly general information",
+      "4 marks: basic explanation", "2 marks: very basic explanation"]}
+   ]},
+  {"q": 4, "parts": ["a"], "sources": ["artefacts"], "schemePages": [4], "topic": "jc-classics-5-2", "also": ["jc-classics-5-8"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "very good point, using specific detail in image", "marks": 15, "slide": [5, 5, 5], "steps": [0, 1, 3, 5], "partLabel": "Image",
+     "contextNote": ["15 marks: 5 marks each image", "5 marks: very good point, using specific detail in image", "3 marks: good point, general reference to image", "1 mark: very basic point"]}
+   ]},
+  {"q": 4, "parts": ["b"], "sources": [], "intro": [], "schemePages": [4], "topic": "jc-classics-5-1", "also": ["jc-classics-5-8"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "developed points, supported by very detailed evidence, good examples", "marks": 15, "steps": [0, 3, 6, 9, 12, 15],
+     "contextNote": ["15 marks: banded", "15 marks: developed points, supported by very detailed evidence, good examples",
+      "12 marks: good points, supported by some detailed evidence",
+      "9 marks: explanation of at least one good point or states several brief points, specific evidence",
+      "6 marks: partial explanation, generic evidence, comparison lacking", "3 marks: very basic statement, no reasons"]}
+   ]},
+  {"q": 5, "parts": [""], "sources": ["lists"], "schemePages": [5], "topic": "jc-classics-5-5",
+   "text": ["Choose one person from List A and choose one person from List B.",
+    "Give four pieces of information about each person’s experience in society. You should include specific details about topics, such as: daily routine, home life, social status, and occupation."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "Person from List A — for each detailed point", "marks": 16, "slide": [4, 4, 4, 4], "steps": [0, 2, 4], "partLabel": "Point",
+     "contextNote": ["32 marks: 16 marks (4x4) for each person", "4 marks: for each detailed point", "2 marks: for each valid point"]},
+    {"kind": "criterion", "verbatim": "Person from List B — for each detailed point", "marks": 16, "slide": [4, 4, 4, 4], "steps": [0, 2, 4], "partLabel": "Point"}
+   ]},
+  {"q": 6, "parts": ["a"], "sources": [], "schemePages": [5], "topic": "jc-classics-5-6",
+   "rows": [
+    {"kind": "criterion", "verbatim": "developed points about the strangeness of a custom or practice, supported by very specific/ detailed evidence", "marks": 14, "steps": [0, 3, 6, 9, 12, 14],
+     "contextNote": ["14 marks: banded",
+      "14 marks: developed points about the strangeness of a custom or practice, supported by very specific/ detailed evidence",
+      "12 marks: good points about strangeness of a custom or practice, supported by some specific/ detailed evidence",
+      "9 marks: discussion of the strangeness of a custom or practice, generic evidence",
+      "6 marks: engagement with questions, attempt at explanation",
+      "3 marks: very basic statement about a custom or practice, no reasons"]}
+   ]},
+  {"q": 6, "parts": ["b"], "sources": [], "schemePages": [5], "topic": "jc-classics-5-1",
+   "text": ["(b) How has learning about ancient Greece and Rome helped you to understand the world we live in today? In your answer, you may discuss your study of myth and/ or daily life."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "developed points, supported by very specific/ detailed evidence", "marks": 14, "steps": [0, 3, 6, 9, 12, 14],
+     "contextNote": ["14 marks: banded", "14 marks: developed points, supported by very specific/ detailed evidence",
+      "12 marks: good points, supported by some specific/ detailed evidence", "9 marks: explanation of one good point, generic evidence",
+      "6 marks: engagement with questions, attempt at explanation", "3 marks: very basic statement"]}
+   ]}
+ ]
+}
