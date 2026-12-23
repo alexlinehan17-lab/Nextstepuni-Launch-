@@ -555,6 +555,9 @@ JUNIOR_SUBJECTS = {
     # its own reader (jc_engineering_paper.py) reads an ask in the right-hand
     # column (2026 Q3(d)(ii)).
     'jc-engineering': {'mode': 'merged', 'walker': 'jceng'},
+    # One Common Level paper set in two columns, Questions 1-4 all answered;
+    # its own reader (jc_applied_technology_paper.py) keys each printed ask.
+    'jc-applied-technology': {'mode': 'merged', 'walker': 'jcat'},
     # One Common Level paper, Questions 1-6 with lettered parts and romans,
     # most of them answered from recorded excerpts; its own reader
     # (jc_music_paper.py) keys each printed ask (n, letter, roman) and reads a
@@ -4514,6 +4517,22 @@ def census_jc_engineering(subject, year, level):
     return set(texts), texts, [paper_path(year)], s['total']
 
 
+def census_jc_applied_technology(subject, year, level):
+    """Junior Cycle Applied Technology: the lane's reader, jc_applied_technology_paper.py.
+
+    One Common Level paper a sitting, set in two columns, every question
+    answered. The reader keys each printed ask by question, part letter and
+    numeral, (n, letter, numeral or None) -- 2026: 4 questions, 53 parts,
+    checked by eye against the paper -- and the checksum is the total the
+    paper prints on its own cover (120 in 2026).
+    """
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from jc_applied_technology_paper import paper_path, summary  # noqa: E402
+    s = summary(year)
+    texts = {(leaf['q'], leaf['label'], leaf['roman']): leaf['text'] for leaf in s['leaves']}
+    return set(texts), texts, [paper_path(year)], s['total']
+
+
 def census_jc_german(subject, year, level):
     """Junior Cycle German: the German lane's reader, jc_german_paper.py.
 
@@ -5255,6 +5274,9 @@ def _census_subject(subject):
                 elif cfg.get('walker') == 'jceng':
                     parts, texts, files, jce_total = census_jc_engineering(
                         subject, year, level)
+                elif cfg.get('walker') == 'jcat':
+                    parts, texts, files, jce_total = census_jc_applied_technology(
+                        subject, year, level)
                 elif cfg.get('walker') == 'jch':
                     parts, texts, files, jce_total = census_jc_history(
                         subject, year, level)
@@ -5481,7 +5503,7 @@ def _census_subject(subject):
                 # print 70 and set no commentary group.
                 label = f'{P_.cover_marks()}-mark paper'
                 marks = {(None, 0): P_.cover_marks()}
-            elif cfg.get('walker') == 'jceng':
+            elif cfg.get('walker') in ('jceng', 'jcat'):
                 marks = {(None, 0): jce_total}
             elif cfg.get('walker') == 're':
                 total = re_cover_marks(files[0])
