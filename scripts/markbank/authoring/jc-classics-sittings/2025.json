@@ -78,7 +78,40 @@
    "sources": {
     "table12": {"kind": "source-table", "label": "Question 12(a)", "title": "The six characters and the table printed with Question 12(a)", "p": 26, "box": [79, 456, 540, 705], "inline": true},
     "names12": {"kind": "source-text", "label": "Question 12(a)", "title": "The six characters listed in part (a)", "p": 26, "box": [79, 456, 540, 481]}
-   }}
+   }},
+  "13": {"schemeTotal": 17, "intro": [],
+    "sources": {
+     "list13": {"kind": "source-table", "label": "Question 13(a)", "title": "The six Latin phrases and abbreviations, with the table of meanings", "p": 28, "box": [80, 186, 420, 531], "inline": true}
+    }},
+  "14": {"schemeTotal": 22, "intro": [],
+    "sources": {
+     "table14a": {"kind": "source-table", "label": "Question 14(a)", "title": "Box A and the table, with the first row completed for you", "p": 29, "box": [80, 128, 545, 444], "inline": true},
+     "table14b": {"kind": "source-table", "label": "Question 14(b)", "title": "The table of English adjectives, with the first row completed for you", "p": 29, "box": [80, 512, 544, 672], "inline": true}
+    }},
+  "15": {"schemeTotal": 20, "intro": [],
+    "sources": {
+     "images15": {"kind": "source-illustration", "label": "Images 1–4", "title": "The four numbered images", "p": 30, "box": [52, 118, 541, 460]},
+     "table15": {"kind": "source-table", "label": "Descriptions", "title": "The four descriptions printed with Question 15", "p": 30, "box": [52, 486, 548, 641], "inline": true}
+    }},
+  "16": {"schemeTotal": 8, "intro": [],
+    "sources": {
+     "tessera": {"kind": "source-illustration", "label": "Tessera hospitālis", "title": "Two parts of a Roman tessera hospitālis, with its caption", "p": 31, "box": [78, 134, 515, 278]},
+     "passage16": {"kind": "source-text", "label": "Passage", "title": "The passage with its blanks, its glossary and the word list", "p": 31, "box": [53, 316, 545, 731], "inline": true}
+    }},
+  "17": {"schemeTotal": 10, "intro": ["The following sentences tell the myth of queen Dido welcoming Aeneas and the Trojans to Carthage."],
+    "sources": {}},
+  "18": {"schemeTotal": 15, "intro": ["The following sentences are also about the myth of Dido and Aeneas."],
+    "sources": {
+     "items18": {"kind": "source-text", "label": "Sentences", "title": "The five sentences of Question 18, with the words to translate in bold and the three translations offered for each", "boxes": [[33, [53, 134, 388, 238]], [33, [53, 251, 388, 358]], [33, [53, 372, 388, 479]], [33, [53, 490, 388, 592]], [33, [53, 618, 400, 723]]], "inline": true}
+    }},
+  "19": {"schemeTotal": 31, "intro": ["Read the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.", "All underlined words are listed alphabetically in the vocabulary glossary below."],
+    "sources": {
+     "passage19": {"kind": "source-text", "label": "Passage", "title": "The passage about Philemon and Baucis, with its glossary", "boxes": [[34, [53, 133, 546, 398]], [34, [52, 408, 376, 707]]]}
+    }},
+  "20": {"schemeTotal": 57, "intro": [],
+    "sources": {
+     "passage20": {"kind": "source-text", "label": "Passage", "title": "The passage to translate, with its glossary", "p": 36, "box": [53, 123, 546, 333]}
+    }}
  },
  "cards": [
   {"q": 1, "parts": ["a"], "sources": ["heroes"], "schemePages": [3], "topic": "jc-classics-4-2",
@@ -292,6 +325,109 @@
       "7 marks: good points, supported by some specific/ detailed evidence from the Iliad",
       "5 marks: explanation of one good point or several brief statements, generic evidence",
       "3 marks: very basic statement, explanation or example"]}
+   ]},
+  {"q": 13, "parts": ["a"], "sources": ["list13"], "schemePages": [10], "topic": "jc-classics-8-16", "also": ["jc-classics-8-1"], "matching": "pairs", "text": ["(a) Write the number of each Latin phrase or abbreviation below into the table beside its meaning."],
+   "rows": [
+    {"kind": "point", "verbatim": "in control of the mind — 6", "marks": 2, "contextNote": ["12 marks: 2 marks each"]},
+    {"kind": "point", "verbatim": "written afterwards — 5", "marks": 2},
+    {"kind": "point", "verbatim": "in the place of a parent — 1", "marks": 2},
+    {"kind": "point", "verbatim": "after midday — 3", "marks": 2},
+    {"kind": "point", "verbatim": "seize the day — 4", "marks": 2},
+    {"kind": "point", "verbatim": "in exactly the same words — 2", "marks": 2}
+   ]},
+  {"q": 13, "parts": ["b"], "sources": [], "schemePages": [10], "topic": "jc-classics-8-16", "also": ["jc-classics-8-15"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "very good explanation", "marks": 5, "steps": [0, 1, 3, 5], "contextNote": ["5 marks: banded", "5 marks: very good explanation", "3 marks: good explanation", "1 mark: explanation lacking"]}
+   ]},
+  {"q": 14, "parts": ["a"], "sources": ["table14a"], "schemePages": [11], "topic": "jc-classics-8-16", "also": ["jc-classics-8-11"], "matching": "pairs", "text": ["(a) Complete the following table about the English adjectives in Box A which are derived from Latin nouns. The first one has been completed for you."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "friendly — amicable; amicus, amici / amica, amicae", "marks": 3, "steps": [0, 1, 2, 3], "contextNote": ["12 marks: 1 mark per item"]},
+    {"kind": "criterion", "verbatim": "relating to a son or daughter — filial; filius, filii / filia, filiae", "marks": 3, "steps": [0, 1, 2, 3]},
+    {"kind": "criterion", "verbatim": "childish — puerile; puer, pueri", "marks": 3, "steps": [0, 1, 2, 3]},
+    {"kind": "criterion", "verbatim": "like a lion — leonine; leo, leonis", "marks": 3, "steps": [0, 1, 2, 3]}
+   ]},
+  {"q": 14, "parts": ["b"], "sources": ["table14b"], "schemePages": [11], "topic": "jc-classics-8-16", "also": ["jc-classics-8-11"], "text": ["(b) Complete the table below by writing in the first three principal parts of the Latin verb that each English adjective derives from. The first one has been completed for you."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "portable — porto, portare, portavi", "marks": 5, "steps": [0, 2, 4, 5], "contextNote": ["10 marks: 5 mark per verb (2+2+1) (1st correct answer gets 2 marks)"]},
+    {"kind": "criterion", "verbatim": "audible — audio, audire, audivi", "marks": 5, "steps": [0, 2, 4, 5]}
+   ]},
+  {"q": 15, "parts": [], "sources": ["images15", "table15"], "schemePages": [12], "topic": "jc-classics-8-2", "also": ["jc-classics-8-9"], "matching": "3, 1, 4, 2.", "text": ["Match these images to their descriptions below.", "Write the number of each image in the box beside its description."],
+   "rows": [
+    {"kind": "point", "verbatim": "duo hominēs in genua prōcumbunt. alius, quī stat, deōs prope larārium ōrat. — 3", "marks": 5, "contextNote": ["20 marks: 5 marks each"]},
+    {"kind": "point", "verbatim": "homō taurōs per agrum dūcit. agricolae labōrant et animālia prope aedificium stant. — 1", "marks": 5},
+    {"kind": "point", "verbatim": "homō taurum tenet. alius stat et secūrem suprā animal tollit. sacrificium deīs facient. — 4", "marks": 5},
+    {"kind": "point", "verbatim": "hominēs pōcula tenent. servus stat et vīnum ex amphorā fundit. aliī cēnant et aliī serviunt. — 2", "marks": 5}
+   ]},
+  {"q": 16, "parts": [], "sources": ["tessera", "passage16"], "schemePages": [12], "topic": "jc-classics-8-8", "also": ["jc-classics-8-9"], "matching": "2, 4, 1, 3.", "text": ["Complete the following passage about Roman hospitality by writing the number of the correct missing word from the list below into each blank space. The first one has been completed for you.", "All underlined words are listed alphabetically in the vocabulary glossary below."],
+   "rows": [
+    {"kind": "point", "verbatim": "Rōmānī igitur peregrīnōs in domōs suās _____ dēbēbant. — 2", "marks": 2, "contextNote": ["8 marks: 2 marks each"]},
+    {"kind": "point", "verbatim": "ūnam partem tesserae hospitālis _____ dedit. — 4", "marks": 2},
+    {"kind": "point", "verbatim": "cīvis Rōmānus alteram _____ tesserae hospitālis sibi retinuit. — 1", "marks": 2},
+    {"kind": "point", "verbatim": "duae partēs tesserae hospitālis _____ signa amīcitiae novae. — 3", "marks": 2}
+   ]},
+  {"q": 17, "parts": ["a", "b", "c", "d", "e"], "sources": [], "schemePages": [12], "topic": "jc-classics-8-8", "also": ["jc-classics-8-11"], "matching": ["(a) Trōiānōs", "(b) Parāre", "(c) multa", "(d) nārrat", "(e) quī"], "text": ["Identify the correct option to fill the blank space by placing a tick (✓) in the correct box. Tick one box only in each case. Do not write in the blank space.", "(a) rēgīna, nōmine Dīdō, ____________ accipit.", "Trōiānī; Trōiānīs; Trōiānōs.", "(b) Dīdō servōs cēnam magnam ____________ iubet.", "parat; parāre; parāvit.", "(c) Dīdō Aenēān ____________ dē itinere eius rogat.", "multa; multīs; multō.", "(d) tum dux Trōiānus omnia dē bellō ____________.", "nārrant; nārrat; nārrāmus.", "(e) omnēs, ____________ eum audiunt, lacrimant.", "quem; quōs; quī."],
+   "rows": [
+    {"kind": "point", "verbatim": "rēgīna, nōmine Dīdō, ____________ accipit. — Trōiānōs", "marks": 2, "contextNote": ["10 marks: 2 marks each"]},
+    {"kind": "point", "verbatim": "Dīdō servōs cēnam magnam ____________ iubet. — parāre", "marks": 2},
+    {"kind": "point", "verbatim": "Dīdō Aenēān ____________ dē itinere eius rogat. — multa", "marks": 2},
+    {"kind": "point", "verbatim": "tum dux Trōiānus omnia dē bellō ____________. — nārrat", "marks": 2},
+    {"kind": "point", "verbatim": "omnēs, ____________ eum audiunt, lacrimant. — quī", "marks": 2}
+   ]},
+  {"q": 18, "parts": ["a", "b", "c", "d", "e"], "sources": ["items18"], "schemePages": [12], "topic": "jc-classics-8-5", "also": ["jc-classics-8-11"], "matching": ["(a) the gods led you", "(b) if you stay in our city", "(c) Aeneas does not want to leave the city", "(d) Jupiter angrily sends Mercury", "(e) sadder than Aeneas"], "text": ["Choose the correct translation of the words in bold by placing a tick (✓) in the correct box. Tick one box only in each case."],
+   "rows": [
+    {"kind": "point", "verbatim": "“deī tē ad rēgnum meum dūxērunt,” inquit Dīdō. — the gods led you", "marks": 3, "contextNote": ["15 marks: 3 marks each"]},
+    {"kind": "point", "verbatim": "rēgīna inquit, “sī in nostrā urbe manēbitis, laetī eritis.” — if you stay in our city", "marks": 3},
+    {"kind": "point", "verbatim": "Aenēās ex urbe Dīdōnis discēdere nōn vult. — Aeneas does not want to leave the city", "marks": 3},
+    {"kind": "point", "verbatim": "rēx deōrum, Iuppiter, īrātē Mercurium ad Aenēān mittit. — Jupiter angrily sends Mercury", "marks": 3},
+    {"kind": "point", "verbatim": "ubi Trōiānī tandem discēdunt, Dīdō est trīstior quam Aenēās. — sadder than Aeneas", "marks": 3}
+   ]},
+  {"q": 19, "parts": ["a"], "sources": ["passage19"], "schemePages": [13], "topic": "jc-classics-8-3",
+   "rows": [
+    {"kind": "point", "verbatim": "pretended to be", "marks": 2, "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(a) 3 marks: 2 pretended to be + 1 men"]},
+    {"kind": "point", "verbatim": "men", "marks": 1}
+   ]},
+  {"q": 19, "parts": ["b"], "sources": ["passage19"], "schemePages": [13], "topic": "jc-classics-8-3",
+   "rows": [
+    {"kind": "point", "verbatim": "sleep", "marks": 2, "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(b) 3 marks: 2 sleep +1 in a house"]},
+    {"kind": "point", "verbatim": "in a house", "marks": 1}
+   ]},
+  {"q": 19, "parts": ["c"], "sources": ["passage19"], "schemePages": [13], "topic": "jc-classics-8-3", "also": ["jc-classics-8-2"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "two points from text / valid interpretation of text", "marks": 6, "steps": [0, 3, 6], "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(c) 6 marks: two points from text / valid interpretation of text", "3 marks: one point from text"]}
+   ]},
+  {"q": 19, "parts": ["d"], "sources": ["passage19"], "schemePages": [13], "topic": "jc-classics-8-3",
+   "rows": [
+    {"kind": "point", "verbatim": "small house", "marks": 2, "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(d) 3 marks: 2 small house + 1 open / hospitable people"]},
+    {"kind": "point", "verbatim": "open / hospitable people", "marks": 1}
+   ]},
+  {"q": 19, "parts": ["e"], "sources": ["passage19"], "schemePages": [13], "topic": "jc-classics-8-3",
+   "rows": [
+    {"kind": "criterion", "verbatim": "invited them in", "marks": 3, "steps": [0, 1, 3], "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(e) 3 marks: 3 invited them in; (shouted 1 mark only)"]}
+   ]},
+  {"q": 19, "parts": ["f"], "sources": ["passage19"], "schemePages": [13], "topic": "jc-classics-8-3", "also": ["jc-classics-8-2"],
+   "rows": [
+    {"kind": "criterion", "verbatim": "two points from text / valid interpretation of text", "marks": 6, "steps": [0, 3, 6], "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(f) 6 marks: two points from text / valid interpretation of text", "3 marks: one point from text"]}
+   ]},
+  {"q": 19, "parts": ["g"], "sources": ["passage19"], "schemePages": [13], "topic": "jc-classics-8-3",
+   "rows": [
+    {"kind": "point", "verbatim": "appeared", "marks": 2, "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(g) 3 marks: 2 appeared + again 1"]},
+    {"kind": "point", "verbatim": "again", "marks": 1}
+   ]},
+  {"q": 19, "parts": ["h"], "sources": ["passage19"], "schemePages": [13], "topic": "jc-classics-8-3",
+   "rows": [
+    {"kind": "point", "verbatim": "made wine", "marks": 3, "contextNote": ["Candidates will not be penalised for including additional incorrect information", "Candidates may be awarded partial credit for answers that include:", "Relevant information based on their understanding of individual words/ phrases", "Relevant information based on their general understanding of the passage", "Indicative answers", "(h) 4 marks: 3 made wine + from nothing 1"]},
+    {"kind": "point", "verbatim": "from nothing", "marks": 1}
+   ]},
+  {"q": 20, "parts": [], "sources": ["passage20"], "schemePages": [13, 16], "topic": "jc-classics-8-5", "text": ["Translate the passage below into English. It continues the story of Baucis and Philemon from the previous question. All underlined words are listed alphabetically in the vocabulary glossary below."],
+   "rows": [
+    {"kind": "criterion", "verbatim": "Philēmōn … sedēbant.", "marks": 8, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8], "contextNote": ["Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.", "Award full marks per sentence when at least synonymous with overall meaning.", "Award 1 mark per word when translation is at least synonymous.", "Award partial marks per word when there is one minor error. (See Appendix)", "Award 0 marks per word for more than two minor errors or one major error. (See Appendix)", "Award 0 marks per significant word that has been omitted from the translation.", "Appendix: Examples of minor and major errors in translation", "Translation of Latin into English/Irish.", "Examples of a ‘minor error’:", "- when translation indicates incomplete understanding of:", "tense, mood, or subject of verb", "case or number of a noun", "adjective agreement or degree (e.g. comparative instead of superlative)", "number, person or gender of pronoun (e.g. him instead of it)", "relationship between subject and object of verb", "translation of dative, genitive or ablative case", "meaning/ definition of word", "Example of a ‘major error’:", "- when translation indicates insufficient understanding of:", "meaning/ definition of word"]},
+    {"kind": "criterion", "verbatim": "Iuppiter … dīxit:", "marks": 6, "steps": [0, 1, 2, 3, 4, 5, 6]},
+    {"kind": "criterion", "verbatim": "“prō … dabō.”", "marks": 6, "steps": [0, 1, 2, 3, 4, 5, 6]},
+    {"kind": "criterion", "verbatim": "subitō … mūtāvit.", "marks": 8, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8]},
+    {"kind": "criterion", "verbatim": "tum … cupitis?”", "marks": 7, "steps": [0, 1, 2, 3, 4, 5, 6, 7]},
+    {"kind": "criterion", "verbatim": "Philēmōn … cupimus.”", "marks": 8, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8]},
+    {"kind": "criterion", "verbatim": "vir … custōdiēbant.", "marks": 8, "steps": [0, 1, 2, 3, 4, 5, 6, 7, 8]},
+    {"kind": "criterion", "verbatim": "tandem … mūtāvit.", "marks": 6, "steps": [0, 1, 2, 3, 4, 5, 6]}
    ]}
  ]
 }

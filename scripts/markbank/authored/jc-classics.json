@@ -6850,6 +6850,1327 @@
   }
  },
  {
+  "id": "jc-classics-2025-cl-q13-a",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(a)",
+  "topicId": "jc-classics-8-16",
+  "conceptId": "jc-classics-number-latin-phrase-abbreviation-into-beside",
+  "questionText": "(a) Write the number of each Latin phrase or abbreviation below into the table beside its meaning.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Question 13(a)",
+   "title": "The six Latin phrases and abbreviations, with the table of meanings",
+   "pages": [
+    28
+   ],
+   "regions": [
+    {
+     "p": 28,
+     "r": [
+      0.134,
+      0.221,
+      0.706,
+      0.631
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "control-mind",
+    "kind": "point",
+    "verbatim": "in control of the mind — 6",
+    "marks": 2,
+    "contextNote": "12 marks: 2 marks each"
+   },
+   {
+    "id": "written-afterwards",
+    "kind": "point",
+    "verbatim": "written afterwards — 5",
+    "marks": 2
+   },
+   {
+    "id": "place-parent",
+    "kind": "point",
+    "verbatim": "in the place of a parent — 1",
+    "marks": 2
+   },
+   {
+    "id": "after-midday",
+    "kind": "point",
+    "verbatim": "after midday — 3",
+    "marks": 2
+   },
+   {
+    "id": "seize-day",
+    "kind": "point",
+    "verbatim": "seize the day — 4",
+    "marks": 2
+   },
+   {
+    "id": "exactly-same-words",
+    "kind": "point",
+    "verbatim": "in exactly the same words — 2",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-1"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q13-b",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q13",
+  "questionRef": "2025 CL Q13(b)",
+  "topicId": "jc-classics-8-16",
+  "conceptId": "jc-classics-latin-phrases-abbreviations-still-used-today",
+  "questionText": "Why do you think that Latin phrases and abbreviations are still used today? Explain your answer.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-explanation",
+    "kind": "criterion",
+    "verbatim": "very good explanation",
+    "marks": 5,
+    "contextNote": "5 marks: banded\n5 marks: very good explanation\n3 marks: good explanation\n1 mark: explanation lacking",
+    "permittedMarks": [
+     0,
+     1,
+     3,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   10
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-15"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q14-a",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2025 CL Q14(a)",
+  "topicId": "jc-classics-8-16",
+  "conceptId": "jc-classics-about-english-adjectives-box-derived-latin",
+  "questionText": "(a) Complete the following table about the English adjectives in Box A which are derived from Latin nouns. The first one has been completed for you.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Question 14(a)",
+   "title": "Box A and the table, with the first row completed for you",
+   "pages": [
+    29
+   ],
+   "regions": [
+    {
+     "p": 29,
+     "r": [
+      0.134,
+      0.152,
+      0.916,
+      0.527
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "friendly",
+    "kind": "criterion",
+    "verbatim": "friendly — amicable; amicus, amici / amica, amicae",
+    "marks": 3,
+    "contextNote": "12 marks: 1 mark per item",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "relating-son-daughter",
+    "kind": "criterion",
+    "verbatim": "relating to a son or daughter — filial; filius, filii / filia, filiae",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "childish",
+    "kind": "criterion",
+    "verbatim": "childish — puerile; puer, pueri",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "like-lion",
+    "kind": "criterion",
+    "verbatim": "like a lion — leonine; leo, leonis",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-11"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q14-b",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q14",
+  "questionRef": "2025 CL Q14(b)",
+  "topicId": "jc-classics-8-16",
+  "conceptId": "jc-classics-writing-first-principal-parts-latin-verb",
+  "questionText": "(b) Complete the table below by writing in the first three principal parts of the Latin verb that each English adjective derives from. The first one has been completed for you.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Question 14(b)",
+   "title": "The table of English adjectives, with the first row completed for you",
+   "pages": [
+    29
+   ],
+   "regions": [
+    {
+     "p": 29,
+     "r": [
+      0.134,
+      0.608,
+      0.914,
+      0.798
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "portable",
+    "kind": "criterion",
+    "verbatim": "portable — porto, portare, portavi",
+    "marks": 5,
+    "contextNote": "10 marks: 5 mark per verb (2+2+1) (1st correct answer gets 2 marks)",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5
+    ]
+   },
+   {
+    "id": "audible",
+    "kind": "criterion",
+    "verbatim": "audible — audio, audire, audivi",
+    "marks": 5,
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   11
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-11"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q15",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q15",
+  "questionRef": "2025 CL Q15",
+  "topicId": "jc-classics-8-2",
+  "conceptId": "jc-classics-match-images-their-descriptions",
+  "questionText": "Match these images to their descriptions below.\nWrite the number of each image in the box beside its description.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images 1–4",
+   "title": "The four numbered images",
+   "pages": [
+    30
+   ],
+   "regions": [
+    {
+     "p": 30,
+     "r": [
+      0.087,
+      0.14,
+      0.909,
+      0.546
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Descriptions",
+    "title": "The four descriptions printed with Question 15",
+    "pages": [
+     30
+    ],
+    "regions": [
+     {
+      "p": 30,
+      "r": [
+       0.087,
+       0.577,
+       0.921,
+       0.761
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 20,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "duo-homin-s-genua",
+    "kind": "point",
+    "verbatim": "duo hominēs in genua prōcumbunt. alius, quī stat, deōs prope larārium ōrat. — 3",
+    "marks": 5,
+    "contextNote": "20 marks: 5 marks each"
+   },
+   {
+    "id": "hom-taur-s-per",
+    "kind": "point",
+    "verbatim": "homō taurōs per agrum dūcit. agricolae labōrant et animālia prope aedificium stant. — 1",
+    "marks": 5
+   },
+   {
+    "id": "hom-taurum-tenet-alius",
+    "kind": "point",
+    "verbatim": "homō taurum tenet. alius stat et secūrem suprā animal tollit. sacrificium deīs facient. — 4",
+    "marks": 5
+   },
+   {
+    "id": "homin-s-p-cula",
+    "kind": "point",
+    "verbatim": "hominēs pōcula tenent. servus stat et vīnum ex amphorā fundit. aliī cēnant et aliī serviunt. — 2",
+    "marks": 5
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q16",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q16",
+  "questionRef": "2025 CL Q16",
+  "topicId": "jc-classics-8-8",
+  "conceptId": "jc-classics-passage-about-roman-hospitality-writing-number",
+  "questionText": "Complete the following passage about Roman hospitality by writing the number of the correct missing word from the list below into each blank space. The first one has been completed for you.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Tessera hospitālis",
+   "title": "Two parts of a Roman tessera hospitālis, with its caption",
+   "pages": [
+    31
+   ],
+   "regions": [
+    {
+     "p": 31,
+     "r": [
+      0.131,
+      0.159,
+      0.865,
+      0.33
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Passage",
+    "title": "The passage with its blanks, its glossary and the word list",
+    "pages": [
+     31
+    ],
+    "regions": [
+     {
+      "p": 31,
+      "r": [
+       0.089,
+       0.375,
+       0.916,
+       0.868
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "r-m-n-igitur",
+    "kind": "point",
+    "verbatim": "Rōmānī igitur peregrīnōs in domōs suās _____ dēbēbant. — 2",
+    "marks": 2,
+    "contextNote": "8 marks: 2 marks each"
+   },
+   {
+    "id": "nam-partem-tesserae-hospit",
+    "kind": "point",
+    "verbatim": "ūnam partem tesserae hospitālis _____ dedit. — 4",
+    "marks": 2
+   },
+   {
+    "id": "c-vis-r-m",
+    "kind": "point",
+    "verbatim": "cīvis Rōmānus alteram _____ tesserae hospitālis sibi retinuit. — 1",
+    "marks": 2
+   },
+   {
+    "id": "duae-part-s-tesserae",
+    "kind": "point",
+    "verbatim": "duae partēs tesserae hospitālis _____ signa amīcitiae novae. — 3",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q17-a-b-c-d-e",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q17",
+  "questionRef": "2025 CL Q17(a)–(e)",
+  "topicId": "jc-classics-8-8",
+  "conceptId": "jc-classics-identify-correct-option-fill-blank-space",
+  "questionText": "Identify the correct option to fill the blank space by placing a tick (✓) in the correct box. Tick one box only in each case. Do not write in the blank space.\n(a) rēgīna, nōmine Dīdō, ____________ accipit.\nTrōiānī; Trōiānīs; Trōiānōs.\n(b) Dīdō servōs cēnam magnam ____________ iubet.\nparat; parāre; parāvit.\n(c) Dīdō Aenēān ____________ dē itinere eius rogat.\nmulta; multīs; multō.\n(d) tum dux Trōiānus omnia dē bellō ____________.\nnārrant; nārrat; nārrāmus.\n(e) omnēs, ____________ eum audiunt, lacrimant.\nquem; quōs; quī.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nThe following sentences tell the myth of queen Dido welcoming Aeneas and the Trojans to Carthage.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "r-g-na-n",
+    "kind": "point",
+    "verbatim": "rēgīna, nōmine Dīdō, ____________ accipit. — Trōiānōs",
+    "marks": 2,
+    "contextNote": "10 marks: 2 marks each"
+   },
+   {
+    "id": "d-d-serv-s",
+    "kind": "point",
+    "verbatim": "Dīdō servōs cēnam magnam ____________ iubet. — parāre",
+    "marks": 2
+   },
+   {
+    "id": "d-d-aen-n",
+    "kind": "point",
+    "verbatim": "Dīdō Aenēān ____________ dē itinere eius rogat. — multa",
+    "marks": 2
+   },
+   {
+    "id": "tum-dux-tr-i",
+    "kind": "point",
+    "verbatim": "tum dux Trōiānus omnia dē bellō ____________. — nārrat",
+    "marks": 2
+   },
+   {
+    "id": "omn-s-eum-audiunt",
+    "kind": "point",
+    "verbatim": "omnēs, ____________ eum audiunt, lacrimant. — quī",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-11"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q18-a-b-c-d-e",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q18",
+  "questionRef": "2025 CL Q18(a)–(e)",
+  "topicId": "jc-classics-8-5",
+  "conceptId": "jc-classics-choose-correct-translation-words-bold-placing",
+  "questionText": "Choose the correct translation of the words in bold by placing a tick (✓) in the correct box. Tick one box only in each case.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nThe following sentences are also about the myth of Dido and Aeneas.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "Sentences",
+   "title": "The five sentences of Question 18, with the words to translate in bold and the three translations offered for each",
+   "pages": [
+    33
+   ],
+   "regions": [
+    {
+     "p": 33,
+     "r": [
+      0.089,
+      0.159,
+      0.652,
+      0.283
+     ]
+    },
+    {
+     "p": 33,
+     "r": [
+      0.089,
+      0.298,
+      0.652,
+      0.425
+     ]
+    },
+    {
+     "p": 33,
+     "r": [
+      0.089,
+      0.442,
+      0.652,
+      0.569
+     ]
+    },
+    {
+     "p": 33,
+     "r": [
+      0.089,
+      0.582,
+      0.652,
+      0.703
+     ]
+    },
+    {
+     "p": 33,
+     "r": [
+      0.089,
+      0.734,
+      0.672,
+      0.859
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "de-t-ad-r",
+    "kind": "point",
+    "verbatim": "“deī tē ad rēgnum meum dūxērunt,” inquit Dīdō. — the gods led you",
+    "marks": 3,
+    "contextNote": "15 marks: 3 marks each"
+   },
+   {
+    "id": "r-g-na-inquit",
+    "kind": "point",
+    "verbatim": "rēgīna inquit, “sī in nostrā urbe manēbitis, laetī eritis.” — if you stay in our city",
+    "marks": 3
+   },
+   {
+    "id": "aen-s-ex-urbe",
+    "kind": "point",
+    "verbatim": "Aenēās ex urbe Dīdōnis discēdere nōn vult. — Aeneas does not want to leave the city",
+    "marks": 3
+   },
+   {
+    "id": "r-x-de-rum",
+    "kind": "point",
+    "verbatim": "rēx deōrum, Iuppiter, īrātē Mercurium ad Aenēān mittit. — Jupiter angrily sends Mercury",
+    "marks": 3
+   },
+   {
+    "id": "ubi-tr-i-n",
+    "kind": "point",
+    "verbatim": "ubi Trōiānī tandem discēdunt, Dīdō est trīstior quam Aenēās. — sadder than Aeneas",
+    "marks": 3
+   }
+  ],
+  "schemePages": [
+   12
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-11"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q19-a",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q19",
+  "questionRef": "2025 CL Q19(a)",
+  "topicId": "jc-classics-8-3",
+  "conceptId": "jc-classics-first-thing-jupiter-mercury-did-when",
+  "questionText": "What was the first thing that Jupiter and Mercury did when they arrived at the marsh?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The passage about Philemon and Baucis, with its glossary",
+   "pages": [
+    34
+   ],
+   "regions": [
+    {
+     "p": 34,
+     "r": [
+      0.089,
+      0.158,
+      0.917,
+      0.473
+     ]
+    },
+    {
+     "p": 34,
+     "r": [
+      0.087,
+      0.485,
+      0.632,
+      0.84
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "pretended-be",
+    "kind": "point",
+    "verbatim": "pretended to be",
+    "marks": 2,
+    "contextNote": "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(a) 3 marks: 2 pretended to be + 1 men"
+   },
+   {
+    "id": "men",
+    "kind": "point",
+    "verbatim": "men",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q19-b",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q19",
+  "questionRef": "2025 CL Q19(b)",
+  "topicId": "jc-classics-8-3",
+  "conceptId": "jc-classics-did-both-gods-want",
+  "questionText": "What did both gods want to do?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The passage about Philemon and Baucis, with its glossary",
+   "pages": [
+    34
+   ],
+   "regions": [
+    {
+     "p": 34,
+     "r": [
+      0.089,
+      0.158,
+      0.917,
+      0.473
+     ]
+    },
+    {
+     "p": 34,
+     "r": [
+      0.087,
+      0.485,
+      0.632,
+      0.84
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "sleep",
+    "kind": "point",
+    "verbatim": "sleep",
+    "marks": 2,
+    "contextNote": "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(b) 3 marks: 2 sleep +1 in a house"
+   },
+   {
+    "id": "house",
+    "kind": "point",
+    "verbatim": "in a house",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q19-c",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q19",
+  "questionRef": "2025 CL Q19(c)",
+  "topicId": "jc-classics-8-3",
+  "conceptId": "jc-classics-did-men-women-marsh-treat-jupiter",
+  "questionText": "How did the men and women in the marsh treat Jupiter and Mercury?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The passage about Philemon and Baucis, with its glossary",
+   "pages": [
+    34
+   ],
+   "regions": [
+    {
+     "p": 34,
+     "r": [
+      0.089,
+      0.158,
+      0.917,
+      0.473
+     ]
+    },
+    {
+     "p": 34,
+     "r": [
+      0.087,
+      0.485,
+      0.632,
+      0.84
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "points-text-valid-interpretation",
+    "kind": "criterion",
+    "verbatim": "two points from text / valid interpretation of text",
+    "marks": 6,
+    "contextNote": "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(c) 6 marks: two points from text / valid interpretation of text\n3 marks: one point from text",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q19-d",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q19",
+  "questionRef": "2025 CL Q19(d)",
+  "topicId": "jc-classics-8-3",
+  "conceptId": "jc-classics-did-gods-finally-find",
+  "questionText": "What did the gods finally find?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The passage about Philemon and Baucis, with its glossary",
+   "pages": [
+    34
+   ],
+   "regions": [
+    {
+     "p": 34,
+     "r": [
+      0.089,
+      0.158,
+      0.917,
+      0.473
+     ]
+    },
+    {
+     "p": 34,
+     "r": [
+      0.087,
+      0.485,
+      0.632,
+      0.84
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "small-house",
+    "kind": "point",
+    "verbatim": "small house",
+    "marks": 2,
+    "contextNote": "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(d) 3 marks: 2 small house + 1 open / hospitable people"
+   },
+   {
+    "id": "open-hospitable-people",
+    "kind": "point",
+    "verbatim": "open / hospitable people",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q19-e",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q19",
+  "questionRef": "2025 CL Q19(e)",
+  "topicId": "jc-classics-8-3",
+  "conceptId": "jc-classics-did-baucis-when-she-saw-jupiter",
+  "questionText": "What did Baucis do when she saw Jupiter and Mercury?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The passage about Philemon and Baucis, with its glossary",
+   "pages": [
+    34
+   ],
+   "regions": [
+    {
+     "p": 34,
+     "r": [
+      0.089,
+      0.158,
+      0.917,
+      0.473
+     ]
+    },
+    {
+     "p": 34,
+     "r": [
+      0.087,
+      0.485,
+      0.632,
+      0.84
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "invited-them",
+    "kind": "criterion",
+    "verbatim": "invited them in",
+    "marks": 3,
+    "contextNote": "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(e) 3 marks: 3 invited them in; (shouted 1 mark only)",
+    "permittedMarks": [
+     0,
+     1,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q19-f",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q19",
+  "questionRef": "2025 CL Q19(f)",
+  "topicId": "jc-classics-8-3",
+  "conceptId": "jc-classics-did-baucis-words-please-jupiter",
+  "questionText": "Why did Baucis’ words please Jupiter?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The passage about Philemon and Baucis, with its glossary",
+   "pages": [
+    34
+   ],
+   "regions": [
+    {
+     "p": 34,
+     "r": [
+      0.089,
+      0.158,
+      0.917,
+      0.473
+     ]
+    },
+    {
+     "p": 34,
+     "r": [
+      0.087,
+      0.485,
+      0.632,
+      0.84
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "points-text-valid-interpretation",
+    "kind": "criterion",
+    "verbatim": "two points from text / valid interpretation of text",
+    "marks": 6,
+    "contextNote": "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(f) 6 marks: two points from text / valid interpretation of text\n3 marks: one point from text",
+    "permittedMarks": [
+     0,
+     3,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "additionalTopicIds": [
+   "jc-classics-8-2"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q19-g",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q19",
+  "questionRef": "2025 CL Q19(g)",
+  "topicId": "jc-classics-8-3",
+  "conceptId": "jc-classics-miraculous-thing-happened-when-gods-drank",
+  "questionText": "What miraculous thing happened when the gods drank all the wine?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The passage about Philemon and Baucis, with its glossary",
+   "pages": [
+    34
+   ],
+   "regions": [
+    {
+     "p": 34,
+     "r": [
+      0.089,
+      0.158,
+      0.917,
+      0.473
+     ]
+    },
+    {
+     "p": 34,
+     "r": [
+      0.087,
+      0.485,
+      0.632,
+      0.84
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 3,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "appeared",
+    "kind": "point",
+    "verbatim": "appeared",
+    "marks": 2,
+    "contextNote": "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(g) 3 marks: 2 appeared + again 1"
+   },
+   {
+    "id": "again",
+    "kind": "point",
+    "verbatim": "again",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q19-h",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q19",
+  "questionRef": "2025 CL Q19(h)",
+  "topicId": "jc-classics-8-3",
+  "conceptId": "jc-classics-did-philemon-guests-gods",
+  "questionText": "Why did Philemon think that his guests were gods?",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The passage about Philemon and Baucis, with its glossary",
+   "pages": [
+    34
+   ],
+   "regions": [
+    {
+     "p": 34,
+     "r": [
+      0.089,
+      0.158,
+      0.917,
+      0.473
+     ]
+    },
+    {
+     "p": 34,
+     "r": [
+      0.087,
+      0.485,
+      0.632,
+      0.84
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 4,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "made-wine",
+    "kind": "point",
+    "verbatim": "made wine",
+    "marks": 3,
+    "contextNote": "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\nIndicative answers\n(h) 4 marks: 3 made wine + from nothing 1"
+   },
+   {
+    "id": "nothing",
+    "kind": "point",
+    "verbatim": "from nothing",
+    "marks": 1
+   }
+  ],
+  "schemePages": [
+   13
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
   "id": "jc-classics-2025-cl-q2-a-i-v",
   "subjectId": "jc-classics",
   "year": 2025,
@@ -7133,6 +8454,189 @@
   ],
   "schemePages": [
    3
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2025-cl-q20",
+  "subjectId": "jc-classics",
+  "year": 2025,
+  "level": "common",
+  "section": "Q20",
+  "questionRef": "2025 CL Q20",
+  "topicId": "jc-classics-8-5",
+  "conceptId": "jc-classics-translate-passage-into-english-it-continues",
+  "questionText": "Translate the passage below into English. It continues the story of Baucis and Philemon from the previous question. All underlined words are listed alphabetically in the vocabulary glossary below.",
+  "stem": "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The passage to translate, with its glossary",
+   "pages": [
+    36
+   ],
+   "regions": [
+    {
+     "p": 36,
+     "r": [
+      0.089,
+      0.146,
+      0.917,
+      0.396
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2025 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 57,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "phil-m-n-sed",
+    "kind": "criterion",
+    "verbatim": "Philēmōn … sedēbant.",
+    "marks": 8,
+    "contextNote": "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks per significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation\nTranslation of Latin into English/Irish.\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative, genitive or ablative case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "iuppiter-d-xit",
+    "kind": "criterion",
+    "verbatim": "Iuppiter … dīxit:",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "pr-dab",
+    "kind": "criterion",
+    "verbatim": "“prō … dabō.”",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "id": "subit-m-t-vit",
+    "kind": "criterion",
+    "verbatim": "subitō … mūtāvit.",
+    "marks": 8,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "tum-cupitis",
+    "kind": "criterion",
+    "verbatim": "tum … cupitis?”",
+    "marks": 7,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "id": "phil-m-n-cupimus",
+    "kind": "criterion",
+    "verbatim": "Philēmōn … cupimus.”",
+    "marks": 8,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "vir-cust-di-bant",
+    "kind": "criterion",
+    "verbatim": "vir … custōdiēbant.",
+    "marks": 8,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "id": "tandem-m-t-vit",
+    "kind": "criterion",
+    "verbatim": "tandem … mūtāvit.",
+    "marks": 6,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   13,
+   16
   ],
   "qa": {
    "gates": [
