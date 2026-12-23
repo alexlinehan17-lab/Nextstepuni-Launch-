@@ -58,6 +58,16 @@ GRID_CLOSE = '[End of the marking grid]'
 # gives the whole and then the split, on the heading ("Question 4 (a) 10 marks 5M x 2") or on the line under it
 # ("Question 3 (a) 14 marks" then "7Mx2").
 PART_HEAD = re.compile(r'^Question (\d+)\s*\(?([a-z])?\)?\s+(\d+)\s*marks?(?:\s*x\s*(\d+))?(?:\s+(\d+)M\s*x\s*(\d+))?(?:\s*\((\d+)\s*(?:M|marks?)\s*x\s*(\d+)\))?\s*$', re.I)
+# 2022 prints one part's two answers as a sum ("Question 2 10 + 16 marks"), each with its own row of marks on one grid.
+PLUS_HEAD = re.compile(r'^Question (\d+)\s+(\d+)\s*\+\s*(\d+)\s*marks?\s*$', re.I)
+# 2022 prints the part's letter on the line under its heading ("Question 2 18 marks" then "(b) Give one ...").
+LETTER_LINE = re.compile(r'^\(([a-z])\)(?:\s|$)')
+RELIGIONS = r'(?:Buddhism|Christianity|Hinduism|Islam|Judaism)'
+# 2022 prints a matching part's answers as lettered lines ("A Bodh Gaya – Buddhism") under its criteria, or as the
+# rows of a two-column table under a header line ("Religious Beliefs Religions", then "Moksha Hinduism").
+LETTERED = re.compile(rf'^[A-E] \S.* ?[–−-] ?{RELIGIONS}$')
+TABLE_HEAD = re.compile(r'^[A-Z][a-z]+(?: [A-Z][a-z]+)* Religions$')
+TABLE_ROW = re.compile(rf'^(\S.*?) ({RELIGIONS})$')
 CRITERIA_HEAD = re.compile(r'^Marking criteria and', re.I)
 GRID_HEADER = re.compile(r'^Q\s+EXCELLENT\b')
 SPLIT_LINE = re.compile(r'^(\d+)\s*M\s*x\s*(\d+)$', re.I)
@@ -72,6 +82,9 @@ PRACTICE_TAIL = 'Its points of reference are examples of what can earn credit, n
 NUMBER = {2: 'two', 3: 'three', 4: 'four', 5: 'five'}
 PRACTICE_SENTENCES = ('The scheme marks each sentence you finish on the grid it prints, once for each sentence: place '
                       'each one in one band of the grid. The sentence the paper completes as an example earns nothing.')
+PRACTICE_ROWS = ('The scheme marks this answer by impression on one grid that prints {n} rows of marks, {marks}, under the '
+                 'same bands ({skill}): place your answer in one band on each row. Its points of reference are examples '
+                 'of what can earn credit, not a checklist.')
 PRACTICE_TWO = ('The scheme marks each of your two answers by impression on the grid it prints, once for each: place '
                 'your first answer in one band of the first grid and your second in one band of the second. Its points '
                 'of reference are examples of what can earn credit, not a checklist.')
@@ -153,6 +166,24 @@ def marks_of(text):
     raise ValueError(f'grid marks cell {text!r}')
 
 
+def marks_row(texts):
+    """A grid's row of marks. 2022 Q1 prints its row with the numbers between its bands lost ("14 −", "− 12 −",
+    "− 10 −", "− 7 −", "6 – 4", "− 3 −", "2 − 0"): a number with a dash hanging off it is read as running down to
+    one above the next band's top (14–13, 12–11, 10–8, 7, ...); the build checks that reading against the scheme's
+    other grids of the same marks. Returns the marks and whether any cell was so read."""
+    hang = [bool(re.fullmatch(r'[-–−]\s*\d+(?:\s*[-–−])?|\d+\s*[-–−]', cell(t))) for t in texts]
+    if not any(hang):
+        return [marks_of(t) for t in texts], False
+    tops = [int(re.search(r'\d+', cell(t))[0]) if h else None for t, h in zip(texts, hang)]
+    out = [None if h else marks_of(t) for t, h in zip(texts, hang)]
+    for i, h in enumerate(hang):
+        if h:
+            nxt = next((tops[j] if tops[j] is not None else max(out[j]) for j in range(i + 1, len(texts))
+                        if tops[j] is not None or out[j]), -1)
+            out[i] = list(range(nxt + 1, tops[i] + 1))
+    return out, True
+
+
 def grids(year):
     """Every marking grid in the scheme, in reading order, read along its table lines."""
     out = []
@@ -161,10 +192,29 @@ def grids(year):
             words = page.get_text('words')
             for t in page.find_tables(strategy='lines_strict').tables:
                 rows = t.extract()
-                if len(rows) != 6 or not re.match(r'\d+ marks', cell(rows[-1][0]), re.I):
+                # 2022 Q2(a) prints two rows of marks ("10 marks +", "16 marks") under the one grid.
+                if len(rows) not in (6, 7) or not all(re.match(r'\d+ marks', cell(r[0]), re.I) for r in rows[5:]):
                     continue
                 top = t.rows[0].bbox
                 cols = []
+                marks_by_row = []
+                for r in range(5, len(rows)):
+                    texts = []
+                    for i, c in enumerate(t.rows[1].cells[1:], start=1):
+                        m5 = t.rows[r].cells[i]
+                        if m5 and abs(m5[0] - c[0]) <= 1 and abs(m5[2] - c[2]) <= 1:
+                            texts.append(rows[r][i])
+                            continue
+                        # The marks row has no line between two columns (2024's two WEAK columns): each
+                        # column's marks are the words under it, the dash printed between the two dropped.
+                        y0, y1 = t.rows[r].bbox[1], t.rows[r].bbox[3]
+                        mw = [w for w in words if c[0] - 1 <= (w[0] + w[2]) / 2 <= c[2] + 1
+                              and y0 - 1 <= (w[1] + w[3]) / 2 <= y1 + 1]
+                        text = ' '.join(w[4] for w in sorted(mw, key=lambda w: w[0]))
+                        if re.search(r'\d', text):
+                            text = re.sub(r'^[-–−\s]+|[-–−\s]+$', '', text)
+                        texts.append(text)
+                    marks_by_row.append(marks_row(texts))
                 for i, c in enumerate(t.rows[1].cells[1:], start=1):
                     # The header row's labels sit in merged cells: a label is the words over its own column.
                     ws = [w for w in words if c[0] - 1 <= (w[0] + w[2]) / 2 <= c[2] + 1
@@ -176,29 +226,25 @@ def grids(year):
                         ws = [w for w in words if over[0] - 1 <= (w[0] + w[2]) / 2 <= over[2] + 1
                               and top[1] - 1 <= (w[1] + w[3]) / 2 < t.rows[1].bbox[1]]
                     label = ' '.join(w[4] for w in sorted(ws, key=lambda w: (round(w[1]), w[0])))
-                    m5 = t.rows[5].cells[i]
-                    if m5 and abs(m5[0] - c[0]) <= 1 and abs(m5[2] - c[2]) <= 1:
-                        marks = marks_of(rows[5][i])
-                    else:
-                        # The marks row has no line between two columns (2024's two WEAK columns): each
-                        # column's marks are the words under it, the dash printed between the two dropped.
-                        y0, y1 = t.rows[5].bbox[1], t.rows[5].bbox[3]
-                        mw = [w for w in words if c[0] - 1 <= (w[0] + w[2]) / 2 <= c[2] + 1
-                              and y0 - 1 <= (w[1] + w[3]) / 2 <= y1 + 1]
-                        text = ' '.join(w[4] for w in sorted(mw, key=lambda w: w[0]))
-                        if re.search(r'\d', text):
-                            text = re.sub(r'^[-–−\s]+|[-–−\s]+$', '', text)
-                        marks = marks_of(text)
-                    cols.append({'label': label, 'marks': marks,
-                                 'cells': [cell(rows[r][i]) for r in range(1, 5)]})
+                    col = {'label': label, 'marks': marks_by_row[0][0][i - 1],
+                           'cells': [cell(rows[r][i]) for r in range(1, 5)]}
+                    if len(marks_by_row) > 1:
+                        col['marksRows'] = [mr[i - 1] for mr, _ in marks_by_row]
+                    cols.append(col)
                 heads = [cell(r[0]) for r in rows]
                 if heads[0] == 'Q' and heads[1]:
                     # 2024 prints "Q" over the grid's first column and its "Evidence of ..." label one row down.
                     heads[0], heads[1] = heads[1], ''
                 m = re.match(r'(\d+) marks(?:\s*x\s*(\d+))?', heads[5], re.I)
                 assert [h.split(' –')[0].split(' -')[0] for h in heads[2:5]][0] == 'Relevance', heads
-                out.append({'page': pno, 'y': top[1], 'head': heads[0], 'rows': heads[2:5], 'cols': cols,
-                            'top': int(m[1]), 'times': int(m[2] or 1), 'counted': bool(m[2])})
+                g = {'page': pno, 'y': top[1], 'head': heads[0], 'rows': heads[2:5], 'cols': cols,
+                     'top': int(m[1]), 'times': int(m[2] or 1), 'counted': bool(m[2])}
+                if len(marks_by_row) > 1:
+                    g['tops'] = [int(re.match(r'\d+', h)[0]) for h in heads[5:]]
+                    g['top'] = sum(g['tops'])
+                if any(hung for _, hung in marks_by_row):
+                    g['hung'] = True
+                out.append(g)
     return out
 
 
@@ -277,6 +323,15 @@ def scheme_parts(year):
             s = raw.strip()
             if not s or re.fullmatch(r'\d{1,3}', s):
                 continue
+            plus = PLUS_HEAD.match(s)
+            if plus:
+                close()
+                cur = {'q': int(plus[1]), 'letter': '', 'marks': int(plus[2]) + int(plus[3]), 'times': 1,
+                       'page': pno, 'head': s, 'criteriaHead': None, 'criteria': None, 'criteriaMore': [], 'bullets': [],
+                       'notes': [], 'rowMarks': [int(plus[2]), int(plus[3])], 'letterNext': True}
+                parts.append(cur)
+                state = 'ask'
+                continue
             head = PART_HEAD.match(s)
             if head:
                 close()
@@ -288,9 +343,15 @@ def scheme_parts(year):
                 if head[7]:
                     # 2023 prints the split in brackets on the heading line: "18 marks (9 marks x2)", "8 marks (2Mx4)".
                     split(cur, int(head[7]), int(head[8]))
+                if not head[2]:
+                    cur['letterNext'] = True
                 parts.append(cur)
                 state = 'ask'
                 continue
+            if cur is not None and cur.pop('letterNext', False):
+                letter = LETTER_LINE.match(s)
+                if letter:
+                    cur['letter'] = letter[1]
             split_line = SPLIT_LINE.match(s) if state == 'ask' and cur['times'] == 1 and not cur['criteriaHead'] else None
             if split_line:
                 split(cur, int(split_line[1]), int(split_line[2]))
@@ -318,6 +379,16 @@ def scheme_parts(year):
                 if s.startswith('Note:'):
                     state = 'note'
                     para = [s]
+            elif state in ('criteria', 'bullets') and LETTERED.match(s):
+                close()
+                state = 'bullets'
+                para = ['• ' + s]
+            elif state == 'criteria' and TABLE_HEAD.match(s):
+                close()
+                state = 'table'
+            elif state == 'table' and TABLE_ROW.match(s):
+                row = TABLE_ROW.match(s)
+                cur['bullets'].append(f'• {row[1]} – {row[2]}')
             elif s.startswith('•') or s == 'Etc.':
                 close()
                 state = 'bullets'
@@ -411,6 +482,8 @@ def criteria_for(part, grid, sentences=False):
     the scheme's criteria, examples and notes are the first one's guidance. A part that finishes sentences from a
     box on a grid (2023 Q13(a) "2Mx4") labels each answer with the scheme's own finished sentence, so the student
     knows which mark is for which; the sentences then leave the guidance."""
+    if grid.get('tops'):
+        return rows_criteria(part, grid)
     labels = [grid['head']] * part['times']
     if sentences:
         labels = [re.sub(r'^•\s*', '', b) for b in part['bullets']]
@@ -426,6 +499,28 @@ def criteria_for(part, grid, sentences=False):
         out.append({'id': f'{base}-{n}' if part['times'] > 1 else base, 'label': labels[n - 1], 'maxMarks': part['marks'],
                     'permittedMarks': list(range(part['marks'] + 1)), 'guidance': guidance if n == 1 else [],
                     'bands': [dict(b, guidance=list(b['guidance'])) for b in bands]})
+    return out
+
+
+def skills(grid):
+    # The skill row names one skill for each row of marks: "Use of skill(s) – identify + account of a reason".
+    names = re.split(r'\s*\+\s*', re.split(r'\s+[–-]\s+', grid['rows'][1], maxsplit=1)[1])
+    if len(names) != len(grid['tops']):
+        raise ValueError(f'grid {grid["head"][:40]!r}: {len(grid["tops"])} rows of marks, skills {names}')
+    return names
+
+
+def rows_criteria(part, grid):
+    """A grid with a row of marks for each skill (2022 Q2(a), "10 + 16 marks"): one criterion for each row, named
+    by the skill the skill row gives in the same order, with that row's marks in the grid's bands."""
+    guidance = [g for g in [part['criteriaHead'], part['criteria']] + part['bullets'] + part['notes'] + [grid['rows'][1]] if g]
+    base = (part['letter'] + '-' if part['letter'] else '') + slug(grid['head'], 4)
+    out = []
+    for n, (name, top) in enumerate(zip(skills(grid), grid['tops']), start=1):
+        bands = [{'label': col['label'], 'marks': col['marksRows'][n - 1], 'guidance': band_lines(col)}
+                 for col in grid['cols'] if col['marksRows'][n - 1] is not None]
+        out.append({'id': f'{base}-{n}', 'label': name[0].upper() + name[1:], 'maxMarks': top,
+                    'permittedMarks': list(range(top + 1)), 'guidance': guidance if n == 1 else [], 'bands': bands})
     return out
 
 
@@ -459,6 +554,10 @@ def practice(spec, used):
         notes.append('The scheme marks each part by impression on its own grid'
                      + (', ' + ' and '.join(twice) + ' once each' if twice else '')
                      + ': place each answer in one band of its grid. ' + PRACTICE_TAIL)
+    elif graded and graded[0][1].get('tops'):
+        g = graded[0][1]
+        notes.append(PRACTICE_ROWS.format(n=NUMBER[len(g['tops'])], skill=g['rows'][1],
+                                          marks=' and '.join(f'{t} marks' for t in g['tops'])))
     elif graded and spec.get('sentences'):
         notes.append(PRACTICE_SENTENCES)
     elif graded:
@@ -481,7 +580,7 @@ def build(year):
     with fitz.open(scheme_pdf(year)) as doc:
         for p in parts:
             # The heading's words in order ("Question 5 (b)", "Question 1b", "Question 9"), its marks wherever they sit.
-            want = re.match(r'(Question \d+\s*(?:\(?[a-z]\)?)?)\s+\d+\s*marks', p['head'], re.I)[1].split()
+            want = re.match(r'(Question \d+\s*(?:\(?[a-z]\)?)?)\s+\d+(?:\s*\+\s*\d+)?\s*marks', p['head'], re.I)[1].split()
             ws = [w[4] for w in doc[p['page'] - 1].get_text('words')]
             ys = [w[1] for w in doc[p['page'] - 1].get_text('words')]
             hits = [ys[i] for i in range(len(ws) - len(want) + 1) if ws[i:i + len(want)] == want
@@ -501,9 +600,18 @@ def build(year):
         if before and (g['top'] != before[-1]['marks']
                        or (g['times'] != before[-1]['times'] and (g['counted'] or before[-1]['times'] == 1))):
             refusals.append(f'part {owner}: grid marks {g["top"]} x {g["times"]}, heading {before[-1]["head"]}')
-        covered = sorted(m for c in g['cols'] if c['marks'] for m in c['marks'])
-        if covered != list(range(g['top'] + 1)):
-            refusals.append(f'part {owner}: grid bands cover {covered}')
+        if before and g.get('tops') and g['tops'] != before[-1].get('rowMarks'):
+            refusals.append(f'part {owner}: grid rows of marks {g["tops"]}, heading {before[-1]["head"]}')
+        for r, top in enumerate(g.get('tops') or [g['top']]):
+            covered = sorted(m for c in g['cols'] for m in (c['marksRows'][r] if 'marksRows' in c else c['marks']) or [])
+            if covered != list(range(top + 1)):
+                refusals.append(f'part {owner}: grid bands cover {covered}')
+        if g.get('hung'):
+            # A row read across lost numbers must read as the scheme's other grids of the same marks print theirs.
+            mine = [c['marks'] for c in g['cols']]
+            others = [[c['marks'] for c in o['cols']] for o in gs if o is not g and o['top'] == g['top'] and not o.get('hung')]
+            if not others or any(o != mine for o in others):
+                refusals.append(f'part {owner}: grid marks read as {mine}, the other {g["top"]}-mark grids {others}')
     known = set(topics())
     cards, seen, used_parts, per_q = [], [], [], {}
     for spec in sit['cards']:

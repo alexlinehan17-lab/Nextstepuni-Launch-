@@ -37,6 +37,7 @@ const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2025: { cards: 30, questions: [22, 27, 24, 24, 23, 15, 25, 19, 35, 26, 22, 15, 15, 33, 35] },
   2024: { cards: 31, questions: [8, 20, 35, 16, 41, 24, 32, 20, 8, 36, 20, 23, 41, 16, 20] },
   2023: { cards: 27, questions: [18, 40, 27, 15, 20, 15, 57, 15, 19, 14, 10, 25, 23, 24, 38] },
+  2022: { cards: 24, questions: [14, 44, 10, 30, 22, 30, 34, 24, 8, 24, 24, 32, 14, 14, 36] },
 };
 
 describe('Junior Cycle Religious Education deck', () => {
@@ -81,7 +82,8 @@ describe('Junior Cycle Religious Education deck', () => {
     const matching = authored.flatMap(card => (card.rows ?? []).filter(row => row.kind === 'anyN').map(row => ({ card, row })));
     expect(matching.map(({ card }) => card.id.replace('jc-religious-education-', ''))).toEqual(
       ['2026-cl-q2-a', '2026-cl-q5-a', '2026-cl-q7-a', '2026-cl-q9-a',
-        '2025-cl-q11-a', '2025-cl-q4-a', '2025-cl-q7-a', '2025-cl-q9-a', '2024-cl-q8-a']);
+        '2025-cl-q11-a', '2025-cl-q4-a', '2025-cl-q7-a', '2025-cl-q9-a', '2024-cl-q8-a',
+        '2022-cl-q10-b', '2022-cl-q3', '2022-cl-q4-a', '2022-cl-q7-a', '2022-cl-q8-a']);
     for (const { card, row } of matching) {
       expect(row.group!.claimMax * row.group!.perOption, card.id).toBe(row.marks);
       expect(row.group!.options.length, card.id).toBe(5);
@@ -129,6 +131,23 @@ describe('Junior Cycle Religious Education deck', () => {
     }
     // Question 5's grid prints "10 marks" under "20 marks (10 marks x2)": it is used once for each answer.
     expect(criteria('q5').map(c => c.maxMarks)).toEqual([10, 10]);
+  });
+
+  // 2022, the first sitting, prints two grid layouts no later year uses. Question 2(a) ("10 + 16 marks") is one grid
+  // with two rows of marks under the same bands, one row for each skill it names ("identify + account of a reason").
+  // Question 1's marks row prints each band's top with a hanging dash ("14 −", "− 12 −"): each band runs down to the
+  // next one, as the scheme's other seven 14-mark grids that year print in full.
+  it('2022 Question 2(a) is marked on two rows of one grid, and Question 1 reads as the other 14-mark grids', () => {
+    const card = (id: string) => authored.find(c => c.id === `jc-religious-education-2022-cl-${id}`)!;
+    const q2a = card('q2-a').rubric!.criteria as (Criterion & { label: string })[];
+    expect(q2a.map(c => [c.label, c.maxMarks])).toEqual([['Identify', 10], ['Account of a reason', 16]]);
+    expect(q2a.map(c => c.bands.map(b => b.marks[0]))).toEqual([[9, 7, 6, 4, 3, 2, 0], [14, 12, 9, 7, 4, 2, 0]]);
+    expect(card('q2-a').rubric!.practiceNotes!.at(-1)).toContain('two rows of marks, 10 marks and 16 marks');
+    const bands = (id: string) => card(id).rubric!.criteria[0].bands.map(b => b.marks);
+    expect(bands('q1')).toEqual([[13, 14], [11, 12], [8, 9, 10], [7], [4, 5, 6], [3], [0, 1, 2]]);
+    expect(bands('q1')).toEqual(bands('q13'));
+    // Question 9 finishes four sentences from a box at 2 marks each; the paper's worked example earns nothing.
+    expect(card('q9').rows!.map(row => [row.kind, row.marks])).toEqual([['point', 2], ['point', 2], ['point', 2], ['point', 2]]);
   });
 
   // 2024 prints a matching part's answers inside its criteria ("i.e. A − ... to ...; B − ..."), and Question 13(b)'s
