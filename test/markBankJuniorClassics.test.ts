@@ -167,6 +167,18 @@ describe('Junior Cycle Classics deck', () => {
     expect(card.practiceNotes?.[1]).toMatch(/hypocaust.*Roman aqueduct.*General Post Office building in Dublin/);
   });
 
+  // The papers' text layers type a few words with a look-alike letter from the other alphabet ("Ηow" with a Greek
+  // eta, 2024 Q28(a)(iii); "ἐλαβoν" with a Latin o, 2022 Q29). In print they read right; on a card the wrong letter
+  // breaks search and the student's own typing. No word on a card mixes the two (desk, 23 Dec).
+  it('no word on a card mixes the Latin and Greek alphabets', () => {
+    const mixed = authored.flatMap(card => (JSON.stringify(card).normalize('NFC').replace(/\\n/g, ' ').match(/[\p{L}\p{M}]+/gu) ?? [])
+      .filter(word => /[A-Za-z]/.test(word) && /[\u0370-\u03ff\u1f00-\u1fff]/.test(word))
+      .map(word => `${card.id} ${word}`));
+    expect(mixed).toEqual([]);
+    const card = authored.find(c => c.id === 'jc-classics-2024-cl-q28-a-iii')!;
+    expect(card.questionText).toBe('How did the men react to what they saw?');
+  });
+
   // A scheme layout label ("Name:", "Description:") heads the points under it; left at the end of a note it labels
   // nothing (desk, 23 Dec: 2024 Q4(e) and Q6(b)(ii) ended in a lone "Name:").
   it('no scheme note ends in a label with nothing after it', () => {

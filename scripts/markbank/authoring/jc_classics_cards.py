@@ -64,10 +64,51 @@ ASKS = re.compile(r'(\([a-z]+\) )?(State|Describe|Discuss|Explain|Name|Outline|S
 TICK = '\uf0fc'    # the scheme font's tick, a private-use letter
 
 
+# Letters the two alphabets print alike. The papers' text layers type a few words with one of them from the wrong
+# alphabet: "Ηow" opens with a Greek capital eta (2024 Q28(a)(iii)), "ἐλαβoν" has a Latin o (2022 Q29), and
+# "ἐγκυμoν", "Αsklepios" (2025) and "σεαuτον" (2026) sit in passages shown as pictures. In print they read right.
+LATIN_FOR = dict(zip('ΑΒΕΖΗΙΚΜΝΟΡΤΥΧου', 'ABEZHIKMNOPTYXou'))
+GREEK_FOR = {latin: greek for greek, latin in LATIN_FOR.items()}
+GREEK_LETTER = re.compile(r'[\u0370-\u03ff\u1f00-\u1fff]')
+LATIN_LETTER = re.compile(r'[A-Za-z]')
+
+
+def mixes_alphabets(word):
+    return bool(GREEK_LETTER.search(word) and LATIN_LETTER.search(word))
+
+
+def one_alphabet(text):
+    """Each word that mixes the two alphabets, its look-alike letters put in the alphabet of its other letters
+    ("Ηow" -> "How", "ἐλαβoν" -> "ἐλαβον"); a word whose other letters do not decide is left as it is."""
+    def mend(m):
+        word = m.group()
+        if not mixes_alphabets(word):
+            return word
+        greek = sum(1 for c in word if GREEK_LETTER.match(c) and c not in LATIN_FOR)
+        latin = sum(1 for c in word if LATIN_LETTER.match(c) and c not in GREEK_FOR)
+        if greek == latin:
+            return word
+        swap = GREEK_FOR if greek > latin else LATIN_FOR
+        return ''.join(swap.get(c, c) for c in word)
+    return re.sub(r'\w+', mend, unicodedata.normalize('NFC', text))
+
+
+def strings(value):
+    """Every string in a card, its rows and its sources, one by one."""
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for v in value.values():
+            yield from strings(v)
+    elif isinstance(value, list):
+        for v in value:
+            yield from strings(v)
+
+
 def norm(text):
     """Letters and figures only, in one form on both sides: Latin, Greek (U+0370-03FF and U+1F00-1FFF, the letters
-    with breathings and accents) and a tick."""
-    text = unicodedata.normalize('NFC', text.replace(TICK, '✓')).lower()
+    with breathings and accents) and a tick. A word typed in two alphabets is read in one (one_alphabet)."""
+    text = one_alphabet(unicodedata.normalize('NFC', text.replace(TICK, '✓'))).lower()
     return re.sub(r'[^a-z0-9Ā-ſͰ-Ͽἀ-῾✓]+', '', text)
 
 
@@ -357,6 +398,7 @@ def build(year):
             qtext = leaf[(q, parts[0] if parts else '')]['text']
         else:
             qtext = '\n'.join(f'({p.split("-")[-1]}) ' + leaf[(q, p)]['text'] for p in parts)
+        qtext = one_alphabet(qtext)
         # A card's introduction: its question's own opening lines, unless the card says otherwise (an opening that
         # points at a picture the card does not show). The section's rubric is not the question's and stays off.
         section = sections[q]
@@ -408,6 +450,10 @@ def build(year):
         if len(parts) > 1:
             gates += ['wording-join', 'parts-joined']
         card['qa'] = {'gates': gates, 'humanReviewedBy': 'agent-verified', 'humanReviewedAt': sit['reviewedAt']}
+        mixed = sorted({w for text in strings(card) for w in re.findall(r'\w+', unicodedata.normalize('NFC', text))
+                        if mixes_alphabets(w)})
+        if mixed:
+            refusals.append(f'{cid}: a word typed in two alphabets: {", ".join(mixed)}')
         cards.append(card)
     listed = {int(q) for q in sit['questions']}
     missing = sorted(k for k in set(leaf) - set(seen) if k[0] in listed)
