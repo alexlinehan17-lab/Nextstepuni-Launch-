@@ -98,7 +98,7 @@ export const corpusSubjectFor = (subjectId, questionRef) =>
     : subjectId);
 
 /** Subjects whose papers are authored in Irish: their sittings are the Irish-version ('iv') index entries. */
-const IRISH_VERSION = new Set(['irish', 'jc-irish']);
+const IRISH_VERSION = new Set(['irish', 'jc-irish', 'jc-irish-t1']);
 
 /** The sitting of one subject, year and level in its authored paper language.
  *  Given a paper file id, the entry that holds that paper (a deferred sitting

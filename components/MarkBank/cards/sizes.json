@@ -247,5 +247,9 @@
  },
  "jc-italian": {
   "common": 137
+ },
+ "jc-irish-t1": {
+  "higher": 15,
+  "ordinary": 18
  }
 }

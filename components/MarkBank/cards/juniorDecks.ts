@@ -38,6 +38,10 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
     higher: () => import('./jc-irish/higher'),
     ordinary: () => import('./jc-irish/ordinary'),
   },
+  'jc-irish-t1': {
+    higher: () => import('./jc-irish-t1/higher'),
+    ordinary: () => import('./jc-irish-t1/ordinary'),
+  },
   'jc-italian': {
     common: () => import('./jc-italian/common'),
   },

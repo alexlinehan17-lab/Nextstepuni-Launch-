@@ -195,6 +195,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-irish',
     blocked: new Set(),
   },
+  'jc-irish-t1': {
+    title: 'Junior Cycle Irish T1',
+    specVersion: 'jc-irish-t1-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Irish T1 specification, in Irish.\n * Higher and Ordinary each sit one paper (T1, code 083); the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-irish-t1',
+    blocked: new Set(),
+  },
   'jc-german': {
     title: 'Junior Cycle German',
     specVersion: 'jc-german-specification',
@@ -935,7 +942,7 @@ function historyEssayFault(c, scheme) {
 // Junior Cycle English joins for the parts its scheme marks by level of
 // answering (bands of marks against printed descriptors); its tick-box and
 // point marks are ordinary point rows. Groundwork lane, 15 Dec 2026.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian']);
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-irish-t1', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -958,7 +965,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish or Junior Cycle Italian marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle Irish T1, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish or Junior Cycle Italian marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
