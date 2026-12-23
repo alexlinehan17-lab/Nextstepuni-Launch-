@@ -19,9 +19,9 @@
  * to 2026), French, German, Spanish and Italian (2022 to 2026, listening still
  * to come in all four), Geography, Graphics, Engineering and Religious
  * Education (2022 to 2026), Music (2022 to 2026, listening still to come),
- * Wood Technology (2022 to 2026).
+ * Wood Technology and Applied Technology (2022 to 2026).
  */
-export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-geography', 'jc-graphics', 'jc-engineering', 'jc-religious-education', 'jc-music', 'jc-wood-technology'];
+export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-geography', 'jc-graphics', 'jc-engineering', 'jc-religious-education', 'jc-music', 'jc-wood-technology', 'jc-applied-technology'];
 
 /**
  * Released subjects whose listening questions are still to come, with how many
