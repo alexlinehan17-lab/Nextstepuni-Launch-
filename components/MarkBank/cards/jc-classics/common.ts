@@ -8778,7 +8778,7 @@ export const CARDS: SecCard[] = [
                 "kind": "source-text",
                 "displayInline": true,
                 "label": "Sentences",
-                "title": "The two sentences of part (b), with the words in bold and the three descriptions offered for each",
+                "title": "The two sentences of part (b)",
                 "pages": [
                       34
                 ],
@@ -8787,18 +8787,18 @@ export const CARDS: SecCard[] = [
                             "p": 34,
                             "r": [
                                   0.134,
-                                  0.184,
+                                  0.181,
                                   0.793,
-                                  0.295
+                                  0.21
                             ]
                       },
                       {
                             "p": 34,
                             "r": [
                                   0.134,
-                                  0.315,
-                                  0.648,
-                                  0.43
+                                  0.311,
+                                  0.793,
+                                  0.341
                             ]
                       }
                 ],

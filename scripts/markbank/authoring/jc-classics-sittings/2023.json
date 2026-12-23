@@ -489,6 +489,32 @@
      ],
      "inline": true
     },
+    "sent20c": {
+     "kind": "source-text",
+     "label": "Sentences",
+     "title": "The two sentences of part (b)",
+     "boxes": [
+      [
+       34,
+       [
+        80,
+        152,
+        472,
+        177
+       ]
+      ],
+      [
+       34,
+       [
+        80,
+        262,
+        472,
+        287
+       ]
+      ]
+     ],
+     "inline": true
+    },
     "gloss20b": {
      "kind": "source-text",
      "label": "Glossary",
@@ -2886,7 +2912,7 @@
    ],
    "sources": [
     "passage20",
-    "sent20b",
+    "sent20c",
     "gloss20b"
    ],
    "schemePages": [
