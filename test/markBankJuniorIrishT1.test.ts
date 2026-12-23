@@ -23,6 +23,7 @@ const byId = (id: string) => all.find(card => card.id === id)!;
 // Per sitting: the cards at each level and the marks each Roinn B question prints on the paper (225 Higher, 210
 // Ordinary; Roinn A's 45 and 60 wait for the recordings).
 const SITTINGS = {
+  2025: { higher: 14, ordinary: 18, hlMarks: { 4: 65, 5: 25, 6: 10, 7: 40, 8: 50, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 35, 6: 15, 7: 25, 8: 65, 9: 20, 10: 30 } },
   2026: { higher: 15, ordinary: 18, hlMarks: { 4: 65, 5: 25, 6: 10, 7: 40, 8: 50, 9: 10, 10: 25 }, olMarks: { 4: 20, 5: 35, 6: 15, 7: 25, 8: 65, 9: 20, 10: 30 } },
 } as const;
 
@@ -63,6 +64,13 @@ describe('Junior Cycle Irish T1', () => {
     // Ordinary Q5: (c) and (d) are about the text named in (a) and (b).
     expect(byId('jc-irish-t1-2026-ol-q5-abcd').questionRef).toBe('2026 OL Q5(a)–(d)');
     expect(all.some(card => /^jc-irish-t1-2026-ol-q5-[abcd]$/.test(card.id))).toBe(false);
+    // 2025 Higher Q5 and Q10: (a) and (b) are about the one poem or song, and the one short story, named once.
+    expect(byId('jc-irish-t1-2025-hl-q5-ab').questionRef).toBe('2025 HL Q5(a)–(b)');
+    expect(byId('jc-irish-t1-2025-hl-q10-ab').questionRef).toBe('2025 HL Q10(a)–(b)');
+    expect(all.some(card => /^jc-irish-t1-2025-hl-q(5|10)-[ab]$/.test(card.id))).toBe(false);
+    // 2025 Ordinary Q5: (a) and (b) name the text, (c) its character, (d) and (e) are about them.
+    expect(byId('jc-irish-t1-2025-ol-q5-abcde').questionRef).toBe('2025 OL Q5(a)–(e)');
+    expect(all.some(card => /^jc-irish-t1-2025-ol-q5-[abcde]$/.test(card.id))).toBe(false);
   });
 
   it('marks every grid in whole marks from 0 to its maximum, the criteria adding to the card', () => {
@@ -80,6 +88,10 @@ describe('Junior Cycle Irish T1', () => {
     }
     // The grids whose lowest printed band starts above 0 (BANDS_FROM_LOWEST, as for T2).
     expect(lowest).toEqual({
+      'jc-irish-t1-2025-hl-q6-b fath': 2,
+      'jc-irish-t1-2025-hl-q8 riomhphost': 10,
+      'jc-irish-t1-2025-hl-q10-ab b-fath': 1,
+      'jc-irish-t1-2025-ol-q5-abcde d': 5,
       'jc-irish-t1-2026-hl-q4-d miniu': 1,
       'jc-irish-t1-2026-hl-q4-g miniu': 1,
       'jc-irish-t1-2026-hl-q8 moladh': 10,
@@ -95,6 +107,8 @@ describe('Junior Cycle Irish T1', () => {
   it('carries the prescribed-text deduction on exactly the cards the Aguisín names', () => {
     const named = all.filter(card => JSON.stringify(card.rubric ?? {}).includes('Imlitir 0015/2023')).map(card => card.id);
     expect(named.sort()).toEqual([
+      'jc-irish-t1-2025-hl-q10-ab', 'jc-irish-t1-2025-hl-q5-ab', 'jc-irish-t1-2025-hl-q8',
+      'jc-irish-t1-2025-ol-q10', 'jc-irish-t1-2025-ol-q5-abcde',
       'jc-irish-t1-2026-hl-q10-a', 'jc-irish-t1-2026-hl-q5-a', 'jc-irish-t1-2026-hl-q8',
       'jc-irish-t1-2026-ol-q10', 'jc-irish-t1-2026-ol-q5-abcd',
     ]);
@@ -105,13 +119,20 @@ describe('Junior Cycle Irish T1', () => {
     expect(rows('jc-irish-t1-2026-hl-q6-a')).toEqual(['bhfód', 'Is', 'tíre', 'D’fhreastail', 'Bíonn']);
     expect(rows('jc-irish-t1-2026-ol-q9-a')).toEqual(['i', 'Bhain', 'bhliain', 'mó', 'Éirinn']);
     expect(rows('jc-irish-t1-2026-ol-q4-a')).toEqual(['Fíor', 'Fíor', 'Fíor', 'Bréagach', 'Bréagach']);
+    expect(rows('jc-irish-t1-2025-hl-q6-a')).toEqual(['Éireannach', 'Tógann', 'múineann', 'Chiarraí', 'd’oibrigh']);
+    expect(rows('jc-irish-t1-2025-ol-q9-a')).toEqual(['áit', 'bhí', 'Cluichí', 'chapall', 'dó']);
+    expect(rows('jc-irish-t1-2025-ol-q4-a')).toEqual(['Fíor', 'Fíor', 'Fíor', 'Fíor', 'Bréagach']);
     expect(byId('jc-irish-t1-2026-ol-q8-a').questionChoices).toEqual(['Anuraidh', 'Le linn ré an Ghorta Mhóir', 'Sa bhliain 2007']);
+    expect(byId('jc-irish-t1-2025-ol-q8-a').questionChoices).toEqual(['Sa bhliain 2025', 'Thart ar dheich mbliana ó shin', 'Anuraidh']);
   });
 
   it('prints in the question every statement or sentence a tick or circle answer is about', () => {
     // A row's note names the printed statement it marks; the student must see that statement before the reveal.
     const ticks = all.filter(card => ((card.rows ?? []) as { contextNote?: string }[]).some(row => /^(\(\w+\)|\d+\.) /.test(row.contextNote ?? '')));
-    expect(ticks.map(card => card.id).sort()).toEqual(['jc-irish-t1-2026-hl-q4-a', 'jc-irish-t1-2026-hl-q6-a', 'jc-irish-t1-2026-ol-q4-a', 'jc-irish-t1-2026-ol-q9-a']);
+    expect(ticks.map(card => card.id).sort()).toEqual([
+      'jc-irish-t1-2025-hl-q4-a', 'jc-irish-t1-2025-hl-q6-a', 'jc-irish-t1-2025-ol-q4-a', 'jc-irish-t1-2025-ol-q9-a',
+      'jc-irish-t1-2026-hl-q4-a', 'jc-irish-t1-2026-hl-q6-a', 'jc-irish-t1-2026-ol-q4-a', 'jc-irish-t1-2026-ol-q9-a',
+    ]);
     for (const card of ticks) {
       for (const row of card.rows as { contextNote?: string }[]) {
         if (row.contextNote) expect(card.questionText, card.id).toContain(row.contextNote);
@@ -120,7 +141,7 @@ describe('Junior Cycle Irish T1', () => {
   });
 
   it('draws on the card the picture a question asks about', () => {
-    expect(Object.keys(PICTURES.cards)).toEqual(['jc-irish-t1-2026-hl-q8']);
+    expect(Object.keys(PICTURES.cards)).toEqual(['jc-irish-t1-2025-hl-q8', 'jc-irish-t1-2026-hl-q8']);
     expect(PICTURES.cuts).toEqual([]);
   });
 
