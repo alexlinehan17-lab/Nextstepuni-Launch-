@@ -1,7 +1,7 @@
 {
  "attached": {
   "missing": {},
-  "sources": 56744
+  "sources": 57082
  },
  "cuts": {
   "checked": 5690,
@@ -10,7 +10,7 @@
  "files": {
   "accounting": "5b10cdbb9cccdecf",
   "agricultural-science": "d64188e915f52725",
-  "ancient-greek": "c9f2567ccd284f82",
+  "ancient-greek": "f44300c66f30c324",
   "applied-maths": "e66c5cdef481ffc0",
   "art": "069530625a89b5e4",
   "biology": "fdd063efac04f08a",
@@ -30,6 +30,7 @@
   "italian": "7dc4b8c318fd7375",
   "japanese": "ec32f166027fd8ed",
   "jc-applied-technology": "8c8647bfbf40fdad",
+  "jc-classics": "ae9a0c94f9ed7d29",
   "jc-engineering": "fc24b35c29d62782",
   "jc-english": "ed3e44b8aa58dc1d",
   "jc-geography": "06f7a6c9ac5c79d0",
@@ -41,7 +42,7 @@
   "jc-jewish-studies": "c7130057cd26db37",
   "jc-religious-education": "a83a43e6fa329bdb",
   "jc-wood-technology": "e602b186008c6749",
-  "latin": "6e4193c71d104f9b",
+  "latin": "1d5a221bfeb12a14",
   "lcvp": "2dbb22451f89d34f",
   "lithuanian": "2e4806653efecf05",
   "mandarin-chinese": "0bd127a7c25918f0",
