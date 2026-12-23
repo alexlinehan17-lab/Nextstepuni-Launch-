@@ -52,6 +52,41 @@ describe('an any-N menu states its price in good English', () => {
     expect(anyNHeading({ claimMax: 2, perOption: 3, options: ['a', 'b', 'c', 'd'], optionMarks: [3, 3, 3, 1] })).toBe('Any 2 of these — each at its own marks');
   });
 
+  test('steps that hold a 0 state what each number of right answers comes to', () => {
+    const options = (n: number) => Array.from({ length: n }, (_, index) => `option ${index + 1}`);
+    // Junior Cycle Italian 2023 Q14(c)(ii) read "All 7 of these — 4 then 0 then 0 then 0 then 1 then 1 then 4 marks".
+    expect(anyNHeading({ claimMax: 7, perOption: 1, perOptionSteps: [4, 0, 0, 0, 1, 1, 4], options: options(7) }))
+      .toBe('All 7 of these — 4 marks for 1 to 4, 5 for 5, 6 for 6, 10 for all 7');
+    expect(anyNHeading({ claimMax: 5, perOption: 2, perOptionSteps: [4, 0, 2, 2, 2], options: options(5) }))
+      .toBe('All 5 of these — 4 marks for 1 or 2, 6 for 3, 8 for 4, 10 for all 5');
+    expect(anyNHeading({ claimMax: 7, perOption: 2, perOptionSteps: [4, 0, 2, 0, 3, 0, 2], options: options(7) }))
+      .toBe('All 7 of these — 4 marks for 1 or 2, 6 for 3 or 4, 9 for 5 or 6, 11 for all 7');
+    // All or nothing: Leaving Cert Spanish 2015 Higher Section L Q3(d) read "Any 3 of these — 0 then 0 then 3 marks".
+    expect(anyNHeading({ claimMax: 3, perOption: 0, perOptionSteps: [0, 0, 3], options: options(4) }))
+      .toBe('Any 3 of these — 3 marks for 3');
+    expect(anyNHeading({ claimMax: 3, perOption: 0, perOptionSteps: [0, 0, 3], options: options(3) }))
+      .toBe('All 3 of these — 3 marks for all 3');
+    expect(anyNHeading({ claimMax: 2, perOption: 0, perOptionSteps: [0, 2], options: options(2) }))
+      .toBe('All 2 of these — 2 marks for both');
+    expect(anyNHeading({ claimMax: 2, perOption: 0, perOptionSteps: [0, 1], options: options(3) }))
+      .toBe('Any 2 of these — 1 mark for 2');
+    // A 0 at the end, and steps past what the menu asks for, which do not count.
+    expect(anyNHeading({ claimMax: 3, perOption: 2, perOptionSteps: [4, 2, 0], options: options(3) }))
+      .toBe('All 3 of these — 4 marks for 1, 6 for 2 or 3');
+    expect(anyNHeading({ claimMax: 2, perOption: 2, perOptionSteps: [3, 2, 0], options: options(4) }))
+      .toBe('Any 2 of these — 3 then 2 marks');
+  });
+
+  test('steps with no 0 keep the line they had, and so does a menu worth nothing', () => {
+    expect(anyNHeading({ claimMax: 4, perOption: 2, perOptionSteps: [2, 2, 2, 6], options: ['a', 'b', 'c', 'd'] }))
+      .toBe('All 4 of these — 2 then 2 then 2 then 6 marks');
+    expect(anyNHeading({ claimMax: 3, perOption: 4, perOptionSteps: [4, 3, 3], options: ['a', 'b', 'c', 'd'] }))
+      .toBe('Any 3 of these — 4 then 3 then 3 marks');
+    expect(anyNHeading({ claimMax: 2, perOption: 0, perOptionSteps: [0, 0], options: ['a', 'b', 'c'] }))
+      .toBe('Any 2 of these — 0 then 0 marks');
+    expect(anyNHeading({ claimMax: 1, perOption: 0, perOptionSteps: [0], options: ['a', 'b'] })).toBe('One of these — 0 marks');
+  });
+
   test('a menu priced only as a whole states the choice alone', () => {
     expect(anyNHeading({ claimMax: 2, options: ['a', 'b', 'c'] } as never)).toBe('Any 2 of these');
   });

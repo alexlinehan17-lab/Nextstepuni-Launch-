@@ -16,9 +16,10 @@
  * the desk has reviewed it. Mathematics (2022 to 2026), English (2017 to 2026),
  * History (2022 to 2026), Irish (2022 to 2026, its listening still to come),
  * Home Economics (2022 to 2026), Science (2019 to 2026), Business Studies (2019
- * to 2026), French and German (2022 to 2026, listening still to come in both).
+ * to 2026), French, German, Spanish and Italian (2022 to 2026, listening still
+ * to come in all four).
  */
-export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german'];
+export const JUNIOR_RELEASED_SUBJECT_IDS: readonly string[] = ['jc-mathematics', 'jc-english', 'jc-history', 'jc-irish', 'jc-home-economics', 'jc-science', 'jc-business-studies', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian'];
 
 /**
  * Released subjects whose listening questions are still to come, with how many
@@ -33,6 +34,8 @@ export const JUNIOR_LISTENING_TO_COME: Readonly<Record<string, { parts: number; 
   'jc-irish': { parts: 122, topicIds: ['jc-irish-0-0'] },
   'jc-french': { parts: 140, topicIds: ['jc-french-0-0', 'jc-french-0-1', 'jc-french-0-2', 'jc-french-0-3'] },
   'jc-german': { parts: 165, topicIds: ['jc-german-0-0', 'jc-german-0-1', 'jc-german-0-2', 'jc-german-0-3'] },
+  'jc-spanish': { parts: 161, topicIds: ['jc-spanish-0-0', 'jc-spanish-0-1', 'jc-spanish-0-2', 'jc-spanish-0-3'] },
+  'jc-italian': { parts: 155, topicIds: ['jc-italian-0-0', 'jc-italian-0-1', 'jc-italian-0-2', 'jc-italian-0-3'] },
 };
 
 /** Whether a Topic Atlas topic is one of a released subject's listening topics, still to come. */

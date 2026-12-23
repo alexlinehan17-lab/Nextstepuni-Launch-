@@ -3171,6 +3171,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Business Studies 2024 Common Level — © State Examinations Commission.",
     id: "jc-business-studies-2024-cl-q17-c-iii", topicId: "jc-business-studies-1-8", conceptId: "jc-business-studies-iii-recommend-other-methods-promotion-clean",
     section: "Q17", questionRef: "2024 CL Q17(c)(iii)",
+    stem: "Clean Cosmetics Ltd is considering various promotional methods to market its products. They have decided to advertise on social media.",
     questionText: "(iii) Recommend two other methods of promotion that Clean Cosmetics Ltd could use to market its products. Give a reason for each recommendation.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 8,
     rows: [
