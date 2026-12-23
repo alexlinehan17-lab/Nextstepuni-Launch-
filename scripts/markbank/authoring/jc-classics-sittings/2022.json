@@ -1,0 +1,1156 @@
+{
+ "year": 2022,
+ "reviewedAt": "2026-12-23",
+ "rubric": {
+  "A": [
+   "All candidates must answer Section A (Myth and Daily Life).",
+   "Candidates must answer all of the questions in the two sections they attempt."
+  ],
+  "B": [
+   "Candidates must choose one of Section B (The World of Achilles, Rome) or Section C (Latin) or Section D (Ancient Greek).",
+   "Candidates must answer all of the questions in the two sections they attempt.",
+   "Section B: The World of Achilles, Rome"
+  ],
+  "C": [
+   "Candidates must choose one of Section B (The World of Achilles, Rome) or Section C (Latin) or Section D (Ancient Greek).",
+   "Candidates must answer all of the questions in the two sections they attempt.",
+   "Section C: Classical Languages - Latin"
+  ],
+  "D": [
+   "Candidates must choose one of Section B (The World of Achilles, Rome) or Section C (Latin) or Section D (Ancient Greek).",
+   "Candidates must answer all of the questions in the two sections they attempt.",
+   "Section D: Classical Languages - Ancient Greek"
+  ]
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {}
+  },
+  "2": {
+   "schemeTotal": 20,
+   "intro": [],
+   "sources": {}
+  },
+  "3": {
+   "schemeTotal": 49,
+   "intro": [
+    "Read the following passage based on the myth of Jason and the Golden Fleece. Answer the questions that follow."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "The myth of Jason and the Golden Fleece",
+     "boxes": [
+      [
+       4,
+       [
+        54,
+        603,
+        545,
+        717
+       ]
+      ],
+      [
+       5,
+       [
+        54,
+        55,
+        545,
+        255
+       ]
+      ]
+     ]
+    },
+    "image": {
+     "kind": "source-illustration",
+     "label": "Image",
+     "title": "A scene from the myth of Jason and the Golden Fleece",
+     "p": 6,
+     "box": [
+      164,
+      393,
+      428,
+      720
+     ]
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 15,
+   "intro": [],
+   "sources": {
+    "imageA": {
+     "kind": "source-illustration",
+     "label": "Image A",
+     "title": "Image A: a typical house in ancient Athens",
+     "p": 8,
+     "box": [
+      136,
+      400,
+      462,
+      685
+     ]
+    },
+    "imageB": {
+     "kind": "source-illustration",
+     "label": "Image B",
+     "title": "Image B: a typical house in ancient Rome",
+     "p": 9,
+     "box": [
+      115,
+      65,
+      492,
+      335
+     ]
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 15,
+   "intro": [
+    "The two primary sources below describe different aspects of a chariot race. Use them, along with the images labelled C and D, to answer the questions below."
+   ],
+   "sources": {
+    "extracts": {
+     "kind": "source-text",
+     "label": "Extracts A and B",
+     "title": "Extract A: the start of the race; Extract B: a collision between two chariots",
+     "p": 10,
+     "box": [
+      54,
+      127,
+      545,
+      368
+     ]
+    },
+    "imageC": {
+     "kind": "source-illustration",
+     "label": "Image C",
+     "title": "Image C: a chariot driver",
+     "p": 10,
+     "box": [
+      160,
+      369,
+      419,
+      525
+     ]
+    },
+    "imageD": {
+     "kind": "source-illustration",
+     "label": "Image D",
+     "title": "Image D: the Circus Maximus, with a red arrow",
+     "p": 10,
+     "box": [
+      118,
+      524,
+      455,
+      744
+     ]
+    }
+   }
+  },
+  "6": {
+   "schemeTotal": 40,
+   "intro": [],
+   "sources": {}
+  },
+  "7": {
+   "schemeTotal": 6,
+   "intro": [
+    "Image A shows a recently excavated thermopolium (small pub / restaurant) in Pompeii. Image B is an artist’s reconstruction of a similar small restaurant. You should use both images to help you answer the questions."
+   ],
+   "sources": {
+    "images": {
+     "kind": "source-illustration",
+     "label": "Images A and B",
+     "title": "Image A: an excavated thermopolium in Pompeii; Image B: an artist’s reconstruction of a small restaurant",
+     "p": 13,
+     "box": [
+      142,
+      126,
+      452,
+      545
+     ]
+    }
+   }
+  },
+  "8": {
+   "schemeTotal": 15,
+   "intro": [
+    "The passage below is taken from a book by Diodorus Siculus called History. It describes slaves working in a mine. Read the passage and then answer the questions which follow."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "Diodorus Siculus, History: slaves working in a mine",
+     "p": 14,
+     "box": [
+      54,
+      260,
+      545,
+      368
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    ""
+   ],
+   "text": [
+    "Write a short note on each of the gods / goddesses named below. Both the Greek and Roman names have been given."
+   ],
+   "sources": [],
+   "schemePages": [
+    3,
+    4
+   ],
+   "topic": "jc-classics-4-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Zeus (Greek), Jupiter (Roman) — god of sky/thunder/weather",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "Question 1: 20 marks (4x5). Five marks each.",
+      "god of… Ex. 2",
+      "2 marks: Accept any accurate answer, such as:",
+      "- god of sky/thunder/weather",
+      "- king of gods/Mt. Olympus",
+      "1 mark: Single word, i.e. ‘king’ or ‘gods’",
+      "0 mark: Omission or incorrect"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Zeus (Greek), Jupiter (Roman) — Three different points",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "Short Note Ex. 3",
+      "3 marks: Three different points, such as:",
+      "- elaboration/expansion of answer for ‘god of’",
+      "- any other role(s) from above list",
+      "- a family link (e.g. husband of Juno, brother of Poseidon)",
+      "- a moment from a myth (e.g. killing father, infidelity)",
+      "- an associated symbol (e.g. eagle, thunderbolt)",
+      "- commonly depicted as a bearded, older man",
+      "- an associated festival or sacred site (e.g. Olympics)",
+      "2 marks: Two different points or one point that has been expanded upon.",
+      "1 mark: A one word but accurate answer",
+      "0 mark: Omission or incorrect"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Poseidon (Greek), Neptune (Roman) — god of sea (or synonym) /horses/earthquakes",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "god of… Ex. 2",
+      "2 marks: Accept any accurate answer, such as:",
+      "- god of sea (or synonym) /horses/earthquakes",
+      "0 mark: Omission or incorrect"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Poseidon (Greek), Neptune (Roman) — Three different points",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "Short Note Ex. 3",
+      "3 marks: Three different points, such as:",
+      "- elaboration/expansion of answer for ‘god of’",
+      "- any other role(s) from above list",
+      "- a family link (e.g. brother of Zeus, father of Polyphemus)",
+      "- a moment from a myth (e.g. contest with Athena)",
+      "- an associated symbol (e.g. trident, bull)",
+      "- commonly depicted as a bearded, older man",
+      "- an associated festival or sacred site (e.g. Temple at Sounion)",
+      "2 marks: Two different points or one point that has been expanded upon.",
+      "1 mark: A one word but accurate answer",
+      "0 mark: Omission or incorrect"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Aphrodite (Greek), Venus (Roman) — goddess of love/sex/lust/beauty/desire/fertility",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "goddess of… Ex. 2",
+      "2 marks: Accept any accurate answer, such as:",
+      "- goddess of love/sex/lust/beauty/desire/fertility",
+      "0 mark: Omission or incorrect"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Aphrodite (Greek), Venus (Roman) — Three different points",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "Short Note Ex. 3",
+      "3 marks: Three different points, such as:",
+      "- elaboration/expansion of answer for ‘goddess of’",
+      "- any other role(s) from above list",
+      "- a family link (e.g. mother of Aeneas, wife of Hephaestus)",
+      "- a moment from a myth (e.g. Judgement of Paris)",
+      "- commonly depicted as a beautiful nude woman",
+      "- an associated festival or sacred site (e.g. Cyprus)",
+      "2 marks: Two different points or one point that has been expanded upon.",
+      "1 mark: A one word but accurate answer",
+      "0 mark: Omission or incorrect"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Hephaestus (Greek), Vulcan (Roman) — god of the forge/volcanoes/metalwork",
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "contextNote": [
+      "god of… Ex. 2",
+      "2 marks: Accept any accurate answer, such as:",
+      "- god of the forge/volcanoes/metalwork",
+      "- Blacksmith/ weapon-maker for the gods",
+      "1 mark: Single word, i.e. ‘blacksmith’",
+      "0 mark: Omission or incorrect"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Hephaestus (Greek), Vulcan (Roman) — Three different points",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "Short Note Ex. 3",
+      "3 marks: Three different points, such as:",
+      "- elaboration/expansion of answer for ‘god of’",
+      "- any other role(s) from above list",
+      "- a family link (e.g. husband of Aphrodite)",
+      "- a moment from a myth (e.g. made armour for Achilles)",
+      "- an associated symbol (e.g. anvil)",
+      "- commonly depicted as limping",
+      "- an associated festival or sacred site (e.g. Temple in Athenian Agora)",
+      "2 marks: Two different points or one point that has been expanded upon.",
+      "1 mark: A one word but accurate answer",
+      "0 mark: Omission or incorrect"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    ""
+   ],
+   "text": [
+    "Match each of the following expressions from classical mythology with its definition:",
+    "Achilles’ heel; Pandora’s box; Midas touch; Sword of Damocles; Herculean task."
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-10",
+   "matching": [
+    "Sword of Damocles",
+    "Achilles’ heel",
+    "Herculean task",
+    "Pandora’s box",
+    "Midas touch"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Something unpleasant hanging over you — Sword of Damocles",
+     "marks": 4,
+     "contextNote": [
+      "Question 2: 20 marks (5 x 4). Four marks for each correct match.",
+      "- Do not accept any attempt to supply a different answer.",
+      "- Where an answer is repeated accept only the correct version."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "A person’s weak point — Achilles’ heel",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "A job that is very difficult — Herculean task",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "Something that could lead to trouble — Pandora’s box",
+     "marks": 4
+    },
+    {
+     "kind": "point",
+     "verbatim": "If a person has this, everything they do is successful — Midas touch",
+     "marks": 4
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Colchis on the Black Sea",
+     "marks": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks: Colchis on the Black Sea",
+      "3 marks: Colchis/ the Black Sea",
+      "0 marks: No attempt/incorrect answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "To get his throne back from Pelias/his uncle",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      3,
+      4,
+      5
+     ],
+     "contextNote": [
+      "5 marks: To get his throne back from Pelias/his uncle",
+      "OR Pelias made a deal to give Jason the throne if he got the Golden Fleece",
+      "4 marks: To get back the throne; OR he made a deal with Pelias",
+      "3 marks: Because Pelias was trying to kill him; OR to avenge his father",
+      "1 mark: It was heroic (or any other valid attempt)",
+      "0 marks: No attempt/incorrect answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-4-8",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Indicative points:",
+     "group": {
+      "claimMax": 5,
+      "perOption": 1,
+      "options": [
+       "They were heroes/ had special strengths/talents/abilities",
+       "They would be useful/ He needed their help",
+       "On the dangerous voyage/ To get the Golden Fleece",
+       "Heracles’ previous feats (e.g. killing beasts)",
+       "Heracles completing the 12 labours",
+       "Orpheus could put beasts/the serpent to sleep",
+       "He wanted to be like them/ he thought he was like them",
+       "He wanted to assemble a crew with a variety of talents"
+      ]
+     },
+     "contextNote": [
+      "0 marks No attempt/incorrect answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-4-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Plough a field with fire-breathing bulls and sow the ground with teeth of a dragon.",
+     "marks": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks: Plough a field with fire-breathing bulls and sow the ground with teeth of a dragon.",
+      "3 marks: Plough a field with fire-breathing bulls or sow the ground with teeth of a dragon.",
+      "0 marks: No attempt/incorrect answer"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "image"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-4-2",
+   "also": [
+    "jc-classics-4-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Full identification and explanation",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks: Full identification and explanation:",
+      "Identification/Reference to image:",
+      "- Medea (on the left)",
+      "- Serpent and Golden Fleece (in the middle)",
+      "- Jason (on the right)",
+      "Explanation:",
+      "- Medea gives the serpent poison to make the snake fall asleep",
+      "- Jason grabs the Golden Fleece",
+      "3 marks: Full explanation without identification/reference to the image.",
+      "OR",
+      "- Identifies three of Medea/Jason/ Golden Fleece/serpent",
+      "OR",
+      "- Identifies two of Medea/Jason/ Golden Fleece/ serpent and gives a partial explanation",
+      "2 marks: Identifies two of Medea/Jason/Golden Fleece/serpent OR gives a partial explanation",
+      "1 mark: Identifies one of Medea/Jason/Golden Fleece/serpent",
+      "0 marks: No attempt/no correct items identified"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-4-4",
+   "also": [
+    "jc-classics-4-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correctly names god/goddess and the human",
+     "marks": 8,
+     "steps": [
+      0,
+      3,
+      5,
+      8
+     ],
+     "contextNote": [
+      "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. The best responses will give a full description of the relevant moment, and display knowledge/analysis of that example and the characters involved.",
+      "8 marks: Correctly names god/goddess and the human",
+      "- Explicitly notes whether it is help or punishment",
+      "- Detailed description of the relevant moment",
+      "- Contextualises this moment in its myth",
+      "Or Shows knowledge/ gives analysis of outcome for characters",
+      "5 marks: Correctly names god/goddess or the human",
+      "- Answer implies that it was either help or punishment",
+      "- Accurate summary of the relevant moment",
+      "3 marks: Correctly names the god/goddess or the human",
+      "- Shows limited knowledge of relevant moment or myth or outcome for the characters",
+      "- Does not note whether it is help or punishment",
+      "0 mark: Not attempted"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "g"
+   ],
+   "sources": [],
+   "schemePages": [
+    7,
+    8
+   ],
+   "topic": "jc-classics-4-7",
+   "also": [
+    "jc-classics-4-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correctly names hero and female character (mortal or goddess)",
+     "marks": 16,
+     "steps": [
+      0,
+      3,
+      5,
+      7,
+      8,
+      16
+     ],
+     "contextNote": [
+      "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the candidate’s answer is. The best responses will choose highly relevant myths as examples, display knowledge of the myths and provide analysis of characters and gender roles.",
+      "16 marks: Correctly names hero and female character (mortal or goddess)",
+      "- Clearly gives opinion about whether female character gets credit (yes, no, undecided are all acceptable if supported properly)",
+      "- Evaluates and explains why female character is deserving of credit by including:",
+      "- At least two examples from relevant myth(s)",
+      "- Very detailed summary of the help given",
+      "- Context for the help given in the wider myth",
+      "- Knowledge of outcome/credit for the female character",
+      "8 marks: Correctly names hero and female character",
+      "- Clearly gives opinion about whether female character gets credit",
+      "- Explains why female character is deserving of credit by including:",
+      "- At least one example from a relevant myth",
+      "- Accurate and detailed account of the help given",
+      "- Context for the help given in the wider myth",
+      "- Or Knowledge of outcome/credit for the female character",
+      "OR",
+      "- At least two examples from relevant myth(s)",
+      "- Accurate outline of the help given",
+      "- Context for the help given in the wider myth",
+      "- Or Knowledge of outcome/credit for the female character",
+      "7 marks: Gives a coherent but generalised explanation about gender roles in mythology/ancient Greek society without examples from specific myths",
+      "5 marks: Correctly identifies either the hero or female",
+      "- Does not address whether the female gets credit",
+      "- Accurate outline of a relevant myth where help is given",
+      "OR",
+      "- Implies whether the female is given credit",
+      "- Does not recount a myth in any detail",
+      "3 marks: Correctly identifies either hero or female",
+      "- Mentions a myth where help is given or addresses whether the female is given credit with partial accuracy",
+      "0 mark: Not attempted"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    ""
+   ],
+   "sources": [
+    "imageA",
+    "imageB"
+   ],
+   "schemePages": [
+    8,
+    9
+   ],
+   "topic": "jc-classics-5-3",
+   "also": [
+    "jc-classics-5-1"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clearly stated fact about a Roman or Greek house, using terms in English/ Irish, Latin or Greek",
+     "marks": 15,
+     "slide": [
+      5,
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "partLabel": "Difference",
+     "contextNote": [
+      "Question 4: 15 marks (3 x 5). Five marks each.",
+      "Difference Ex. 5",
+      "5 marks: Clearly stated fact about a Roman or Greek house, using terms in English/ Irish, Latin or Greek",
+      "- Comparison made to a modern home",
+      "- Includes description/ extra detail to support either the fact about Roman/ Greek house or the comparison to a modern home",
+      "3 marks: Discusses ancient housing generally or a makes a very rudimentary point.",
+      "- Comparison made to a modern home",
+      "OR",
+      "- Clearly stated fact about a Roman or Greek house, using terms in English/ Irish, Latin or Greek",
+      "- Includes description/ extra detail about the Roman/ Greek house fact.",
+      "- No modern comparison",
+      "2 marks: Statement about a Roman or Greek house, using terms in English/Irish, Latin or Greek with minor errors",
+      "- No modern comparison",
+      "OR",
+      "- Statement about modern house but no reference to specific points related to ancient housing",
+      "0 marks: Not attempted / factually incorrect attempt"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "intro": [
+    "The two primary sources below describe different aspects of a chariot race."
+   ],
+   "sources": [
+    "extracts"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-5-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Summary/citation of text related to crowd excitement",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "Question 5: 15 marks (5x3). Three marks each question.",
+      "3 marks: Summary/citation of text related to crowd excitement",
+      "- Only one piece of evidence required",
+      "1 mark: Engages with premise that crowd was excited but does not take evidence from text, instead relying on prior knowledge",
+      "0 marks: Says there is no evidence/ not attempted"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "intro": [
+    "The two primary sources below describe different aspects of a chariot race."
+   ],
+   "sources": [
+    "extracts"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-5-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "With confidence, one charioteer (Durius), while trying to block his rival (Atlas), hits the other chariot and overturned it.",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "3 marks: Any summary/citation with five of these points:",
+      "- With confidence, one charioteer (Durius), while trying to block his rival (Atlas), hits the other chariot and overturned it.",
+      "1 marks: Any summary/citation with at least three of the points.",
+      "0 marks: Not attempted"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "intro": [
+    "The two primary sources below describe different aspects of a chariot race."
+   ],
+   "sources": [
+    "extracts"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-5-8",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "He says (to Durius) “Where are you rushing? Or what crazy kind of racing is this? You’re trying to kill me and my horses together.”",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "3 marks: Any summary/citation with all five of these points",
+      "- He says (to Durius) “Where are you rushing? Or what crazy kind of racing is this? You’re trying to kill me and my horses together.”",
+      "OR",
+      "Analysis (e.g. he gets angry) and any three of the points",
+      "1 marks: At least two of the above points or analysis",
+      "0 marks: Not attempted"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "intro": [],
+   "sources": [
+    "imageC"
+   ],
+   "schemePages": [
+    9,
+    10
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Answers clearly yes or no. Gives at least two reasons with reference to evidence from the image",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "3 marks: Answers clearly yes or no",
+      "- Gives at least two reasons with reference to evidence from the image",
+      "Or",
+      "- Gives at least two pieces of evidence from prior knowledge",
+      "Or",
+      "- Gives a combination of evidence from image and prior knowledge",
+      "1 mark: Answers clearly yes or no",
+      "- Gives at least one reason from the image or from prior knowledge",
+      "0 marks: Not attempted / no explanation given"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "intro": [],
+   "sources": [
+    "imageD"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct Identification: Seating area / spectator seats",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ],
+     "contextNote": [
+      "3 marks: Correct Identification: Seating area / spectator seats",
+      "0 marks: Incorrect identification/ not attempted"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    ""
+   ],
+   "sources": [],
+   "schemePages": [
+    10,
+    11
+   ],
+   "topic": "jc-classics-5-8",
+   "also": [
+    "jc-classics-5-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clearly identifies the event. Correctly locates it in a venue in Greece /Rome. Very detailed description of attending the event",
+     "marks": 40,
+     "slide": [
+      40
+     ],
+     "contextNote": [
+      "Candidates must choose a relevant example. Marks will be awarded on a sliding scale depending on how comprehensive the answer is. Candidates may describe any type of public event from the ancient Greece or Rome (e.g. Olympic games, gladiatorial games, a religious festival, theatrical performance, triumphal procession.)",
+      "The best responses will avoid generic descriptions (e.g. the crowd was very large and everyone enjoyed it), and will instead provide specific details about the event, its setting, and the attendant/spectator experience. The best responses will have several developed points presented in a coherent narrative that shows a depth and/or breadth of knowledge related to the chosen event.",
+      "Indicative Content",
+      "- The purpose of the event, its importance in society",
+      "- The location, setting, frequency/ time of year",
+      "- The type of venue, its features",
+      "- A description of the participants",
+      "- A description of the action of the event",
+      "- A description of the attendants/ spectators",
+      "- The nature of the prizes/awards (if relevant)",
+      "- Reference to relevant primary source material (e.g. Panathenaic prize amphorae, Olympic statues, amphitheatres, theatres, temples, triumphal arches, written texts.)",
+      "31-40 marks: Clearly identifies the event",
+      "- Correctly locates it in a venue in Greece /Rome",
+      "- Very detailed description of attending the event",
+      "- Avoids generic detail and provides detail specific to the particular event they have chosen.",
+      "- Includes at least five developed points",
+      "21-30 marks: Clearly identifies the event",
+      "- Correctly locates it in a venue or in Greece/ Rome",
+      "- Detailed description/ engages with idea of attending the event",
+      "- Avoids generic detail and provides detail specific to the particular event they have chosen.",
+      "- Includes at least five factually accurate points or three developed points",
+      "11-20 marks: Clearly identifies the event",
+      "- Correctly locates it in a venue or in Greece/ Rome",
+      "- Makes some reference to experience of attending the event",
+      "- Provides detail specific to the particular event they have chosen, but includes some general details.",
+      "- Includes at least three factually accurate points",
+      "0-10 marks: Clearly identifies the event being chosen",
+      "- Relies mostly on general statements, but provides some detail specific to the particular event they have chosen.",
+      "- Includes at least two factually accurate points"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "images"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "An answer that connects the paintings with the function of the space being a thermopolium / public restaurant",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ],
+     "contextNote": [
+      "Question 7: 6 marks (2x3). Three marks per question.",
+      "3 marks: An answer that connects the paintings with the function of the space being a thermopolium / public restaurant",
+      "(e.g. meat from chickens and ducks was served there/ to be a pleasant decoration/ showing local animals / they ate them. )",
+      "0 marks: Not attempted / answer not related to function of the space."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "images"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "An answer that engages with what they may have been used for. References at least one detail from either image",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "3 marks: An answer that engages with what they may have been used for",
+      "- References at least one detail from either image",
+      "Or has relevant citing of prior knowledge/ modern comparison",
+      "1 mark: An answer that engages with what they may have been used for (e.g. ‘for food/storage’).",
+      "0 marks: Not attempted"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-classics-5-5",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "An understanding that life was bad. Summary or citation of passage, including at least three of these points",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "3 marks: An understanding that life was bad",
+      "- Summary or citation of passage, including at least three of these points:",
+      "- ‘wear out their bodies both by day and by night",
+      "- ‘digging under the earth’",
+      "- die ‘in large numbers because of the exceptional hardships they endure’",
+      "- ‘forced beneath the blows of the overseers to endure the harshness of their plight’.",
+      "1 mark: An explanation about why life was bad",
+      "Or Summary or citation of two of the above points",
+      "0 marks: Not attempted"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "passage"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-classics-5-5",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Displays clear understanding that treatment of slaves varied widely",
+     "marks": 12,
+     "steps": [
+      0,
+      3,
+      5,
+      8,
+      12
+     ],
+     "contextNote": [
+      "12 marks: Displays clear understanding that treatment of slaves varied widely",
+      "- Supports opinion with at least two examples of treatment",
+      "- References at least two other types of slave (e.g. household slaves, paedagogus, or the helots in Sparta)",
+      "8 marks: Displays clear understanding that treatment of slaves varied widely",
+      "- Supports opinion with at least one example of treatment",
+      "- References at least one other type of slave",
+      "5 marks: Opinion not clearly stated but engages to some extent with question",
+      "- Gives one example of treatment of at least one other type of slave",
+      "3 marks: Gives one example of treatment of one other type of slave with minor inaccuracies",
+      "Or Briefly mentions one other type of slave / point related to slavery",
+      "0 marks: Not attempted / no explanation"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -44,8 +44,12 @@ COVER_TOTAL = re.compile(r'total of (\d{3}) marks|\d:\d\d - \d:\d\d (\d{3}) mark
 SECTION_HEAD = re.compile(r'^Section ([A-D])$')
 # Not an ask: a section's heading and title (the title is a line of its own beside "Section B"), a marks line, the
 # rubric between sections, and the number or letter that labels a picture or a table's row ("2.", "A.").
+# 2022 sets the choice in title case on a page of its own ("Candidates Must Answer One Of The Following Sections:",
+# "B - The World of Achilles, Rome", "or", ...) and heads each section with its title alone on the line.
 NOT_ASK = re.compile(r'^(Section [A-D]\b|\d{2,3} marks$|Candidates must answer|OR$|Optional Diagram|\d{1,2}\.$|[A-F]\.$|'
-                     r'(Myth and Daily Life|The World of Achilles, Rome|Latin|Ancient Greek) – Classical|Myth and Daily Life$)')
+                     r'(Myth and Daily Life|The World of Achilles, Rome|Latin|Ancient Greek) – Classical|Myth and Daily Life$|'
+                     r'Candidates Must Answer One Of|[B-D] - (The World|Classical Languages)|or$|The World of Achilles, Rome$|'
+                     r'Classical Languages [-–] (Latin|Ancient Greek)$)')
 LEFT = 70             # heads and part letters sit at x = 57
 ROMAN_X = (78, 92)    # numerals sit at x = 85
 FOOTER_Y = 760

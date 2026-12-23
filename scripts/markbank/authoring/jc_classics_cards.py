@@ -150,8 +150,8 @@ def uses_abbreviations(year, srcs):
 
 def abbreviation_lines(rubric):
     """Section C's abbreviations line as printed, from its introduction on; the asterisk that ties it to the section
-    heading (which the card does not carry) is left off."""
-    start = next(i for i, line in enumerate(rubric) if 'abbreviations' in line)
+    heading (which the card does not carry) is left off. A paper that prints none (2022) gives none."""
+    start = next((i for i, line in enumerate(rubric) if 'abbreviations' in line), len(rubric))
     return [re.sub(r'^\* ', '', line) for line in rubric[start:]]
 
 
