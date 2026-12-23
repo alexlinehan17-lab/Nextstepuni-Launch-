@@ -230,11 +230,32 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-italian',
     blocked: new Set(),
   },
+  'jc-music': {
+    title: 'Junior Cycle Music',
+    specVersion: 'jc-music-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Music specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-music',
+    blocked: new Set(),
+  },
   'jc-home-economics': {
     title: 'Junior Cycle Home Economics',
     specVersion: 'jc-home-economics-specification',
     specNote: 'Cards are tagged to the strands of the Junior Cycle Home Economics specification.\n * One Common Level paper a sitting; the scheme prices each part, the paper prints no part marks.',
     figureDir: 'public/exam-figures/jc-home-economics',
+    blocked: new Set(),
+  },
+  'jc-engineering': {
+    title: 'Junior Cycle Engineering',
+    specVersion: 'jc-engineering-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Engineering specification.\n * One Common Level paper a sitting, set in two columns; most questions have a picture.',
+    figureDir: 'public/exam-figures/jc-engineering',
+    blocked: new Set(),
+  },
+  'jc-religious-education': {
+    title: 'Junior Cycle Religious Education',
+    specVersion: 'jc-religious-education-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Religious Education specification.\n * One Common Level paper a sitting; most parts are marked on the scheme\'s grid of bands.',
+    figureDir: 'public/exam-figures/jc-religious-education',
     blocked: new Set(),
   },
   'jc-science': {
@@ -249,6 +270,20 @@ const SUBJECTS = {
     specVersion: 'jc-business-studies-specification',
     specNote: 'Cards are tagged to the strands of the Junior Cycle Business Studies specification.\n * One Common Level paper a sitting.',
     figureDir: 'public/exam-figures/jc-business-studies',
+    blocked: new Set(),
+  },
+  'jc-geography': {
+    title: 'Junior Cycle Geography',
+    specVersion: 'jc-geography-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Geography specification.\n * One Common Level paper a sitting, with its Ordnance Survey map and legend.',
+    figureDir: 'public/exam-figures/jc-geography',
+    blocked: new Set(),
+  },
+  'jc-graphics': {
+    title: 'Junior Cycle Graphics',
+    specVersion: 'jc-graphics-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Graphics specification.\n * One Common Level paper a sitting; every question is a drawing.',
+    figureDir: 'public/exam-figures/jc-graphics',
     blocked: new Set(),
   },
   chemistry: {
@@ -935,7 +970,7 @@ function historyEssayFault(c, scheme) {
 // Junior Cycle English joins for the parts its scheme marks by level of
 // answering (bands of marks against printed descriptors); its tick-box and
 // point marks are ordinary point rows. Groundwork lane, 15 Dec 2026.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian']);
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-music', 'jc-religious-education']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -948,7 +983,9 @@ const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elec
  * requirements trace as before. */
 // Junior Cycle Italian: the 2026 scheme p15 prints Question 17's last content band "Point inadequate or
 // incomprehensible" over "to Italian monoglot" with its mark, 0, between the two lines.
-const SPLIT_BAND_NAMES = new Set(['polish', 'jc-italian']);
+// Junior Cycle Music's 2023 scheme (p15) sets each melody band's number in its own cell at the height of the
+// descriptor's second line, so the text reads "... sense of direction in" over "1 melody." (JC Music lane, 22 Dec 2026).
+const SPLIT_BAND_NAMES = new Set(['polish', 'jc-italian', 'jc-music']);
 const bandNameTraces = (scheme, label) => {
   if (!SPLIT_BAND_NAMES.has(SUBJECT_ID)) return false;
   const words = String(label).split(/\s+/).map(w => normalise(w)).filter(Boolean);
@@ -958,7 +995,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish or Junior Cycle Italian marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish, Junior Cycle Italian, Junior Cycle Music or Junior Cycle Religious Education marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';
@@ -2485,7 +2522,12 @@ for (const c of cards) {
   const wordLabelledEngineering = SUBJECT_ID === 'engineering' && Boolean(c.questionFigureKey)
     && /\blabelled\s+parts\b/.test(c.questionText)
     && !/\blabelled [A-Z]\b|\bstructures? [A-Z](,| and )|\bparts? [A-Z](,| and )/.test(c.questionText);
-  const namesLetters = !invitesDrawing && !selfNamingMathsPoints && !wordLabelledEngineering
+  // Junior Cycle Geography letters a place on the map or photograph it prints whole beside the question ("an
+  // example of linear settlement can be seen in the rectangle labelled X"): the letter is on the material the card
+  // carries, and there is no part for a key to decode.
+  const printedPlaceLetterGeography = SUBJECT_ID === 'jc-geography'
+    && c.sourceMaterial?.kind === 'source-illustration' && Boolean(c.sourceMaterial.regions?.length);
+  const namesLetters = !invitesDrawing && !selfNamingMathsPoints && !wordLabelledEngineering && !printedPlaceLetterGeography
     && /\blabelled [A-Z]\b|\bstructures? [A-Z](,| and )|\bparts? [A-Z](,| and )|\blabelled\s+(parts|structures)\b/.test(c.questionText);
   // Not merely "has a figure": a question about labelled parts needs those
   // labels DECODED, so it must carry a label key as well as the picture.

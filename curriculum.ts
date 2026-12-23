@@ -13249,12 +13249,164 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-engineering-0",
-        "name": "Final Examination",
+        "id": "jc-engineering-1",
+        "name": "Processes and principles",
         "subtopics": [
           {
-            "id": "jc-engineering-0-0",
-            "name": "Structured questions (engineering in context)"
+            "id": "jc-engineering-1-1",
+            "name": "Understand the concepts and approaches that are required when solving an engineering problem"
+          },
+          {
+            "id": "jc-engineering-1-2",
+            "name": "Demonstrate a range of manufacturing processes"
+          },
+          {
+            "id": "jc-engineering-1-3",
+            "name": "Recognise and adhere to health and safety standards"
+          },
+          {
+            "id": "jc-engineering-1-4",
+            "name": "Understand the properties associated with a range of engineered materials"
+          },
+          {
+            "id": "jc-engineering-1-5",
+            "name": "Research applications of existing and emerging technological developments"
+          },
+          {
+            "id": "jc-engineering-1-6",
+            "name": "Engage with the various engineering disciplines by relating them to everyday applications"
+          },
+          {
+            "id": "jc-engineering-1-7",
+            "name": "Develop engineered solutions to various challenges"
+          },
+          {
+            "id": "jc-engineering-1-8",
+            "name": "Identify appropriate tools and equipment specific to a task"
+          },
+          {
+            "id": "jc-engineering-1-9",
+            "name": "Apply suitable manufacturing processes to engineer a product"
+          },
+          {
+            "id": "jc-engineering-1-10",
+            "name": "Demonstrate high-quality work, to include accuracy and surface finish"
+          },
+          {
+            "id": "jc-engineering-1-11",
+            "name": "Create sketches, models and working drawings"
+          },
+          {
+            "id": "jc-engineering-1-12",
+            "name": "Interpret working drawings"
+          },
+          {
+            "id": "jc-engineering-1-13",
+            "name": "Use appropriate technical language and notations"
+          }
+        ]
+      },
+      {
+        "id": "jc-engineering-2",
+        "name": "Design application",
+        "subtopics": [
+          {
+            "id": "jc-engineering-2-1",
+            "name": "Understand the key stages of the engineering design process"
+          },
+          {
+            "id": "jc-engineering-2-2",
+            "name": "Evaluate the factors that influence design"
+          },
+          {
+            "id": "jc-engineering-2-3",
+            "name": "Choose a suitable material to engineer a product"
+          },
+          {
+            "id": "jc-engineering-2-4",
+            "name": "Explore how design impacts on the function and quality of a product including ergonomic considerations"
+          },
+          {
+            "id": "jc-engineering-2-5",
+            "name": "Apply appropriate engineering concepts and approaches in the execution of their design solutions"
+          },
+          {
+            "id": "jc-engineering-2-6",
+            "name": "Use relevant information to enhance design and function"
+          },
+          {
+            "id": "jc-engineering-2-7",
+            "name": "Apply their knowledge of the properties associated with a range of engineering materials"
+          },
+          {
+            "id": "jc-engineering-2-8",
+            "name": "Manufacture a product from a working drawing"
+          },
+          {
+            "id": "jc-engineering-2-9",
+            "name": "Modify an existing product/design"
+          },
+          {
+            "id": "jc-engineering-2-10",
+            "name": "Incorporate basic project management techniques"
+          },
+          {
+            "id": "jc-engineering-2-11",
+            "name": "Present ideas through modelling and prototyping, using appropriate media"
+          },
+          {
+            "id": "jc-engineering-2-12",
+            "name": "Communicate their design decisions using suitable media"
+          }
+        ]
+      },
+      {
+        "id": "jc-engineering-3",
+        "name": "Mechatronics",
+        "subtopics": [
+          {
+            "id": "jc-engineering-3-1",
+            "name": "Explain the operation of basic mechatronic systems"
+          },
+          {
+            "id": "jc-engineering-3-2",
+            "name": "Investigate relationships between inputs, processes and outputs for basic control systems"
+          },
+          {
+            "id": "jc-engineering-3-3",
+            "name": "Appreciate the application of mechanisms in a controlled system"
+          },
+          {
+            "id": "jc-engineering-3-4",
+            "name": "Explore the application of systems in an engineering setting such as the classroom, home and industry"
+          },
+          {
+            "id": "jc-engineering-3-5",
+            "name": "Investigate the impact of mechatronics on the environment and society"
+          },
+          {
+            "id": "jc-engineering-3-6",
+            "name": "Configure and program basic mechatronic systems using appropriate software"
+          },
+          {
+            "id": "jc-engineering-3-7",
+            "name": "Design a basic mechatronic system either individually or collaboratively"
+          },
+          {
+            "id": "jc-engineering-3-8",
+            "name": "Build and test a basic mechatronic system with specific inputs or outputs"
+          },
+          {
+            "id": "jc-engineering-3-9",
+            "name": "Incorporate basic mechatronics into their engineered products"
+          },
+          {
+            "id": "jc-engineering-3-10",
+            "name": "Represent key information using appropriate media"
+          },
+          {
+            "id": "jc-engineering-3-11",
+            "name": "Justify their choice of the most appropriate system or systems for a specified purpose"
           }
         ]
       }
@@ -13281,6 +13433,182 @@ export const CURRICULUM: CurriculumSubject[] = [
     ]
   },
   {
+    "id": "jc-graphics",
+    "name": "Graphics (Junior Cycle)",
+    "category": "practical-applied",
+    "levels": [
+      "common"
+    ],
+    "strands": [
+      {
+        "id": "jc-graphics-1",
+        "name": "2D Graphics",
+        "subtopics": [
+          {
+            "id": "jc-graphics-1-1",
+            "name": "Visualise the manipulation of 2D shapes"
+          },
+          {
+            "id": "jc-graphics-1-2",
+            "name": "Analyse graphical information for the planning of a 2D solution"
+          },
+          {
+            "id": "jc-graphics-1-3",
+            "name": "Derive 2D solutions using appropriate media"
+          },
+          {
+            "id": "jc-graphics-1-4",
+            "name": "Appreciate the role of 2D graphics in the creation of solutions"
+          },
+          {
+            "id": "jc-graphics-1-5",
+            "name": "Illustrate ideas using free-hand sketches to accurately communicate their thought process"
+          },
+          {
+            "id": "jc-graphics-1-6",
+            "name": "Apply their understanding of geometric principles to solve problems"
+          },
+          {
+            "id": "jc-graphics-1-7",
+            "name": "Interpret and create graphical representations of data/information"
+          },
+          {
+            "id": "jc-graphics-1-8",
+            "name": "Communicate the progression of ideas and thinking during the course of an activity using a variety of media"
+          },
+          {
+            "id": "jc-graphics-1-9",
+            "name": "Represent 3D information using 2D conventions"
+          },
+          {
+            "id": "jc-graphics-1-10",
+            "name": "Understand the properties of geometric shapes"
+          },
+          {
+            "id": "jc-graphics-1-11",
+            "name": "Appreciate the application of geometric constructions in the study of other areas"
+          },
+          {
+            "id": "jc-graphics-1-12",
+            "name": "Construct 2D solutions accurately in accordance with graphical conventions"
+          }
+        ]
+      },
+      {
+        "id": "jc-graphics-2",
+        "name": "3D Graphics",
+        "subtopics": [
+          {
+            "id": "jc-graphics-2-1",
+            "name": "Visualise the manipulation of 3D objects"
+          },
+          {
+            "id": "jc-graphics-2-2",
+            "name": "Analyse graphical information for the planning of a 3D solution"
+          },
+          {
+            "id": "jc-graphics-2-3",
+            "name": "Derive 3D solutions using appropriate media"
+          },
+          {
+            "id": "jc-graphics-2-4",
+            "name": "Appreciate the role of 3D graphics in the creation of solutions"
+          },
+          {
+            "id": "jc-graphics-2-5",
+            "name": "Develop ideas using free-hand sketches and other media to accurately communicate the thought process"
+          },
+          {
+            "id": "jc-graphics-2-6",
+            "name": "Apply their understanding of 3D principles to solve problems"
+          },
+          {
+            "id": "jc-graphics-2-7",
+            "name": "Construct solutions to presented and/or defined problems"
+          },
+          {
+            "id": "jc-graphics-2-8",
+            "name": "Construct a 3D representation of an artefact or abstract idea using a variety of media and methods"
+          },
+          {
+            "id": "jc-graphics-2-9",
+            "name": "Communicate the progression of ideas/thinking during the course of an activity using a variety of media"
+          },
+          {
+            "id": "jc-graphics-2-10",
+            "name": "Understand the properties of geometric objects and surfaces"
+          },
+          {
+            "id": "jc-graphics-2-11",
+            "name": "Appreciate the application of geometric principles in the study of other areas"
+          },
+          {
+            "id": "jc-graphics-2-12",
+            "name": "Generate and develop design ideas using appropriate geometric principles and constructions"
+          },
+          {
+            "id": "jc-graphics-2-13",
+            "name": "Apply geometric principles to construct accurate 3D solutions in accordance with graphical conventions"
+          }
+        ]
+      },
+      {
+        "id": "jc-graphics-3",
+        "name": "Applied Graphics",
+        "subtopics": [
+          {
+            "id": "jc-graphics-3-1",
+            "name": "Recognise 2D and 3D features in everyday objects and artefacts"
+          },
+          {
+            "id": "jc-graphics-3-2",
+            "name": "Appreciate the hidden features of an object or an artefact necessary for its representation"
+          },
+          {
+            "id": "jc-graphics-3-3",
+            "name": "Demonstrate their spatial understanding by modelling and/or simulation"
+          },
+          {
+            "id": "jc-graphics-3-4",
+            "name": "Solve real-context and abstract problems using graphical techniques"
+          },
+          {
+            "id": "jc-graphics-3-5",
+            "name": "Analyse and evaluate both their own work, and the work of others"
+          },
+          {
+            "id": "jc-graphics-3-6",
+            "name": "Develop design ideas/solutions through modelling and prototyping using a variety of media"
+          },
+          {
+            "id": "jc-graphics-3-7",
+            "name": "Use computer-aided graphics to communicate design solutions effectively"
+          },
+          {
+            "id": "jc-graphics-3-8",
+            "name": "Represent graphically their approach to a design task"
+          },
+          {
+            "id": "jc-graphics-3-9",
+            "name": "Apply a variety of rendering and presentation techniques to enhance the communication of solutions"
+          },
+          {
+            "id": "jc-graphics-3-10",
+            "name": "Investigate and apply the principles of plane and descriptive geometries to create solutions"
+          },
+          {
+            "id": "jc-graphics-3-11",
+            "name": "Investigate how geometric principles and constructions found in the natural world have provided inspiration for human applications"
+          },
+          {
+            "id": "jc-graphics-3-12",
+            "name": "Develop an appropriate graphical representation of a solution to a contextual problem of their choice"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "jc-music",
     "name": "Music (Junior Cycle)",
     "category": "arts",
@@ -13289,12 +13617,164 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-music-0",
-        "name": "Final Examination",
+        "id": "jc-music-1",
+        "name": "Procedural knowledge",
         "subtopics": [
           {
-            "id": "jc-music-0-0",
-            "name": "Excerpt-based listening & responding questions"
+            "id": "jc-music-1-1",
+            "name": "Composing short phrases supported by rhythmic, melodic or harmonic ostinati"
+          },
+          {
+            "id": "jc-music-1-2",
+            "name": "A short piece in response to a stimulus"
+          },
+          {
+            "id": "jc-music-1-3",
+            "name": "A harmonic or rhythmic accompaniment: recording it and improvising over it"
+          },
+          {
+            "id": "jc-music-1-4",
+            "name": "Chords that give harmonic support to a single melody line"
+          },
+          {
+            "id": "jc-music-1-5",
+            "name": "Reading, interpreting and playing from symbolic representations of sounds"
+          },
+          {
+            "id": "jc-music-1-6",
+            "name": "Transcribing rhythmic and melodic phrases"
+          },
+          {
+            "id": "jc-music-1-7",
+            "name": "Performing melodic and rhythmic phrases at sight"
+          },
+          {
+            "id": "jc-music-1-8",
+            "name": "Common structural devices and textures"
+          },
+          {
+            "id": "jc-music-1-9",
+            "name": "Metres and pulses through body percussion or movement"
+          },
+          {
+            "id": "jc-music-1-10",
+            "name": "Contrasting styles of music in the local school or community"
+          },
+          {
+            "id": "jc-music-1-11",
+            "name": "The structure of a piece of music in a physical or visual representation"
+          },
+          {
+            "id": "jc-music-1-12",
+            "name": "Where chord changes occur in songs"
+          },
+          {
+            "id": "jc-music-1-13",
+            "name": "Interpretations and arrangements of Irish traditional or folk music"
+          },
+          {
+            "id": "jc-music-1-14",
+            "name": "Pieces similar in period and style by composers from different countries"
+          }
+        ]
+      },
+      {
+        "id": "jc-music-2",
+        "name": "Innovate and ideate",
+        "subtopics": [
+          {
+            "id": "jc-music-2-1",
+            "name": "Making sounds on a sound source and notating them with symbols"
+          },
+          {
+            "id": "jc-music-2-2",
+            "name": "A musical statement about a topical issue or current event"
+          },
+          {
+            "id": "jc-music-2-3",
+            "name": "Adapting an existing piece by changing its feel, style or harmony"
+          },
+          {
+            "id": "jc-music-2-4",
+            "name": "Performance skills and techniques in a song or instrumental piece"
+          },
+          {
+            "id": "jc-music-2-5",
+            "name": "Rehearsing an ensemble work: balance, intonation and interpretation"
+          },
+          {
+            "id": "jc-music-2-6",
+            "name": "An ostinato with layers of sound: a mood piece for a film clip or images"
+          },
+          {
+            "id": "jc-music-2-7",
+            "name": "Instruments and found sounds to illustrate moods or feelings"
+          },
+          {
+            "id": "jc-music-2-8",
+            "name": "The chordal structure of songs and songs with similar progressions"
+          },
+          {
+            "id": "jc-music-2-9",
+            "name": "Sonorities, ranges and timbres of instruments and voices"
+          },
+          {
+            "id": "jc-music-2-10",
+            "name": "Criteria for evaluating a live or recorded performance"
+          },
+          {
+            "id": "jc-music-2-11",
+            "name": "Technology, access to music and sharing music with a global audience"
+          }
+        ]
+      },
+      {
+        "id": "jc-music-3",
+        "name": "Culture and context",
+        "subtopics": [
+          {
+            "id": "jc-music-3-1",
+            "name": "A playlist and recordings for a local historical event or community celebration"
+          },
+          {
+            "id": "jc-music-3-2",
+            "name": "Music depicting characters, their relationships and their emotions"
+          },
+          {
+            "id": "jc-music-3-3",
+            "name": "A study of a contemporary or historical musical style"
+          },
+          {
+            "id": "jc-music-3-4",
+            "name": "An original jingle or brief piece for an advertisement"
+          },
+          {
+            "id": "jc-music-3-5",
+            "name": "Incidental music for a variety of contexts"
+          },
+          {
+            "id": "jc-music-3-6",
+            "name": "Matching music excerpts to texts: words, film and language"
+          },
+          {
+            "id": "jc-music-3-7",
+            "name": "Comparing compositions by Irish composers or songwriters"
+          },
+          {
+            "id": "jc-music-3-8",
+            "name": "The role music plays in an advertisement"
+          },
+          {
+            "id": "jc-music-3-9",
+            "name": "Processing effects in the recording process"
+          },
+          {
+            "id": "jc-music-3-10",
+            "name": "Music property rights and the sharing and publishing of music"
+          },
+          {
+            "id": "jc-music-3-11",
+            "name": "Time given to Irish artists and performers on Irish media"
           }
         ]
       }
@@ -13502,31 +13982,143 @@ export const CURRICULUM: CurriculumSubject[] = [
     "strands": [
       {
         "id": "jc-religious-education-0",
-        "name": "Beliefs, Faith & Sacred Texts",
+        "name": "Expressing beliefs",
         "subtopics": [
           {
-            "id": "jc-religious-education-0-0",
-            "name": "Faith, beliefs, sacred texts & founders"
+            "id": "jc-religious-education-0-1",
+            "name": "Key religious beliefs of the five major world religions found in Ireland today"
+          },
+          {
+            "id": "jc-religious-education-0-2",
+            "name": "Two communities of faith in the locality or region"
+          },
+          {
+            "id": "jc-religious-education-0-3",
+            "name": "Engaging with a faith community: how beliefs influence day-to-day life"
+          },
+          {
+            "id": "jc-religious-education-0-4",
+            "name": "How Christianity has contributed to Irish culture and heritage"
+          },
+          {
+            "id": "jc-religious-education-0-5",
+            "name": "Religious themes in contemporary culture: art, music, literature or film"
+          },
+          {
+            "id": "jc-religious-education-0-6",
+            "name": "Expressing religious belief in rituals, places of worship and sacred spaces"
+          },
+          {
+            "id": "jc-religious-education-0-7",
+            "name": "The significance of non-religious rituals and celebrations"
+          },
+          {
+            "id": "jc-religious-education-0-8",
+            "name": "The role of prayer in the lives of people of faith"
+          },
+          {
+            "id": "jc-religious-education-0-9",
+            "name": "The development of a sacred text and its significance for believers"
+          },
+          {
+            "id": "jc-religious-education-0-10",
+            "name": "Dialogue between and within major world religions for peace and reconciliation"
+          },
+          {
+            "id": "jc-religious-education-0-11",
+            "name": "Organisations promoting justice, peace and reconciliation, and their founding vision"
+          },
+          {
+            "id": "jc-religious-education-0-12",
+            "name": "How people express and live out their beliefs, religious or otherwise"
           }
         ]
       },
       {
         "id": "jc-religious-education-1",
-        "name": "Communities, Worship & Ritual",
+        "name": "Exploring questions",
         "subtopics": [
           {
-            "id": "jc-religious-education-1-0",
-            "name": "Communities, worship, ritual & pilgrimage"
+            "id": "jc-religious-education-1-1",
+            "name": "Artistic, architectural or archaeological evidence of the search for meaning and purpose"
+          },
+          {
+            "id": "jc-religious-education-1-2",
+            "name": "Religious and non-religious responses to big questions about the meaning of life"
+          },
+          {
+            "id": "jc-religious-education-1-3",
+            "name": "Religious and non-religious narratives of creation and the natural world"
+          },
+          {
+            "id": "jc-religious-education-1-4",
+            "name": "The understanding of the Divine in two major world religions"
+          },
+          {
+            "id": "jc-religious-education-1-5",
+            "name": "A biography of a founder or early followers of a major world religion"
+          },
+          {
+            "id": "jc-religious-education-1-6",
+            "name": "A timeline of one major world religion: key people, expansion and challenge"
+          },
+          {
+            "id": "jc-religious-education-1-7",
+            "name": "Religious teachings addressing an issue of concern for the world today"
+          },
+          {
+            "id": "jc-religious-education-1-8",
+            "name": "Individuals or groups in two major world religions who lived out their beliefs"
+          },
+          {
+            "id": "jc-religious-education-1-9",
+            "name": "How the faith of a believer can change at different stages in life"
+          },
+          {
+            "id": "jc-religious-education-1-10",
+            "name": "How people respond to questions of meaning, purpose and relationships"
           }
         ]
       },
       {
         "id": "jc-religious-education-2",
-        "name": "Morality & Values",
+        "name": "Living our values",
         "subtopics": [
           {
-            "id": "jc-religious-education-2-0",
-            "name": "Morality, values & living a good life"
+            "id": "jc-religious-education-2-1",
+            "name": "Sources of values and how they relate to everyday choices, relationships and responsibilities"
+          },
+          {
+            "id": "jc-religious-education-2-2",
+            "name": "What it means to be moral: influences on and sources of authority for moral decision-making"
+          },
+          {
+            "id": "jc-religious-education-2-3",
+            "name": "A moral code in two major world religions and moral decision-making"
+          },
+          {
+            "id": "jc-religious-education-2-4",
+            "name": "Living a morally good life in two major world religions and a non-religious world view"
+          },
+          {
+            "id": "jc-religious-education-2-5",
+            "name": "A moral decision-making process for an everyday situation"
+          },
+          {
+            "id": "jc-religious-education-2-6",
+            "name": "Debating a moral issue: two different viewpoints"
+          },
+          {
+            "id": "jc-religious-education-2-7",
+            "name": "Compassion, justice, peace and reconciliation in two major world religions"
+          },
+          {
+            "id": "jc-religious-education-2-8",
+            "name": "Care for the earth in a major world religion"
+          },
+          {
+            "id": "jc-religious-education-2-9",
+            "name": "The norms, values and principles that inform decision-making and actions"
           }
         ]
       }

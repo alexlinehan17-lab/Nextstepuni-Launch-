@@ -144,6 +144,12 @@ FIG_REF_BY_SUBJECT = {
     'hebrew-studies': re.compile(
         r'\bshown (?:below|above|opposite|overleaf|on (?:the )?(?:page|right|left))\b|'
         + _FIG_REF_CORE, re.I),
+    # Junior Cycle Religious Education the same way: in 2026 "shown" occurs on
+    # one card, Question 2(b), "how trust in God/gods/the Divine was shown by
+    # the founder", the verb, pointing at nothing.
+    'jc-religious-education': re.compile(
+        r'\bshown (?:below|above|opposite|overleaf|on (?:the )?(?:page|right|left))\b|'
+        + _FIG_REF_CORE, re.I),
 }
 # A stimulus the PAPER never prints, so no crop could ever satisfy the
 # reference. LCVP's Section A is answered from a DVD played in the examination

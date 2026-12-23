@@ -586,6 +586,7 @@ export interface SecCardBase extends CardBase {
   // Section B Q11-Q13), cited by question the same way: 'Q9' to 'Q13'.
   // Junior Cycle Science prints sixteen QUESTIONS (2026) or seventeen (2024)
   // and no lettered section, so it files the same way, 'Q1' to 'Q17'.
+  // Junior Cycle Geography prints ten questions, every one answered: 'Q1' to 'Q10'.
   | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16' | 'Q17'
   | `Topic ${number}(${'i' | 'ii' | 'iii' | 'iv' | 'v'})`;
   /** Real paper numbering, e.g. "2025 HL Q6(a)–(b)". */

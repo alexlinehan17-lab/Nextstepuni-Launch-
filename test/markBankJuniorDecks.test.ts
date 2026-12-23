@@ -16,7 +16,7 @@ import {
   JUNIOR_RELEASED_SUBJECT_IDS, JUNIOR_SUBJECTS, SUBJECTS, builtDecks, deckSize, loadCards, markBankSubjectsForCycle, releasedJuniorSubjects,
   type Level,
 } from '../components/MarkBank/deck';
-import { archiveCycle } from '../components/PaperTrail/atlasModel';
+import { archiveCycle, loadAtlasModel } from '../components/PaperTrail/atlasModel';
 import { topicsForSubject } from '../components/PaperTrail/topics';
 import { JUNIOR_LISTENING_SUBJECT_IDS, JUNIOR_LISTENING_TO_COME } from '../components/MarkBank/juniorRelease';
 import { LISTENING_SUBJECT_IDS } from '../components/ListeningStudio/model';
@@ -70,7 +70,7 @@ describe('Junior Cycle decks', () => {
     }
   });
 
-  it('a junior subject is offered only once it is released, and released only when finished', () => {
+  it('a junior subject is offered only once it is released, and released only when finished', async () => {
     expect(markBankSubjectsForCycle('senior')).toBe(SUBJECTS);
     expect(releasedJuniorSubjects().map(subject => subject.id)).toEqual(
       JUNIOR_SUBJECTS.map(subject => subject.id).filter(id => JUNIOR_RELEASED_SUBJECT_IDS.includes(id)));
@@ -85,6 +85,7 @@ describe('Junior Cycle decks', () => {
         .toEqual([JUNIOR_LISTENING_TO_COME[id]?.parts ?? 0, 0, 0]);
     }
     for (const [id, { topicIds }] of Object.entries(JUNIOR_LISTENING_TO_COME)) {
+      await loadAtlasModel(id); // counted as the open Topic Atlas counts them, not from the paper tags it starts with
       expect(topicIds.length, `${id} names its listening topics`).toBeGreaterThan(0);
       for (const topicId of topicIds) {
         expect(topicId.startsWith(`${id}-`), topicId).toBe(true);
