@@ -223,6 +223,14 @@ def check_rows(cid, spec, rows_out, pforms, sforms, refusals):
             claims = [answer] if r['kind'] == 'criterion' else []
             if not found(head, pforms):
                 refusals.append(f'{cid}: not in the paper: {head[:80]}')
+        if r['kind'] == 'anyN':
+            # A menu of the paper's statements, each with the scheme's answer ("statement — True"), where the scheme
+            # pays the first right answer more than the rest (2026 Q16: 2, then 1 each): the statement is the paper's,
+            # the answer is checked against the scheme's table in check_table.
+            for o in [o for o in claims if SEP in o]:
+                claims.remove(o)
+                if not found(o.rsplit(SEP, 1)[0], pforms):
+                    refusals.append(f'{cid}: not in the paper: {o[:80]}')
         claims += r.get('contextNote', [])
         for c in claims:
             if not found(c, sforms):
@@ -233,6 +241,11 @@ def check_rows(cid, spec, rows_out, pforms, sforms, refusals):
 def check_table(year, cid, spec, sforms, refusals):
     """A table's answers (rows "statement — answer") against the scheme's: its ticks, or its words in order."""
     given = [r['verbatim'].rsplit(SEP, 1) for r in spec['rows'] if r['kind'] == 'point' and SEP in r['verbatim']]
+    given += [o.rsplit(SEP, 1) for r in spec['rows'] if r['kind'] == 'anyN' for o in r['group']['options'] if SEP in o]
+    if spec.get('matching') or spec.get('ticks'):
+        # A table answer the scheme marks in steps ("1 mark for correct stem + 2 marks for correct ending", 2026 Q18)
+        # is a criterion row, since only a criterion takes steps: its answer is still the table's.
+        given += [r['verbatim'].rsplit(SEP, 1) for r in spec['rows'] if r['kind'] == 'criterion' and SEP in r['verbatim']]
     if not given:
         return
     if spec.get('ticks'):

@@ -254,6 +254,707 @@ export const CARDS: SecCard[] = [
     ],
   } as SecCard,
   {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q13-a", topicId: "jc-classics-8-9", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-match-latin-legal-terms-their-english",
+    section: "Q13", questionRef: "2026 CL Q13(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(a) Match the following Latin legal terms to their English translations. Write the number of each Latin term into the table beside its translation. The first one has been completed as an example.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "while-not-present", kind: "point", verbatim: "while not present — 3", marks: 2 },
+    { id: "friend-court", kind: "point", verbatim: "a friend of the court — 6", marks: 2 },
+    { id: "law-place", kind: "point", verbatim: "law of the place — 5", marks: 2 },
+    { id: "good-faith", kind: "point", verbatim: "in good faith — 2", marks: 2 },
+    { id: "public-good", kind: "point", verbatim: "for the public good — 4", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Table",
+          "title": "The six Latin legal terms and the table of English translations, with its example",
+          "pages": [
+                28
+          ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.138,
+                            0.197,
+                            0.756,
+                            0.594
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q13-b", topicId: "jc-classics-8-9", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-other-latin-phrases-abbreviations-know-english",
+    section: "Q13", questionRef: "2026 CL Q13(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(b) Give two other Latin phrases or abbreviations that you know, and explain the English meaning of each one.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "correct-latin-phrase", kind: "criterion", verbatim: "correct Latin phrase", marks: 4, contextNote: "10 marks: 5 marks each\n2 marks: correct Latin phrase\n1 mark: partially correct Latin phrase", permittedMarks: [0,1,2,3,4], parts: [{"id":"latin phrase-1","verbatim":"Latin phrase 1","marks":2,"permittedMarks":[0,1,2]},{"id":"latin phrase-2","verbatim":"Latin phrase 2","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "full-explanation-meaning", kind: "criterion", verbatim: "full explanation of meaning", marks: 6, contextNote: "3 marks: full explanation of meaning\n1 mark: partial explanation", permittedMarks: [0,1,2,3,4,6], parts: [{"id":"meaning-1","verbatim":"Meaning 1","marks":3,"permittedMarks":[0,1,3]},{"id":"meaning-2","verbatim":"Meaning 2","marks":3,"permittedMarks":[0,1,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 13(a)",
+          "title": "The six Latin legal terms printed in part (a)",
+          "pages": [
+                28
+          ],
+          "regions": [
+                {
+                      "p": 28,
+                      "r": [
+                            0.138,
+                            0.197,
+                            0.437,
+                            0.321
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q14-a-i-iii", topicId: "jc-classics-8-16", conceptId: "jc-classics-sets-english-words-latin-word-set",
+    section: "Q14", questionRef: "2026 CL Q14(a)(i)–(iii)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(a) For each of the following sets of English words, write the Latin word that the set derives from. The first one has been completed as an example.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "correct-latin-word", kind: "criterion", verbatim: "correct Latin word", marks: 6, contextNote: "6 marks: 4+2 (in any order)\n4 or 2 marks: for each correct Latin word\n1 mark: partially correct word", permittedMarks: [0,1,2,3,4,5,6], parts: [{"id":"latin word-1","verbatim":"Latin word 1","marks":4,"permittedMarks":[0,1,4]},{"id":"latin word-2","verbatim":"Latin word 2","marks":2,"permittedMarks":[0,1,2]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Word sets",
+          "title": "The three sets of English words, with the first one completed as an example",
+          "pages": [
+                29
+          ],
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0.138,
+                            0.133,
+                            0.91,
+                            0.329
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q14-b-c", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-choose-english-words-latin-word-derives",
+    section: "Q14", questionRef: "2026 CL Q14(b)–(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "(b) Choose three of the English words below and give one Latin word which each derives from.\nurban; empire; senatorial; legal; judicial; nautical.\n(c) Explain the connection between the meaning of one English word from parts (a) or (b) and the meaning of the Latin word it derives from.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 14,
+    rows: [
+    { id: "correct-latin-word", kind: "criterion", verbatim: "correct Latin word", marks: 8, contextNote: "8 marks: 4+2+2 (in any order)\n4 or 2 marks: for each correct Latin word\n1 mark: partially correct word", permittedMarks: [0,1,2,3,4,5,6,7,8], parts: [{"id":"latin word-1","verbatim":"Latin word 1","marks":4,"permittedMarks":[0,1,4]},{"id":"latin word-2","verbatim":"Latin word 2","marks":2,"permittedMarks":[0,1,2]},{"id":"latin word-3","verbatim":"Latin word 3","marks":2,"permittedMarks":[0,1,2]}] },
+    { id: "full-explanation-connection-between", kind: "criterion", verbatim: "full explanation of the connection between English meaning and Latin word", marks: 6, contextNote: "6 marks banded\n6 marks full explanation of the connection between English meaning and Latin word\n4 mark partial explanation\n2 mark very basic statement or mostly inaccurate explanation", permittedMarks: [0,2,4,6] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Question 14(a)",
+          "title": "The three sets of English words printed in part (a), with its example",
+          "pages": [
+                29
+          ],
+          "regions": [
+                {
+                      "p": 29,
+                      "r": [
+                            0.138,
+                            0.133,
+                            0.91,
+                            0.329
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q15", topicId: "jc-classics-8-2", additionalTopicIds: ["jc-classics-8-3"], conceptId: "jc-classics-match-images-myth-romulus-remus-their",
+    section: "Q15", questionRef: "2026 CL Q15",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "Match these images from the myth of Romulus and Remus to their descriptions below. Write the number of each image into the table beside its description.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "romulus-et-remus-sunt", kind: "point", verbatim: "Romulus et Remus sunt infantes quos lupa prope aquam invenit. — 2", marks: 5 },
+    { id: "faustulus-est-pastor-qui", kind: "point", verbatim: "Faustulus est pastor qui duos infantes prope aquam lupamque invenit. — 3", marks: 5 },
+    { id: "faustulus-duos-infantes-ad", kind: "point", verbatim: "Faustulus duos infantes ad uxorem suam portat. uxor et ancilla sua parvos pueros amant. — 4", marks: 5 },
+    { id: "duo-infantes-romulus-et", kind: "point", verbatim: "duo infantes, Romulus et Remus, sunt in cista quam aqua ad terram portat. — 1", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Images 1–4",
+          "title": "Images from the myth of Romulus and Remus",
+          "pages": [
+                30
+          ],
+          "regions": [
+                {
+                      "p": 30,
+                      "r": [
+                            0.148,
+                            0.158,
+                            0.832,
+                            0.588
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "Descriptions",
+                "title": "The four descriptions printed with Question 15",
+                "pages": [
+                      30
+                ],
+                "regions": [
+                      {
+                            "p": 30,
+                            "r": [
+                                  0.089,
+                                  0.615,
+                                  0.902,
+                                  0.797
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q16-a-b-c-d-e", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-8"], conceptId: "jc-classics-remus-romulus-both-nominative-case",
+    section: "Q16", questionRef: "2026 CL Q16(a)–(e)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "Read the following statements about Text A. Place a tick (✓) in each box below to indicate whether each statement is true or false.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "true-b-true-c", kind: "anyN", verbatim: "(a) true / (b) true / (c) false / (d) true / (e) false", marks: 6, contextNote: "6 marks:\n2 marks: the 1st correct answer\n1 mark: each other correct answer", group: {"claimMax":5,"perOption":2,"perOptionSteps":[2,1,1,1,1],"options":["(a) true","(b) true","(c) false","(d) true","(e) false"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Text A",
+          "title": "Text A, adapted from Cicero’s book On Divination, with its glossary",
+          "pages": [
+                31
+          ],
+          "regions": [
+                {
+                      "p": 31,
+                      "r": [
+                            0.091,
+                            0.146,
+                            0.902,
+                            0.352
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-illustration",
+                "displayInline": true,
+                "label": "Statements",
+                "title": "The statements about Text A, with their True and False boxes",
+                "pages": [
+                      31
+                ],
+                "regions": [
+                      {
+                            "p": 31,
+                            "r": [
+                                  0.091,
+                                  0.366,
+                                  0.827,
+                                  0.565
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The pictures this question asks about, as the examination printed them."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q17-a-b-c-d-e", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-sentence-english-translation-words-bold",
+    section: "Q17", questionRef: "2026 CL Q17(a)–(e)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nThe following sentences are about the Vestal Virgins.",
+    questionText: "For each sentence, write the English translation of the words in bold.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "correct-translation", kind: "criterion", verbatim: "correct translation", marks: 15, contextNote: "3 marks for each correct translation\n1-3 marks based on accuracy of translation", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15], parts: [{"id":"translation-1","verbatim":"Translation 1","marks":3,"permittedMarks":[0,1,2,3]},{"id":"translation-2","verbatim":"Translation 2","marks":3,"permittedMarks":[0,1,2,3]},{"id":"translation-3","verbatim":"Translation 3","marks":3,"permittedMarks":[0,1,2,3]},{"id":"translation-4","verbatim":"Translation 4","marks":3,"permittedMarks":[0,1,2,3]},{"id":"translation-5","verbatim":"Translation 5","marks":3,"permittedMarks":[0,1,2,3]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Sentences",
+          "title": "The five sentences of Question 17, with the words to translate in bold",
+          "pages": [
+                32
+          ],
+          "regions": [
+                {
+                      "p": 32,
+                      "r": [
+                            0.091,
+                            0.144,
+                            0.907,
+                            0.165
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0.091,
+                            0.236,
+                            0.907,
+                            0.258
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0.091,
+                            0.33,
+                            0.907,
+                            0.352
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0.091,
+                            0.423,
+                            0.907,
+                            0.444
+                      ]
+                },
+                {
+                      "p": 32,
+                      "r": [
+                            0.091,
+                            0.516,
+                            0.907,
+                            0.537
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q18-a-b-c-d", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-romulus-populum-romae-multos-annos-ducebat",
+    section: "Q18", questionRef: "2026 CL Q18(a)–(d)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nThe following sentences are based on Livy’s History of Rome.",
+    questionText: "In each sentence, change the Latin word in bold from singular to plural.\nAn example is given below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "romulus-populum-romae-multos", kind: "criterion", verbatim: "Romulus populum Romae multos annos ducebat. — ducebant", marks: 3, contextNote: "3 marks for each correct transformation.\n1 mark for correct stem\n+ 2 marks for correct ending", permittedMarks: [0,1,2,3] },
+    { id: "romulus-et-romani-multam", kind: "criterion", verbatim: "Romulus et Romani multam terram prope Romam regebant. — multas", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "post-mortem-regis-romuli", kind: "criterion", verbatim: "post mortem regis Romuli, Romani erant tristissimi. — regum", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "romani-romulum-deum-facere", kind: "criterion", verbatim: "Romani Romulum deum facere constituerunt. — deos", marks: 3, permittedMarks: [0,1,2,3] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "Example and sentences",
+          "title": "The example and the four sentences of Question 18, with the word to change in bold",
+          "pages": [
+                33
+          ],
+          "regions": [
+                {
+                      "p": 33,
+                      "r": [
+                            0.136,
+                            0.153,
+                            0.833,
+                            0.251
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0.091,
+                            0.264,
+                            0.907,
+                            0.285
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0.091,
+                            0.349,
+                            0.907,
+                            0.371
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0.091,
+                            0.441,
+                            0.907,
+                            0.462
+                      ]
+                },
+                {
+                      "p": 33,
+                      "r": [
+                            0.091,
+                            0.532,
+                            0.907,
+                            0.554
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q19-a", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-who-aeneas",
+    section: "Q19", questionRef: "2026 CL Q19(a)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "Who was Aeneas?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "trojan-soldier", kind: "point", verbatim: "a Trojan soldier", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\n5 marks: a Trojan soldier (2) who fought the Greeks (2) in war (1)" },
+    { id: "who-fought-greeks", kind: "point", verbatim: "who fought the Greeks", marks: 2 },
+    { id: "war", kind: "point", verbatim: "in war", marks: 1 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Aeneas’ escape from Troy, with its glossary",
+          "pages": [
+                34
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.91,
+                            0.677
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q19-b", topicId: "jc-classics-8-3", conceptId: "jc-classics-list-members-aeneas-family-state-their",
+    section: "Q19", questionRef: "2026 CL Q19(b)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "(b) List three members of Aeneas’ family and state their relationship to him.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "venus-anchises-creusa-ascanius", kind: "anyN", verbatim: "Venus / Anchises / Creusa / Ascanius", marks: 3, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\n6 marks: 2 marks for each family member:\n1 mark each for correct name (Venus, Anchises, Creusa, Ascanius)", group: {"claimMax":3,"perOption":1,"options":["Venus","Anchises","Creusa","Ascanius"]} },
+    { id: "correct-relationship", kind: "criterion", verbatim: "correct relationship", marks: 3, contextNote: "+ 1 mark for each correct relationship", permittedMarks: [0,1,2,3], parts: [{"id":"relationship-1","verbatim":"Relationship 1","marks":1,"permittedMarks":[0,1]},{"id":"relationship-2","verbatim":"Relationship 2","marks":1,"permittedMarks":[0,1]},{"id":"relationship-3","verbatim":"Relationship 3","marks":1,"permittedMarks":[0,1]}] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Aeneas’ escape from Troy, with its glossary",
+          "pages": [
+                34
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.91,
+                            0.677
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q19-c", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-ulysses-tell-men",
+    section: "Q19", questionRef: "2026 CL Q19(c)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "What did Ulysses tell his men to do?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "build-horse", kind: "point", verbatim: "to build a horse", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\n6 marks: to build a horse (2) and leave the horse outside of Troy (4)" },
+    { id: "leave-horse-outside-troy", kind: "point", verbatim: "leave the horse outside of Troy", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Aeneas’ escape from Troy, with its glossary",
+          "pages": [
+                34
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.91,
+                            0.677
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q19-d", topicId: "jc-classics-8-3", conceptId: "jc-classics-trojans-happy",
+    section: "Q19", questionRef: "2026 CL Q19(d)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "Why were the Trojans happy?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "they-believed-horse-gift", kind: "point", verbatim: "They believed the horse was a gift", marks: 4, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage" },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Aeneas’ escape from Troy, with its glossary",
+          "pages": [
+                34
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.91,
+                            0.677
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q19-e", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-aeneas-learn-hectors-ghost",
+    section: "Q19", questionRef: "2026 CL Q19(e)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "What did Aeneas learn from Hector’s ghost?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 9,
+    rows: [
+    { id: "horse-trick-3-not", kind: "anyN", verbatim: "the horse is a trick (3), not a gift (3), soldiers are in the horse (3) / Hector warned Aeneas (2)", marks: 9, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\n9 marks: the horse is a trick (3), not a gift (3), soldiers are in the horse (3)\n- Hector warned Aeneas (2)", group: {"claimMax":3,"perOption":3,"optionMarks":[3,3,3,2],"options":["the horse is a trick","not a gift","soldiers are in the horse","Hector warned Aeneas"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Aeneas’ escape from Troy, with its glossary",
+          "pages": [
+                34
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.91,
+                            0.677
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q19-f", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-aeneas-see-when-he-woke",
+    section: "Q19", questionRef: "2026 CL Q19(f)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "What did Aeneas see when he woke up?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "whole-city", kind: "point", verbatim: "the whole city", marks: 2, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\n4 marks: the whole city (2) in flames (2)" },
+    { id: "flames", kind: "point", verbatim: "in flames", marks: 2 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Aeneas’ escape from Troy, with its glossary",
+          "pages": [
+                34
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.91,
+                            0.677
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q19-g", topicId: "jc-classics-8-3", conceptId: "jc-classics-aeneas-unable",
+    section: "Q19", questionRef: "2026 CL Q19(g)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "What was Aeneas unable to do?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "he-couldnt-save-2", kind: "anyN", verbatim: "He couldn’t save (2) his homeland (2). / He couldn’t find his wife (4)", marks: 4, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\n4 marks: He couldn’t save (2) his homeland (2).\n- He couldn’t find his wife (4)", group: {"claimMax":1,"perOption":4,"options":["He couldn’t save (2) his homeland (2).","He couldn’t find his wife (4)"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Aeneas’ escape from Troy, with its glossary",
+          "pages": [
+                34
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.91,
+                            0.677
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q19-h", topicId: "jc-classics-8-4", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-opinion-aeneas-successful-helping-family-escape",
+    section: "Q19", questionRef: "2026 CL Q19(h)",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    questionText: "In your opinion, was Aeneas successful in helping his family to escape from Troy? Give reasons for your answer.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "good-explanation-fully-accurate", kind: "criterion", verbatim: "good explanation, fully accurate", marks: 7, contextNote: "Candidates will not be penalised for including additional incorrect information\nCandidates may be awarded partial credit for answers that include:\nRelevant information based on their understanding of individual words/ phrases\nRelevant information based on their general understanding of the passage\n7 marks banded:\n7 marks: good explanation, fully accurate\n4 marks: some explanation, mostly accurate\n2 marks: states opinion", permittedMarks: [0,2,4,7] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage about Aeneas’ escape from Troy, with its glossary",
+          "pages": [
+                34
+          ],
+          "regions": [
+                {
+                      "p": 34,
+                      "r": [
+                            0.089,
+                            0.138,
+                            0.91,
+                            0.677
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","wording-join","parts-joined"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
     year: 2026, level: "common",
     paperFileid: "JC106CLP000EV",
@@ -379,6 +1080,55 @@ export const CARDS: SecCard[] = [
                             0.12,
                             0.907,
                             0.47
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2026, level: "common",
+    paperFileid: "JC106CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
+    id: "jc-classics-2026-cl-q20", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-into-english-it-continues",
+    section: "Q20", questionRef: "2026 CL Q20",
+    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    questionText: "Translate the following passage into English. It continues the story from the previous question. The underlined words are listed alphabetically in the glossary below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 42,
+    rows: [
+    { id: "sentence-1-miser-navigat", kind: "criterion", verbatim: "Sentence 1: miser … navigat.", marks: 6, contextNote: "Candidates will not be penalised for adding in words or translating more succinctly as long as the overall meaning is retained.\nAward full marks per sentence when at least synonymous with overall meaning.\nAward 1 mark per word when translation is at least synonymous.\nAward partial marks per word when there is one minor error. (See Appendix)\nAward 0 marks per word for more than two minor errors or one major error. (See Appendix)\nAward 0 marks per significant word that has been omitted from the translation.\nAppendix: Examples of minor and major errors in translation\nTranslation of Latin into English\nExamples of a ‘minor error’:\n- when translation indicates incomplete understanding of:\ntense, mood, or subject of verb\ncase or number of a noun\nadjective agreement or degree (e.g. comparative instead of superlative)\nnumber, person or gender of pronoun (e.g. him instead of it)\nrelationship between subject and object of verb\ntranslation of dative, genitive or ablative case\nmeaning/ definition of word\nExample of a ‘major error’:\n- when translation indicates insufficient understanding of:\nmeaning/ definition of word", permittedMarks: [0,1,2,3,4,5,6] },
+    { id: "sentence-2-iter-habet", kind: "criterion", verbatim: "Sentence 2: iter … habet.", marks: 8, permittedMarks: [0,1,2,3,4,5,6,7,8] },
+    { id: "sentence-3-una-necat", kind: "criterion", verbatim: "Sentence 3: una … necat.", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    { id: "sentence-4-aeneas-perterritus", kind: "criterion", verbatim: "Sentence 4: Aeneas … perterritus.", marks: 3, permittedMarks: [0,1,2,3] },
+    { id: "sentence-5-venus-petit", kind: "criterion", verbatim: "Sentence 5: Venus … petit.", marks: 11, permittedMarks: [0,1,2,3,4,5,6,7,8,9,10,11] },
+    { id: "sentence-6-dea-filio", kind: "criterion", verbatim: "Sentence 6: dea … filio?\"", marks: 7, permittedMarks: [0,1,2,3,4,5,6,7] },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The passage to translate, with its glossary",
+          "pages": [
+                36
+          ],
+          "regions": [
+                {
+                      "p": 36,
+                      "r": [
+                            0.089,
+                            0.159,
+                            0.91,
+                            0.252
+                      ]
+                },
+                {
+                      "p": 36,
+                      "r": [
+                            0.087,
+                            0.282,
+                            0.475,
+                            0.443
                       ]
                 }
           ],
