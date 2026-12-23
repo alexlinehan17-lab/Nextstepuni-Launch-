@@ -5757,6 +5757,27 @@ export const CARDS: SecCard[] = [
     { id: "1-e-g-achilles", kind: "anyN", verbatim: "1 mark for name of each (e.g. Achilles’ heel; sword of Damocles; Pandora’s box; Herculean strength/effort; Arachnid; Echo; “Don’t fly too close to the sun”)", marks: 2, openList: true, group: {"claimMax":2,"perOption":1,"options":["Achilles’ heel","sword of Damocles","Pandora’s box","Herculean strength/effort","Arachnid","Echo","“Don’t fly too close to the sun”"]} },
     { id: "detailed-description", kind: "criterion", verbatim: "detailed description", marks: 4, contextNote: "Explanation:\n• 2 marks: detailed description\n• 1 mark: basic description\n• No marks awarded for words that do not come from an ancient Greek or Roman myth.", permittedMarks: [0,1,2,3,4], parts: [{"id":"explanation-1","verbatim":"Explanation 1","marks":2,"permittedMarks":[0,1,2]},{"id":"explanation-2","verbatim":"Explanation 2","marks":2,"permittedMarks":[0,1,2]}] },
     ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The myth of Echo and Narcissus",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.089,
+                            0.124,
+                            0.912,
+                            0.486
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
@@ -5771,6 +5792,27 @@ export const CARDS: SecCard[] = [
     rows: [
     { id: "very-good-summary-includes", kind: "criterion", verbatim: "very good summary, includes details of how something was first created/ got its name", marks: 10, contextNote: "10 marks: very good summary, includes details of how something was first created/ got its name\n7 marks: good summary, may be lacking in some details\n4 marks: very basic or inaccurate summary, lacking in details\n2 marks: provides name of the myth but no details or an accurate summary of a myth that is not relevant", permittedMarks: [0,2,4,7,10] },
     ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Passage",
+          "title": "The myth of Echo and Narcissus",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.089,
+                            0.124,
+                            0.912,
+                            0.486
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
   } as SecCard,
   {
     ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",

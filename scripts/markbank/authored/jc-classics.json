@@ -13223,6 +13223,27 @@
   "conceptId": "jc-classics-vanity-narcissus-gives-us-english-word",
   "questionText": "The vanity of Narcissus gives us the English word ‘narcissist’, meaning somebody who is very vain and self-obsessed. Choose two other expressions which come from other myths and explain their meaning.",
   "stem": "Read this passage about the myth of Echo and Narcissus and answer the questions below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The myth of Echo and Narcissus",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.089,
+      0.124,
+      0.912,
+      0.486
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
   "kind": "question",
   "totalMarks": 6,
   "tariffModel": {
@@ -13310,6 +13331,27 @@
   "conceptId": "jc-classics-myth-echo-narcissus-explains-origin-echo",
   "questionText": "This myth of Echo and Narcissus explains the origin of an echo. Summarise another ancient Greek/ Roman myth which explains how something was first created or got its name.",
   "stem": "Read this passage about the myth of Echo and Narcissus and answer the questions below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "The myth of Echo and Narcissus",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.089,
+      0.124,
+      0.912,
+      0.486
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2024 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
   "kind": "question",
   "totalMarks": 10,
   "tariffModel": {
