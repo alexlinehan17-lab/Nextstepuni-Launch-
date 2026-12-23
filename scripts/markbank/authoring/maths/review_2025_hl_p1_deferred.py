@@ -52,7 +52,7 @@ A('2-b-ii','Q2(b)(ii)','10D',[11],[7],'3-2','indices-and-logs',
   ['Finds one correct value of x'],stem='Part (b)(i) asks you to solve 1/y + 2y = 3, where y ∈ ℝ, y ≠ 0.')
 A('3-a','Q3(a)','5C',[12],[8],'4-4','complex-numbers',
   'The complex number z₁ is shown in the Argand diagram below. Three other complex numbers are plotted, and are labelled A, B, and C, respectively. Write A, B, and C in the appropriate spaces in the table below, to show which point represents each complex number: −z₁, the complex conjugate of z₁, and iz₁.',
-  ['One point correctly identified'],stem='In this question, i² = −1. The original Argand diagram and table are included.')
+  ['One point correctly identified'],stem='Note: In this question, i² = −1.')
 A('3-b','Q3(b)','15D',[12],[8],'4-4','complex-numbers',
   'Use De Moivre’s theorem to solve the equation w² = 4i. Give each answer in the form a + bi, where a, b ∈ ℝ.',
   ['2 steps correct','3 steps correct','Roots found correctly, but one or both in polar form'],stem='In this question, i² = −1.')

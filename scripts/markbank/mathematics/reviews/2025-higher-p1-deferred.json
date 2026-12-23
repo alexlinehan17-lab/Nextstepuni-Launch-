@@ -326,7 +326,7 @@
       "examTopicIds": [
         "mathematics-higher-complex-numbers"
       ],
-      "stem": "In this question, i² = −1. The original Argand diagram and table are included.",
+      "stem": "Note: In this question, i² = −1.",
       "questionText": "The complex number z₁ is shown in the Argand diagram below. Three other complex numbers are plotted, and are labelled A, B, and C, respectively. Write A, B, and C in the appropriate spaces in the table below, to show which point represents each complex number: −z₁, the complex conjugate of z₁, and iz₁.",
       "solutionQuotes": [
         "One point correctly identified"

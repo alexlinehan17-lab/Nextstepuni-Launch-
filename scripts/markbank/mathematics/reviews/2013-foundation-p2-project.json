@@ -646,7 +646,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram.",
+      "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
       "questionText": "Write down the coordinates of B and C."
     },
     {
@@ -673,7 +673,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+      "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
       "questionText": "On the diagram mark M, the midpoint of [AB]."
     },
     {
@@ -700,7 +700,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+      "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
       "questionText": "Use a formula to find the coordinates of M, the midpoint of [AB]."
     },
     {
@@ -727,7 +727,7 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+      "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
       "questionText": "Use a formula to find the length of [BC], the longest side of the triangle."
     },
     {
@@ -837,7 +837,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+      "stem": "The diagram shows the point C and the right angled triangle XYZ.",
       "questionText": "Construct X′Y′Z′ on the supplied diagram."
     },
     {
@@ -865,7 +865,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+      "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
       "questionText": "Given |XY| = 2 cm, find |X′Y′|.",
       "fullCreditMinusOne": true
     },
@@ -894,7 +894,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+      "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
       "questionText": "Given |Z′Y′| = 8 cm, find |ZY|. Show your calculations.",
       "fullCreditMinusOne": true
     },
@@ -923,7 +923,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. |XY| = 2 cm and |Z′Y′| = 8 cm; the right angle is at Y.",
+      "stem": "The diagram shows the point C and the right angled triangle XYZ.",
       "questionText": "Find the area of triangle XYZ.",
       "fullCreditMinusOne": true
     },
@@ -1031,7 +1031,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+      "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
       "questionText": "Find |DC|.",
       "fullCreditMinusOne": true
     },
@@ -1059,7 +1059,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+      "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
       "questionText": "Find ∠ABC."
     },
     {
@@ -1085,7 +1085,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+      "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
       "questionText": "Name one pair of parallel lines in the diagram.",
       "selectionChoice": {
         "groupId": "q8b-c-parallel-pair",
@@ -1123,7 +1123,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+      "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
       "questionText": "Is the statement |DO| = |OB| and |AO| = |OC| true or false? Give a reason."
     },
     {
@@ -1150,7 +1150,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+      "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
       "questionText": "Construct the image of ABCD under axial symmetry in line AB on the supplied diagram."
     },
     {
@@ -1176,7 +1176,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+      "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
       "questionText": "On which day did Michelle spend the most?"
     },
     {
@@ -1203,7 +1203,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+      "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
       "questionText": "Find the difference between the most and least amount Michelle spent in a day."
     },
     {
@@ -1230,7 +1230,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+      "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
       "questionText": "Draw a bar chart to show the amount Michelle spent each day."
     },
     {
@@ -1259,7 +1259,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+      "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
       "questionText": "Calculate the mean amount per day spent by Michelle during that week."
     },
     {
@@ -1288,7 +1288,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+      "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
       "questionText": "Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?"
     },
     {
@@ -1316,7 +1316,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+      "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
       "questionText": "Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement."
     },
     {

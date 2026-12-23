@@ -1,0 +1,2340 @@
+{
+ "date": "2026-12-23",
+ "rule": "No question in our own words (23 Dec 2026): a retold question carries the printed words of the paper, lifted by program, never typed.",
+ "script": "scripts/markbank/authoring/lift_maths_wording_20261223.py",
+ "readings": "scripts/markbank/authoring/reviews/maths-wording-20261223-readings.json",
+ "counts": {
+  "changed": 138,
+  "noStemAfter": 9,
+  "glyphRepaired": 45,
+  "secondReadingAgrees": 99,
+  "sentencesHeldBack": 13
+ },
+ "generatorVariablesRemoved": {
+  "scripts/markbank/authoring/maths/review_2013_fl_p1.py": [
+   "nums",
+   "pitch",
+   "net",
+   "ann"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_fl_p1_project.py": [
+   "nums",
+   "pitch",
+   "net",
+   "ann"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_fl_p2.py": [
+   "triangle",
+   "enlarge"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_fl_p2_project.py": [
+   "triangle",
+   "enlarge"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_hl_p1.py": [
+   "match"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_hl_p1_project.py": [
+   "graphs",
+   "match"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_hl_p2.py": [
+   "ship",
+   "fixed"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_hl_p2_project.py": [
+   "ship",
+   "fixed"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_ol_p1.py": [
+   "z"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_ol_p1_project.py": [
+   "z"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_ol_p2.py": [
+   "sea",
+   "boat"
+  ],
+  "scripts/markbank/authoring/maths/review_2013_ol_p2_project.py": [
+   "sea",
+   "boat"
+  ]
+ },
+ "leftUntilPictured": [
+  {
+   "id": "maths-2014-fl-p2-project-q8a-a",
+   "stem": "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
+   "why": "no picture of the printed question; the retold sentence is the only place the card shows the paper's table or diagram"
+  },
+  {
+   "id": "maths-2014-fl-p2-project-q8a-b",
+   "stem": "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
+   "why": "no picture of the printed question; the retold sentence is the only place the card shows the paper's table or diagram"
+  },
+  {
+   "id": "maths-2014-fl-p2-project-q8a-c",
+   "stem": "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
+   "why": "no picture of the printed question; the retold sentence is the only place the card shows the paper's table or diagram"
+  },
+  {
+   "id": "maths-2026-ol-p1-q7-a-i-ii",
+   "stem": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). The timetable on the original page gives the times of routes A to F at each stop from Dublin Airport to Waterford Bus Station.",
+   "why": "no picture of the printed question; the retold sentence is the only place the card shows the paper's table or diagram"
+  },
+  {
+   "id": "maths-2026-ol-p1-q7-a-iii",
+   "stem": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). The timetable on the original page gives the times of routes A to F at each stop from Dublin Airport to Waterford Bus Station.",
+   "why": "no picture of the printed question; the retold sentence is the only place the card shows the paper's table or diagram"
+  }
+ ],
+ "cards": [
+  {
+   "id": "maths-2013-fl-p1-project-q10-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q10(a)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks.",
+   "stemAfter": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q10-b-row-2",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q10(b), Q10(c)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+   "stemAfter": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q10-d",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q10(d)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+   "stemAfter": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q10-e",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q10(e)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+   "stemAfter": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q10-f",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q10(f)(i), Q10(f)(ii)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+   "stemAfter": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q10-g",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q10(g)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+   "stemAfter": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q10-h",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q10(h)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    14,
+    15
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Part (g): draw the graph for 0 ≤ x ≤ 75.",
+   "stemAfter": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
+   "glyphRepaired": false,
+   "repairs": [
+    "held back: the question text carries it"
+   ],
+   "secondReading": "agrees on every printed word, counting the sentences held back because the question text carries them; agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part",
+   "heldBack": [
+    "Ann needed 180 rails for another fences she built in the same way."
+   ]
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q2-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q2(a)(i), Q2(a)(ii)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    4
+   ],
+   "stemBefore": "The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied.",
+   "stemAfter": "The table below shows a list of numbers and a list of sets that a number could be an element of.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q3-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q3(a)(i), Q3(a)(ii)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    5
+   ],
+   "stemBefore": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+   "stemAfter": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
+   "glyphRepaired": true,
+   "repairs": [
+    "decimal point"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q3-b",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q3(b)(i), Q3(b)(ii)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    5
+   ],
+   "stemBefore": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+   "stemAfter": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
+   "glyphRepaired": true,
+   "repairs": [
+    "decimal point",
+    "held back: the question text carries it"
+   ],
+   "secondReading": "agrees on every printed word, counting the sentences held back because the question text carries them; agrees",
+   "heldBack": [
+    "The centre circle of the soccer pitch has a radius of 9·15 m."
+   ]
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q5-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(a)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    7
+   ],
+   "stemBefore": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+   "stemAfter": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q5-b",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(b)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    7
+   ],
+   "stemBefore": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+   "stemAfter": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-project-q5-c",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(c)",
+   "paperFile": "LC003BLP130EV.pdf",
+   "paperPages": [
+    7
+   ],
+   "stemBefore": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+   "stemAfter": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-q2-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q2(a)(i), Q2(a)(ii)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    4
+   ],
+   "stemBefore": "The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied.",
+   "stemAfter": "The table below shows a list of numbers and a list of sets that a number could be an element of.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-q3-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q3(a)(i), Q3(a)(ii)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    5
+   ],
+   "stemBefore": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+   "stemAfter": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
+   "glyphRepaired": true,
+   "repairs": [
+    "decimal point"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-q3-b",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q3(b)(i), Q3(b)(ii)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    5
+   ],
+   "stemBefore": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+   "stemAfter": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
+   "glyphRepaired": true,
+   "repairs": [
+    "decimal point",
+    "held back: the question text carries it"
+   ],
+   "secondReading": "agrees on every printed word, counting the sentences held back because the question text carries them; agrees",
+   "heldBack": [
+    "The centre circle of the soccer pitch has a radius of 9·15 m."
+   ]
+  },
+  {
+   "id": "maths-2013-fl-p1-q5-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(a)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    7
+   ],
+   "stemBefore": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+   "stemAfter": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-q5-b",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(b)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    7
+   ],
+   "stemBefore": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+   "stemAfter": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-q5-c",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(c)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    7
+   ],
+   "stemBefore": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+   "stemAfter": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-q9-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(a)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks.",
+   "stemAfter": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p1-q9-b-row-2",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(b), Q9(c)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+   "stemAfter": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part"
+  },
+  {
+   "id": "maths-2013-fl-p1-q9-d",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(d)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+   "stemAfter": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part"
+  },
+  {
+   "id": "maths-2013-fl-p1-q9-e",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(e)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+   "stemAfter": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part"
+  },
+  {
+   "id": "maths-2013-fl-p1-q9-f",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(f)(i), Q9(f)(ii)",
+   "paperFile": "LC003BLP100EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+   "stemAfter": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the stem also carries setup printed between the parts before this one, which the reader filed under the earlier part"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q5-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(a)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram.",
+   "stemAfter": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q5-b-i",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(b)(i)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+   "stemAfter": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q5-b-ii",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(b)(ii)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+   "stemAfter": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q5-c",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(c)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+   "stemAfter": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q7-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(a)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q7-b-i",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(i)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    10,
+    11
+   ],
+   "stemBefore": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "space by position"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q7-b-ii",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(ii)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    10,
+    11
+   ],
+   "stemBefore": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "space by position"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q7-b-iii",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(iii)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. |XY| = 2 cm and |Z′Y′| = 8 cm; the right angle is at Y.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q8b-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(a)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q8b-b",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(b)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q8b-c-ab-dc",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(c)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q8b-d",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(d)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q8b-e",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(e)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q9-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(a)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q9-b",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(b)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q9-c",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(c)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q9-d",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(d)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q9-e",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(e)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    14,
+    15
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-project-q9-f",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(f)",
+   "paperFile": "LC003BLP230EV.pdf",
+   "paperPages": [
+    14,
+    15
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [
+    "held back: the question text carries it"
+   ],
+   "secondReading": "agrees on every printed word, counting the sentences held back because the question text carries them; agrees",
+   "heldBack": [
+    "On average Jerry spent €4 per day more than Michelle."
+   ]
+  },
+  {
+   "id": "maths-2013-fl-p2-q5-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(a)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram.",
+   "stemAfter": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q5-b-i",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(b)(i)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+   "stemAfter": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q5-b-ii",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(b)(ii)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+   "stemAfter": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q5-c",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q5(c)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+   "stemAfter": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q7-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(a)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q7-b-i",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(i)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    10,
+    11
+   ],
+   "stemBefore": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "space by position"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q7-b-ii",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(ii)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    10,
+    11
+   ],
+   "stemBefore": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "space by position"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q7-b-iii",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q7(b)(iii)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. |XY| = 2 cm and |Z′Y′| = 8 cm; the right angle is at Y.",
+   "stemAfter": "The diagram shows the point C and the right angled triangle XYZ.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q8b-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(a)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q8b-b",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(b)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q8b-c-ab-dc",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(c)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q8b-d",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(d)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q8b-e",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q8B(e)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+   "stemAfter": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q9-a",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(a)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q9-b",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(b)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q9-c",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(c)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q9-d",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(d)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q9-e",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(e)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    14,
+    15
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-fl-p2-q9-f",
+   "year": 2013,
+   "level": "foundation",
+   "questionRef": "Q9(f)",
+   "paperFile": "LC003BLP200EV.pdf",
+   "paperPages": [
+    14,
+    15
+   ],
+   "stemBefore": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+   "stemAfter": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
+   "glyphRepaired": false,
+   "repairs": [
+    "held back: the question text carries it"
+   ],
+   "secondReading": "agrees on every printed word, counting the sentences held back because the question text carries them; agrees",
+   "heldBack": [
+    "On average Jerry spent €4 per day more than Michelle."
+   ]
+  },
+  {
+   "id": "maths-2013-hl-p1-project-q5-a",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q5(a)",
+   "paperFile": "LC003ALP130EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs.",
+   "stemAfter": "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p1-project-q5-b",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q5(b)",
+   "paperFile": "LC003ALP130EV.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs. Part (a): match each of the four function types to its function, first derivative and second derivative.",
+   "stemAfter": "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order).",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p1-project-q9-a-i",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(a)(i)",
+   "paperFile": "LC003ALP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p1-project-q9-a-ii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(a)(ii)",
+   "paperFile": "LC003ALP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-hl-p1-project-q9-b",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(b)",
+   "paperFile": "LC003ALP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p1-project-q9-c",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(c)",
+   "paperFile": "LC003ALP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p1-project-q9-d",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(d)",
+   "paperFile": "LC003ALP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-hl-p1-project-q9-e",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(e)",
+   "paperFile": "LC003ALP130EV.pdf",
+   "paperPages": [
+    14
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-hl-p1-q6-a-i",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6(a)(i)",
+   "paperFile": "LC003ALP100EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p1-q6-a-ii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6(a)(ii)",
+   "paperFile": "LC003ALP100EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-hl-p1-q6-b",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6(b)",
+   "paperFile": "LC003ALP100EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p1-q6-c",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6(c)",
+   "paperFile": "LC003ALP100EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p1-q6-d",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6(d)",
+   "paperFile": "LC003ALP100EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-hl-p1-q6-e",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6(e)",
+   "paperFile": "LC003ALP100EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ.",
+   "stemAfter": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-hl-p1-q7-c-i",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q7(c)(i)",
+   "paperFile": "LC003ALP100EV.pdf",
+   "paperPages": [
+    13
+   ],
+   "stemBefore": "The original right-angled triangle has hypotenuse 1, side x opposite angle y and a marked right angle.",
+   "stemAfter": null,
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q6a-c",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6A(c)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "Use the original obtuse triangle ABC shown on the paper.",
+   "stemAfter": null,
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q6b-b",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6B(b)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    11
+   ],
+   "stemBefore": "Refer to the original diagram with E and F on the diagonal AC.",
+   "stemAfter": null,
+   "glyphRepaired": false,
+   "repairs": [
+    "held back: the question text carries it"
+   ],
+   "secondReading": "agrees on every printed word, counting the sentences held back because the question text carries them; agrees",
+   "heldBack": [
+    "In the parallelogram ABCD, DE is perpendicular to AC.",
+    "BF is perpendicular to AC."
+   ]
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q7-c",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q7(c)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg.",
+   "stemAfter": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q8-a-i",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q8(a)(i)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed.",
+   "stemAfter": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q8-a-ii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q8(a)(ii)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(i): find the distance from R to HP.",
+   "stemAfter": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q8-b",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q8(b)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    17
+   ],
+   "stemBefore": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T.",
+   "stemAfter": null,
+   "glyphRepaired": true,
+   "repairs": [
+    "held back: the question text carries it",
+    "math-font glyph"
+   ],
+   "secondReading": "agrees on every printed word, counting the sentences held back because the question text carries them; agrees",
+   "heldBack": [
+    "The point T is directly east of the point R.",
+    "|HT| = 110 km and |TP| = 80 km."
+   ]
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q9-b-i",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(b)(i)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    18
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+   "stemAfter": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
+   "glyphRepaired": true,
+   "repairs": [
+    "drawn bar",
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q9-b-ii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(b)(ii)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    18
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+   "stemAfter": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
+   "glyphRepaired": true,
+   "repairs": [
+    "drawn bar",
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q9-c-i",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(c)(i)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    20
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+   "stemAfter": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
+   "glyphRepaired": true,
+   "repairs": [
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q9-c-ii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(c)(ii)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    20
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+   "stemAfter": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
+   "glyphRepaired": true,
+   "repairs": [
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q9-c-iii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(c)(iii)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    20
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Part (c)(ii): find its area in terms of r₂ = x, with 0 < x < 6.",
+   "stemAfter": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
+   "glyphRepaired": true,
+   "repairs": [
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-project-q9-d",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(d)",
+   "paperFile": "LC003ALP230EV.pdf",
+   "paperPages": [
+    18,
+    21
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+   "stemAfter": null,
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-hl-p2-q6a-c",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6A(c)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "Use the original obtuse triangle ABC shown on the paper.",
+   "stemAfter": null,
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q6b-b",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q6B(b)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    11
+   ],
+   "stemBefore": "Refer to the original diagram with E and F on the diagonal AC.",
+   "stemAfter": null,
+   "glyphRepaired": false,
+   "repairs": [
+    "held back: the question text carries it"
+   ],
+   "secondReading": "agrees on every printed word, counting the sentences held back because the question text carries them; agrees",
+   "heldBack": [
+    "In the parallelogram ABCD, DE is perpendicular to AC.",
+    "BF is perpendicular to AC."
+   ]
+  },
+  {
+   "id": "maths-2013-hl-p2-q7-c",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q7(c)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg.",
+   "stemAfter": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q8-a-i",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q8(a)(i)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed.",
+   "stemAfter": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q8-a-ii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q8(a)(ii)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(i): find the distance from R to HP.",
+   "stemAfter": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q8-b",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q8(b)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    17
+   ],
+   "stemBefore": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T.",
+   "stemAfter": null,
+   "glyphRepaired": true,
+   "repairs": [
+    "held back: the question text carries it",
+    "math-font glyph"
+   ],
+   "secondReading": "agrees on every printed word, counting the sentences held back because the question text carries them; agrees",
+   "heldBack": [
+    "The point T is directly east of the point R.",
+    "|HT| = 110 km and |TP| = 80 km."
+   ]
+  },
+  {
+   "id": "maths-2013-hl-p2-q9-b-i",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(b)(i)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    18
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+   "stemAfter": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
+   "glyphRepaired": true,
+   "repairs": [
+    "drawn bar",
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q9-b-ii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(b)(ii)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    18
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+   "stemAfter": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
+   "glyphRepaired": true,
+   "repairs": [
+    "drawn bar",
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q9-c-i",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(c)(i)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    20
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+   "stemAfter": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
+   "glyphRepaired": true,
+   "repairs": [
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q9-c-ii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(c)(ii)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    20
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+   "stemAfter": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
+   "glyphRepaired": true,
+   "repairs": [
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q9-c-iii",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(c)(iii)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    20
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Part (c)(ii): find its area in terms of r₂ = x, with 0 < x < 6.",
+   "stemAfter": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
+   "glyphRepaired": true,
+   "repairs": [
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-hl-p2-q9-d",
+   "year": 2013,
+   "level": "higher",
+   "questionRef": "Q9(d)",
+   "paperFile": "LC003ALP200EV.pdf",
+   "paperPages": [
+    18,
+    21
+   ],
+   "stemBefore": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+   "stemAfter": null,
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p1-project-q1-a",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q1(a)",
+   "paperFile": "LC003GLP130EV.pdf",
+   "paperPages": [
+    3
+   ],
+   "stemBefore": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+   "stemAfter": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p1-project-q1-b",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q1(b)",
+   "paperFile": "LC003GLP130EV.pdf",
+   "paperPages": [
+    3
+   ],
+   "stemBefore": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Part (a): plot z₁ and z₂.",
+   "stemAfter": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p1-project-q1-c",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q1(c)",
+   "paperFile": "LC003GLP130EV.pdf",
+   "paperPages": [
+    3
+   ],
+   "stemBefore": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+   "stemAfter": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p1-project-q1-d",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q1(d)",
+   "paperFile": "LC003GLP130EV.pdf",
+   "paperPages": [
+    3
+   ],
+   "stemBefore": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+   "stemAfter": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p1-project-q8-h",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(h)",
+   "paperFile": "LC003GLP130EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph.",
+   "stemAfter": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p1-q1-a",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q1(a)",
+   "paperFile": "LC003GLP100EV.pdf",
+   "paperPages": [
+    3
+   ],
+   "stemBefore": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+   "stemAfter": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p1-q1-b",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q1(b)",
+   "paperFile": "LC003GLP100EV.pdf",
+   "paperPages": [
+    3
+   ],
+   "stemBefore": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Part (a): plot z₁ and z₂.",
+   "stemAfter": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p1-q1-c",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q1(c)",
+   "paperFile": "LC003GLP100EV.pdf",
+   "paperPages": [
+    3
+   ],
+   "stemBefore": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+   "stemAfter": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p1-q1-d",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q1(d)",
+   "paperFile": "LC003GLP100EV.pdf",
+   "paperPages": [
+    3
+   ],
+   "stemBefore": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+   "stemAfter": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p1-q6-h",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q6(h)",
+   "paperFile": "LC003GLP100EV.pdf",
+   "paperPages": [
+    10
+   ],
+   "stemBefore": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph.",
+   "stemAfter": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q6b",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q6B",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    11
+   ],
+   "stemBefore": "In the acute-angled triangle ABC, AP ⟂ BC, BQ ⟂ AC and CR ⟂ AB. The original diagram is supplied.",
+   "stemAfter": "In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q7-i",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q7(i)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Birth and death rates are per 10 000 of the estimated population in Ireland, 1990–2010. The original scatter plot is supplied.",
+   "stemAfter": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-a-i",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(i)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-a-ii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(ii)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-a-iii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(iii)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-a-iv",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(iv)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-a-v",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(v)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-b-i",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(b)(i)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-b-ii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(b)(ii)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16,
+    18
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-b-iii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(b)(iii)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16,
+    18
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-b-iv",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(b)(iv)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16,
+    18
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-c-i",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(c)(i)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16,
+    19
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-project-q8-c-ii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(c)(ii)",
+   "paperFile": "LC003GLP230EV.pdf",
+   "paperPages": [
+    16,
+    19
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-q6b",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q6B",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    11
+   ],
+   "stemBefore": "In the acute-angled triangle ABC, AP ⟂ BC, BQ ⟂ AC and CR ⟂ AB. The original diagram is supplied.",
+   "stemAfter": "In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph"
+   ],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-q7-i",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q7(i)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    12
+   ],
+   "stemBefore": "Birth and death rates are per 10 000 of the estimated population in Ireland, 1990–2010. The original scatter plot is supplied.",
+   "stemAfter": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-a-i",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(i)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-a-ii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(ii)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-a-iii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(iii)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-a-iv",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(iv)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-a-v",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(a)(v)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-b-i",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(b)(i)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-b-ii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(b)(ii)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16,
+    18
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-b-iii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(b)(iii)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16,
+    18
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-b-iv",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(b)(iv)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16,
+    18
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-c-i",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(c)(i)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16,
+    19
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees"
+  },
+  {
+   "id": "maths-2013-ol-p2-q8-c-ii",
+   "year": 2013,
+   "level": "ordinary",
+   "questionRef": "Q8(c)(ii)",
+   "paperFile": "LC003GLP200EV.pdf",
+   "paperPages": [
+    16,
+    19
+   ],
+   "stemBefore": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+   "stemAfter": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
+   "glyphRepaired": false,
+   "repairs": [],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  },
+  {
+   "id": "maths-2025-hl-deferred-p1-q3-a",
+   "year": 2025,
+   "level": "higher",
+   "questionRef": "Q3(a)",
+   "paperFile": "LC003ALP100EV-deferred.pdf",
+   "paperPages": [
+    8
+   ],
+   "stemBefore": "In this question, i² = −1. The original Argand diagram and table are included.",
+   "stemAfter": "Note: In this question, i² = −1.",
+   "glyphRepaired": true,
+   "repairs": [
+    "math-font glyph",
+    "sub/superscript"
+   ],
+   "secondReading": "agrees on every printed word; the reader also counted setup the card's own question text already carries, which the rule leaves out of the stem"
+  }
+ ]
+}

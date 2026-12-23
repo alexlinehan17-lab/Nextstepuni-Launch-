@@ -140,7 +140,7 @@
       "examTopicIds": [
         "mathematics-foundation-number-systems"
       ],
-      "stem": "The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied.",
+      "stem": "The table below shows a list of numbers and a list of sets that a number could be an element of.",
       "questionText": "(i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly."
     },
     {
@@ -197,7 +197,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+      "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
       "questionText": "(i) Find the length of the soccer pitch. (ii) Find its perimeter.",
       "fullCreditMinusOne": true
     },
@@ -226,7 +226,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+      "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
       "questionText": "The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
       "fullCreditMinusOne": true
     },
@@ -308,7 +308,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+      "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
       "questionText": "Find w, the length of the base, and d, the height of each triangular side.",
       "fullCreditMinusOne": true
     },
@@ -335,7 +335,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+      "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
       "questionText": "Find the area of the base of the figure.",
       "fullCreditMinusOne": true
     },
@@ -362,7 +362,7 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "stem": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+      "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
       "questionText": "Find the total surface area of the figure.",
       "fullCreditMinusOne": true
     },
@@ -839,7 +839,7 @@
       "examTopicIds": [
         "mathematics-foundation-algebra"
       ],
-      "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks.",
+      "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses.",
       "questionText": "Complete the table."
     },
     {
@@ -866,7 +866,7 @@
       "examTopicIds": [
         "mathematics-foundation-algebra"
       ],
-      "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+      "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
       "questionText": "(b) Write an algebraic expression to represent Jim’s rule, using x to represent the number of posts and y to represent the number of rails. (c) Test your expression in (b) above using the numbers in one row of the table.",
       "selectionChoice": {
         "groupId": "q10-b-c",
@@ -906,7 +906,7 @@
       "examTopicIds": [
         "mathematics-foundation-algebra"
       ],
-      "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+      "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence.",
       "questionText": "Jim uses 60 posts. Find the number of rails he needs."
     },
     {
@@ -932,7 +932,7 @@
       "examTopicIds": [
         "mathematics-foundation-algebra"
       ],
-      "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+      "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer.",
       "questionText": "Write an algebraic expression for Ann’s rule using x for posts and y for rails."
     },
     {
@@ -961,7 +961,7 @@
       "examTopicIds": [
         "mathematics-foundation-algebra"
       ],
-      "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+      "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
       "questionText": "Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed."
     },
     {
@@ -989,7 +989,7 @@
       "examTopicIds": [
         "mathematics-foundation-graphs-of-functions"
       ],
-      "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+      "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
       "questionText": "Draw the graph representing Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ, on the supplied grid."
     },
     {
@@ -1016,7 +1016,7 @@
       "examTopicIds": [
         "mathematics-foundation-graphs-of-functions"
       ],
-      "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Part (g): draw the graph for 0 ≤ x ≤ 75.",
+      "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
       "questionText": "Ann needs 180 rails for another fence built in the same way. Use your graph to find the number of posts."
     }
   ],

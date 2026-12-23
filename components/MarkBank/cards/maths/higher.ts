@@ -41648,7 +41648,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q5-a", topicId: "maths-5-2", conceptId: "p1-project-q5-a",
     section: "A", questionRef: "2013 HL Paper 1 Q5(a) — Project Maths",
-    stem: "Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs.",
+    stem: "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order).",
     questionText: "Complete the table by matching the function to its first derivative and its second derivative. Rows: Quadratic, Cubic, Trigonometric, Exponential. Columns: Function, First derivative, Second derivative.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -41672,7 +41672,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q5-a.png",
           "srcHash": "49d94b1c6f04281ced85103925600bc4",
-          "alt": "The question as printed on the paper — Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs. Complete the table by matching the function to its first derivative and its second derivative. Rows: Quadratic, Cubic, Trigonometric, Exponential. Columns: Function, First derivative, Second derivative.",
+          "alt": "The question as printed on the paper — Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order). Complete the table by matching the function to its first derivative and its second derivative. Rows: Quadratic, Cubic, Trigonometric, Exponential. Columns: Function, First derivative, Second derivative.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -41693,7 +41693,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q5-b", topicId: "maths-5-2", conceptId: "p1-project-q5-b",
     section: "A", questionRef: "2013 HL Paper 1 Q5(b) — Project Maths",
-    stem: "Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs. Part (a): match each of the four function types to its function, first derivative and second derivative.",
+    stem: "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order).",
     questionText: "For one row in the table, explain your choice of first derivative and second derivative.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -41716,7 +41716,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q5-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q5-b.png",
           "srcHash": "63c00995c5556e936db2aef2e31dfa35",
-          "alt": "The question as printed on the paper — Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs. Part (a): match each of the four function types to its function, first derivative and second derivative. For one row in the table, explain your choice of first derivative and second derivative.",
+          "alt": "The question as printed on the paper — Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order). For one row in the table, explain your choice of first derivative and second derivative.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42459,7 +42459,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q9-a-i", topicId: "maths-3-1", conceptId: "p1-project-q9-a-i",
     section: "B", questionRef: "2013 HL Paper 1 Q9(a)(i) — Project Maths",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "Draw the fourth pattern in the sequence.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -42481,7 +42481,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q9-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q9-a-i.png",
           "srcHash": "0d4f68c8a9734dd7d57c7bc5e8cfd566",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Draw the fourth pattern in the sequence.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Draw the fourth pattern in the sequence.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42502,7 +42502,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q9-a-ii", topicId: "maths-3-1", conceptId: "p1-project-q9-a-ii",
     section: "B", questionRef: "2013 HL Paper 1 Q9(a)(ii) — Project Maths",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -42525,7 +42525,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q9-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q9-a-ii.png",
           "srcHash": "e0042774a6289ef461065e52a0242446",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42546,7 +42546,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q9-b", topicId: "maths-3-1", conceptId: "p1-project-q9-b",
     section: "B", questionRef: "2013 HL Paper 1 Q9(b) — Project Maths",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "Write an expression in n for the number of triangles in the nth pattern in the sequence.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -42568,7 +42568,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q9-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q9-b.png",
           "srcHash": "468b9b49ef622e1f0d99bb733b0b36a8",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Write an expression in n for the number of triangles in the nth pattern in the sequence.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Write an expression in n for the number of triangles in the nth pattern in the sequence.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42589,7 +42589,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q9-c", topicId: "maths-3-1", conceptId: "p1-project-q9-c",
     section: "B", questionRef: "2013 HL Paper 1 Q9(c) — Project Maths",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)th pattern into the nth pattern.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -42613,7 +42613,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q9-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q9-c.png",
           "srcHash": "e8e0637e5aefe37a14787d535f26f9bd",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)th pattern into the nth pattern.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)th pattern into the nth pattern.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42634,7 +42634,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q9-d", topicId: "maths-3-1", conceptId: "p1-project-q9-d",
     section: "B", questionRef: "2013 HL Paper 1 Q9(d) — Project Maths",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "The number of matchsticks in the nth pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -42658,7 +42658,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q9-d",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q9-d.png",
           "srcHash": "9addec3bd8d16e7121e11d6a5649484d",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. The number of matchsticks in the nth pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. The number of matchsticks in the nth pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42679,7 +42679,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q9-e", topicId: "maths-3-1", conceptId: "p1-project-q9-e",
     section: "B", questionRef: "2013 HL Paper 1 Q9(e) — Project Maths",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -42704,7 +42704,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q9-e",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q9-e.png",
           "srcHash": "70ec8064535ce4a1b43110ebb9f49545",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ. One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43552,7 +43552,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q6a-c", topicId: "maths-2-1", conceptId: "p2-project-q6a-c",
     section: "A", questionRef: "2013 HL Paper 2 Q6A(c) — Project Maths",
-    stem: "Use the original obtuse triangle ABC shown on the paper.",
     questionText: "Construct the orthocentre of the triangle ABC below. Show all construction lines clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -43579,7 +43578,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q6A-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q6A-c.png",
           "srcHash": "cf1977c655630891c7dda04d88520fed",
-          "alt": "The question as printed on the paper — Use the original obtuse triangle ABC shown on the paper. Construct the orthocentre of the triangle ABC below. Show all construction lines clearly.",
+          "alt": "The question as printed on the paper — Construct the orthocentre of the triangle ABC below. Show all construction lines clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43647,7 +43646,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q6b-b", topicId: "maths-2-1", conceptId: "p2-project-q6b-b",
     section: "A", questionRef: "2013 HL Paper 2 Q6B(b) — Project Maths",
-    stem: "Refer to the original diagram with E and F on the diagonal AC.",
     questionText: "In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -43673,7 +43671,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q6B-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q6B-b.png",
           "srcHash": "1bdf978dd4cf61c7bc8ae1df5a43d935",
-          "alt": "The question as printed on the paper — Refer to the original diagram with E and F on the diagonal AC. In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
+          "alt": "The question as printed on the paper — In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43874,7 +43872,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-c", topicId: "maths-1-6", conceptId: "p2-project-q7-c",
     section: "B", questionRef: "2013 HL Paper 2 Q7(c) — Project Maths",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
     questionText: "Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -43898,7 +43896,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-c.png",
           "srcHash": "92eaef5c0f16b11903a713b454453df3",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg. Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44278,7 +44276,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q8-a-i", topicId: "maths-2-3", conceptId: "p2-project-q8-a-i",
     section: "B", questionRef: "2013 HL Paper 2 Q8(a)(i) — Project Maths",
-    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed.",
+    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
     questionText: "Find the distance from R to HP.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -44305,7 +44303,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q8-a-i.png",
           "srcHash": "7753d4a1374a21fc664613156a7a4019",
-          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Find the distance from R to HP.",
+          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P. Find the distance from R to HP.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44327,7 +44325,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q8-a-ii", topicId: "maths-2-3", conceptId: "p2-project-q8-a-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q8(a)(ii) — Project Maths",
-    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(i): find the distance from R to HP.",
+    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
     questionText: "Calculate |HP|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -44352,7 +44350,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q8-a-ii.png",
           "srcHash": "fc5df21ad134cc051a6d470b00130a4b",
-          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(i): find the distance from R to HP. Calculate |HP|.",
+          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P. Calculate |HP|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44374,7 +44372,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q8-b", topicId: "maths-2-3", conceptId: "p2-project-q8-b",
     section: "B", questionRef: "2013 HL Paper 2 Q8(b) — Project Maths",
-    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T.",
     questionText: "The point T is directly east of R. |HT| = 110 km and |TP| = 80 km. Find |RT|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -44399,7 +44396,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q8-b.png",
           "srcHash": "e92d6cf1c04050ae4eb9057445f0ff92",
-          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T. The point T is directly east of R. |HT| = 110 km and |TP| = 80 km. Find |RT|.",
+          "alt": "The question as printed on the paper — The point T is directly east of R. |HT| = 110 km and |TP| = 80 km. Find |RT|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44466,7 +44463,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q9-b-i", topicId: "maths-3-4", conceptId: "p2-project-q9-b-i",
     section: "B", questionRef: "2013 HL Paper 2 Q9(b)(i) — Project Maths",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+    stem: "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
     questionText: "Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44490,7 +44487,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-b-i.png",
           "srcHash": "265d312b6daf8d929476457e2590b58c",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃.",
+          "alt": "The question as printed on the paper — The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k. Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44511,7 +44508,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q9-b-ii", topicId: "maths-3-4", conceptId: "p2-project-q9-b-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q9(b)(ii) — Project Maths",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+    stem: "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
     questionText: "If r₂ = 2 and r₃ = 4, show that the area of the arbelos is the same as the area of the circle of diameter k.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44536,7 +44533,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-b-ii.png",
           "srcHash": "8975c8bdebde2571dc98ccd93442f84c",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. If r₂ = 2 and r₃ = 4, show that the area of the arbelos is the same as the area of the circle of diameter k.",
+          "alt": "The question as printed on the paper — The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k. If r₂ = 2 and r₃ = 4, show that the area of the arbelos is the same as the area of the circle of diameter k.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44557,7 +44554,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q9-c-i", topicId: "maths-3-4", conceptId: "p2-project-q9-c-i",
     section: "B", questionRef: "2013 HL Paper 2 Q9(c)(i) — Project Maths",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+    stem: "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
     questionText: "Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -44580,7 +44577,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-c-i.png",
           "srcHash": "d17b6e69ae981656c5bdf980ecc9e862",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
+          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44602,7 +44599,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q9-c-ii", topicId: "maths-3-4", conceptId: "p2-project-q9-c-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q9(c)(ii) — Project Maths",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+    stem: "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
     questionText: "In general, for r₁ = 6 cm and r₂ = x, 0 < x < 6, x ∈ ℝ, find an expression in x for the area of the arbelos.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44625,7 +44622,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-c-ii.png",
           "srcHash": "a977727588312c7c8025bb5dcc4f9666",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. In general, for r₁ = 6 cm and r₂ = x, 0 < x < 6, x ∈ ℝ, find an expression in x for the area of the arbelos.",
+          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. In general, for r₁ = 6 cm and r₂ = x, 0 < x < 6, x ∈ ℝ, find an expression in x for the area of the arbelos.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44646,7 +44643,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q9-c-iii", topicId: "maths-5-2", conceptId: "p2-project-q9-c-iii",
     section: "B", questionRef: "2013 HL Paper 2 Q9(c)(iii) — Project Maths",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Part (c)(ii): find its area in terms of r₂ = x, with 0 < x < 6.",
+    stem: "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
     questionText: "Hence, or otherwise, find the maximum area of an arbelos that can be formed in a semicircle of radius 6 cm.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44672,7 +44669,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-c-iii.png",
           "srcHash": "644992243d266171e02b2cf99a4a45a6",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Part (c)(ii): find its area in terms of r₂ = x, with 0 < x < 6. Hence, or otherwise, find the maximum area of an arbelos that can be formed in a semicircle of radius 6 cm.",
+          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Hence, or otherwise, find the maximum area of an arbelos that can be formed in a semicircle of radius 6 cm.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44693,7 +44690,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q9-d", topicId: "maths-2-1", conceptId: "p2-project-q9-d",
     section: "B", questionRef: "2013 HL Paper 2 Q9(d) — Project Maths",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
     questionText: "AS and FS cut the two smaller semicircles at T and R respectively. Prove that RSTC is a rectangle.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44716,7 +44712,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-d",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-d.png",
           "srcHash": "20d47e8bf1842088a0517f0e50e50c9b",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. AS and FS cut the two smaller semicircles at T and R respectively. Prove that RSTC is a rectangle.",
+          "alt": "The question as printed on the paper — AS and FS cut the two smaller semicircles at T and R respectively. Prove that RSTC is a rectangle.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45510,7 +45506,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q6-a-i", topicId: "maths-3-1", conceptId: "p1-q6-a-i",
     section: "B", questionRef: "2013 HL Paper 1 Q6(a)(i)",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "Draw the fourth pattern in the sequence.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45532,7 +45528,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q6-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q6-a-i.png",
           "srcHash": "bc194996c280a3e35edb072798b1af95",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Draw the fourth pattern in the sequence.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Draw the fourth pattern in the sequence.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45553,7 +45549,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q6-a-ii", topicId: "maths-3-1", conceptId: "p1-q6-a-ii",
     section: "B", questionRef: "2013 HL Paper 1 Q6(a)(ii)",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45576,7 +45572,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q6-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q6-a-ii.png",
           "srcHash": "cefaa10512d11556ff9f9de0864040e1",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45597,7 +45593,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q6-b", topicId: "maths-3-1", conceptId: "p1-q6-b",
     section: "B", questionRef: "2013 HL Paper 1 Q6(b)",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "Write an expression in n for the number of triangles in the nth pattern in the sequence.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -45619,7 +45615,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q6-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q6-b.png",
           "srcHash": "8c54988aed25e69505ad700c485925e4",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Write an expression in n for the number of triangles in the nth pattern in the sequence.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Write an expression in n for the number of triangles in the nth pattern in the sequence.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45640,7 +45636,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q6-c", topicId: "maths-3-1", conceptId: "p1-q6-c",
     section: "B", questionRef: "2013 HL Paper 1 Q6(c)",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)th pattern into the nth pattern.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -45664,7 +45660,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q6-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q6-c.png",
           "srcHash": "34fd260cdda6cfd24e54b7587da07bc0",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)th pattern into the nth pattern.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)th pattern into the nth pattern.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45685,7 +45681,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q6-d", topicId: "maths-3-1", conceptId: "p1-q6-d",
     section: "B", questionRef: "2013 HL Paper 1 Q6(d)",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "The number of matchsticks in the nth pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -45709,7 +45705,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q6-d",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q6-d.png",
           "srcHash": "d298ec8988ef85bf76c78ef4f5500c8a",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. The number of matchsticks in the nth pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b.",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. The number of matchsticks in the nth pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45730,7 +45726,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q6-e", topicId: "maths-3-1", conceptId: "p1-q6-e",
     section: "B", questionRef: "2013 HL Paper 1 Q6(e)",
-    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ.",
+    stem: "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
     questionText: "One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -45755,7 +45751,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q6-e",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q6-e.png",
           "srcHash": "9e27773b6c5c51ed0bd904334ad24744",
-          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ. One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?",
+          "alt": "The question as printed on the paper — Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below. One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45908,7 +45904,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q7-c-i", topicId: "maths-5-2", conceptId: "p1-q7-c-i",
     section: "C", questionRef: "2013 HL Paper 1 Q7(c)(i)",
-    stem: "The original right-angled triangle has hypotenuse 1, side x opposite angle y and a marked right angle.",
     questionText: "Write x in terms of sin y, using the diagram. Hence, show that dy/dx = 1/√(1 − x²).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45932,7 +45927,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q7-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q7-c-i.png",
           "srcHash": "37cf623addeb9921f2205621f74952ba",
-          "alt": "The question as printed on the paper — The original right-angled triangle has hypotenuse 1, side x opposite angle y and a marked right angle. Write x in terms of sin y, using the diagram. Hence, show that dy/dx = 1/√(1 − x²).",
+          "alt": "The question as printed on the paper — Write x in terms of sin y, using the diagram. Hence, show that dy/dx = 1/√(1 − x²).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47085,7 +47080,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q6a-c", topicId: "maths-2-1", conceptId: "p2-q6a-c",
     section: "A", questionRef: "2013 HL Paper 2 Q6A(c)",
-    stem: "Use the original obtuse triangle ABC shown on the paper.",
     questionText: "Construct the orthocentre of the triangle ABC below. Show all construction lines clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47112,7 +47106,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q6A-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q6A-c.png",
           "srcHash": "cf1977c655630891c7dda04d88520fed",
-          "alt": "The question as printed on the paper — Use the original obtuse triangle ABC shown on the paper. Construct the orthocentre of the triangle ABC below. Show all construction lines clearly.",
+          "alt": "The question as printed on the paper — Construct the orthocentre of the triangle ABC below. Show all construction lines clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47180,7 +47174,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q6b-b", topicId: "maths-2-1", conceptId: "p2-q6b-b",
     section: "A", questionRef: "2013 HL Paper 2 Q6B(b)",
-    stem: "Refer to the original diagram with E and F on the diagonal AC.",
     questionText: "In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -47206,7 +47199,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q6B-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q6B-b.png",
           "srcHash": "1bdf978dd4cf61c7bc8ae1df5a43d935",
-          "alt": "The question as printed on the paper — Refer to the original diagram with E and F on the diagonal AC. In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
+          "alt": "The question as printed on the paper — In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47407,7 +47400,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-c", topicId: "maths-1-6", conceptId: "p2-q7-c",
     section: "B", questionRef: "2013 HL Paper 2 Q7(c)",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
     questionText: "Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47431,7 +47424,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-c.png",
           "srcHash": "92eaef5c0f16b11903a713b454453df3",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg. Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47811,7 +47804,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q8-a-i", topicId: "maths-2-3", conceptId: "p2-q8-a-i",
     section: "B", questionRef: "2013 HL Paper 2 Q8(a)(i)",
-    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed.",
+    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
     questionText: "Find the distance from R to HP.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47838,7 +47831,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q8-a-i.png",
           "srcHash": "7753d4a1374a21fc664613156a7a4019",
-          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Find the distance from R to HP.",
+          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P. Find the distance from R to HP.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47860,7 +47853,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q8-a-ii", topicId: "maths-2-3", conceptId: "p2-q8-a-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q8(a)(ii)",
-    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(i): find the distance from R to HP.",
+    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
     questionText: "Calculate |HP|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47885,7 +47878,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q8-a-ii.png",
           "srcHash": "fc5df21ad134cc051a6d470b00130a4b",
-          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(i): find the distance from R to HP. Calculate |HP|.",
+          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P. Calculate |HP|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47907,7 +47900,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q8-b", topicId: "maths-2-3", conceptId: "p2-q8-b",
     section: "B", questionRef: "2013 HL Paper 2 Q8(b)",
-    stem: "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T.",
     questionText: "The point T is directly east of R. |HT| = 110 km and |TP| = 80 km. Find |RT|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47932,7 +47924,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q8-b.png",
           "srcHash": "e92d6cf1c04050ae4eb9057445f0ff92",
-          "alt": "The question as printed on the paper — A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T. The point T is directly east of R. |HT| = 110 km and |TP| = 80 km. Find |RT|.",
+          "alt": "The question as printed on the paper — The point T is directly east of R. |HT| = 110 km and |TP| = 80 km. Find |RT|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47999,7 +47991,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q9-b-i", topicId: "maths-3-4", conceptId: "p2-q9-b-i",
     section: "B", questionRef: "2013 HL Paper 2 Q9(b)(i)",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+    stem: "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
     questionText: "Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48023,7 +48015,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-b-i.png",
           "srcHash": "265d312b6daf8d929476457e2590b58c",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃.",
+          "alt": "The question as printed on the paper — The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k. Show that, for fixed r₁, the perimeter of the arbelos is independent of the values of r₂ and r₃.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -48044,7 +48036,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q9-b-ii", topicId: "maths-3-4", conceptId: "p2-q9-b-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q9(b)(ii)",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+    stem: "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
     questionText: "If r₂ = 2 and r₃ = 4, show that the area of the arbelos is the same as the area of the circle of diameter k.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48069,7 +48061,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-b-ii.png",
           "srcHash": "8975c8bdebde2571dc98ccd93442f84c",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. If r₂ = 2 and r₃ = 4, show that the area of the arbelos is the same as the area of the circle of diameter k.",
+          "alt": "The question as printed on the paper — The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k. If r₂ = 2 and r₃ = 4, show that the area of the arbelos is the same as the area of the circle of diameter k.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -48090,7 +48082,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q9-c-i", topicId: "maths-3-4", conceptId: "p2-q9-c-i",
     section: "B", questionRef: "2013 HL Paper 2 Q9(c)(i)",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+    stem: "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
     questionText: "Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -48113,7 +48105,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-c-i.png",
           "srcHash": "d17b6e69ae981656c5bdf980ecc9e862",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
+          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -48135,7 +48127,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q9-c-ii", topicId: "maths-3-4", conceptId: "p2-q9-c-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q9(c)(ii)",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+    stem: "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
     questionText: "In general, for r₁ = 6 cm and r₂ = x, 0 < x < 6, x ∈ ℝ, find an expression in x for the area of the arbelos.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48158,7 +48150,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-c-ii.png",
           "srcHash": "a977727588312c7c8025bb5dcc4f9666",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. In general, for r₁ = 6 cm and r₂ = x, 0 < x < 6, x ∈ ℝ, find an expression in x for the area of the arbelos.",
+          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. In general, for r₁ = 6 cm and r₂ = x, 0 < x < 6, x ∈ ℝ, find an expression in x for the area of the arbelos.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -48179,7 +48171,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q9-c-iii", topicId: "maths-5-2", conceptId: "p2-q9-c-iii",
     section: "B", questionRef: "2013 HL Paper 2 Q9(c)(iii)",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Part (c)(ii): find its area in terms of r₂ = x, with 0 < x < 6.",
+    stem: "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
     questionText: "Hence, or otherwise, find the maximum area of an arbelos that can be formed in a semicircle of radius 6 cm.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48205,7 +48197,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-c-iii.png",
           "srcHash": "644992243d266171e02b2cf99a4a45a6",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Part (c)(ii): find its area in terms of r₂ = x, with 0 < x < 6. Hence, or otherwise, find the maximum area of an arbelos that can be formed in a semicircle of radius 6 cm.",
+          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Hence, or otherwise, find the maximum area of an arbelos that can be formed in a semicircle of radius 6 cm.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -48226,7 +48218,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q9-d", topicId: "maths-2-1", conceptId: "p2-q9-d",
     section: "B", questionRef: "2013 HL Paper 2 Q9(d)",
-    stem: "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
     questionText: "AS and FS cut the two smaller semicircles at T and R respectively. Prove that RSTC is a rectangle.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48249,7 +48240,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-d",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-d.png",
           "srcHash": "20d47e8bf1842088a0517f0e50e50c9b",
-          "alt": "The question as printed on the paper — The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. AS and FS cut the two smaller semicircles at T and R respectively. Prove that RSTC is a rectangle.",
+          "alt": "The question as printed on the paper — AS and FS cut the two smaller semicircles at T and R respectively. Prove that RSTC is a rectangle.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -67491,7 +67482,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2025 Higher Level, deferred examination — © State Examinations Commission.",
     id: "maths-2025-hl-deferred-p1-q3-a", topicId: "maths-4-4", conceptId: "deferred-p1-q3-a",
     section: "A", questionRef: "2025 HL Paper 1 Q3(a) — Deferred sitting",
-    stem: "In this question, i² = −1. The original Argand diagram and table are included.",
+    stem: "Note: In this question, i² = −1.",
     questionText: "The complex number z₁ is shown in the Argand diagram below. Three other complex numbers are plotted, and are labelled A, B, and C, respectively. Write A, B, and C in the appropriate spaces in the table below, to show which point represents each complex number: −z₁, the complex conjugate of z₁, and iz₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -67513,7 +67504,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2025-hl-p1-deferred-q3-a-question",
           "src": "/exam-figures/maths/markbank/maths-2025-hl-p1-deferred-q3-a-question.png",
           "srcHash": "9274bfa4d16c4e33d555c9a70ca6002d",
-          "alt": "The question as printed on the paper — In this question, i² = −1. The original Argand diagram and table are included. The complex number z₁ is shown in the Argand diagram below. Three other complex numbers are plotted, and are labelled A, B, and C, respectively. Write A, B, and C in the appropriate spaces in the table below, to show which point represents each complex number: −z₁, the complex conjugate of z₁, and iz₁.",
+          "alt": "The question as printed on the paper — Note: In this question, i² = −1. The complex number z₁ is shown in the Argand diagram below. Three other complex numbers are plotted, and are labelled A, B, and C, respectively. Write A, B, and C in the appropriate spaces in the table below, to show which point represents each complex number: −z₁, the complex conjugate of z₁, and iz₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2025 Higher Level, deferred examination — © State Examinations Commission"
     },

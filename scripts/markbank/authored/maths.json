@@ -126978,7 +126978,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-project-q5-a",
-  "stem": "Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs.",
+  "stem": "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order).",
   "figureKey": "maths-2013-HL-scheme-project-p014-i0"
  },
  {
@@ -127013,7 +127013,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-project-q5-b",
-  "stem": "Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs. Part (a): match each of the four function types to its function, first derivative and second derivative.",
+  "stem": "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order).",
   "figureKey": "maths-2013-HL-scheme-project-p014-i1"
  },
  {
@@ -127691,7 +127691,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-project-q9-a-i",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-project-p021-i0"
  },
  {
@@ -127726,7 +127726,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-project-q9-a-ii",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-project-p021-i1"
  },
  {
@@ -127754,7 +127754,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-project-q9-b",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-project-p022-i0"
  },
  {
@@ -127789,7 +127789,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-project-q9-c",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-project-p022-i1"
  },
  {
@@ -127824,7 +127824,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-project-q9-d",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-project-p024-i0"
  },
  {
@@ -127866,7 +127866,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-project-q9-e",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-project-p025-i0"
  },
  {
@@ -128805,7 +128805,6 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q6A-c",
-  "stem": "Use the original obtuse triangle ABC shown on the paper.",
   "figureKey": "maths-2013-HL-scheme-project-p049-i2"
  },
  {
@@ -128923,7 +128922,6 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q6B-b",
-  "stem": "Refer to the original diagram with E and F on the diagonal AC.",
   "figureKey": "maths-2013-HL-scheme-project-p051-i0"
  },
  {
@@ -129105,7 +129103,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q7-c",
-  "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg.",
+  "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
   "figureKey": "maths-2013-HL-scheme-project-p053-i3"
  },
  {
@@ -129462,7 +129460,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q8-a-i",
-  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed.",
+  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
   "figureKey": "maths-2013-HL-scheme-project-p056-i0"
  },
  {
@@ -129511,7 +129509,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q8-a-ii",
-  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(i): find the distance from R to HP.",
+  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
   "figureKey": "maths-2013-HL-scheme-project-p056-i1"
  },
  {
@@ -129553,7 +129551,6 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q8-b",
-  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T.",
   "figureKey": "maths-2013-HL-scheme-project-p057-i0"
  },
  {
@@ -129636,7 +129633,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-b-i",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+  "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
   "figureKey": "maths-2013-HL-scheme-project-p060-i0"
  },
  {
@@ -129678,7 +129675,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-b-ii",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+  "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
   "figureKey": "maths-2013-HL-scheme-project-p060-i1"
  },
  {
@@ -129706,7 +129703,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-c-i",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+  "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
   "figureKey": "maths-2013-HL-scheme-project-p061-i0"
  },
  {
@@ -129734,7 +129731,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-c-ii",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+  "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
   "figureKey": "maths-2013-HL-scheme-project-p061-i1"
  },
  {
@@ -129783,7 +129780,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-c-iii",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Part (c)(ii): find its area in terms of r₂ = x, with 0 < x < 6.",
+  "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
   "figureKey": "maths-2013-HL-scheme-project-p061-i2"
  },
  {
@@ -129811,7 +129808,6 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-d",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
   "figureKey": "maths-2013-HL-scheme-project-p062-i0"
  },
  {
@@ -129853,7 +129849,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-project-q1-a",
-  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
   "figureKey": "maths-2013-OL-scheme-project-p007-i0"
  },
  {
@@ -129902,7 +129898,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-project-q1-b",
-  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Part (a): plot z₁ and z₂.",
+  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
   "figureKey": "maths-2013-OL-scheme-project-p007-i1"
  },
  {
@@ -129958,7 +129954,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-project-q1-c",
-  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
   "figureKey": "maths-2013-OL-scheme-project-p007-i2"
  },
  {
@@ -129986,7 +129982,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-project-q1-d",
-  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
   "figureKey": "maths-2013-OL-scheme-project-p007-i3"
  },
  {
@@ -131324,7 +131320,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-project-q8-h",
-  "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph.",
+  "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
   "figureKey": "maths-2013-OL-scheme-project-p017-i2"
  },
  {
@@ -132555,7 +132551,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q6B",
-  "stem": "In the acute-angled triangle ABC, AP ⟂ BC, BQ ⟂ AC and CR ⟂ AB. The original diagram is supplied.",
+  "stem": "In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB.",
   "figureKey": "maths-2013-OL-scheme-project-p043-i0"
  },
  {
@@ -133052,7 +133048,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q7-i",
-  "stem": "Birth and death rates are per 10 000 of the estimated population in Ireland, 1990–2010. The original scatter plot is supplied.",
+  "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
   "figureKey": "maths-2013-OL-scheme-project-p047-i1"
  },
  {
@@ -133087,7 +133083,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-i",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-project-p048-i0"
  },
  {
@@ -133150,7 +133146,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-ii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-project-p048-i1"
  },
  {
@@ -133199,7 +133195,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-iii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-project-p049-i0"
  },
  {
@@ -133255,7 +133251,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-iv",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-project-p049-i1"
  },
  {
@@ -133283,7 +133279,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-v",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-project-p049-i2"
  },
  {
@@ -133346,7 +133342,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-b-i",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F.",
   "figureKey": "maths-2013-OL-scheme-project-p050-i0"
  },
  {
@@ -133374,7 +133370,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-b-ii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
   "figureKey": "maths-2013-OL-scheme-project-p050-i1"
  },
  {
@@ -133402,7 +133398,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-b-iii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
   "figureKey": "maths-2013-OL-scheme-project-p050-i2"
  },
  {
@@ -133458,7 +133454,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-b-iv",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
   "figureKey": "maths-2013-OL-scheme-project-p050-i3"
  },
  {
@@ -133521,7 +133517,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-c-i",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
   "figureKey": "maths-2013-OL-scheme-project-p051-i0"
  },
  {
@@ -133577,7 +133573,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-c-ii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
   "figureKey": "maths-2013-OL-scheme-project-p051-i1"
  },
  {
@@ -133688,7 +133684,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q2-a-i",
-  "stem": "The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied.",
+  "stem": "The table below shows a list of numbers and a list of sets that a number could be an element of.",
   "figureKey": "maths-2013-FL-scheme-project-p008-i0"
  },
  {
@@ -133786,7 +133782,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q3-a-i",
-  "stem": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+  "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
   "figureKey": "maths-2013-FL-scheme-project-p009-i0"
  },
  {
@@ -133828,7 +133824,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q3-b-i",
-  "stem": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+  "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
   "figureKey": "maths-2013-FL-scheme-project-p009-i1"
  },
  {
@@ -133954,7 +133950,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q5-a",
-  "stem": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+  "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
   "figureKey": "maths-2013-FL-scheme-project-p011-i0"
  },
  {
@@ -133989,7 +133985,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q5-b",
-  "stem": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+  "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
   "figureKey": "maths-2013-FL-scheme-project-p011-i1"
  },
  {
@@ -134024,7 +134020,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q5-c",
-  "stem": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+  "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
   "figureKey": "maths-2013-FL-scheme-project-p011-i2"
  },
  {
@@ -134739,7 +134735,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q10-a",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks.",
+  "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses.",
   "figureKey": "maths-2013-FL-scheme-project-p018-i0"
  },
  {
@@ -134774,7 +134770,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q10-b",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+  "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
   "figureKey": "maths-2013-FL-scheme-project-p018-i1"
  },
  {
@@ -134809,7 +134805,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q10-d",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+  "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence.",
   "figureKey": "maths-2013-FL-scheme-project-p018-i2"
  },
  {
@@ -134837,7 +134833,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q10-e",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+  "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer.",
   "figureKey": "maths-2013-FL-scheme-project-p018-i3"
  },
  {
@@ -134872,7 +134868,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q10-f-i",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+  "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
   "figureKey": "maths-2013-FL-scheme-project-p019-i0"
  },
  {
@@ -134928,7 +134924,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q10-g",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+  "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
   "figureKey": "maths-2013-FL-scheme-project-p019-i1"
  },
  {
@@ -134963,7 +134959,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q10-h",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3. Part (g): draw the graph for 0 ≤ x ≤ 75.",
+  "stem": "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
   "figureKey": "maths-2013-FL-scheme-project-p019-i2"
  },
  {
@@ -135598,7 +135594,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q5-a",
-  "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram.",
+  "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
   "figureKey": "maths-2013-FL-scheme-project-p036-i0"
  },
  {
@@ -135626,7 +135622,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q5-b-i",
-  "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+  "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
   "figureKey": "maths-2013-FL-scheme-project-p036-i1"
  },
  {
@@ -135661,7 +135657,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q5-b-ii",
-  "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+  "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
   "figureKey": "maths-2013-FL-scheme-project-p036-i2"
  },
  {
@@ -135696,7 +135692,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q5-c",
-  "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+  "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
   "figureKey": "maths-2013-FL-scheme-project-p036-i3"
  },
  {
@@ -135857,7 +135853,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q7-a",
-  "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+  "stem": "The diagram shows the point C and the right angled triangle XYZ.",
   "figureKey": "maths-2013-FL-scheme-project-p038-i0"
  },
  {
@@ -135892,7 +135888,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q7-b-i",
-  "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+  "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
   "figureKey": "maths-2013-FL-scheme-project-p039-i0"
  },
  {
@@ -135927,7 +135923,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q7-b-ii",
-  "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+  "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
   "figureKey": "maths-2013-FL-scheme-project-p039-i1"
  },
  {
@@ -135962,7 +135958,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q7-b-iii",
-  "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. |XY| = 2 cm and |Z′Y′| = 8 cm; the right angle is at Y.",
+  "stem": "The diagram shows the point C and the right angled triangle XYZ.",
   "figureKey": "maths-2013-FL-scheme-project-p039-i2"
  },
  {
@@ -136101,7 +136097,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q8B-a",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-project-p041-i0"
  },
  {
@@ -136129,7 +136125,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q8B-b",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-project-p041-i1"
  },
  {
@@ -136157,7 +136153,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q8B-c",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-project-p041-i2"
  },
  {
@@ -136192,7 +136188,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q8B-d",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-project-p041-i3"
  },
  {
@@ -136227,7 +136223,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q8B-e",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-project-p041-i4"
  },
  {
@@ -136255,7 +136251,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-a",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-project-p042-i0"
  },
  {
@@ -136290,7 +136286,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-b",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-project-p042-i1"
  },
  {
@@ -136325,7 +136321,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-c",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-project-p042-i2"
  },
  {
@@ -136367,7 +136363,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-d",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-project-p043-i0"
  },
  {
@@ -136409,7 +136405,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-e",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
   "figureKey": "maths-2013-FL-scheme-project-p043-i1"
  },
  {
@@ -136444,7 +136440,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-f",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-project-p043-i2"
  },
  {
@@ -137399,7 +137395,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-q6-a-i",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-p017-i0"
  },
  {
@@ -137434,7 +137430,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-q6-a-ii",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-p017-i1"
  },
  {
@@ -137462,7 +137458,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-q6-b",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-p018-i0"
  },
  {
@@ -137497,7 +137493,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-q6-c",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-p018-i1"
  },
  {
@@ -137532,7 +137528,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-q6-d",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-p019-i0"
  },
  {
@@ -137574,7 +137570,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-q6-e",
-  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ.",
+  "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
   "figureKey": "maths-2013-HL-scheme-p020-i0"
  },
  {
@@ -137727,7 +137723,6 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p1-q7-c-i",
-  "stem": "The original right-angled triangle has hypotenuse 1, side x opposite angle y and a marked right angle.",
   "figureKey": "maths-2013-HL-scheme-p023-i0"
  },
  {
@@ -138915,7 +138910,6 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q6A-c",
-  "stem": "Use the original obtuse triangle ABC shown on the paper.",
   "figureKey": "maths-2013-HL-scheme-p049-i2"
  },
  {
@@ -139033,7 +139027,6 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q6B-b",
-  "stem": "Refer to the original diagram with E and F on the diagonal AC.",
   "figureKey": "maths-2013-HL-scheme-p051-i0"
  },
  {
@@ -139215,7 +139208,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q7-c",
-  "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. Refer to all three original graphs marked at 20 kg.",
+  "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
   "figureKey": "maths-2013-HL-scheme-p053-i3"
  },
  {
@@ -139572,7 +139565,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q8-a-i",
-  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed.",
+  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
   "figureKey": "maths-2013-HL-scheme-p056-i0"
  },
  {
@@ -139621,7 +139614,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q8-a-ii",
-  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(i): find the distance from R to HP.",
+  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km, in the direction shown in the diagram, to the point R before turning through an angle of 124° and sailing 110 km directly to P.",
   "figureKey": "maths-2013-HL-scheme-p056-i1"
  },
  {
@@ -139663,7 +139656,6 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q8-b",
-  "stem": "A port P is directly east of a port H. To sail from H to P, a ship first sails 80 km to R in the direction shown, then turns through an angle of 124° and sails 110 km directly to P. The original diagram marks ∠RHP = 36° and ∠HRP = 124°. Use the original question data as printed. Part (a)(ii): calculate |HP|. Refer also to the diagram showing T.",
   "figureKey": "maths-2013-HL-scheme-p057-i0"
  },
  {
@@ -139746,7 +139738,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-b-i",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+  "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
   "figureKey": "maths-2013-HL-scheme-p060-i0"
  },
  {
@@ -139788,7 +139780,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-b-ii",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
+  "stem": "The shaded region in the diagram below is called an arbelos. It is a plane semicircular region of radius r₁ from which semicircles of radius r₂ and r₃ are removed, as shown. In the diagram SC ⊥ AF and |SC| = k.",
   "figureKey": "maths-2013-HL-scheme-p060-i1"
  },
  {
@@ -139816,7 +139808,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-c-i",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+  "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
   "figureKey": "maths-2013-HL-scheme-p061-i0"
  },
  {
@@ -139844,7 +139836,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-c-ii",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃.",
+  "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
   "figureKey": "maths-2013-HL-scheme-p061-i1"
  },
  {
@@ -139893,7 +139885,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-c-iii",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram. To investigate its area, a student fixes r₁ at 6 cm and varies r₂ and r₃. Part (c)(ii): find its area in terms of r₂ = x, with 0 < x < 6.",
+  "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
   "figureKey": "maths-2013-HL-scheme-p061-i2"
  },
  {
@@ -139921,7 +139913,6 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Higher Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-HL-ask-p2-project-q9-d",
-  "stem": "The shaded region is an arbelos: a semicircular region of radius r₁ from which semicircles of radii r₂ and r₃ are removed as shown. SC is perpendicular to AF and |SC| = k. Refer to the original diagram.",
   "figureKey": "maths-2013-HL-scheme-p062-i0"
  },
  {
@@ -139963,7 +139954,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-project-q1-a",
-  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
   "figureKey": "maths-2013-OL-scheme-p007-i0"
  },
  {
@@ -140012,7 +140003,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-project-q1-b",
-  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Part (a): plot z₁ and z₂.",
+  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
   "figureKey": "maths-2013-OL-scheme-p007-i1"
  },
  {
@@ -140075,7 +140066,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-project-q1-c",
-  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
   "figureKey": "maths-2013-OL-scheme-p007-i2"
  },
  {
@@ -140117,7 +140108,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-project-q1-d",
-  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+  "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
   "figureKey": "maths-2013-OL-scheme-p007-i3"
  },
  {
@@ -141288,7 +141279,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p1-q6-h",
-  "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph.",
+  "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
   "figureKey": "maths-2013-OL-scheme-p015-i2"
  },
  {
@@ -143033,7 +143024,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q6B",
-  "stem": "In the acute-angled triangle ABC, AP ⟂ BC, BQ ⟂ AC and CR ⟂ AB. The original diagram is supplied.",
+  "stem": "In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB.",
   "figureKey": "maths-2013-OL-scheme-p045-i0"
  },
  {
@@ -143530,7 +143521,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q7-i",
-  "stem": "Birth and death rates are per 10 000 of the estimated population in Ireland, 1990–2010. The original scatter plot is supplied.",
+  "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
   "figureKey": "maths-2013-OL-scheme-project-p047-i1"
  },
  {
@@ -143565,7 +143556,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-i",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-project-p048-i0"
  },
  {
@@ -143628,7 +143619,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-ii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-project-p048-i1"
  },
  {
@@ -143677,7 +143668,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-iii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-p051-i0"
  },
  {
@@ -143733,7 +143724,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-iv",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-project-p049-i1"
  },
  {
@@ -143761,7 +143752,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-a-v",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
   "figureKey": "maths-2013-OL-scheme-p051-i2"
  },
  {
@@ -143824,7 +143815,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-b-i",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F.",
   "figureKey": "maths-2013-OL-scheme-project-p050-i0"
  },
  {
@@ -143852,7 +143843,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-b-ii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
   "figureKey": "maths-2013-OL-scheme-project-p050-i1"
  },
  {
@@ -143880,7 +143871,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-b-iii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
   "figureKey": "maths-2013-OL-scheme-project-p050-i2"
  },
  {
@@ -143936,7 +143927,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-b-iv",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
   "figureKey": "maths-2013-OL-scheme-p052-i3"
  },
  {
@@ -143999,7 +143990,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-c-i",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
   "figureKey": "maths-2013-OL-scheme-project-p051-i0"
  },
  {
@@ -144055,7 +144046,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Ordinary Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-OL-ask-p2-project-q8-c-ii",
-  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+  "stem": "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
   "figureKey": "maths-2013-OL-scheme-project-p051-i1"
  },
  {
@@ -144166,7 +144157,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-q2-a-i",
-  "stem": "The table lists 3, −2, −0·5, √2, 2⅔, sin 30° and π. Its columns are natural numbers ℕ, integers ℤ, rational numbers ℚ and real numbers ℝ. The original table and number line are supplied.",
+  "stem": "The table below shows a list of numbers and a list of sets that a number could be an element of.",
   "figureKey": "maths-2013-FL-scheme-p008-i0"
  },
  {
@@ -144264,7 +144255,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q3-a-i",
-  "stem": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+  "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
   "figureKey": "maths-2013-FL-scheme-p009-i0"
  },
  {
@@ -144306,7 +144297,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q3-b-i",
-  "stem": "Liam draws a soccer pitch at a scale of 1 cm = 6·25 m. His rectangle is 16 cm long and 11 cm wide; the original diagram includes the centre circle.",
+  "stem": "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
   "figureKey": "maths-2013-FL-scheme-p009-i1"
  },
  {
@@ -144432,7 +144423,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q5-a",
-  "stem": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+  "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
   "figureKey": "maths-2013-FL-scheme-p011-i0"
  },
  {
@@ -144467,7 +144458,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q5-b",
-  "stem": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+  "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
   "figureKey": "maths-2013-FL-scheme-p011-i1"
  },
  {
@@ -144502,7 +144493,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-project-q5-c",
-  "stem": "The original diagram shows the net of a figure with a square base and four triangular sides. Each grid unit is 5 mm. The base length is labelled w and each triangular side’s height is labelled d.",
+  "stem": "The net for a figure with a square base is shown. Each grid unit is 5 mm.",
   "figureKey": "maths-2013-FL-scheme-p011-i2"
  },
  {
@@ -145036,7 +145027,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-q9-a",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks.",
+  "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses.",
   "figureKey": "maths-2013-FL-scheme-p016-i0"
  },
  {
@@ -145071,7 +145062,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-q9-b",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+  "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
   "figureKey": "maths-2013-FL-scheme-p016-i1"
  },
  {
@@ -145106,7 +145097,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-q9-d",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Jim’s rule: subtract 1 from the number of posts and multiply the answer by 3.",
+  "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Jim uses 60 posts for his fence.",
   "figureKey": "maths-2013-FL-scheme-p016-i2"
  },
  {
@@ -145134,7 +145125,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-q9-e",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+  "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer.",
   "figureKey": "maths-2013-FL-scheme-p016-i3"
  },
  {
@@ -145169,7 +145160,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 1 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p1-q9-f-i",
-  "stem": "Jim builds a fence with three horizontal rails between each two vertical posts. The original diagrams show two, three and four posts. The table has post counts x = 2, 3, 4, 5, 6, with rail counts y = 3, 6 and three blanks. Ann’s rule: multiply the number of posts by 3, then subtract 3.",
+  "stem": "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
   "figureKey": "maths-2013-FL-scheme-p017-i0"
  },
  {
@@ -145930,7 +145921,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q5-a",
-  "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). Read B and C from the diagram.",
+  "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
   "figureKey": "maths-2013-FL-scheme-p036-i0"
  },
  {
@@ -145965,7 +145956,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q5-b-i",
-  "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+  "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
   "figureKey": "maths-2013-FL-scheme-p036-i1"
  },
  {
@@ -146000,7 +145991,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q5-b-ii",
-  "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+  "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
   "figureKey": "maths-2013-FL-scheme-p036-i2"
  },
  {
@@ -146035,7 +146026,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q5-c",
-  "stem": "The original coordinate grid shows triangle ABC, with A = (5, 4). B is at (−3, 6) and C is at (1, −2) on the supplied diagram.",
+  "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
   "figureKey": "maths-2013-FL-scheme-p036-i3"
  },
  {
@@ -146196,7 +146187,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q7-a",
-  "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+  "stem": "The diagram shows the point C and the right angled triangle XYZ.",
   "figureKey": "maths-2013-FL-scheme-p038-i0"
  },
  {
@@ -146231,7 +146222,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q7-b-i",
-  "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+  "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |XY| = 2 cm.",
   "figureKey": "maths-2013-FL-scheme-p039-i0"
  },
  {
@@ -146266,7 +146257,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q7-b-ii",
-  "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5.",
+  "stem": "The diagram shows the point C and the right angled triangle XYZ. The length |Z′Y′| = 8 cm.",
   "figureKey": "maths-2013-FL-scheme-p039-i1"
  },
  {
@@ -146301,7 +146292,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q7-b-iii",
-  "stem": "The original diagram shows C and right-angled triangle XYZ. X′Y′Z′ is its image under an enlargement centred at C with scale factor 2·5. |XY| = 2 cm and |Z′Y′| = 8 cm; the right angle is at Y.",
+  "stem": "The diagram shows the point C and the right angled triangle XYZ.",
   "figureKey": "maths-2013-FL-scheme-p039-i2"
  },
  {
@@ -146440,7 +146431,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-q8B-a",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-p041-i0"
  },
  {
@@ -146475,7 +146466,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-q8B-b",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-p041-i1"
  },
  {
@@ -146503,7 +146494,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-q8B-c",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-p041-i2"
  },
  {
@@ -146538,7 +146529,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-q8B-d",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-p041-i3"
  },
  {
@@ -146573,7 +146564,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-q8B-e",
-  "stem": "ABCD is a parallelogram. Its diagonals intersect at O. |AB| = 9 cm, |BC| = 6 cm and ∠DAB = 60°. The original diagram is supplied.",
+  "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
   "figureKey": "maths-2013-FL-scheme-p041-i4"
  },
  {
@@ -146601,7 +146592,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-a",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-p042-i0"
  },
  {
@@ -146636,7 +146627,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-b",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-p042-i1"
  },
  {
@@ -146671,7 +146662,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-c",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-p042-i2"
  },
  {
@@ -146713,7 +146704,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-d",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-p043-i0"
  },
  {
@@ -146755,7 +146746,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-e",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
   "figureKey": "maths-2013-FL-scheme-p043-i1"
  },
  {
@@ -146790,7 +146781,7 @@
   ],
   "notes": "Prompt, grouped parts and context visually checked against the original 2013 Foundation Project Maths Phase 2 Paper 2 on 2026-10-29; exact question and scheme pages attached by the independent review.",
   "questionFigureKey": "maths-2013-FL-ask-p2-project-q9-f",
-  "stem": "Michelle and Jerry visit a shop daily. Monday to Sunday, Michelle spends €16, €12, €20, €5, €24, €8, €27. Jerry spends €10, €18, €25, €19, €26 on Monday to Friday; Saturday and Sunday are blank in the original table.",
+  "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
   "figureKey": "maths-2013-FL-scheme-p043-i2"
  },
  {
@@ -194249,7 +194240,7 @@
   "subjectId": "maths",
   "section": "A",
   "questionRef": "2025 HL Paper 1 Q3(a) — Deferred sitting",
-  "stem": "In this question, i² = −1. The original Argand diagram and table are included.",
+  "stem": "Note: In this question, i² = −1.",
   "questionText": "The complex number z₁ is shown in the Argand diagram below. Three other complex numbers are plotted, and are labelled A, B, and C, respectively. Write A, B, and C in the appropriate spaces in the table below, to show which point represents each complex number: −z₁, the complex conjugate of z₁, and iz₁.",
   "tariffModel": {
    "kind": "questionTotal"
