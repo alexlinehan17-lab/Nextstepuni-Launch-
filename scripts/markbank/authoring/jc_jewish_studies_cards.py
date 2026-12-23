@@ -62,7 +62,8 @@ GRID_CLOSE = '[End of the marking grid]'
 # A scheme part's heading: "Question 1(a) 6 marks X 2", "Question 1b 14 Marks", "Question 11 7 marks x 2"; 2025
 # gives the whole and then the split, on the heading ("Question 4 (a) 10 marks 5M x 2") or on the line under it
 # ("Question 3 (a) 14 marks" then "7Mx2").
-PART_HEAD = re.compile(r'^Question (\d+)\s*\(?([a-z])?\)?\s+(\d+)\s*marks?(?:\s*x\s*(\d+))?(?:\s+(\d+)M\s*x\s*(\d+))?(?:\s*\((\d+)\s*(?:M|marks?)\s*x\s*(\d+)\))?\s*$', re.I)
+# 2022 puts a colon after the word on three headings: "Question: 2 (a) 4 Marks x4".
+PART_HEAD = re.compile(r'^Question:?\s*(\d+)\s*\(?([a-z])?\)?\s+(\d+)\s*marks?(?:\s*x\s*(\d+))?(?:\s+(\d+)M\s*x\s*(\d+))?(?:\s*\((\d+)\s*(?:M|marks?)\s*x\s*(\d+)\))?\s*$', re.I)
 # 2022 prints one part's two answers as a sum ("Question 2 10 + 16 marks"), each with its own row of marks on one grid.
 # Jewish Studies 2023 Q1 prints four answers on one grid with two rows of marks: "7 marks x3 + 9 marks".
 MIXED_HEAD = re.compile(r'^Question (\d+)\s+(\d+)\s*marks?\s*x\s*(\d+)\s*\+\s*(\d+)\s*marks?\s*$', re.I)
@@ -492,15 +493,18 @@ def slug(text, words=6):
 def source_material(year, src):
     regions = []
     for box in src.get('boxes') or [src['box']]:
+        # A box is [x0, y0, x1, y1] on the source's page, or {"p": page, "box": [...]} on a page of its own.
+        page, box = (box['p'], box['box']) if isinstance(box, dict) else (src['p'], box)
         x0, y0, x1, y1 = box
-        region = {'p': src['p'], 'r': [round(x0 / PAGE_W, 3), round(y0 / PAGE_H, 3), round(x1 / PAGE_W, 3), round(y1 / PAGE_H, 3)]}
+        region = {'p': page, 'r': [round(x0 / PAGE_W, 3), round(y0 / PAGE_H, 3), round(x1 / PAGE_W, 3), round(y1 / PAGE_H, 3)]}
         # Print inside the box that belongs to the question, not the source (its heading, a part's label, the
         # instruction above an account): left blank, as paper, so the box can take in the whole picture or shading.
         holes = [h for h in src.get('holes', []) if x0 <= h[0] and y0 <= h[1] and h[2] <= x1 and h[3] <= y1]
         if holes:
             region['h'] = [[round(h[0] / PAGE_W, 3), round(h[1] / PAGE_H, 3), round(h[2] / PAGE_W, 3), round(h[3] / PAGE_H, 3)] for h in holes]
         regions.append(region)
-    out = {'kind': src['kind'], 'label': src['label'], 'title': src['title'], 'pages': [src['p']], 'regions': regions,
+    out = {'kind': src['kind'], 'label': src['label'], 'title': src['title'], 'pages': sorted({r['p'] for r in regions}),
+           'regions': regions,
            'attribution': ATTRIBUTION.format(year=year), 'presentationNote': NOTE[src['kind']]}
     if src.get('inline'):
         # Drawn on the card under the question: the box of words the sentences are finished from.
@@ -592,7 +596,43 @@ def rows_criteria(part, grid):
 
 def quoted(text):
     """The answers a criteria line quotes ("by correctly ticking 'Mezuzah'", "identifying 'Spain' and 'Hungary'")."""
-    return re.findall(r"(?:^|(?<=\s))[‘']([^‘’']+)[’'](?=[\s.,;]|$)", text or '')
+    # 2022 Q9(a) opens its answer with a right quote ("’True’").
+    return re.findall(r"(?:^|(?<=\s))[‘'’]([^‘’']+)[’'](?=[\s.,;]|$)", text or '')
+
+
+# How "split" answers come apart, each a cell or sentence of the scheme's own table or list:
+SPLITS = {
+    'letters': r'\s(?=[A-Z] [A-Z])',         # 2022 Q2(a): "E Bimah C Holy Ark B Menorah ..."
+    'dash-letters': r'\s(?=[A-Z] – )',      # 2022 Q15(a): "A – Sacredness of human life B – Care for ..."
+    'etc': r'(?<=etc\.)\s',                 # 2022 Q4(b): each word with its description, ending "etc."
+}
+
+
+def split_items(spec, part):
+    """The answers the scheme prints after the words spec["after"] (and before spec["before"]), parted by
+    spec["split"] (none: the one answer, its alternatives with it); "ellipsis" takes each sentence the scheme finishes
+    after "…" (2022 Q10(c)). spec["example"] names the paper's own worked example, which the student does not answer."""
+    text = part['criteria']
+    if text.count(spec['after']) != 1:
+        raise ValueError(f'part {part["key"]}: {spec["after"]!r} is not in its criteria once')
+    tail = text.split(spec['after'], 1)[1].strip()
+    if spec.get('before'):
+        if tail.count(spec['before']) != 1:
+            raise ValueError(f'part {part["key"]}: {spec["before"]!r} is not in its criteria once')
+        tail = tail.split(spec['before'], 1)[0].strip()
+    how = spec.get('split')
+    if how == 'ellipsis':
+        items = re.findall(r'\S.*?… [^\s.]+\.?', tail)
+        if ''.join(items).replace(' ', '') != tail.replace(' ', ''):
+            raise ValueError(f'part {part["key"]}: the sentences do not make up the list: {items}')
+    else:
+        items = [i.strip() for i in re.split(SPLITS[how], tail)] if how else [tail]
+    if spec.get('example'):
+        drop = [i for i in items if i.startswith(spec['example'])]
+        if len(drop) != 1:
+            raise ValueError(f'part {part["key"]}: the example {spec["example"]!r} is {len(drop)} of {items}')
+        items.remove(drop[0])
+    return items
 
 
 def answer_rows(spec, part):
@@ -600,13 +640,17 @@ def answer_rows(spec, part):
     "quoted": the answers the criteria quote (a tick box, "identify which two");
     "listed": the criteria's own list after the words spec["after"], at its semicolons (a match);
     "points": the scheme's bullets or numbered lines, one answer each (finished sentences, an order of events);
-    "oneOf":  any one of the scheme's examples, its bullets or the list after its "e.g.", earns the part's marks;
+    "split":  the scheme's own table or list after spec["after"], cell by cell (split_items);
+    "oneOf":  any one of the scheme's examples, its bullets, the list after its "e.g." or its split list (split_items),
+              earns the part's marks;
     "match":  any of the scheme's bullets, as many as the part has answers (Religious Education's matching)."""
     context = [x for x in [part['criteriaHead'], part['criteria']] + part['notes'] if x]
     kind = spec.get('answers') or ('match' if spec.get('match') else 'points')
     each, n = part['marks'], part['times']
     if kind in ('match', 'oneOf'):
-        if part['bullets']:
+        if spec.get('after'):
+            options = split_items(spec, part)
+        elif part['bullets']:
             options = [re.sub(r'^•\s*', '', b) for b in part['bullets'] if b != 'Etc.']
             # "Etc.", the scheme's last bullet, says the list is not closed: it stays with the criteria.
             context += [b for b in part['bullets'] if b == 'Etc.']
@@ -619,6 +663,8 @@ def answer_rows(spec, part):
                  'contextNote': '\n'.join(context)}]
     if kind == 'quoted':
         answers = quoted(part['criteria'])
+    elif kind == 'split':
+        answers = split_items(spec, part)
     elif kind == 'listed':
         tail = part['criteria'].split(spec['after'] + ' ', 1)
         answers = [a.strip() for a in tail[1].rstrip('.').split(';')] if len(tail) == 2 else []
@@ -677,7 +723,7 @@ def build(year):
     with fitz.open(scheme_pdf(year)) as doc:
         for p in parts:
             # The heading's words in order ("Question 5 (b)", "Question 1b", "Question 9"), its marks wherever they sit.
-            want = re.match(r'(Question \d+\s*(?:\(?[a-z]\)?)?)\s+\d+(?:\s*\+\s*\d+)?\s*marks', p['head'], re.I)[1].split()
+            want = re.match(r'(Question:? ?\d+\s*(?:\(?[a-z]\)?)?)\s+\d+(?:\s*\+\s*\d+)?\s*marks', p['head'], re.I)[1].split()
             ws = [w[4] for w in doc[p['page'] - 1].get_text('words')]
             ys = [w[1] for w in doc[p['page'] - 1].get_text('words')]
             hits = [ys[i] for i in range(len(ws) - len(want) + 1) if ws[i:i + len(want)] == want

@@ -3732,4 +3732,3500 @@ export const CARDS: SecCard[] = [
           ]
     },
   } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q1-a", topicId: "jc-jewish-studies-0-0", additionalTopicIds: ["jc-jewish-studies-2-0"], conceptId: "jc-jewish-studies-tick-correct-box",
+    section: "Q1", questionRef: "2022 CL Q1(a)",
+    questionText: "The Jewish community in Ireland, during the 19th century, was joined by Jewish people from different parts of the world.\nFrom which one of the following countries did a large number of Jewish people travel to Ireland, in the 19th century?\nTick (✓) the correct box.\nFinland\nLithuania\nNorway",
+    questionChoices: ["Finland","Lithuania","Norway"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "lithuania", kind: "point", verbatim: "Lithuania", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the history of Jewish communities and the Irish Jewish community by accurately identifying Lithuania as the answer relevant to the question." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, pp.3-4 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q1-b", topicId: "jc-jewish-studies-0-0", conceptId: "jc-jewish-studies-happened-during-stage-development-jewish-community",
+    section: "Q1", questionRef: "2022 CL Q1(b)",
+    questionText: "All communities go through different stages in their development.\nOutline what happened during one stage in the development of a Jewish community within an Irish city.",
+    totalMarks: 16,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-knowledge-history-irish-jewish",
+                      "label": "Evidence of knowledge of the history of Irish Jewish communities",
+                      "maxMarks": 16,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the history of Irish Judaism by setting out accurate information on the development of one Irish Jewish community e.g.",
+                            "• Belfast: There was a Jewish presence in Belfast from the 18th century – the present Ashkenazi community dates to the second half of the 19th century – synagogue built in 1872 – community is small but still exists and employs a rabbi, etc.",
+                            "• Cork: Sephardic Jewish presence in Cork by 16th century, with William Annyas as the mayor of Youghal, followed by his son. Community grew in 19th century with Ashkenazi immigration to its largest size, but has dwindled and no longer supports a minyan in Cork city, instead now representing all of Munster, etc.",
+                            "• Dublin: Beginning in 12th century as Sephardic community – Sephardic immigration in 17th century – Ashkenazi immigration from central and eastern Europe in 19th and early 20th centuries – Dublin community supportive of Rising – many members moved to Israel or America, leading more to move as it became more difficult to sustain a community life and the community is now small, etc.",
+                            "• Limerick: Community founded in 1880s by Ashkenazi Lithuanian Jewish immigrants – 1904 Fr Creagh preached an antisemitic sermon leading to attacks and a general boycott of Jewish shops, the Limerick Boycott. The synagogue closed in 1947, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - setting out accurate information on the development of one Irish Jewish community"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [14,15,16],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information on the development of one Irish Jewish community",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information on the development of one Irish Jewish community",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [9,10,11],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information on the development of one Irish Jewish community",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information on the development of one Irish Jewish community",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [3,4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information on the development of one Irish Jewish community",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information on the development of one Irish Jewish community",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The stages",
+          "title": "The stages of a community’s development printed with Question 1(b)",
+          "pages": [
+                3
+          ],
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.121,
+                            0.311,
+                            0.85,
+                            0.382
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.16 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q10-a", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-custom-would-practised-jewish-home-during",
+    section: "Q10", questionRef: "2022 CL Q10(a)",
+    questionText: "Imagine you are visiting a Jewish home just after a family funeral.\nOutline one custom that would be practised in a Jewish home during the first stage of mourning after the death of a relative.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-knowledge-ceremonies-rituals-associated",
+                      "label": "Evidence of knowledge of the ceremonies/rituals associated with death and mourning in Judaism",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the ceremonies/rituals associated with death and mourning in Judaism by setting out accurate information on one custom practised in a Jewish home during the first stage of mourning after the death of a relative e.g.",
+                            "• The family stay at home and not take part in any celebrations; sit on low chairs to symbolise being ‘brought low’ by their grief etc.",
+                            "• A candle would burn the entire time for remembrance; visitors sit quietly with the family to share their grief, or console them with prayers etc.",
+                            "• Mirrors would be covered to show they are too distracted by grief to care for their own appearance; not wearing make-up or shaving; not wearing new clothing or leather shoes – some go barefoot; mourners would wear either clothing that they have torn to symbolise their sorrow or a ribbon that they have torn and pinned to their clothes;",
+                            "• Visitors come with food as the family does not cook at this time; food is often round, to symbolise the continuance of life; visitors clean the house and help the family, as they are considered too distraught to care about worldly matters, etc.",
+                            "• Etc",
+                            "Use of skill(s) - giving an account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [2,3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q10-b", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-indicate-whether-statement-true-false-ticking",
+    section: "Q10", questionRef: "2022 CL Q10(b)",
+    questionText: "Indicate whether the following statement is true or false by ticking (✓) the correct box.\nIn the Jewish tradition, the last stage of mourning after the death of a Jewish person is known as 'sitting shiva/shivah.'\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "false", kind: "point", verbatim: "False", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the ceremonies/rituals associated with death and mourning in Judaism by accurately identifying ‘False’ as the answer relevant to the question." },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q10-c", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-reading-account-complete-sentences-words-box",
+    section: "Q10", questionRef: "2022 CL Q10(c)",
+    questionText: "From your reading of the above account, complete the following sentences using the words from the box below. One sentence has been completed as an example for you.\nThe name of the ceremony that marks the first year after the death of a Jewish person is … Yahrzeit\nThis ceremony is an expression of …\nThe mourners fast from all food and drink for the …\nThe prayer the mourners pray in the synagogue is called …\nIn memory of the person the mourners light a …",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "ceremony-expression-sadness-1", kind: "point", verbatim: "This ceremony is an expression of … sadness.", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the Jewish mourning customs by accurately completing four sentences with the words listed in the question describing a Yahrzeit ceremony e.g. The name of the ceremony that marks the first year after the death of a Jewish person is … Yahrzeit This ceremony is an expression of … sadness. The mourners fast from all food and drink for the … day. The prayer the mourners pray in the synagogue is called … Kaddish. In memory of the person the mourners light a … candle." },
+    { id: "mourners-fast-all-food-2", kind: "point", verbatim: "The mourners fast from all food and drink for the … day.", marks: 4 },
+    { id: "prayer-mourners-pray-synagogue-3", kind: "point", verbatim: "The prayer the mourners pray in the synagogue is called … Kaddish.", marks: 4 },
+    { id: "memory-person-mourners-light-4", kind: "point", verbatim: "In memory of the person the mourners light a … candle.", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "The account",
+          "title": "The account of a Yahrzeit ceremony printed with Question 10(c), with its photograph",
+          "pages": [
+                16
+          ],
+          "regions": [
+                {
+                      "p": 16,
+                      "r": [
+                            0.134,
+                            0.382,
+                            0.904,
+                            0.542
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "The words",
+                "title": "The box of words printed with Question 10(c), with its example",
+                "pages": [
+                      16
+                ],
+                "regions": [
+                      {
+                            "p": 16,
+                            "r": [
+                                  0.297,
+                                  0.594,
+                                  0.828,
+                                  0.635
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q11-a", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-tick-correct-box",
+    section: "Q11", questionRef: "2022 CL Q11(a)",
+    questionText: "Which one of the following terms is used in the Hebrew Bible to describe the movement of the Jewish people out of Egypt?\nTick (✓) the correct box.\nEmigration\nExodus",
+    questionChoices: ["Emigration","Exodus"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "exodus", kind: "point", verbatim: "Exodus", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the biblical basis of the major festival of Passover by accurately identifying ‘Exodus’ as the answer relevant to the question." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.18 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q11-b", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-each-pictures-linked-incident-happened-during",
+    section: "Q11", questionRef: "2022 CL Q11(b)",
+    questionText: "State how each of the pictures below is linked to an incident that happened during the movement of the Jewish people from Egypt to the Promised Land.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-knowledge-biblical-basis-jewish-1",
+                      "label": "Evidence of knowledge of the biblical basis of the Jewish festival of Passover",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the biblical basis of the Jewish festival of Passover by setting out accurate information on how the images below are linked to events during the Exodus of the Jewish people from Egypt, according to the Hebrew bible e.g.",
+                            "• 1. Moses parts the sea for the people of Israel to cross ahead of Pharaoh’s chariots, etc.",
+                            "• 2. While Moses is receiving the Torah the people construct and worship the Golden Calf, etc.",
+                            "• 3. In the wilderness the people gather manna as their daily food, etc.",
+                            "• 4. Moses brings the Ten Commandments down from Mt Sinai, etc.",
+                            "• 5. Levites carrying the Ark of the Covenant in the wilderness, etc.",
+                            "Use of skill(s) - setting out of information"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-knowledge-biblical-basis-jewish-2",
+                      "label": "Evidence of knowledge of the biblical basis of the Jewish festival of Passover",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-knowledge-biblical-basis-jewish-3",
+                      "label": "Evidence of knowledge of the biblical basis of the Jewish festival of Passover",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-knowledge-biblical-basis-jewish-4",
+                      "label": "Evidence of knowledge of the biblical basis of the Jewish festival of Passover",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-knowledge-biblical-basis-jewish-5",
+                      "label": "Evidence of knowledge of the biblical basis of the Jewish festival of Passover",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The pictures",
+          "title": "The five numbered pictures printed with Question 11(b)",
+          "pages": [
+                19,
+                20
+          ],
+          "regions": [
+                {
+                      "p": 19,
+                      "r": [
+                            0.087,
+                            0.287,
+                            0.375,
+                            0.888
+                      ]
+                },
+                {
+                      "p": 20,
+                      "r": [
+                            0.087,
+                            0.063,
+                            0.38,
+                            0.46
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.19 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q11-c", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-happened-during-another-liberation-story-jewish",
+    section: "Q11", questionRef: "2022 CL Q11(c)",
+    questionText: "Describe what happened during another example of liberation, from the story of the Jewish people that is outlined in the Hebrew Bible.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "c-knowledge-history-jewish-people",
+                      "label": "Evidence of knowledge of the history of the Jewish people in the Hebrew bible",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the history of the Jewish people in the Hebrew Bible by giving an accurate account of an example of the liberation of the Jewish people, outlined in the Hebrew Bible, other than their movement from Egypt to the Promised Land e.g.",
+                            "• The Book of Esther – the delivery of the Jews of the Persian empire from destruction recalled in the festival of Purim, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving an account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [2,3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Another example: one other than the movement of the Jewish people out of Egypt to the Promised Land, which parts (a) and (b) are about.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q12-a", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-another-man-woman-who-played-key",
+    section: "Q12", questionRef: "2022 CL Q12(a)",
+    questionText: "Abraham is regarded as a key person in the story of the Jewish people outlined in the Hebrew Bible.\nName another man and one woman who played key roles in the story of the Jewish people outlined in the Hebrew Bible.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "man-isaac-abrahams-son-1", kind: "point", verbatim: "Man - Isaac, Abraham’s son; Jacob, Isaac’s son, etc.", marks: 5, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the history of Israel outlined in the Torah by accurately naming one man, other than Abraham, and one woman who played key roles in the story of the Jewish people as outlined in the Hebrew Bible e.g." },
+    { id: "woman-sarah-abrahams-wife-2", kind: "point", verbatim: "Woman - Sarah, Abraham’s wife; Rebekah, Isaac’s wife; Ruth etc.", marks: 5 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.20 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q12-b", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-another-man-woman-who-played-key",
+    section: "Q12", questionRef: "2022 CL Q12(b)",
+    questionText: "(a) Abraham is regarded as a key person in the story of the Jewish people outlined in the Hebrew Bible.\nName another man and one woman who played key roles in the story of the Jewish people outlined in the Hebrew Bible.\n(b) Suggest a reason why each of the people named, in part (a) above, are important figures for Jewish people today.",
+    totalMarks: 12,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-understanding-biblical-link-between-1",
+                      "label": "Evidence of an understanding of the biblical link between the Covenant and the Promised Land",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the Jewish people by putting forward one accurate reason why each of the people named in part (a) of the question are important figures for Jewish people today e.g.",
+                            "• Isaac is the son through which the Jewish people today trace their heritage from Abraham, etc.",
+                            "• Ruth - journeys away from her own country to Naomi’s country, Judah where she marries and becomes the ancestor of King David, etc.",
+                            "Use of skill(s) - setting out of information"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-understanding-biblical-link-between-2",
+                      "label": "Evidence of an understanding of the biblical link between the Covenant and the Promised Land",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Part (b) is about the man and the woman you name for part (a), which has its own card: name each of them in your answer here.",
+                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q13-a", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-tick-correct-box",
+    section: "Q13", questionRef: "2022 CL Q13(a)",
+    questionText: "The Second Temple in Jerusalem was built in which one of the following places?\nTick (✓) the correct box.\nMount Carmel\nMount Gerizim\nMount Zion",
+    questionChoices: ["Mount Carmel","Mount Gerizim","Mount Zion"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "mount-zion", kind: "point", verbatim: "Mount Zion", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the Second Temple in Jerusalem by accurately identifying ‘Mount Zion’ as the answer relevant to the question." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.21 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q13-b", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-consequence-destruction-second-temple-70-ce",
+    section: "Q13", questionRef: "2022 CL Q13(b)",
+    questionText: "Outline one consequence that the destruction of the Second Temple in 70 CE had for the religious practice of Jewish people at the time.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-knowledge-second-temple-jerusalem",
+                      "label": "Evidence of knowledge of the Second Temple in Jerusalem",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the Second Temple in Jerusalem by setting out accurate information on one consequence of the Roman destruction of the Temple in 70 CE for the Jewish people e.g.",
+                            "• Sacrifices ceased, etc.",
+                            "• Worship became wholly synagogue based, etc.",
+                            "• The sacred items of the Temple were taken by the Romans and probably destroyed for their monetary value, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - setting out of information"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [2,3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q14-a", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-tick-correct-box",
+    section: "Q14", questionRef: "2022 CL Q14(a)",
+    questionText: "Which one of the following terms is used in the Jewish tradition to describe the major sections in the Hebrew Bible?\nTick (✓) the correct box.\nChapters and Volumes\nLaw, Prophets and Writings",
+    questionChoices: ["Chapters and Volumes","Law, Prophets and Writings"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "law-prophets-writings", kind: "point", verbatim: "Law, Prophets and Writings", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the Jewish sacred writings by accurately identifying ‘Law, Prophets and Writings’ as the answer relevant to the question." },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q14-b", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-indicate-whether-statement-true-false-ticking",
+    section: "Q14", questionRef: "2022 CL Q14(b)",
+    questionText: "Indicate whether the following statement is true or false by ticking (✓) the correct box.\nThe Mishnah is a commentary on the Torah.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "false", kind: "point", verbatim: "False", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the main Jewish sacred writings and commentaries by accurately identifying ‘False’ as the answer relevant to the question." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.22 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q14-c", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-identify-types-midrash-found-talmud",
+    section: "Q14", questionRef: "2022 CL Q14(c)",
+    questionText: "Identify two types of Midrash that are found in the Talmud.",
+    totalMarks: 12,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "c-knowledge-jewish-writings-commentaries-1",
+                      "label": "Evidence of knowledge of Jewish writings and commentaries",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of Jewish writings and commentaries by giving accurate statements about two kinds, varieties of Biblical texts found in the Talmud i.e. narrative, legal etc. e.g.",
+                            "• Narrative Midrash explores ethical ideas, biblical characters or narrative moments, etc.",
+                            "• Legal Midrash expands on biblical laws to cover all variations of cases etc.",
+                            "• Etc.",
+                            "Note: Allow descriptive answers.",
+                            "Use of skill(s) - giving a brief statement"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "c-knowledge-jewish-writings-commentaries-2",
+                      "label": "Evidence of knowledge of Jewish writings and commentaries",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q15-a", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-1-0"], conceptId: "jc-jewish-studies-match-issue-listed-box-instruction-most",
+    section: "Q15", questionRef: "2022 CL Q15(a)",
+    questionText: "Match one issue listed in the box above to the instruction most relevant to it from a Jewish sacred text given below.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "excellent-answer-will-show", kind: "anyN", verbatim: "An excellent answer will show an understanding of Jewish ethical instruction by accurately matching one of the texts listed above with the ethical issue with which is it most closely associated e.g. A – Sacredness of human life B – Care for the environment C – Kashrut D – Animal Welfare", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show an understanding of Jewish ethical instruction by accurately matching one of the texts listed above with the ethical issue with which is it most closely associated e.g. A – Sacredness of human life B – Care for the environment C – Kashrut D – Animal Welfare", group: {"claimMax":1,"perOption":4,"options":["A – Sacredness of human life","B – Care for the environment","C – Kashrut","D – Animal Welfare"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "The issues",
+          "title": "The box of issues printed with Question 15(a)",
+          "pages": [
+                23
+          ],
+          "regions": [
+                {
+                      "p": 23,
+                      "r": [
+                            0.16,
+                            0.396,
+                            0.711,
+                            0.454
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "label": "The texts",
+                "title": "The four texts from a Jewish sacred text, A to D, printed with Question 15(a)",
+                "pages": [
+                      23
+                ],
+                "regions": [
+                      {
+                            "p": 23,
+                            "r": [
+                                  0.161,
+                                  0.485,
+                                  0.816,
+                                  0.792
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, pp.23-24 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q15-b", topicId: "jc-jewish-studies-2-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-another-instruction-jewish-sacred-text-issues",
+    section: "Q15", questionRef: "2022 CL Q15(b)",
+    questionText: "Describe another example of how an instruction from a Jewish sacred text on one of the above issues could influence the behaviour of a Jewish person today.",
+    totalMarks: 16,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-understanding-jewish-ethical-instruction",
+                      "label": "Evidence of an understanding of how Jewish ethical instruction found in sacred texts can influence the behaviour of modern Jewish people",
+                      "maxMarks": 16,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show an understanding of how Jewish ethical instruction found in sacred texts can influence the behaviour of modern Jewish people by giving an accurate account of one way in which such a text could influence a Jewish person’s behaviour e.g.",
+                            "• Exod 23:6 – Do not deny justice to poor people in their lawsuits, Jewish people could seek justice for poor people, for the oppressed, refugees and asylum seekers, etc.",
+                            "• Exod 23:19 – Do not cook a young kid in its mother’s milk, Jewish people could avoid mixing meat and dairy produce in their food, based on this commandment, etc.",
+                            "• Deut 24:14 – In the seventh year let the land lie fallow. Then the poor among you may get food from it and the wild animals may eat what is left, Jewish people could work to protect the environment and to see that it I not damaged through over-farming, etc.",
+                            "• Deut 22:4 – You shall not see your brother’s donkey or ox fall down on the road and hide yourself from them. You will help him lift them up again, Jewish people have an obligation to help animals in distress and pain, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving an account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [14,15,16],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [9,10,11],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [3,4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ giving an account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "Another example: one other than Rabbi Benayon’s, in the account printed with the question.",
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "The story and the issues",
+          "title": "The account of Rabbi Benayon and the box of issues printed with Question 15(b)",
+          "pages": [
+                24
+          ],
+          "regions": [
+                {
+                      "p": 24,
+                      "r": [
+                            0.148,
+                            0.074,
+                            0.904,
+                            0.201
+                      ]
+                },
+                {
+                      "p": 24,
+                      "r": [
+                            0.18,
+                            0.207,
+                            0.776,
+                            0.268
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q2-a", topicId: "jc-jewish-studies-0-0", conceptId: "jc-jewish-studies-match-letters-objects-labelled-drawing-their",
+    section: "Q2", questionRef: "2022 CL Q2(a)",
+    questionText: "Particular places have importance for the members of a Jewish community.\nBelow is a drawing of some religious objects that can be found inside a synagogue.\nMatch the letters of the objects labelled in the above drawing to their correct names listed in the table below. One object has been matched to its correct name as an example for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 16,
+    rows: [
+    { id: "e-bimah-1", kind: "point", verbatim: "E Bimah", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the importance of places and religious items in a Jewish community by accurately matching the letters B, C, D, E and items indicated in the table shown – Religious Objects Name (Write the letter below for each object given above) E Bimah C Holy Ark B Menorah A Ten Commandments D Torah Scrolls" },
+    { id: "c-holy-ark-2", kind: "point", verbatim: "C Holy Ark", marks: 4 },
+    { id: "b-menorah-3", kind: "point", verbatim: "B Menorah", marks: 4 },
+    { id: "d-torah-scrolls-4", kind: "point", verbatim: "D Torah Scrolls", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The drawing",
+          "title": "The drawing of religious objects in a synagogue, labelled A to E, printed with Question 2(a)",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.215,
+                            0.131,
+                            0.786,
+                            0.485
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "The table",
+                "title": "The table of names printed with Question 2(a), with its example",
+                "pages": [
+                      4
+                ],
+                "regions": [
+                      {
+                            "p": 4,
+                            "r": [
+                                  0.124,
+                                  0.527,
+                                  0.875,
+                                  0.748
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q2-b", topicId: "jc-jewish-studies-0-0", conceptId: "jc-jewish-studies-jewish-symbol-centre-stained-glass-photographed",
+    section: "Q2", questionRef: "2022 CL Q2(b)",
+    questionText: "Name the Jewish symbol in the centre of the stained glass photographed opposite.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "star-david-magen-david", kind: "point", verbatim: "‘Star of David’ or the ‘Magen David’.", marks: 6, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of customs and practices in Judaism by accurately identifying the symbol shown as the ‘Star of David’ or the ‘Magen David’." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The stained glass",
+          "title": "The photograph of stained glass printed with Question 2(b)",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.628,
+                            0.748,
+                            0.862,
+                            0.862
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.5 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q2-c", topicId: "jc-jewish-studies-0-0", conceptId: "jc-jewish-studies-reason-symbol-photograph-part-b-would",
+    section: "Q2", questionRef: "2022 CL Q2(c)",
+    questionText: "State one reason why the symbol in the photograph in part (b) above would be displayed in a synagogue.",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "c-knowledge-customs-practices-judaism",
+                      "label": "Evidence of knowledge of customs and practices in Judaism",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of customs and practices in Judaism by giving one accurate reason why the symbol of the ‘Star of David’ or the ‘Magen David’ would be displayed in a synagogue e.g.",
+                            "• King David was a key person in the history of the Jewish people, etc.",
+                            "• The ‘Star of David’/’Magen David’ recalls his covenant with God to mind, etc.",
+                            "• Display indicates Judaism and Jewishness, solidarity with Jewish community etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving information"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving of information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving of information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving of information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving of information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving of information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving of information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The stained glass",
+          "title": "The photograph of stained glass printed with Question 2(b)",
+          "pages": [
+                4
+          ],
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.628,
+                            0.748,
+                            0.862,
+                            0.862
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, pp.5-6 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q2-d", topicId: "jc-jewish-studies-0-0", conceptId: "jc-jewish-studies-photographs-shows-synagogue-important-place-members",
+    section: "Q2", questionRef: "2022 CL Q2(d)",
+    questionText: "Explain how one of the above photographs shows that a synagogue is an important place for the members of a Jewish community.",
+    totalMarks: 12,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "d-knowledge-places-associated-community",
+                      "label": "Evidence of knowledge of places associated with a community in Judaism",
+                      "maxMarks": 12,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of places associated with a community in Judaism by giving an accurate reason that account for how one of the photographs referred to in the question illustrates the importance of a synagogue for a Jewish community e.g.",
+                            "• The first image shows that a synagogue is a place for the community to come together, where persons of all genders and ages can meet. It provides communal worship and a social gathering point for older people, who may otherwise live solitary lives, etc.",
+                            "• The second image shows the synagogue as a place for holding religious ceremonies, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving accurate information on the way on which the photographs illustrate the importance of a synagogue"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [11,12],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving accurate information on the way on which the photographs illustrate the importance of a synagogue",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving accurate information on the way on which the photographs illustrate the importance of a synagogue",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving accurate information on the way on which the photographs illustrate the importance of a synagogue",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving accurate information on the way on which the photographs illustrate the importance of a synagogue",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [3,4],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving accurate information on the way on which the photographs illustrate the importance of a synagogue",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very giving accurate information on the way on which the photographs illustrate the importance of a synagogue",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The photographs",
+          "title": "Photographs 1 and 2, printed with Question 2(d)",
+          "pages": [
+                5
+          ],
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.134,
+                            0.266,
+                            0.9,
+                            0.499
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q3-a", topicId: "jc-jewish-studies-0-0", conceptId: "jc-jewish-studies-tick-correct-box",
+    section: "Q3", questionRef: "2022 CL Q3(a)",
+    questionText: "Which one of the following is the main purpose a 'Beit Midrash' serves within a Jewish community?\nTick (✓) the correct box.\nA House of Justice\nA House of Learning",
+    questionChoices: ["A House of Justice","A House of Learning"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "house-learning", kind: "point", verbatim: "House of Learning", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of customs in Judaism and of sacred spaces by accurately identifying ‘House of Learning’ as the answer relevant to the question." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, pp.6-7 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q3-b", topicId: "jc-jewish-studies-0-0", conceptId: "jc-jewish-studies-involved-activities-can-take-place-beit",
+    section: "Q3", questionRef: "2022 CL Q3(b)",
+    questionText: "Describe what is involved in two activities that can take place in a ‘Beit Midrash’.",
+    totalMarks: 16,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-knowledge-activities-occur-beit-1",
+                      "label": "Evidence of knowledge of the activities that occur in a Beit Midrash",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the activities that occur in a Beit Midrash by giving an accurate account of two activities that take place in the official context of a Beit Midrash e.g.",
+                            "• Torah study classes led by a teacher, etc.",
+                            "• Study in the chavurah system (in pairs), etc.",
+                            "• Classes for young people preparing for bar/bat mitzvah, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving an accurate account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an accurate account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an accurate account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [5],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an accurate account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an accurate account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [2,3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an accurate account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ giving an accurate account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "b-knowledge-activities-occur-beit-2",
+                      "label": "Evidence of knowledge of the activities that occur in a Beit Midrash",
+                      "maxMarks": 8,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an accurate account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an accurate account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [5],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an accurate account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an accurate account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [2,3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an accurate account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ giving an accurate account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q4-a", topicId: "jc-jewish-studies-0-0", additionalTopicIds: ["jc-jewish-studies-2-0"], conceptId: "jc-jewish-studies-photographed-opposite-shops-berlin-morning-november",
+    section: "Q4", questionRef: "2022 CL Q4(a)",
+    questionText: "Photographed opposite are shops in Berlin on the morning of November 10th 1938.\nIndicate whether the following statement is true or false by ticking (✓) the correct box.\nThe Nazi attacks that took place in Germany on the night of November 9th 1938 were aimed mainly at synagogues and businesses owned by Jewish people.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of the experience of the victims of Kristallnacht by identifying the word ‘True’ as the answer relevant to the question." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The photograph",
+          "title": "The photograph of shops in Berlin on 10 November 1938 printed with Question 4",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.467,
+                            0.084,
+                            0.904,
+                            0.34
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q4-b", topicId: "jc-jewish-studies-0-0", additionalTopicIds: ["jc-jewish-studies-2-0"], conceptId: "jc-jewish-studies-match-words-listed-box-correct-description",
+    section: "Q4", questionRef: "2022 CL Q4(b)",
+    questionText: "Match the words listed in the box above with the correct description, in the table below, of different roles that people had during the Holocaust (Shoah). One word has been matched to its correct description as an example for you.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "bystanders-people-who-present-1", kind: "point", verbatim: "Bystanders People who were present when the Nazis harmed others but did nothing to stop others being harmed etc.", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show an understanding of the key words listed by accurately matching each word, given in the question, to the meaning it has in relation to the roles people played in the persecution of Jewish people during the Holocaust (Shoah) e.g. Roles people had during the Descriptions Holocaust (Shoah) Bystanders People who were present when the Nazis harmed others but did nothing to stop others being harmed etc. Perpetrators People who showed no respect for the rights of others, harmed others or committed crimes etc. Resisters People who refused to allow the Nazis harm themselves or others and took action to prevent harm being done etc." },
+    { id: "perpetrators-people-who-showed-2", kind: "point", verbatim: "Perpetrators People who showed no respect for the rights of others, harmed others or committed crimes etc.", marks: 4 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "displayInline": true,
+          "label": "The words",
+          "title": "The box of words printed with Question 4(b), with its example",
+          "pages": [
+                7
+          ],
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.144,
+                            0.362,
+                            0.835,
+                            0.41
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+    additionalSourceMaterials: [
+          {
+                "kind": "source-text",
+                "displayInline": true,
+                "label": "The table",
+                "title": "The table of roles and descriptions printed with Question 4(b), with its example",
+                "pages": [
+                      7
+                ],
+                "regions": [
+                      {
+                            "p": 7,
+                            "r": [
+                                  0.141,
+                                  0.475,
+                                  0.89,
+                                  0.657
+                            ]
+                      }
+                ],
+                "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+                "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+          }
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.8 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q4-c", topicId: "jc-jewish-studies-0-0", additionalTopicIds: ["jc-jewish-studies-2-0"], conceptId: "jc-jewish-studies-way-people-resisted-nazi-anti-jewish",
+    section: "Q4", questionRef: "2022 CL Q4(c)",
+    questionText: "Give one example of a way that people resisted Nazi anti-Jewish policies during the Holocaust (Shoah).",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "c-knowledge-experiences-victims-resisters",
+                      "label": "Evidence of knowledge of the experiences of the victims and resisters of the Holocaust",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the experiences of the victims and resisters of the Holocaust by accurately stating one example of how people resisted the anti-Jewish policies of the Nazis during the Holocaust e.g.",
+                            "• Hiding Jewish people to avoid deportation – e.g., Miep Gies hid the Frank family and others, providing food for them and risking arrest, etc.",
+                            "• Arranging transport to safe countries, e.g., the Danish resistance movement moving almost every Jewish person in Denmark to Sweden, etc.",
+                            "• Arranging visas for travel to safe countries, e.g. Raoul Wallenberg and Chiune Sugihara, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - accurately stating one example"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent accurately stating one example",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good accurately stating one example",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good accurately stating one example",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some accurately stating one example",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little accurately stating one example",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no accurately stating one example",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, pp.8-9 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q5-a", topicId: "jc-jewish-studies-0-0", additionalTopicIds: ["jc-jewish-studies-2-0"], conceptId: "jc-jewish-studies-reason-term-genocide-associated-happened-during",
+    section: "Q5", questionRef: "2022 CL Q5(a)",
+    questionText: "State one reason why the term ‘genocide’ is associated with what happened during the Holocaust (Shoah).",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-knowledge-holocaust",
+                      "label": "Evidence of knowledge of the Holocaust",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the Holocaust by giving an accurate reason why the term ‘genocide’ is associated with the Holocaust (Shoah) e.g.",
+                            "• Genocide must be intentional attempt to destroy an ethnic group: the Holocaust was a planned, intentional campaign by the Nazis to wipe out European Jewish civilization, etc.",
+                            "• The term was created (By Raphael Lemkin) to describe Nazi mass killings and the systematic destruction of a people; it is appropriate to use it to describe the Holocaust, an example of a Nazi mass killing, etc.",
+                            "• The Holocaust was the paradigm that persuaded the UN to accept the term ‘genocide’ and to make it a crime under international law, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving an accurate reason"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an accurate reason",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an accurate reason",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an accurate reason",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an accurate reason",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an accurate reason",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an accurate reason",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.9 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q5-b", topicId: "jc-jewish-studies-0-0", additionalTopicIds: ["jc-jewish-studies-2-0"], conceptId: "jc-jewish-studies-people-non-jewish-communities-have-been",
+    section: "Q5", questionRef: "2022 CL Q5(b)",
+    questionText: "The boy and girl pictured opposite belong to communities where people have experienced suffering because of their race or religious beliefs.\nDescribe an example of how people, from non-Jewish communities, have been discriminated against because of their race or religious beliefs.",
+    totalMarks: 16,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-knowledge-genocide-modern-world",
+                      "label": "Evidence of knowledge of genocide in the modern world",
+                      "maxMarks": 16,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of genocide in the modern world by giving an accurate account of an example of one way in which people have been persecuted because of their ethnic identity or religious beliefs e.g.",
+                            "• The Burmese army burning the villages of the Rohingya people etc.",
+                            "• The torture of prisoners in camps built in the Uyghur territory of Xinjiang; people not allowed to give their children names considered too Islamic etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving an accurate account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [14,15,16],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an accurate account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [12,13],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an accurate account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [9,10,11],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an accurate account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an accurate account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [3,4,5,6],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an accurate account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1,2],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ giving an accurate account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The photographs",
+          "title": "The photographs of a boy and a girl printed with Question 5(b)",
+          "pages": [
+                8
+          ],
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.548,
+                            0.285,
+                            0.88,
+                            0.374
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.10 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q6", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-match-each-jewish-festival-box-photograph",
+    section: "Q6", questionRef: "2022 CL Q6",
+    questionText: "Match each Jewish festival in the box above to the photograph most associated with it below and state why they are connected.",
+    totalMarks: 30,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "knowledge-five-major-festivals-1",
+                      "label": "Evidence of knowledge of the five major festivals",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the five major festivals of Judaism by accurately matching each festival, listed in the question, to the photograph with which it is most associated and by giving one accurate reason why they are connected e.g.",
+                            "• 1. Shavuot – girls with agricultural produce: originally a harvest festival; a particular association with dairy produce, etc.",
+                            "• 2. Yom Kippur – the Day of Atonement, when Jewish people fast and repent of their sins before God and ask their fellow humans to forgive them, etc.",
+                            "• 3. Passover – celebrates the Exodus from Egypt with a communal symbolic meal, the Seder etc.",
+                            "• 4. Rosh HaShanah – New year’s Day, on which the shofar, the ram’s horn is blown, etc.",
+                            "• 5. Sukkoth – the Feast of Booths, in which people construct temporary dwellings in which to celebrate for the duration of the festival, etc",
+                            "Use of skill(s) - giving accurate information"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving accurate information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving accurate information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving accurate information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving accurate information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving accurate information",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving accurate information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "knowledge-five-major-festivals-2",
+                      "label": "Evidence of knowledge of the five major festivals",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving accurate information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving accurate information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving accurate information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving accurate information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving accurate information",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving accurate information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "knowledge-five-major-festivals-3",
+                      "label": "Evidence of knowledge of the five major festivals",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving accurate information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving accurate information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving accurate information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving accurate information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving accurate information",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving accurate information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "knowledge-five-major-festivals-4",
+                      "label": "Evidence of knowledge of the five major festivals",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving accurate information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving accurate information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving accurate information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving accurate information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving accurate information",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving accurate information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "knowledge-five-major-festivals-5",
+                      "label": "Evidence of knowledge of the five major festivals",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving accurate information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving accurate information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving accurate information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving accurate information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving accurate information",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving accurate information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks each of your two answers by impression on the grid it prints, once for each: place your first answer in one band of the first grid and your second in one band of the second. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The festivals and photographs",
+          "title": "The box of festivals and the five numbered photographs printed with Question 6",
+          "pages": [
+                11
+          ],
+          "regions": [
+                {
+                      "p": 11,
+                      "r": [
+                            0.148,
+                            0.133,
+                            0.83,
+                            0.181
+                      ]
+                },
+                {
+                      "p": 11,
+                      "r": [
+                            0.131,
+                            0.211,
+                            0.388,
+                            0.887
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.11 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q7-a", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-actions-would-considered-incorrect-behaviour-during",
+    section: "Q7", questionRef: "2022 CL Q7(a)",
+    questionText: "Read the description below of a young man’s experience attending a Friday night dinner in an Orthodox Jewish home and answer the question that follows.\nExplain why one of the actions above would be considered incorrect behaviour during a Sabbath dinner in an Orthodox Jewish home.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-show-understanding-significance-sabbath",
+                      "label": "Evidence of show an understanding of the significance of the sabbath meal in a Jewish home",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show an understanding of the significance of the Sabbath meal in a Jewish home by giving accurate information on one example of a mistake that was made during the Friday night dinner in the Orthodox Jewish home described in the question e.g.",
+                            "• The writer drank his grape juice, which was intended to be saved for Kiddush, the Shabbat blessing over wine, etc.",
+                            "• The writer’s lack of consideration for Orthodox Jewish observances e.g. Orthodox Jews do not shake hands with people of the opposite gender; the male writer tried to shake the hand of the Orthodox Rabbi’s wife etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving accurate information on the process"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving accurate information on the process",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving accurate information on the process",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving accurate information on the process",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving accurate information on the process",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [2,3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving accurate information on the process",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving accurate information on the process",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "The young man’s account",
+          "title": "The description printed with Question 7(a), with its photograph",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.087,
+                            0.133,
+                            0.892,
+                            0.352
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q7-b", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-indicate-whether-statement-true-false-ticking",
+    section: "Q7", questionRef: "2022 CL Q7(b)",
+    questionText: "Indicate whether the following statement is true or false by ticking (✓) the correct box.\nIn an Orthodox Jewish home electrical equipment is not allowed to be turned on or off on the Sabbath Day.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of Jewish observance of the Sabbath by accurately identifying 'True’ as the answer relevant to the question." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.12 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q7-c", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-tick-items-pictured-it-used-custom",
+    section: "Q7", questionRef: "2022 CL Q7(c)",
+    questionText: "Tick ✓ one of the items pictured below and describe how it is used in a custom that marks the Sabbath Day in a Jewish home.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "c-knowledge-jewish-observance-sabbath",
+                      "label": "Evidence of knowledge of Jewish observance of the Sabbath",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of Jewish observance of the Sabbath by giving an accurate account of how one of the items given in the question is used in a custom that marks the Sabbath Day in a Jewish home e.g.",
+                            "• Sabbath candles – at least two candles are lit 18 mins before sunset. The woman of the house usually lights two candles, passes her hands over the candles a few times, then covers her eyes and recites a blessing. After the blessing she uncovers her eyes and looks at the lit candles to experience them as if for the first time after the blessing has been said etc.",
+                            "• Challah loaf — the special twisted loaf of bread eaten on the Sabbath and other special occasions. When preparing challah traditionally a piece of the dough is taken out – before braiding or baking the challah – that gets burned in the oven. It is also a tradition that two whole challot are to be used on the Sabbath. Immediately after washing hands and before eating, the head of the household removes the cover from the two challah loaves, lifting them while reciting a blessing. The challah is then ripped into pieces or sliced and passed around the table, so that each person may have a piece, etc.",
+                            "• Kiddush Cup – The Kiddush blessing is recited while holding a cup of wine or other beverage, and highlights the two major themes of consecration on the Sabbath – creation and the redemption from Egypt. The wine or other beverage is held in the right hand while standing when reciting the blessing. The wine is drunk after the blessing is complete, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving an accurate account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an accurate account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an accurate account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an accurate account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an accurate account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [2,3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an accurate account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an accurate account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The items",
+          "title": "The three items pictured with Question 7(c), with their names",
+          "pages": [
+                13
+          ],
+          "regions": [
+                {
+                      "p": 13,
+                      "r": [
+                            0.198,
+                            0.102,
+                            0.766,
+                            0.24
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.13 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q7-d", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-reason-jewish-people-mark-sabbath-day",
+    section: "Q7", questionRef: "2022 CL Q7(d)",
+    questionText: "State one reason why Jewish people mark the Sabbath Day by taking part in a synagogue service.",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "d-knowledge-jewish-observance-sabbath",
+                      "label": "Evidence of knowledge of the Jewish observance of the Sabbath",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of the Jewish observance of the Sabbath by giving one accurate reason why Jewish people take part in a synagogue service to mark the Sabbath Day e.g.",
+                            "• Biblical command Ex 20: 8-11 to sanctify, keep holy the seventh day etc.",
+                            "• Sign of the Covenant etc",
+                            "• To worship communally and have a chance to make up a minyan which might not be possible on other days, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving an account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, pp.13-14 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q8-a", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-tick-hebrew-bible-type-food-can",
+    section: "Q8", questionRef: "2022 CL Q8(a)",
+    questionText: "Pictured below are different sources for Kosher foods —\nTick ✓ one of the above and explain why, according to the Hebrew Bible, this type of food can be regarded as in keeping with the Kosher Laws.",
+    totalMarks: 10,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "a-knowledge-jewish-day-day",
+                      "label": "Evidence of knowledge of Jewish day- to-day practices and customs",
+                      "maxMarks": 10,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of Jewish day-to-day practices and customs by setting out accurate information on the reason that any of the above creatures would be considered ‘clean’ or fit to be eaten according to Kosher laws in the Hebrew Bible e.g.",
+                            "• Goat: chews the cud and has cloven hooves, etc.",
+                            "• Salmon: is a fish that swims, has fins and scales, etc.",
+                            "• Chicken: is not a carnivorous bird, and is a species ‘traditionally eaten’, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - setting out of information"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [9,10],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent setting out information",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [7,8],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good setting out information",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [6],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good setting out information",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [4,5],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some setting out information",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [2,3],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little setting out information)",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0,1],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no setting out information",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "The sources of food",
+          "title": "The three sources of Kosher food pictured with Question 8(a), with their names",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.202,
+                            0.115,
+                            0.714,
+                            0.202
+                      ]
+                }
+          ],
+          "attribution": "As printed in the SEC Junior Cycle Jewish Studies 2022 Common Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.14 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q8-b", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-reason-such-pizza-would-not-keeping",
+    section: "Q8", questionRef: "2022 CL Q8(b)",
+    questionText: "Imagine you are making a pizza with some friends.\nCheese and ham are listed in the recipe.\nState one reason why such a pizza would not be in keeping with the Kosher Laws.",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "b-knowledge-jewish-day-day",
+                      "label": "Evidence of knowledge of Jewish day-to-day practices and customs",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of Jewish day-to-day practices and customs by giving one accurate reason why the pizza described in the question does not comply with Kosher Laws e.g.",
+                            "• Mixing dairy and meat produce is not kosher, etc.",
+                            "• Eating pork produce is not kosher, etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving an account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q9-a", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-indicate-whether-statement-true-false-ticking",
+    section: "Q9", questionRef: "2022 CL Q9(a)",
+    questionText: "Indicate whether the following statement is true or false by ticking (✓) the correct box.\nA Jewish boy is traditionally circumcised when he is eight days old.\nTrue\nFalse",
+    questionChoices: ["True","False"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "true", kind: "point", verbatim: "True", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of important moment associated with the life cycle of a Jewish person by accurately identifying ’True’ as the answer relevant to the question" },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q9-b", topicId: "jc-jewish-studies-1-0", additionalTopicIds: ["jc-jewish-studies-0-0"], conceptId: "jc-jewish-studies-tick-correct-box",
+    section: "Q9", questionRef: "2022 CL Q9(b)",
+    questionText: "The circumcision of a Jewish baby boy usually takes place during which one of the following Jewish ceremonies?\nTick (✓) the correct box.\nBrit Mila/Milah\nBar Mitzvah\nBat Chayil",
+    questionChoices: ["Brit Mila/Milah","Bar Mitzvah","Bat Chayil"],
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "brit-mila-milah", kind: "point", verbatim: "Brit Mila/Milah", marks: 4, contextNote: "Marking criteria and points of reference\nAn excellent answer will show knowledge of a Jewish custom related to birth by accurately identifying ‘Brit Mila/Milah’ as the answer relevant to the question." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2022, level: "common",
+    paperFileid: "JC565CLP000EV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Jewish Studies 2022 Common Level, p.15 — © State Examinations Commission.",
+    id: "jc-jewish-studies-2022-cl-q9-c", topicId: "jc-jewish-studies-1-0", conceptId: "jc-jewish-studies-reason-circumcision-jewish-boys-given-hebrew",
+    section: "Q9", questionRef: "2022 CL Q9(c)",
+    questionText: "State one reason for the circumcision of Jewish boys that is given in the Hebrew Bible.",
+    totalMarks: 6,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "c-knowledge-jewish-custom-related",
+                      "label": "Evidence of knowledge of a Jewish custom related to birth",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Marking criteria and points of reference",
+                            "An excellent answer will show knowledge of a Jewish custom related to birth by giving an accurate reason for the circumcision of Jewish boys that is found in the Hebrew Bible e.g.",
+                            "• Circumcision is the sign of the Covenant between God and Abraham, and between God and Abraham’s descendants (including converts, who are considered Abraham’s children; Gen 15) and will be given land stretching from the ‘brook of Egypt’ to the ‘river Euphrates’, covering the land of Canaan – the Promised Land, etc.",
+                            "• According to the Torah circumcision is required of both boys born into Jewish families (the home born) and converts (outsiders) and it is to be practiced in perpetuity e.g. Genesis 17: 10-14 etc.",
+                            "• Etc.",
+                            "Use of skill(s) - giving an account"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "EXCELLENT",
+                                  "marks": [5,6],
+                                  "guidance": [
+                                        "substantial evidence",
+                                        "Relevance: completely & clearly relevant",
+                                        "Use of skill(s): Excellent giving an account",
+                                        "Factual Accuracy: no major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "VERY GOOD",
+                                  "marks": [4],
+                                  "guidance": [
+                                        "very good evidence",
+                                        "Relevance: clearly relevant",
+                                        "Use of skill(s): very good giving an account",
+                                        "Factual Accuracy: very little errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "GOOD",
+                                  "marks": [3],
+                                  "guidance": [
+                                        "good evidence",
+                                        "Relevance: generally relevant",
+                                        "Use of skill(s): good giving an account",
+                                        "Factual Accuracy: little major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "FAIR",
+                                  "marks": [2],
+                                  "guidance": [
+                                        "adequate evidence",
+                                        "Relevance: limited relevance",
+                                        "Use of skill(s): some giving an account",
+                                        "Factual Accuracy: some major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [1],
+                                  "guidance": [
+                                        "inadequate evidence",
+                                        "Relevance: little relevance",
+                                        "Use of skill(s): little giving an account",
+                                        "Factual Accuracy: many major errors(s)"
+                                  ]
+                            },
+                            {
+                                  "label": "WEAK",
+                                  "marks": [0],
+                                  "guidance": [
+                                        "very little/no evidence",
+                                        "Relevance: Not relevant",
+                                        "Use of skill(s): very little/ no giving an account",
+                                        "Factual Accuracy: substantial errors(s)"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this answer by impression: place your whole answer in one band of the grid it prints. Its points of reference are examples of what can earn credit, not a checklist."
+          ]
+    },
+  } as SecCard,
 ];

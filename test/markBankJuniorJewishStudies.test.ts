@@ -36,6 +36,7 @@ const card = (id: string) => authored.find(c => c.id === `jc-jewish-studies-${id
 // The scheme's total for each question, Questions 1 to 15, as it prints them.
 const SITTINGS: Record<number, { cards: number; questions: number[] }> = {
   2023: { cards: 41, questions: [30, 38, 14, 14, 24, 28, 16, 14, 30, 32, 16, 20, 14, 34, 36] },
+  2022: { cards: 38, questions: [20, 40, 20, 18, 22, 30, 30, 16, 14, 30, 44, 22, 14, 20, 20] },
 };
 
 describe('Junior Cycle Jewish Studies deck', () => {
@@ -92,7 +93,9 @@ describe('Junior Cycle Jewish Studies deck', () => {
   it("each tick part's boxes are the last lines of its words, and one right box earns the part's marks", () => {
     const ticks = authored.filter(c => c.questionChoices);
     expect(ticks.map(c => c.id.replace('jc-jewish-studies-', ''))).toEqual(
-      ['2023-cl-q12-a', '2023-cl-q13-a', '2023-cl-q3-a', '2023-cl-q4-a', '2023-cl-q5-b', '2023-cl-q8-a', '2023-cl-q9-a', '2023-cl-q9-c']);
+      ['2023-cl-q12-a', '2023-cl-q13-a', '2023-cl-q3-a', '2023-cl-q4-a', '2023-cl-q5-b', '2023-cl-q8-a', '2023-cl-q9-a', '2023-cl-q9-c',
+        '2022-cl-q1-a', '2022-cl-q10-b', '2022-cl-q11-a', '2022-cl-q13-a', '2022-cl-q14-a', '2022-cl-q14-b', '2022-cl-q3-a',
+        '2022-cl-q4-a', '2022-cl-q7-b', '2022-cl-q9-a', '2022-cl-q9-b']);
     for (const c of ticks) {
       expect(c.questionText.split('\n').slice(-c.questionChoices!.length), c.id).toEqual(c.questionChoices);
       expect(c.rows!.map(row => [row.kind, row.marks]), c.id).toEqual([['point', c.totalMarks]]);
@@ -117,6 +120,29 @@ describe('Junior Cycle Jewish Studies deck', () => {
     expect(rows('2023-cl-q15-a')).toEqual([2, 2, 2, 2]);
     expect(card('2023-cl-q10-b').rows!.some(row => row.verbatim.includes('10th century'))).toBe(false);
     expect(card('2023-cl-q15-a').rows!.some(row => row.verbatim.includes('Nazi occupied'))).toBe(false);
+  });
+
+  // 2022: the matching and finish-the-sentence parts pay each printed answer, never the paper's worked example
+  // (Ten Commandments, Resisters, Yahrzeit); 15(a) pays any one of the four matches the scheme lists.
+  it('2022 Questions 2(a), 4(b), 10(c) and 15(a) pay the printed answers, never the worked example', () => {
+    const rows = (id: string) => card(id).rows!.map(row => row.marks);
+    expect(rows('2022-cl-q2-a')).toEqual([4, 4, 4, 4]);
+    expect(rows('2022-cl-q4-b')).toEqual([4, 4]);
+    expect(rows('2022-cl-q10-c')).toEqual([4, 4, 4, 4]);
+    for (const [id, example] of [['2022-cl-q2-a', 'Ten Commandments'], ['2022-cl-q4-b', 'Resisters'], ['2022-cl-q10-c', 'Yahrzeit']]) {
+      expect(card(id).rows!.some(row => row.verbatim.includes(example)), id).toBe(false);
+    }
+    const one = card('2022-cl-q15-a').rows!.map(row => [row.kind, row.marks, row.group!.claimMax, row.group!.options.length]);
+    expect(one).toEqual([['anyN', 4, 1, 4]]);
+  });
+
+  // 2022 12(b) is about the man and woman named for 12(a), a part marked by points: the 12(b) card carries 12(a)'s
+  // printed lines, labelled. 11(c) and 15(b) ask for "another" example and say what it is other than.
+  it('2022 Question 12(b) carries 12(a), and the "another" parts say what they are other than', () => {
+    expect(card('2022-cl-q12-b').questionText.split('\n').map(line => line.slice(0, 3))).toEqual(['(a)', 'Nam', '(b)']);
+    for (const id of ['2022-cl-q11-c', '2022-cl-q15-b']) {
+      expect(card(id).rubric!.practiceNotes!.join(' '), id).toMatch(/^Another example: one other than /);
+    }
   });
 
   // 12(c) and 14(d) are about the answer to the part before, which is a tick-or-name part marked by points: a card
@@ -160,7 +186,7 @@ describe('Junior Cycle Jewish Studies deck', () => {
     const shown = new Set(authored.flatMap(c => [c.sourceMaterial, ...(c.additionalSourceMaterials ?? [])]
       .flatMap(source => source?.regions ?? [])
       .map(region => `${c.year} p${region.p} ${region.r.map(v => v.toFixed(3)).join(',')}`)));
-    expect(shown.size).toBe(25);
+    expect(shown.size).toBe(47);  // 2023 25, 2022 22
     for (const key of shown) {
       expect(edges[key], `${key}: run scripts/markbank/authoring/jc_jewish_studies_edges.py`).toBeDefined();
       expect(edges[key].fills || Object.keys(edges[key].edges).length === 0, `${key}: ${JSON.stringify(edges[key].edges)}`).toBe(true);
