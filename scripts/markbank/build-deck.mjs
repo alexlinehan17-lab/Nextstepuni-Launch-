@@ -237,6 +237,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-home-economics',
     blocked: new Set(),
   },
+  'jc-classics': {
+    title: 'Junior Cycle Classics',
+    specVersion: 'jc-classics-specification',
+    specNote: 'Cards are tagged to the learning outcomes of the Junior Cycle Classics specification.\n * One Common Level paper a sitting: Section A, and one of Section B, Section C (Latin) and Section D (Ancient Greek); every section is carded.',
+    figureDir: 'public/exam-figures/jc-classics',
+    blocked: new Set(),
+  },
   'jc-science': {
     title: 'Junior Cycle Science',
     specVersion: 'jc-science-specification',

@@ -1,0 +1,1383 @@
+[
+ {
+  "id": "jc-classics-2026-cl-q1-a",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(a)",
+  "topicId": "jc-classics-4-2",
+  "conceptId": "jc-classics-filling-both-greek-roman-names-god",
+  "questionText": "Complete the following table by filling in both the Greek and Roman names of the god/ goddess associated with each symbol shown above. The first one has been completed as an example.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about the symbols of ancient Greek/ Roman gods and goddesses.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Symbols 1–6",
+   "title": "The symbols of six gods and goddesses",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.092,
+      0.183,
+      0.833,
+      0.531
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-text",
+    "displayInline": true,
+    "label": "Table",
+    "title": "Image number, Greek name, Roman name",
+    "pages": [
+     4
+    ],
+    "regions": [
+     {
+      "p": 4,
+      "r": [
+       0.091,
+       0.599,
+       0.867,
+       0.871
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 15,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "2",
+    "kind": "criterion",
+    "verbatim": "2. — Poseidon, Neptune",
+    "marks": 3,
+    "contextNote": "15 marks: 3 marks each god/goddess (2+1)",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "3",
+    "kind": "criterion",
+    "verbatim": "3. — Aphrodite, Venus",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "4",
+    "kind": "criterion",
+    "verbatim": "4. — Demeter, Ceres",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "5",
+    "kind": "criterion",
+    "verbatim": "5. — Dionysus, Bacchus",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "id": "6",
+    "kind": "criterion",
+    "verbatim": "6. — Apollo, Apollo; or Artemis, Diana; or Eros, Cupid.",
+    "marks": 3,
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q1-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(b)",
+  "topicId": "jc-classics-4-2",
+  "conceptId": "jc-classics-gods-goddesses-part-associated-their-symbols",
+  "questionText": "Explain why two gods/ goddesses in part (a) are associated with their symbols.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about the symbols of ancient Greek/ Roman gods and goddesses.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Symbols 1–6",
+   "title": "The symbols of six gods and goddesses",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.092,
+      0.183,
+      0.833,
+      0.531
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-explanation",
+    "kind": "criterion",
+    "verbatim": "good explanation",
+    "marks": 6,
+    "contextNote": "6 marks: 3 marks each explanation\n3 marks: good explanation\n1 mark: valid point, no explanation",
+    "permittedMarks": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     6
+    ],
+    "parts": [
+     {
+      "id": "explanation-1",
+      "verbatim": "Explanation 1",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       3
+      ]
+     },
+     {
+      "id": "explanation-2",
+      "verbatim": "Explanation 2",
+      "marks": 3,
+      "permittedMarks": [
+       0,
+       1,
+       3
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q1-c",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q1",
+  "questionRef": "2026 CL Q1(c)",
+  "topicId": "jc-classics-4-2",
+  "conceptId": "jc-classics-greeks-romans-used-symbols-represent-gods",
+  "questionText": "Why do you think the Greeks and Romans used symbols to represent gods and goddesses?",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about the symbols of ancient Greek/ Roman gods and goddesses.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Symbols 1–6",
+   "title": "The symbols of six gods and goddesses",
+   "pages": [
+    4
+   ],
+   "regions": [
+    {
+     "p": 4,
+     "r": [
+      0.092,
+      0.183,
+      0.833,
+      0.531
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 9,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-understanding-detailed-information",
+    "kind": "criterion",
+    "verbatim": "good understanding, detailed information",
+    "marks": 9,
+    "contextNote": "9 marks: good understanding, detailed information\n6 marks: some understanding, mostly general information\n3 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-classics-5-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q2-a-i-v",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(a)(i)–(v)",
+  "topicId": "jc-classics-4-8",
+  "conceptId": "jc-classics-penelope-queen-ithaca",
+  "questionText": "(a) Read the following statements about the passage. Put a tick (✓) in the box to indicate whether each statement is true or false.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about Penelope, a character in the Odyssey, and answer the questions below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "Penelope",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.089,
+      0.12,
+      0.907,
+      0.47
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "additionalSourceMaterials": [
+   {
+    "kind": "source-illustration",
+    "displayInline": true,
+    "label": "Statements",
+    "title": "Statements: the table printed with Question 2(a)",
+    "pages": [
+     6
+    ],
+    "regions": [
+     {
+      "p": 6,
+      "r": [
+       0.138,
+       0.715,
+       0.86,
+       0.868
+      ]
+     }
+    ],
+    "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+    "presentationNote": "The pictures this question asks about, as the examination printed them."
+   }
+  ],
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "penelope-queen-ithaca",
+    "kind": "point",
+    "verbatim": "Penelope was the queen of Ithaca. — True",
+    "marks": 2
+   },
+   {
+    "id": "penelope-wove-funeral-shroud",
+    "kind": "point",
+    "verbatim": "Penelope wove a funeral shroud for Odysseus’ brother. — False",
+    "marks": 2
+   },
+   {
+    "id": "odysseus-came-home-disguised",
+    "kind": "point",
+    "verbatim": "Odysseus came home disguised as a beggar. — True",
+    "marks": 2
+   },
+   {
+    "id": "all-suitors-strung-bow",
+    "kind": "point",
+    "verbatim": "All suitors strung the bow, but only one shot the arrow. — False",
+    "marks": 2
+   },
+   {
+    "id": "penelope-remarried-odysseus-absence",
+    "kind": "point",
+    "verbatim": "Penelope remarried in Odysseus’ absence. — False",
+    "marks": 2
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff",
+    "wording-join",
+    "parts-joined"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q2-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(b)",
+  "topicId": "jc-classics-4-8",
+  "conceptId": "jc-classics-opinion-penelopes-greatest-strength-support-answer",
+  "questionText": "In your opinion, what was Penelope’s greatest strength? Support your answer with evidence from the passage.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about Penelope, a character in the Odyssey, and answer the questions below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "Penelope",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.089,
+      0.12,
+      0.907,
+      0.47
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-discussion-developed",
+    "kind": "criterion",
+    "verbatim": "very good discussion, developed points, supported by specific evidence in the story",
+    "marks": 14,
+    "contextNote": "14 marks: very good discussion, developed points, supported by specific evidence in the story\n12 marks: good discussion, good points, supported by some evidence in the story\n9 marks: general discussion, lacks detail and development, reference to the story\n6 marks: basic explanation, lacking details or evidence\n3 marks: very basic statement or example",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12,
+     14
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "additionalTopicIds": [
+   "jc-classics-4-7"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q2-c",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q2",
+  "questionRef": "2026 CL Q2(c)",
+  "topicId": "jc-classics-4-3",
+  "conceptId": "jc-classics-final-paragraph-passage-makes-good-ending",
+  "questionText": "Do you think that the final paragraph in this passage makes for a good ending to the story? Give reasons for your answer.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about Penelope, a character in the Odyssey, and answer the questions below.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Passage",
+   "title": "Penelope",
+   "pages": [
+    6
+   ],
+   "regions": [
+    {
+     "p": 6,
+     "r": [
+      0.089,
+      0.12,
+      0.907,
+      0.47
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-explanation-opinion-detailed",
+    "kind": "criterion",
+    "verbatim": "good explanation of opinion, detailed evidence from story, focus on good ending",
+    "marks": 6,
+    "contextNote": "6 marks: good explanation of opinion, detailed evidence from story, focus on good ending\n4 marks: some explanation, lacks detail or focus\n2 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   4
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q3-a",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(a)",
+  "topicId": "jc-classics-4-2",
+  "conceptId": "jc-classics-identify-married-couple-image-person-couple",
+  "questionText": "Identify the married couple shown in one image. Give the name of each person in the couple and describe what is happening in the image.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nStudy these five images of married couples from Greek and Roman mythology.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images A–E",
+   "title": "Five married couples from Greek and Roman mythology",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.101,
+      0.108,
+      0.894,
+      0.588
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "correct-couple",
+    "kind": "criterion",
+    "verbatim": "correct name in the couple",
+    "marks": 4,
+    "contextNote": "10 marks: 4 marks (2+2) for each correct name in the couple",
+    "permittedMarks": [
+     0,
+     2,
+     4
+    ],
+    "parts": [
+     {
+      "id": "name-1",
+      "verbatim": "Name 1",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     },
+     {
+      "id": "name-2",
+      "verbatim": "Name 2",
+      "marks": 2,
+      "permittedMarks": [
+       0,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "id": "good-description-image",
+    "kind": "criterion",
+    "verbatim": "good description of image",
+    "marks": 6,
+    "contextNote": "+ 6 marks banded description:\n6 marks: good description of image\n4 marks: some description of image\n2 marks: very basic statement about image",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q3-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(b)",
+  "topicId": "jc-classics-4-6",
+  "conceptId": "jc-classics-discuss-theme-love-marriage-greek-roman",
+  "questionText": "Discuss the theme of love or marriage in Greek/ Roman myth. Support your answer with examples from any two myths you studied. You may refer to myths shown in Images A–E.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nStudy these five images of married couples from Greek and Roman mythology.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images A–E",
+   "title": "Five married couples from Greek and Roman mythology",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.101,
+      0.108,
+      0.894,
+      0.588
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-discusion-developed",
+    "kind": "criterion",
+    "verbatim": "very good discusion, developed points, supported by detailed examples of 2 myths",
+    "marks": 14,
+    "contextNote": "14 marks: very good discusion, developed points, supported by detailed examples of 2 myths\n12 marks: good discusion, some development of points, supported by examples of 2 myths\n9 marks: general discussion, lacks detail and development, examples from at least one myth\n6 marks: engagement with question, attempt at discussion\n3 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12,
+     14
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q3-c",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q3",
+  "questionRef": "2026 CL Q3(c)",
+  "topicId": "jc-classics-4-6",
+  "conceptId": "jc-classics-opinion-myths-about-love-marriage-relevant",
+  "questionText": "In your opinion, are myths about love or marriage relevant in today's world? Explain your answer.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nStudy these five images of married couples from Greek and Roman mythology.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images A–E",
+   "title": "Five married couples from Greek and Roman mythology",
+   "pages": [
+    8
+   ],
+   "regions": [
+    {
+     "p": 8,
+     "r": [
+      0.101,
+      0.108,
+      0.894,
+      0.588
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 6,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-explanation-opinion-detailed",
+    "kind": "criterion",
+    "verbatim": "good explanation of opinion, detailed evidence, focus on relevance",
+    "marks": 6,
+    "contextNote": "6 marks: good explanation of opinion, detailed evidence, focus on relevance\n4 marks: some explanation, lacks detail or focus\n2 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q4-a-i",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(i)",
+  "topicId": "jc-classics-5-5",
+  "conceptId": "jc-classics-evidence-there-text-text-b-female",
+  "questionText": "(a) Use Text A and Text B to answer the questions below.\n(i) What evidence is there in Text A and Text B that female gladiator contests were rare?",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about public entertainment.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Texts A and B",
+   "title": "Female gladiators",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.091,
+      0.115,
+      0.874,
+      0.271
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "valid-evidence-both-texts",
+    "kind": "criterion",
+    "verbatim": "valid evidence from both texts",
+    "marks": 5,
+    "contextNote": "5 marks banded (3+2)\n5 marks: valid evidence from both texts\n3 marks: valid evidence from one text",
+    "permittedMarks": [
+     0,
+     3,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   5
+  ],
+  "additionalTopicIds": [
+   "jc-classics-7-9"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q4-a-ii",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(a)(ii)",
+  "topicId": "jc-classics-5-5",
+  "conceptId": "jc-classics-we-learn-text-b-about-attitudes",
+  "questionText": "(a) Use Text A and Text B to answer the questions below.\n(ii) Explain what we learn from Text B about attitudes to women in ancient Rome.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about public entertainment.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Texts A and B",
+   "title": "Female gladiators",
+   "pages": [
+    10
+   ],
+   "regions": [
+    {
+     "p": 10,
+     "r": [
+      0.091,
+      0.115,
+      0.874,
+      0.271
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 5,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-explanation-specific-evidence",
+    "kind": "criterion",
+    "verbatim": "good explanation, specific evidence from Text B",
+    "marks": 5,
+    "contextNote": "5 marks: good explanation, specific evidence from Text B\n3 marks: some explanation, reference to evidence in Text B\n1 mark: very basic point",
+    "permittedMarks": [
+     0,
+     1,
+     3,
+     5
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-classics-4-7"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q4-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(b)",
+  "topicId": "jc-classics-5-8",
+  "conceptId": "jc-classics-another-type-public-entertainment-ancient-greece",
+  "questionText": "Describe another type of public entertainment in ancient Greece or Rome. You may not write about gladiators.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about public entertainment.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-detailed-description-public",
+    "kind": "criterion",
+    "verbatim": "very detailed description of public entertainment",
+    "marks": 10,
+    "contextNote": "10 marks: very detailed description of public entertainment\n7 marks: detailed description of public entertainment\n4 marks: mostly general information about public entertainment\n2 marks: very basic or mostly inaccurate; or writes about gladiators",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     7,
+     10
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-classics-7-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q4-c",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q4",
+  "questionRef": "2026 CL Q4(c)",
+  "topicId": "jc-classics-5-8",
+  "conceptId": "jc-classics-public-entertainment-important-people-ancient-world",
+  "questionText": "Do you think that public entertainment was important for people in the ancient world? Support your answer with details from any type of public entertainment in ancient Greece or Rome.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about public entertainment.",
+  "kind": "question",
+  "totalMarks": 10,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "very-good-discussion-detailed",
+    "kind": "criterion",
+    "verbatim": "very good discussion, detailed information, focus on importance",
+    "marks": 10,
+    "contextNote": "10 marks: very good discussion, detailed information, focus on importance\n7 marks: good discussion, lacking in detail or focus\n4 marks: some discussion, mostly general information\n2 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     7,
+     10
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-classics-7-3"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q5-a",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(a)",
+  "topicId": "jc-classics-5-2",
+  "conceptId": "jc-classics-detailed-description-artefacts-images-f",
+  "questionText": "Give a detailed description of one of the artefacts shown in Images A–F.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the questions below about the Roman artefacts shown in Images A–F.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images A–F",
+   "title": "Six Roman artefacts",
+   "pages": [
+    12,
+    13
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.091,
+      0.119,
+      0.91,
+      0.886
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.092,
+      0.082,
+      0.905,
+      0.487
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 12,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "full-description-very-detailed",
+    "kind": "criterion",
+    "verbatim": "full description, very detailed",
+    "marks": 12,
+    "contextNote": "• points may relate to shape, size, material, colour, pattern, condition, function\n12 marks: full description, very detailed\n9 marks: good description, detailed, with range of points\n6 marks: some engagement with details in the image, good information about one aspect of artefact\n3 marks: very basic description, not engaged with details in the image",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q5-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q5",
+  "questionRef": "2026 CL Q5(b)",
+  "topicId": "jc-classics-5-2",
+  "conceptId": "jc-classics-artefacts-tell-us-about-ancient-romans",
+  "questionText": "What do these artefacts tell us about the ancient Romans who owned them? Discuss at least two artefacts in your answer.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the questions below about the Roman artefacts shown in Images A–F.",
+  "sourceMaterial": {
+   "kind": "source-illustration",
+   "label": "Images A–F",
+   "title": "Six Roman artefacts",
+   "pages": [
+    12,
+    13
+   ],
+   "regions": [
+    {
+     "p": 12,
+     "r": [
+      0.091,
+      0.119,
+      0.91,
+      0.886
+     ]
+    },
+    {
+     "p": 13,
+     "r": [
+      0.092,
+      0.082,
+      0.905,
+      0.487
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The pictures this question asks about, as the examination printed them."
+  },
+  "kind": "question",
+  "totalMarks": 18,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "excellent-discussion-well-developed",
+    "kind": "criterion",
+    "verbatim": "excellent discussion, well-developed points, good analysis, detailed evidence from 2 artefacts",
+    "marks": 18,
+    "contextNote": "18 marks: excellent discussion, well-developed points, good analysis, detailed evidence from 2 artefacts\n15 marks: very good discusion, developed points, some analysis, specific evidence from 2 artefacts\n12 marks: good discusion, good points, analysis lacking, reference to 2 artefacts\n9 marks: discussion is generic, lacks detail and development, reference to at least 1 artefact\n6 marks: engagement with question, attempt at discussion\n3 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12,
+     15,
+     18
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-classics-5-5"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q6-a-i",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(a)(i)",
+  "topicId": "jc-classics-5-7",
+  "conceptId": "jc-classics-list-responsibilities-women-who-lived-ancient",
+  "questionText": "(a) Read Text A and answer the following questions.\n(i) List two responsibilities of women who lived in the ancient Greek countryside.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about daily life.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Text A",
+   "title": "Life in the ancient Greek countryside",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.091,
+      0.114,
+      0.907,
+      0.31
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "fully-accurate-point",
+    "kind": "criterion",
+    "verbatim": "fully accurate point",
+    "marks": 8,
+    "contextNote": "8 marks: 4 marks each\n4 marks: fully accurate point\n2 marks: valid point, not fully accurate",
+    "permittedMarks": [
+     0,
+     2,
+     4,
+     6,
+     8
+    ],
+    "parts": [
+     {
+      "id": "responsibility-1",
+      "verbatim": "Responsibility 1",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     },
+     {
+      "id": "responsibility-2",
+      "verbatim": "Responsibility 2",
+      "marks": 4,
+      "permittedMarks": [
+       0,
+       2,
+       4
+      ]
+     }
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-classics-5-4"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q6-a-ii",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(a)(ii)",
+  "topicId": "jc-classics-5-5",
+  "conceptId": "jc-classics-life-ancient-greek-countryside-different-wealthy",
+  "questionText": "(a) Read Text A and answer the following questions.\n(ii) How was life in the ancient Greek countryside different for wealthy women compared to poor women?",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about daily life.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "label": "Text A",
+   "title": "Life in the ancient Greek countryside",
+   "pages": [
+    15
+   ],
+   "regions": [
+    {
+     "p": 15,
+     "r": [
+      0.091,
+      0.114,
+      0.907,
+      0.31
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+  },
+  "kind": "question",
+  "totalMarks": 8,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "good-explanation-difference",
+    "kind": "criterion",
+    "verbatim": "good explanation of difference",
+    "marks": 8,
+    "contextNote": "8 marks: good explanation of difference\n5 marks: some explanation of difference\n2 marks: very basic statement",
+    "permittedMarks": [
+     0,
+     2,
+     5,
+     8
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ },
+ {
+  "id": "jc-classics-2026-cl-q6-b",
+  "subjectId": "jc-classics",
+  "year": 2026,
+  "level": "common",
+  "section": "Q6",
+  "questionRef": "2026 CL Q6(b)",
+  "topicId": "jc-classics-5-3",
+  "conceptId": "jc-classics-about-topic-list-list-b-include",
+  "questionText": "(b) Write about one topic from List A or List B. Include detailed information and key terms in your answer. You may use a labelled diagram as part of your answer.",
+  "stem": "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about daily life.",
+  "sourceMaterial": {
+   "kind": "source-text",
+   "displayInline": true,
+   "label": "List A and List B",
+   "title": "The Roman home and the Greek home",
+   "pages": [
+    16
+   ],
+   "regions": [
+    {
+     "p": 16,
+     "r": [
+      0.153,
+      0.107,
+      0.847,
+      0.249
+     ]
+    }
+   ],
+   "attribution": "As printed in the SEC Junior Cycle Classics 2026 Common Level paper — © State Examinations Commission.",
+   "presentationNote": "The table this question asks you to complete, as the examination printed it, with its example."
+  },
+  "kind": "question",
+  "totalMarks": 14,
+  "tariffModel": {
+   "kind": "fixed"
+  },
+  "rows": [
+   {
+    "id": "thorough-knowledge-topic-variety",
+    "kind": "criterion",
+    "verbatim": "thorough knowledge of topic, variety of points, detailed information, includes key terms",
+    "marks": 14,
+    "contextNote": "14 marks: thorough knowledge of topic, variety of points, detailed information, includes key terms\n12 marks: very good knowledge of topic, detailed information, includes key terms\n9 marks: good knowledge of topic, specific points made\n6 marks: basic knowledge, mostly general information\n3 marks: very basic knowledge, many inaccuracies",
+    "permittedMarks": [
+     0,
+     3,
+     6,
+     9,
+     12,
+     14
+    ]
+   }
+  ],
+  "schemePages": [
+   6
+  ],
+  "additionalTopicIds": [
+   "jc-classics-5-6"
+  ],
+  "qa": {
+   "gates": [
+    "paper-text-lift",
+    "scheme-text-lift",
+    "printed-tariff"
+   ],
+   "humanReviewedBy": "agent-verified",
+   "humanReviewedAt": "2026-12-23"
+  }
+ }
+]

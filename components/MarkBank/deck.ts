@@ -1830,6 +1830,7 @@ export const JUNIOR_SUBJECTS = [
   { id: 'jc-spanish', title: 'Spanish', strands: legacyCatalogueStrands('jc-spanish'), spec: 'Junior Cycle Spanish specification' },
   { id: 'jc-italian', title: 'Italian', strands: legacyCatalogueStrands('jc-italian'), spec: 'Junior Cycle Italian specification' },
   { id: 'jc-home-economics', title: 'Home Economics', strands: legacyCatalogueStrands('jc-home-economics'), spec: 'Junior Cycle Home Economics specification' },
+  { id: 'jc-classics', title: 'Classics', strands: legacyCatalogueStrands('jc-classics'), spec: 'Junior Cycle Classics specification' },
   { id: 'jc-science', title: 'Science', strands: legacyCatalogueStrands('jc-science'), spec: 'Junior Cycle Science specification' },
   { id: 'jc-business-studies', title: 'Business Studies', strands: legacyCatalogueStrands('jc-business-studies'), spec: 'Junior Cycle Business Studies specification' },
 ] as const;
