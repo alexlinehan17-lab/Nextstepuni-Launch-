@@ -2011,6 +2011,7 @@ export const CARDS: SecCard[] = [
     section: "B", questionRef: "2024 HL Q6(a)",
     stem: "Comórtas Podchraoltaí Ghael Linn",
     questionText: "I ngach ceann de na habairtí thíos tá trí fhocal i gcló trom. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart. Tá (i) déanta mar shampla duit.\n(i) Is comórtas / gcomórtas / chomórtas do scoláirí meánscoile é an comórtas seo.\n(ii) Tá sé dírithe ar scoláirí na idirbhliain / hidirbhliain / hidirbhliana go príomha.\n(iii) Tá Rannóg A do mheánscoileanna a mbíonn an teagasc trí Ghaeilge ann / iontu / ionat.\n(iv) Tá Rannóg B do mheánscoileanna nach déantar / dhéantar / ndéantar teagasc trí Ghaeilge iontu.\n(v) Bheadh / Beidh / Beifear buaiteoirí an chomórtais 2024 á fhógairt ar an gclár siamsaíochta Bladhaire, ar RTÉ Raidió na Gaeltachta, go luath i mí Meán Fómhair.\n(vi) Glacfar / Glac / Glactha le podchraoltaí i seánra ar bith i mbliana.",
+    practiceNotes: ["The scheme prints the five words to circle but no mark beside each; Question 6 is 10 marks and (b) is 5, so each word earns 1, as the 2025 and 2026 schemes print."],
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
     { id: "q6-a-1", kind: "point", verbatim: "hidirbhliana", marks: 1, contextNote: "(ii) Tá sé dírithe ar scoláirí na idirbhliain / hidirbhliain / hidirbhliana go príomha." },
@@ -2407,6 +2408,806 @@ export const CARDS: SecCard[] = [
           "markingGuideNote": "Cuirtear marc coigeartaithe i bhfeidhm ar iarracht an iarrthóra i gceist 5, i gceist 8 agus i gceist 10. (1) Ábhar dualgais don Ghaeilge sa tSraith Shóisearach. Tá na téacsanna dualgais do 2023 leagtha síos in Imlitir 0036/2018. Má tá aon amhras ar an scrúdaitheoir faoi bhailíocht na dtéacsanna sna hiarrachtaí, sna ceisteanna thíos, téigh i gcomhairle le do scrúdaitheoir comhairleach faoi sin. Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). (2) Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
           "practiceNotes": [
                 "The title earns 1 (the scheme prints no mark for the author this year); your review goes in one band of the grid the scheme prints: pick the band that fits it, then a mark inside it."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q4-a", topicId: "jc-irish-t1-5-9", conceptId: "jc-irish-t1-aidhm-clg-oirthear-bheal-feirste-alt",
+    section: "B", questionRef: "2023 HL Q4(a)",
+    stem: "Léigh an sliocht seo a leanas agus freagair na ceisteanna ar fad a ghabhann leis.",
+    questionText: "Cén aidhm atá ag CLG Oirthear Bhéal Feirste? (Alt 1)\nCuir tic (✓) leis an bhfreagra ceart.\nIomrá a chur le hOirthear Bhéal Feirste.\nDaoine a aontú agus an difríocht eatarthu a laghdú.\nBuíon daoine a sheoladh go hOirthear Bhéal Feirste.",
+    questionChoices: ["Iomrá a chur le hOirthear Bhéal Feirste.","Daoine a aontú agus an difríocht eatarthu a laghdú.","Buíon daoine a sheoladh go hOirthear Bhéal Feirste."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q4-a-1", kind: "point", verbatim: "Daoine a aontú agus an difríocht eatarthu a laghdú.", marks: 10 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Clár Gaeilge faoi CLG Oirthear Bhéal Feirste",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1413,
+                            0.9442,
+                            0.7625
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: www.tuairisc.ie. Na híomhánna ar leathanach 6: www.tuairisc.ie, www.wikipedia.org. As printed in the SEC Junior Cycle Irish T1 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q4-b", topicId: "jc-irish-t1-5-9", conceptId: "jc-irish-t1-sceal-suntasach-bhi-dar-hantaine-donnaile",
+    section: "B", questionRef: "2023 HL Q4(b)",
+    questionText: "Cad é an scéal suntasach a bhí ann, dar le hAntaine ó Donnaile? (Alt 2)\nCuir tic (✓) leis an bhfreagra ceart.\nBhí club nua CLG ar an bhfód in Oirthear Bhéal Feirste.\nBhí Macha Media ag déanamh clár nua teilifíse in Oirthear Bhéal Feirste.\nCuireadh tvuít amach faoi chlub CLG Oirthear Bhéal Feirste.",
+    questionChoices: ["Bhí club nua CLG ar an bhfód in Oirthear Bhéal Feirste.","Bhí Macha Media ag déanamh clár nua teilifíse in Oirthear Bhéal Feirste.","Cuireadh tvuít amach faoi chlub CLG Oirthear Bhéal Feirste."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q4-b-1", kind: "point", verbatim: "Bhí club nua CLG ar an bhfód in Oirthear Bhéal Feirste.", marks: 10 },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Clár Gaeilge faoi CLG Oirthear Bhéal Feirste",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1413,
+                            0.9442,
+                            0.7625
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: www.tuairisc.ie. Na híomhánna ar leathanach 6: www.tuairisc.ie, www.wikipedia.org. As printed in the SEC Junior Cycle Irish T1 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q4-c", topicId: "jc-irish-t1-5-9", conceptId: "jc-irish-t1-fath-bhfuil-andrew-mccammon-pairteach-gclub",
+    section: "B", questionRef: "2023 HL Q4(c)",
+    questionText: "Cén fáth a bhfuil Andrew McCammon páirteach i gclub CLG Oirthear Bhéal Feirste, dar leat féin? (Alt 3)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q4-c-1", kind: "anyN", verbatim: "(Fáth ar bith ciallmhar)", marks: null, group: {"claimMax":1,"perOption":10,"options":["Chun Gaeilge a fhoghlaim","chuir sé suim ann","tá paisean nua aige do na cluichí Gaelacha","tá grúpa cairde nua aige mar gheall ar an gclub"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Clár Gaeilge faoi CLG Oirthear Bhéal Feirste",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1413,
+                            0.9442,
+                            0.7625
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: www.tuairisc.ie. Na híomhánna ar leathanach 6: www.tuairisc.ie, www.wikipedia.org. As printed in the SEC Junior Cycle Irish T1 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q4-d", topicId: "jc-irish-t1-5-9", conceptId: "jc-irish-t1-deir-kimberly-robertson-bhfuil-ndiaidh-titim",
+    section: "B", questionRef: "2023 HL Q4(d)",
+    questionText: "Deir Kimberly Robertson go bhfuil sí i ndiaidh titim i ngrá leis na cluichí Gaelacha. Tabhair dhá chúis leis seo, dar leat féin. (Alt 4)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q4-d-1", kind: "anyN", verbatim: "(Fáth ar bith ciallmhar)", marks: null, group: {"claimMax":2,"perOption":5,"options":["Déanann sí aclaíocht rialta","tá spórt nua a imirt aici","Tá deis aici cultúr na hÉireann a bhlaiseadh","Ní raibh an deis aici riamh dul isteach i gclub CLG","tá sí ag imirt camógaíocht"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Clár Gaeilge faoi CLG Oirthear Bhéal Feirste",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1413,
+                            0.9442,
+                            0.7625
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: www.tuairisc.ie. Na híomhánna ar leathanach 6: www.tuairisc.ie, www.wikipedia.org. As printed in the SEC Junior Cycle Irish T1 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q4-e", topicId: "jc-irish-t1-5-9", conceptId: "jc-irish-t1-fath-tugadh-cheile-gclar-teilifise-clg",
+    section: "B", questionRef: "2023 HL Q4(e)",
+    questionText: "Cén fáth ar tugadh ‘Le Chéile’ ar an gclár teilifíse faoi CLG Oirthear Bhéal Feirste, dar leat féin?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "q4-e-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, group: {"claimMax":1,"perOption":10,"options":["Ag tabhairt daoine le chéile","daoine ó chúlraí difriúla","daoine ó thíortha difriúla","daoine ó áiteanna difriúla in Éirinn","éagsúlacht"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Clár Gaeilge faoi CLG Oirthear Bhéal Feirste",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1413,
+                            0.9442,
+                            0.7625
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: www.tuairisc.ie. Na híomhánna ar leathanach 6: www.tuairisc.ie, www.wikipedia.org. As printed in the SEC Junior Cycle Irish T1 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level, p.12 — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q4-f", topicId: "jc-irish-t1-5-26", conceptId: "jc-irish-t1-scriobh-tvuit-teacs-gairid-tabhairt-cuireadh",
+    section: "B", questionRef: "2023 HL Q4(f)",
+    questionText: "Scríobh tvuít nó téacs gairid, ag tabhairt cuireadh do dhaoine páirt a ghlacadh i gclub CLG Oirthear Bhéal Feirste.",
+    totalMarks: 15,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "tvuit",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 15,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [12,13,14,15],
+                                  "guidance": [
+                                        "Scríobhann an t-iarrthóir tvuít ag tabhairt cuireadh a bheith páirteach i CLG Oirthear Bhéal Feirste.",
+                                        "Fócas maith / Ábhar úrnua / smaointe cliste",
+                                        "Cumas maith ag an iarrthóir maidir le daoine a mhealladh",
+                                        "Gan mórán earráidí déanta sna briathra / ainmfhocail / aimsirí / litriú / poncaíocht",
+                                        "An stór focal go maith."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [8,9,10,11],
+                                  "guidance": [
+                                        "Fócas réasúnta / Ábhar réasúnta / smaointe réasúnta",
+                                        "Cumas réasúnta ag an iarrthóir maidir le daoine a mhealladh",
+                                        "Roinnt earráidí déanta sna briathra / ainmfhocail / aimsirí / litriú / poncaíocht",
+                                        "An stór focal go réasúnta."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [4,5,6,7],
+                                  "guidance": [
+                                        "Fócas lag / Ábhar lag / smaointe lag",
+                                        "Cumas lag ag an iarrthóir maidir le daoine a mhealladh",
+                                        "Roinnt mhaith mór earráidí déanta sna briathra / ainmfhocail / aimsirí / litriú / poncaíocht",
+                                        "An stór focal lag agus easnamhach."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "The scheme marks this tweet or text on the grid it prints, whose lowest band starts at 4: pick the one band that fits your whole answer, then a mark inside it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Clár Gaeilge faoi CLG Oirthear Bhéal Feirste",
+          "pages": [
+                6
+          ],
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0806,
+                            0.1413,
+                            0.9442,
+                            0.7625
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 6: www.tuairisc.ie. Na híomhánna ar leathanach 6: www.tuairisc.ie, www.wikipedia.org. As printed in the SEC Junior Cycle Irish T1 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level, p.13 — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q5", topicId: "jc-irish-t1-5-29", conceptId: "jc-irish-t1-ainmnigh-dan-amhran-fearr-liosta-teacsanna",
+    section: "B", questionRef: "2023 HL Q5",
+    stem: "Ainmnigh an dán/an t-amhrán is fearr leat féin ó Liosta Téacsanna Dualgais T1. Scríobh teideal an dáin/an amhráin agus ainm an duine a chum go soiléir.",
+    questionText: "Déan cur síos ar dhá íomhá sa dán/san amhrán a chuaigh i bhfeidhm ort féin.",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teideal",
+                      "label": "Teideal an dáin/an amhráin",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Teideal an dáin/an amhráin: = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "cum",
+                      "label": "Ainm an duine a chum",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Ainm an duine a chum: = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "iomhanna",
+                      "label": "Leibhéal na bhfreagraí",
+                      "maxMarks": 23,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [19,20,21,22,23],
+                                  "guidance": [
+                                        "Déanann an t-iarrthóir cur síos ar dhá íomhá.",
+                                        "Cur síos maith ar an 2 íomhá",
+                                        "Plé maith ar an dán/amhrán",
+                                        "Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don dán/amhrán",
+                                        "Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga: gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht"
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [12,13,14,15,16,17,18],
+                                  "guidance": [
+                                        "Achoimre ar an dán/amhrán",
+                                        "Achoimre ar na híomhánna",
+                                        "Insint lom ar an dán/amhrán",
+                                        "Roinnt tuiscint le sonrú",
+                                        "Gan mórán tagairt don dán/amhrán",
+                                        "Cumas measartha maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht"
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9,10,11],
+                                  "guidance": [
+                                        "Iarracht ar achoimre ar an dán/amhrán",
+                                        "Iarracht ar achoimre ar íomhá/íomhánna",
+                                        "Eolas bearnach nó míchruinn nó lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht"
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Cuirtear marc coigeartaithe i bhfeidhm ar iarracht an iarrthóra i gceist 5, i gceist 8 agus i gceist 10. (1) Ábhar dualgais don Ghaeilge sa tSraith Shóisearach. Tá na téacsanna dualgais do 2023 leagtha síos in Imlitir 0036/2018. Má tá aon amhras ar an scrúdaitheoir faoi bhailíocht na dtéacsanna sna hiarrachtaí, sna ceisteanna thíos, téigh i gcomhairle le do scrúdaitheoir comhairleach faoi sin. Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). (2) Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "The title and the poet or songwriter earn a mark each; your description of the two images goes in one band of the grid the scheme prints: pick the band that fits it, then a mark inside it."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff","tick-read-from-page"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q6-a", topicId: "jc-irish-t1-6-2", conceptId: "jc-irish-t1-ngach-ceann-habairti-tri-fhocal-gclo",
+    section: "B", questionRef: "2023 HL Q6(a)",
+    stem: "Ainm Gaeilge tugtha ar dhineasár nua",
+    questionText: "I ngach ceann de na habairtí thíos tá trí fhocal i gcló trom. Tá ceann amháin de na focail sin ceart. Cuir ciorcal timpeall an fhocail amháin sin is dóigh leat atá ceart. Tá (i) déanta mar shampla duit.\n(i) Tá ainm i / in / ina nGaeilge na hAlban tugtha ar dhineasár nua.\n(ii) Aimsíodh an dineasár nua ar oileán Ghaeltacht / nGaeltachta / Gaeltachta amach ó chósta na hAlban.\n(iii) Fuarthas iontaise dineasáir cois cladaigh ar / air / ort an Oileán Sciathánach.\n(iv) Rinne / Rinneadh / Déanta mionscrúdú ar an iontaise agus deimhníodh gur cineál nua dineasáir atá ann.\n(v) Ainm Gàidhlig, Dearc sgiathanach, a tugadh ar na / an / do dineasár agus is reiptíl a bhfuil sciatháin uirthi is brí leis an ainm.\n(vi) Tá ceangal freisin idir an t-ainm agus an háit / áite / áit ar aimsíodh an dineasár, Oileán Sciathánach amach ó chósta na hAlban.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "q6-a-1", kind: "point", verbatim: "Gaeltachta", marks: 1, contextNote: "(ii) Aimsíodh an dineasár nua ar oileán Ghaeltacht / nGaeltachta / Gaeltachta amach ó chósta na hAlban." },
+    { id: "q6-a-2", kind: "point", verbatim: "ar", marks: 1, contextNote: "(iii) Fuarthas iontaise dineasáir cois cladaigh ar / air / ort an Oileán Sciathánach." },
+    { id: "q6-a-3", kind: "point", verbatim: "Rinneadh", marks: 1, contextNote: "(iv) Rinne / Rinneadh / Déanta mionscrúdú ar an iontaise agus deimhníodh gur cineál nua dineasáir atá ann." },
+    { id: "q6-a-4", kind: "point", verbatim: "an", marks: 1, contextNote: "(v) Ainm Gàidhlig, Dearc sgiathanach, a tugadh ar na / an / do dineasár agus is reiptíl a bhfuil sciatháin uirthi is brí leis an ainm." },
+    { id: "q6-a-5", kind: "point", verbatim: "áit", marks: 1, contextNote: "(vi) Tá ceangal freisin idir an t-ainm agus an háit / áite / áit ar aimsíodh an dineasár, Oileán Sciathánach amach ó chósta na hAlban." },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level, p.14 — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q6-b", topicId: "jc-irish-t1-5-8", conceptId: "jc-irish-t1-dineasar-nua-dearc-sgiathanach-feiceail-bpictiur",
+    section: "B", questionRef: "2023 HL Q6(b)",
+    questionText: "Tá an dineasár nua Dearc sgiathanach le feiceáil i bpictiúr A thuas. Roghnaigh teideal oiriúnach Gaeilge do phictiúr B nó do phictiúr C. Tabhair míniú gairid ar an bhfáth ar roghnaigh tú an teideal sin.",
+    totalMarks: 5,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teideal",
+                      "label": "Teideal",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Teideal = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "miniu",
+                      "label": "Míniú",
+                      "maxMarks": 4,
+                      "permittedMarks": [0,1,2,3,4],
+                      "guidance": [
+                            "Glac le fáthanna tuisceanacha: dath, focal, íomhá, srl."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Forbairt maith ar an bhfáth.",
+                                  "marks": [4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Forbairt réasúnta ar an bhfáth.",
+                                  "marks": [3],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Forbairt lag ar an bhfáth.",
+                                  "marks": [2],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "A suitable title earns 1; your explanation of why you chose it earns 4, 3 or 2 by how well you develop it."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ainm Gaeilge tugtha ar dhineasár nua",
+          "pages": [
+                9
+          ],
+          "regions": [
+                {
+                      "p": 9,
+                      "r": [
+                            0.0806,
+                            0.0855,
+                            0.9207,
+                            0.3492
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 9: www.tuairisc.ie, www.earthnworld.com. As printed in the SEC Junior Cycle Irish T1 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level, pp.15-16 — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q7-ab", topicId: "jc-irish-t1-5-29", additionalTopicIds: ["jc-irish-t1-5-26"], conceptId: "jc-irish-t1-leigh-gach-cuid-den-cheist-leathanach",
+    section: "B", questionRef: "2023 HL Q7(a)–(b)",
+    stem: "Léigh gach cuid den cheist seo atá ar leathanach 10 agus 11 sula dtosaíonn tú ag freagairt. Ainmnigh úrscéal nó dráma ó Liosta Téacsanna Dualgais T1 a ndearna tú staidéar air le linn do chúrsa. Ní mór teideal an úrscéil/an dráma sin agus ainm an údair a scríobh síos go cruinn. Ansin roghnaigh do rogha carachtar as an úrscéal/an dráma atá ainmnithe agat.",
+    questionText: "(a) Déan cur síos ar dhá thréith a bhaineann leis an gcarachtar atá ainmnithe agat.\n(b) Scríobh ríomhphost chuig údar an úrscéil/an dráma. Cuir in iúl don údar an fáth a bhfuil tú sásta nó míshásta le dhá cheann ar bith as an liosta thíos:\ntús críoch suíomh buaicphointe eachtra",
+    totalMarks: 40,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teideal",
+                      "label": "Teideal an úrscéil/an dráma",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Teideal an úrscéil an dráma: = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "udar",
+                      "label": "Údar an úrscéil/an dráma",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Údar an úrscéil/an drama: = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "carachtar",
+                      "label": "Carachtar",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Carachtar: = 2 mharc"
+                      ]
+                },
+                {
+                      "id": "a",
+                      "label": "Caighdeán an fhreagra",
+                      "maxMarks": 20,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [17,18,19,20],
+                                  "guidance": [
+                                        "Déanann an t-iarrthóir cur síos ar dhá thréith a bhaineann leis an gcarachtar atá ainmnithe.",
+                                        "Tréithe luaite / Plé maith ar na tréithe / Tuiscint shoiléir léirithe",
+                                        "Tagairtí maithe don úrscéal / Smaointe forbartha go maith",
+                                        "Cumas maith maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [9,10,11,12,13,14,15,16],
+                                  "guidance": [
+                                        "Tréithe luaite nó tagairt do thréithe / Achoimre ar thréithe",
+                                        "Gan mórán tagairtí don úrscéal / Iarracht smaointe a fhorbairt",
+                                        "Cumas réasúnta maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8],
+                                  "guidance": [
+                                        "Iarracht ar thréithe a lua / Iarracht ar achoimre ar thréithe",
+                                        "Iarracht ar achoimre ar an úrscéal / Eolas bearnach, míchruinn, lochtach",
+                                        "Cumas lag maidir leis na príomhghnéithe de cheart na teanga gramadach / comhréir, struchtúr / briathra / ainmfhocail / aimsirí / litriú / poncaíocht."
+                                  ]
+                            }
+                      ]
+                },
+                {
+                      "id": "sasta1",
+                      "label": "Sásta/míshásta 1",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": [
+                            "Sásta/ míshásta: = 2 mharc x 2"
+                      ]
+                },
+                {
+                      "id": "fath1",
+                      "label": "Fáth",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [
+                            "Fáth: = 6 mharc x 2"
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Fáth forbartha go maith",
+                                  "marks": [5,6],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Fáth forbartha go réasúnta",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Fáth forbartha go lag",
+                                  "marks": [2],
+                                  "guidance": []
+                            }
+                      ]
+                },
+                {
+                      "id": "sasta2",
+                      "label": "Sásta/míshásta 2",
+                      "maxMarks": 2,
+                      "permittedMarks": [0,1,2],
+                      "guidance": []
+                },
+                {
+                      "id": "fath2",
+                      "label": "Fáth",
+                      "maxMarks": 6,
+                      "permittedMarks": [0,1,2,3,4,5,6],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Fáth forbartha go maith",
+                                  "marks": [5,6],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Fáth forbartha go réasúnta",
+                                  "marks": [3,4],
+                                  "guidance": []
+                            },
+                            {
+                                  "label": "Fáth forbartha go lag",
+                                  "marks": [2],
+                                  "guidance": []
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "",
+          "practiceNotes": [
+                "One card for (a) and (b): both are about the novel or play you name. The title and the author earn a mark each and naming your character 2; (a) goes in one band of the grid the scheme prints: pick the band that fits it, then a mark inside it. In (b), for each of the two things you choose, saying whether you are pleased earns 2 and your reason 6 down to 2 by how well you develop it."
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level, p.17 — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q8", topicId: "jc-irish-t1-5-26", conceptId: "jc-irish-t1-scriobh-alt-diris-scoile-dar-teideal",
+    section: "B", questionRef: "2023 HL Q8",
+    questionText: "Scríobh alt d’iris na scoile dar teideal ‘Saol gnóthach an scoláire’. Pléigh na pointí seo a leanas i d’alt:\n• saol na scoile\n• caitheamh aimsire\n• cairde\n• pointe amháin ar bith eile",
+    totalMarks: 50,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "alt",
+                      "label": "Caighdeán an fhreagra",
+                      "maxMarks": 50,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50],
+                      "guidance": [
+                            "N.B. Léirigh ar an script: P1, P2, P3, P4.",
+                            "Moltar an measúnú a dhéanamh ar iarracht an iarrthóra mar aonad."
+                      ],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [44,45,46,47,48,49,50],
+                                  "guidance": [
+                                        "Scríobhann an t-iarrthóir alt bunaithe ar na pointí atá luaite.",
+                                        "Fócas maith / Ábhar úrnua / smaointe cliste",
+                                        "4 phointe forbartha go maith",
+                                        "Tuiscint mhaith ar sainréim teanga áititheach",
+                                        "Soiléireacht agus léiriú cumasach / líofacht, éagsúlacht",
+                                        "Scríbhneoireacht eagraithe go maith",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43],
+                                  "guidance": [
+                                        "Cuid den fócas caillte / Ábhar cuí / smaointe réasúnta",
+                                        "Forbairt theoranta ar 3/4 phointe",
+                                        "Teanga atá saghas ábhartha don tasc",
+                                        "Réasúnta soiléir ach lochtanna le sonrú",
+                                        "Scríbhneoireacht eagraithe de shaghas",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) in úsáid ar chaighdeán réasúnta."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25],
+                                  "guidance": [
+                                        "Ag streachailt leis an bhfócas, ní soiléir go tuigeadh an cheist",
+                                        "Iarracht forbairt a dhéanamh ar 1/4 phointe",
+                                        "Smaointe loma le fíor bheagán forbairt",
+                                        "Mí néata, mí eagraithe agus doiléir",
+                                        "Teanga theoranta bhriste",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú,",
+                                        "urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal",
+                                        "Stór focal theoranta le bearnaí móra agus botúin leanúnach."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Cuirtear marc coigeartaithe i bhfeidhm ar iarracht an iarrthóra i gceist 5, i gceist 8 agus i gceist 10. (1) Ábhar dualgais don Ghaeilge sa tSraith Shóisearach. Tá na téacsanna dualgais do 2023 leagtha síos in Imlitir 0036/2018. Má tá aon amhras ar an scrúdaitheoir faoi bhailíocht na dtéacsanna sna hiarrachtaí, sna ceisteanna thíos, téigh i gcomhairle le do scrúdaitheoir comhairleach faoi sin. Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). (2) Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "The scheme marks this article as one piece on the grid it prints, and its lowest band starts at 10: decide which band fits your whole answer, then give a mark inside its range. P1 to P4 are the points the examiner marks on your script."
+          ]
+    },
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Roinn B",
+          "title": "Ceist 8",
+          "pages": [
+                12
+          ],
+          "regions": [
+                {
+                      "p": 12,
+                      "r": [
+                            0.089,
+                            0.0855,
+                            0.9207,
+                            0.2684
+                      ]
+                }
+          ],
+          "attribution": "Na híomhánna ar leathanach 12: www.pixabay.com, www.creativecommons.com. As printed in the SEC Junior Cycle Irish T1 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The pictures this question asks about, as the examination printed them."
+    },
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q9-a", topicId: "jc-irish-t1-6-6", conceptId: "jc-irish-t1-athscriobh-habairti-leanas-bhosca-cuir-comharthai",
+    section: "B", questionRef: "2023 HL Q9(a)",
+    stem: "Cúrsa iriseoireachta do dhaoine óga",
+    questionText: "Athscríobh na habairtí seo a leanas sa bhosca thíos agus cuir na comharthaí poncaíochta (ceannlitreacha, camóga, lánstadanna, etc.) isteach mar is gá. Tá (i) déanta mar shampla duit.\n(i) don dara bliain as a chéile reáchtálfar cúrsa iriseoireachta do dhaoine óga\n(i): Don dara bliain as a chéile, reáchtálfar cúrsa iriseoireachta do dhaoine óga.\n(ii) dfhreastail os cionn 400 dalta ar an gcúrsa seo anuraidh\n(iii) beidh cormac ó headhra ó rté ag cur síos ar na ceisteanna deacra crua agus dúshlánach a bhíonn ullamh aige gach tráthnóna",
+    practiceNotes: ["The paper and the scheme head Question 9 with 10 marks, but the scheme lists six things to put right here at 1 mark each and gives (b) 3, which makes 9: this card carries the 6 the scheme prints for (a). The scheme's corrected (iii) also leaves out \"ullamh\", which the paper prints: keep every word of the sentence."],
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "q9-a-1", kind: "anyN", verbatim: "The answers the scheme accepts in full", marks: null, contextNote: "D'fhreastail os cionn 400 dalta ar an gcúrsa seo anuraidh. Beidh Cormac ó hEadhra ó RTÉ ag cur síos ar na ceisteanna deacra, crua agus dúshlánach a bhíonn aige gach tráthnóna.", group: {"claimMax":6,"perOption":1,"options":["Ceannlitir (ag tús abairte)","Ceannlitir (ar ainmfhocal cinnte)","Ceannlitir (ar ainm duine/sloinne)","Uaschamóg (')","Camóg (,)","Lánstad (.)"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, qa: {"gates":["paper-text-lift","scheme-text-lift","printed-tariff"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-12-23"}, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q9-b", topicId: "jc-irish-t1-7-7", additionalTopicIds: ["jc-irish-t1-6-2"], conceptId: "jc-irish-t1-leigh-alt-focail-gclo-dubh-alt",
+    section: "B", questionRef: "2023 HL Q9(b)",
+    questionText: "Léigh an t-alt thíos. Tá focail i gcló dubh san alt. Meaitseáil trí cinn ar bith de na focail sin atá sa chló dubh leis an mhír ghramadaí sa ghreille. Tá (i) déanta mar shampla duit.\nTabharfaidh Áine Ní Bhreisleáin, RTÉ Raidió na Gaeltachta, a bhí mar láithreoir an chláir Bladhaire ar RnaG agus An Cósta Thiar ar TG4 spléachadh ar obair an iriseora. Tá an cúrsa dírithe ar scoláirí in iar-bhunscoileanna Gaeltachta agus lán-Ghaeilge ar fud na tíre agus beidh sé ar siúl ar an ardán Zoom.\n(i) Aimsir fháistineach: Tabharfaidh\n(ii) Aimsir láithreach:\n(iii) Aimsir chaite:\n(iv) Tuiseal Ginideach:\n(v) Réamhfhocal:\n(vi) Ainmfhocal:",
+    tariffModel: {"kind":"fixed"}, totalMarks: 3,
+    rows: [
+    { id: "q9-b-1", kind: "anyN", verbatim: "(Trí cinn ar bith ceart)", marks: null, group: {"claimMax":3,"perOption":1,"options":["(ii) Aimsir láithreach: Tá","(iii) Aimsir chaite: Bhí","(iv) Tuiseal Ginideach: ar fud na tíre","(v) Réamhfhocal: ar","(vi) Ainmfhocal: scoláirí"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-text",
+          "label": "Roinn B",
+          "title": "Cúrsa iriseoireachta do dhaoine óga",
+          "pages": [
+                14
+          ],
+          "regions": [
+                {
+                      "p": 14,
+                      "r": [
+                            0.1562,
+                            0.6853,
+                            0.9207,
+                            0.7696
+                      ]
+                }
+          ],
+          "attribution": "An téacs ar leathanach 14: www.rte.ie. As printed in the SEC Junior Cycle Irish T1 2023 Higher Level paper — © State Examinations Commission.",
+          "presentationNote": "The printed material this question is about, exactly as the examination set it, cut where the questions begin."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "JC083ALP000IV",
+    schemeCitation: "Marking grid quoted from the SEC marking scheme, Junior Cycle Irish T1 2023 Higher Level, p.19 — © State Examinations Commission.",
+    id: "jc-irish-t1-2023-hl-q10-a", topicId: "jc-irish-t1-5-29", conceptId: "jc-irish-t1-ainmnigh-gearrscannan-liosta-teacsanna-dualgais-ndearna",
+    section: "B", questionRef: "2023 HL Q10(a)",
+    stem: "Ainmnigh gearrscannán ó Liosta Téacsanna Dualgais T1 a ndearna tú staidéar air le linn do chúrsa. Scríobh teideal an ghearrscannáin go soiléir.",
+    questionText: "Déan plé gairid ar cheann amháin díobh seo thíos i gcomhthéacs an ghearrscannáin atá ainmnithe agat:\nseatanna ceol/fuaim dathanna soilsiú feisteas",
+    totalMarks: 25,
+    rubric: {
+          "system": "french",
+          "taskRequirements": [],
+          "criteria": [
+                {
+                      "id": "teideal",
+                      "label": "Teideal an ghearrscannáin",
+                      "maxMarks": 1,
+                      "permittedMarks": [0,1],
+                      "guidance": [
+                            "Teideal an ghearrscannáin: = 1 mharc"
+                      ]
+                },
+                {
+                      "id": "ple",
+                      "label": "Caighdeán an fhreagra",
+                      "maxMarks": 24,
+                      "permittedMarks": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],
+                      "guidance": [],
+                      "bands": [
+                            {
+                                  "label": "Ard",
+                                  "marks": [20,21,22,23,24],
+                                  "guidance": [
+                                        "Scríobhann an t-iarrthóir faoin tionchar atá ag ceann na teicnící scannánaíochta ar an scannán.",
+                                        "Fócas maith / Ábhar úrnua / smaointe cliste",
+                                        "teicníc forbartha go maith",
+                                        "Tuiscint mhaith ar sainréim teanga áititheach",
+                                        "Soiléireacht agus léiriú cumasach / líofacht, éagsúlacht",
+                                        "Scríbhneoireacht eagraithe go maith",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán ard."
+                                  ]
+                            },
+                            {
+                                  "label": "Meán",
+                                  "marks": [10,11,12,13,14,15,16,17,18,19],
+                                  "guidance": [
+                                        "Cuid den fócas caillte / Ábhar cuí / smaointe réasúnta",
+                                        "Forbairt theoranta ar an teicníc",
+                                        "Teanga atá saghas ábhartha don tasc",
+                                        "Réasúnta soiléir ach lochtanna le sonrú",
+                                        "Scríbhneoireacht eagraithe de shaghas",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) in úsáid ar chaighdeán réasúnta."
+                                  ]
+                            },
+                            {
+                                  "label": "Íseal",
+                                  "marks": [0,1,2,3,4,5,6,7,8,9],
+                                  "guidance": [
+                                        "Ag streachailt leis an bhfócas, ní soiléir go tuigeadh an cheist",
+                                        "Iarracht forbairt a dhéanamh ar theicníc",
+                                        "Smaointe loma le fíor bheagán forbairt",
+                                        "Mí néata, mí eagraithe agus doiléir",
+                                        "Teanga theoranta bhriste",
+                                        "Litriú, poncaíocht agus gramadach (aimsirí na mbriathra, séimhiú, urú, an chlaoninsint, réamhfhocail, díochlaontaí na n-ainmfhocal, srl.) ar chaighdeán íseal",
+                                        "Stór focal theoranta le bearnaí móra agus botúin leanúnach."
+                                  ]
+                            }
+                      ]
+                }
+          ],
+          "markingGuideNote": "Cuirtear marc coigeartaithe i bhfeidhm ar iarracht an iarrthóra i gceist 5, i gceist 8 agus i gceist 10. (1) Ábhar dualgais don Ghaeilge sa tSraith Shóisearach. Tá na téacsanna dualgais do 2023 leagtha síos in Imlitir 0036/2018. Má tá aon amhras ar an scrúdaitheoir faoi bhailíocht na dtéacsanna sna hiarrachtaí, sna ceisteanna thíos, téigh i gcomhairle le do scrúdaitheoir comhairleach faoi sin. Má baineadh úsáid as téacsanna nach bhfuil luaite mar ábhar dualgais i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%). (2) Má tharlaíonn gur úsáid an t-iarrthóir an seánra mícheart i gCeist 5, i gCeist 8 agus i gCeist 10 ba chóir an marc iomlán an iarrthóra sa cheist/sna ceisteanna sin a laghdú (-50%).",
+          "practiceNotes": [
+                "The title earns 1; your discussion goes in one band of the grid the scheme prints: pick the band that fits it, then a mark inside it."
           ]
     },
   } as SecCard,

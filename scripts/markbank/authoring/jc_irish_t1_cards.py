@@ -42,6 +42,10 @@ LEVEL_WORD = {'higher': 'Higher', 'ordinary': 'Ordinary'}
 REVIEWED_AT = '2026-12-23'
 MANGLED = re.compile('[\u0180-\u024f\ufb00-\ufb06\uf000-\uf0ff\ufffd]')
 LISTENING = {1, 2, 3}  # Roinn A, Cluastuiscint: no recording is hosted yet
+# A question whose scheme prints fewer marks than its heading: (year, level, question) -> what the scheme's own items
+# add to. 2023 Higher Q9 is headed 10 marks on the paper and the scheme, but the scheme lists six 1-mark items for (a)
+# and 1 + 1 + 1 for (b), so its cards carry the 9 the scheme prints and say why.
+SCHEME_SHORT = {('2023', 'higher', 9): 9}
 PRESENT = {
     'source-text': 'The printed material this question is about, exactly as the examination set it, cut where the questions begin.',
     'source-illustration': 'The pictures this question asks about, as the examination printed them.',
@@ -378,6 +382,10 @@ def build(year):
             card.update(kind='question')
             if choices:
                 card['questionChoices'] = choices
+            if c.get('practice'):
+                # NextStepUni's own note on a points card (2023 HL Q9(a)'s 9 of 10): build-deck carries it as the
+                # card's practiceNotes, shown under the app's label, never as a scheme row.
+                card['practiceNotes'] = c['practice']
             card.update(totalMarks=total, tariffModel={'kind': 'fixed'}, rows=rows,
                         qa={'gates': gates, 'humanReviewedBy': 'agent-verified', 'humanReviewedAt': REVIEWED_AT})
         else:
@@ -456,8 +464,10 @@ def build(year):
             if q['n'] in LISTENING:
                 waiting += [(level, q['n'], p) for p in q['parts'] or [None]]
                 continue
-            if marks_by_q.get((level, q['n'])) != q['marks']:
-                refusals.append(f"{level} Q{q['n']}: cards add to {marks_by_q.get((level, q['n']))}, the paper prints {q['marks']}")
+            want = SCHEME_SHORT.get((str(year), level, q['n']), q['marks'])
+            if marks_by_q.get((level, q['n'])) != want:
+                refusals.append(f"{level} Q{q['n']}: cards add to {marks_by_q.get((level, q['n']))}, the paper prints {q['marks']}"
+                                + (f' and the scheme {want}' if want != q['marks'] else ''))
         for leaf in census['leaves']:
             if leaf['q'] in LISTENING:
                 continue
