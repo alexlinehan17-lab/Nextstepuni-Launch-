@@ -1,0 +1,1851 @@
+{
+ "schemaVersion": 1,
+ "subjectId": "jc-mathematics",
+ "year": 2025,
+ "level": "ordinary",
+ "lang": "ev",
+ "paperFileid": "JC003GLP000EV.pdf",
+ "schemeFileid": "JC003GLP000EV.pdf",
+ "paperSha256": "24442685fb8d5aeec7c9058314ad11b2a9a138e896f6fd385317b2d5ae889410",
+ "schemeSha256": "ee87d135497c26d23661c0c4ad12651361e2b4aad467629ec2fd84417e49d7f8",
+ "census": {
+  "asks": 55,
+  "perQuestion": {
+   "1": 5,
+   "2": 2,
+   "3": 3,
+   "4": 2,
+   "5": 4,
+   "6": 2,
+   "7": 3,
+   "8": 6,
+   "9": 4,
+   "10": 4,
+   "11": 4,
+   "12": 4,
+   "13": 6,
+   "14": 6
+  },
+  "method": "Markers read from the text layer (jcm_paper.py) and checked by eye against every printed page."
+ },
+ "scaleTable": {
+  "5B": [
+   0,
+   2,
+   5
+  ],
+  "5C": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "5D": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "10B": [
+   0,
+   5,
+   10
+  ],
+  "10C": [
+   0,
+   3,
+   7,
+   10
+  ],
+  "10D": [
+   0,
+   4,
+   6,
+   8,
+   10
+  ],
+  "15D": [
+   0,
+   4,
+   8,
+   12,
+   15
+  ]
+ },
+ "units": [
+  {
+   "id": "jc-mathematics-2025-ol-q1-a",
+   "printedParts": [
+    "Q1(a)(i)",
+    "Q1(a)(ii)",
+    "Q1(a)(iii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    6
+   ],
+   "sourcePages": [
+    3
+   ],
+   "bands": [
+    [
+     3,
+     74.3,
+     94.0
+    ],
+    [
+     3,
+     95.0,
+     117.6
+    ],
+    [
+     3,
+     186.1,
+     208.7
+    ],
+    [
+     3,
+     278.9,
+     301.6
+    ]
+   ],
+   "topicId": "jc-mathematics-1-0",
+   "additionalTopicIds": [],
+   "reason": "Subtraction, decimal multiplication and a square root with brackets.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q1-b",
+   "printedParts": [
+    "Q1(b)(i)",
+    "Q1(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    6
+   ],
+   "sourcePages": [
+    3
+   ],
+   "bands": [
+    [
+     3,
+     370.0,
+     389.7
+    ],
+    [
+     3,
+     390.7,
+     529.0
+    ],
+    [
+     3,
+     533.9,
+     556.6
+    ]
+   ],
+   "topicId": "jc-mathematics-4-4",
+   "additionalTopicIds": [],
+   "reason": "Ages in four years' time, then their mean.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q2-a",
+   "printedParts": [
+    "Q2(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10B",
+   "marks": 10,
+   "ladder": [
+    0,
+    5,
+    10
+   ],
+   "tableLadder": [
+    0,
+    5,
+    10
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    4
+   ],
+   "bands": [
+    [
+     4,
+     74.3,
+     146.5
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Cost of one bar from the money paid and the change.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q2-b",
+   "printedParts": [
+    "Q2(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    4
+   ],
+   "bands": [
+    [
+     4,
+     299.3,
+     356.8
+    ],
+    [
+     4,
+     366.4,
+     450.9
+    ]
+   ],
+   "topicId": "jc-mathematics-1-5",
+   "additionalTopicIds": [],
+   "reason": "Divides an amount of money in a given ratio.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q3-a",
+   "printedParts": [
+    "Q3(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    5
+   ],
+   "bands": [
+    [
+     5,
+     74.6,
+     162.3
+    ],
+    [
+     5,
+     172.4,
+     463.0
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Completes a histogram from a grouped frequency table.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q3-b-c",
+   "printedParts": [
+    "Q3(b)",
+    "Q3(c)"
+   ],
+   "schemeLabel": "(b) (c)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    5
+   ],
+   "bands": [
+    [
+     5,
+     74.6,
+     162.3
+    ],
+    [
+     5,
+     478.0,
+     500.7
+    ],
+    [
+     5,
+     569.1,
+     606.5
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Totals the frequencies; greatest number under 15 minutes.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q4-a",
+   "printedParts": [
+    "Q4(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    6
+   ],
+   "bands": [
+    [
+     6,
+     72.5,
+     96.5
+    ],
+    [
+     6,
+     109.0,
+     312.8
+    ],
+    [
+     6,
+     327.4,
+     350.1
+    ]
+   ],
+   "topicId": "jc-mathematics-2-1",
+   "additionalTopicIds": [],
+   "reason": "Area of a rectangular flag.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q4-b",
+   "printedParts": [
+    "Q4(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    6
+   ],
+   "bands": [
+    [
+     6,
+     72.5,
+     96.5
+    ],
+    [
+     6,
+     109.0,
+     312.8
+    ],
+    [
+     6,
+     447.1,
+     664.4
+    ]
+   ],
+   "topicId": "jc-mathematics-2-1",
+   "additionalTopicIds": [],
+   "reason": "Area of a circle, to the nearest square centimetre.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q5-a-b",
+   "printedParts": [
+    "Q5(a)",
+    "Q5(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    7
+   ],
+   "bands": [
+    [
+     7,
+     72.5,
+     129.3
+    ],
+    [
+     7,
+     130.3,
+     339.1
+    ],
+    [
+     7,
+     345.9,
+     368.5
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [],
+   "reason": "Completes a two-set Venn diagram from a survey; counts neither.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q5-c-d",
+   "printedParts": [
+    "Q5(c)",
+    "Q5(d)"
+   ],
+   "schemeLabel": "(c) (d)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    7
+   ],
+   "bands": [
+    [
+     7,
+     72.5,
+     129.3
+    ],
+    [
+     7,
+     437.0,
+     488.6
+    ],
+    [
+     7,
+     584.5,
+     621.7
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [
+    "jc-mathematics-4-1"
+   ],
+   "reason": "Interprets a set difference; probability of one set but not both.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q6-a",
+   "printedParts": [
+    "Q6(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    8
+   ],
+   "bands": [
+    [
+     8,
+     74.3,
+     281.3
+    ]
+   ],
+   "topicId": "jc-mathematics-4-0",
+   "additionalTopicIds": [],
+   "reason": "Counts the brand and colour choices of running shoe.",
+   "notesQuoted": 1,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q6-b",
+   "printedParts": [
+    "Q6(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    8
+   ],
+   "bands": [
+    [
+     8,
+     376.7,
+     413.6
+    ],
+    [
+     8,
+     423.1,
+     557.5
+    ]
+   ],
+   "topicId": "jc-mathematics-4-4",
+   "additionalTopicIds": [],
+   "reason": "Finds missing numbers from the mode, median and range.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q7-a",
+   "printedParts": [
+    "Q7(a)(i)",
+    "Q7(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    9
+   ],
+   "bands": [
+    [
+     9,
+     72.5,
+     94.0
+    ],
+    [
+     9,
+     95.0,
+     227.3
+    ],
+    [
+     9,
+     234.1,
+     410.5
+    ]
+   ],
+   "topicId": "jc-mathematics-3-3",
+   "additionalTopicIds": [],
+   "reason": "Solves shape equations for a circle, then a triangle.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q7-b",
+   "printedParts": [
+    "Q7(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    9
+   ],
+   "bands": [
+    [
+     9,
+     72.5,
+     94.0
+    ],
+    [
+     9,
+     416.3,
+     453.2
+    ],
+    [
+     9,
+     470.8,
+     502.3
+    ],
+    [
+     9,
+     524.1,
+     708.3
+    ]
+   ],
+   "topicId": "jc-mathematics-3-3",
+   "additionalTopicIds": [],
+   "reason": "Solves two shape equations for a hexagon and a square.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q8-a",
+   "printedParts": [
+    "Q8(a)(i)",
+    "Q8(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    10
+   ],
+   "bands": [
+    [
+     10,
+     74.3,
+     201.6
+    ],
+    [
+     10,
+     202.6,
+     225.3
+    ],
+    [
+     10,
+     293.7,
+     316.3
+    ]
+   ],
+   "topicId": "jc-mathematics-1-2",
+   "additionalTopicIds": [],
+   "reason": "Picks an even number; the lowest common multiple of 12 and 15.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q8-b",
+   "printedParts": [
+    "Q8(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    10
+   ],
+   "bands": [
+    [
+     10,
+     468.9,
+     545.9
+    ]
+   ],
+   "topicId": "jc-mathematics-1-2",
+   "additionalTopicIds": [],
+   "reason": "Lists the remaining factors of 36.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q8-c-i-ii",
+   "printedParts": [
+    "Q8(c)(i)",
+    "Q8(c)(ii)"
+   ],
+   "schemeLabel": "(c)(i) (ii)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    11
+   ],
+   "bands": [
+    [
+     11,
+     53.6,
+     196.1
+    ],
+    [
+     11,
+     200.6,
+     223.2
+    ],
+    [
+     11,
+     371.2,
+     568.2
+    ]
+   ],
+   "topicId": "jc-mathematics-3-0",
+   "additionalTopicIds": [],
+   "reason": "Draws the next pattern and tabulates the number of squares.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q8-c-iii",
+   "printedParts": [
+    "Q8(c)(iii)"
+   ],
+   "schemeLabel": "(c)(iii)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    11
+   ],
+   "bands": [
+    [
+     11,
+     53.6,
+     196.1
+    ],
+    [
+     11,
+     575.8,
+     657.0
+    ]
+   ],
+   "topicId": "jc-mathematics-3-0",
+   "additionalTopicIds": [],
+   "reason": "Decides whether the sequence is linear, with a reason.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q9-a-b",
+   "printedParts": [
+    "Q9(a)",
+    "Q9(b)(i)",
+    "Q9(b)(ii)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    12
+   ],
+   "bands": [
+    [
+     12,
+     72.5,
+     108.6
+    ],
+    [
+     12,
+     109.6,
+     132.3
+    ],
+    [
+     12,
+     284.7,
+     319.0
+    ],
+    [
+     12,
+     320.0,
+     458.3
+    ],
+    [
+     12,
+     459.3,
+     481.9
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Savings after six months, then interest at 3% for a year.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q9-c",
+   "printedParts": [
+    "Q9(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    12
+   ],
+   "bands": [
+    [
+     12,
+     72.5,
+     108.6
+    ],
+    [
+     12,
+     577.4,
+     635.3
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [
+    "jc-mathematics-1-4"
+   ],
+   "reason": "Finds the annual interest rate as a percentage.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q10-a-b",
+   "printedParts": [
+    "Q10(a)",
+    "Q10(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    16
+   ],
+   "sourcePages": [
+    13
+   ],
+   "bands": [
+    [
+     13,
+     74.3,
+     97.0
+    ],
+    [
+     13,
+     222.4,
+     265.3
+    ]
+   ],
+   "topicId": "jc-mathematics-3-2",
+   "additionalTopicIds": [
+    "jc-mathematics-3-1"
+   ],
+   "reason": "Evaluates an expression; multiplies out and simplifies.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q10-c-d",
+   "printedParts": [
+    "Q10(c)",
+    "Q10(d)"
+   ],
+   "schemeLabel": "(c) (d)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    16
+   ],
+   "sourcePages": [
+    13
+   ],
+   "bands": [
+    [
+     13,
+     396.7,
+     439.5
+    ],
+    [
+     13,
+     598.0,
+     708.2
+    ]
+   ],
+   "topicId": "jc-mathematics-3-3",
+   "additionalTopicIds": [
+    "jc-mathematics-3-2"
+   ],
+   "reason": "Solves a linear equation; factorises a quadratic expression.",
+   "notesQuoted": 11,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q11-a-i-ii",
+   "printedParts": [
+    "Q11(a)(i)",
+    "Q11(a)(ii)"
+   ],
+   "schemeLabel": "(a)(i) (ii)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    17
+   ],
+   "sourcePages": [
+    14
+   ],
+   "bands": [
+    [
+     14,
+     72.3,
+     111.2
+    ],
+    [
+     14,
+     120.6,
+     383.7
+    ],
+    [
+     14,
+     402.1,
+     421.7
+    ],
+    [
+     14,
+     422.7,
+     549.6
+    ],
+    [
+     14,
+     555.5,
+     578.2
+    ]
+   ],
+   "topicId": "jc-mathematics-1-5",
+   "additionalTopicIds": [
+    "jc-mathematics-2-1"
+   ],
+   "reason": "Scale diagram: actual distance and actual perimeter.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q11-a-iii",
+   "printedParts": [
+    "Q11(a)(iii)"
+   ],
+   "schemeLabel": "(a)(iii)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    17
+   ],
+   "sourcePages": [
+    14,
+    15
+   ],
+   "bands": [
+    [
+     14,
+     72.3,
+     111.2
+    ],
+    [
+     14,
+     120.6,
+     383.7
+    ],
+    [
+     14,
+     402.1,
+     421.7
+    ],
+    [
+     15,
+     53.6,
+     125.8
+    ]
+   ],
+   "topicId": "jc-mathematics-1-5",
+   "additionalTopicIds": [],
+   "reason": "Draws a 3 m by 1.5 m patch to scale on the diagram.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q11-b",
+   "printedParts": [
+    "Q11(b)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    17
+   ],
+   "sourcePages": [
+    14,
+    15
+   ],
+   "bands": [
+    [
+     14,
+     72.3,
+     111.2
+    ],
+    [
+     14,
+     120.6,
+     383.7
+    ],
+    [
+     15,
+     221.7,
+     342.5
+    ]
+   ],
+   "topicId": "jc-mathematics-2-1",
+   "additionalTopicIds": [],
+   "reason": "How many 0.3 m squares fit in a 3 m by 1.5 m patch.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q12-a",
+   "printedParts": [
+    "Q12(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    18
+   ],
+   "sourcePages": [
+    16
+   ],
+   "bands": [
+    [
+     16,
+     72.5,
+     94.0
+    ],
+    [
+     16,
+     95.0,
+     152.5
+    ]
+   ],
+   "topicId": "jc-mathematics-2-0",
+   "additionalTopicIds": [],
+   "reason": "Adds 45 minutes to a time on the 24-hour clock.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q12-b",
+   "printedParts": [
+    "Q12(b)(i)",
+    "Q12(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    18
+   ],
+   "sourcePages": [
+    16
+   ],
+   "bands": [
+    [
+     16,
+     72.5,
+     94.0
+    ],
+    [
+     16,
+     248.3,
+     336.0
+    ],
+    [
+     16,
+     337.0,
+     359.7
+    ],
+    [
+     16,
+     455.1,
+     491.9
+    ]
+   ],
+   "topicId": "jc-mathematics-2-2",
+   "additionalTopicIds": [],
+   "reason": "Volume and surface area of a rectangular box.",
+   "notesQuoted": 8,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q12-c",
+   "printedParts": [
+    "Q12(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    18
+   ],
+   "sourcePages": [
+    16,
+    17
+   ],
+   "bands": [
+    [
+     16,
+     72.5,
+     94.0
+    ],
+    [
+     17,
+     53.6,
+     140.5
+    ],
+    [
+     17,
+     152.0,
+     197.3
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Compares two prices using a currency exchange rate.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q13-a",
+   "printedParts": [
+    "Q13(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    19
+   ],
+   "sourcePages": [
+    18
+   ],
+   "bands": [
+    [
+     18,
+     72.5,
+     94.0
+    ],
+    [
+     18,
+     95.0,
+     223.4
+    ]
+   ],
+   "topicId": "jc-mathematics-1-8",
+   "additionalTopicIds": [
+    "jc-mathematics-2-0"
+   ],
+   "reason": "Average speed in km/h from a distance and minutes.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q13-b-i-ii",
+   "printedParts": [
+    "Q13(b)(i)",
+    "Q13(b)(ii)"
+   ],
+   "schemeLabel": "(b)(i) (ii)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    19
+   ],
+   "sourcePages": [
+    18
+   ],
+   "bands": [
+    [
+     18,
+     72.5,
+     94.0
+    ],
+    [
+     18,
+     229.3,
+     287.2
+    ],
+    [
+     18,
+     296.2,
+     546.8
+    ],
+    [
+     18,
+     555.4,
+     578.1
+    ],
+    [
+     18,
+     646.6,
+     669.3
+    ]
+   ],
+   "topicId": "jc-mathematics-1-8",
+   "additionalTopicIds": [],
+   "reason": "Reads time away and time at training from a distance-time graph.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q13-b-iii",
+   "printedParts": [
+    "Q13(b)(iii)"
+   ],
+   "schemeLabel": "(b)(iii)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    19
+   ],
+   "sourcePages": [
+    18,
+    19
+   ],
+   "bands": [
+    [
+     18,
+     72.5,
+     94.0
+    ],
+    [
+     18,
+     229.3,
+     287.2
+    ],
+    [
+     18,
+     296.2,
+     546.8
+    ],
+    [
+     19,
+     53.6,
+     90.5
+    ],
+    [
+     19,
+     102.0,
+     147.4
+    ]
+   ],
+   "topicId": "jc-mathematics-1-8",
+   "additionalTopicIds": [],
+   "reason": "Compares speeds by the steepness of a distance-time graph.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q13-c",
+   "printedParts": [
+    "Q13(c)(i)",
+    "Q13(c)(ii)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    20
+   ],
+   "sourcePages": [
+    18,
+    19
+   ],
+   "bands": [
+    [
+     18,
+     72.5,
+     94.0
+    ],
+    [
+     19,
+     246.1,
+     407.8
+    ],
+    [
+     19,
+     408.8,
+     431.4
+    ],
+    [
+     19,
+     527.0,
+     549.6
+    ]
+   ],
+   "topicId": "jc-mathematics-4-1",
+   "additionalTopicIds": [],
+   "reason": "Probabilities from a two-way table of students.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q14-a-i",
+   "printedParts": [
+    "Q14(a)(i)"
+   ],
+   "schemeLabel": "(a)(i)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    21
+   ],
+   "sourcePages": [
+    20
+   ],
+   "bands": [
+    [
+     20,
+     74.3,
+     314.6
+    ],
+    [
+     20,
+     322.1,
+     386.3
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [],
+   "reason": "Reads the co-ordinates of two points from the diagram.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q14-a-ii-iii-iv",
+   "printedParts": [
+    "Q14(a)(ii)",
+    "Q14(a)(iii)",
+    "Q14(a)(iv)"
+   ],
+   "schemeLabel": "(a)(ii)- (iv)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    21
+   ],
+   "sourcePages": [
+    20
+   ],
+   "bands": [
+    [
+     20,
+     74.3,
+     314.6
+    ],
+    [
+     20,
+     393.9,
+     416.5
+    ],
+    [
+     20,
+     512.1,
+     549.4
+    ],
+    [
+     20,
+     589.4,
+     626.2
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [],
+   "reason": "Length of a vertical segment; plots a point; slope as a fraction.",
+   "notesQuoted": 11,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2025-ol-q14-b",
+   "printedParts": [
+    "Q14(b)(i)",
+    "Q14(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    22
+   ],
+   "sourcePages": [
+    21
+   ],
+   "bands": [
+    [
+     21,
+     53.6,
+     105.2
+    ],
+    [
+     21,
+     111.7,
+     323.4
+    ],
+    [
+     21,
+     345.2,
+     367.8
+    ],
+    [
+     21,
+     380.2,
+     435.2
+    ],
+    [
+     21,
+     452.6,
+     489.4
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [],
+   "reason": "Chooses the right trigonometric ratio, then finds the angle.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  }
+ ],
+ "misprints": [],
+ "totals": {
+  "cards": 35,
+  "marks": 270
+ }
+}

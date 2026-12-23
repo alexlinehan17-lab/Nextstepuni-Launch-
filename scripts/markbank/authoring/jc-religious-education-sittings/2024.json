@@ -1,0 +1,803 @@
+{
+ "year": 2024,
+ "reviewed": "2026-12-22",
+ "questions": {
+  "1": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "The Big Bang",
+     "title": "The non-religious view of how the world began printed with Question 1",
+     "p": 3,
+     "box": [
+      56,
+      154,
+      539,
+      226
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 1",
+     "p": 3,
+     "box": [
+      89,
+      275,
+      495,
+      304
+     ],
+     "inline": true
+    }
+   }
+  },
+  "3": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Moral codes",
+     "title": "Moral codes A to E: the pictures printed with Question 3(a)",
+     "p": 4,
+     "box": [
+      80,
+      423,
+      528,
+      599
+     ],
+     "holes": [
+      [
+       80,
+       423,
+       113,
+       430
+      ]
+     ]
+    }
+   }
+  },
+  "4": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "Earth Day stamps",
+     "title": "The account of An Post’s Earth Day stamps printed with Question 4(a)",
+     "p": 6,
+     "box": [
+      52,
+      104,
+      543,
+      212
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 4(a)",
+     "p": 6,
+     "box": [
+      89,
+      249,
+      501,
+      288
+     ],
+     "inline": true
+    }
+   }
+  },
+  "5": {
+   "sources": {
+    "b": {
+     "kind": "source-illustration",
+     "label": "Religious beliefs",
+     "title": "Religious beliefs A to E: the pictures printed with Question 5(a)",
+     "p": 7,
+     "box": [
+      88,
+      98,
+      537,
+      327
+     ]
+    },
+    "ph": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph printed with Question 5(b)",
+     "p": 7,
+     "box": [
+      336,
+      522,
+      533,
+      710
+     ]
+    }
+   }
+  },
+  "6": {
+   "sources": {
+    "s": {
+     "kind": "source-text",
+     "label": "The song",
+     "title": "The words of the song printed with Question 6",
+     "p": 11,
+     "box": [
+      52,
+      146,
+      543,
+      255
+     ]
+    }
+   }
+  },
+  "7": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Sacred texts",
+     "title": "Sacred texts A to E: the pictures printed with Question 7(a)",
+     "p": 12,
+     "box": [
+      100,
+      368,
+      500,
+      580
+     ]
+    }
+   }
+  },
+  "8": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Religious symbols",
+     "title": "Religious symbols A to E: the table printed with Question 8(a)",
+     "p": 14,
+     "box": [
+      117,
+      120,
+      492,
+      375
+     ]
+    }
+   }
+  },
+  "9": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Examples of prayer",
+     "title": "Examples of prayer A to E: the pictures printed with Question 9",
+     "p": 15,
+     "box": [
+      83,
+      75,
+      526,
+      297
+     ]
+    }
+   }
+  },
+  "10": {
+   "sources": {
+    "p": {
+     "kind": "source-text",
+     "label": "Actions used in prayer",
+     "title": "Actions used in prayer A to E printed with Question 10(b)",
+     "p": 16,
+     "box": [
+      83,
+      66,
+      530,
+      177
+     ]
+    }
+   }
+  },
+  "11": {
+   "sources": {
+    "t": {
+     "kind": "source-text",
+     "label": "The naming ceremony",
+     "title": "The account of a naming ceremony printed with Question 11",
+     "p": 19,
+     "box": [
+      52,
+      139,
+      543,
+      365
+     ]
+    }
+   }
+  },
+  "13": {
+   "sources": {
+    "d": {
+     "kind": "source-text",
+     "label": "The diary entry",
+     "title": "The diary entry printed with Question 13",
+     "p": 21,
+     "box": [
+      59,
+      98,
+      537,
+      337
+     ]
+    },
+    "p": {
+     "kind": "source-illustration",
+     "label": "Places of worship",
+     "title": "Places of worship A to E: the pictures printed with Question 13(b)",
+     "p": 22,
+     "box": [
+      116,
+      60,
+      515,
+      312
+     ]
+    }
+   }
+  },
+  "14": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Religious objects",
+     "title": "The Book of Kells and the Ardagh Chalice: the pictures printed with Question 14",
+     "p": 23,
+     "box": [
+      112,
+      86,
+      489,
+      280
+     ]
+    }
+   }
+  },
+  "15": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Saints",
+     "title": "Saint Brigid, Saint Colmcille and Saint Patrick: the pictures printed with Question 15",
+     "p": 24,
+     "box": [
+      98,
+      128,
+      510,
+      246
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [],
+   "scheme": [
+    "1"
+   ],
+   "topic": "jc-religious-education-1-3",
+   "text": [
+    "For centuries, people have been asking questions about how the natural world began.",
+    "Some explain the beginning of the world from a non-religious point of view –",
+    "From your reading of the above non-religious view of how the world began, complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "Scientists believe the universe began about 14 billion… years ago.",
+    "At that time, the entire universe was inside a …",
+    "The universe suddenly exploded with a …",
+    "The universe grew from being something very small, in a fraction of a …",
+    "The universe has kept on …"
+   ],
+   "sources": [
+    "t",
+    "w"
+   ],
+   "points": {
+    "skip": 0
+   }
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "scheme": [
+    "2a",
+    "2b"
+   ],
+   "topic": "jc-religious-education-1-3",
+   "text": [
+    "(a) Describe a story about the beginning/creation of the natural world that is associated with one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism.",
+    "(b) State two points about the understanding of the beginning/creation of the natural world that is being expressed in the story that you have described in part (a) above."
+   ],
+   "join": "Part (b) asks about \"the story that you have described in part (a) above\": it cannot be answered without part (a).",
+   "practice": [
+    "Part (b) is about the story you described in part (a)."
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "3a"
+   ],
+   "topic": "jc-religious-education-2-3",
+   "text": [
+    "Match two of the above moral codes to the religions with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "3b"
+   ],
+   "topic": "jc-religious-education-2-3",
+   "text": [
+    "‘Remember the Sabbath day and keep it holy’ is an example of a moral code that could influence religious practice.",
+    "Describe another example of how a religious moral code could influence the religious practice of the members of a major world religion."
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "3c"
+   ],
+   "topic": "jc-religious-education-2-8",
+   "text": [
+    "Describe an example of how the teaching of one of the following religions encourages its members to care for the earth: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "4a"
+   ],
+   "topic": "jc-religious-education-2-8",
+   "text": [
+    "Read the account below and answer the question that follows.",
+    "From your reading of the above account complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "In 2021 An Post issued two special… Stamps",
+    "An Post issued these to mark the 2021 …",
+    "These were designed to encourage people to take action on climate …",
+    "An Post issued these as part of a campaign called …"
+   ],
+   "sources": [
+    "t",
+    "w"
+   ],
+   "points": {
+    "skip": 1
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "4b"
+   ],
+   "topic": "jc-religious-education-2-8",
+   "also": [
+    "jc-religious-education-0-11"
+   ],
+   "text": [
+    "Describe another example of the work being done by a group/organisation to promote care for the earth today."
+   ],
+   "sources": [
+    "t"
+   ],
+   "practice": [
+    "Another example: one other than An Post’s Earth Day stamps in the account printed with part (a)."
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "5a"
+   ],
+   "topic": "jc-religious-education-0-1",
+   "text": [
+    "Match three of the religious beliefs listed above to the religions with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "b"
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "5b"
+   ],
+   "topic": "jc-religious-education-0-10",
+   "text": [
+    "State how one thing from the photograph opposite suggests that this is an inter-faith gathering."
+   ],
+   "sources": [
+    "ph"
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "5c"
+   ],
+   "topic": "jc-religious-education-0-10",
+   "text": [
+    "Describe another example of how dialogue between different faiths is encouraged in one of the following religions: Buddhism, Christianity, Hinduism, Islam, Judaism."
+   ],
+   "sources": [
+    "ph"
+   ],
+   "practice": [
+    "Another example: one other than the inter-faith gathering in the photograph printed with part (b)."
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "scheme": [
+    "5d"
+   ],
+   "topic": "jc-religious-education-0-10",
+   "text": [
+    "Imagine that you have been asked to give a talk to a 1st year class about the importance of respecting the beliefs of others. Explain two reasons for respecting the beliefs of others that you would emphasise in your talk."
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "6a"
+   ],
+   "topic": "jc-religious-education-1-2",
+   "also": [
+    "jc-religious-education-0-5"
+   ],
+   "text": [
+    "Read the words of the song below and answer the question that follows.",
+    "In your own words, state how a person questioning the meaning of life can be seen in the song above."
+   ],
+   "sources": [
+    "s"
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "6b"
+   ],
+   "topic": "jc-religious-education-1-1",
+   "also": [
+    "jc-religious-education-1-2",
+    "jc-religious-education-0-5"
+   ],
+   "text": [
+    "Describe how a person questioning the meaning of life can be seen in examples of one of the following:",
+    "Art Film Literature"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "7a"
+   ],
+   "topic": "jc-religious-education-0-9",
+   "text": [
+    "Match two of the above sacred texts to the religions with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "7b"
+   ],
+   "topic": "jc-religious-education-0-9",
+   "text": [
+    "Explain two reasons why a text is sacred for the members of a world religion."
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "7c"
+   ],
+   "topic": "jc-religious-education-1-4",
+   "also": [
+    "jc-religious-education-0-9"
+   ],
+   "text": [
+    "Describe an example of the understanding of God/gods/the divine that is expressed in a sacred text associated with one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "8a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Match each of the religious symbols given below to the religions with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ],
+   "match": {
+    "verbatim": "Match each of the religious symbols given below to the religions with which they are most associated"
+   }
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "8b"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Explain the reason why one religious symbol is associated with the religion to which you have matched it in part (a) above."
+   ],
+   "sources": [
+    "p"
+   ],
+   "practice": [
+    "Part (b) builds on part (a): choose one of the symbols pictured, name the religion you matched it to in part (a), and explain why it is associated with that religion."
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [],
+   "scheme": [
+    "9"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "text": [
+    "Match one of the above examples of prayer to the religion with which it is most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "10a"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "text": [
+    "Describe an example of the way that prayer can play a role in the everyday lives of believers in one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "10b"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "also": [
+    "jc-religious-education-0-6"
+   ],
+   "text": [
+    "Match one of the above actions used in prayer to the religion with which it is most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "10c"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "also": [
+    "jc-religious-education-1-2"
+   ],
+   "text": [
+    "Outline what believers are saying about the meaning of life by the way they pray within one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism"
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "11a"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "text": [
+    "Read the account of a ceremony given below and answer the questions that follow.",
+    "From your reading of this account, give two reasons why people were invited to the ceremony described above."
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "11b"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "text": [
+    "State two effects that participating in the ceremony described above had on the people involved."
+   ],
+   "sources": [
+    "t"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "12a"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "also": [
+    "jc-religious-education-0-6"
+   ],
+   "text": [
+    "Describe another example of how people use rituals to mark an occasion in life."
+   ],
+   "practice": [
+    "Another example: one other than the naming ceremony in the account printed with Question 11."
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "12b"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "text": [
+    "State one reason why people use rituals to mark occasions in life."
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "13a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Read the diary entry below and answer the question that follows.",
+    "From your reading of the above diary entry explain two reasons why this building can be described as a place of worship."
+   ],
+   "sources": [
+    "d"
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "13b"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Match two of the places of worship pictured above to the religions with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "scheme": [
+    "13c"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Outline how religious belief is expressed in a ritual associated with a place of worship for members of one of the following religions: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [],
+   "scheme": [
+    "14"
+   ],
+   "topic": "jc-religious-education-0-4",
+   "text": [
+    "The Book of Kells and the Ardagh Chalice are examples of religious objects, made in Ireland centuries ago that are highly valued by Irish people today.",
+    "Explain how one religious object, that is highly valued by Irish people today, was connected to the religious practice of people in Ireland centuries ago."
+   ],
+   "sources": [
+    "p"
+   ],
+   "also": [
+    "jc-religious-education-1-1"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [],
+   "scheme": [
+    "15"
+   ],
+   "topic": "jc-religious-education-0-4",
+   "also": [
+    "jc-religious-education-1-8"
+   ],
+   "text": [
+    "The men and women associated with the growth of Christianity in Ireland during past centuries include –",
+    "Describe two examples of the part one such person played in spreading Christian beliefs among the Irish people centuries ago."
+   ],
+   "sources": [
+    "p"
+   ]
+  }
+ ]
+}

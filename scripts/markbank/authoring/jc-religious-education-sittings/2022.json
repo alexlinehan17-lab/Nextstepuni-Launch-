@@ -1,0 +1,597 @@
+{
+ "year": 2022,
+ "reviewed": "2026-12-23",
+ "questions": {
+  "1": {
+   "sources": {
+    "a": {
+     "kind": "source-text",
+     "label": "The wedding account",
+     "title": "The account of a couple’s wedding ceremony printed with Question 1, with its photograph",
+     "p": 3,
+     "box": [
+      52,
+      134,
+      543,
+      374
+     ]
+    }
+   }
+  },
+  "2": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "The pictures",
+     "title": "The pictures of ways of marking past events printed with Question 2(a)",
+     "p": 4,
+     "box": [
+      84,
+      95,
+      508,
+      186
+     ]
+    }
+   }
+  },
+  "3": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Places A to E",
+     "title": "The places A to E pictured with Question 3",
+     "p": 5,
+     "box": [
+      70,
+      198,
+      520,
+      635.9
+     ]
+    }
+   }
+  },
+  "4": {
+   "sources": {
+    "n": {
+     "kind": "source-text",
+     "label": "Persons and groups A to E",
+     "title": "The persons and groups of people A to E named in Question 4(a)",
+     "p": 6,
+     "box": [
+      88,
+      80,
+      538,
+      159
+     ]
+    }
+   }
+  },
+  "6": {
+   "sources": {
+    "q": {
+     "kind": "source-illustration",
+     "label": "The questions",
+     "title": "The questions about the meaning of life printed with Question 6(a)",
+     "p": 10,
+     "box": [
+      52,
+      91,
+      514,
+      193
+     ],
+     "holes": [
+      [
+       52,
+       91,
+       121,
+       109
+      ],
+      [
+       52,
+       115,
+       75,
+       131
+      ]
+     ]
+    }
+   }
+  },
+  "8": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Buildings A to E",
+     "title": "The religious buildings A to E pictured with Question 8(a)",
+     "p": 12,
+     "box": [
+      80,
+      78,
+      520,
+      294
+     ]
+    }
+   }
+  },
+  "9": {
+   "sources": {
+    "r": {
+     "kind": "source-text",
+     "label": "The reports",
+     "title": "The reports of visits to the river Ganges printed with Question 9, with their photographs",
+     "p": 13,
+     "box": [
+      52,
+      230,
+      538,
+      519
+     ]
+    },
+    "w": {
+     "kind": "source-text",
+     "label": "The words",
+     "title": "The box of words printed with Question 9",
+     "p": 13,
+     "box": [
+      100,
+      554,
+      463,
+      592
+     ],
+     "inline": true
+    }
+   }
+  },
+  "10": {
+   "sources": {
+    "p": {
+     "kind": "source-illustration",
+     "label": "Prayers A to E",
+     "title": "The examples of prayer A to E pictured with Question 10(b)",
+     "p": 14,
+     "box": [
+      76,
+      452,
+      520,
+      643
+     ]
+    }
+   }
+  },
+  "11": {
+   "sources": {
+    "s": {
+     "kind": "source-text",
+     "label": "The brothers’ story",
+     "title": "The story of two brothers printed with Question 11",
+     "p": 17,
+     "box": [
+      52,
+      148,
+      543,
+      389
+     ]
+    }
+   }
+  },
+  "13": {
+   "sources": {
+    "a": {
+     "kind": "source-text",
+     "label": "Gordon Wilson",
+     "title": "The account of Gordon Wilson printed with Question 13, with its photograph",
+     "p": 19,
+     "box": [
+      52,
+      317,
+      543,
+      510
+     ]
+    }
+   }
+  },
+  "15": {
+   "sources": {
+    "ph": {
+     "kind": "source-illustration",
+     "label": "The photograph",
+     "title": "The photograph of a school’s sports pitch printed with Question 15(a)",
+     "p": 21,
+     "box": [
+      397,
+      72,
+      531,
+      176
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [],
+   "scheme": [
+    "1"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "also": [
+    "jc-religious-education-0-6"
+   ],
+   "text": [
+    "Read the account below of a couple’s wedding ceremony and answer the question that follows.",
+    "From your reading of the above account, explain the meaning of one object or action that this couple used in their wedding ceremony from those listed in the box below:",
+    "Flowers Hand Tying Rings Sand-Blending Tartan Kilt White Dress"
+   ],
+   "sources": [
+    "a"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "2a"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "text": [
+    "People have different ways of marking events from the past ...",
+    "Imagine you are helping a friend to mark an event from the past that is important to them.",
+    "State one ritual or symbol that could be used to mark a past event from a person’s life and explain its meaning."
+   ],
+   "sources": [
+    "p"
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "2b"
+   ],
+   "topic": "jc-religious-education-0-7",
+   "text": [
+    "Give one reason why people use rituals or symbols to mark past events in their lives."
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [],
+   "scheme": [
+    "3"
+   ],
+   "topic": "jc-religious-education-1-5",
+   "text": [
+    "Match one of the places pictured above to the founding story of one religion from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ],
+   "match": {
+    "verbatim": "Match one of the places pictured above to the founding story of one religion"
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "4a"
+   ],
+   "topic": "jc-religious-education-1-5",
+   "text": [
+    "Match one person or group of people named above to the religion that they are most associated with from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "n"
+   ],
+   "match": {
+    "verbatim": "Match one person or group of people named above to the religion that they are most associated with"
+   }
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "4b"
+   ],
+   "topic": "jc-religious-education-1-5",
+   "text": [
+    "Outline a way that a person, or group of people, played a part in the founding story of one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [],
+   "scheme": [
+    "5"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "also": [
+    "jc-religious-education-1-5"
+   ],
+   "text": [
+    "Describe an example of the way people of faith today mark an event from the founding story of one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "6a"
+   ],
+   "topic": "jc-religious-education-1-2",
+   "text": [
+    "Trace how the teaching of one of the following religions could influence a believer’s answer to a question about the meaning of life: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "q"
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "6b"
+   ],
+   "topic": "jc-religious-education-2-4",
+   "text": [
+    "What does it mean to live a morally good life?",
+    "Outline how this question would be answered from a non-religious point of view."
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "7a"
+   ],
+   "topic": "jc-religious-education-0-1",
+   "text": [
+    "Match each of the religious beliefs listed below to the religion with which they are most associated from the following list: Buddhism, Christianity, Hinduism, Islam and Judaism.",
+    "Moksha",
+    "Resurrection",
+    "The Covenant",
+    "The Four Noble Truths",
+    "The Shahada/ Shahadah"
+   ],
+   "match": {
+    "verbatim": "Match each of the religious beliefs listed below to the religion with which they are most associated"
+   }
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "7b"
+   ],
+   "topic": "jc-religious-education-0-3",
+   "text": [
+    "Describe an example of how a religious belief influences the day-to-day lives of members in one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "8a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Match one of the buildings pictured above to the religion with which it is most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ],
+   "match": {
+    "verbatim": "Match one of the buildings pictured above to the religion with which it is most associated"
+   }
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "8b"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Outline how the religious belief of members can be seen in a feature of a building where members of one of the following religions worship: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [],
+   "scheme": [
+    "9"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "Read the reports below from people describing their reasons for visiting the river Ganges and answer the question that follows.",
+    "From your reading of the above reports complete the following sentences using the words from the box below. One sentence has been completed as an example for you.",
+    "Hindus sit by the river reciting passages from the … Hindu Scriptures",
+    "Hindus go to the river Ganges to scatter …",
+    "The Ganges represents life without …",
+    "People were quietly saying prayers as they watched the …",
+    "Hindus believe that they will be cleansed of sins by the …"
+   ],
+   "sources": [
+    "r",
+    "w"
+   ],
+   "points": {
+    "skip": 1
+   }
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "10a"
+   ],
+   "topic": "jc-religious-education-0-6",
+   "text": [
+    "The river Ganges is a place of worship for Hindus today.",
+    "Describe an example of the way believers worship in another place in the world that is associated with one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "10b"
+   ],
+   "topic": "jc-religious-education-0-8",
+   "text": [
+    "Match one of the above examples of prayer to the religion with which it is most associated from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ],
+   "sources": [
+    "p"
+   ],
+   "match": {
+    "verbatim": "Match one of the above examples of prayer to the religion with which it is most associated"
+   }
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "11a"
+   ],
+   "topic": "jc-religious-education-2-7",
+   "text": [
+    "Read the story below and answer the question that follows.",
+    "Explain how compassion can be seen in the actions of the brothers described in the above story."
+   ],
+   "sources": [
+    "s"
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "11b"
+   ],
+   "topic": "jc-religious-education-2-3",
+   "text": [
+    "‘Treat others as you would like to be treated yourself’, is one example of a moral code.",
+    "Name another example of a moral code that is associated with a religion from the following list: Buddhism, Christianity, Hinduism, Islam or Judaism."
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "12a"
+   ],
+   "topic": "jc-religious-education-2-4",
+   "text": [
+    "Describe an example of what is taught about living a morally good life in one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "12b"
+   ],
+   "topic": "jc-religious-education-2-2",
+   "text": [
+    "Outline how a person’s understanding of what is right and wrong could be influenced by one of the following: Friends Laws Media"
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [],
+   "scheme": [
+    "13"
+   ],
+   "topic": "jc-religious-education-2-7",
+   "text": [
+    "Read the account below and answer the question that follows.",
+    "Explain how the importance of forgiveness and reconciliation in the world can be seen in the words and action of Gordon Wilson described above."
+   ],
+   "sources": [
+    "a"
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [],
+   "scheme": [
+    "14"
+   ],
+   "topic": "jc-religious-education-2-7",
+   "text": [
+    "Describe an example of how the need for forgiveness and reconciliation can be seen in the teaching of one of the following religions: Buddhism Christianity Hinduism Islam Judaism"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "scheme": [
+    "15a"
+   ],
+   "topic": "jc-religious-education-0-11",
+   "text": [
+    "The photograph of a school’s sports pitch opposite was taken from the air so that it could be seen from a distance that the students were standing together in a way which formed the word ‘PEACE’.",
+    "Name another group/organisation that is promoting peace and reconciliation in the world today."
+   ],
+   "sources": [
+    "ph"
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "scheme": [
+    "15b"
+   ],
+   "topic": "jc-religious-education-0-11",
+   "text": [
+    "The photograph of a school’s sports pitch opposite was taken from the air so that it could be seen from a distance that the students were standing together in a way which formed the word ‘PEACE’.",
+    "Describe two other examples of the work being done by groups/organisations to promote peace and reconciliation in the world today."
+   ],
+   "sources": [
+    "ph"
+   ],
+   "practice": [
+    "Two other examples: other than the one shown in the photograph printed with part (a)."
+   ]
+  }
+ ]
+}

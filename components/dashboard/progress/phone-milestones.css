@@ -1,0 +1,75 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Milestones on a phone (PhoneMilestones.tsx), as agreed on 15 Dec 2026 at 390 x 844. Only drawn when usePhone() says
+ * so, so no width rule here.
+ */
+.pms { color: var(--ink-primary); font-family: var(--font-ui); }
+.pms :is(h2, h3, p), .pms-page :is(h2, h3, p) { margin: 0; }
+.pms .t-label { color: var(--ink-muted); }
+.pms-rank { display: flex; align-items: center; gap: var(--space-5); margin-top: var(--space-4); }
+.pms-rank-words { flex: 1; min-width: 0; }
+.pms-percent { font-size: 36px; line-height: 36px; letter-spacing: -0.055em; font-variant-numeric: lining-nums proportional-nums; }
+.pms-percent small { color: var(--ink-secondary); font-size: 15px; letter-spacing: 0; }
+.pms-rankbar { position: relative; height: 4px; margin: 18px 0 10px; border-radius: 2px; background: var(--outline-soft); }
+.pms-rankbar > i { position: relative; display: block; height: 100%; border-radius: inherit; background: var(--ink-primary); }
+.pms-rankbar > i::after { content: ""; position: absolute; top: -4px; right: -1.5px; width: 3px; height: 12px; background: var(--nsu-orange); }
+.mp-figs.pms-figs { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4) 0; margin: 18px 0 0; }
+.mp-figs.pms-figs .mp-fig-value { font-size: 32px; line-height: 36px; }
+
+.pms-ruled { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--hairline); }
+.pms-ruled > .t-label + .t-heading { margin-top: 6px; }
+.pms-bars { display: flex; flex-direction: column; gap: 14px; margin-top: 14px; }
+
+/* The rest of the record: one lined box, each part a row in it. */
+.pms-box { margin-top: var(--space-3); overflow: hidden; border: 1px solid var(--outline-soft); border-radius: var(--r-box); background: var(--surface-paper); }
+.pms-marks { padding-bottom: 14px; }
+.pms-marks-open.ui-press { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); width: 100%; min-height: 64px; padding: 14px var(--space-3) 10px var(--space-4); border: 0; background: none; color: var(--ink-primary); text-align: left; }
+.pms-marks-open > span > span { display: block; }
+.pms-badges { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; padding: 0 var(--space-3); }
+.pms-badge.ui-press { display: flex; flex-direction: column; align-items: center; min-width: 0; padding: 0; border: 0; background: none; color: var(--ink-primary); text-align: center; transition: transform var(--t-press) var(--ease-out); }
+.pms-marks-open.ui-press:active { transform: none; }
+.pms-badge.ui-press:active { background: none; }
+.pms-badge-name { margin-top: 6px; font-size: 14px; line-height: 18px; letter-spacing: -0.015em; }
+.pms-badges .crew-stamp.crew-stamp.crew-stamp { padding: 0; border: 0; outline: 0; border-radius: 0; background: none; transform: none; }
+.ui-list.pms-rows { border-bottom: 0; }
+.pms-rows > li > .ui-row { padding-right: var(--space-3); padding-left: var(--space-4); }
+.pms-rows > li:last-child { border-bottom: 0; }
+
+/* The pages they open */
+.pms-best + .pms-best { margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--hairline); }
+.pms-close { padding-top: 28px; }
+.pms-methods > li > .ui-row { min-height: 72px; }
+.pms-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: var(--space-5) 0 var(--space-3); padding: 0; list-style: none; }
+.pms-steps i { display: block; height: 4px; margin-bottom: 6px; border-radius: 2px; background: var(--outline-soft); }
+.pms-steps [data-on] i { background: var(--ink-primary); }
+.pms-steps [data-on] .t-meta { color: var(--ink-primary); }
+.pms-method, .pms-challenge { padding-bottom: var(--space-3); }
+.pms-challenge { padding-top: var(--space-4); }
+.pms-challenge > * + * { margin-top: var(--space-5); }
+.pms-claimed { display: flex; align-items: center; gap: var(--space-2); }
+.pms-save { margin-top: var(--space-6); }
+.pms-save .ui-btn > span { display: flex; flex: 1; align-items: center; justify-content: space-between; }
+.pms-points .pm-points-history { margin-top: 0; padding-top: 22px; border-top: 0; }
+.pms-points .pm-points-history .mp-label { color: var(--ink-muted); }
+
+/* The collection, in the same type and colours as the rest: each character bare, its name and date under it. A step
+   still ahead is dimmed and says so. */
+.pms-gallery .crew-achievements { background: none; color: var(--ink-primary); font-family: var(--font-ui); }
+.pms-gallery .crew-achievement-toolbar { gap: 0; margin: 0 0 var(--space-2); }
+.pms-gallery .crew-achievement-toolbar p { color: var(--ink-secondary); font-size: 15px; line-height: 21px; }
+.pms-gallery .crew-achievement-toolbar .crew-link { min-height: 44px; padding: 0; border: 0; background: none; color: var(--ink-primary); font-family: var(--font-ui); font-size: 15px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+.pms-gallery .crew-achievement-tabs { margin: 0 calc(-1 * var(--space-6)) var(--space-5); padding: 0 var(--space-6); border-bottom-color: var(--hairline); scrollbar-width: none; }
+.pms-gallery .crew-achievement-tabs button { min-height: 44px; padding: 0; color: var(--ink-secondary); font-family: var(--font-ui); font-size: 15px; }
+.pms-gallery .crew-achievement-tabs button[aria-pressed='true'] { border-color: var(--ink-primary); color: var(--ink-primary); font-weight: 500; }
+.pms-gallery .crew-stamp-grid { gap: 28px var(--space-4); }
+.pms-gallery .crew-stamp-card { padding: 0; border: 0; border-radius: 0; background: none; }
+.pms-gallery .crew-stamp.crew-stamp.crew-stamp { padding: 0; border: 0; outline: 0; border-radius: 0; background: none; transform: none; }
+.pms-gallery .crew-stamp-card h4 { margin: var(--space-2) 0 2px; font-size: 16px; font-weight: 500; line-height: 21px; letter-spacing: -0.015em; }
+.pms-gallery .crew-stamp-card > p { margin: 0 0 var(--space-1); color: var(--ink-secondary); font-size: 13px; line-height: 18px; }
+.pms-gallery :is(.crew-stamp-status, .crew-stamp-date) { margin: 0; color: var(--ink-muted); font-family: var(--font-ui); font-size: 13px; line-height: 18px; letter-spacing: 0; text-transform: none; }
+.pms-gallery .crew-stamp-status, .pms-gallery .crew-stamp-card:not(.is-collected) .crew-stamp-date { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.pms-gallery .crew-stamp-card:not(.is-collected) .crew-stamp-status { position: static; order: 5; width: auto; height: auto; overflow: visible; clip-path: none; }
+.pms-gallery .crew-achievement-caption { color: var(--ink-secondary); font-size: 13px; line-height: 18px; }
+@media (prefers-reduced-motion: reduce) { .pms-badge.ui-press { transition: none; } .pms-badge.ui-press:active { transform: none; } }

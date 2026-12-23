@@ -97,6 +97,9 @@ export const corpusSubjectFor = (subjectId, questionRef) =>
     ? 'history-early-modern'
     : subjectId);
 
+/** Subjects whose papers are authored in Irish: their sittings are the Irish-version ('iv') index entries. */
+const IRISH_VERSION = new Set(['irish', 'jc-irish']);
+
 /** The sitting of one subject, year and level in its authored paper language.
  *  Given a paper file id, the entry that holds that paper (a deferred sitting
  *  is a second entry for the same year), as on codex/home-economics-
@@ -104,7 +107,7 @@ export const corpusSubjectFor = (subjectId, questionRef) =>
 export const paperEntry = (subjectId, year, level, paperFileid) =>
   (paperIndex[CORPUS_KEY[subjectId] ?? subjectId] ?? [])
     .find(e => e.year === year && e.level === level
-      && e.lang === (subjectId === 'irish' ? 'iv' : 'ev')
+      && e.lang === (IRISH_VERSION.has(subjectId) ? 'iv' : 'ev')
       && (!paperFileid || e.papers.some(p => p.doc?.f.replace(/\.pdf$/, '') === paperFileid.replace(/\.pdf$/, ''))));
 
 /** The SEC's DEFERRED sitting of one subject, year and level (from 2022), in
@@ -156,7 +159,7 @@ const stripPdf = (f) => (f ? String(f).replace(/\.pdf$/, '') : null);
 export function resolveIndexedPaperFileid(subjectId, year, level, source) {
   const matches = (paperIndex[CORPUS_KEY[subjectId] ?? subjectId] ?? [])
     .filter(entry => entry.year === year && entry.level === level
-      && entry.lang === (source.lang ?? (subjectId === 'irish' ? 'iv' : 'ev')))
+      && entry.lang === (source.lang ?? (IRISH_VERSION.has(subjectId) ? 'iv' : 'ev')))
     .flatMap(entry => entry.papers ?? [])
     .filter(paper => paper.doc?.f === source.paperFileid
       && paper.scheme?.f === source.schemeFileid);
@@ -193,6 +196,10 @@ const TEXT_ONLY_COMPANION = {
   // In 2016 the official filenames use O00/O16, so numeric component fallback
   // cannot replace these explicit, unique document labels.
   lcvp: /^Case Study$/i,
+  // Junior Cycle Geography sets its Ordnance Survey map and the map's legend
+  // beside the paper, indexed "Map" and "Source Paper"; every question is in
+  // the Exam Paper. The map cards bind the sheets through sourceFileid.
+  'jc-geography': /^(Map|Source Paper)$/i,
 };
 
 /**

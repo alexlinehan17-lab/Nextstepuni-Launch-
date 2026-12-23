@@ -114,12 +114,14 @@ export const ClaimPart: React.FC<{ label?: string; prompt?: string }> = ({ label
 /** The permitted marks of one criterion as buttons; the chosen one has the ink outline and the tick. */
 export const MarkStrip: React.FC<{
   label: string;
+  /** The group's accessible name; `<label> mark` unless given. */
+  name?: string;
   marks: readonly number[];
   selected: number | undefined;
   disabled?: boolean;
   onSelect: (mark: number) => void;
-}> = ({ label, marks, selected, disabled, onSelect }) => (
-  <div className="mb-claim-marks" role="group" aria-label={`${label} mark`}>
+}> = ({ label, name, marks, selected, disabled, onSelect }) => (
+  <div className="mb-claim-marks" role="group" aria-label={name ?? `${label} mark`}>
     {marks.map(mark => (
       <button
         key={mark}

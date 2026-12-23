@@ -1,0 +1,1868 @@
+{
+ "schemaVersion": 1,
+ "subjectId": "jc-mathematics",
+ "year": 2026,
+ "level": "ordinary",
+ "lang": "ev",
+ "paperFileid": "JC003GLP000EV.pdf",
+ "schemeFileid": "JC003GLP000EV.pdf",
+ "paperSha256": "ce0a9d41214e7d2491db8b8e7f032cc62c604cb35b463239b5810a3f79c3096d",
+ "schemeSha256": "dddc8c4aa16eea11712f36fd8466c721ad9bfe5cbda80c402cc2d00439676a61",
+ "census": {
+  "asks": 60,
+  "perQuestion": {
+   "1": 5,
+   "2": 4,
+   "3": 6,
+   "4": 6,
+   "5": 5,
+   "6": 6,
+   "7": 6,
+   "8": 5,
+   "9": 3,
+   "10": 4,
+   "11": 4,
+   "12": 3,
+   "13": 3
+  },
+  "method": "Markers read from the text layer (jcm_paper.py) and checked by eye against every printed page."
+ },
+ "scaleTable": {
+  "5B": [
+   0,
+   2,
+   5
+  ],
+  "5C": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "5D": [
+   0,
+   2,
+   3,
+   4,
+   5
+  ],
+  "10B": [
+   0,
+   5,
+   10
+  ],
+  "10C": [
+   0,
+   3,
+   7,
+   10
+  ],
+  "10D": [
+   0,
+   4,
+   6,
+   8,
+   10
+  ],
+  "15D": [
+   0,
+   4,
+   8,
+   12,
+   15
+  ]
+ },
+ "units": [
+  {
+   "id": "jc-mathematics-2026-ol-q1-a",
+   "printedParts": [
+    "Q1(a)(i)",
+    "Q1(a)(ii)",
+    "Q1(a)(iii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    3
+   ],
+   "bands": [
+    [
+     3,
+     74.3,
+     94.0
+    ],
+    [
+     3,
+     95.0,
+     117.6
+    ],
+    [
+     3,
+     214.6,
+     237.3
+    ],
+    [
+     3,
+     334.3,
+     357.1
+    ]
+   ],
+   "topicId": "jc-mathematics-1-0",
+   "additionalTopicIds": [],
+   "reason": "Addition, multiplication and division with brackets.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q1-b-c",
+   "printedParts": [
+    "Q1(b)",
+    "Q1(c)"
+   ],
+   "schemeLabel": "(b), (c)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    7
+   ],
+   "sourcePages": [
+    3
+   ],
+   "bands": [
+    [
+     3,
+     453.9,
+     476.5
+    ],
+    [
+     3,
+     573.5,
+     712.6
+    ]
+   ],
+   "topicId": "jc-mathematics-1-2",
+   "additionalTopicIds": [
+    "jc-mathematics-1-0"
+   ],
+   "reason": "Midpoint of two numbers, then a lowest common multiple.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q2-a",
+   "printedParts": [
+    "Q2(a)(i)",
+    "Q2(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    4
+   ],
+   "bands": [
+    [
+     4,
+     74.3,
+     271.0
+    ],
+    [
+     4,
+     281.9,
+     304.6
+    ],
+    [
+     4,
+     457.0,
+     514.6
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Totals a shopping bill and works out the change.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q2-b",
+   "printedParts": [
+    "Q2(b)(i)",
+    "Q2(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    8
+   ],
+   "sourcePages": [
+    5
+   ],
+   "bands": [
+    [
+     5,
+     53.6,
+     195.0
+    ],
+    [
+     5,
+     212.0,
+     270.0
+    ],
+    [
+     5,
+     395.5,
+     432.3
+    ]
+   ],
+   "topicId": "jc-mathematics-4-0",
+   "additionalTopicIds": [],
+   "reason": "Lists and counts the possible meal choices.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q3-a",
+   "printedParts": [
+    "Q3(a)(i)",
+    "Q3(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    6
+   ],
+   "bands": [
+    [
+     6,
+     72.5,
+     302.1
+    ],
+    [
+     6,
+     313.0,
+     411.3
+    ],
+    [
+     6,
+     465.7,
+     502.5
+    ],
+    [
+     6,
+     558.8,
+     570.8
+    ],
+    [
+     6,
+     579.0,
+     591.1
+    ],
+    [
+     6,
+     599.4,
+     611.5
+    ],
+    [
+     6,
+     619.6,
+     631.6
+    ],
+    [
+     6,
+     640.2,
+     652.2
+    ],
+    [
+     6,
+     660.3,
+     672.3
+    ],
+    [
+     6,
+     680.6,
+     735.5
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Tallies data into a frequency table and a line plot.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q3-b",
+   "printedParts": [
+    "Q3(b)(i)",
+    "Q3(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    9
+   ],
+   "sourcePages": [
+    6,
+    7
+   ],
+   "bands": [
+    [
+     6,
+     72.5,
+     302.1
+    ],
+    [
+     7,
+     53.6,
+     197.0
+    ],
+    [
+     7,
+     201.9,
+     277.0
+    ]
+   ],
+   "topicId": "jc-mathematics-4-4",
+   "additionalTopicIds": [
+    "jc-mathematics-4-2"
+   ],
+   "reason": "Mode as the measure of centre; bias from survey timing.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q3-c",
+   "printedParts": [
+    "Q3(c)(i)",
+    "Q3(c)(ii)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    10
+   ],
+   "sourcePages": [
+    6,
+    7
+   ],
+   "bands": [
+    [
+     6,
+     72.5,
+     302.1
+    ],
+    [
+     7,
+     363.8,
+     523.9
+    ],
+    [
+     7,
+     524.9,
+     627.0
+    ],
+    [
+     7,
+     628.0,
+     664.9
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Measures pie chart angles and finds a frequency from one.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q4-a-i-ii",
+   "printedParts": [
+    "Q4(a)(i)",
+    "Q4(a)(ii)"
+   ],
+   "schemeLabel": "(a) (i) (ii)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    8
+   ],
+   "bands": [
+    [
+     8,
+     72.5,
+     474.0
+    ],
+    [
+     8,
+     499.5,
+     522.1
+    ],
+    [
+     8,
+     526.1,
+     548.8
+    ],
+    [
+     8,
+     602.3,
+     639.8
+    ]
+   ],
+   "topicId": "jc-mathematics-1-8",
+   "additionalTopicIds": [],
+   "reason": "Reads distance and stopped time from a distance-time graph.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q4-a-iii",
+   "printedParts": [
+    "Q4(a)(iii)"
+   ],
+   "schemeLabel": "(a) (iii)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    8,
+    9
+   ],
+   "bands": [
+    [
+     8,
+     72.5,
+     474.0
+    ],
+    [
+     8,
+     499.5,
+     522.1
+    ],
+    [
+     9,
+     53.6,
+     91.2
+    ]
+   ],
+   "topicId": "jc-mathematics-1-8",
+   "additionalTopicIds": [
+    "jc-mathematics-2-0"
+   ],
+   "reason": "Adds the race duration from the graph to a start time.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q4-a-iv",
+   "printedParts": [
+    "Q4(a)(iv)"
+   ],
+   "schemeLabel": "(a) (iv)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    8,
+    9
+   ],
+   "bands": [
+    [
+     8,
+     72.5,
+     474.0
+    ],
+    [
+     8,
+     499.5,
+     522.1
+    ],
+    [
+     9,
+     216.4,
+     291.6
+    ]
+   ],
+   "topicId": "jc-mathematics-1-8",
+   "additionalTopicIds": [],
+   "reason": "Fastest stage judged by the steepness of the graph.",
+   "notesQuoted": 1,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q4-b",
+   "printedParts": [
+    "Q4(b)(i)",
+    "Q4(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    11
+   ],
+   "sourcePages": [
+    8,
+    9
+   ],
+   "bands": [
+    [
+     8,
+     72.5,
+     474.0
+    ],
+    [
+     9,
+     378.4,
+     398.1
+    ],
+    [
+     9,
+     399.1,
+     494.1
+    ],
+    [
+     9,
+     548.5,
+     585.7
+    ]
+   ],
+   "topicId": "jc-mathematics-1-8",
+   "additionalTopicIds": [
+    "jc-mathematics-1-4"
+   ],
+   "reason": "Minutes as a fraction of an hour, then average speed.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q5-a-b",
+   "printedParts": [
+    "Q5(a)",
+    "Q5(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    10
+   ],
+   "bands": [
+    [
+     10,
+     80.1,
+     153.5
+    ],
+    [
+     10,
+     285.1,
+     388.8
+    ],
+    [
+     10,
+     514.6,
+     518.9
+    ]
+   ],
+   "topicId": "jc-mathematics-2-1",
+   "additionalTopicIds": [],
+   "reason": "Area of a square; side length from the perimeter.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q5-c",
+   "printedParts": [
+    "Q5(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    10
+   ],
+   "bands": [
+    [
+     10,
+     519.9,
+     736.9
+    ]
+   ],
+   "topicId": "jc-mathematics-3-2",
+   "additionalTopicIds": [],
+   "reason": "Multiplies out two binomials for the area of a rectangle.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q5-d",
+   "printedParts": [
+    "Q5(d)(i)",
+    "Q5(d)(ii)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    12
+   ],
+   "sourcePages": [
+    11
+   ],
+   "bands": [
+    [
+     11,
+     53.6,
+     111.2
+    ],
+    [
+     11,
+     141.1,
+     274.1
+    ],
+    [
+     11,
+     300.4,
+     377.4
+    ],
+    [
+     11,
+     503.8,
+     585.5
+    ]
+   ],
+   "topicId": "jc-mathematics-2-3",
+   "additionalTopicIds": [],
+   "reason": "Finds angles using the triangle and straight-angle theorems.",
+   "notesQuoted": 7,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q6-a-b",
+   "printedParts": [
+    "Q6(a)",
+    "Q6(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    12
+   ],
+   "bands": [
+    [
+     12,
+     72.5,
+     198.3
+    ],
+    [
+     12,
+     208.0,
+     231.2
+    ],
+    [
+     12,
+     365.3,
+     481.5
+    ]
+   ],
+   "topicId": "jc-mathematics-3-0",
+   "additionalTopicIds": [],
+   "reason": "Continues a pattern of sticks and tabulates the terms.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q6-c-d",
+   "printedParts": [
+    "Q6(c)",
+    "Q6(d)"
+   ],
+   "schemeLabel": "(c) (d)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    12,
+    13
+   ],
+   "bands": [
+    [
+     12,
+     72.5,
+     198.3
+    ],
+    [
+     12,
+     585.4,
+     622.4
+    ],
+    [
+     13,
+     53.6,
+     136.8
+    ]
+   ],
+   "topicId": "jc-mathematics-3-0",
+   "additionalTopicIds": [],
+   "reason": "Next term of a linear pattern and its type, with reason.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q6-e",
+   "printedParts": [
+    "Q6(e)(i)",
+    "Q6(e)(ii)"
+   ],
+   "schemeLabel": "(e)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    13
+   ],
+   "sourcePages": [
+    12,
+    13
+   ],
+   "bands": [
+    [
+     12,
+     72.5,
+     198.3
+    ],
+    [
+     13,
+     238.3,
+     281.1
+    ],
+    [
+     13,
+     284.9,
+     307.6
+    ],
+    [
+     13,
+     433.1,
+     470.0
+    ]
+   ],
+   "topicId": "jc-mathematics-3-0",
+   "additionalTopicIds": [
+    "jc-mathematics-3-3"
+   ],
+   "reason": "Uses the nth term 2n + 1, forwards and backwards.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q7-a",
+   "printedParts": [
+    "Q7(a)(i)",
+    "Q7(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5D",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    4,
+    5
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    14
+   ],
+   "bands": [
+    [
+     14,
+     74.3,
+     255.7
+    ],
+    [
+     14,
+     266.2,
+     288.9
+    ],
+    [
+     14,
+     414.4,
+     465.9
+    ]
+   ],
+   "topicId": "jc-mathematics-4-3",
+   "additionalTopicIds": [],
+   "reason": "Reads totals and class boundaries from a grouped frequency table.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q7-b",
+   "printedParts": [
+    "Q7(b)(i)",
+    "Q7(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    15
+   ],
+   "bands": [
+    [
+     15,
+     53.7,
+     75.8
+    ],
+    [
+     15,
+     80.3,
+     124.7
+    ],
+    [
+     15,
+     130.3,
+     152.9
+    ],
+    [
+     15,
+     263.3,
+     286.0
+    ]
+   ],
+   "topicId": "jc-mathematics-4-4",
+   "additionalTopicIds": [],
+   "reason": "Mean and median of five weights.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q7-c",
+   "printedParts": [
+    "Q7(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    15
+   ],
+   "bands": [
+    [
+     15,
+     53.7,
+     75.8
+    ],
+    [
+     15,
+     396.5,
+     469.1
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Removes a fee from a total and shares the rest equally.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q7-d",
+   "printedParts": [
+    "Q7(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5B",
+   "marks": 5,
+   "ladder": [
+    0,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    5
+   ],
+   "schemePages": [
+    14
+   ],
+   "sourcePages": [
+    15
+   ],
+   "bands": [
+    [
+     15,
+     53.7,
+     75.8
+    ],
+    [
+     15,
+     594.7,
+     637.5
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Converts euro to sterling at a given exchange rate.",
+   "notesQuoted": 1,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q8-a",
+   "printedParts": [
+    "Q8(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    16
+   ],
+   "bands": [
+    [
+     16,
+     72.5,
+     364.7
+    ],
+    [
+     16,
+     385.6,
+     479.9
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [],
+   "reason": "Reads co-ordinates of points from the co-ordinate diagram.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q8-b-c",
+   "printedParts": [
+    "Q8(b)",
+    "Q8(c)"
+   ],
+   "schemeLabel": "(b) (c)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    16
+   ],
+   "bands": [
+    [
+     16,
+     72.5,
+     364.7
+    ],
+    [
+     16,
+     496.9,
+     562.8
+    ],
+    [
+     16,
+     583.6,
+     606.3
+    ]
+   ],
+   "topicId": "jc-mathematics-2-6",
+   "additionalTopicIds": [],
+   "reason": "Axes of symmetry and the image under axial symmetry.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q8-d",
+   "printedParts": [
+    "Q8(d)"
+   ],
+   "schemeLabel": "(d)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    15
+   ],
+   "sourcePages": [
+    16,
+    17
+   ],
+   "bands": [
+    [
+     16,
+     72.5,
+     364.7
+    ],
+    [
+     17,
+     53.6,
+     76.2
+    ]
+   ],
+   "topicId": "jc-mathematics-2-1",
+   "additionalTopicIds": [],
+   "reason": "Area of a triangle drawn on the co-ordinate grid.",
+   "notesQuoted": 2,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q8-e",
+   "printedParts": [
+    "Q8(e)"
+   ],
+   "schemeLabel": "(e)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    16
+   ],
+   "sourcePages": [
+    16,
+    17
+   ],
+   "bands": [
+    [
+     16,
+     72.5,
+     364.7
+    ],
+    [
+     17,
+     201.8,
+     259.3
+    ]
+   ],
+   "topicId": "jc-mathematics-2-5",
+   "additionalTopicIds": [],
+   "reason": "Equation of a line from its slope and a point.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q9-a-b-c",
+   "printedParts": [
+    "Q9(a)",
+    "Q9(b)",
+    "Q9(c)"
+   ],
+   "schemeLabel": "(a) (b) (c)",
+   "scale": "15D",
+   "marks": 15,
+   "ladder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "tableLadder": [
+    0,
+    4,
+    8,
+    12,
+    15
+   ],
+   "schemePages": [
+    17
+   ],
+   "sourcePages": [
+    18
+   ],
+   "bands": [
+    [
+     18,
+     72.5,
+     94.0
+    ],
+    [
+     18,
+     95.0,
+     132.3
+    ],
+    [
+     18,
+     257.7,
+     295.0
+    ],
+    [
+     18,
+     420.5,
+     443.2
+    ]
+   ],
+   "topicId": "jc-mathematics-1-6",
+   "additionalTopicIds": [],
+   "reason": "Gross tax, tax credit, net tax and net income.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q10-a-b",
+   "printedParts": [
+    "Q10(a)",
+    "Q10(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    18
+   ],
+   "sourcePages": [
+    19
+   ],
+   "bands": [
+    [
+     19,
+     72.5,
+     158.5
+    ],
+    [
+     19,
+     168.9,
+     376.2
+    ],
+    [
+     19,
+     383.0,
+     405.8
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [],
+   "reason": "Completes a two-set Venn diagram and reads a region.",
+   "notesQuoted": 8,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q10-c-d",
+   "printedParts": [
+    "Q10(c)",
+    "Q10(d)"
+   ],
+   "schemeLabel": "(c) (d)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    18
+   ],
+   "sourcePages": [
+    19
+   ],
+   "bands": [
+    [
+     19,
+     72.5,
+     158.5
+    ],
+    [
+     19,
+     474.2,
+     523.0
+    ],
+    [
+     19,
+     610.9,
+     648.1
+    ]
+   ],
+   "topicId": "jc-mathematics-1-7",
+   "additionalTopicIds": [
+    "jc-mathematics-4-1"
+   ],
+   "reason": "Interprets set difference; probability from the Venn diagram.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q11-a",
+   "printedParts": [
+    "Q11(a)(i)",
+    "Q11(a)(ii)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    19
+   ],
+   "sourcePages": [
+    20
+   ],
+   "bands": [
+    [
+     20,
+     72.5,
+     126.6
+    ],
+    [
+     20,
+     127.6,
+     190.0
+    ],
+    [
+     20,
+     194.9,
+     321.8
+    ]
+   ],
+   "topicId": "jc-mathematics-2-2",
+   "additionalTopicIds": [],
+   "reason": "Radius from diameter, then the volume of a cylinder.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q11-b",
+   "printedParts": [
+    "Q11(b)(i)",
+    "Q11(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    19
+   ],
+   "sourcePages": [
+    20
+   ],
+   "bands": [
+    [
+     20,
+     72.5,
+     126.6
+    ],
+    [
+     20,
+     126.6,
+     187.7,
+     [
+      417.9,
+      535.0
+     ]
+    ],
+    [
+     20,
+     328.0,
+     491.0
+    ],
+    [
+     20,
+     498.3,
+     560.7
+    ],
+    [
+     20,
+     630.2,
+     652.8
+    ]
+   ],
+   "topicId": "jc-mathematics-2-2",
+   "additionalTopicIds": [],
+   "reason": "Length of a box of candles, then its volume.",
+   "notesQuoted": 6,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q12-a-b",
+   "printedParts": [
+    "Q12(a)",
+    "Q12(b)"
+   ],
+   "schemeLabel": "(a) (b)",
+   "scale": "10D",
+   "marks": 10,
+   "ladder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "tableLadder": [
+    0,
+    4,
+    6,
+    8,
+    10
+   ],
+   "schemePages": [
+    20
+   ],
+   "sourcePages": [
+    21
+   ],
+   "bands": [
+    [
+     21,
+     74.3,
+     117.2
+    ],
+    [
+     21,
+     248.6,
+     389.7
+    ]
+   ],
+   "topicId": "jc-mathematics-3-2",
+   "additionalTopicIds": [],
+   "reason": "Simplifies by collecting like terms; factorises a quadratic.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q12-c",
+   "printedParts": [
+    "Q12(c)"
+   ],
+   "schemeLabel": "(c)",
+   "scale": "5C",
+   "marks": 5,
+   "ladder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "tableLadder": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "schemePages": [
+    20
+   ],
+   "sourcePages": [
+    21
+   ],
+   "bands": [
+    [
+     21,
+     396.8,
+     433.6
+    ],
+    [
+     21,
+     439.9,
+     620.8
+    ]
+   ],
+   "topicId": "jc-mathematics-3-6",
+   "additionalTopicIds": [],
+   "reason": "Completes a mapping diagram for a linear function.",
+   "notesQuoted": 3,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q13-a",
+   "printedParts": [
+    "Q13(a)"
+   ],
+   "schemeLabel": "(a)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    21
+   ],
+   "sourcePages": [
+    22
+   ],
+   "bands": [
+    [
+     22,
+     72.5,
+     258.0
+    ],
+    [
+     22,
+     272.1,
+     294.7
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [],
+   "reason": "Finds a side with the theorem of Pythagoras.",
+   "notesQuoted": 5,
+   "notesInCropOnly": 0
+  },
+  {
+   "id": "jc-mathematics-2026-ol-q13-b",
+   "printedParts": [
+    "Q13(b)(i)",
+    "Q13(b)(ii)"
+   ],
+   "schemeLabel": "(b)",
+   "scale": "10C",
+   "marks": 10,
+   "ladder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "tableLadder": [
+    0,
+    3,
+    7,
+    10
+   ],
+   "schemePages": [
+    21
+   ],
+   "sourcePages": [
+    22
+   ],
+   "bands": [
+    [
+     22,
+     72.5,
+     258.0
+    ],
+    [
+     22,
+     475.7,
+     585.4
+    ],
+    [
+     22,
+     590.3,
+     627.2
+    ]
+   ],
+   "topicId": "jc-mathematics-2-4",
+   "additionalTopicIds": [],
+   "reason": "Writes tan A as a fraction and finds the angle.",
+   "notesQuoted": 4,
+   "notesInCropOnly": 0
+  }
+ ],
+ "misprints": [
+  "Scheme p7: Q1 headed \"Model Solution – 20 marks\"; its scales are 10C and 5D, 15 marks.",
+  "Scheme p12: Q5 headed \"Model Solution – 25 marks\"; its scales are 10D, 10C and 10D, 30 marks.",
+  "Scheme p15-16: Q8 headed \"Model Solution – 25 marks\"; its scales are four 5C, 20 marks.",
+  "Scheme p21: Q13 headed \"Model Solution – 15 marks\"; its scales are 10C and 10C, 20 marks.",
+  "Both sets of totals add to the paper's 270 marks (cover, p1). Cards carry the scale each unit is marked on.",
+  "Scheme p6 prints the 5-mark B scale as 0, 2, 5; Q4(a)(iv) (p11) and Q7(d) (p14) print Scale 5B (0, 3, 5). Cards use the ladder printed with the unit."
+ ],
+ "totals": {
+  "cards": 34,
+  "marks": 270
+ }
+}

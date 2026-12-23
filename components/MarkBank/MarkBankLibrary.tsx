@@ -42,11 +42,12 @@ import { useBackStep } from '../../contexts/NavigationContext';
 import { useToolBar } from '../launchpad/toolBar';
 import { getSubjectStarCrew } from '../../data/subjectStarCrew';
 import { markBankCurriculumMenu, menuTopicIds } from './curriculumMenu';
-import { SUBJECTS, LEVEL_LABEL, levelsFor, type Level } from './deck';
+import { JUNIOR_SUBJECTS, SUBJECTS, LEVEL_LABEL, levelsFor, type Level, type MarkBankSubject } from './deck';
+import { JUNIOR_LISTENING_TO_COME } from './juniorRelease';
 import { completeListeningExercises, resolveSessionQueue, sessionExerciseCount } from './sessionPlanning';
 import { planSession } from './scheduler';
 import type { DeckState } from './store';
-import { isConfidenceReviewCard, isUnpricedSectionCard, unpricedSectionChip, type SecCard } from '../../types/markBank';
+import { isNoAwardCard, isConfidenceReviewCard, isUnpricedSectionCard, unpricedSectionChip, type SecCard } from '../../types/markBank';
 import './mark-bank-library.css';
 
 const serial = (n: number) => String(n).padStart(2, '0');
@@ -96,7 +97,9 @@ function whenWords(ts: number, now: number) {
   return new Date(ts).toLocaleDateString('en-IE', { day: 'numeric', month: 'short' });
 }
 
-const marksValue = (card: SecCard) => isConfidenceReviewCard(card)
+const marksValue = (card: SecCard) => isNoAwardCard(card)
+  ? <span>No marks awarded</span>
+  : isConfidenceReviewCard(card)
   ? <span>Confidence review</span>
   : isUnpricedSectionCard(card)
     ? <span>{unpricedSectionChip(card.unpricedSection)}</span>
@@ -116,13 +119,15 @@ interface Props {
  mySubjectIds?:string[];
  /** This deck's saved questions (the practice card's bookmark), most recently saved first. */
  savedIds?:string[];
+ /** The subjects this student is offered (MarkBank.tsx, by cycle). Default: the Leaving Certificate list. */
+ subjects?:readonly MarkBankSubject[];
 }
 
 /** The starting-point check's door on the subject home (off: the approved boards have none). */
 const SHOW_STARTING_POINT_DOOR = false;
 
-export default function MarkBankLibrary({examDate,subjectId,level,cards,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds,savedIds}:Props){
-  const base = SUBJECTS.find(item => item.id === subjectId) ?? SUBJECTS[0];
+export default function MarkBankLibrary({examDate,subjectId,level,cards,state,now,chooseSubject,chooseLevel,canSelectSubject,onStart,onStartingPoint,busy,ready,loading,error,onRetry,online,listeningCount=0,onOpenListeningStudio,pages:heldPages,onPagesChange,mySubjectIds,savedIds,subjects=SUBJECTS}:Props){
+  const base = subjects.find(item => item.id === subjectId) ?? subjects[0];
   const wide = useWide();
   const menu = useMemo(() => markBankCurriculumMenu(subjectId, level, examDate, cards), [subjectId, level, examDate, cards]);
   const strands = menu.strands;
@@ -250,7 +255,7 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
   const failed = error && !loading;
   const settled = !loading && !failed;
   const levelOptions = levelsFor(subjectId).map(value => ({ value, label: LEVEL_LABEL[value] }));
-  const pickerSubjects = SUBJECTS.filter(item => canSelectSubject(item.title)
+  const pickerSubjects = subjects.filter(item => canSelectSubject(item.title)
     && (!mySubjectIds?.length || mySubjectIds.includes(item.id) || item.id === subjectId));
 
   /* The student's own subjects, every one on the page (Alex, 9 Dec 2026: the board showed one subject and nothing
@@ -303,9 +308,15 @@ export default function MarkBankLibrary({examDate,subjectId,level,cards,state,no
         {listeningCount} listening {listeningCount === 1 ? 'question' : 'questions'} for {base.title} {listeningCount === 1 ? 'is' : 'are'} sat with the recording in Listening Studio.
         {onOpenListeningStudio && <>{' '}<TextButton arrow="forward" onClick={onOpenListeningStudio}>Open Listening Studio</TextButton></>}
       </p>}
+      {JUNIOR_LISTENING_TO_COME[subjectId] !== undefined && <p className="t-meta mb-note" data-testid="mark-bank-listening-to-come">
+        The listening questions for {base.title} are still to come. They will be added with their recordings.
+      </p>}
     </section>
   );
-  const syllabusNote = <p className="t-meta mb-note">{menu.current ? `Your syllabus: ${menu.spec?.title}.` : 'Your cohort map is being verified.'}{menu.model ? ' Topics are the Topic Atlas headings, so a question sits under the same topic in both.' : ''} Questions retain their original paper year. Archived topics are labelled in the index.</p>;
+  // A Junior Cycle deck has one specification and no archived topics: it names its own, not a Leaving Cert cohort's.
+  const junior = JUNIOR_SUBJECTS.some(item => item.id === subjectId);
+  const syllabus = junior ? `Your syllabus: ${base.spec}.` : menu.current ? `Your syllabus: ${menu.spec?.title}.` : 'Your cohort map is being verified.';
+  const syllabusNote = <p className="t-meta mb-note">{syllabus}{menu.model ? ' Topics are the Topic Atlas headings, so a question sits under the same topic in both.' : ''} Questions retain their original paper year.{junior ? '' : ' Archived topics are labelled in the index.'}</p>;
   const copyrightNote = <p className="t-meta mb-note">Question counts include distinct answer routes. Examination material © State Examinations Commission.</p>;
   const offlineNote = !online ? <p className="t-meta mb-note">You’re offline. Reviews save on this device and sync when your connection returns.</p> : null;
 

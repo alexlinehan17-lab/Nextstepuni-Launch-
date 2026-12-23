@@ -2,13 +2,15 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { builtDecks, deckSize, HAND_BUILT, loadAuthoredCards, loadCards } from '../components/MarkBank/deck';
 import { CARDS as biologyHigher } from '../components/MarkBank/cards/biology/higher';
+import { isJuniorDeck } from '../utils/markBankSubjectFamily.mjs';
 
 describe('Mark Bank advertised card totals', () => {
   it('counts exactly the cards returned by every available deck', async () => {
     const decks = builtDecks();
     // 97 since Physics and Chemistry's two decks (higher, ordinary) joined, 8 Dec 2026;
-    // 99 since Hebrew Studies' Higher and Ordinary decks.
-    expect(decks).toHaveLength(99);
+    // 99 since Hebrew Studies' Higher and Ordinary decks. Leaving Certificate decks only: a
+    // Junior Cycle deck joins the loop below when its build registers it (cards/juniorDecks.ts).
+    expect(decks.filter(deck => !isJuniorDeck(deck.subjectId))).toHaveLength(99);
     for (const { subjectId, level } of decks) {
       const cards = await loadCards(subjectId, level);
       expect(deckSize(subjectId, level), `${subjectId}/${level}`).toBe(cards.length);

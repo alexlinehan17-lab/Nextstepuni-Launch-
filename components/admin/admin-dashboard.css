@@ -163,7 +163,7 @@
 .adm-foot b { color: var(--ink-primary); font-weight: 400; }
 
 /* ── Feedback ────────────────────────────────────────────────────────── */
-.adm-feedback, .adm-access, .adm-progpanel { display: flex; flex-direction: column; gap: var(--space-8); }
+.adm-waitlist, .adm-feedback, .adm-access, .adm-progpanel { display: flex; flex-direction: column; gap: var(--space-8); }
 .adm-asof { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); }
 .adm-msgs { border-top: 1px solid var(--hairline); }
 .adm-msg { display: flex; flex-direction: column; gap: 6px; padding: 16px 0; border-bottom: 1px solid var(--hairline); }
@@ -192,7 +192,7 @@
 .adm-mono .ui-field-input::placeholder { font-family: var(--font-ui); letter-spacing: 0; }
 /* On a laptop the reading pages (First run, Feedback, School access) are one column, centred between
    the sidebar and the right edge, as the counsellor's School access is. */
-@media (min-width: 768px) { .adm-access, .adm-feedback, .adm-funnel { width: 100%; max-width: 760px; margin: 0 auto; } }
+@media (min-width: 768px) { .adm-access, :where(:root:not(.app-phone-design)) .adm-waitlist, .adm-feedback, .adm-funnel { width: 100%; max-width: 760px; margin: 0 auto; } }
 
 /* ── Programme ───────────────────────────────────────────────────────── */
 .adm-state { gap: var(--space-2); }
@@ -235,3 +235,7 @@
 
 /* Points to check (AdminPointsCheck.tsx): "1,240 JP" with a normal space; even digits widen the space. */
 .adm-unit-plain { font-variant-numeric: normal; }
+
+.adm-waitlist .adm-msg { flex-direction: row; align-items: baseline; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; }
+.adm-waitlist time { white-space: nowrap; }
+.adm-waitlist .adm-msgtext { user-select: text; }

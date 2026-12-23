@@ -30,8 +30,9 @@ import { extractQuestionText } from '../PaperTrail/questionText';
 import PdfRuler from './PdfRuler';
 import { paperStoragePath, paperUrl } from '../PaperTrail/storage';
 import { vaultPdf } from '../PaperTrail/vaultDocs';
-import { archiveSubjectId } from '../PaperTrail/atlasModel';
+import { archiveCycle, archiveSubjectId } from '../PaperTrail/atlasModel';
 import { Button } from '../ui/Button';
+import { markingFamily } from '../../utils/markBankSubjectFamily.mjs';
 
 interface SourceMaterialReaderProps {
   source: CardSourceMaterial;
@@ -175,7 +176,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
   source, subjectId, questionRef, year, paperFileid, documentKind = 'paper', inline = false, embedded = false, labelNamesMaterial = false,
 }) => {
   const isIllustration = source.kind === 'source-illustration';
-  const isMathematicsPage = subjectId === 'maths' && (source.kind === 'source-question' || source.kind === 'source-scheme');
+  const isMathematicsPage = markingFamily(subjectId) === 'maths' && (source.kind === 'source-question' || source.kind === 'source-scheme');
   const isImage = IMAGE_FILE.test(source.sourceFileid ?? paperFileid);
   const isScheme = documentKind === 'scheme' || source.documentKind === 'scheme' || source.kind === 'marking-scheme' || source.kind === 'source-scheme';
   const isAccounting = subjectId === 'accounting';
@@ -217,7 +218,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
     // (archiveSubjectId): Home Economics is filed as home-economics-s-and-s and
     // an Early Modern History paper as history-early-modern, which the reader
     // used to miss ("That page did not load" on every such card).
-    'lc', archiveSubjectId(subjectId, { questionRef, scheme: isScheme }), source.sourceYear ?? year,
+    archiveCycle(subjectId), archiveSubjectId(subjectId, { questionRef, scheme: isScheme }), source.sourceYear ?? year,
     isScheme ? 'scheme' : 'paper', withPdfExtension(source.sourceFileid ?? paperFileid),
   )), [paperFileid, source.sourceFileid, source.sourceYear, subjectId, questionRef, year, isScheme]);
   const regions = useMemo(
@@ -585,7 +586,7 @@ const SourceMaterialReader: React.FC<SourceMaterialReaderProps> = ({
         </div>}
 
         <footer className="mb-source-reader-footer">
-          <div className={`mb-source-reader-provenance${SOURCE_NOTES_FULL.has(subjectId) ? ' mb-source-notes-full' : ''}`}>
+          <div className={`mb-source-reader-provenance${SOURCE_NOTES_FULL.has(markingFamily(subjectId)) ? ' mb-source-notes-full' : ''}`}>
             <strong>{isSupplementary ? texts[pageIndex]?.edition : source.attribution}</strong>
             {!isLinked && <span>{source.presentationNote}</span>}
             {!isLinked && <a href={isSupplementary ? texts[pageIndex]?.sourceUrl : isImage ? url : `${url}#page=${source.pages[pageIndex]}`} target="_blank" rel="noreferrer">

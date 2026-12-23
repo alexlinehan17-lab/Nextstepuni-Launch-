@@ -105,17 +105,22 @@ def dropped_sign(text, signs):
 
 def recordings(year, deferred):
     """The two SEC sound files of a year's listening test (SOURCES.md), by file number."""
+    if deferred:
+        # Names read from the SEC's deferred listing on 14 December 2026 and
+        # verified against the uploaded recordings. File 1 starts Q1; file 2
+        # starts Q5. Only confirmed sittings are admitted, never guessed URLs.
+        named = {2022: ('LC067ZLP045EV.mp3', 'LC067ZLP046EV.mp3'),
+                 2023: ('LC067ZLP045EV.mp3', 'LC067ZLP046EV.mp3')}
+        if year not in named:
+            return None
+        return {n + 1: (f, f'https://www.examinations.ie/archive/deferredexams/{year}/{f}')
+                for n, f in enumerate(named[year])}
     if year <= 2011:
         ids = ('LC067ZLP100EV.mp3', 'LC067ZLP200EV.mp3')
     elif year <= 2021:
         ids = ('LC067ZLP117EV.mp3', 'LC067ZLP217EV.mp3')
     else:
         ids = ('LC067ZLP045EV.mp3', 'LC067ZLP046EV.mp3')
-    if deferred:
-        # CARD-STANDARD 10g: no recording file name is built by pattern, and the SEC's deferred listing has not
-        # been read (coordinator ruling 20 Nov). A deferred listening ask that needs its recording is held open
-        # (build_sitting) until the audio-hosting lane sends the names.
-        return None
     return {n + 1: (f, f'https://www.examinations.ie/archive/exampapers/{year}/{f}') for n, f in enumerate(ids)}
 
 
@@ -232,14 +237,28 @@ class Sitting:
 MANIFEST = {}
 
 
-def crop(pdf, page, box, key, alt, attribution, solution=False):
+def crop(pdf, page, box, key, alt, attribution, solution=False, boxes=None):
     doc = fitz.open(pdf)
     pg = doc[page - 1]
     W, H = pg.rect.width, pg.rect.height
-    clip = fitz.Rect(box[0] * W, box[1] * H, box[2] * W, box[3] * H)
     os.makedirs(FIG_DIR, exist_ok=True)
     path = os.path.join(FIG_DIR, f'{key}.png')
-    pg.get_pixmap(dpi=200, clip=clip).save(path)
+    if boxes:
+        # A shared score and this ask can have a sibling question between them.
+        # Keep the reviewed regions in printed order without showing that sibling.
+        clips = [fitz.Rect(b[0] * W, b[1] * H, b[2] * W, b[3] * H) for b in boxes]
+        composed = fitz.open()
+        sheet = composed.new_page(width=max(r.width for r in clips),
+                                  height=sum(r.height for r in clips) + 8 * (len(clips) - 1))
+        top = 0
+        for r in clips:
+            sheet.show_pdf_page(fitz.Rect(0, top, r.width, top + r.height), doc, page - 1, clip=r)
+            top += r.height + 8
+        sheet.get_pixmap(dpi=200).save(path)
+        composed.close()
+    else:
+        clip = fitz.Rect(box[0] * W, box[1] * H, box[2] * W, box[3] * H)
+        pg.get_pixmap(dpi=200, clip=clip).save(path)
     md5 = hashlib.md5(open(path, 'rb').read()).hexdigest()
     if key in MANIFEST:
         raise SystemExit(f'two crops named {key}')
@@ -296,7 +315,12 @@ def build_rows(s, a):
             # row names the ask in the paper's own words.
             row = {'id': rid, 'kind': 'point', 'verbatim': s.paper(a['paper'], spec['text']), 'marks': spec['marks'], 'ask': True}
         elif t == 'criterion':
-            row = {'id': rid, 'kind': 'criterion', 'verbatim': s.scheme(spec['text']), 'marks': spec['marks']}
+            # A reviewed list and its printed requirement remain complete when
+            # partial credit needs a mark control instead of binary checkboxes.
+            text = '\n'.join(s.scheme(line) for line in spec['textLines']) if spec.get('textLines') else s.scheme(spec['text'])
+            if spec.get('printedLabel'):
+                text = f"{s.scheme(spec['printedLabel'])} — {text}"
+            row = {'id': rid, 'kind': 'criterion', 'verbatim': text, 'marks': spec['marks']}
             if spec.get('steps'):
                 row['permittedMarks'] = spec['steps']
         elif t == 'rule':
@@ -332,7 +356,9 @@ def source_for(s, a, title):
                'listening': 'The question as the listening booklet prints it. Play the recording, then answer.',
                'composing': 'The question and its printed opening, exactly as the composing booklet sets them.',
                'elective': 'The questions exactly as the elective booklet prints them, about your own chosen topic.'}[kind]}
-    if a.get('crop'):
+    if a.get('sourceRegions'):
+        src['regions'] = a['sourceRegions']
+    elif a.get('crop'):
         src['regions'] = [{'p': a['page'], 'r': a['crop']}]
     return src
 
@@ -365,10 +391,10 @@ def figure_keys(s, a, card, cid):
     stem = f'music-{s.year}-{s.LV}{"-deferred" if s.deferred else ""}'
     fig = a.get('figure')
     if fig:
-        card['questionFigureKey'] = crop(s.papers[a['paper']], fig['page'], fig['box'], f'{stem}-{short}-score',
+        card['questionFigureKey'] = crop(s.papers[a['paper']], fig['page'], fig.get('box'), f'{stem}-{short}-score',
                                          f'{fig["what"]}, printed with {BOOKLET[a["paper"]]} {a["address"]} in the {s.year} '
                                          f'{LEVEL_WORD[s.level]} {"deferred " if s.deferred else ""}paper, as the SEC set it.',
-                                         s.attr_paper)
+                                         s.attr_paper, boxes=fig.get('boxes'))
         card['questionFigureIncludesPrompt'] = bool(fig.get('includesPrompt'))
     sc = a.get('schemeCrop')
     if sc:

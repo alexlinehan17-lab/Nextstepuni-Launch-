@@ -1,0 +1,906 @@
+{
+ "2022 p10 0.144,0.202,0.459,0.329": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p10 0.475,0.065,0.916,0.420": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p10 0.489,0.494,0.902,0.648": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p11 0.546,0.064,0.916,0.500": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p12 0.176,0.171,0.889,0.344": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p13 0.454,0.578,0.914,0.848": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p13 0.675,0.304,0.895,0.445": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p13 0.807,0.065,0.905,0.252": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p14 0.465,0.635,0.914,0.887": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p14 0.546,0.074,0.909,0.198": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p15 0.584,0.534,0.907,0.885": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p15 0.585,0.064,0.919,0.259": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p15 0.625,0.314,0.912,0.514": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p16 0.472,0.064,0.909,0.438": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p16 0.494,0.552,0.909,0.748": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p17 0.198,0.081,0.877,0.246": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p17 0.568,0.558,0.907,0.682": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p18 0.144,0.099,0.889,0.471": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p18 0.546,0.650,0.909,0.889": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p3 0.138,0.694,0.349,0.885": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p3 0.659,0.445,0.907,0.633": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p3 0.662,0.069,0.890,0.230": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p4 0.504,0.064,0.909,0.311": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p4 0.552,0.545,0.909,0.885": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p4 0.704,0.370,0.911,0.490": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p5 0.141,0.640,0.897,0.885": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p5 0.632,0.065,0.907,0.241": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p6 0.304,0.097,0.672,0.322": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p6 0.531,0.577,0.905,0.722": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p7 0.509,0.090,0.907,0.325": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p8 0.178,0.234,0.407,0.404": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p8 0.412,0.086,0.909,0.414": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p8 0.527,0.526,0.907,0.708": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p8 0.538,0.744,0.907,0.884": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p9 0.643,0.048,0.914,0.228": {
+  "edges": {},
+  "fills": false
+ },
+ "2022 p9 0.653,0.463,0.907,0.596": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p10 0.447,0.559,0.912,0.824": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p10 0.449,0.050,0.911,0.346": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p11 0.099,0.194,0.502,0.418": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p12 0.186,0.550,0.912,0.887": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p12 0.568,0.062,0.912,0.448": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p13 0.615,0.076,0.912,0.237": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p14 0.701,0.390,0.912,0.593": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p14 0.707,0.075,0.905,0.290": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p15 0.376,0.062,0.926,0.304": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p15 0.507,0.424,0.926,0.650": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p15 0.648,0.692,0.914,0.878": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p16 0.123,0.090,0.943,0.444": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p16 0.749,0.629,0.872,0.759": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.598,0.351,0.912,0.489": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.605,0.067,0.894,0.202": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.612,0.518,0.912,0.694": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p3 0.612,0.726,0.911,0.886": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p4 0.097,0.570,0.314,0.884": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p4 0.447,0.289,0.922,0.501": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p4 0.549,0.064,0.919,0.281": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.086,0.176,0.418,0.367": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.534,0.391,0.914,0.620": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p5 0.632,0.661,0.909,0.884": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p6 0.531,0.468,0.914,0.723": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p6 0.682,0.294,0.900,0.471": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p6 0.790,0.064,0.890,0.278": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.484,0.071,0.914,0.258": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.521,0.263,0.914,0.492": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.558,0.760,0.911,0.888": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p7 0.559,0.509,0.909,0.752": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p8 0.536,0.656,0.912,0.889": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p8 0.565,0.062,0.912,0.249": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p8 0.598,0.388,0.938,0.629": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.138,0.064,0.914,0.340": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.685,0.477,0.909,0.629": {
+  "edges": {},
+  "fills": false
+ },
+ "2023 p9 0.716,0.772,0.911,0.885": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p10 0.551,0.062,0.899,0.335": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p11 0.588,0.065,0.907,0.208": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p11 0.701,0.333,0.907,0.677": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p12 0.087,0.126,0.911,0.442": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p12 0.190,0.445,0.909,0.787": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p13 0.622,0.065,0.916,0.333": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p14 0.553,0.493,0.924,0.722": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p15 0.148,0.574,0.911,0.887": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p15 0.205,0.200,0.356,0.449": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p15 0.427,0.065,0.914,0.454": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p16 0.143,0.473,0.916,0.720": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p16 0.622,0.071,0.916,0.220": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p16 0.756,0.297,0.916,0.380": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p17 0.114,0.515,0.919,0.694": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p17 0.291,0.725,0.667,0.887": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p18 0.190,0.200,0.907,0.442": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p18 0.588,0.059,0.916,0.196": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p18 0.618,0.463,0.916,0.730": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p3 0.479,0.558,0.912,0.736": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p3 0.596,0.090,0.890,0.243": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p4 0.380,0.062,0.929,0.272": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p4 0.504,0.564,0.944,0.861": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p4 0.697,0.362,0.944,0.528": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.126,0.493,0.916,0.713": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p5 0.638,0.107,0.916,0.392": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p6 0.155,0.574,0.848,0.901": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p8 0.277,0.528,0.412,0.650": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p8 0.440,0.053,0.921,0.235": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p8 0.605,0.410,0.917,0.697": {
+  "edges": {},
+  "fills": false
+ },
+ "2024 p9 0.543,0.653,0.874,0.881": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p10 0.252,0.489,0.830,0.751": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p10 0.412,0.063,0.912,0.263": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p11 0.136,0.631,0.533,0.827": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p11 0.531,0.068,0.914,0.289": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p11 0.553,0.490,0.907,0.886": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p12 0.321,0.107,0.677,0.270": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p12 0.632,0.591,0.897,0.854": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p13 0.148,0.123,0.880,0.264": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p13 0.151,0.651,0.474,0.874": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p13 0.534,0.399,0.916,0.561": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p14 0.442,0.444,0.912,0.686": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p14 0.526,0.093,0.914,0.397": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p15 0.074,0.405,0.924,0.523": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p15 0.423,0.064,0.926,0.410": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p16 0.522,0.133,0.911,0.320": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p16 0.576,0.480,0.895,0.714": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p17 0.559,0.064,0.909,0.249": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p17 0.598,0.703,0.894,0.866": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p18 0.383,0.106,0.909,0.549": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p18 0.576,0.686,0.924,0.879": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p3 0.156,0.650,0.475,0.875": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p3 0.608,0.096,0.870,0.281": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p4 0.415,0.064,0.938,0.321": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p4 0.685,0.348,0.905,0.467": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p5 0.121,0.442,0.563,0.475": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p5 0.568,0.328,0.917,0.727": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p5 0.588,0.071,0.907,0.285": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p6 0.109,0.160,0.445,0.382": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p6 0.662,0.622,0.909,0.835": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p7 0.129,0.108,0.894,0.360": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p7 0.148,0.758,0.907,0.887": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p7 0.672,0.375,0.897,0.502": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p8 0.365,0.088,0.907,0.216": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p8 0.561,0.572,0.919,0.778": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p9 0.407,0.065,0.919,0.356": {
+  "edges": {},
+  "fills": false
+ },
+ "2025 p9 0.499,0.482,0.916,0.711": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p10 0.376,0.564,0.533,0.662": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p10 0.534,0.552,0.909,0.734": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p10 0.558,0.065,0.909,0.363": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p10 0.691,0.386,0.879,0.461": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p10 0.730,0.760,0.906,0.886": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p11 0.516,0.065,0.907,0.327": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p11 0.552,0.354,0.909,0.545": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p11 0.632,0.646,0.892,0.753": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p12 0.114,0.608,0.662,0.739": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p12 0.470,0.067,0.911,0.561": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p12 0.539,0.728,0.907,0.884": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p13 0.093,0.354,0.898,0.617": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p13 0.536,0.099,0.909,0.300": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p13 0.593,0.637,0.911,0.887": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p14 0.135,0.655,0.432,0.841": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p14 0.612,0.065,0.902,0.322": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p14 0.714,0.340,0.896,0.506": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p15 0.588,0.730,0.911,0.858": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p15 0.702,0.069,0.910,0.311": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p15 0.761,0.361,0.890,0.623": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p16 0.425,0.283,0.909,0.716": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p16 0.573,0.089,0.909,0.269": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p17 0.496,0.345,0.908,0.611": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p17 0.705,0.667,0.902,0.877": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p18 0.131,0.619,0.460,0.806": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p18 0.430,0.072,0.911,0.227": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p3 0.557,0.484,0.910,0.738": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p3 0.579,0.089,0.910,0.227": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p4 0.519,0.064,0.909,0.382": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p4 0.574,0.402,0.907,0.511": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p4 0.733,0.743,0.909,0.885": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p5 0.160,0.444,0.885,0.666": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p5 0.593,0.052,0.911,0.301": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p5 0.625,0.301,0.909,0.445": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p5 0.775,0.660,0.907,0.881": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p6 0.145,0.140,0.439,0.281": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p6 0.470,0.621,0.919,0.885": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p6 0.616,0.389,0.908,0.624": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p7 0.146,0.436,0.667,0.563": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p7 0.175,0.587,0.452,0.694": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p7 0.433,0.113,0.902,0.324": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p7 0.704,0.362,0.889,0.703": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p7 0.712,0.727,0.896,0.862": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p8 0.498,0.064,0.907,0.262": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p8 0.688,0.534,0.907,0.763": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p9 0.516,0.059,0.914,0.531": {
+  "edges": {},
+  "fills": false
+ },
+ "2026 p9 0.572,0.591,0.911,0.856": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q1-a-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q1-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q1-e": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q1-f-i-f-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q2-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q2-c-i-c-ii-c-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q2-d-i-d-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q2-e-i-e-ii-e-iii-e-iv": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q2-g-i-g-ii-g-iii-g-iv": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q3-a-i-a-ii-a-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q3-c-i-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q3-c-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2022-CL-scheme-q3-d-i-d-ii-d-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2023-CL-scheme-q2-d-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2023-CL-scheme-q2-e-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2024-CL-scheme-q1-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2024-CL-scheme-q1-e": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2024-CL-scheme-q1-g-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2024-CL-scheme-q2-a-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2024-CL-scheme-q2-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2024-CL-scheme-q3-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2024-CL-scheme-q3-c-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2024-CL-scheme-q4-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2025-CL-scheme-q1-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2025-CL-scheme-q1-e": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2025-CL-scheme-q1-f-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2025-CL-scheme-q2-d-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2025-CL-scheme-q2-d-iv": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2025-CL-scheme-q2-f-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2025-CL-scheme-q2-g": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q1-a-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q1-b-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q1-b-v": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q1-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q1-c-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q1-d-ii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q2-b-v": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q2-c-i": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q2-d-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "answer jc-applied-technology-2026-CL-scheme-q3-b-iii": {
+  "edges": {},
+  "fills": false
+ },
+ "question jc-applied-technology-2026-CL-paper-q4-b-i": {
+  "edges": {},
+  "fills": false
+ }
+}

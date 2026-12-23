@@ -1,0 +1,1636 @@
+{
+ "year": 2023,
+ "sources": {
+  "q9": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 9: the words, the pictures and the grid",
+   "ownTitle": true,
+   "p": 10,
+   "box": [
+    44,
+    138,
+    552,
+    746
+   ]
+  },
+  "q10": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 10: the example",
+   "ownTitle": true,
+   "p": 11,
+   "box": [
+    52,
+    130,
+    548,
+    184
+   ]
+  },
+  "q11": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 11: the picture",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    52,
+    107,
+    542,
+    224
+   ]
+  },
+  "q12v": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 12: the text by Viktoria",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    52,
+    112,
+    305.1,
+    305.6
+   ],
+   "split": "right",
+   "ack": [
+    "pngfuel.com"
+   ]
+  },
+  "q12j": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 12: the text by Joshua",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    304.5,
+    112,
+    544,
+    305.6
+   ],
+   "split": "left",
+   "ack": [
+    "pngfuel.com"
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Campingurlaub: Die kleine Freiheit!",
+   "p": 14,
+   "box": [
+    52,
+    74,
+    544,
+    318
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Frühstück und Pausenbrot nicht vergessen!",
+   "p": 15,
+   "box": [
+    52,
+    74,
+    544,
+    314
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Natur- und Erlebnisbauernhof",
+   "p": 16,
+   "box": [
+    52,
+    74,
+    548,
+    644
+   ]
+  },
+  "q16": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Question 16: the picture and the example",
+   "ownTitle": true,
+   "p": 18,
+   "box": [
+    52,
+    134,
+    548,
+    358
+   ]
+  },
+  "q17": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Daniel Brühl – ein deutsch-spanischer Schauspieler",
+   "p": 19,
+   "box": [
+    52,
+    130,
+    548,
+    496
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 9,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match the following words and pictures by filling in the grid."
+   ],
+   "source": "q9",
+   "topic": "0-6",
+   "marks": 15,
+   "schemePage": 8,
+   "pairs": true,
+   "rows": [
+    {
+     "t": "match",
+     "s": "A",
+     "v": "3",
+     "m": 3,
+     "note": "Tierarzt"
+    },
+    {
+     "t": "match",
+     "s": "B",
+     "v": "4",
+     "m": 3,
+     "note": "Schloss"
+    },
+    {
+     "t": "match",
+     "s": "D",
+     "v": "2",
+     "m": 3,
+     "note": "Schwimmbad"
+    },
+    {
+     "t": "match",
+     "s": "E",
+     "v": "6",
+     "m": 3,
+     "note": "Geld"
+    },
+    {
+     "t": "match",
+     "s": "F",
+     "v": "5",
+     "m": 3,
+     "note": "U-Bahn"
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+   "question": [
+    "Freizeit:"
+   ],
+   "source": "q10",
+   "topic": "1-0",
+   "extra": [
+    "0-4"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Frei",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Zeit",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "free time",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+   "question": [
+    "Klassenarbeit:"
+   ],
+   "source": "q10",
+   "topic": "1-0",
+   "extra": [
+    "0-4"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Klasse(n)",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Arbeit",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "class test/exam",
+     "m": 2,
+     "schemeNote": [
+      "(class work = 0)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Break up the following German compounds into their two parts. Write in English what these compounds mean, as in the example below.",
+   "question": [
+    "Bahnhof:"
+   ],
+   "source": "q10",
+   "topic": "1-0",
+   "extra": [
+    "0-4"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Bahn",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "Hof",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "railway/train station",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "„Christmas“",
+    "Weihnachten auf Deutsch."
+   ],
+   "choices": [
+    "heiße",
+    "heißen",
+    "heist",
+    "heißt"
+   ],
+   "source": "q11",
+   "topic": "0-7",
+   "marks": 1,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "heißt",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Der Nikolaus kommt"
+   ],
+   "choices": [
+    "am 6. Dezember.",
+    "im 6. Dezember.",
+    "um 6. Dezember.",
+    "vom 6. Dezember."
+   ],
+   "source": "q11",
+   "topic": "0-7",
+   "marks": 1,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "am 6. Dezember",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Die Deutschen gehen gern"
+   ],
+   "choices": [
+    "auf Weihnachtsmarkt.",
+    "zu Weihnachtsmarkt.",
+    "zum Weihnachtsmarkt.",
+    "zur Weihnachtsmarkt."
+   ],
+   "source": "q11",
+   "topic": "0-7",
+   "marks": 1,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "zum Weihnachtsmarkt",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "bringt am Heiligabend die Geschenke."
+   ],
+   "choices": [
+    "Der Christkind",
+    "Die Christkind",
+    "Das Christkind",
+    "Den Christkind"
+   ],
+   "source": "q11",
+   "topic": "0-7",
+   "marks": 1,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Das Christkind",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Daniel is staying with his German friend in Leipzig. In his blog he writes about Christmas in Germany. In each sentence below, pick the correct option by putting a tick (✓) in the correct box.",
+   "question": [
+    "Ich freue",
+    "auf das Christkind und auf meine Geschenke!"
+   ],
+   "choices": [
+    "mich",
+    "dich",
+    "sich",
+    "uns"
+   ],
+   "source": "q11",
+   "topic": "0-7",
+   "marks": 1,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "mich",
+     "m": 1
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [],
+   "name": "Viktoria",
+   "kind": "question",
+   "question": [
+    "Two students, Viktoria and Joshua, have prepared pieces about their part-time jobs for German class. Read the texts and answer the questions in English.",
+    "Viktoria",
+    "Where does Viktoria work?",
+    "When does she work?",
+    "What does she do there?",
+    "Why does she like her job?"
+   ],
+   "source": "q12v",
+   "topic": "0-4",
+   "marks": 14,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "head": "Where does Viktoria work?",
+     "v": "ice cream parlour/café",
+     "m": 2
+    },
+    {
+     "t": "anyN",
+     "label": "When does she work?",
+     "labelFrom": "paper",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "Wednesday (2) afternoons (2)",
+      "school holidays",
+      "Wednesday",
+      "afternoons"
+     ],
+     "optionMarks": [
+      4,
+      4,
+      2,
+      2
+     ],
+     "optionOf": [
+      null,
+      null,
+      0,
+      0
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "What does she do there?",
+     "labelFrom": "paper",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "serves ice cream/drinks",
+      "clears the tables"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Why does she like her job?",
+     "labelFrom": "paper",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "pay/money is good/earns good (money)",
+      "(lots of) tips",
+      "her colleagues are nice/friendly",
+      "it’s fun"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [],
+   "name": "Joshua",
+   "kind": "question",
+   "question": [
+    "Two students, Viktoria and Joshua, have prepared pieces about their part-time jobs for German class. Read the texts and answer the questions in English.",
+    "Joshua",
+    "Where does Joshua work?",
+    "When does he work?",
+    "What does he do there?",
+    "How does he feel after work?"
+   ],
+   "source": "q12j",
+   "topic": "0-4",
+   "marks": 14,
+   "schemePage": 9,
+   "rows": [
+    {
+     "t": "point",
+     "head": "Where does Joshua work?",
+     "v": "Kids’ club",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "Where does Joshua work?",
+     "v": "in hotel",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "When does he work?",
+     "v": "every Saturday/Saturdays",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "head": "When does he work?",
+     "v": "every Sunday/Sundays",
+     "m": 2,
+     "schemeNote": [
+      "(Allow: at weekends = 4)"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "What does he do there?",
+     "labelFrom": "paper",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "plays with the children",
+      "shows films//works in the kids’ cinema",
+      "bakes /baking cakes",
+      "dances at kids’ disco"
+     ]
+    },
+    {
+     "t": "point",
+     "head": "How does he feel after work?",
+     "v": "(always/very) tired",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "question": [
+    "According to the text, are the following statements true or false? Tick (✓) the correct box.",
+    "Germans prefer to spend their camping holidays abroad.",
+    "Activities on campsites are only available to kids and teens.",
+    "Germans like to stay in tents and caravans.",
+    "Camping holidays are good value."
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 8,
+   "schemePage": 10,
+   "ticks": true,
+   "table": [
+    "True",
+    "False"
+   ],
+   "rows": [
+    {
+     "t": "match",
+     "s": "Germans prefer to spend their camping holidays abroad.",
+     "v": "False",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Activities on campsites are only available to kids and teens.",
+     "v": "False",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Germans like to stay in tents and caravans.",
+     "v": "True",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Camping holidays are good value.",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "question": [
+    "Answer the following questions in English:",
+    "(i) Why are camping holidays so popular in Germany?",
+    "(ii) What activities are often available to campers?"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 16,
+   "schemePage": 10,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any 2",
+     "claim": 2,
+     "per": 4,
+     "part": "(i)",
+     "options": [
+      "lots of campsites/campsites everywhere// in the mountains/ by the sea/river",
+      "experience nature",
+      "forget (everyday) stress//de-stress",
+      "never boring",
+      "get to know/meet new people",
+      "you can sleep in/out/longer (in the morning)",
+      "have breakfast anytime",
+      "fantastic leisure activities",
+      "it’s good value/cheap"
+     ]
+    },
+    {
+     "t": "anyN",
+     "label": "Any 2",
+     "claim": 2,
+     "per": 4,
+     "part": "(ii)",
+     "options": [
+      "Tennis",
+      "Badminton",
+      "Canoeing",
+      "Swimming"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English:",
+   "question": [
+    "What items of food and drink are recommended for breakfast?",
+    "(paragraph 1)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 12,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any 3",
+     "claim": 3,
+     "per": 4,
+     "options": [
+      "hot chocolate/cocoa",
+      "toast",
+      "muesli",
+      "wholemeal/brown roll",
+      "yoghurt",
+      "(boiled) egg"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English:",
+   "question": [
+    "What items of food and drink are recommended for break time?",
+    "(paragraph 2)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 12,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any 3",
+     "claim": 3,
+     "per": 4,
+     "schemeNote": [
+      "(fruit only = 4)"
+     ],
+     "options": [
+      "cheese sandwich(es)",
+      "ham sandwich(es)",
+      "apples",
+      "pears",
+      "bananas",
+      "(bottle of) water"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English:",
+   "question": [
+    "According to the text, why is healthy eating so important for students?",
+    "(paragraph 3)"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 11,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any one",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "you can get through the (school) day better",
+      "you can concentrate better",
+      "you feel/are happier"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What exactly can young people learn during their stay on this farm?",
+    "(paragraph 1)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "about animals",
+      "about nature",
+      "about environment",
+      "where food comes from",
+      "how to take a break from mobile phone/digital devices"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What kind of jobs can young people do on this farm?",
+    "(paragraph 2)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any three",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "feed (1) pigs/cows/sheep (1)",
+      "milk (1) cows (1)",
+      "collect/ sort (1) eggs (1)",
+      "clean/brush (1) horses (1)",
+      "cut/mow (1) the lawn/grass (1)",
+      "help out (1) in the vegetable/fruit garden/orchard (1)",
+      "feed",
+      "pigs/cows/sheep",
+      "milk",
+      "cows",
+      "collect/ sort",
+      "eggs",
+      "clean/brush",
+      "horses",
+      "cut/mow",
+      "the lawn/grass",
+      "help out",
+      "in the vegetable/fruit garden/orchard"
+     ],
+     "optionMarks": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      0,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What should you bring with you to this farm?",
+    "(paragraph 3)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "old clothes",
+      "old shoes",
+      "rain gear",
+      "rubber boots/wellies",
+      "woolly hat",
+      "sun hat",
+      "sunscreen/cream"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What activities are offered in the afternoon?",
+    "(paragraph 4)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any three",
+     "claim": 3,
+     "per": 2,
+     "options": [
+      "picnic",
+      "barbecue (grill = 0)",
+      "(horse) riding (lessons)",
+      "swimming/bathing",
+      "mountain biking/cycling"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Answer the following questions in English.",
+   "question": [
+    "What do people who help out on the farm receive in return?",
+    "(paragraph 5)"
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "marks": 6,
+   "schemePage": 12,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any two",
+     "claim": 2,
+     "per": 3,
+     "options": [
+      "no pay/money",
+      "tasty/delicious/fresh food// food from the farm",
+      "learn how to bake/make bread",
+      "learn how to make jam"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing the correct German word into the spaces below:",
+   "question": [
+    "You are meeting a friend in town and want to ask: “How are you?” What would you say?",
+    "____________________ geht’s?"
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Wie",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing the correct German word into the spaces below:",
+   "question": [
+    "You want to say “Happy Easter” to your German friend. What would you say?",
+    "Frohe ____________________ !"
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Ostern",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing the correct German word into the spaces below:",
+   "question": [
+    "You are shopping in Vienna and want to know the price of a t-shirt. How would you ask “How much is the t-shirt?”",
+    "Was ____________________ das T-Shirt?"
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "kostet",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing the correct German word into the spaces below:",
+   "question": [
+    "You want to find out if your Swiss friend has any pets. How would you ask: “Do you have any pets?”",
+    "Hast du ____________________ !"
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Haustiere",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Complete the following phrases by writing the correct German word into the spaces below:",
+   "question": [
+    "You have arrived home late. You want to say: “I am sorry”. What would you say?",
+    "Es tut mir ____________________!"
+   ],
+   "source": "q16",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "leid",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+   "question": [
+    "Daniel Brühl wurde 1978 in Barcelona, in _____________________ geboren."
+   ],
+   "source": "q17",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Spanien",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+   "question": [
+    "Sein _____________________ ist Deutscher und _____________________ Mutter ist Spanierin."
+   ],
+   "source": "q17",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Vater",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "seine",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+   "question": [
+    "Er_________________________ einen Bruder und eine ___________________________."
+   ],
+   "source": "q17",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 4,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "hat",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    },
+    {
+     "t": "step",
+     "v": "Schwester",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+   "question": [
+    "In Köln besuchte er das __________________________________."
+   ],
+   "source": "q17",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "(Dreikönigs)Gymnasium",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+   "question": [
+    "Er spricht sechs _____________________ ."
+   ],
+   "source": "q17",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Sprachen",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "f"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+   "question": [
+    "Daniel Brühl ist _____________________ von Beruf."
+   ],
+   "source": "q17",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "Schauspieler",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "g"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+   "question": [
+    "Seine erste große Rolle hatte ___________________ in der Fernsehserie Schlaraffenland."
+   ],
+   "source": "q17",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "er/Daniel/Brühl/ Daniel Brühl",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [
+    "h"
+   ],
+   "kind": "question",
+   "stem": "You want to give a brief oral presentation in German class on the German-Spanish actor Daniel Brühl. Complete the following sentences in German based on this fact file:",
+   "question": [
+    "Sein _____________________ Erfolg war ,,Good Bye, Lenin!“"
+   ],
+   "source": "q17",
+   "topic": "0-9",
+   "extra": [
+    "1-0"
+   ],
+   "marks": 2,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "step",
+     "v": "größter",
+     "m": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
+     "schemeNote": [
+      "Incorrect capitalisation = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j"
+   ],
+   "kind": "rubric",
+   "question": [
+    "You want to write a blog about yourself for your Student Language Portfolio.",
+    "Write this blog, in German, giving detailed answers to the following:",
+    "(a) Wo wohnst du?",
+    "(b) Was kannst du an deinem Wohnort machen?",
+    "(c) Wie kommst du zur Schule?",
+    "(d) Um wie viel Uhr beginnt die Schule?",
+    "(e) Was ist dein Lieblingsfach? Warum?",
+    "(f) Beschreibe deine Uniform.",
+    "(g) Was machst du im Deutschunterricht?",
+    "(h) Was machst du gern am Wochenende?",
+    "(i) Was hast du letzten Sommer gemacht?",
+    "(j) Was findest du an Deutschland/Österreich/an der Schweiz interessant?",
+    "(Write approximately 200 words)"
+   ],
+   "topic": "0-10",
+   "marks": 50,
+   "schemePage": 14,
+   "joinReason": "One blog, marked as one: the scheme gives a content mark for each of the ten questions and one expression mark for the whole.",
+   "notes": [
+    "Content: 30 marks",
+    "Expression: 20 marks",
+    "Award content marks first.",
+    "Make a global judgement of use of language, placing and refining it in the appropriate category as outlined below."
+   ],
+   "practice": [
+    "One card for the whole blog: give each of the ten questions its content mark first (2 marks each; (b), (e), (g), (h) and (i) have two points of 2 marks), then place the whole blog in one expression category. If your content marks add to 15 or less, the scheme places expression on its smaller scale, out of 15.",
+    "The scheme splits the middle category in two: 9 to 12 and 13 to 16 (7 to 9 and 10 to 12 on the smaller scale)."
+   ],
+   "criteria": [
+    {
+     "id": "a",
+     "label": "Wo wohnst du?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "b",
+     "label": "Was kannst du an deinem Wohnort machen?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "c",
+     "label": "Wie kommst du zur Schule?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "d",
+     "label": "Um wie viel Uhr beginnt die Schule?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "e",
+     "label": "Was ist dein Lieblingsfach? Warum?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "f",
+     "label": "Beschreibe deine Uniform.",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "g",
+     "label": "Was machst du im Deutschunterricht?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "h",
+     "label": "Was machst du gern am Wochenende?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "i",
+     "label": "Was hast du letzten Sommer gemacht?",
+     "labelFrom": "paper",
+     "max": 4
+    },
+    {
+     "id": "j",
+     "label": "Was findest du an Deutschland/Österreich/an der Schweiz interessant?",
+     "labelFrom": "paper",
+     "max": 2
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 20,
+     "bands": [
+      {
+       "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+       "range": "17 – 20",
+       "guidance": [
+        "Few if any word order mistakes.",
+        "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+       ]
+      },
+      {
+       "label": "Vocabulary use quite good – generally adequate and appropriate.",
+       "range": "9 – 16",
+       "guidance": [
+        "Occasional word order mistakes.",
+        "Not too many spelling mistakes. Few serious or frequent minor",
+        [
+         "grammar errors: verb forms, tense, agreements, endings, pronoun",
+         "use correct more often than not, esp. at upper end of category."
+        ]
+       ]
+      },
+      {
+       "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+       "range": "0 – 8",
+       "guidance": [
+        "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+       ]
+      }
+     ],
+     "lower": {
+      "label": "Lower E: C ≤ 15",
+      "rule": "Lower E: If content mark is 15 or less, use the reduced scale for expression and select the annotation: (Lower E) to indicate this.",
+      "max": 15,
+      "bands": [
+       {
+        "label": "Vocabulary use good – rich, idiomatic and appropriate.",
+        "range": "13 – 15",
+        "guidance": [
+         "Few if any word order mistakes.",
+         "Spelling mistakes rare, grammar generally correct: good level of accuracy in verb endings, agreements; correct use of tense, pronouns."
+        ]
+       },
+       {
+        "label": "Vocabulary use quite good – generally adequate and appropriate.",
+        "range": "7 – 12",
+        "guidance": [
+         "Occasional word order mistakes.",
+         "Not too many spelling mistakes. Few serious or frequent minor",
+         [
+          "grammar errors: verb forms, tense, agreements, endings, pronoun",
+          "use correct more often than not, esp. at upper end of category."
+         ]
+        ]
+       },
+       {
+        "label": "Vocabulary very inadequate, possibly with English words and interference from English syntax; word order, esp. verb position, frequently wrong.",
+        "range": "0 – 6",
+        "guidance": [
+         "Many spelling mistakes, serious grammar errors: verb forms generally incorrect, tense inappropriate. Inappropriate pronoun use. Few correct agreements."
+        ]
+       }
+      ],
+      "contentCriteria": [
+       "a",
+       "b",
+       "c",
+       "d",
+       "e",
+       "f",
+       "g",
+       "h",
+       "i",
+       "j"
+      ],
+      "contentAtMost": 15
+     }
+    }
+   ]
+  }
+ ]
+}

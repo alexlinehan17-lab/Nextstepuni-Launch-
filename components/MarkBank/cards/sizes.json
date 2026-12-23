@@ -117,8 +117,8 @@
   "ordinary": 337
  },
  "arabic": {
-  "higher": 335,
-  "ordinary": 288
+  "higher": 358,
+  "ordinary": 324
  },
  "portuguese": {
   "higher": 450,
@@ -175,8 +175,8 @@
   "higher": 60
  },
  "mandarin-chinese": {
-  "higher": 129,
-  "ordinary": 116
+  "higher": 153,
+  "ordinary": 174
  },
  "ukrainian": {
   "higher": 26
@@ -201,7 +201,7 @@
   "ordinary": 644
  },
  "music": {
-  "higher": 904,
+  "higher": 991,
   "ordinary": 804
  },
  "physics-and-chemistry": {
@@ -211,5 +211,62 @@
  "hebrew-studies": {
   "higher": 144,
   "ordinary": 144
+ },
+ "jc-english": {
+  "higher": 104,
+  "ordinary": 173
+ },
+ "jc-mathematics": {
+  "higher": 145,
+  "ordinary": 163
+ },
+ "jc-irish": {
+  "higher": 92,
+  "ordinary": 124
+ },
+ "jc-history": {
+  "common": 194
+ },
+ "jc-home-economics": {
+  "common": 163
+ },
+ "jc-science": {
+  "common": 369
+ },
+ "jc-business-studies": {
+  "common": 221
+ },
+ "jc-french": {
+  "common": 125
+ },
+ "jc-german": {
+  "common": 167
+ },
+ "jc-spanish": {
+  "common": 159
+ },
+ "jc-italian": {
+  "common": 137
+ },
+ "jc-geography": {
+  "common": 342
+ },
+ "jc-graphics": {
+  "common": 127
+ },
+ "jc-engineering": {
+  "common": 252
+ },
+ "jc-music": {
+  "common": 48
+ },
+ "jc-religious-education": {
+  "common": 140
+ },
+ "jc-wood-technology": {
+  "common": 163
+ },
+ "jc-applied-technology": {
+  "common": 209
  }
 }

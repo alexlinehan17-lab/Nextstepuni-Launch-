@@ -34,11 +34,24 @@ describe('subject carousel', () => {
   });
   test('keeps programme catalogues separate and distinguishes unavailable resources', () => {
     render(<Subjects />);
-    fireEvent.change(screen.getByRole('combobox', { name: 'Exam programme' }), { target: { value: 'jc' } });
+    const programme = screen.getByRole('combobox', { name: 'Exam programme' });
+    const subject = screen.getByRole('combobox', { name: 'Jump to a subject' });
+    fireEvent.change(programme, { target: { value: 'jc' } });
     const jc = catalogue.filter(item => item.cycle === 'jc');
-    expect(screen.getByRole('combobox', { name: 'Jump to a subject' })).toHaveValue(jc[0].id);
-    expect(screen.getAllByText('Not yet available for this subject').length).toBeGreaterThan(0);
-    expect(screen.getByRole('combobox', { name: 'Jump to a subject' }).children).toHaveLength(jc.length);
+    expect(subject).toHaveValue(jc[0].id);
+    expect(subject.children).toHaveLength(jc.length);
+    // Read from the generated showcase, so opening a subject to students moves no pin here:
+    // a subject with no Mark Bank cards says so, and one with cards and Atlas questions does not.
+    const waiting = catalogue.find(item => !item.markBankCards)!;
+    fireEvent.change(programme, { target: { value: waiting.cycle } });
+    fireEvent.change(subject, { target: { value: waiting.id } });
+    expect(within(screen.getByLabelText(`${waiting.name} resources`))
+      .getAllByText('Not yet available for this subject').length).toBeGreaterThan(0);
+    const open = catalogue.find(item => item.markBankCards && item.atlasQuestions)!;
+    fireEvent.change(programme, { target: { value: open.cycle } });
+    fireEvent.change(subject, { target: { value: open.id } });
+    expect(within(screen.getByLabelText(`${open.name} resources`))
+      .queryByText('Not yet available for this subject')).toBeNull();
   });
   test('flicks horizontally without hijacking vertical scrolling or selecting a released card', () => {
     render(<Subjects />);

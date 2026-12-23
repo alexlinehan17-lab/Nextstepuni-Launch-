@@ -1,0 +1,2263 @@
+{
+  "year": 2022,
+  "_note": "JC Engineering 2022, Common Level, 120 marks, all four questions compulsory. Boxes in page points. Scheme pages are the PDF's (printed page + 2).",
+  "stems": {
+    "q1a": [
+      "Global Positioning System (GPS) technology is widely used in sport."
+    ],
+    "q1b": [
+      "The fork shown has been specifically designed for people with a disability."
+    ],
+    "q1d": [
+      "The solenoid shown is used in the operation of the Junior Cycle Engineering Project 2022, Model Marble Machine."
+    ],
+    "q2": [
+      "For centuries, engineers have used innovative engineering solutions to solve problems for society and to improve the quality of life for people."
+    ],
+    "q3": [
+      "The Bird Buddy is a smart bird feeder.",
+      "It includes features such as a high resolution camera and a built-in microphone to identify bird species and stream live video to a mobile app."
+    ],
+    "q3b-lead": [
+      "The Bird Buddy uses a digital logic gate and smart technology to alert the user when the feed containers need to be refilled."
+    ],
+    "q3b": [
+      "The following information is relevant to activate the feed refill alert.",
+      "Bird seed full = Logic Level 0",
+      "Bird seed low = Logic Level 1",
+      "Water level full = Logic Level 0",
+      "Water level low = Logic Level 1"
+    ],
+    "q3c": [
+      "A solar panel attachment for the Bird Buddy is shown."
+    ],
+    "q3e": [
+      "The electronic components shown may be included in a controller unit circuit."
+    ],
+    "q4": [
+      "Modern engineering techniques play an important role in the world of leisure and recreation."
+    ],
+    "q4d": [
+      "The skateboard wheel shown is made from the thermosetting polymer polyurethane."
+    ]
+  },
+  "stemPictures": {
+    "q1b": ["1b", "1b-draw"],
+    "q1d": "1d",
+    "q3c": "3c-solar",
+    "q3e": "3e-components",
+    "q4d": "4d-wheel"
+  },
+  "tickGrids": {
+    "9": {
+      "mark": "circle",
+      "rows": [
+        [
+          478,
+          517
+        ]
+      ],
+      "cols": {
+        "Aluminium": [
+          90,
+          200
+        ],
+        "Silicone": [
+          200,
+          290
+        ],
+        "Carbon": [
+          290,
+          380
+        ],
+        "Lead": [
+          380,
+          470
+        ]
+      }
+    },
+    "10": {
+      "mark": "circle",
+      "rows": [
+        [
+          322,
+          358
+        ]
+      ],
+      "cols": {
+        "Ferrous metal": [
+          90,
+          255
+        ],
+        "Non-ferrous metal": [
+          255,
+          400
+        ]
+      }
+    },
+    "16": {
+      "mark": "words",
+      "rows": [
+        [
+          435,
+          457
+        ],
+        [
+          458,
+          481
+        ],
+        [
+          482,
+          504
+        ],
+        [
+          505,
+          527
+        ],
+        [
+          528,
+          550
+        ],
+        [
+          551,
+          573
+        ]
+      ],
+      "cols": {
+        "Number": [
+          205,
+          275
+        ]
+      },
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "17": {
+      "mark": "words",
+      "rows": [
+        [
+          293,
+          339
+        ],
+        [
+          343,
+          385
+        ],
+        [
+          389,
+          441
+        ]
+      ],
+      "cols": {
+        "Term": [
+          91,
+          210
+        ]
+      },
+      "options": [
+        "Washer",
+        "Lamination",
+        "Bearing"
+      ]
+    }
+  },
+  "questions": {
+    "1": {
+      "schemeTotal": 25,
+      "sources": {
+        "1a": {
+          "p": 3,
+          "box": [
+            381,
+            84,
+            541,
+            290
+          ],
+          "title": "Rugby player fitted with GPS tracker",
+          "h": [
+            [
+              382,
+              82,
+              413,
+              95
+            ]
+          ]
+        },
+        "1b": {
+          "p": 3,
+          "box": [
+            348,
+            514,
+            541,
+            652
+          ],
+          "title": "Fork with contoured foam handle"
+        },
+        "1b-draw": {
+          "p": 4,
+          "box": [
+            190,
+            122,
+            391,
+            243
+          ],
+          "title": "The fork"
+        },
+        "1c-bottle": {
+          "p": 4,
+          "box": [
+            405,
+            361,
+            536,
+            628
+          ],
+          "title": "Double walled stainless steel water bottle"
+        },
+        "1c-tumblers": {
+          "p": 5,
+          "box": [
+            390,
+            87,
+            535,
+            234
+          ],
+          "title": "Anodised aluminium tumblers"
+        },
+        "1d": {
+          "p": 5,
+          "box": [
+            354,
+            340,
+            541,
+            718
+          ],
+          "title": "Solenoid in the Junior Cycle Engineering Project 2022, Model Marble Machine",
+          "h": [
+            [
+              354,
+              338,
+              363,
+              566
+            ]
+          ]
+        }
+      }
+    },
+    "2": {
+      "schemeTotal": 32,
+      "sources": {
+        "2a-match": {
+          "p": 6,
+          "box": [
+            57,
+            184,
+            536,
+            582
+          ],
+          "title": "Five inventors and their inventions"
+        },
+        "2b-cars": {
+          "p": 7,
+          "box": [
+            385,
+            93,
+            532,
+            216
+          ],
+          "title": "Mass production of cars"
+        },
+        "2c-knurling": {
+          "p": 8,
+          "box": [
+            424,
+            110,
+            535.5,
+            252
+          ],
+          "title": "Knurling tool with HSS wheels"
+        },
+        "2d-coil": {
+          "p": 8,
+          "box": [
+            441,
+            337,
+            521,
+            461
+          ],
+          "title": "Induction coil"
+        },
+        "2d-sculpture": {
+          "p": 8,
+          "box": [
+            406.5,
+            529,
+            528,
+            684
+          ],
+          "title": "The ‘Pomodoro Sphere’, Trinity College Dublin"
+        },
+        "2e-tyre": {
+          "p": 9,
+          "box": [
+            344,
+            54,
+            536,
+            252
+          ],
+          "title": "Kevlar reinforced pneumatic tyres"
+        },
+        "2e-crank": {
+          "p": 9,
+          "box": [
+            405.5,
+            436,
+            541,
+            687
+          ],
+          "title": "3D printed Kevlar pedal crank"
+        },
+        "2e-drive": {
+          "p": 10,
+          "box": [
+            166,
+            131,
+            425,
+            238
+          ],
+          "title": "Bicycle drive mechanism"
+        },
+        "2e-oil": {
+          "p": 10,
+          "box": [
+            398,
+            307,
+            531,
+            416
+          ],
+          "title": "Oil being applied to a bicycle chain"
+        },
+        "2f-phone": {
+          "p": 10,
+          "box": [
+            379,
+            509,
+            537,
+            681
+          ],
+          "title": "Personal mobile device"
+        }
+      }
+    },
+    "3": {
+      "schemeTotal": 37,
+      "sources": {
+        "3-birdbuddy": {
+          "p": 11,
+          "box": [
+            391.5,
+            53,
+            537,
+            187
+          ],
+          "title": "The Bird Buddy",
+          "h": [
+            [
+              391.5,
+              82,
+              397,
+              107
+            ]
+          ]
+        },
+        "3a-roof": {
+          "p": 11,
+          "box": [
+            349,
+            302,
+            541,
+            440
+          ],
+          "title": "Bird Buddy roof"
+        },
+        "3b-diagram": {
+          "p": 12,
+          "box": [
+            66,
+            165,
+            340,
+            310
+          ],
+          "title": "The feed refill alert"
+        },
+        "3b-table": {
+          "p": 12,
+          "box": [
+            302,
+            405,
+            529,
+            544
+          ],
+          "title": "Truth table"
+        },
+        "3c-solar": {
+          "p": 12,
+          "box": [
+            398,
+            603,
+            536,
+            731.5
+          ],
+          "title": "Solar panel attachment"
+        },
+        "3d-birdbuddy": {
+          "p": 13,
+          "box": [
+            416,
+            206.5,
+            520.5,
+            339
+          ],
+          "title": "The Bird Buddy"
+        },
+        "3e-components": {
+          "p": 14,
+          "box": [
+            120,
+            88,
+            476,
+            318
+          ],
+          "title": "Controller unit components"
+        }
+      }
+    },
+    "4": {
+      "schemeTotal": 26,
+      "sources": {
+        "4-skate": {
+          "p": 15,
+          "box": [
+            333,
+            60,
+            538,
+            157
+          ],
+          "title": "Skateboard"
+        },
+        "4b-deck": {
+          "p": 15,
+          "box": [
+            371,
+            490,
+            540,
+            697
+          ],
+          "title": "Skateboard deck and laminated material"
+        },
+        "4c-assembly": {
+          "p": 16,
+          "box": [
+            69.5,
+            56,
+            532,
+            257
+          ],
+          "title": "Skateboard assembly",
+          "h": [
+            [
+              69.5,
+              56,
+              74,
+              75
+            ]
+          ]
+        },
+        "4c-allen": {
+          "p": 16,
+          "box": [
+            438,
+            489,
+            530,
+            603
+          ],
+          "title": "Allen CSK screw"
+        },
+        "4c-bushing": {
+          "p": 16,
+          "box": [
+            425,
+            633,
+            530,
+            729
+          ],
+          "title": "Skateboard bushing"
+        },
+        "4d-wheel": {
+          "p": 17,
+          "box": [
+            419,
+            102,
+            514,
+            204
+          ],
+          "title": "Skateboard wheel"
+        },
+        "4d-products": {
+          "p": 17,
+          "box": [
+            106,
+            280,
+            487,
+            348
+          ],
+          "title": "Four plastic products"
+        },
+        "4e-deck": {
+          "p": 17,
+          "box": [
+            343,
+            383,
+            535,
+            467
+          ],
+          "title": "Skateboard deck"
+        }
+      }
+    }
+  },
+  "cards": [
+    {
+      "q": 1,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "gps-in-sport",
+      "about": "A use for GPS technology in sport.",
+      "stem": [
+        "q1a"
+      ],
+      "text": [
+        "Describe one use for GPS technology in sport."
+      ],
+      "sources": [
+        "1a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Description",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "GPS trackers are used in sport to track a player’s movement on the pitch and to collect vast amounts of data on their performance such as their running speed, distance covered on the pitch as well as the number and frequency of impacts during a Match."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "gps-other-use",
+      "about": "A use for GPS technology outside sport.",
+      "stem": [
+        "q1a"
+      ],
+      "text": [
+        "State one other use for GPS technology, apart from sport."
+      ],
+      "sources": [
+        "1a"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Use",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "GPS technology is used to determine a precise location, navigating from one location to another (satnav in cars), tracking or monitoring the movement of objects or people (tracking a parcel), mapping by creating maps of the world (google maps) and timing by bring precise timing to the world. (timing for high speed sports use GPS timing)."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-engineering-2-4",
+      "concept": "foam-handle",
+      "about": "Why a fork for people with a disability has a foam handle.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "Why is the handle of the fork made from foam?"
+      ],
+      "sources": [
+        "1b"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Reason",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "The foam handle is designed to provide extra grip for those with limited dexterity. The thick, soft foam is non-slip and it fits comfortably and securely in the palm of the hand of the user."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        5
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-engineering-2-9",
+      "concept": "fork-design-feature",
+      "about": "Drawing a feature that improves the fork.",
+      "stem": [
+        "q1b"
+      ],
+      "text": [
+        "Draw an additional feature which may improve the design of the fork shown below."
+      ],
+      "sources": [
+        "1b-draw"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Draw an additional feature which may improve the design of the fork shown below.",
+          "marks": 3,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "answerPicture": {
+        "p": 6,
+        "box": [
+          89.5,
+          116,
+          502.5,
+          273
+        ],
+        "alt": "The scheme’s drawing: the fork with three features that could be added, each joined to it by an arrow. A handle that bends round into a band over the user’s wrist. A ridged foam grip. A longer, straight foam grip."
+      },
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-2-4",
+      "concept": "double-walled-bottle",
+      "about": "Why a stainless steel water bottle is double walled.",
+      "text": [
+        "Explain why the stainless steel water bottle shown is double walled."
+      ],
+      "sources": [
+        "1c-bottle"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 4,
+            "options": [
+              "A double walled structure keep the water cool as it insulates the water from external temperature changes. Leakage is also prevented if the bottle is dropped or if the outer wall is accidentally pierced."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "stainless-steel-bottle",
+      "about": "Why stainless steel suits a water bottle.",
+      "text": [
+        "State two reasons why stainless steel is suitable for the manufacture of a water bottle."
+      ],
+      "sources": [
+        "1c-bottle"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Two reasons",
+          "group": {
+            "claimMax": 2,
+            "perOption": 2,
+            "options": [
+              "The presence of chromium in the alloy stainless steel ensures a high resistance to attack from corrosion, making it suitable for use as a vessel to hold water and other liquids.",
+              "Stainless steel is stain resistant. This helps to prevent a build up of bacteria and helps to prevent the formation of mould."
+            ],
+            "perOptionSteps": [
+              2,
+              1
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        6
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-engineering-1-10",
+      "concept": "anodising-aluminium",
+      "about": "Reasons for anodising aluminium.",
+      "text": [
+        "The aluminium tumblers shown are anodised.",
+        "State two reasons for anodising aluminium."
+      ],
+      "sources": [
+        "1c-tumblers"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Two reasons",
+          "group": {
+            "claimMax": 2,
+            "perOption": 2,
+            "options": [
+              "Anodising produces a hard, wear resistant layer that protects the aluminium making it more durable and long lasting.",
+              "Anodising can be done in a variety of colours which can make aluminium products more attractive in appearance."
+            ],
+            "perOptionSteps": [
+              2,
+              1
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-3-1",
+      "concept": "solenoid-operation",
+      "about": "How a solenoid works.",
+      "stem": [
+        "q1d"
+      ],
+      "text": [
+        "Describe the operation of a solenoid."
+      ],
+      "sources": [
+        "1d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Description",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "A solenoid consists of a coil of wire wound around a moveable core. When an electrical current is induced magnetic field forms around the coil. This magnetic field causes the plunger (armature) in the core to move, thus converting electrical energy to mechanical energy. The movement of the armature may be used to push, pull or release another object."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 1,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-3-4",
+      "concept": "solenoid-uses",
+      "about": "Other uses for a solenoid.",
+      "stem": [
+        "q1d"
+      ],
+      "text": [
+        "Identify any two other uses for a solenoid."
+      ],
+      "sources": [
+        "1d"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Two other uses",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Hotel door locks operate using an electromagnetic solenoid in its mechanism.",
+              "Hot drink machines that dispense tea, coffee and other beverages use solenoid valves to control the movement of liquid."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        7
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "a"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "inventors",
+      "about": "Matching inventors to their inventions.",
+      "stem": [
+        "q2"
+      ],
+      "text": [
+        "Three of the five inventors shown below have been matched to their invention.",
+        "Match the remaining two inventors to their inventions."
+      ],
+      "sources": [
+        "2a-match"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Match the remaining two inventors to their inventions.",
+          "marks": 2,
+          "ask": true,
+          "each": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 8,
+        "box": [
+          57,
+          184,
+          536,
+          582
+        ],
+        "h": [
+          [
+            400,
+            563,
+            536,
+            582
+          ]
+        ],
+        "alt": "The scheme’s matches, with the three printed matches left as they are. Henry Ford: an Irish-American, who founded a Motor Company in his name, which developed the assembly line technique of mass production for his Model T automobile. Steve Jobs: an American inventor, designer and entrepreneur who was the co-founder of Apple Computers and developed the iPod, iPhone and iPad."
+      },
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-engineering-1-6",
+      "concept": "cars-and-society",
+      "about": "How cars have affected society.",
+      "text": [
+        "State two impacts of automobiles (cars) on society."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Two impacts",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Automobiles (cars) have given greater freedom of movement and mobility to societies, particularly those in remote settings.",
+              "Automobiles generate increased rates of environmental pollution, resulting in increased incidence of ill-health in society."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        8
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-ii"
+      ],
+      "topic": "jc-engineering-1-2",
+      "concept": "mass-production",
+      "about": "For and against mass production.",
+      "text": [
+        "Outline one advantage and one disadvantage of mass production in engineering."
+      ],
+      "sources": [
+        "2b-cars"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Advantage",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Mass production increases efficiency of production and reduces costs."
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Disadvantage",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "High set-up costs, increased pollution from over production and increased unemployment."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "b-iii"
+      ],
+      "topic": "jc-engineering-2-2",
+      "concept": "greener-car-design",
+      "about": "Car design features that reduce harm to the environment.",
+      "text": [
+        "Identify two features in the design of modern cars that reduce their impact on the environment."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Two features",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Improved engine design and fuel efficiency help to reduce the impact of cars on the environment.",
+              "The move to design and develop hybrid and electric cars will lower the environmental impact of cars."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "steel-alloy",
+      "about": "What is alloyed with iron to make steel.",
+      "text": [
+        "Circle the correct material which is alloyed with iron to make steel.",
+        "Aluminium",
+        "Silicone",
+        "Carbon",
+        "Lead"
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Carbon",
+          "marks": 1
+        }
+      ],
+      "choices": [
+        "Aluminium",
+        "Silicone",
+        "Carbon",
+        "Lead"
+      ],
+      "tick": {
+        "p": 9,
+        "says": [
+          "Carbon"
+        ]
+      },
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "alloy-advantages",
+      "about": "Advantages of alloys in engineering.",
+      "text": [
+        "Alloy steel is used in many engineering applications.",
+        "Explain two advantages of using alloys in engineering."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Two advantages",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Alloying materials improves the properties of such a materials. Properties like strength, hardness and resistance to corrosion are improved by alloying.",
+              "Alloying increases the range of uses for such materials."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        9
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "hss-knurling-tool",
+      "about": "Why knurling tool wheels are high speed steel.",
+      "text": [
+        "Explain why the wheels of a knurling tool are made from high speed steel (HSS)."
+      ],
+      "sources": [
+        "2c-knurling"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "High speed steel is a tool steel with high hardness, high wear resistance and high heat resistance. These properties ensure that the knurling tool wheel will be capable of cutting into other materials and keep a good cutting edge over a long period of time."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "copper-metal-group",
+      "about": "The metal group copper belongs to.",
+      "text": [
+        "Circle the correct metal group for copper.",
+        "Ferrous metal",
+        "Non-ferrous metal"
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Non-ferrous metal",
+          "marks": 2
+        }
+      ],
+      "choices": [
+        "Ferrous metal",
+        "Non-ferrous metal"
+      ],
+      "tick": {
+        "p": 10,
+        "says": [
+          "Non-ferrous metal"
+        ]
+      },
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "copper-wire-property",
+      "about": "The property of copper that suits wire.",
+      "text": [
+        "Copper wire is used in the manufacture of an induction coil as shown.",
+        "Name one property of copper which makes it suitable for wire manufacture."
+      ],
+      "sources": [
+        "2d-coil"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Property",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Copper is a ductile material."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "d-iii"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "bronze-sculpture",
+      "about": "Why bronze suits a sculpture.",
+      "text": [
+        "The sculpture shown is made from bronze which is an alloy of copper and tin.",
+        "Explain why bronze is a suitable metal for this sculpture."
+      ],
+      "sources": [
+        "2d-sculpture"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Bronze is widely used for the manufacture of both indoor and outdoor sculptures. Bronze has a relatively low melting point making it easy to melt and sculpt into attractive shapes. Bronze does not rust or corrode which makes it suitable for use in an outdoor setting. Bronze is a shiny attractive material which also makes it suitable as a sculpture material."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        10
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-i"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "pneumatic-tyres",
+      "about": "What pneumatic means.",
+      "text": [
+        "Kevlar reinforced pneumatic tyres are used on bicycles and cars.",
+        "Explain the term pneumatic."
+      ],
+      "sources": [
+        "2e-tyre"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Pneumatic is the term that refers to systems that use compressed air. Tyres that are inflated with compressed air are called pneumatic tyres and are used on the majority of modern vehicles."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-ii"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "kevlar-property",
+      "about": "The property of Kevlar that suits tyres.",
+      "text": [
+        "State one property of Kevlar which makes it suitable as a material for pneumatic tyres."
+      ],
+      "sources": [
+        "2e-tyre"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Property",
+          "group": {
+            "claimMax": 1,
+            "perOption": 1,
+            "options": [
+              "Exceptional strength and stiffness"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-iii"
+      ],
+      "topic": "jc-engineering-1-2",
+      "concept": "3d-printing-process",
+      "about": "How 3D printing builds an object.",
+      "text": [
+        "A Kevlar pedal crank which has been 3D printed is shown opposite.",
+        "Describe the additive manufacturing process of 3D printing."
+      ],
+      "sources": [
+        "2e-crank"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Description",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "3D printing or additive manufacturing is a process of making three dimensional solid objects from a digital file. In an additive process an object is created by laying down successive layers of material until the object is created. Each of these layers can be seen as a thinly sliced cross-section of the object. 3D printing enables you to produce complex shapes using less material than traditional manufacturing methods. 3D printing is used to produce consumer products like eyewear, footwear and furniture, industrial products, prosthetics and prototypes."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        11
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-iv"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "chain-and-sprocket",
+      "about": "Naming a bicycle drive mechanism.",
+      "text": [
+        "Name the bicycle drive mechanism shown."
+      ],
+      "sources": [
+        "2e-drive"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Chain and sprocket",
+          "marks": 2
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "e-v"
+      ],
+      "topic": "jc-engineering-3-3",
+      "concept": "oiling-a-chain",
+      "about": "Why oil is applied to a bicycle chain.",
+      "text": [
+        "Explain why oil is applied to this drive mechanism."
+      ],
+      "sources": [
+        "2e-drive",
+        "2e-oil"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "Oil is applied to a chain and sprocket mechanism to reduce wear between parts that make contact when moving. Oil also helps to reduce noise generated by these moving parts."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 2,
+      "parts": [
+        "f"
+      ],
+      "topic": "jc-engineering-3-5",
+      "concept": "mobile-devices-society",
+      "about": "Good and bad effects of mobile devices on society.",
+      "text": [
+        "Outline one positive and one negative impact of personal mobile devices on society."
+      ],
+      "sources": [
+        "2f-phone"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Positive impact",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Personal mobile devices enable people from opposite sides of the world to remain connected virtually online."
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "anyN",
+          "verbatim": "Negative impact",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Misuse of personal mobile devices by some people can lead to situations of online bullying."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        12
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a-i"
+      ],
+      "topic": "jc-engineering-2-7",
+      "concept": "polypropylene-feeder",
+      "about": "Why polypropylene suits a bird feeder.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "The Bird Buddy is made from recycled polypropylene.",
+        "Explain why polypropylene is a suitable material for the bird feeder."
+      ],
+      "sources": [
+        "3-birdbuddy"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Polypropylene is a relatively cheap material which can be easily shaped. Polypropylene is available is a range of attractive colours. Polypropylene is suitable for outdoor use in a variety of types of weather."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a-ii"
+      ],
+      "topic": "jc-engineering-2-8",
+      "concept": "mark-out-and-shape",
+      "about": "Marking out and shaping a plastic roof.",
+      "text": [
+        "Describe the steps required to accurately mark out and shape the Bird Buddy roof shown."
+      ],
+      "sources": [
+        "3a-roof"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Description",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "Mark out: Measure in from each edge a distance equal to the corner radius (20mm) to locate the centre of each arc in each corner. Using the located centre and draw the radius. Mark a vertical fold line equal distance from the left and right hand ends of the material. To Shape: Cut, file edges & round the R20 curves. Drawfile all edges to a high finish. Bend along centre line at 60° using strip heater."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "a-iii"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "bending-plastic",
+      "about": "Bending a plastic roof accurately.",
+      "text": [
+        "Explain how the Bird Buddy roof may be accurately bent into shape."
+      ],
+      "sources": [
+        "3a-roof"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 4,
+            "options": [
+              "Heat the polymer material along the fold line using a strip heater. When soft, the material can be bent to the required shape. The accuracy of the bend is checked using an engineers protractor."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        13
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-i"
+      ],
+      "topic": "jc-engineering-3-1",
+      "concept": "smart-technology",
+      "about": "What smart technology means.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "The Bird Buddy uses a digital logic gate and smart technology to alert the user when the feed containers need to be refilled.",
+        "Explain the term smart technology."
+      ],
+      "sources": [
+        "3-birdbuddy"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Self-Monitoring, Analysis, and Reporting Technology is where a smart device (electronic device), can be connected to other devices or networks, using e.g. Bluetooth or WiFi, to operate interactively."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "b-ii",
+        "b-iii"
+      ],
+      "topic": "jc-engineering-3-2",
+      "concept": "or-gate-alert",
+      "about": "The logic gate for the refill alert, its symbol and truth table.",
+      "stem": [
+        "q3",
+        "q3b-lead",
+        "q3b"
+      ],
+      "text": [
+        "(ii) Name the logic gate which is most suitable to activate the app alert when either feeding system is depleted.",
+        "(iii) Draw the symbol for this logic gate and complete the truth table."
+      ],
+      "sources": [
+        "3b-diagram",
+        "3b-table"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "OR gate",
+          "marks": 1
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Draw the symbol for this logic gate",
+          "marks": 1,
+          "ask": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Complete the truth table",
+          "marks": 3,
+          "ask": true,
+          "each": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 14,
+        "box": [
+          88,
+          399,
+          535,
+          528.5
+        ],
+        "alt": "The scheme’s OR gate symbol and completed truth table. Input 1 1 and Input 2 0: Output 1, printed on the paper. Input 1 0 and Input 2 1: Output 1. Input 1 1 and Input 2 1: Output 1. Input 1 0 and Input 2 0: Output 0."
+      },
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-3-1",
+      "concept": "solar-panel-power",
+      "about": "How a solar panel powers a circuit.",
+      "stem": [
+        "q3c"
+      ],
+      "text": [
+        "Describe how the solar panel is used to power an electronic circuit."
+      ],
+      "sources": [
+        "3c-solar"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Solar panels convert light energy to electrical energy. They work by allowing photons (light particles) to knock electrons free from atoms and in doing so generate electrical energy. The energy generated is used to supply power to a product."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        14
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-1-5",
+      "concept": "renewable-sources",
+      "about": "Other sources of renewable energy.",
+      "stem": [
+        "q3c"
+      ],
+      "text": [
+        "Identify two other sources of renewable energy."
+      ],
+      "sources": [
+        "3c-solar"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Two other sources",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Wind power / energy",
+              "Tidal power / energy"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        15
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "d"
+      ],
+      "topic": "jc-engineering-1-11",
+      "concept": "wall-bracket-design",
+      "about": "Designing a wall mounted bracket for a bird feeder.",
+      "stem": [
+        "q3"
+      ],
+      "text": [
+        "Using rendered sketching, draw a design for a wall mounted bracket on which the Bird Buddy can be placed."
+      ],
+      "sources": [
+        "3d-birdbuddy"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Draw a design for a wall mounted bracket on which the Bird Buddy can be placed.",
+          "marks": 3,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Using rendered sketching",
+          "marks": 3,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "answerPicture": {
+        "p": 15,
+        "box": [
+          86,
+          211.5,
+          524,
+          707
+        ],
+        "alt": "The scheme’s examples of wall brackets, beside the Bird Buddy: a black bracket with a square platform on an arm, a black L-shaped bracket, a white L-shaped bracket with a round platform and a steel L-shaped bracket."
+      },
+      "schemePages": [
+        15
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "e-i"
+      ],
+      "topic": "jc-engineering-3-8",
+      "concept": "electronic-components",
+      "about": "Naming electronic components in a controller unit.",
+      "stem": [
+        "q3e"
+      ],
+      "text": [
+        "Match the number to the correct electronic component in the table below.",
+        "On/Off Switch",
+        "Capacitor",
+        "LED",
+        "Transistor",
+        "Resistor",
+        "Printed Circuit Board"
+      ],
+      "sources": [
+        "3e-components"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "On/Off Switch — 6",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Capacitor — 1",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "LED — 2",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Transistor — 4",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Resistor — 3",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "Printed Circuit Board — 5",
+          "marks": 1,
+          "table": true
+        }
+      ],
+      "tick": {
+        "p": 16,
+        "says": [
+          "6",
+          "1",
+          "2",
+          "4",
+          "3",
+          "5"
+        ]
+      },
+      "answerPicture": {
+        "p": 16,
+        "box": [
+          87,
+          396.5,
+          282,
+          576
+        ],
+        "alt": "The scheme’s completed table. On/Off Switch: 6. Capacitor: 1. LED: 2. Transistor: 4. Resistor: 3. Printed Circuit Board: 5."
+      },
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "e-ii"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "led-symbol",
+      "about": "The electronic symbol for an LED.",
+      "text": [
+        "Draw the electronic symbol for an LED."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Draw the electronic symbol for an LED.",
+          "marks": 2,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "answerPicture": {
+        "p": 16,
+        "box": [
+          343,
+          396,
+          520,
+          576.8
+        ],
+        "alt": "The scheme’s LED symbol: a diode, a triangle pointing at a bar, on a line inside a circle, with two arrows pointing away from it for the light."
+      },
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 3,
+      "parts": [
+        "e-iii"
+      ],
+      "topic": "jc-engineering-1-3",
+      "concept": "soldering-safety",
+      "about": "Safety precautions when soldering a circuit board.",
+      "text": [
+        "State two safety precautions to be observed when soldering electronic components on a Printed Circuit Board."
+      ],
+      "sources": [],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Two safety precautions",
+          "group": {
+            "claimMax": 2,
+            "perOption": 2,
+            "options": [
+              "Always return the soldering iron to its stand when not in use.",
+              "Keep the cleaning sponge wet during use."
+            ],
+            "perOptionSteps": [
+              2,
+              1
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        16
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "a"
+      ],
+      "topic": "jc-engineering-1-13",
+      "concept": "skateboard-terms",
+      "about": "Engineering terms used in skateboard design.",
+      "stem": [
+        "q4"
+      ],
+      "text": [
+        "The following three engineering terms are associated with skateboard design:",
+        "Washer",
+        "Lamination",
+        "Bearing",
+        "Complete the table below by inserting the most suitable term next to the description of the term.",
+        "Is the process of manufacturing a material in multiple layers, creating a material with improved properties.",
+        "A device that supports moving parts and allows them to move more smoothly by reducing friction.",
+        "A small flat metal, rubber or plastic ring placed over a bolt before a nut is applied."
+      ],
+      "sources": [
+        "4-skate"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Is the process of manufacturing a material in multiple layers, creating a material with improved properties. — Lamination",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "A device that supports moving parts and allows them to move more smoothly by reducing friction. — Bearing",
+          "marks": 1,
+          "table": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "A small flat metal, rubber or plastic ring placed over a bolt before a nut is applied. — Washer",
+          "marks": 1,
+          "table": true
+        }
+      ],
+      "tick": {
+        "p": 17,
+        "says": [
+          "Lamination",
+          "Bearing",
+          "Washer"
+        ]
+      },
+      "answerPicture": {
+        "p": 17,
+        "box": [
+          87,
+          265,
+          525,
+          445
+        ],
+        "alt": "The scheme’s completed table. Is the process of manufacturing a material in multiple layers, creating a material with improved properties: Lamination. A device that supports moving parts and allows them to move more smoothly by reducing friction: Bearing. A small flat metal, rubber or plastic ring placed over a bolt before a nut is applied: Washer."
+      },
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "b"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "lamination-properties",
+      "about": "Properties of a skateboard deck that lamination improves.",
+      "text": [
+        "State two properties of the skateboard deck which are improved by the process of lamination during manufacture."
+      ],
+      "sources": [
+        "4b-deck"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Two properties",
+          "group": {
+            "claimMax": 2,
+            "perOption": 1,
+            "options": [
+              "Lamination can increases the strength of a material in the manufacture of a product.",
+              "Lamination can improve the stiffness and flexibility of a material in a product."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        17
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-i"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "griptape-adhesive",
+      "about": "Why griptape is attached with adhesive.",
+      "text": [
+        "Explain why adhesive is the most suitable method for attaching the griptape material to a skateboard deck."
+      ],
+      "sources": [
+        "4c-assembly"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "Adhesive is used as it covers the entire area of each surface to be joined thus ensuring even bonding of the griptape to the skateboard deck."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-ii"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "locknut",
+      "about": "Why a skateboard wheel assembly uses a locknut.",
+      "text": [
+        "State one reason for the use of a locknut in the wheel assembly of a skateboard."
+      ],
+      "sources": [
+        "4c-assembly"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Reason",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "Skateboards are subject to persistent vibration and impacts. The nylon insert in the locknut will ensure that the wheel assembly will not come apart from such vibration and impacts."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-iii"
+      ],
+      "topic": "jc-engineering-1-9",
+      "concept": "allen-csk-screw",
+      "about": "An advantage of an Allen CSK screw.",
+      "text": [
+        "Outline one advantage of using an Allen CSK screw for the assembly of the skateboard deck to the baseplate."
+      ],
+      "sources": [
+        "4c-assembly",
+        "4c-allen"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Advantage",
+          "group": {
+            "claimMax": 1,
+            "perOption": 2,
+            "options": [
+              "The hexagonal socket ensures the Allen screw is easily tightened, without slippage, using an Allen Key. The CSK head ensures that the screw will be flush (level) with the surface of the skateboard deck."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "c-iv"
+      ],
+      "topic": "jc-engineering-1-2",
+      "concept": "lathe-processes",
+      "about": "Lathe processes for a skateboard bushing.",
+      "text": [
+        "List three lathe processes used to produce the skateboard bushing shown."
+      ],
+      "sources": [
+        "4c-bushing"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Three lathe processes",
+          "group": {
+            "claimMax": 3,
+            "perOption": 1,
+            "options": [
+              "Facing",
+              "Parallel turning",
+              "Taper turning"
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        18
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "d-i"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "thermosetting",
+      "about": "What thermosetting means.",
+      "stem": [
+        "q4d"
+      ],
+      "text": [
+        "Explain the term thermosetting."
+      ],
+      "sources": [
+        "4d-wheel"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Explanation",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "A thermosetting plastic is a polymer that irreversibly becomes rigid when heated. Any subsequent heating will not cause the plastic material to change shape or soften."
+            ]
+          },
+          "openList": true
+        }
+      ],
+      "schemePages": [
+        19
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "d-ii"
+      ],
+      "topic": "jc-engineering-1-4",
+      "concept": "thermosetting-products",
+      "about": "Picking out products made from thermosetting plastics.",
+      "stem": [
+        "q4d"
+      ],
+      "text": [
+        "Circle the two plastic products which are made from thermosetting plastics."
+      ],
+      "sources": [
+        "4d-products"
+      ],
+      "rows": [
+        {
+          "kind": "criterion",
+          "verbatim": "Circle the two plastic products which are made from thermosetting plastics.",
+          "marks": 2,
+          "ask": true,
+          "each": 1
+        }
+      ],
+      "answerPicture": {
+        "p": 19,
+        "box": [
+          90,
+          271,
+          492,
+          344
+        ],
+        "alt": "The scheme rings the first product, the electric socket, and the fourth, the saucepan handle, at 1 mark each. The food box and the plastic pipe are not ringed."
+      },
+      "schemePages": [
+        19
+      ]
+    },
+    {
+      "q": 4,
+      "parts": [
+        "e"
+      ],
+      "topic": "jc-engineering-2-9",
+      "concept": "upcycled-skateboard-deck",
+      "about": "An upcycled use for a skateboard deck.",
+      "text": [
+        "Upcycling is the process of transforming by-products, waste materials or unwanted products into new products of higher quality.",
+        "Describe, with the aid of a diagram, one upcycled use for a skateboard deck."
+      ],
+      "sources": [
+        "4e-deck"
+      ],
+      "rows": [
+        {
+          "kind": "anyN",
+          "verbatim": "Description",
+          "group": {
+            "claimMax": 1,
+            "perOption": 3,
+            "options": [
+              "Skateboards may be upcycled to a variety of new products or products of greater quality with the ability to have new life applications such as seating, shelving light fixtures and stairs as shown opposite."
+            ]
+          },
+          "openList": true
+        },
+        {
+          "kind": "criterion",
+          "verbatim": "with the aid of a diagram",
+          "marks": 3,
+          "ask": true,
+          "steps": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "answerPicture": {
+        "p": 19,
+        "box": [
+          314,
+          469,
+          532,
+          725
+        ],
+        "alt": "The scheme’s diagram: photographs of skateboard decks reused as a bench, as shelves, as a hanging shelf, as a wall light with two bulbs and as stair treads."
+      },
+      "schemePages": [
+        19
+      ]
+    }
+  ]
+}

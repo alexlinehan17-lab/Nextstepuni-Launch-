@@ -1,0 +1,1769 @@
+{
+ "year": 2022,
+ "sources": {
+  "q9": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 9: the six sentences, the six pictures and the grid",
+   "ownTitle": true,
+   "p": 10,
+   "box": [
+    54,
+    138,
+    551,
+    697
+   ]
+  },
+  "q10": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Fish & Chips d’Irlanda: una storia incredibilmente italiana",
+   "p": 11,
+   "box": [
+    53,
+    112,
+    553,
+    451
+   ],
+   "ack": [
+    "Adattato da: https://www.differentmagazine.it/fish-chips-dirlanda-storia-incredibilmente-italiana-fritto-immigrazione/"
+   ]
+  },
+  "q11": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 11: the eight signs, the eight pictures and the grid",
+   "ownTitle": true,
+   "p": 12,
+   "box": [
+    54,
+    124,
+    524,
+    712
+   ]
+  },
+  "q12": {
+   "kind": "source-illustration",
+   "label": "Section B",
+   "title": "Question 12: the messages between Carla and Isabella",
+   "ownTitle": true,
+   "p": 13,
+   "box": [
+    72,
+    122,
+    343,
+    726
+   ]
+  },
+  "q13": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "San Marino, una piccola Italia in Italia",
+   "p": 14,
+   "box": [
+    54,
+    132,
+    557,
+    639
+   ],
+   "ack": [
+    "Adattato da: https://www.skyscanner.it/notizie/san-marino-cosa-vedere"
+   ]
+  },
+  "q14": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 14: the two descriptions",
+   "ownTitle": true,
+   "p": 16,
+   "box": [
+    55,
+    126,
+    563,
+    666
+   ],
+   "ack": [
+    [
+     "Adattato da:https://www.studenti.it/rita-levi-montalcini-biografia-e-",
+     "scoperte.html"
+    ],
+    [
+     "Adattato da: https://www.esa.int/Space_in_Member_States/Italy/",
+     "Luca_Parmitano"
+    ]
+   ]
+  },
+  "q15": {
+   "kind": "source-text",
+   "label": "Section B",
+   "title": "Question 15: the six tweets",
+   "ownTitle": true,
+   "p": 18,
+   "box": [
+    55,
+    128,
+    532,
+    720
+   ]
+  },
+  "q17": {
+   "kind": "source-text",
+   "label": "Section C",
+   "title": "Question 17: the email and the registration form",
+   "ownTitle": true,
+   "p": 22,
+   "box": [
+    76,
+    120,
+    544,
+    720
+   ]
+  },
+  "q18b": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Question 18 (b): the picture",
+   "ownTitle": true,
+   "p": 23,
+   "box": [
+    210,
+    272,
+    380,
+    368
+   ]
+  },
+  "q18c": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Question 18 (c): the pictures",
+   "ownTitle": true,
+   "p": 23,
+   "box": [
+    195,
+    392,
+    404,
+    497
+   ]
+  },
+  "q18d": {
+   "kind": "source-illustration",
+   "label": "Section C",
+   "title": "Question 18 (d): the map",
+   "ownTitle": true,
+   "p": 23,
+   "box": [
+    226,
+    540,
+    368,
+    616
+   ]
+  }
+ },
+ "cards": [
+  {
+   "q": 9,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Match each sentence with the person that might say it. One example is given."
+   ],
+   "source": "q9",
+   "topic": "0-6",
+   "marks": 20,
+   "schemePage": 7,
+   "matching": "E D F A C (ESEMPIO) B",
+   "rows": [
+    {
+     "t": "match",
+     "s": "Ecco il suo caffè.",
+     "v": "E",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Il treno per Roma parte alle 11.45.",
+     "v": "D",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Non si attraversa con il semaforo rosso!",
+     "v": "F",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "I compiti di matematica di oggi sono a pagina 48.",
+     "v": "A",
+     "m": 4
+    },
+    {
+     "t": "match",
+     "s": "Ahi, che mal di denti!",
+     "v": "B",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+   "question": [
+    "Il cibo in Italia è importante.",
+    "(paragrafo 1)"
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "source": "q10",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Vero",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+   "question": [
+    "Giuseppe all’inizio voleva andare in Nord America.",
+    "(paragrafo 2)"
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "source": "q10",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Vero",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+   "question": [
+    "Giuseppe parlava molto bene l’inglese.",
+    "(paragrafo 3)"
+   ],
+   "choices": [
+    "Vero",
+    "Falso"
+   ],
+   "source": "q10",
+   "topic": "0-5",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Falso",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following article. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN.",
+   "question": [
+    "In quale città apre il primo negozio di Fish & Chips?",
+    "(paragrafo 4)"
+   ],
+   "source": "q10",
+   "topic": "0-5",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 4,
+     "options": [
+      "Dublino",
+      "Brunswick street/Pearse Street"
+     ],
+     "optionMarks": [
+      4,
+      2
+     ],
+     "optionOf": [
+      null,
+      0
+     ],
+     "schemeNote": [
+      "- Brunswick street/Pearse Street = 2 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "The following signs can be seen in the city centre. Match each picture with the right sign in the table below as in the example (3-D)"
+   ],
+   "source": "q11",
+   "topic": "0-6",
+   "marks": 21,
+   "schemePage": 7,
+   "matching": "F E D (ESEMPIO) B H A C G",
+   "rows": [
+    {
+     "t": "match",
+     "s": "STAZIONE",
+     "v": "F",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Ufficio Postale",
+     "v": "E",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "POLIZIA",
+     "v": "B",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Fermata dell’autobus",
+     "v": "H",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "Informazioni Turistiche",
+     "v": "A",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "SUPERMERCATO",
+     "v": "C",
+     "m": 3
+    },
+    {
+     "t": "match",
+     "s": "AREA PEDONALE",
+     "v": "G",
+     "m": 3
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following messages exchanged between Carla and her friend Isabella and answer the questions in ENGLISH.",
+   "question": [
+    "What is wrong with Isabella?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 9,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any three of:",
+     "claim": 3,
+     "per": 3,
+     "options": [
+      "small/slight/pain/ache in stomach (1+2 marks)",
+      "fever",
+      "sore/hurt/right knee (1+2 marks)",
+      "she doesn’t feel well"
+     ],
+     "schemeNote": [
+      "(3+3+3)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following messages exchanged between Carla and her friend Isabella and answer the questions in ENGLISH.",
+   "question": [
+    "What happened to Isabella?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Running to catch/get",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "the bus",
+     "m": 1
+    },
+    {
+     "t": "point",
+     "v": "fell/tripped",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following messages exchanged between Carla and her friend Isabella and answer the questions in ENGLISH.",
+   "question": [
+    "Isabella was embarassed."
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "point",
+     "v": "True",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following messages exchanged between Carla and her friend Isabella and answer the questions in ENGLISH.",
+   "question": [
+    "Who helped Isabella?"
+   ],
+   "source": "q12",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 7,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 2,
+     "options": [
+      "Marco Rinaldi from 4th class/Quarta B",
+      [
+       "Marco Rinaldi from 4th class/Quarta B",
+       "Less than full answer"
+      ]
+     ],
+     "optionMarks": [
+      2,
+      1
+     ],
+     "optionOf": [
+      null,
+      0
+     ],
+     "schemeNote": [
+      "- Less than full answer = 1 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+   "question": [
+    "What is the ideal length of time to visit San Marino?",
+    "(paragraph 1)"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 4,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 2,
+     "per": 2,
+     "options": [
+      "One weekend",
+      "A day trip"
+     ],
+     "schemeNote": [
+      "(2+2)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+   "question": [
+    "What does the article say about shopping in San Marino?",
+    "(paragraph 2)"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 3,
+     "options": [
+      "Many things in San Marino cost less/cheaper than in Italy",
+      "Many things in San Marino cost less/cheaper"
+     ],
+     "optionMarks": [
+      3,
+      1
+     ],
+     "optionOf": [
+      null,
+      0
+     ],
+     "schemeNote": [
+      "- Many things in San Marino cost less/cheaper = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+   "question": [
+    "San Marino is the third largest State in Europe.",
+    "(paragraph 3)"
+   ],
+   "choices": [
+    "True",
+    "False"
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "extra": [
+    "0-7"
+   ],
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "False",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+   "question": [
+    "Give four details about San Marino mentioned in paragraph 4."
+   ],
+   "source": "q13",
+   "topic": "0-4",
+   "marks": 8,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "label": "Any four of:",
+     "claim": 4,
+     "per": 2,
+     "options": [
+      "one can speak Italian",
+      "a lot/typical/Italian culture",
+      "Independent state",
+      "own television",
+      "own football championship",
+      "own national football team",
+      "own euros money",
+      "own stamps",
+      [
+       "one can speak Italian",
+       "Missing element"
+      ],
+      [
+       "a lot/typical/Italian culture",
+       "Missing element"
+      ],
+      [
+       "Independent state",
+       "Missing element"
+      ],
+      [
+       "own television",
+       "Missing element"
+      ],
+      [
+       "own football championship",
+       "Missing element"
+      ],
+      [
+       "own national football team",
+       "Missing element"
+      ],
+      [
+       "own euros money",
+       "Missing element"
+      ],
+      [
+       "own stamps",
+       "Missing element"
+      ]
+     ],
+     "optionMarks": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "optionOf": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "schemeNote": [
+      "(2+2+2+2)",
+      "2 marks for each full correct point.",
+      "- Missing element = 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e(i)"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+   "question": [
+    "Which of the following words, chosen from the article, is a feminine noun?"
+   ],
+   "choices": [
+    "la",
+    "storia",
+    "mondo",
+    "piccola"
+   ],
+   "source": "q13",
+   "topic": "1-0",
+   "extra": [
+    "0-4",
+    "0-7"
+   ],
+   "marks": 6,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Storia",
+     "m": 6
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "e(ii)"
+   ],
+   "kind": "question",
+   "stem": "Read the following article and answer the questions. Tick (✓) the correct box where boxes are given, otherwise write the answers in ENGLISH.",
+   "question": [
+    "Name one feminine noun in paragraph 4."
+   ],
+   "source": "q13",
+   "topic": "1-0",
+   "extra": [
+    "0-4"
+   ],
+   "marks": 8,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 1,
+     "per": 8,
+     "options": [
+      "Lingua/cultura/televisione/nazionale/versione",
+      [
+       "Lingua/cultura/televisione/nazionale/versione",
+       "if any additional material is added to the answer"
+      ]
+     ],
+     "optionMarks": [
+      8,
+      4
+     ],
+     "optionOf": [
+      null,
+      0
+     ],
+     "schemeNote": [
+      "- if any additional material is added to the answer = 4 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "a"
+   ],
+   "kind": "question",
+   "stem": "Read the following descriptions and answer the questions in ENGLISH.",
+   "question": [
+    "What do we know about Rita Levi Montalcini’s sister?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 12,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Twin sister",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "her name is Paola",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "very creative",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "artist",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "painter",
+     "m": 4
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Read the following descriptions and answer the questions in ENGLISH.",
+   "question": [
+    "Where did Rita emigrate to in 1938?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Belgium",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Read the following descriptions and answer the questions in ENGLISH.",
+   "question": [
+    "What did Rita win the Nobel Prize for?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Medicine",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Read the following descriptions and answer the questions in ENGLISH.",
+   "question": [
+    "When was Luca Parmitano born?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 3,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "anyN",
+     "claim": 3,
+     "per": 1,
+     "options": [
+      "27",
+      "September",
+      "1976"
+     ],
+     "schemeNote": [
+      "27 September 1976",
+      "(1+1+1)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "e"
+   ],
+   "kind": "question",
+   "stem": "Read the following descriptions and answer the questions in ENGLISH.",
+   "question": [
+    "Where did he go to university?"
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "marks": 2,
+   "schemePage": 8,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Naples",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 14,
+   "parts": [
+    "f(i)",
+    "f(ii)"
+   ],
+   "kind": "question",
+   "stem": "Read the following descriptions and answer the questions in ENGLISH.",
+   "question": [
+    "Name another well-known Italian person that you have heard of.",
+    "Explain why this person is well-known."
+   ],
+   "source": "q14",
+   "topic": "0-4",
+   "extra": [
+    "2-0"
+   ],
+   "marks": 4,
+   "schemePage": 8,
+   "joinReason": "(ii) asks why the person (i) names is well known, so it cannot be read on its own; the scheme’s marks for each part stay apart.",
+   "rows": [
+    {
+     "t": "point",
+     "v": "i) Name of person or group of Italian nationality only",
+     "m": 2
+    },
+    {
+     "t": "point",
+     "v": "ii) Explanation of what that person or group is well known for",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 15,
+   "parts": [],
+   "kind": "question",
+   "question": [
+    "Read the following tweets where young pupils talk about their idols. Write the correct name of the person in the space provided. One example is given."
+   ],
+   "source": "q15",
+   "topic": "0-4",
+   "extra": [
+    "0-6"
+   ],
+   "marks": 10,
+   "schemePage": 9,
+   "matching": "Samir Agnese Maya Tiziano Teresa",
+   "rows": [
+    {
+     "t": "match",
+     "s": "Who goes swimming six times per week?",
+     "v": "Samir",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Who received a red helmet for his birthday?",
+     "v": "Agnese",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Who is passionate about tennis?",
+     "v": "Maya",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Who loves dancing?",
+     "v": "Tiziano",
+     "m": 2
+    },
+    {
+     "t": "match",
+     "s": "Who does not like playing sport?",
+     "v": "Teresa",
+     "m": 2
+    }
+   ]
+  },
+  {
+   "q": 16,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h"
+   ],
+   "kind": "rubric",
+   "question": [
+    "Write to your pen pal about the planned class trip to Italy. Answer the following questions in ITALIAN.",
+    "(Write a total of approximately 200 words)",
+    "Scrivi i tuoi dettagli personali (nome, età, personalità, famiglia ecc.).",
+    "Descrivi la tua scuola.",
+    "Quale città visiterai in Italia insieme alla tua classe? Perché questa città?",
+    "Per quanto tempo starai in Italia con la tua classe? (una settimana, ecc.)",
+    "Preferisci stare con una famiglia o in un albergo? Perché?",
+    "Qual è il tuo cibo italiano preferito? (pasta, ecc.)",
+    "Hai mai visitato l’Italia o un altro Paese?",
+    "Ti piace studiare l’italiano? Perché?"
+   ],
+   "topic": "0-10",
+   "marks": 46,
+   "schemePage": 10,
+   "joinReason": "One letter marked as one: a content mark for each of the eight questions and one expression mark for the whole letter, which the scheme places on its smaller scale when content adds to 16 or less.",
+   "notes": [
+    "Maximum marks available for Content: (8 x 4 marks) = 32 marks",
+    "Maximum marks available for Expression: 14 marks",
+    "Content: award marks for the communication of the point to be made.",
+    "Each individual point needs to be fully expressed to get full marks.",
+    "Repetition of phrases may impact marks for content",
+    "Producing lists of vocabulary may impact marks for content",
+    "Points must be fully developed to be awarded full marks",
+    "Where a candidate uses relevant sentence / phrase without manipulation from Reading or Writing section, this will impact the mark for content.",
+    "Expression: Award marks for the overall expression the candidate demonstrates across all 8 points."
+   ],
+   "practice": [
+    "Our practice note: one card for the whole letter. Give each of the eight questions its content mark first, 0 to 4. Then place the whole letter in one expression band. If your content marks add to 16 or less, the scheme places expression on its smaller scale, out of 7."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "Scrivi i tuoi dettagli personali (nome, età, personalità, famiglia ecc.).",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": [
+        "Extremely Good to Excellent: extremely good",
+        "to excellent communication and development",
+        "of point"
+       ],
+       "range": "4"
+      },
+      {
+       "label": [
+        "Good to Very Good: good to very good",
+        "communication and development of point"
+       ],
+       "range": "3"
+      },
+      {
+       "label": "Limited: some content conveyed",
+       "range": "2"
+      },
+      {
+       "label": "Basic: very little content conveyed",
+       "range": "1"
+      },
+      {
+       "label": [
+        "No message",
+        "communicated/inadequate/incomprehensible",
+        "to Italian monoglot"
+       ],
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "Descrivi la tua scuola.",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": [
+        "Extremely Good to Excellent: extremely good",
+        "to excellent communication and development",
+        "of point"
+       ],
+       "range": "4"
+      },
+      {
+       "label": [
+        "Good to Very Good: good to very good",
+        "communication and development of point"
+       ],
+       "range": "3"
+      },
+      {
+       "label": "Limited: some content conveyed",
+       "range": "2"
+      },
+      {
+       "label": "Basic: very little content conveyed",
+       "range": "1"
+      },
+      {
+       "label": [
+        "No message",
+        "communicated/inadequate/incomprehensible",
+        "to Italian monoglot"
+       ],
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "Quale città visiterai in Italia insieme alla tua classe? Perché questa città?",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": [
+        "Extremely Good to Excellent: extremely good",
+        "to excellent communication and development",
+        "of point"
+       ],
+       "range": "4"
+      },
+      {
+       "label": [
+        "Good to Very Good: good to very good",
+        "communication and development of point"
+       ],
+       "range": "3"
+      },
+      {
+       "label": "Limited: some content conveyed",
+       "range": "2"
+      },
+      {
+       "label": "Basic: very little content conveyed",
+       "range": "1"
+      },
+      {
+       "label": [
+        "No message",
+        "communicated/inadequate/incomprehensible",
+        "to Italian monoglot"
+       ],
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "Per quanto tempo starai in Italia con la tua classe? (una settimana, ecc.)",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": [
+        "Extremely Good to Excellent: extremely good",
+        "to excellent communication and development",
+        "of point"
+       ],
+       "range": "4"
+      },
+      {
+       "label": [
+        "Good to Very Good: good to very good",
+        "communication and development of point"
+       ],
+       "range": "3"
+      },
+      {
+       "label": "Limited: some content conveyed",
+       "range": "2"
+      },
+      {
+       "label": "Basic: very little content conveyed",
+       "range": "1"
+      },
+      {
+       "label": [
+        "No message",
+        "communicated/inadequate/incomprehensible",
+        "to Italian monoglot"
+       ],
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "Preferisci stare con una famiglia o in un albergo? Perché?",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": [
+        "Extremely Good to Excellent: extremely good",
+        "to excellent communication and development",
+        "of point"
+       ],
+       "range": "4"
+      },
+      {
+       "label": [
+        "Good to Very Good: good to very good",
+        "communication and development of point"
+       ],
+       "range": "3"
+      },
+      {
+       "label": "Limited: some content conveyed",
+       "range": "2"
+      },
+      {
+       "label": "Basic: very little content conveyed",
+       "range": "1"
+      },
+      {
+       "label": [
+        "No message",
+        "communicated/inadequate/incomprehensible",
+        "to Italian monoglot"
+       ],
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "label": "Qual è il tuo cibo italiano preferito? (pasta, ecc.)",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": [
+        "Extremely Good to Excellent: extremely good",
+        "to excellent communication and development",
+        "of point"
+       ],
+       "range": "4"
+      },
+      {
+       "label": [
+        "Good to Very Good: good to very good",
+        "communication and development of point"
+       ],
+       "range": "3"
+      },
+      {
+       "label": "Limited: some content conveyed",
+       "range": "2"
+      },
+      {
+       "label": "Basic: very little content conveyed",
+       "range": "1"
+      },
+      {
+       "label": [
+        "No message",
+        "communicated/inadequate/incomprehensible",
+        "to Italian monoglot"
+       ],
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p7",
+     "label": "Hai mai visitato l’Italia o un altro Paese?",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": [
+        "Extremely Good to Excellent: extremely good",
+        "to excellent communication and development",
+        "of point"
+       ],
+       "range": "4"
+      },
+      {
+       "label": [
+        "Good to Very Good: good to very good",
+        "communication and development of point"
+       ],
+       "range": "3"
+      },
+      {
+       "label": "Limited: some content conveyed",
+       "range": "2"
+      },
+      {
+       "label": "Basic: very little content conveyed",
+       "range": "1"
+      },
+      {
+       "label": [
+        "No message",
+        "communicated/inadequate/incomprehensible",
+        "to Italian monoglot"
+       ],
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "p8",
+     "label": "Ti piace studiare l’italiano? Perché?",
+     "labelFrom": "paper",
+     "max": 4,
+     "bands": [
+      {
+       "label": [
+        "Extremely Good to Excellent: extremely good",
+        "to excellent communication and development",
+        "of point"
+       ],
+       "range": "4"
+      },
+      {
+       "label": [
+        "Good to Very Good: good to very good",
+        "communication and development of point"
+       ],
+       "range": "3"
+      },
+      {
+       "label": "Limited: some content conveyed",
+       "range": "2"
+      },
+      {
+       "label": "Basic: very little content conveyed",
+       "range": "1"
+      },
+      {
+       "label": [
+        "No message",
+        "communicated/inadequate/incomprehensible",
+        "to Italian monoglot"
+       ],
+       "range": "0"
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 14,
+     "bands": [
+      {
+       "label": "Extremely Good - Excellent",
+       "range": "10-14",
+       "guidance": [
+        "Extremely good to excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+        "Few/very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+        "Few/very few grammatical errors/spelling mistakes",
+        "Basic grammatical rules must be respected throughout",
+        "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation",
+        "Produces more than lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Good to Very Good",
+       "range": "7-9",
+       "guidance": [
+        "Good to very good vocabulary",
+        "Good development of point",
+        "Verbs and tenses sometimes wrong",
+        "Some grammatical/spelling mistakes",
+        "Can produce some lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Fair",
+       "range": "4-6",
+       "guidance": [
+        "Limited vocabulary",
+        "Limited development of point",
+        "Verbs and tenses often incorrect",
+        "Many grammatical/spelling mistakes",
+        "Produces lists of vocabulary"
+       ]
+      },
+      {
+       "label": "Poor",
+       "range": "1-3",
+       "guidance": [
+        "Poor vocabulary",
+        "Possible to extract some meaning"
+       ]
+      },
+      {
+       "label": "Incomprehensible, nothing communicated",
+       "range": "0",
+       "guidance": []
+      }
+     ],
+     "lower": {
+      "label": "Content mark ≤ 16",
+      "rule": "Content mark ≤ 16",
+      "max": 7,
+      "bands": [
+       {
+        "label": "Extremely Good - Excellent",
+        "range": "6-7",
+        "guidance": [
+         "Extremely good to excellent level of vocabulary, possibly including idiomatic Italian, demonstrates a variety and range of vocabulary in expression.",
+         "Few/very few mistakes in verbs and tenses, demonstrates a variety of tenses",
+         "Few/very few grammatical errors/spelling mistakes",
+         "Basic grammatical rules must be respected throughout",
+         "Extremely good to excellent use of other elements e.g. adjectives, adverbs, prepositions, negation",
+         "Produces more than lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Good to Very Good",
+        "range": "4-5",
+        "guidance": [
+         "Good to very good vocabulary",
+         "Good development of point",
+         "Verbs and tenses sometimes wrong",
+         "Some grammatical/spelling mistakes",
+         "Can produce some lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Fair",
+        "range": "2-3",
+        "guidance": [
+         "Limited vocabulary",
+         "Limited development of point",
+         "Verbs and tenses often incorrect",
+         "Many grammatical/spelling mistakes",
+         "Produces lists of vocabulary"
+        ]
+       },
+       {
+        "label": "Poor",
+        "range": "1",
+        "guidance": [
+         "Poor vocabulary",
+         "Possible to extract some meaning"
+        ]
+       },
+       {
+        "label": "Incomprehensible, nothing communicated",
+        "range": "0",
+        "guidance": []
+       }
+      ],
+      "contentCriteria": [
+       "p1",
+       "p2",
+       "p3",
+       "p4",
+       "p5",
+       "p6",
+       "p7",
+       "p8"
+      ],
+      "contentAtMost": 16
+     }
+    }
+   ]
+  },
+  {
+   "q": 17,
+   "parts": [],
+   "kind": "rubric",
+   "question": [
+    "Read the following email application sent to an Italian agency who organises students’ summer exchange holidays in Ireland and fill in the candidate registration form in ITALIAN."
+   ],
+   "source": "q17",
+   "topic": "0-11",
+   "marks": 19,
+   "schemePage": 12,
+   "notes": [
+    "Maximum marks available for Content: 15 marks",
+    "Maximum marks available for Expression: 4 marks",
+    "Award marks for the overall expression the candidate demonstrates across final 2 points."
+   ],
+   "practice": [
+    "Our practice note: one card for the whole form. Give each field the marks the scheme prints for its answer, or 0. The reason for taking part earns 2 for a full explanation, 1 if an element or the verb is missing. Then place the last two fields, the reason and the future job, in one expression band. If those two fields earn 2 or less, the scheme places expression on its smaller scale, out of 2."
+   ],
+   "criteria": [
+    {
+     "id": "p1",
+     "label": "Nome",
+     "max": 3,
+     "bands": [
+      {
+       "label": "Nome: Roberto",
+       "range": "3"
+      }
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "Cognome",
+     "max": 3,
+     "bands": [
+      {
+       "label": "Cognome: Bianchi",
+       "range": "3"
+      }
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "Luogo di nascita",
+     "max": 1,
+     "bands": [
+      {
+       "label": "Luogo di nascita: Imola/Italia",
+       "range": "1"
+      }
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "Data di nascita",
+     "max": 1,
+     "bands": [
+      {
+       "label": "Data di nascita: 10/09/04",
+       "range": "1"
+      }
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "Città di residenza",
+     "max": 1,
+     "bands": [
+      {
+       "label": "Città di residenza: Genova",
+       "range": "1"
+      }
+     ]
+    },
+    {
+     "id": "p6",
+     "label": "Nome della madre",
+     "max": 1,
+     "bands": [
+      {
+       "label": "Nome della madre: Giovanna",
+       "range": "1"
+      }
+     ]
+    },
+    {
+     "id": "p7",
+     "label": "Numero di fratelli",
+     "max": 1,
+     "bands": [
+      {
+       "label": "Numero di fratelli: 2",
+       "range": "1"
+      }
+     ]
+    },
+    {
+     "id": "p8",
+     "label": "Perché vuole partecipare a questa esperienza",
+     "max": 2,
+     "guidance": [
+      "In the following point, full explanation of point needed for full 2 marks."
+     ],
+     "bands": [
+      {
+       "label": "Adorare / Amare / Piacere +",
+       "range": "2",
+       "guidance": [
+        "l’Irlanda",
+        "le tradizioni",
+        "la musica",
+        "la letteratura"
+       ]
+      },
+      {
+       "label": "Missing element / verb",
+       "range": "1"
+      }
+     ]
+    },
+    {
+     "id": "p9",
+     "label": "Professione futura",
+     "max": 2,
+     "bands": [
+      {
+       "label": "Fare l’attore",
+       "range": "2"
+      }
+     ]
+    },
+    {
+     "id": "expression",
+     "label": "Expression",
+     "max": 4,
+     "bands": [
+      {
+       "label": "Very Good",
+       "range": "4"
+      },
+      {
+       "label": "Good",
+       "range": "2"
+      },
+      {
+       "label": "Poor",
+       "range": "1"
+      }
+     ],
+     "lower": {
+      "label": "Content mark ≤ 2",
+      "rule": "Content mark ≤ 2",
+      "max": 2,
+      "bands": [
+       {
+        "label": "Good",
+        "range": "2"
+       },
+       {
+        "label": "Poor",
+        "range": "1"
+       }
+      ],
+      "contentCriteria": [
+       "p8",
+       "p9"
+      ],
+      "contentAtMost": 2
+     }
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "b"
+   ],
+   "kind": "question",
+   "stem": "Look at the pictures and complete the sentences. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given. (The same answer cannot be written twice).",
+   "question": [
+    "Domani Carolina va_________________________________________."
+   ],
+   "source": "q18b",
+   "topic": "1-0",
+   "extra": [
+    "0-9"
+   ],
+   "marks": 6,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "v": "Al supermercato",
+     "m": 6,
+     "schemeNote": [
+      "equivalent correct answer will be accepted.",
+      "Note: the same answer cannot be given twice."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "c"
+   ],
+   "kind": "question",
+   "stem": "Look at the pictures and complete the sentences. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given. (The same answer cannot be written twice).",
+   "question": [
+    "Eric è andato ________________________________________ il mese scorso."
+   ],
+   "source": "q18c",
+   "topic": "1-0",
+   "extra": [
+    "0-9"
+   ],
+   "marks": 6,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "v": "a Roma",
+     "m": 6,
+     "schemeNote": [
+      "equivalent correct answer will be accepted.",
+      "Note: the same answer cannot be given twice."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 18,
+   "parts": [
+    "d"
+   ],
+   "kind": "question",
+   "stem": "Look at the pictures and complete the sentences. Tick (✓) the correct box where boxes are given, otherwise write the answer in ITALIAN. One example is given. (The same answer cannot be written twice).",
+   "question": [
+    [
+     "La classe andrà",
+     "_____________",
+     "l’anno prossimo."
+    ]
+   ],
+   "choices": [
+    "a Italia",
+    "in Italia",
+    "su Italia"
+   ],
+   "source": "q18d",
+   "topic": "1-0",
+   "extra": [
+    "0-9",
+    "0-7"
+   ],
+   "marks": 3,
+   "schemePage": 13,
+   "rows": [
+    {
+     "t": "point",
+     "v": "in Italia",
+     "m": 3
+    }
+   ]
+  }
+ ]
+}

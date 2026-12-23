@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  *
  * The real Command-Word Reflex (components/CommandWordReflex), signed out.
- * "My Subjects" shows the sample student's seven and "All Subjects" the lot;
+ * "My Subjects" shows the sample student's two subjects and "All Subjects" the lot;
  * Biology and Mathematics are open in both, the rest locked. Progress runs
  * through ProgressProvider, which idles without an account.
  */

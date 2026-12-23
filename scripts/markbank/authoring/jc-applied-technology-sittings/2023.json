@@ -1,0 +1,2224 @@
+{
+ "year": 2023,
+ "_note": "2023 Common Level: 3 questions, 44 printed parts, 120 marks (Q1 45, Q2 45, Q3 30). Scheme page = paper page + 1. Q1(b)(ii)-(iii) and Q2(c)(iii)-(iv) are joined: (iii) makes the front panel from 'your selected material' and (iv) uses 'your answer from the previous question'.",
+ "stems": {
+  "q1": [
+   "Lego™ is one of the most successful toy manufacturing companies in the world."
+  ],
+  "q1b": [
+   "A student design for a toy articulated truck (tractor and trailer) is shown.",
+   "The tractor unit is powered using two gearbox motors and has two LEDs for headlights."
+  ],
+  "q1d": [
+   "A view of one of the LED truck headlights is shown."
+  ],
+  "q2": [
+   "Modern movie production uses a wide variety of technologies in producing and distributing the film."
+  ],
+  "q2b": [
+   "A camera dolly for a smart phone is shown.",
+   "A phone is secured by the clamp on the slider.",
+   "Using a DPDT switch and lead screw mechanism the slider can be moved to the left or right while the phone is recording."
+  ],
+  "q2c": [
+   "The dolly movement is produced by a gearbox motor which drives the mechanism shown."
+  ],
+  "q3": [
+   "In 2011, a tsunami (tidal wave) caused severe damage to the Fukushima nuclear power plant in Japan.",
+   "Since then a number of robotic machines have been used as part of the clean-up operation in the nuclear plant."
+  ],
+  "q3b": [
+   "A gripper for a robot arm is shown.",
+   "The gripper opens and closes mechanically using a parallel linkage mechanism driven by a number of gears."
+  ]
+ },
+ "stemPictures": {
+  "q1b": "1b",
+  "q1d": "1d",
+  "q2b": "2b",
+  "q2c": "2c",
+  "q3b": "3b"
+ },
+ "columnX": {
+  "11": 300,
+  "15": 240
+ },
+ "tickGrids": {
+  "7": {
+   "mark": "tick",
+   "rows": [
+    [
+     208,
+     229
+    ]
+   ],
+   "cols": {
+    "Short Leg": [
+     201,
+     305
+    ],
+    "Long Leg": [
+     309,
+     412
+    ]
+   }
+  }
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 45,
+   "sources": {
+    "1a": {
+     "p": 3,
+     "box": [
+      360,
+      56,
+      532,
+      170
+     ],
+     "title": "Lego toy truck"
+    },
+    "1a-ii": {
+     "p": 3,
+     "box": [
+      356,
+      296,
+      543,
+      412
+     ],
+     "title": "Lego bricks"
+    },
+    "1a-iii": {
+     "p": 3,
+     "box": [
+      364,
+      436,
+      543,
+      584
+     ],
+     "title": "Automated manufacturing"
+    },
+    "1a-iv": {
+     "p": 3,
+     "box": [
+      364,
+      611,
+      542,
+      746
+     ],
+     "title": "Recycled plastic"
+    },
+    "1b-i": {
+     "p": 4,
+     "box": [
+      327,
+      54,
+      547,
+      237
+     ],
+     "title": "Wooden toy"
+    },
+    "1b": {
+     "p": 4,
+     "box": [
+      266,
+      243,
+      549,
+      422
+     ],
+     "title": "Student design for a toy articulated truck",
+     "h": [
+      [
+       264,
+       378,
+       380,
+       409
+      ]
+     ]
+    },
+    "1b-iii": {
+     "p": 4,
+     "box": [
+      58,
+      480,
+      187,
+      744
+     ],
+     "title": "Front panel"
+    },
+    "1c-i": {
+     "p": 5,
+     "box": [
+      51,
+      148,
+      249,
+      309
+     ],
+     "title": "Tractor unit, with the direction of the elevation"
+    },
+    "1c-ii": {
+     "p": 5,
+     "box": [
+      318,
+      329,
+      544,
+      522
+     ],
+     "title": "Chassis"
+    },
+    "1c-iii": {
+     "p": 5,
+     "box": [
+      376,
+      557,
+      541,
+      744
+     ],
+     "title": "Spray booth"
+    },
+    "1d": {
+     "p": 6,
+     "box": [
+      470,
+      54,
+      530,
+      234
+     ],
+     "title": "LED headlight"
+    },
+    "1d-iii": {
+     "p": 6,
+     "box": [
+      406,
+      248,
+      536,
+      397
+     ],
+     "title": "LED clip"
+    },
+    "1d-iv": {
+     "p": 6,
+     "box": [
+      316,
+      394,
+      544,
+      609
+     ],
+     "title": "Underside of the tractor unit",
+     "h": [
+      [
+       286,
+       405,
+       345,
+       468
+      ]
+     ]
+    },
+    "1e-i": {
+     "p": 7,
+     "box": [
+      288,
+      60,
+      544,
+      217
+     ],
+     "title": "Wheel drive assembly"
+    },
+    "1e-ii": {
+     "p": 7,
+     "box": [
+      310,
+      221,
+      544,
+      414
+     ],
+     "title": "Plastic disc",
+     "h": [
+      [
+       308,
+       277,
+       321,
+       293
+      ]
+     ]
+    },
+    "1e-iii": {
+     "p": 7,
+     "box": [
+      333,
+      429,
+      541,
+      633
+     ],
+     "title": "Pneumatic tyres"
+    },
+    "1e-iv": {
+     "p": 7,
+     "box": [
+      332,
+      640,
+      542,
+      748
+     ],
+     "title": "Commercial truck"
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 45,
+   "sources": {
+    "2a": {
+     "p": 8,
+     "box": [
+      336,
+      52,
+      543,
+      210
+     ],
+     "title": "Movie production"
+    },
+    "2a-ii": {
+     "p": 8,
+     "box": [
+      356,
+      327,
+      558,
+      530
+     ],
+     "title": "Camera dolly"
+    },
+    "2a-iii": {
+     "p": 8,
+     "box": [
+      319,
+      552,
+      543,
+      749
+     ],
+     "title": "Overhead trussed camera dolly"
+    },
+    "2b": {
+     "p": 9,
+     "box": [
+      82,
+      54,
+      544,
+      286
+     ],
+     "title": "Camera dolly for a smart phone",
+     "h": [
+      [
+       86,
+       224,
+       343,
+       268
+      ],
+      [
+       86,
+       268,
+       421,
+       284
+      ]
+     ]
+    },
+    "2b-ii": {
+     "p": 9,
+     "box": [
+      408,
+      402,
+      541,
+      530
+     ],
+     "title": "Plastic base"
+    },
+    "2b-iii": {
+     "p": 9,
+     "box": [
+      426,
+      650,
+      542,
+      745
+     ],
+     "title": "Cover of the motor housing"
+    },
+    "2c": {
+     "p": 10,
+     "box": [
+      267,
+      42,
+      542,
+      291
+     ],
+     "title": "Gearbox motor and mechanism"
+    },
+    "2c-iv": {
+     "p": 10,
+     "box": [
+      266,
+      471,
+      543,
+      694
+     ],
+     "title": "Slider, fixed nut and lead screw",
+     "h": [
+      [
+       265,
+       583,
+       276,
+       695
+      ]
+     ]
+    },
+    "2d": {
+     "p": 11,
+     "box": [
+      59,
+      163,
+      299,
+      352
+     ],
+     "title": "Housing cover in 3D"
+    },
+    "2e": {
+     "p": 12,
+     "box": [
+      338,
+      52,
+      543,
+      377
+     ],
+     "title": "Slider with cam and fence"
+    },
+    "2e-iii": {
+     "p": 12,
+     "box": [
+      111,
+      463,
+      543,
+      747
+     ],
+     "title": "The incomplete control circuit"
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 30,
+   "sources": {
+    "3a": {
+     "p": 13,
+     "box": [
+      366,
+      64,
+      543,
+      200
+     ],
+     "title": "Robot at the clean-up"
+    },
+    "3a-iii": {
+     "p": 14,
+     "box": [
+      421,
+      63,
+      539,
+      244
+     ],
+     "title": "Robotic exoskeleton"
+    },
+    "3a-iv": {
+     "p": 14,
+     "box": [
+      417,
+      328,
+      543,
+      499
+     ],
+     "title": "Assembly line robot"
+    },
+    "3b": {
+     "p": 15,
+     "box": [
+      224,
+      52,
+      551,
+      256
+     ],
+     "title": "Robot arm gripper"
+    },
+    "3b-ii": {
+     "p": 15,
+     "box": [
+      302,
+      357,
+      551,
+      547
+     ],
+     "title": "Gear train",
+     "h": [
+      [
+       476,
+       506,
+       489,
+       548
+      ]
+     ]
+    },
+    "3b-iii": {
+     "p": 15,
+     "box": [
+      386,
+      583,
+      544,
+      739
+     ],
+     "title": "Locking nut"
+    },
+    "3c": {
+     "p": 16,
+     "box": [
+      73,
+      76,
+      561,
+      374
+     ],
+     "title": "Gripper jaws, open and closed",
+     "h": [
+      [
+       86,
+       288,
+       279,
+       302
+      ],
+      [
+       115,
+       303,
+       293,
+       317
+      ],
+      [
+       115,
+       317,
+       330,
+       331
+      ],
+      [
+       115,
+       332,
+       327,
+       346
+      ],
+      [
+       115,
+       347,
+       344,
+       361
+      ],
+      [
+       115,
+       361,
+       319,
+       375
+      ]
+     ]
+    },
+    "3c-ii": {
+     "p": 16,
+     "box": [
+      446,
+      530,
+      519,
+      639
+     ],
+     "title": "Bench drill"
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-applied-technology-3-6",
+   "concept": "lego-popular-features",
+   "about": "Two features that make Lego products popular toys.",
+   "stem": [
+    "q1"
+   ],
+   "text": [
+    "Name two features of Lego products which make them popular toys."
+   ],
+   "sources": [
+    "1a"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Feature",
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "Easy to connect parts (snap together)",
+       "encourages creativity",
+       "possible to make many models from 1 kit",
+       "educational",
+       "spatial awareness",
+       "durable plastic parts",
+       "colourful",
+       "strong",
+       "lightweight",
+       "precise",
+       "reusable"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-applied-technology-1-9",
+   "concept": "thermoplastic-meaning",
+   "about": "What the term thermoplastic means.",
+   "stem": [
+    "q1"
+   ],
+   "text": [
+    "Lego bricks are made from ABS thermoplastic.",
+    "Explain the term thermoplastic."
+   ],
+   "sources": [
+    "1a-ii"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Plastic can be reshaped",
+     "marks": 1,
+     "contextNote": [
+      "(reformed by heat /repeatedly)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "by heating",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-applied-technology-1-6",
+   "concept": "automation-advantage",
+   "about": "An advantage of automated manufacturing.",
+   "stem": [
+    "q1"
+   ],
+   "text": [
+    "Many Lego products are manufactured using automated systems.",
+    "State one advantage of the use of automation in this type of industry."
+   ],
+   "sources": [
+    "1a-iii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Manufacture of large numbers of same part ( to same standard)",
+       "safety ref.",
+       "non stop production (no breaks)"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "a-iv"
+   ],
+   "topic": "jc-applied-technology-3-5",
+   "concept": "recycled-plastic-reason",
+   "about": "Why using recycled plastic matters.",
+   "stem": [
+    "q1"
+   ],
+   "text": [
+    "Lego use a percentage of recycled plastic as raw material.",
+    "State one reason why this is important."
+   ],
+   "sources": [
+    "1a-iv"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Environmentally friendly",
+       "Lowers cost",
+       "sustainable"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    4
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-i"
+   ],
+   "topic": "jc-applied-technology-1-9",
+   "concept": "wood-for-toys",
+   "about": "Two advantages of wood for making toys.",
+   "text": [
+    "State two advantages of using wood as a raw material for toy making."
+   ],
+   "sources": [
+    "1b-i"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Renewable (sustainable) material",
+       "low cost material",
+       "Easy to work",
+       "attractive finish",
+       "non-toxic",
+       "durable",
+       "natural",
+       "can be customised"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b-ii",
+    "b-iii"
+   ],
+   "topic": "jc-applied-technology-1-10",
+   "concept": "making-front-panel",
+   "about": "Choosing a board for the front panel, and making the panel.",
+   "stem": [
+    "q1b"
+   ],
+   "text": [
+    "(ii) Name a suitable manufactured board from which to make the front panel.",
+    "(iii) Using notes and sketches, describe how you would make the front panel from a square piece of your selected material.",
+    "Name any tools and machines used."
+   ],
+   "sources": [
+    "1b",
+    "1b-iii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Manuf board",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "MDF",
+       "Plywood"
+      ]
+     },
+     "contextNote": [
+      "(Chipboard = 0)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Sketch",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2 x appropriate tools/machines named",
+     "marks": 2,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "1 process described",
+     "marks": 1,
+     "contextNote": [
+      "(Alt: 2 process 2 x 2mks & 1 tool 1 mk)"
+     ]
+    }
+   ],
+   "schemePages": [
+    5
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-applied-technology-2-9",
+   "concept": "tractor-elevation",
+   "about": "Sketching an elevation of the tractor unit.",
+   "text": [
+    "In the space opposite sketch a well proportioned elevation of the tractor unit viewed in the direction of the arrow shown below."
+   ],
+   "sources": [
+    "1c-i"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Body of model shown correctly in elevation",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "2 wheels shown correctly in given elevation",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Parts in proportion",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-applied-technology-1-10",
+   "concept": "preparing-wood-for-lacquer",
+   "about": "Preparing wood before a clear lacquer.",
+   "text": [
+    "The chassis of the tractor unit was finished with a clear lacquer.",
+    "Describe the process necessary to prepare the wood before applying the lacquer."
+   ],
+   "sources": [
+    "1c-ii"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "sanding (paper / block / sander)",
+     "marks": 1,
+     "contextNote": [
+      "(steel wool / file = 0)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Dust removal, white spirit",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c-iii"
+   ],
+   "topic": "jc-applied-technology-1-11",
+   "concept": "spray-booth",
+   "about": "Why to spray in a spray booth, and one other precaution.",
+   "text": [
+    "The lacquer is to be applied using an aerosol spray can.",
+    "Explain why a spray booth should be used when carrying out this process.",
+    "Name one other precaution which should be taken for this process."
+   ],
+   "sources": [
+    "1c-iii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason for using a spray booth",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "fumes removed safely",
+       "Contain spray paint to local area"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Precaution",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Wear mask",
+       "no flames",
+       "turn on extractor"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    6
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-applied-technology-2-3",
+   "concept": "led-letters",
+   "about": "What the letters LED stand for.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "What do the letters LED stand for?"
+   ],
+   "sources": [
+    "1d"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "L: Light",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "E: Emitting",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "D: Diode",
+     "marks": 1
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-applied-technology-2-3",
+   "concept": "led-anode",
+   "about": "Which leg of an LED is the anode.",
+   "stem": [
+    "q1d"
+   ],
+   "text": [
+    "Place a tick (✓) in the appropriate box to indicate which leg of the LED is the anode (positive leg).",
+    "Short Leg",
+    "Long Leg"
+   ],
+   "sources": [
+    "1d"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Long Leg",
+     "marks": 1
+    }
+   ],
+   "choices": [
+    "Short Leg",
+    "Long Leg"
+   ],
+   "tick": {
+    "p": 7,
+    "says": [
+     "Long Leg"
+    ]
+   },
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-iii"
+   ],
+   "topic": "jc-applied-technology-1-9",
+   "concept": "led-clip",
+   "about": "Why to use an LED clip.",
+   "text": [
+    "Explain why it is best practice to use an LED clip when inserting an LED into the front panel of the truck."
+   ],
+   "sources": [
+    "1d-iii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Explain",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Prevent damage to LED",
+       "aesthetics",
+       "hold LED in place",
+       "looks good",
+       "prevent ‘short’ on metallic surface"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-iv"
+   ],
+   "topic": "jc-applied-technology-2-1",
+   "concept": "gear-ratio-meaning",
+   "about": "What a gear ratio of 100:1 means.",
+   "text": [
+    "The underside of the tractor unit is shown.",
+    "Two gearbox motors, each with a gear ratio of 100:1, power the tractor unit.",
+    "Explain what is meant by a gear ratio of 100:1."
+   ],
+   "sources": [
+    "1d-iv"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Explain",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "100 turns of motor = 1 turn of axle",
+       "wheel turns 100 times slower",
+       "VR (1:100 or 1/100)"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d-v"
+   ],
+   "topic": "jc-applied-technology-2-7",
+   "concept": "motors-need-gearboxes",
+   "about": "Why motors without gearboxes would not suit the truck.",
+   "text": [
+    "Explain why DC motors, without gearboxes, would not be suitable to power the truck."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Explain",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Wheels turn too fast",
+       "insufficient torque",
+       "vehicle will not move",
+       "control difficult"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    7
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "e-i"
+   ],
+   "topic": "jc-applied-technology-1-9",
+   "concept": "hexagonal-coupling",
+   "about": "Why the coupling has a hexagonal profile.",
+   "text": [
+    "A brass hexagonal coupling is used to connect the gearbox shaft to the wheel.",
+    "Explain why a hexagonal profile is used for this purpose."
+   ],
+   "sources": [
+    "1e-i"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Explain",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "enhanced grip on wheel/hub",
+       "no slippage",
+       "easy to remove wheel",
+       "positive drive"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "e-ii"
+   ],
+   "topic": "jc-applied-technology-1-9",
+   "concept": "plastic-disc",
+   "about": "Why a plastic disc sits between tractor and trailer.",
+   "text": [
+    "A plastic disc is used where the tractor and trailer units are connected.",
+    "Give one reason for using this plastic disc."
+   ],
+   "sources": [
+    "1e-ii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Reduce friction between trailer/tractor",
+       "allow trailer to move independently",
+       "Prevent wear on wood"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "e-iii"
+   ],
+   "topic": "jc-applied-technology-1-6",
+   "concept": "pneumatic-tyres",
+   "about": "What pneumatic means, and an advantage of pneumatic tyres.",
+   "text": [
+    "Wheels of commercial trucks use pneumatic tyres.",
+    "Explain the term pneumatic and give one advantage of using pneumatic tyres."
+   ],
+   "sources": [
+    "1e-iii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Pneumatic",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Air filled / inflated / powered",
+       "compressed air"
+      ]
+     }
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Air filled tyres allow smoother driving",
+       "better traction with surface",
+       "lighter than solid tyre"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "e-iv"
+   ],
+   "topic": "jc-applied-technology-1-2",
+   "concept": "many-wheels",
+   "about": "Why trucks have many wheels.",
+   "text": [
+    "State one reason why trucks have a large number of wheels."
+   ],
+   "sources": [
+    "1e-iv"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Distribute the load over large area & less pressure on road",
+       "grip"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    8
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-applied-technology-1-6",
+   "concept": "digital-movie-technology",
+   "about": "Two ways digital technology is used in making films.",
+   "stem": [
+    "q2"
+   ],
+   "text": [
+    "Describe two ways in which digital technologies are used in the movie industry."
+   ],
+   "sources": [
+    "2a"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Describe",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "digital capture (cameras)",
+       "digital manipulation of image (green screen)",
+       "special effects",
+       "CGI",
+       "movie released as digital image (mp4/AVI/DVD/on-line (streaming) )"
+      ]
+     },
+     "openList": true,
+     "contextNote": [
+      "Any valid digital output medium."
+     ]
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-applied-technology-1-1",
+   "concept": "camera-dolly-smooth",
+   "about": "A camera dolly feature for smooth movement.",
+   "stem": [
+    "q2"
+   ],
+   "text": [
+    "Camera dollies are used in movie production to provide a smooth movement over an uneven surface.",
+    "Suggest one design feature of a camera dolly which makes this possible."
+   ],
+   "sources": [
+    "2a-ii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Design feature",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Legs adjustable to make a level track",
+       "slow motorised movement",
+       "wheels on rails",
+       "‘Gimbal’ to stabilise camera",
+       "roller bearings"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-applied-technology-1-1",
+   "concept": "triangulated-truss",
+   "about": "Why a truss is triangulated.",
+   "stem": [
+    "q2"
+   ],
+   "text": [
+    "The image shows a ceiling mounted dolly.",
+    "The track is a triangulated-truss type structure.",
+    "Why is the truss triangulated?"
+   ],
+   "sources": [
+    "2a-iii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Triangles allow maximum strength for minimum weight / structure",
+       "Stronger",
+       "will not distort",
+       "rigid"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    9
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-i"
+   ],
+   "topic": "jc-applied-technology-1-9",
+   "concept": "dolly-hardwood",
+   "about": "A hardwood for the dolly, and one of its properties.",
+   "stem": [
+    "q2b"
+   ],
+   "text": [
+    "Name a suitable hardwood for the wooden parts of the dolly and state one property of your chosen hardwood."
+   ],
+   "sources": [
+    "2b"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Hardwood: Named",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Property: Appropriate property",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-ii"
+   ],
+   "topic": "jc-applied-technology-1-10",
+   "concept": "attaching-plastic-base",
+   "about": "Attaching the plastic base to the wooden sides.",
+   "stem": [
+    "q2b"
+   ],
+   "text": [
+    "In the space below, explain using notes and sketches, how the plastic base of the gearbox housing could be attached to the two wooden sides."
+   ],
+   "sources": [
+    "2b",
+    "2b-ii"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Sketched",
+     "marks": 2
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "1 appropriate method of attachment",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Drill & screw",
+       "drill & nail",
+       "glue",
+       "bracket"
+      ]
+     },
+     "contextNote": [
+      "(nail only =0)"
+     ]
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b-iii"
+   ],
+   "topic": "jc-applied-technology-1-1",
+   "concept": "shell-structures",
+   "about": "Everyday examples of shell structures.",
+   "text": [
+    "The cover of the motor housing is classed as a shell structure.",
+    "List two other examples of a shell structure in everyday use."
+   ],
+   "sources": [
+    "2b-iii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Example",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Egg carton",
+       "helmet",
+       "basin",
+       "bowl",
+       "bucket",
+       "plastic bottle",
+       "tin can",
+       "vehicle (car, train, boat, plane) body"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    10
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-applied-technology-2-10",
+   "concept": "dolly-mechanism-name",
+   "about": "Naming the dolly's drive mechanism.",
+   "stem": [
+    "q2c"
+   ],
+   "text": [
+    "Name this mechanism."
+   ],
+   "sources": [
+    "2c"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Worm",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-applied-technology-2-7",
+   "concept": "worm-advantage",
+   "about": "An advantage of the mechanism for the dolly.",
+   "stem": [
+    "q2c"
+   ],
+   "text": [
+    "State one advantage of using this mechanism for the dolly."
+   ],
+   "sources": [
+    "2c"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Advantage",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Speed reduction",
+       "no slippage",
+       "locks slider",
+       "high VR",
+       "compact",
+       "high torque",
+       "90 degree turn"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c-iii",
+    "c-iv"
+   ],
+   "topic": "jc-applied-technology-2-1",
+   "concept": "gear-and-slider-speed",
+   "about": "The gear's speed, then the slider's speed.",
+   "stem": [
+    "q2c"
+   ],
+   "text": [
+    "(iii) The output shaft of the gearbox rotates at 450 RPM.",
+    "Calculate the rotational speed of the 15 toothed gear.",
+    "(iv) Every rotation of the lead screw moves the slider a distance of 8 mm.",
+    "Using your answer from the previous question, calculate the linear speed of the slider in millimetres per second."
+   ],
+   "sources": [
+    "2c",
+    "2c-iv"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "30 RPM",
+     "marks": 2,
+     "each": 1,
+     "contextNote": [
+      "450/15 = 30 RPM",
+      "Reasonable attempt : 1 mark"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "4 mm/second",
+     "marks": 2,
+     "each": 1,
+     "contextNote": [
+      "30 x 8 = 240 mm/minute",
+      "240/60 = 4 mm/second",
+      "(allow for previous incorrect answer in calculation)",
+      "Reasonable attempt : 1 mark"
+     ]
+    }
+   ],
+   "schemePages": [
+    11
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d-i"
+   ],
+   "topic": "jc-applied-technology-2-9",
+   "concept": "housing-cover-development",
+   "about": "Drawing the development of the housing cover.",
+   "text": [
+    "In the space provided, draw the development of the housing cover shown in 3D below.",
+    "Show the position of all bend lines, holes, and the rectangular slot for the slide switch."
+   ],
+   "sources": [
+    "2d"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "5 panels shown",
+     "marks": 2
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Slot shown correctly",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Holes (min 3) shown correctly",
+     "marks": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 12,
+    "box": [
+     298,
+     53,
+     542,
+     574
+    ],
+    "alt": "The scheme’s development of the housing cover: a tall rectangle split by four dashed bend lines into five panels, with two holes near the top corners, two holes beside a rectangular slot in the middle panel, and two holes near the bottom corners. Its marks are printed above it: 5 panels shown 2 mk, Slot shown correctly 1 mk, Holes (min 3) shown correctly 1 mk."
+   },
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d-ii"
+   ],
+   "topic": "jc-applied-technology-1-9",
+   "concept": "transparent-cover-material",
+   "about": "A transparent material for the cover, and why.",
+   "text": [
+    "Name a suitable transparent material for this cover and give a reason for your choice."
+   ],
+   "sources": [
+    "2d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Material named",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "HIPS",
+       "ASA",
+       "PC",
+       "acrylic",
+       "perspex",
+       "thermoplastic"
+      ]
+     }
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Reason",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "thermoplastic",
+       "easy to shape / drill / finish / cut"
+      ]
+     },
+     "contextNote": [
+      "(Transparent = 0 )"
+     ]
+    }
+   ],
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d-iii"
+   ],
+   "topic": "jc-applied-technology-1-10",
+   "concept": "bending-the-cover",
+   "about": "The machine for bending the cover, and making a bend.",
+   "text": [
+    "Name the machine used to bend this cover and describe the process of making one of the bends."
+   ],
+   "sources": [
+    "2d"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Machine name",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "Heat bending machine",
+       "stripheater",
+       "line bender",
+       "oven"
+      ]
+     }
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Bending Process",
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "marking out",
+       "heating and bending at marked lines",
+       "use of former to set bending angles"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    12
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e-i"
+   ],
+   "topic": "jc-applied-technology-2-10",
+   "concept": "phone-clamp",
+   "about": "How the cam and fence hold the phone.",
+   "text": [
+    "Describe, using the named parts of the slider, how the smart phone is held in place."
+   ],
+   "sources": [
+    "2e"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Describe",
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "Cam rotated away from fence",
+       "phone placed at fence",
+       "cam rotated back to clamp phone",
+       "reference to use of screwdriver"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    13
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e-ii"
+   ],
+   "topic": "jc-applied-technology-1-9",
+   "concept": "cam-fence-process",
+   "about": "A process to make the cam and fence from plastic.",
+   "text": [
+    "Name a manufacturing process which could be used to make both the cam and the fence from plastic."
+   ],
+   "sources": [
+    "2e"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name of process",
+     "group": {
+      "claimMax": 1,
+      "perOption": 1,
+      "options": [
+       "3 D printing",
+       "injection moulding",
+       "CNC milling"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    13
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "e-iii"
+   ],
+   "topic": "jc-applied-technology-2-7",
+   "concept": "dolly-circuit-wiring",
+   "about": "Wiring the battery, DPDT switch and motor.",
+   "text": [
+    "The incomplete control circuit for the camera dolly is shown below.",
+    "The circuit must control forward motion, backward motion, and motor-off functions.",
+    "Complete this circuit by sketching in the connecting wires of the three components."
+   ],
+   "sources": [
+    "2e-iii"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Battery correctly attached",
+     "marks": 2,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Motor correctly attached",
+     "marks": 2,
+     "each": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "DPDT correctly wired",
+     "marks": 2,
+     "each": 1
+    }
+   ],
+   "answerPicture": {
+    "p": 13,
+    "box": [
+     55,
+     456,
+     567,
+     750
+    ],
+    "alt": "The scheme’s two wirings, drawn small at the lower left beside the given battery, switch and motor. In the first, the battery’s + lead (red) goes to the switch’s middle top terminal and its - lead to the middle bottom one, two crossed wires join the left and right pairs of terminals, and the motor M is wired to the right-hand pair. In the second, the battery’s leads go to the left-hand pair, two crossed wires join the left and right pairs, and the motor is wired to the middle pair. Battery correctly attached 2 mk (1+1), Motor correctly attached 2 mk (1+1), DPDT correctly wired 2 mk (1+1)."
+   },
+   "schemePages": [
+    13
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-i"
+   ],
+   "topic": "jc-applied-technology-1-6",
+   "concept": "robots-nuclear-cleanup",
+   "about": "Why robots suit the Fukushima clean-up.",
+   "stem": [
+    "q3"
+   ],
+   "text": [
+    "Give two reasons why robots are particularly suited to these clean-up operations."
+   ],
+   "sources": [
+    "3a"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Robots ‘unaffected’ by radiation / humans could not work in radiation zone",
+       "Robots could work longer hours than humans",
+       "Robots more versatile in manipulating obstacles"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    14
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-ii"
+   ],
+   "topic": "jc-applied-technology-1-6",
+   "concept": "autonomous-vehicle",
+   "about": "What an autonomous vehicle is, with an example.",
+   "text": [
+    "Autonomous vehicles are viewed by many as the future of transport.",
+    "Explain what is meant by the term autonomous vehicle and give one example."
+   ],
+   "sources": [],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Self driving vehicles (transport of people / goods)",
+     "marks": 2,
+     "contextNote": [
+      "(Named vehicle = 0)"
+     ]
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Example",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "self driving cars",
+       "planetary exploration - Mars rover",
+       "named vehicle",
+       "UGV",
+       "warehouse robot",
+       "robotic farm machinery"
+      ]
+     },
+     "openList": true,
+     "contextNote": [
+      "(lawnmower/vacuum cleaner = 0)"
+     ]
+    }
+   ],
+   "schemePages": [
+    14
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-iii"
+   ],
+   "topic": "jc-applied-technology-3-3",
+   "concept": "assistive-devices",
+   "about": "Two other devices that help a person with a disability.",
+   "text": [
+    "The image shows a robotic exoskeleton which can be used to assist a person with reduced mobility to walk.",
+    "Describe two other technological devices that make life easier for a person with a disability."
+   ],
+   "sources": [
+    "3a-iii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "any appropriate assistive technology described",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "Mobility aids",
+       "hearing aids",
+       "computer software / hardware",
+       "Wearable technologies",
+       "IoT",
+       "voice apps",
+       "mobility scooters"
+      ]
+     },
+     "openList": true,
+     "contextNote": [
+      "(Name = 1 mk & enhancement/appropriate function =1 mk)",
+      "( wheelchair with no enhancement =0)"
+     ]
+    }
+   ],
+   "schemePages": [
+    15
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a-iv"
+   ],
+   "topic": "jc-applied-technology-3-8",
+   "concept": "robots-in-manufacturing",
+   "about": "A good and a bad consequence of more robots in factories.",
+   "text": [
+    "Robots are becoming more commonplace in manufacturing industries.",
+    "Outline one positive and one negative consequence of this increase in the use of robots."
+   ],
+   "sources": [
+    "3a-iv"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Positive consequence",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Repetitive / dangerous work done by machine",
+       "work 24/7"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Negative consequence",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Loss of work opportunities"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    15
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b-i"
+   ],
+   "topic": "jc-applied-technology-2-10",
+   "concept": "parallel-linkage-device",
+   "about": "Another device with a parallel linkage, and its function.",
+   "stem": [
+    "q3b"
+   ],
+   "text": [
+    "Name one other device or machine that uses a parallel linkage and state its function."
+   ],
+   "sources": [
+    "3b"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Name",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "hoist",
+       "car jack",
+       "scissors lift",
+       "toolbox",
+       "wipers",
+       "lazy tongs"
+      ]
+     },
+     "openList": true
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "correctly named function linked to example",
+     "marks": 2
+    }
+   ],
+   "schemePages": [
+    16
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b-ii"
+   ],
+   "topic": "jc-applied-technology-2-7",
+   "concept": "gear-train-reasons",
+   "about": "Why a gear train drives the gripper.",
+   "stem": [
+    "q3b"
+   ],
+   "text": [
+    "The gear train shown was selected as a drive mechanism for the gripper.",
+    "Give two reasons for selecting this type of drive mechanism."
+   ],
+   "sources": [
+    "3b-ii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason",
+     "group": {
+      "claimMax": 2,
+      "perOption": 1,
+      "options": [
+       "Alter speed of output gear",
+       "alter direction of movement of jaws",
+       "allow jaws to grip/ open & close easily"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    16
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b-iii"
+   ],
+   "topic": "jc-applied-technology-1-9",
+   "concept": "nyloc-nut",
+   "about": "Why a nyloc nut is used.",
+   "text": [
+    "The locking nut shown (‘nyloc nut’), is used in the assembly of the gripper mechanism.",
+    "Give a reason for its use."
+   ],
+   "sources": [
+    "3b-iii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Reason",
+     "group": {
+      "claimMax": 1,
+      "perOption": 2,
+      "options": [
+       "Prevent parts becoming loose",
+       "locks nut in place",
+       "prevents nut turning"
+      ]
+     }
+    }
+   ],
+   "schemePages": [
+    16
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-i"
+   ],
+   "topic": "jc-applied-technology-2-1",
+   "concept": "gripper-closing-time",
+   "about": "How long the jaws take to close.",
+   "text": [
+    "To fully close the gripper, 6 teeth of the driven gear must fully engage with the driver gear.",
+    "The driver gear has 10 teeth and rotates at 12 RPM.",
+    "Calculate the time, in seconds, taken for the jaws to go from the fully open to the fully closed position."
+   ],
+   "sources": [
+    "3c"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "3 sec",
+     "marks": 2,
+     "each": 1,
+     "contextNote": [
+      "12 RPM =12 x 10 teeth rotate in 60 sec",
+      "= 120 T in 60 sec",
+      "= 1T in 60/120 sec",
+      "= 6T in (6 x 60)/120",
+      "Reasonable attempt : 1 mark"
+     ]
+    }
+   ],
+   "schemePages": [
+    17
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c-ii"
+   ],
+   "topic": "jc-applied-technology-1-11",
+   "concept": "drilling-precautions",
+   "about": "Two precautions when using a bench drill.",
+   "text": [
+    "A drilling machine (bench drill) is used when manufacturing the gripper arms.",
+    "State two safety precautions which should be observed when using a drilling machine."
+   ],
+   "sources": [
+    "3c-ii"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Safety Precautions",
+     "group": {
+      "claimMax": 2,
+      "perOption": 2,
+      "options": [
+       "clamping piece",
+       "supporting piece (wood)",
+       "safety goggles",
+       "no loose cloths / tie back hair"
+      ]
+     },
+     "openList": true
+    }
+   ],
+   "schemePages": [
+    17
+   ]
+  }
+ ]
+}

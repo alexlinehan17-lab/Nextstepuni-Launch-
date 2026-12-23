@@ -1,0 +1,112 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * The admin's key date calendar (components/AdminKeyDateCalendar.tsx), as agreed on the
+ * mock-up of 19 December 2026. It is laid on the page: ruled rows under small capitals
+ * labels, nothing boxed that cannot be pressed. The parts (buttons, menus, sheets, the
+ * tick, the fields) are the shared ones; this file only places them and dresses the
+ * Kobra calendar in the app's own ink (no blue "today", no filled background).
+ */
+
+.kdc { display: flex; flex-direction: column; min-width: 0; }
+
+/* The month's name is the page's title and the button that changes the month. */
+.kdc-hero { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); padding-top: 10px; }
+.kdc-h1 { min-width: 0; }
+.kdc-month.ui-part { display: inline-flex; align-items: center; gap: var(--space-2); min-height: 44px; padding: 0; border: 0; border-radius: var(--r-sm); background: none; color: var(--ink-primary); cursor: pointer; text-align: left; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+/* The shared text button (a phone) wraps its words in one span: keep the arrow beside the month. */
+.kdc-month.ui-part > span { display: inline-flex; align-items: center; gap: var(--space-2); }
+.kdc-month .ui-menu-btn-text { display: inline-flex; align-items: center; gap: var(--space-2); overflow: visible; }
+.kdc-month .ui-icon { flex: none; color: var(--ink-primary); }
+.kdc-month:active { opacity: 0.7; }
+.kdc-nav { display: flex; align-items: center; flex: none; }
+.kdc-nav .ui-icon-btn { color: var(--ink-secondary); }
+.kdc-ctl { display: flex; align-items: center; flex-wrap: wrap; gap: var(--space-2); padding-top: var(--space-4); }
+.kdc-ctl .ui-btn, .kdc-ctl .ui-menu-btn { min-height: 44px; }
+.kdc-sub { padding-top: 2px; }
+
+/* A group: its small capitals label and count on a hairline, then its rows. */
+.kdc-sec { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-4); padding: 28px 0 10px; border-bottom: 1px solid var(--hairline); }
+.kdc-note { padding: var(--space-4) 0; }
+.kdc-rows { margin: 0; padding: 0; list-style: none; }
+.kdc-row { position: relative; display: flex; align-items: center; gap: 6px; min-height: 60px; padding: 8px 0; border-bottom: 1px solid var(--hairline); }
+.kdc-check.ui-checkrow { flex: 1 1 auto; min-width: 0; align-self: stretch; }
+/* The shared mark sits at the far end of a choice; here it leads the row. */
+.kdc-check .ui-mark { margin-left: 0; }
+.kdc-check .ui-checkrow-label { flex: 1 1 auto; min-width: 0; }
+.kdc-rt { display: flex; flex-direction: column; min-width: 0; }
+.kdc-t { font-size: 16px; line-height: 21px; letter-spacing: -0.015em; color: var(--ink-primary); }
+.kdc-row--done .kdc-t { color: var(--ink-muted); }
+.kdc-m { display: block; }
+.kdc-date { flex: none; padding: 0 var(--space-2); color: var(--ink-primary); white-space: nowrap; }
+.kdc-more.ui-part { display: grid; place-items: center; flex: none; width: 44px; height: 44px; margin-right: -10px; padding: 0; border: 0; border-radius: var(--r-sm); background: none; color: var(--ink-secondary); cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.kdc-more .ui-menu-btn-text { display: grid; place-items: center; overflow: visible; }
+.kdc-more:active, .kdc-more[data-popup-open] { background: var(--surface-soft); }
+.kdc-row .ui-icon-btn { flex: none; margin-right: -10px; color: var(--ink-secondary); }
+
+/* Phone: the box that opens what is still open from earlier months, and the full-width Add. */
+.kdc-box.ui-press { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); width: 100%; min-height: 56px; margin-top: var(--space-6); padding: 0 var(--space-4); text-align: left; }
+.kdc-full { margin-top: var(--space-6); }
+.kdc-removed { margin-top: var(--space-6); align-self: flex-start; }
+.kdc-row > span.kdc-rt { flex: 1 1 auto; min-width: 0; }
+
+/* The month's menu: two years side by side, each month with how many are still open. */
+.kdc-months { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.kdc-monthmenu.ui-menu.ui-menu--panel { margin-top: -6px; width: 440px; max-width: calc(100vw - 32px); }
+.kdc-monthmenu .ui-menu-item:has(.kdc-cur) { box-shadow: inset 0 0 0 1px var(--outline-strong); }
+.kdc-mrow { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); width: 100%; }
+.kdc-mrow .ui-readout { color: var(--ink-secondary); white-space: nowrap; }
+.kdc-rowmenu.ui-menu.ui-menu--panel { width: 250px; }
+.kdc-sheetcols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); }
+.kdc-sheetcols .ui-row, .kdc-picks .ui-row { min-height: 44px; }
+.kdc-sheetcols .ui-row-value { color: var(--ink-secondary); }
+.kdc-form { display: flex; flex-direction: column; gap: var(--space-4); }
+.kdc-acts { display: flex; align-items: center; flex-wrap: wrap; gap: 20px; padding-top: var(--space-2); }
+
+/* The month grid. */
+.kdc-cal { padding-top: 40px; min-width: 0; }
+.kdc-key { padding-top: 14px; }
+.kdc-lg { display: flex; align-items: baseline; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--hairline); }
+.kdc-lg .ui-readout { flex: none; width: 92px; color: var(--ink-primary); white-space: nowrap; }
+.kdc-lg-t { font-size: 15px; line-height: 21px; color: var(--ink-primary); }
+
+/* The Kobra calendar, in the app's ink. Two classes on the wrapper so these sit above the control's own. */
+.nsu-kobra.kdc-kobra { --calendar-today: transparent; --calendar-today-foreground: var(--ink-primary); --calendar-selected: var(--action); --calendar-selected-foreground: var(--action-ink); --calendar-range: var(--surface-soft); color: var(--ink-primary); font-family: var(--font-ui); }
+/* The scope paints the page colour: on a sheet (a raised surface in dark mode) that would show as a block. */
+.nsu-kobra.kdc-kobra { background: transparent; }
+.nsu-kobra.kdc-kobra .rdp-root { width: 100%; padding: 0; background: transparent; }
+.nsu-kobra.kdc-kobra .rdp-months, .nsu-kobra.kdc-kobra .rdp-month { width: 100%; max-width: none; }
+.nsu-kobra.kdc-kobra .rdp-month_caption, .nsu-kobra.kdc-kobra .rdp-nav { display: none; }
+.nsu-kobra.kdc-kobra .rdp-month_grid { width: 100%; }
+.nsu-kobra.kdc-kobra .rdp-weekdays { margin-top: 14px; }
+.nsu-kobra.kdc-kobra .rdp-weekday { padding: 0; color: var(--ink-muted); font-size: 11px; line-height: 28px; letter-spacing: 0.1em; font-weight: 400; text-align: center; }
+.nsu-kobra.kdc-kobra .rdp-week { margin-top: 0; }
+.nsu-kobra.kdc-kobra .rdp-day { position: relative; display: flex; align-items: center; justify-content: center; height: 44px; aspect-ratio: auto; padding: 0; border-radius: 0; font-size: 15px; line-height: 20px; color: var(--ink-primary); }
+
+/* The page's own grid is a picture of the month: the days are not buttons. */
+.nsu-kobra.kdc-kobra .rdp-day.kdc-wk { background: var(--surface-soft); }
+.nsu-kobra.kdc-kobra .rdp-day.kdc-wk0 { border-radius: var(--r-sm) 0 0 var(--r-sm); }
+.nsu-kobra.kdc-kobra .rdp-day.kdc-wk1 { border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.nsu-kobra.kdc-kobra .rdp-day.kdc-wk0.kdc-wk1 { border-radius: var(--r-sm); }
+.nsu-kobra.kdc-kobra:not(.kdc-pick) .rdp-day.kdc-today::before { content: ""; position: absolute; top: 50%; left: 50%; width: 30px; height: 30px; margin: -15px 0 0 -15px; border: 1.5px solid var(--outline-strong); border-radius: var(--r-sm); pointer-events: none; }
+.nsu-kobra.kdc-kobra .rdp-day.kdc-has::after { content: ""; position: absolute; bottom: 2px; left: 50%; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: var(--ink-primary); }
+
+/* Choosing a day (Set a day): here the days are the Kobra calendar's own buttons, 44px and up. */
+.nsu-kobra.kdc-pick .rdp-day { height: auto; min-height: 44px; }
+.nsu-kobra.kdc-pick .rdp-day .rdp-day_button { width: 100%; min-width: 0; height: 44px; aspect-ratio: auto; border-radius: var(--r-sm); font-size: 15px; color: var(--ink-primary); }
+.nsu-kobra.kdc-pick .rdp-day.kdc-today .rdp-day_button { box-shadow: inset 0 0 0 1.5px var(--outline-strong); border-radius: var(--r-sm); }
+.nsu-kobra.kdc-pick .rdp-day .rdp-day_button[data-selected-single="true"] { background: var(--action); color: var(--action-ink); }
+
+/* The laptop layout. It goes by classes the screen sets from the dashboard's own wide rule (useWide), not
+   by width rules of its own, so these styles and the laptop markup can never disagree on an iPad. */
+.kdc--wide .kdc-hero { align-items: flex-end; gap: var(--space-6); padding: 0 0 4px; }
+.kdc--wide .kdc-ctl { flex-wrap: nowrap; flex: none; padding-top: 0; }
+.kdc--wide .kdc-ctl .ui-btn, .kdc--wide .kdc-ctl .ui-menu-btn { min-height: 36px; }
+.kdc--wide .kdc-cal { padding-top: 28px; max-width: 420px; }
+/* Two columns only where the list keeps a readable width beside the dashboard's own sidebar (from 1200px). */
+.kdc--two .kdc-two { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; align-items: start; }
+.kdc--two .kdc-cal { max-width: none; }
+.kdc--roomy .kdc-two { grid-template-columns: minmax(0, 1fr) 340px; gap: 56px; }
+/* Under 1100px the controls go below the month's name. */
+.kdc--tight .kdc-hero { flex-direction: column; align-items: flex-start; }

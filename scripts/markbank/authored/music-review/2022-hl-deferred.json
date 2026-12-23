@@ -968,26 +968,28 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "A feature of the accompaniment",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to two marks for a valid description of one feature of the accompaniment in lines 4 – 6.",
       "Repeated note motif on violins",
       "arpeggio figure on lower strings",
       "sustained note in lower strings",
       "correct reference to rhythm"
      ],
-     "claim": 1,
-     "per": 2,
-     "open": false,
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
      "quote": [
-      "Up to two marks for a valid description of one feature of the accompaniment in lines 4 – 6.",
       "Partially correct answer = 1"
      ]
     }
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "The scheme prints its list with no \"For example\" or \"any valid\": a closed menu (lane ruling, as 2017 HL Q5 A Excerpt 3(iv)); one at 2, partial 1 quoted. Lines 4-6 of the lyrics are on page 8, so pages lists 8 and 9."
+   "notes": "The scheme prints its list with no \"For example\" or \"any valid\": a closed menu (lane ruling, as 2017 HL Q5 A Excerpt 3(iv)); one at 2, partial 1 quoted. Lines 4-6 of the lyrics are on page 8, so pages lists 8 and 9. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -1598,20 +1600,24 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "Features of 20th century music",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to two marks each for a description of any two features of 20th century music as used by Raymond Deane in the excerpt:",
+      "For example feature:",
       "Use of small melodic motifs",
       "inversion",
       "sul ponticello",
       "changing time signatures"
      ],
-     "claim": 2,
-     "per": 2,
-     "open": true,
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
      "quote": [
-      "Up to two marks each for a description of any two features of 20th century music as used by Raymond Deane in the excerpt:",
-      "For example feature:",
       "Partially correct answer = 1",
       "2 + 2"
      ]
@@ -1619,7 +1625,7 @@
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open (\"For example feature:\"); two at 2, partial 1 quoted. \"20th\" is set on the line in the paper; the scheme prints the \"th\" superscript."
+   "notes": "Open (\"For example feature:\"); two at 2, partial 1 quoted. \"20th\" is set on the line in the paper; the scheme prints the \"th\" superscript. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -2579,20 +2585,25 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "Features of the music at the interruption",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to 1.5 marks each for two valid features of the music at the point of sudden interruption.",
+      "For example:",
       "Very loud dynamics",
       "discordant / high pitched, on piccolos, saxaphone, trumpet & trombone over cymbals",
       "Glissandos",
       "Descending (semiquaver) (chromatic) scale"
      ],
-     "claim": 2,
-     "per": 1.5,
-     "open": true,
+     "marks": 3.0,
+     "steps": [
+      0,
+      1,
+      1.5,
+      2,
+      2.5,
+      3.0
+     ],
      "quote": [
-      "Up to 1.5 marks each for two valid features of the music at the point of sudden interruption.",
-      "For example:",
       "Partially correct = 1",
       "1.5 + 1.5"
      ]
@@ -2600,7 +2611,7 @@
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open (\"For example:\"); two at 1.5, partial 1 quoted. Scheme misspelling \"saxaphone\" kept."
+   "notes": "Open (\"For example:\"); two at 1.5, partial 1 quoted. Scheme misspelling \"saxaphone\" kept. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -2722,18 +2733,22 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "Rhythmic features",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to 2 marks each for two valid features of the rhythm of the music.",
       "Dotted rhythm",
       "syncopation",
       "crotchet / semiquaver passages in accompaniment"
      ],
-     "claim": 2,
-     "per": 2,
-     "open": false,
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
      "quote": [
-      "Up to 2 marks each for two valid features of the rhythm of the music.",
       "Partially correct = 1",
       "2 + 2"
      ]
@@ -2741,7 +2756,7 @@
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "The scheme prints its list with no \"For example\" or \"any valid\": a closed menu (lane ruling, as 2017 HL Q6 Excerpt 2(iii)); two at 2, partial 1 quoted."
+   "notes": "The scheme prints its list with no \"For example\" or \"any valid\": a closed menu (lane ruling, as 2017 HL Q6 Excerpt 2(iii)); two at 2, partial 1 quoted. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -2777,25 +2792,27 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "A feature of the opening melody",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to two marks for an identification of one feature of the opening melody.",
+      "For example:",
       "Descending / triadic movement",
       "chromaticism"
      ],
-     "claim": 1,
-     "per": 2,
-     "open": true,
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
      "quote": [
-      "Up to two marks for an identification of one feature of the opening melody.",
-      "For example:",
       "Partially correct = 1"
      ]
     }
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open (\"For example:\"); one at 2, partial 1 quoted. The scheme names Excerpt 3 \"Prelude, The Fairy Tale Begins\" (bars 29 – 49)."
+   "notes": "Open (\"For example:\"); one at 2, partial 1 quoted. The scheme names Excerpt 3 \"Prelude, The Fairy Tale Begins\" (bars 29 – 49). Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -2831,26 +2848,28 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "A compositional feature",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to two marks for an identification of one compositional feature in the excerpt.",
+      "For example:",
       "Sequence",
       "dialogue",
       "imitation"
      ],
-     "claim": 1,
-     "per": 2,
-     "open": true,
+     "marks": 2,
+     "steps": [
+      0,
+      1,
+      2
+     ],
      "quote": [
-      "Up to two marks for an identification of one compositional feature in the excerpt.",
-      "For example:",
       "Partially correct = 1"
      ]
     }
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open (\"For example:\"); one at 2, partial 1 quoted. The scheme says \"compositional feature\" (the paper \"technique\")."
+   "notes": "Open (\"For example:\"); one at 2, partial 1 quoted. The scheme says \"compositional feature\" (the paper \"technique\"). Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "listening",
@@ -2886,21 +2905,25 @@
    "schemeCrop": null,
    "rows": [
     {
-     "type": "menu",
-     "label": "Ways of achieving a climax",
-     "options": [
+     "type": "criterion",
+     "textLines": [
+      "Up to two marks each for a way in which the composer achieves a sense of climax in the excerpt.",
+      "For example:",
       "Increasingly louder dynamics",
       "increasing instrumentation",
       "increasingly shorter fragments of melody, split between the woodwind and French horn creating a dialogue or conversation",
       "music gets faster",
       "trumpet appears loudly at the final cadence"
      ],
-     "claim": 2,
-     "per": 2,
-     "open": true,
+     "marks": 4,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
      "quote": [
-      "Up to two marks each for a way in which the composer achieves a sense of climax in the excerpt.",
-      "For example:",
       "Partially correct = 1",
       "2 + 2"
      ]
@@ -2908,7 +2931,7 @@
    ],
    "grid": null,
    "sharedCard": null,
-   "notes": "Open (\"For example:\"); two at 2, partial 1 quoted. \"1. 2.\" are answer slots."
+   "notes": "Open (\"For example:\"); two at 2, partial 1 quoted. \"1. 2.\" are answer slots. Reviewed 14 Dec 2026: use the existing criterion control to retain the printed partial mark of 1; permitted totals are the sums of the printed response prices, with all guidance and examples retained."
   },
   {
    "paper": "composing",

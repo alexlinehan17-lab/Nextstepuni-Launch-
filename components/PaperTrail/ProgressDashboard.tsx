@@ -57,6 +57,8 @@ interface Props {
   onBack: () => void;
   /** Error-autopsy routing — opens the tool that fixes each loss cause. */
   onRoute?: (route: AutopsyRoute) => void;
+  /** True for a student whose cycle the Examiner's Chair is shut to: no button leads there. */
+  chairClosed?: boolean;
   /** Empty-state CTA — takes the student to the obvious first action (the
    *  subject picker, to open a paper). Falls back to onBack when absent. */
   onStart?: () => void;
@@ -70,7 +72,7 @@ const Stat: React.FC<{ icon: React.ReactNode; value: string; label: string }> = 
   </div>
 );
 
-const ProgressDashboard: React.FC<Props> = ({ uid, now, subjectLabel, onDrill, onBack, onRoute, onStart }) => {
+const ProgressDashboard: React.FC<Props> = ({ uid, now, subjectLabel, onDrill, onBack, onRoute, chairClosed = false, onStart }) => {
   const p = useMemo(() => computeProgress(uid, now), [uid, now]);
   const mastered = useMemo(() => masteredCount(uid), [uid, now]);
   const licence = useMemo(() => markerLicence(uid), [uid, now]);
@@ -162,7 +164,7 @@ const ProgressDashboard: React.FC<Props> = ({ uid, now, subjectLabel, onDrill, o
                 Your self-marks carry a <b>{licence.pct}%-calibrated eye</b> ({licence.band.toLowerCase()}) — measured against real
                 SEC marking keys over {licence.sessions} sessions in The Examiner’s Chair.
               </p>
-            ) : onRoute ? (
+            ) : onRoute && !chairClosed ? (
               <button
                 onClick={() => onRoute('chair')}
                 className="w-full text-left text-[12.5px] -mt-2 mb-6 rounded-xl px-3.5 py-2.5 border-2 transition-transform active:translate-y-0.5"
@@ -243,7 +245,7 @@ const ProgressDashboard: React.FC<Props> = ({ uid, now, subjectLabel, onDrill, o
                             <b style={{ color: INK }}>{share}%</b> · {p.gaps[g]}×
                           </span>
                         </div>
-                        {onRoute && (
+                        {onRoute && !(chairClosed && r.route === 'chair') && (
                           <button
                             onClick={() => onRoute(r.route)}
                             className="mt-1.5 inline-flex items-center gap-1 text-[12px] font-semibold"

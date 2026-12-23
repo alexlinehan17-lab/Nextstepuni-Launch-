@@ -13,7 +13,7 @@ import './subject-profile.css';
 
 export function SubjectCardPicker({ groups, selected, onToggle }: { groups: Record<string, LCSubject[]>; selected: Set<string>; onToggle: (name: string) => void }) {
   return <>{Object.entries(groups).map(([group, subjects]) => <section key={group} className="sp-group">
-    <p className="t-label sp-group-label">{SUBJECT_GROUP_LABELS[group as LCSubject['group']]}</p>
+    <p className="t-label sp-group-label">{SUBJECT_GROUP_LABELS[group as LCSubject['group']] ?? group}</p>
     <div className="sp-subjects">{subjects.map(subject => <ChoiceTile key={subject.name} kind="several" className="sp-subject" chosen={selected.has(subject.name)}
       aria-label={subject.label ?? subject.name} art={getSubjectStarCrew(subject.name)?.src} label={subject.label ?? subject.name}
       meta={selected.has(subject.name) ? 'Added' : 'Add'} onClick={() => onToggle(subject.name)} />)}</div>

@@ -1,0 +1,283 @@
+.starRings {
+  --small: 0.875rem;
+  --body: clamp(1rem, 1.42vw, 1.1875rem);
+  --title: clamp(3.75rem, 5.6vw, 5.125rem);
+  --t-press: 120ms;
+  --t-ui: 200ms;
+  --t-step: 320ms;
+  --out: cubic-bezier(0.23, 1, 0.32, 1);
+  --edge: color-mix(in srgb, var(--fg) 28%, transparent);
+  isolation: isolate;
+}
+.starRings h1 {
+  font: 400 var(--title) / 0.99 var(--family);
+  letter-spacing: -0.06em;
+  text-wrap: unset;
+}
+.starRings p:not(.betaDate) {
+  font-size: var(--body);
+  line-height: 1.42;
+  margin-top: 20px;
+  letter-spacing: -0.02em;
+  max-width: 42ch;
+}
+.starRings .introActions {
+  margin-top: 24px;
+}
+.starRings .betaDate {
+  font-size: 1rem;
+  max-width: none;
+}
+.starRings button {
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: opacity var(--t-press);
+}
+.starRings :is(button, a):active {
+  opacity: 0.68;
+}
+.starRings :is(button, a):focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (max-width: 800px) {
+  .starRings {
+    --title: clamp(2.5rem, 10.7vw, 3.8rem);
+  }
+  .starRings .introActions {
+    margin-top: 20px;
+  }
+  .starRings .introActions > :is(a, button) {
+    padding-inline: 16px;
+    gap: 8px;
+    font-size: 15px;
+    min-height: 44px;
+  }
+  .starRings p:not(.betaDate) {
+    margin-top: 16px;
+  }
+  .starRings .betaDate {
+    font-size: 0.875rem;
+    margin-top: 12px;
+  }
+}
+@media (max-width: 365px) {
+  .starRings .introActions > :is(a, button) {
+    padding-inline: 12px;
+    gap: 6px;
+  }
+  .starRings .betaDate {
+    font-size: 0.8125rem;
+  }
+}
+.intro.starRings {
+  padding: 0;
+  display: grid;
+  grid-template-columns: 47% 53%;
+  align-items: center;
+}
+.jWords {
+  padding-block: 52px 60px;
+}
+.starRings .jWords > p {
+  max-width: 40ch;
+}
+.jStage {
+  align-self: end;
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 6/5;
+  text-align: left;
+  isolation: isolate;
+}
+.starRings .jStage:focus-visible {
+  outline-offset: -3px;
+}
+.jScene,
+.jPlate,
+.jStack {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  user-select: none;
+}
+/* Keep the paper edges behind the tools panel without clipping the jump. */
+.jStack {
+  clip-path: inset(-50% -6% 0);
+}
+.jPrevious {
+  display: none;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+.jPlate {
+  overflow: visible;
+}
+.jActor {
+  display: block;
+  position: absolute;
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+.jActor img {
+  display: block;
+  position: absolute;
+  width: 300%;
+  max-width: none;
+  height: 100%;
+  top: 0;
+  left: -100%;
+}
+:root.dark .jActor {
+  filter: drop-shadow(0 1px #fff) drop-shadow(0 -1px #fff) drop-shadow(1px 0 #fff) drop-shadow(-1px 0 #fff);
+}
+.jFlip {
+  position: absolute;
+  top: 8%;
+  left: 1%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding-inline: 12px;
+  background: var(--pg);
+  border: 1px solid var(--edge);
+  border-radius: 24px;
+  font-size: var(--small);
+  line-height: 1;
+}
+.jStack img {
+  position: absolute;
+  border: 1px solid #0002;
+  outline: 1px solid #0001;
+  width: 41%;
+  transform-origin: center 83%;
+  transform: rotate(var(--tilt));
+}
+.jStack img:nth-child(1) {
+  --tilt: -19deg;
+  left: 28%;
+  top: 68%;
+}
+.jStack img:nth-child(2) {
+  --tilt: -5deg;
+  left: 35%;
+  top: 59%;
+}
+.jStack img:nth-child(3) {
+  --tilt: 12deg;
+  left: 41%;
+  top: 64%;
+}
+@media (hover: hover) and (pointer: fine) {
+  .starRings .jStage:hover .jFlip {
+    border-color: var(--sub);
+    background: var(--over);
+  }
+  .jStage:hover .jFlip svg {
+    transform: rotate(36deg);
+  }
+}
+@media (min-width: 801px) and (max-width: 1080px) {
+  :where(:root:not(.app-phone-design)) .intro.starRings {
+    --title: 5.7vw;
+  }
+  :where(:root:not(.app-phone-design)) .jWords {
+    padding-block: 32px 48px;
+  }
+  :where(:root:not(.app-phone-design)) .jFlip {
+    top: 3%;
+    left: 0;
+  }
+}
+@media (max-width: 800px) {
+  .intro.starRings {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 24px;
+    gap: 0;
+  }
+  .jWords {
+    padding: 0;
+  }
+  .jWords :is(.introActions, .betaDate) {
+    justify-content: center;
+  }
+  .jStage {
+    align-self: center;
+    max-width: 395px;
+    margin-top: 8px;
+  }
+  .jStage .jFlip {
+    font-size: 13px;
+    top: 2%;
+    left: 1%;
+    min-height: 36px;
+    padding: 0 10px;
+  }
+  .jStage .jFlip svg {
+    width: 14px;
+  }
+}
+@keyframes j-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+@keyframes j-appear {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes j-flip {
+  from {
+    opacity: 0;
+    transform: translateY(35%) rotate(calc(var(--tilt) - 16deg));
+  }
+}
+@keyframes j-previous {
+  0%, 30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10%);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .jScene:not([data-ready]) :is(.jActor, [data-angle]) {
+    opacity: 0;
+  }
+  .jScene[data-replay="false"] + .jFlip {
+    animation: j-appear 180ms linear 405ms backwards;
+  }
+  .jScene[data-replay="false"] .jRingPath {
+    stroke-dasharray: 1;
+    animation: j-draw 0.74s var(--out) backwards;
+  }
+  .jScene[data-replay="false"] .jGlint {
+    animation: j-appear var(--t-step) var(--out) backwards;
+  }
+  .jStack .jPrevious {
+    display: block;
+    animation: j-previous 500ms linear both;
+  }
+  .jCurrent img {
+    animation: j-flip 0.63s var(--out) backwards;
+  }
+  .jCurrent img:nth-child(2) {
+    animation-delay: 0.045s;
+  }
+  .jCurrent img:nth-child(3) {
+    animation-delay: 0.09s;
+  }
+  .jFlip svg {
+    transition: transform var(--t-ui) var(--out);
+  }
+}

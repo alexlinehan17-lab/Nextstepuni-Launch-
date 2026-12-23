@@ -1,0 +1,53 @@
+{
+  "card": {
+    "id": "ara-2012-hl-q12-d",
+    "subjectId": "arabic",
+    "level": "higher",
+    "year": 2012,
+    "section": "3",
+    "topicId": "5-0",
+    "conceptId": "ara-grammar-12-d",
+    "questionRef": "2012 HL Q12(d)",
+    "questionText": "هات جملة واحدة مفيدة لكل مما يلي:\n(د) جملة فعلية جاءت في محل رفع خبر ل \" ما دام \".",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 0,
+    "rows": [
+      {
+        "id": "r-1",
+        "kind": "point",
+        "verbatim": "ما دامت عالية تؤدي واجبها بإخلاص.",
+        "marks": null
+      }
+    ],
+    "kind": "question",
+    "answerPresentation": "reference",
+    "noAward": {
+      "sourceText": "Error on paper; no marks to be awarded",
+      "schemePages": [
+        8
+      ]
+    },
+    "source": "sec",
+    "paperFileid": null,
+    "specVersion": "lc-arabic-syllabus",
+    "schemeCitation": "SEC Arabic 2012 Higher Level marking scheme, physical page 8. Source-reviewed compatibility fixture; not a released card.",
+    "qa": {
+      "gates": [
+        "source-reviewed"
+      ],
+      "humanReviewedBy": "Codex coordinator",
+      "humanReviewedAt": "2026-12-15"
+    }
+  },
+  "sourceEvidence": {
+    "ownerFixtureSha256": "6d7b8e968bd307910bcd4c3c8ca05e1100789083f0c7f9c43dd76501d1dae44d",
+    "schemePdfSha256": "e6c3d826112d3cfada6b66fdec8d56a9e77b674121ce1e9ef1c7c46530387e20",
+    "schemePhysicalPage": 8,
+    "schemePageImageSha256": "12eaa36c50fdf779948ea1cbfef75f84ed74dc05e3960d126f228de6da5cb31c",
+    "paperPdfSha256": "2d8087a709bca7eaedff5b402b5cbd0163080c672f3a90b3f1f1c750de6185bc",
+    "paperPhysicalPage": 8,
+    "scope": "Shared support compatibility fixture. Arabic retains authored card, original page crops, source bindings and release validation."
+  }
+}

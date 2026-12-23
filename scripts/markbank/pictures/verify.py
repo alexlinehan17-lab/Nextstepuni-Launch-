@@ -16,7 +16,7 @@ are flagged, looked at and right are listed with why in verify-reviewed.json.
 
 Needs the paper corpus (paper-trail-corpus/) and PyMuPDF, like build.py.
 """
-import argparse, collections, hashlib, json, os, re, subprocess, sys, tempfile
+import argparse, atexit, collections, hashlib, json, os, re, shutil, subprocess, sys, tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
@@ -195,7 +195,9 @@ def main():
     a = ap.parse_args()
     runtime = a.runtime
     if not runtime:
-        runtime = os.path.join(tempfile.mkdtemp(prefix='markbank-pictures-'), 'authored.json')
+        tmp = tempfile.mkdtemp(prefix='markbank-pictures-')
+        atexit.register(shutil.rmtree, tmp, ignore_errors=True)  # about 71 MB, read only by this run
+        runtime = os.path.join(tmp, 'authored.json')
         subprocess.run(['node', os.path.join('scripts', 'markbank', 'pictures', 'dump-runtime.mjs'), runtime, 'authored'], cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
     import sheets
     from layout import corpus_path, page_count

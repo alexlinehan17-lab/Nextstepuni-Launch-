@@ -1,0 +1,1613 @@
+{
+ "questions": {
+  "1": {
+   "stem": [
+    "This question deals with archives and the work of an archivist. Read the sources and answer the questions which follow."
+   ],
+   "schemeTotal": 33,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: Information from a talk given by archivist Lisa Shortall, Offaly Archives.",
+     "p": 4,
+     "box": [
+      54,
+      128,
+      545,
+      446
+     ]
+    },
+    "s2": {
+     "kind": "source-illustration",
+     "label": "Source 2",
+     "title": "Source 2: Photographs from Offaly Archives.",
+     "p": 5,
+     "box": [
+      54,
+      55,
+      545,
+      424
+     ]
+    },
+    "s3": {
+     "kind": "source-illustration",
+     "label": "Source 3",
+     "title": "Source 3: Extract from a document in Offaly Archives which shows a resolution passed at a meeting of Tullamore Urban District Council in May 1916.",
+     "p": 6,
+     "box": [
+      54,
+      55,
+      545,
+      360
+     ]
+    }
+   }
+  },
+  "2": {
+   "stem": [
+    "Answer the following questions which deal with the Reformation in Europe."
+   ],
+   "schemeTotal": 48,
+   "sources": {
+    "table": {
+     "kind": "source-illustration",
+     "label": "Causes and consequences",
+     "title": "Causes and consequences: the table printed with part (c)",
+     "p": 7,
+     "box": [
+      80,
+      449,
+      545,
+      651
+     ],
+     "inline": true
+    }
+   }
+  },
+  "3": {
+   "stem": [
+    "Sir Arthur Chichester helped to establish the plantation of Ulster. Study the sources and answer the questions which follow."
+   ],
+   "schemeTotal": 51,
+   "sources": {
+    "s1": {
+     "kind": "source-text",
+     "label": "Source 1",
+     "title": "Source 1: An extract from a report Chichester wrote in 1613 describing the progress of the plantation.",
+     "p": 9,
+     "box": [
+      54,
+      128,
+      545,
+      320
+     ]
+    },
+    "s2": {
+     "kind": "source-illustration",
+     "label": "Source 2",
+     "title": "Source 2: A map, drawn in 1622, of the plantation village of Kilrea, Co. Derry.",
+     "p": 10,
+     "box": [
+      54,
+      55,
+      545,
+      476
+     ]
+    }
+   }
+  },
+  "4": {
+   "stem": [
+    "The drawing below contrasts life in France with life in England at the time of the French Revolution. Examine the drawing carefully and answer the questions which follow."
+   ],
+   "schemeTotal": 45,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: French Happiness, English Misery, by Isaac Cruikshank, 1793.",
+     "p": 12,
+     "box": [
+      54,
+      128,
+      545,
+      458
+     ]
+    }
+   }
+  },
+  "5": {
+   "stem": [
+    "Millions of Irish people emigrated during the 1800s. Look at the sources and answer the questions which follow."
+   ],
+   "schemeTotal": 36,
+   "sources": {
+    "s1": {
+     "kind": "source-text",
+     "label": "Source 1",
+     "title": "Source 1: An extract from a letter from Mary Garvey, an Irish emigrant in New Jersey, USA, to her mother in Ireland, 25 October, 1850.",
+     "p": 15,
+     "box": [
+      54,
+      132,
+      545,
+      364
+     ]
+    },
+    "s2": {
+     "kind": "source-illustration",
+     "label": "Source 2",
+     "title": "Source 2: News from America by James Brenan, 1875, Crawford Art Gallery, Cork.",
+     "p": 16,
+     "box": [
+      54,
+      55,
+      545,
+      394
+     ]
+    }
+   }
+  },
+  "6": {
+   "stem": [
+    "This question is about the experience of women in Irish society during the twentieth century. Examine the graph below and answer the questions which follow."
+   ],
+   "schemeTotal": 57,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: This graph shows the number of TDs in Dáil Éireann at 10-yearly intervals, 1918-1998.",
+     "p": 18,
+     "box": [
+      54,
+      123,
+      545,
+      423
+     ]
+    },
+    "s2": {
+     "kind": "source-illustration",
+     "label": "Source 2",
+     "title": "Source 2: Brief details about the political achievements of six women in twentieth century Ireland.",
+     "p": 19,
+     "box": [
+      54,
+      55,
+      545,
+      520
+     ]
+    }
+   }
+  },
+  "7": {
+   "stem": [
+    "Answer the following questions which deal with the Cold War."
+   ],
+   "schemeTotal": 54,
+   "sources": {
+    "terms": {
+     "kind": "source-illustration",
+     "label": "Terms and explanations",
+     "title": "Terms and explanations: the list and table printed with part (a)",
+     "p": 21,
+     "box": [
+      80,
+      146,
+      545,
+      632
+     ],
+     "inline": true
+    },
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: The front page of a comic book for American school children, 1960.",
+     "p": 22,
+     "box": [
+      54,
+      55,
+      545,
+      478
+     ]
+    }
+   }
+  },
+  "8": {
+   "stem": [
+    "Answer the following questions which deal with a pattern of change across different time periods relating to life and society."
+   ],
+   "schemeTotal": 36,
+   "sources": {}
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-9",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Archival records are unique/irreplaceable/of long-term value",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-9",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Archival materials can be damaged by fire/damp/light/heat/elastic bands/staples/paper clips",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-9",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "www.offalyarchives.com",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "s2",
+    "s1"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-9",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "text": [
+    "Using Source 1, explain how three of the photographs above relate to work in an archive. (An example is given.)",
+    "Photograph number ( 5 ): A document in an acid-free folder."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Any three (not no. 5): 3 x 3 marks",
+     "marks": null,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [
+       "1. Incoming documents which need to be cleaned and sorted",
+       "2. Archivist getting a file/returning a file to storage",
+       "3. A document showing damage by a paper clip which has been removed",
+       "4. Dirty documents which are going to be cleaned/documents that will have the elastic bands removed/documents that need conservation",
+       "6. A historian studying a document in the reading room/a historian consulting a catalog"
+      ]
+     },
+     "contextNote": [
+      "Accept reasonable interpretations of the photographs."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "s3"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-9",
+   "also": [
+    "jc-history-1-5"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Passed: May 1916",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Cancelled: 1/9/20 or September 1920",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "f",
+    "g"
+   ],
+   "sources": [
+    "s3"
+   ],
+   "schemePages": [
+    5,
+    6
+   ],
+   "topic": "jc-history-1-5",
+   "also": [
+    "jc-history-0-0",
+    "jc-history-0-9"
+   ],
+   "join": "(g) asks about attitudes to \"this event\": the one named in (f).",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "The 1916 Rising/the Easter Rising",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Mark the quality of the answer on a sliding scale of 6 marks",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Answers should deal with initial disapproval of the Rising to later approval of the Rising."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-3",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "A time of religious change in Europe/when the Catholic Church was split by the emergence of Protestantism (or similar definition).",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the answer on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-0-4",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The explanations should show a link between an event and what came before/after it.",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Explanation",
+     "contextNote": [
+      "Mark the quality of each explanation on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "table"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-3",
+   "also": [
+    "jc-history-0-4"
+   ],
+   "matching": "Cause, Consequence, Cause, Consequence, Consequence, Cause",
+   "text": [
+    "Were the following statements causes or consequences of the Reformation in 16th century Europe? Insert a tick (✓) in the correct box in the table below."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "There were abuses in the Catholic Church. — Cause",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Wars of religion broke out in Europe. — Consequence",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "The sale of indulgences angered some reformers. — Cause",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Catholics and Protestants persecuted each other. — Consequence",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "The Council of Trent reformed the Catholic Church. — Consequence",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "The use of the printing press spread new religious ideas. — Cause",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d",
+    "e",
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-3",
+   "join": "(e) and (f) ask about \"this reformer\": the one named in (d).",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear identification of one Reformation era reformer",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Three beliefs associated with the named reformer: 3 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Mark the quality of each point on a sliding scale of 3 marks",
+     "marks": 9,
+     "slide": [
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Action",
+     "contextNote": [
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-1",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Strong buildings/bawns/stone houses",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-1",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Labouring to make profits from the land",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-1",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two reasons: 3 + 3 marks",
+     "marks": null,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "They live in weak thatched houses or they did not build strong houses",
+       "they did not build bawns",
+       "they don’t live in towns or they live scattered around their estates",
+       "they have not made preparations to defend themselves"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-1",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "They lack arms/munitions/weapons",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-1",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "matching": "E, A, [D], B, C",
+   "text": [
+    "Five letters, A, B, C, D and E, have been inserted beside features on the map.",
+    "The letter D from the map has been matched with a feature in the table below.",
+    "Match A, B, C and E to the other features listed in the table below.",
+    "A water-powered saw mill",
+    "The surrounding forest",
+    "A small thatched house — D",
+    "A fortified house and bawn",
+    "A stone house with a timber frame"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "A water-powered saw mill — E",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "The surrounding forest — A",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "A fortified house and bawn — B",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "A stone house with a timber frame — C",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "f"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-1-1",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Approved and disapproved: 3 + 3 marks",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "Mark the quality of each point on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Award 3 marks to points which make a clear link between the two sources."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "g",
+    "h"
+   ],
+   "sources": [],
+   "schemePages": [
+    8,
+    9
+   ],
+   "topic": "jc-history-1-1",
+   "stem": [
+    "Sir Arthur Chichester helped to establish the plantation of Ulster."
+   ],
+   "join": "(h) asks how \"this plantation\" changed Ireland: the one named in (g).",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of plantation",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Name of corresponding King or Queen",
+     "marks": 3,
+     "contextNote": [
+      "Accept Cromwell and the Cromwellian plantation",
+      "If no planation is named, do not award marks for the naming of a king/queen"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Mark the quality of each point on a sliding scale of 6 marks",
+     "marks": 12,
+     "slide": [
+      6,
+      6
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-2-5",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "text": [
+    "Describe two points of contrast between life in France and life in England, according to the artist in Source 1. (An example is given.)",
+    "The cat: the French cat looks as if it has starved to death, whereas the English cat is alive, well-fed and has caught a mouse."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two contrasts: 3 + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     },
+     "contextNote": [
+      "Answers must make a clear link between the two sides of the image."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-2-5",
+   "also": [
+    "jc-history-0-1",
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Answer should indicate that the artist has a negative view of the revolution and the answer should refer to evidence from the image.",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "Mark the quality of the answer on a sliding scale of 6 marks:",
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c",
+    "d",
+    "e",
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    10,
+    11
+   ],
+   "topic": "jc-history-2-5",
+   "also": [
+    "jc-history-0-4"
+   ],
+   "stem": [],
+   "join": "(d) asks for causes of \"the revolution you studied\", the one named in (c); (e) and (f) ask about \"this revolution\".",
+   "text": [
+    "(c) Name a revolution in Europe or the wider world (not in Ireland) that you studied as part of your Junior Cycle History course.",
+    "(d) Explain three causes of the revolution you studied.",
+    "(e) Name one person involved in this revolution and briefly describe his/her role in the revolution.",
+    "(f) Do you think that this revolution had a positive and/or negative impact on the country in which it took place? Tick (✓) one of the following.",
+    "Positive",
+    "Negative",
+    "Positive and negative",
+    "Give reasons for your answer based on events during the revolution and/or its long-term impact."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear identification of a revolution in Europe or the wider world",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Three causes of the named revolution",
+     "marks": 9,
+     "slide": [
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Cause",
+     "contextNote": [
+      "Mark each explanation on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Name of person",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Look for three points on his/her role in the revolution: 3 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     },
+     "contextNote": [
+      "Unrelated biographical information earns 0 marks."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tick",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Look for two reasons: 2 x 3 marks",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Reason",
+     "contextNote": [
+      "Evaluate each reason on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-1-2",
+   "stem": [
+    "Millions of Irish people emigrated during the 1800s."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "The Famine/the Great Famine/the Great Hunger",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-1-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Positive(s) and negative(s), with evidence from source",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "Mark the quality of each point on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-1-2",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 12 marks: • A key point relating to an aspect of the painting • A development of a key point offering new commentary/perspective/contextual knowledge relating to post-Famine Ireland",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 4,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     },
+     "contextNote": [
+      "Answers could refer to housing, furniture, rural life, clothing, footwear, family life, literacy, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-1-2",
+   "stem": [
+    "Millions of Irish people emigrated during the 1800s."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The millions of Irish emigrants and their descendants who live outside Ireland in countries such as the US and GB (or similar definition).",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the answer on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-1-2",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "To send or receive family news/to keep a connection with family/to offset loneliness or homesickness/to send or receive money, etc.",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "Mark the quality of the answer on a sliding scale of 6 marks:",
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "f"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-1-2",
+   "also": [
+    "jc-history-0-0"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "They are primary sources/as evidence of the emigrant experience/to learn about jobs done by emigrants/to learn about wages/to understand the lives and emotions of named individuals, etc.",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "Mark the quality of the answer on a sliding scale of 6 marks:",
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-1-7",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "text": [
+    "In 1978, what was the number of TDs in each category below?",
+    "Number of TDs who were men:",
+    "Number of TDs who were women:",
+    "Total number of TDs:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Men = 142",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Women = 6",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Total = 148",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-0-2",
+   "also": [
+    "jc-history-1-7"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Yes and/or no",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Explanation",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the explanation on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-0-3",
+   "also": [
+    "jc-history-1-7"
+   ],
+   "stem": [
+    "This question is about the experience of women in Irish society during the twentieth century."
+   ],
+   "matching": "Chronological order: [2], 5, 3, 1, 6, 4",
+   "text": [
+    "Insert numbers 1, 3, 4, 5 and 6 in the right-hand column above to put the political achievements of the six women in chronological order, beginning with the earliest.",
+    "Máire Geoghegan-Quinn (b. 1950) — 2",
+    "Mary Harney (b. 1953)",
+    "Nan Joyce (1940-2018)",
+    "Countess Markievicz (1868-1927)",
+    "Mary McAleese (b. 1951)",
+    "Mary Robinson (b. 1944)"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Mary Harney (b. 1953) — 5",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Nan Joyce (1940-2018) — 3",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Countess Markievicz (1868-1927) — 1",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Mary McAleese (b. 1951) — 6",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Mary Robinson (b. 1944) — 4",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-1-7",
+   "also": [
+    "jc-history-0-3"
+   ],
+   "stem": [
+    "This question is about the experience of women in Irish society during the twentieth century."
+   ],
+   "text": [
+    "Who were the first two women to serve as ministers in Irish governments, and how many years separated their appointments as minister?",
+    "First woman minister:",
+    "Second woman minister:",
+    "Number of years between their appointments:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Countess Markievicz",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Máire Geoghegan-Quinn",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "60 years",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-1-7",
+   "stem": [
+    "This question is about the experience of women in Irish society during the twentieth century."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "First Traveller to run for the Dáil/won 581 votes/drew attention to issues of justice and human rights",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-1-7",
+   "stem": [
+    "This question is about the experience of women in Irish society during the twentieth century."
+   ],
+   "text": [
+    "Describe key changes in the experience of Irish women during the twentieth century in one or more of the following areas:",
+    "• Education",
+    "• Sport/leisure",
+    "• Family life/life in the home",
+    "• Employment/work outside the home"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following in relation to one or more of the headings listed to a maximum of 15 marks: • A key point relating to one of the headings above • A development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     }
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "terms"
+   ],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-2-10",
+   "text": [
+    "One of the terms from below has been matched with an explanation in the table. Match eight other terms with explanations in the table."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "8 x 3 marks",
+     "marks": null,
+     "group": {
+      "claimMax": 8,
+      "perOption": 3,
+      "options": [
+       "1. Superpowers",
+       "2. Western bloc",
+       "3. Eastern bloc",
+       "4. Communism",
+       "5. Capitalism",
+       "6. Iron Curtain",
+       "7. Domino Theory",
+       "8. Containment",
+       "9. Blockade",
+       "10. Arms Race",
+       "12. Détente"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-2-10",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "matching": "The boat/Uncle Sam • [The hammer and sickle] • The red iceberg • The tombstones",
+   "text": [
+    "One of the symbols listed above has been matched with its meaning in the box below. Match the other symbols with their meanings in the box below.",
+    "The USA is represented by",
+    "The USSR is represented by — the hammer and sickle",
+    "Communism is represented by",
+    "Countries under communist rule are represented by"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "The USA is represented by — The boat/Uncle Sam",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Communism is represented by — The red iceberg",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Countries under communist rule are represented by — The tombstones",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    16
+   ],
+   "topic": "jc-history-0-1",
+   "also": [
+    "jc-history-0-2",
+    "jc-history-2-10"
+   ],
+   "text": [
+    "What was the attitude of the artist who produced The Red Iceberg to communism? Tick (✓) one of the following:",
+    "Pro-communism",
+    "Anti-communism",
+    "Neutral",
+    "Give two reasons for your answer, based on evidence from Source 1."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Tick for anti-communism",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Two reasons",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Reason",
+     "contextNote": [
+      "Mark the quality of each reason on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Specific reference to the image required to earn full 3 marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    17
+   ],
+   "topic": "jc-history-2-10",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of person, issue or event",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each relevant point as follows to listed to a maximum of 9 marks: • A key point relating to how the named person, issue or event contributed to tension during the Cold War • A development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     },
+     "contextNote": [
+      "Unrelated biographical information earns 0 marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    18
+   ],
+   "topic": "jc-history-2-13",
+   "also": [
+    "jc-history-0-0",
+    "jc-history-0-5"
+   ],
+   "join": "(b) and (c) ask about \"your chosen theme\", the one named in (a); (d) asks which of \"the changes you described in part (c)\" mattered most.",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear identification of a relevant theme",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "One primary source",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Information contained in this source",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the second part of the answer on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 18 marks: • A key point relating to the chosen theme • A key point linked to change in the chosen theme • A development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 6,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "One change clearly identified",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Two reasons why this change is the most significant",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Reason",
+     "contextNote": [
+      "Mark the quality of each reason on a sliding scale of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  }
+ ]
+}

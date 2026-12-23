@@ -70,6 +70,61 @@
   {
    "unit": "listening",
    "key": [
+    "LA",
+    3,
+    null,
+    null
+   ],
+   "page": 4,
+   "schemePage": 10,
+   "intro": "You will hear Lili introduce herself.",
+   "question": "What hobbies do the family members have? Tick (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "text": "singing"
+    },
+    {
+     "text": "drawing"
+    },
+    {
+     "text": "playing computer games",
+     "schemeText": "playing computer game"
+    },
+    {
+     "text": "jogging"
+    },
+    {
+     "text": "playing basketball"
+    }
+   ],
+   "rows": [
+    {
+     "answer": "father",
+     "marks": 3
+    },
+    {
+     "answer": "mother",
+     "marks": 3
+    },
+    {
+     "answer": "older brother",
+     "marks": 3
+    },
+    {
+     "answer": "Lili",
+     "marks": 3
+    },
+    {
+     "answer": "Lili",
+     "marks": 3
+    }
+   ],
+   "marks": 15
+  },
+  {
+   "unit": "listening",
+   "key": [
     "LB",
     1,
     "a",
@@ -170,6 +225,23 @@
      "marks": 4
     }
    ]
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LB",
+    3,
+    null,
+    null
+   ],
+   "page": 5,
+   "schemePage": 11,
+   "intro": "You will hear a conversation between a lady and a travel agent.",
+   "question": "What is her mobile number? Indicate your answers in each case by inserting the missing numbers.",
+   "shape": "grid",
+   "gridHead": "1",
+   "marks": 8,
+   "gridNoHead": true
   },
   {
    "unit": "listening",
@@ -285,6 +357,67 @@
     }
    ],
    "marks": 9
+  },
+  {
+   "unit": "listening",
+   "key": [
+    "LD",
+    null,
+    null,
+    null
+   ],
+   "page": 7,
+   "schemePage": 11,
+   "intro": "You will hear an announcement made by a tour guide.",
+   "question": "Match the corresponding activities with the time. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "text": "have breakfast"
+    },
+    {
+     "text": "have lunch"
+    },
+    {
+     "text": "have dinner"
+    },
+    {
+     "text": "visit Dublin Zoo"
+    },
+    {
+     "text": "go shopping"
+    },
+    {
+     "text": "watch the dance"
+    }
+   ],
+   "rows": [
+    {
+     "answer": "9:30 a.m.",
+     "marks": 3
+    },
+    {
+     "answer": "1:00 p.m.",
+     "marks": 3
+    },
+    {
+     "answer": "6:00 p.m.",
+     "marks": 3
+    },
+    {
+     "answer": "10:00 a.m.",
+     "marks": 3
+    },
+    {
+     "answer": "5:00 p.m.",
+     "marks": 3
+    },
+    {
+     "answer": "2:00 p.m.",
+     "marks": 3
+    }
+   ],
+   "marks": 18
   },
   {
    "unit": "listening",
@@ -459,6 +592,55 @@
    ]
   },
   {
+   "unit": "listening",
+   "key": [
+    "LF",
+    4,
+    null,
+    null
+   ],
+   "covers": [
+    [
+     "LF",
+     4,
+     "a",
+     null
+    ],
+    [
+     "LF",
+     4,
+     "b",
+     null
+    ]
+   ],
+   "page": 9,
+   "schemePage": 12,
+   "intro": "You will hear a conversation between two passengers, Li Ming and Zhang Qiu.",
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "items": [
+    {
+     "label": "(a)",
+     "text": "The conversation happens in the afternoon."
+    },
+    {
+     "label": "(b)",
+     "text": "Li Ming wants to have a rest before they arrive in Beijing."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 3
+    },
+    {
+     "answer": "False",
+     "marks": 3
+    }
+   ],
+   "marks": 6
+  },
+  {
    "unit": "reading",
    "key": [
     "A",
@@ -512,6 +694,60 @@
    "key": [
     "A",
     4,
+    "e",
+    "ii"
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "marks": 3,
+   "items": [
+    {
+     "label": "(ii)",
+     "text": "This is the first time the author comes to China."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "True",
+     "marks": 3
+    }
+   ],
+   "conceptId": "man-author-before-box",
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "e",
+    "iii"
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "question": "Write whether the following sentences are True or False. Tick (✓) the correct box.",
+   "shape": "ticks",
+   "marks": 3,
+   "items": [
+    {
+     "label": "(iii)",
+     "text": "The author never tried Chinese food before coming to China."
+    }
+   ],
+   "rows": [
+    {
+     "answer": "False",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
     "f",
     "i"
    ],
@@ -550,6 +786,217 @@
     }
    ],
    "directive": "(Any correct translation = 1 mark)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "h",
+    null
+   ],
+   "page": 9,
+   "schemePage": 7,
+   "question": "Write down the radicals of the following characters and the meaning of the radicals.",
+   "shape": "grid",
+   "gridHead": "Radical of the character (Answer in Chinese)",
+   "marks": 6,
+   "schemeGridHead": "Radical of the character (Answer in Chinese)"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    2,
+    "b",
+    null
+   ],
+   "page": 4,
+   "schemePage": 4,
+   "question": "When will the competition take place?",
+   "conceptId": "man-competition-place-take",
+   "shape": "points",
+   "marks": 16,
+   "note": "(8 marks each. Partial marks for each box = 4 marks)",
+   "rows": [
+    {
+     "answer": "1st of May",
+     "marks": 8,
+     "permittedMarks": [
+      0,
+      4,
+      8
+     ],
+     "for": "Month and date:"
+    },
+    {
+     "answer": "10:00 a.m.",
+     "marks": 8,
+     "permittedMarks": [
+      0,
+      4,
+      8
+     ],
+     "for": "Time:"
+    }
+   ],
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "i",
+    null
+   ],
+   "page": 9,
+   "schemePage": 7,
+   "question": "There are four words in the text which include the character ‘study’. Find three of them, write the word in Chinese and provide the meaning in English.",
+   "conceptId": "man-find-include-meaning",
+   "shape": "mixed",
+   "marks": 6,
+   "rows": [
+    {
+     "options": [
+      "大学",
+      "同学",
+      "学习",
+      "学校"
+     ],
+     "pick": 3,
+     "per": 1,
+     "note": "(Any three Chinese words = 1 mark each)"
+    },
+    {
+     "options": [
+      "大学 – college/university",
+      "同学 – classmate",
+      "学习 – study/learn",
+      "学校 – school"
+     ],
+     "pick": 3,
+     "per": 1,
+     "note": "(Any three English meanings of the Chinese words = 1 mark each)"
+    }
+   ],
+   "topicId": "mandarin-chinese-3-2"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "c",
+    null
+   ],
+   "page": 7,
+   "schemePage": 6,
+   "question": "List two cards mentioned in the diary entry.",
+   "conceptId": "man-cards-diary-entry",
+   "shape": "pick",
+   "pick": 2,
+   "per": 1,
+   "marks": 2,
+   "rows": [
+    {
+     "answer": "Phone card (SIM card)"
+    },
+    {
+     "answer": "bank card"
+    },
+    {
+     "answer": "bus card (leap card/transport card)"
+    }
+   ],
+   "directive": "(Any two of the above three types of cards = 1 mark each)",
+   "topicId": "mandarin-chinese-3-3"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    4,
+    "g",
+    null
+   ],
+   "page": 8,
+   "schemePage": 6,
+   "question": "In your opinion, would the two types of 面条 mentioned in the diary taste the same? Please give one reason.",
+   "conceptId": "man-diary-opinion-please",
+   "shape": "unprinted",
+   "marks": 1,
+   "directive": "Open question: Any reasonable explanation gets full marks.",
+   "topicId": "mandarin-chinese-3-3"
+  },
+  {
+   "unit": "reading",
+   "key": [
+    "A",
+    1,
+    null,
+    null
+   ],
+   "page": 3,
+   "schemePage": 4,
+   "question": "Match the pictures with the corresponding words. Indicate your answers in each case by inserting the letter which corresponds in the boxes.",
+   "shape": "points",
+   "marks": 10,
+   "rows": [
+    {
+     "answer": "B",
+     "marks": 1,
+     "for": "书包"
+    },
+    {
+     "answer": "D",
+     "marks": 1,
+     "for": "面包"
+    },
+    {
+     "answer": "H",
+     "marks": 1,
+     "for": "火车"
+    },
+    {
+     "answer": "A",
+     "marks": 1,
+     "for": "汽车"
+    },
+    {
+     "answer": "F",
+     "marks": 1,
+     "for": "电脑"
+    },
+    {
+     "answer": "I",
+     "marks": 1,
+     "for": "电灯"
+    },
+    {
+     "answer": "G",
+     "marks": 1,
+     "for": "米饭"
+    },
+    {
+     "answer": "C",
+     "marks": 1,
+     "for": "饭店"
+    },
+    {
+     "answer": "J",
+     "marks": 1,
+     "for": "手机"
+    },
+    {
+     "answer": "E",
+     "marks": 1,
+     "for": "飞机"
+    }
+   ],
+   "matchGrid": true,
+   "conceptId": "man-case-corresponding-corresponds",
+   "topicId": "mandarin-chinese-3-3"
   }
  ]
 }

@@ -1,0 +1,1773 @@
+{
+ "questions": {
+  "1": {
+   "stem": [
+    "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s.",
+    "Study the timeline below and answer the questions which follow."
+   ],
+   "schemeTotal": 57,
+   "sources": {
+    "t": {
+     "kind": "source-illustration",
+     "label": "Timeline",
+     "title": "Timeline: Monasterboice, 500-1200",
+     "p": 3,
+     "box": [
+      54,
+      236,
+      545,
+      668
+     ]
+    },
+    "art": {
+     "kind": "source-illustration",
+     "label": "Artefacts",
+     "title": "Artefacts: the three works of art printed with part (e)",
+     "p": 4,
+     "box": [
+      80,
+      274,
+      545,
+      520
+     ]
+    }
+   }
+  },
+  "2": {
+   "stem": [
+    "Archaeology students at University College Dublin (UCD) built a medieval round house based on an 8th century house uncovered during excavations in Co. Antrim.",
+    "Look at the sources below and answer the questions which follow."
+   ],
+   "schemeTotal": 36,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: Photographs of the UCD medieval round house.",
+     "p": 6,
+     "box": [
+      54,
+      148,
+      545,
+      352
+     ]
+    },
+    "s2": {
+     "kind": "source-text",
+     "label": "Source 2",
+     "title": "Source 2: Information about the UCD medieval round house.",
+     "p": 6,
+     "box": [
+      54,
+      363,
+      545,
+      580
+     ]
+    }
+   }
+  },
+  "3": {
+   "stem": [
+    "Answer the questions below which deal with exploration and colonisation in the 1400-1500s."
+   ],
+   "schemeTotal": 48,
+   "sources": {
+    "gaps": {
+     "kind": "source-illustration",
+     "label": "Terms and gaps",
+     "title": "Terms and gaps: the list and passage printed with part (a)",
+     "p": 9,
+     "box": [
+      54,
+      128,
+      545,
+      516
+     ],
+     "inline": true
+    },
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: Statue of Christopher Columbus.",
+     "p": 10,
+     "box": [
+      54,
+      52,
+      545,
+      400
+     ]
+    }
+   }
+  },
+  "4": {
+   "stem": [
+    "Answer the questions below which deal with the contribution of technological developments and innovation to historical change."
+   ],
+   "schemeTotal": 33,
+   "sources": {}
+  },
+  "5": {
+   "stem": [
+    "The introduction of the Third Home Rule Bill in the House of Commons led to the “Home Rule Crisis”, 1912-1914.",
+    "Study the source below and answer the questions which follow."
+   ],
+   "schemeTotal": 45,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: Extracts from speeches by party leaders in the House of Commons, 11 April 1912.",
+     "p": 14,
+     "box": [
+      54,
+      125,
+      545,
+      550
+     ]
+    },
+    "roles": {
+     "kind": "source-illustration",
+     "label": "Leaders and roles",
+     "title": "Leaders and roles: the box printed with part (a)",
+     "p": 14,
+     "box": [
+      76,
+      595,
+      545,
+      712
+     ],
+     "inline": true
+    },
+    "ticks": {
+     "kind": "source-illustration",
+     "label": "For or against",
+     "title": "For or against Home Rule: the table printed with part (b)",
+     "p": 15,
+     "box": [
+      80,
+      74,
+      545,
+      170
+     ],
+     "inline": true
+    }
+   }
+  },
+  "6": {
+   "stem": [
+    "This question deals with archives and census material."
+   ],
+   "schemeTotal": 63,
+   "sources": {
+    "s1": {
+     "kind": "source-text",
+     "label": "Source 1",
+     "title": "Source 1: Extract from a government announcement about the 1926 census.",
+     "p": 17,
+     "box": [
+      54,
+      107,
+      545,
+      268
+     ]
+    },
+    "tf": {
+     "kind": "source-illustration",
+     "label": "True or false",
+     "title": "True or false: the table printed with part (c)",
+     "p": 17,
+     "box": [
+      80,
+      543,
+      545,
+      680
+     ],
+     "inline": true
+    },
+    "s2": {
+     "kind": "source-illustration",
+     "label": "Source 2",
+     "title": "Source 2: Photograph of Scattery Island.",
+     "p": 18,
+     "box": [
+      54,
+      103,
+      545,
+      282
+     ]
+    },
+    "s3": {
+     "kind": "source-illustration",
+     "label": "Source 3",
+     "title": "Source 3: An extract from the 1911 census giving details of one household on Scattery Island.",
+     "p": 18,
+     "box": [
+      54,
+      308,
+      545,
+      616
+     ]
+    },
+    "facts": {
+     "kind": "source-illustration",
+     "label": "Facts",
+     "title": "Facts about Scattery Island: the table printed with part (h)",
+     "p": 19,
+     "box": [
+      80,
+      480,
+      545,
+      708
+     ],
+     "inline": true
+    }
+   }
+  },
+  "7": {
+   "stem": [
+    "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.",
+    "All land, crops and animals were collectivised into large state farms.",
+    "Look at the sources below and answer the questions which follow."
+   ],
+   "schemeTotal": 42,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: a Soviet poster from 1930 showing life on a collective farm.",
+     "p": 20,
+     "box": [
+      54,
+      133,
+      545,
+      450
+     ]
+    },
+    "s2": {
+     "kind": "source-text",
+     "label": "Source 2",
+     "title": "Source 2: an eye-witness account of the Ukrainian famine, 1932-1933, which was caused by Stalin’s policy of collectivisation.",
+     "p": 20,
+     "box": [
+      54,
+      457,
+      545,
+      606
+     ]
+    }
+   }
+  },
+  "8": {
+   "stem": [
+    "The 1960s was an important decade in Ireland, Europe and the wider world.",
+    "Bob Dylan, an American singer and songwriter, born in 1941, became a major figure in popular culture during the 1960s.",
+    "Examine the sources below and answer the questions which follow."
+   ],
+   "schemeTotal": 36,
+   "sources": {
+    "s1": {
+     "kind": "source-illustration",
+     "label": "Source 1",
+     "title": "Source 1: Vinyl album cover for The Times They Are A-Changin’, released on January 13, 1964.",
+     "p": 23,
+     "box": [
+      54,
+      142,
+      545,
+      398
+     ]
+    },
+    "s2": {
+     "kind": "source-text",
+     "label": "Source 2",
+     "title": "Source 2: Extract from the lyrics of The Times They Are A-Changin’ recorded in Columbia Studio, 7th Avenue, New York City, August 6 – October 31, 1963.",
+     "p": 23,
+     "box": [
+      54,
+      405,
+      545,
+      602
+     ]
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "t"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-3",
+   "also": [
+    "jc-history-1-0"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "700 years",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "t"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-0-3",
+   "also": [
+    "jc-history-1-0"
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Five arrows, reasonably on target 5 x 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     }
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-1-0",
+   "stem": [
+    "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s."
+   ],
+   "text": [
+    "Name one other Early Christian monastery in Ireland and name its founder.",
+    "Monastery:",
+    "Founder:"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of monastery",
+     "marks": 3,
+     "contextNote": [
+      "Answer may refer to lesser known local monasteries/founders."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Name of its founder",
+     "marks": 3,
+     "contextNote": [
+      "Saint’s name without monastery name 0 marks",
+      "If the monastery and founder are not correctly matched, award 3m max."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-1-0",
+   "stem": [
+    "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two valid uses 3 marks + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "bell-tower",
+       "lookout",
+       "storage",
+       "refuge"
+      ]
+     },
+     "contextNote": [
+      "Possible uses could include bell-tower/lookout/storage/refuge, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "art"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-1-0",
+   "stem": [
+    "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Book of Durrow: scribe/calligrapher/illuminator",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Derrynaflan Chalice: gold, silver, metal or black smith/smith/metal worker",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Cross of Muiredach: stone mason/sculptor/stone carver",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "f"
+   ],
+   "sources": [
+    "art"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-history-1-0",
+   "stem": [
+    "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "A named item/artefact",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Description of item/artefact",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the quality of the description on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "g"
+   ],
+   "sources": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-history-1-0",
+   "also": [
+    "jc-history-0-5"
+   ],
+   "stem": [
+    "Monasterboice was an Early Christian monastery founded by Saint Buite in the late 400s."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Description of two ways in which Christianity influenced Irish life after 1200.",
+     "marks": 12,
+     "slide": [
+      6,
+      6
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "Mark the quality of each point on a sliding scale out of 6 marks each.",
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Accept relevant points after 1200 up to modern times.",
+      "Points that lack any development/descriptive element, award 2 max. per point."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-0-3",
+   "stem": [
+    "Archaeology students at University College Dublin (UCD) built a medieval round house based on an 8th century house uncovered during excavations in Co. Antrim."
+   ],
+   "text": [
+    "Which of the following years are in the 8th century? Tick (√) one of the following.",
+    "700s AD",
+    "800s AD",
+    "900s AD"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "700s AD",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-0-8",
+   "also": [
+    "jc-history-2-1"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Look for three different points 3 x 3 marks",
+     "marks": 9,
+     "slide": [
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "Answers could refer to the building materials used for the walls/the roof/temperature/smoke, pollution/bedding/animals and insects, etc.",
+      "If the answer contains no direct or implied reference to the source(s), award 2 marks max. per point."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-0-5",
+   "also": [
+    "jc-history-2-1"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Three differences 3 x 3 marks",
+     "marks": 9,
+     "slide": [
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Difference",
+     "contextNote": [
+      "If the answer contains no direct or implied reference to the source(s), award 2 marks max. per point."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-history-2-1",
+   "stem": [
+    "Archaeology students at University College Dublin (UCD) built a medieval round house based on an 8th century house uncovered during excavations in Co. Antrim."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 15 marks: • A key point explaining low average life expectancy • A development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     },
+     "contextNote": [
+      "Answers could refer to lack of hygiene, disease/Black Death, famine/food shortages/poor diet, deaths in childbirth, high infant/child mortality, poor medical care, warfare, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "gaps"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-2-4",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "12 x 2 marks",
+     "marks": null,
+     "group": {
+      "claimMax": 12,
+      "perOption": 2,
+      "options": [
+       "1 = caravel",
+       "2 = hull",
+       "3 = sails",
+       "4 = compass",
+       "5 = astrolabe",
+       "6 = log and line",
+       "7 = lead and line",
+       "8 = water",
+       "9 = scurvy",
+       "10 = cartography",
+       "11 = portolan",
+       "12 = circumnavigation"
+      ]
+     },
+     "contextNote": [
+      "Award 2 marks or 0 marks for each term."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-2-4",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "Two valid reasons 3 marks + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "expanding empires",
+       "finding new trade routes",
+       "exploiting the natural resources of new territories",
+       "growing cash crops such as sugar, coffee and cotton",
+       "establishing trading posts",
+       "spreading Christianity",
+       "fame and glory"
+      ]
+     },
+     "contextNote": [
+      "Answers may refer to aims such as expanding empires, finding new trade routes, exploiting the natural resources of new territories, growing cash crops such as sugar, coffee and cotton, establishing trading posts, spreading Christianity, fame and glory, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-history-0-7",
+   "also": [
+    "jc-history-0-6",
+    "jc-history-2-4"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Two different perspectives",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Perspective",
+     "contextNote": [
+      "Mark the quality of each point on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Points should refer to people’s views of Columbus rather than to Columbus himself to gain full marks.",
+      "Award 1 mark max. each to basic statements such as “some people like him” and “some people hate him”."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-history-2-9",
+   "also": [
+    "jc-history-2-4"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "The crime of trying to deliberately destroy, in whole or in part, a group of people based on their religious, national, racial or ethnic background (or similar definition).",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the answer on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-history-2-4",
+   "also": [
+    "jc-history-2-9"
+   ],
+   "text": [
+    "In your opinion, is it fair to link Columbus to genocide? Tick (√) one of the following.",
+    "Yes",
+    "No",
+    "Explain your opinion using your knowledge of American history after 1492."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Tick for yes or no",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Explanation of opinion",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     },
+     "contextNote": [
+      "Award 3 marks for each valid point supported by reference to relevant aspect(s) of North or South American history after 1492, to a maximum of six marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-history-2-6",
+   "also": [
+    "jc-history-0-5"
+   ],
+   "join": "(b) to (e) ask about \"this\" development or innovation: the one named in (a).",
+   "text": [
+    "(a) Name a technological development or innovation you studied as part of your Junior Cycle History course.",
+    "(b) Give the date or time period during which this technological development or innovation occurred.",
+    "(c) In what area of life did this development or innovation bring about change? (e.g. agriculture, industry, transport, etc.)",
+    "(d) Give details about the technological development or innovation that you studied.",
+    "(e) Do you think this development or innovation in technology made people’s lives better or worse? Tick (√) one of the following.",
+    "Better",
+    "Worse",
+    "Explain your opinion."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear identification of a specific development/innovation",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Date/time period relevant to the named development/innovation",
+     "marks": 3,
+     "contextNote": [
+      "Note: award 3 marks to accurate dates and/or to a specific time period, e.g. during the Renaissance/the Industrial Revolution/World War II, etc."
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Area of life relevant to the named development/innovation",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to valid points to a maximum of 12 marks: • The background/context for the technological development or innovation being described • Relevant information about the person(s) involved • How the innovation/development was made/created • How the innovation/development worked • Relevant impact/consequences • A development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 4,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     }
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tick for better or worse",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Explanation of opinion",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     },
+     "contextNote": [
+      "Award 3 marks for valid points supported by reference to the impact of the development/innovation on people’s lives, to a maximum of nine marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1",
+    "roles"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-1-3",
+   "matching": "Edward Carson, John Redmond, H. H. Asquith",
+   "text": [
+    "Fill in the names of the leaders in the box below."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Leader of the Unionist Party — Edward Carson",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Leader of the Home Rule Party (Irish Parliamentary Party) — John Redmond",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Prime Minister and leader of the Liberal Party — H. H. Asquith",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1",
+    "ticks"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-1-3",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "H. H. Asquith FOR Home Rule",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Edward Carson AGAINST Home Rule",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "John Redmond FOR Home Rule",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-1-3",
+   "also": [
+    "jc-history-0-0"
+   ],
+   "text": [
+    "Using Source 1, explain how you know that each leader was either for or against Home Rule.",
+    "H. H. Asquith:",
+    "Edward Carson:",
+    "John Redmond:"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "One valid point for each leader 3 x 3 marks",
+     "marks": 9,
+     "slide": [
+      3,
+      3,
+      3
+     ],
+     "partLabel": "Leader",
+     "contextNote": [
+      "If the answer contains no direct or implied reference to the source, award 2 marks max. per point."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-history-1-3",
+   "stem": [
+    "The introduction of the Third Home Rule Bill in the House of Commons led to the “Home Rule Crisis”, 1912-1914."
+   ],
+   "text": [
+    "Write an account of a leader who was involved in the parliamentary tradition in Irish politics.",
+    "Your account could include points such as:",
+    "• When and why the leader became involved in politics",
+    "• Political events/campaigns in which the leader took part",
+    "• The leader’s role in parliament",
+    "• Success and/or failure in the leader’s political career, etc."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of leader",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 18 marks: • A key point about the leader • A development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 6,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     },
+     "contextNote": [
+      "Biographical information unrelated to the leader’s political career, award 3 marks max."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-9",
+   "text": [
+    "According to Source 1, how many different data sets were collected about each individual in 1926? Give examples of two of these types of data.",
+    "Number of data sets:",
+    "First example:",
+    "Second example:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "21 data sets",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Two types of data (name, age, sex, etc.) 3 marks + 3 marks",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 2,
+      "perOption": 3,
+      "options": [
+       "name",
+       "age",
+       "sex"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-9",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Decreased",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Supporting evidence from source",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "tf"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-9",
+   "matching": "True, true, false",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "The National Archives provides access to original records such as government records, court records and census records. — True",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "The records in the National Archives are primary sources for the study of Irish history. — True",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "You can borrow records from the National Archives and take them home, like borrowing a book from a library. — False",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-0",
+   "also": [
+    "jc-history-1-0"
+   ],
+   "stem": [
+    "This question deals with archives and census material.",
+    "Scattery Island is in the River Shannon near Kilrush, Co. Clare.",
+    "Look at the sources below and answer the questions which follow."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "The round tower/monastic ruins",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "s3"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-9",
+   "also": [
+    "jc-history-1-12"
+   ],
+   "stem": [
+    "This question deals with archives and census material.",
+    "Scattery Island is in the River Shannon near Kilrush, Co. Clare.",
+    "Look at the sources below and answer the questions which follow."
+   ],
+   "text": [
+    "According to Source 3, how many generations of the Griffin family are included in the 1911 census? Under which heading in the source can this evidence be found?",
+    "Number of generations:",
+    "Heading:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Three generations",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Heading: Relation to head",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "f"
+   ],
+   "sources": [
+    "s3"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-9",
+   "also": [
+    "jc-history-1-12"
+   ],
+   "stem": [
+    "This question deals with archives and census material.",
+    "Scattery Island is in the River Shannon near Kilrush, Co. Clare.",
+    "Look at the sources below and answer the questions which follow."
+   ],
+   "text": [
+    "According to Source 3, how many sons and daughters had Michael and Mary Griffin?",
+    "Sons:",
+    "Daughters:"
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "3 sons",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "4 daughters",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "g"
+   ],
+   "sources": [
+    "s3"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-9",
+   "also": [
+    "jc-history-1-12"
+   ],
+   "stem": [
+    "This question deals with archives and census material.",
+    "Scattery Island is in the River Shannon near Kilrush, Co. Clare.",
+    "Look at the sources below and answer the questions which follow."
+   ],
+   "text": [
+    "Name one member of the household who was not a member of the family. Give two pieces of evidence from Source 3 to show that this person was not a member of the family.",
+    "Name:",
+    "1.",
+    "2."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Thomas Blake",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "different surname",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "servant",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "h"
+   ],
+   "sources": [
+    "facts"
+   ],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-history-0-3",
+   "also": [
+    "jc-history-1-12"
+   ],
+   "stem": [
+    "This question deals with archives and census material.",
+    "Scattery Island is in the River Shannon near Kilrush, Co. Clare."
+   ],
+   "matching": "1, 5, 3, 4, 2",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "There were 84 people living on Scattery Island in 1936. — 1",
+     "marks": 3,
+     "contextNote": [
+      "Award 3 marks or 0 marks to each number."
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Visitors can now take boat trips to Scattery from Kilrush Marina. — 5",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "In 1948, the island school closed down. — 3",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Scattery has been uninhabited since the last two residents left in 1978. — 4",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "During World War II (1939-1945), 12 island men lost their lives at sea. — 2",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "a"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-2-8",
+   "stem": [
+    "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.",
+    "All land, crops and animals were collectivised into large state farms."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Collectivisation/abolished individual farms",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-2-8",
+   "also": [
+    "jc-history-0-2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Award 3 marks each to two valid points",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "Answer could refer to people working together in a co-operative manner, plentiful harvest, horse-power and machinery, children having a picnic, etc.",
+      "If the answer contains no direct or implied reference to the source, award 2 marks max. per point."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-2-8",
+   "also": [
+    "jc-history-0-0"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Award 3 marks to one valid point",
+     "marks": 3,
+     "contextNote": [
+      "Answer could refer to famine, starvation, etc.",
+      "If the answer contains no direct or implied reference to the source, award 2 marks max. per point."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-0-1",
+   "also": [
+    "jc-history-2-8"
+   ],
+   "stem": [
+    "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.",
+    "All land, crops and animals were collectivised into large state farms."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Information (especially of a biased or misleading nature) used to promote a political cause/point of view (or similar definition).",
+     "marks": 3,
+     "slide": [
+      3
+     ],
+     "contextNote": [
+      "Mark the answer on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "e"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-history-0-1",
+   "also": [
+    "jc-history-0-2",
+    "jc-history-2-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Mark the quality of the explanation on a sliding scale out of 6 marks",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "5-6 marks = excellent",
+      "3-4 marks = good/very good",
+      "1-2 marks = poor/fair",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    "f",
+    "g"
+   ],
+   "sources": [],
+   "schemePages": [
+    14
+   ],
+   "topic": "jc-history-2-8",
+   "stem": [
+    "In 1929, the communist dictator of Soviet Russia, Josef Stalin, abolished Individual farms.",
+    "All land, crops and animals were collectivised into large state farms."
+   ],
+   "join": "(g) asks how fascism affected life in \"that country\": the one named in (f).",
+   "text": [
+    "(f) Name the fascist country you studied as part of your Junior Cycle History course and name the country’s leader.",
+    "(g) How did fascism affect life in that country?",
+    "Your answer could include points relating to one or more of the following:",
+    "• Political and/or economic life",
+    "• Family life, education and/or youth groups",
+    "• Propaganda and/or terror, etc."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Name of fascist country",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "That country’s leader",
+     "marks": 3,
+     "contextNote": [
+      "Do not award marks for the name of a communist country/leader."
+     ]
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Award 3 marks to each of the following to a maximum of 15 marks: • A key point about life in the named fascist country • A development of a key point offering new information",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [],
+      "responseSlotsOnly": true
+     },
+     "contextNote": [
+      "Answer must relate to a fascist country to gain marks."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-2-12",
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Accept 22 or 23 years",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "s2"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-2-12",
+   "also": [
+    "jc-history-0-0"
+   ],
+   "text": [
+    "When and where was The Times They Are A-Changin’ recorded?",
+    "When:",
+    "Where:"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "August 6 – October 31, 1963",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "1963 1 mark"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Columbia Studio, 7th Avenue, New York (2 or 3 parts)",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      3
+     ],
+     "contextNote": [
+      "One part of location 1 mark"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "s1"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-0-5",
+   "also": [
+    "jc-history-2-12"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Look for two valid points 3 marks + 3 marks",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Way",
+     "contextNote": [
+      "Mark each point on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant",
+      "Answers may refer to cassette tapes, MTV, compact discs, iPods, online streaming services, etc."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "s1",
+    "s2"
+   ],
+   "schemePages": [
+    15
+   ],
+   "topic": "jc-history-0-0",
+   "also": [
+    "jc-history-2-12"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Look for two valid points 3 marks + 3 marks",
+     "marks": 6,
+     "slide": [
+      3,
+      3
+     ],
+     "partLabel": "Point",
+     "contextNote": [
+      "Mark each point on a sliding scale out of 3 marks:",
+      "3 marks = very good",
+      "2 marks = good/fair",
+      "1 mark = poor",
+      "0 marks = no merit/incorrect/irrelevant"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "e",
+    "f"
+   ],
+   "sources": [],
+   "schemePages": [
+    15,
+    16
+   ],
+   "topic": "jc-history-2-12",
+   "also": [
+    "jc-history-1-10",
+    "jc-history-0-5"
+   ],
+   "stem": [
+    "The 1960s was an important decade in Ireland, Europe and the wider world.",
+    "Bob Dylan, an American singer and songwriter, born in 1941, became a major figure in popular culture during the 1960s."
+   ],
+   "join": "(f) asks about \"this personality, issue or event\": the one named in (e).",
+   "text": [
+    "Do not write about Bob Dylan in your answers to parts (e) and (f) below.",
+    "(e) From your study of the 1960s as an important decade in Irish, European and/or world history, give the name of one personality, issue or event from the 1960s.",
+    "(f) Does this personality, issue or event show that the 1960s was a time of change? Tick (√) one of the following.",
+    "Yes",
+    "No",
+    "Explain your answer, using information about the personality, issue or event you studied."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear identification of personality, issue or event",
+     "marks": 3
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Tick for yes or no",
+     "marks": 3
+    },
+    {
+     "kind": "anyN",
+     "verbatim": "Explanation of opinion",
+     "marks": null,
+     "openList": true,
+     "group": {
+      "claimMax": 3,
+      "perOption": 3,
+      "options": [],
+      "unlistedAnswersOnly": true
+     },
+     "contextNote": [
+      "Award 3 marks for each valid point to a maximum of nine marks.",
+      "Points should relate the personality, issue or event to the concept of change.",
+      "Narrative accounts which make no reference to the concept of change should be capped at 3 marks."
+     ]
+    }
+   ]
+  }
+ ]
+}

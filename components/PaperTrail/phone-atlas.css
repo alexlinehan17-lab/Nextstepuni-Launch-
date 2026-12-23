@@ -1,0 +1,63 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ *
+ * Topic Atlas's map on a phone (PhoneAtlas.tsx), as agreed on 15 Dec 2026 at 390 x 844.
+ */
+.pat { padding-bottom: var(--space-8); color: var(--ink-primary); font-family: var(--font-ui); }
+.pat-title { max-width: 270px; margin: 0; padding: var(--space-5) 0 var(--space-4); outline: none; }
+.pat-choice { display: flex; gap: var(--space-2); }
+.pat-subject.ui-press { display: flex; flex: 1; align-items: center; gap: 10px; min-width: 0; min-height: 48px; padding: 3px 14px 3px 10px; border-radius: var(--r-ctl); text-align: left; }
+.pat-subject-art { display: grid; flex: none; place-items: center; width: 36px; }
+.pat-subject-name { flex: 1; min-width: 0; font-size: 16px; line-height: 20px; overflow-wrap: break-word; white-space: normal; }
+.pat-subject > svg { color: var(--ink-secondary); }
+.pat-search.ui-icon-btn { flex: none; width: 48px; height: 48px; border: 1px solid var(--outline-soft); border-radius: var(--r-ctl); background: var(--surface-paper); }
+.pat-search[aria-expanded='true'] { border-color: var(--ink-primary); box-shadow: inset 0 0 0 1px var(--ink-primary); }
+.pat-field { margin-top: var(--space-2); }
+
+/* One axis over every topic's line of marks, so a year stands in the same place all the way down. */
+.pat-head { margin-top: 18px; padding-bottom: var(--space-2); border-bottom: 1px solid var(--hairline); }
+.pat-head > p { margin: 0; }
+.pat-line { display: flex; align-items: center; gap: var(--space-4); }
+.pat-head > .pat-line { margin-top: var(--space-1); }
+.pat-axis, .pat-marks { display: flex; flex: 0 1 236px; justify-content: space-between; min-width: 0; font-variant-numeric: tabular-nums; }
+.pat-marks > i { display: block; flex: none; width: 4px; height: 16px; border-radius: 2px; background: var(--hairline); }
+.dark .pat-marks > i { background: var(--outline-soft); }
+.pat-marks > i[data-on] { background: var(--ink-primary); }
+.pat-strand { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-4); padding: var(--space-6) 0 var(--space-2); border-bottom: 1px solid var(--hairline); }
+.pat-strand h3 { margin: 0; }
+.pat-strand > .t-meta { flex: none; }
+.pat-topics { margin: 0; padding: 0; list-style: none; }
+.pat-topics > li { border-bottom: 1px solid var(--hairline); }
+.pat-topic.ui-press { display: flex; align-items: center; gap: 10px; width: 100%; padding: 12px 0 13px; border: 0; background: none; color: inherit; font: inherit; text-align: left; touch-action: manipulation; }
+.pat-topic.ui-press:active { transform: none; background: var(--surface-soft); }
+.pat-topic > svg { flex: none; color: var(--ink-muted); }
+.pat-topic-body { flex: 1; min-width: 0; }
+.pat-topic-name { display: flex; align-items: baseline; gap: var(--space-3); margin-bottom: 7px; font-size: 16px; line-height: 22px; }
+.pat-topic-name > span:first-child { flex: 1; min-width: 0; overflow-wrap: break-word; text-wrap: pretty; }
+.pat-topic-name > .t-meta { flex: none; }
+.pat-count { color: var(--ink-primary); font-variant-numeric: tabular-nums; }
+.pat-foot { margin: var(--space-4) 0 0; }
+.pat-none { margin: var(--space-6) 0 0; }
+
+/* Choose topics: the student's subjects four across, each with its character. */
+.pat-sheet .t-label { margin: 10px 0 -2px; }
+.pat-sheet #pat-subjects { margin-top: 0; }
+.pat-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--space-2); }
+.pat-tiles > .pat-tile { display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 6px; width: 100%; min-width: 0; height: auto; min-height: 102px; padding: 10px 3px 8px; border-radius: var(--r-ctl); text-align: center; }
+.pat-tile-art { display: grid; flex: none; place-items: center; height: 56px; }
+.pat-tile-name { display: grid; flex: 1; align-items: center; max-width: 100%; font-size: 12px; font-weight: 400; line-height: 15px; letter-spacing: -0.02em; white-space: normal; overflow-wrap: anywhere; }
+.pat-tile > .ui-mark { display: none; }
+.pat-tile > .ui-choice-label { display: contents; }
+.pat-tile[aria-checked='true'] .pat-tile-name { font-weight: 700; }
+
+/* The narrowest phones: whole words on a tile, and the longest order inside its bar. */
+@media (max-width: 379px) {
+  .pat-tiles > .pat-tile { padding-right: 1px; padding-left: 1px; }
+  .pat-tile-name { font-size: 11px; line-height: 14px; letter-spacing: -0.03em; }
+  .pat-sheet .ui-seg-item { padding-right: 4px; padding-left: 4px; font-size: 14px; letter-spacing: -0.03em; }
+}
+@media (max-width: 339px) {
+  .pat-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .pat-sheet .ui-seg-item { padding-right: 2px; padding-left: 2px; font-size: 13px; }
+}

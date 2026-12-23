@@ -26,7 +26,8 @@ const termStart = (now: Date): Date => {
   return new Date(year, 8, 1);
 };
 
-const TermReviewCard: React.FC<Props> = ({ sessions, streak }) => {
+/** The term's figures and the picture of them a student can save. */
+export function useTermReview({ sessions, streak }: Props) {
   const [saving, setSaving] = useState(false);
 
   const stats = useMemo(() => {
@@ -113,6 +114,21 @@ const TermReviewCard: React.FC<Props> = ({ sessions, streak }) => {
       setSaving(false);
     }
   };
+  return { stats, saving, saveImage };
+}
+
+export function SaveTermReview({ review: { stats, saving, saveImage }, block = false }: { review: ReturnType<typeof useTermReview>; block?: boolean }) {
+  return (
+    <Button kind={block ? 'main' : undefined} block={block} onClick={saveImage} aria-busy={saving || undefined}
+      unavailable={stats.sessions === 0 ? 'Your term review can be saved after your first session.' : undefined}>
+      {saving ? 'Saving…' : 'Save term review'}<Download className="ui-icon" size={16} strokeWidth={2} aria-hidden="true" />
+    </Button>
+  );
+}
+
+const TermReviewCard: React.FC<Props> = props => {
+  const review = useTermReview(props);
+  const { stats } = review;
 
   return (
     <section className="mp-sec mp-sec--ruled pm-term" aria-labelledby="pm-term-title">
@@ -120,10 +136,7 @@ const TermReviewCard: React.FC<Props> = ({ sessions, streak }) => {
         <div className="mp-sec-head"><p className="t-label mp-label">Since {stats.startLabel}</p><h2 id="pm-term-title" className="t-heading mp-heading">A term taking shape.</h2>
           <p className="t-sub">{stats.hours}h focused · {stats.sessions} sessions · Most studied: {stats.topSubject}</p>
         </div>
-        <Button onClick={saveImage} aria-busy={saving || undefined}
-          unavailable={stats.sessions === 0 ? 'Your term review can be saved after your first session.' : undefined}>
-          {saving ? 'Saving…' : 'Save term review'}<Download className="ui-icon" size={16} strokeWidth={2} aria-hidden="true" />
-        </Button>
+        <SaveTermReview review={review} />
       </div>
     </section>
   );
