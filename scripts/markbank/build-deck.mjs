@@ -230,6 +230,13 @@ const SUBJECTS = {
     figureDir: 'public/exam-figures/jc-italian',
     blocked: new Set(),
   },
+  'jc-music': {
+    title: 'Junior Cycle Music',
+    specVersion: 'jc-music-specification',
+    specNote: 'Cards are tagged to the strands of the Junior Cycle Music specification.\n * One Common Level paper a sitting; the listening questions wait for their recordings.',
+    figureDir: 'public/exam-figures/jc-music',
+    blocked: new Set(),
+  },
   'jc-home-economics': {
     title: 'Junior Cycle Home Economics',
     specVersion: 'jc-home-economics-specification',
@@ -956,7 +963,7 @@ function historyEssayFault(c, scheme) {
 // Junior Cycle English joins for the parts its scheme marks by level of
 // answering (bands of marks against printed descriptors); its tick-box and
 // point marks are ordinary point rows. Groundwork lane, 15 Dec 2026.
-const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian']);
+const GRID_SUBJECTS = new Set(['spanish', 'german', 'music', 'polish', 'italian', 'portuguese', 'lithuanian', 'arabic', 'hebrew-studies', 'mandarin-chinese', 'jc-english', 'jc-irish', 'jc-french', 'jc-german', 'jc-spanish', 'jc-italian', 'jc-music']);
 /** Music is sat in separate booklets; a card's section names the booklet it is
  *  printed in, by the Paper Trail index's own label. */
 const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elective' };
@@ -969,7 +976,9 @@ const MUSIC_BOOKLET = { L: 'Listening', A: 'Composing', B: 'Composing', E: 'Elec
  * requirements trace as before. */
 // Junior Cycle Italian: the 2026 scheme p15 prints Question 17's last content band "Point inadequate or
 // incomprehensible" over "to Italian monoglot" with its mark, 0, between the two lines.
-const SPLIT_BAND_NAMES = new Set(['polish', 'jc-italian']);
+// Junior Cycle Music's 2023 scheme (p15) sets each melody band's number in its own cell at the height of the
+// descriptor's second line, so the text reads "... sense of direction in" over "1 melody." (JC Music lane, 22 Dec 2026).
+const SPLIT_BAND_NAMES = new Set(['polish', 'jc-italian', 'jc-music']);
 const bandNameTraces = (scheme, label) => {
   if (!SPLIT_BAND_NAMES.has(SUBJECT_ID)) return false;
   const words = String(label).split(/\s+/).map(w => normalise(w)).filter(Boolean);
@@ -979,7 +988,7 @@ const bandNameTraces = (scheme, label) => {
 };
 function spanishGridFault(c, scheme, schemeCells = '', schemeRanges = '') {
   const r = c.rubric;
-  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish or Junior Cycle Italian marking grid';
+  if (!GRID_SUBJECTS.has(SUBJECT_ID) || r?.system !== 'french') return 'a rubric card here must be a Spanish, German, Music, Polish, Italian, Portuguese, Lithuanian, Arabic, Hebrew Studies, Mandarin Chinese, Junior Cycle English, Junior Cycle Irish, Junior Cycle French, Junior Cycle German, Junior Cycle Spanish, Junior Cycle Italian or Junior Cycle Music marking grid';
   if (r.allocation || r.answerGuide) return 'a marking grid carries no answer rows';
   const criteria = r.criteria ?? [];
   if (!criteria.length || new Set(criteria.map(k => k.id)).size !== criteria.length) return 'no criteria, or two with one id';

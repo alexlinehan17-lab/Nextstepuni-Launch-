@@ -1829,6 +1829,7 @@ export const JUNIOR_SUBJECTS = [
   { id: 'jc-french', title: 'French', strands: legacyCatalogueStrands('jc-french'), spec: 'Junior Cycle French specification' },
   { id: 'jc-spanish', title: 'Spanish', strands: legacyCatalogueStrands('jc-spanish'), spec: 'Junior Cycle Spanish specification' },
   { id: 'jc-italian', title: 'Italian', strands: legacyCatalogueStrands('jc-italian'), spec: 'Junior Cycle Italian specification' },
+  { id: 'jc-music', title: 'Music', strands: legacyCatalogueStrands('jc-music'), spec: 'Junior Cycle Music specification' },
   { id: 'jc-home-economics', title: 'Home Economics', strands: legacyCatalogueStrands('jc-home-economics'), spec: 'Junior Cycle Home Economics specification' },
   { id: 'jc-engineering', title: 'Engineering', strands: legacyCatalogueStrands('jc-engineering'), spec: 'Junior Cycle Engineering specification' },
   { id: 'jc-science', title: 'Science', strands: legacyCatalogueStrands('jc-science'), spec: 'Junior Cycle Science specification' },

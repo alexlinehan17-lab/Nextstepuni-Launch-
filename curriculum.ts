@@ -13617,12 +13617,164 @@ export const CURRICULUM: CurriculumSubject[] = [
     ],
     "strands": [
       {
-        "id": "jc-music-0",
-        "name": "Final Examination",
+        "id": "jc-music-1",
+        "name": "Procedural knowledge",
         "subtopics": [
           {
-            "id": "jc-music-0-0",
-            "name": "Excerpt-based listening & responding questions"
+            "id": "jc-music-1-1",
+            "name": "Composing short phrases supported by rhythmic, melodic or harmonic ostinati"
+          },
+          {
+            "id": "jc-music-1-2",
+            "name": "A short piece in response to a stimulus"
+          },
+          {
+            "id": "jc-music-1-3",
+            "name": "A harmonic or rhythmic accompaniment: recording it and improvising over it"
+          },
+          {
+            "id": "jc-music-1-4",
+            "name": "Chords that give harmonic support to a single melody line"
+          },
+          {
+            "id": "jc-music-1-5",
+            "name": "Reading, interpreting and playing from symbolic representations of sounds"
+          },
+          {
+            "id": "jc-music-1-6",
+            "name": "Transcribing rhythmic and melodic phrases"
+          },
+          {
+            "id": "jc-music-1-7",
+            "name": "Performing melodic and rhythmic phrases at sight"
+          },
+          {
+            "id": "jc-music-1-8",
+            "name": "Common structural devices and textures"
+          },
+          {
+            "id": "jc-music-1-9",
+            "name": "Metres and pulses through body percussion or movement"
+          },
+          {
+            "id": "jc-music-1-10",
+            "name": "Contrasting styles of music in the local school or community"
+          },
+          {
+            "id": "jc-music-1-11",
+            "name": "The structure of a piece of music in a physical or visual representation"
+          },
+          {
+            "id": "jc-music-1-12",
+            "name": "Where chord changes occur in songs"
+          },
+          {
+            "id": "jc-music-1-13",
+            "name": "Interpretations and arrangements of Irish traditional or folk music"
+          },
+          {
+            "id": "jc-music-1-14",
+            "name": "Pieces similar in period and style by composers from different countries"
+          }
+        ]
+      },
+      {
+        "id": "jc-music-2",
+        "name": "Innovate and ideate",
+        "subtopics": [
+          {
+            "id": "jc-music-2-1",
+            "name": "Making sounds on a sound source and notating them with symbols"
+          },
+          {
+            "id": "jc-music-2-2",
+            "name": "A musical statement about a topical issue or current event"
+          },
+          {
+            "id": "jc-music-2-3",
+            "name": "Adapting an existing piece by changing its feel, style or harmony"
+          },
+          {
+            "id": "jc-music-2-4",
+            "name": "Performance skills and techniques in a song or instrumental piece"
+          },
+          {
+            "id": "jc-music-2-5",
+            "name": "Rehearsing an ensemble work: balance, intonation and interpretation"
+          },
+          {
+            "id": "jc-music-2-6",
+            "name": "An ostinato with layers of sound: a mood piece for a film clip or images"
+          },
+          {
+            "id": "jc-music-2-7",
+            "name": "Instruments and found sounds to illustrate moods or feelings"
+          },
+          {
+            "id": "jc-music-2-8",
+            "name": "The chordal structure of songs and songs with similar progressions"
+          },
+          {
+            "id": "jc-music-2-9",
+            "name": "Sonorities, ranges and timbres of instruments and voices"
+          },
+          {
+            "id": "jc-music-2-10",
+            "name": "Criteria for evaluating a live or recorded performance"
+          },
+          {
+            "id": "jc-music-2-11",
+            "name": "Technology, access to music and sharing music with a global audience"
+          }
+        ]
+      },
+      {
+        "id": "jc-music-3",
+        "name": "Culture and context",
+        "subtopics": [
+          {
+            "id": "jc-music-3-1",
+            "name": "A playlist and recordings for a local historical event or community celebration"
+          },
+          {
+            "id": "jc-music-3-2",
+            "name": "Music depicting characters, their relationships and their emotions"
+          },
+          {
+            "id": "jc-music-3-3",
+            "name": "A study of a contemporary or historical musical style"
+          },
+          {
+            "id": "jc-music-3-4",
+            "name": "An original jingle or brief piece for an advertisement"
+          },
+          {
+            "id": "jc-music-3-5",
+            "name": "Incidental music for a variety of contexts"
+          },
+          {
+            "id": "jc-music-3-6",
+            "name": "Matching music excerpts to texts: words, film and language"
+          },
+          {
+            "id": "jc-music-3-7",
+            "name": "Comparing compositions by Irish composers or songwriters"
+          },
+          {
+            "id": "jc-music-3-8",
+            "name": "The role music plays in an advertisement"
+          },
+          {
+            "id": "jc-music-3-9",
+            "name": "Processing effects in the recording process"
+          },
+          {
+            "id": "jc-music-3-10",
+            "name": "Music property rights and the sharing and publishing of music"
+          },
+          {
+            "id": "jc-music-3-11",
+            "name": "Time given to Irish artists and performers on Irish media"
           }
         ]
       }
