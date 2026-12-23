@@ -481,13 +481,13 @@ def page_lines(page, clip=None):
             # which is the order Unicode combining marks require anyway.
             if all(unicodedata.category(c) == 'Mn' for c in text):
                 pending += text
-                pending_at.append((text, pymupdf.Rect(bbox) * mat))
                 cands = ink.get(gid) or []
                 at = None
                 if cands and run.x > 0.9 and all(abs(a - cands[0][0]) < 0.05 and abs(b - cands[0][1]) < 0.05
                                                  for a, b in cands):
                     at = (pymupdf.Point(origin) * mat).x + (cands[0][0] + cands[0][1]) / 2 * size
                 stands.append((text, at))
+                pending_at.append((text, pymupdf.Rect(bbox) * mat, at))
                 continue
             r = pymupdf.Rect(bbox) * mat
             if clip is not None and not (clip[0] <= (r.x0 + r.x1) / 2 < clip[1]):
@@ -527,14 +527,63 @@ def page_lines(page, clip=None):
             merged[-1][1].extend(rows[y])
         else:
             merged.append((y, list(rows[y])))
+    # A short raised run can belong to a surrounding line rather than form a
+    # separate line: the first taa of تتميز in 2016 Ordinary Q9(b) is raised
+    # 3.06 pt. Require overlapping bodies, a unique enclosing line and a short
+    # Arabic run; then read its glyphs in the same horizontal order as usual.
+    detached = []
+    for index, (y, gs) in enumerate(merged):
+        unique = _drop_overprints(gs)
+        if not unique or len(unique) > 2 or not all(is_arabic(c) for g in unique for c in g['text']):
+            continue
+        box = pymupdf.Rect(min(g['rect'].x0 for g in unique), min(g['rect'].y0 for g in unique),
+                           max(g['rect'].x1 for g in unique), max(g['rect'].y1 for g in unique))
+        size = max(g['size'] for g in unique)
+        if box.width > 2 * size:
+            continue
+        candidates = []
+        for j, (other_y, other) in enumerate(merged):
+            if j == index or len(other) <= len(gs) or abs(other_y - y) > 0.35 * size:
+                continue
+            other_box = pymupdf.Rect(min(g['rect'].x0 for g in other), min(g['rect'].y0 for g in other),
+                                    max(g['rect'].x1 for g in other), max(g['rect'].y1 for g in other))
+            overlap = min(box.y1, other_box.y1) - max(box.y0, other_box.y0)
+            if (other_box.x0 <= box.x0 and box.x1 <= other_box.x1
+                    and overlap > 0.7 * min(box.height, other_box.height)):
+                candidates.append(j)
+        if len(candidates) == 1:
+            detached.append((index, candidates[0]))
+    for source, target in detached:
+        merged[target][1].extend(merged[source][1])
+    removed = {source for source, _target in detached}
+    merged = [row for index, row in enumerate(merged) if index not in removed]
     # A run that paints only marks (the older schemes set many a final vowel so:
     # "مسرعاً", "تلكَ") has nothing of its own to sit on. Each such mark goes on
     # the one single letter it stands over on its line; over a ligature, a bracket
     # or nothing, it stays unread, as before.
-    for mark, mr in orphans:
-        # Only the short vowels, tanween, shadda and sukun: a hamza or madda belongs
-        # to an alif, which the run's own order places and its x does not
-        # ("الماكٔولات", "الاخٓرين" when seated by x).
+    merged = [(y, _drop_overprints(gs)) for y, gs in merged]
+    seen_marks = set()
+    for mark, mr, ink_x in orphans:
+        mark_key = (mark, tuple(round(v, 3) for v in mr))
+        if mark_key in seen_marks:
+            continue
+        seen_marks.add(mark_key)
+        if mark in ('\u0653', '\u0654', '\u0655'):
+            # A separate madda stands just left of its bare alif’s advance box
+            # (0.6–0.9 pt on the inspected older schemes), including the alif of لا.
+            mx = (mr.x0 + mr.x1) / 2
+            if clip is not None and not (clip[0] <= mx < clip[1]):
+                continue
+            candidates = [g for _y, gs in merged for g in gs
+                          if ''.join(c for c in unicodedata.normalize('NFKC', g['text'])
+                                     if unicodedata.category(c) != 'Mn') in ('ا', 'لا')
+                          and g['rect'].x0 - 1.0 <= mx <= g['rect'].x1 + 0.3
+                          and min(g['rect'].y1, mr.y1) - max(g['rect'].y0, mr.y0) > 0.3 * g['rect'].height]
+            if len(candidates) == 1:
+                candidates[0]['text'] += mark
+            continue
+        # Short vowels, tanween, shadda and sukun over a unique glyph. For a
+        # ligature, use the same measured-ink seating as marks in its own run.
         if not all('\u064b' <= c <= '\u0652' for c in mark):
             continue
         mx = (mr.x0 + mr.x1) / 2
@@ -543,12 +592,21 @@ def page_lines(page, clip=None):
         over = [g for _y, gs in merged for g in gs
                 if g['rect'].x0 - 0.3 <= mx <= g['rect'].x1 + 0.3
                 and min(g['rect'].y1, mr.y1) - max(g['rect'].y0, mr.y0) > 0.3 * g['rect'].height]
+        if len(over) != 1 and ink_x is not None:
+            over = [g for _y, gs in merged for g in gs
+                    if g['rect'].x0 <= ink_x <= g['rect'].x1
+                    and min(g['rect'].y1, mr.y1) - max(g['rect'].y0, mr.y0) > 0.3 * g['rect'].height]
         if len(over) != 1:
             continue
         base = [c for c in unicodedata.normalize('NFKC', over[0]['text'])
                 if unicodedata.category(c) != 'Mn']
         if len(base) == 1 and is_arabic(base[0]):
             over[0]['text'] += mark
+        elif len(base) > 1 and all(is_arabic(c) for c in base):
+            seated = _seat_in_ligature(over[0]['text'], over[0]['rect'],
+                                       [(mark, ink_x if ink_x is not None else mx)])
+            if seated:
+                over[0]['text'] = seated
     lines = []
     for _y, glyphs in merged:
         glyphs = _drop_overprints(glyphs)

@@ -115,6 +115,16 @@ def crop(P, ask):
                 break
             kept.append(w)
         x0 = min(w[0] for w in kept) if kept else min(l['bbox'][0] for l in group)
+        # A separate punctuation word can stand just left of the last Arabic
+        # word (2016 Higher Q11(a): the question mark after الدراجة). Keep it,
+        # while still rejecting the measure-wide bracket boxes described above.
+        ending = [w for w in page.get_text('words')
+                  if y0 - 1 <= (w[1] + w[3]) / 2 <= y1 + 1
+                  and not any(ch.isalnum() for ch in w[4])
+                  and w[2] - w[0] < GAP_PT
+                  and -1 <= x0 - w[2] < GAP_PT]
+        if ending:
+            x0 = min(x0, min(w[0] for w in ending))
         above = max((l['bbox'][3] for l in lines if l['bbox'][3] <= y0 + 0.5), default=0)
         below = min((l['bbox'][1] for l in lines if l['bbox'][1] >= y1 - 0.5), default=page.rect.y1)
         clip = pymupdf.Rect(x0 - PAD_X, max(y0 - PAD_TOP, above + 0.5),
@@ -129,7 +139,24 @@ def crop(P, ask):
             if len(under) != 1:
                 return f'the underline at x {r.x0:.0f}-{r.x1:.0f} stands under {len(under)} lines'
             words.append(under[0])
-        png = page.get_pixmap(dpi=DPI, clip=clip, alpha=False).tobytes('png')
+        pix = page.get_pixmap(dpi=DPI, clip=clip, alpha=False)
+        # Some detached hamzas rise above the text layer's logical box (2016
+        # Ordinary Q12(e)). Widen only a top edge that actually cuts ink, and
+        # never cross the midpoint of the space to the preceding line.
+        top_limit = max(page.rect.y0, y0 - 12, (above + y0) / 2)
+        while any(pix.samples[x * pix.n] < 200 for x in range(pix.width)) and clip.y0 > top_limit:
+            clip.y0 = max(top_limit, clip.y0 - 1)
+            pix = page.get_pixmap(dpi=DPI, clip=clip, alpha=False)
+        # A cropped question mark still looks almost plausible. Require paper
+        # at every edge so a missing fragment cannot silently reach a card.
+        w, h, n = pix.width, pix.height, pix.n
+        edges = {'top': [(x, 0) for x in range(w)], 'bottom': [(x, h - 1) for x in range(w)],
+                 'left': [(0, y) for y in range(h)], 'right': [(w - 1, y) for y in range(h)]}
+        pixels = pix.samples
+        for side, points in edges.items():
+            if any(pixels[(y * w + x) * n] < 200 for x, y in points):
+                return f'ink on the crop\'s {side} edge'
+        png = pix.tobytes('png')
         # What the crop shows: the line without the question's tariff, which it cuts off.
         line = TARIFF.sub('', ' '.join(l['text'] for l in group)).strip()
         words = [w.strip(' ٬،.؟?!:') for w in words]
