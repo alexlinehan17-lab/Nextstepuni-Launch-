@@ -268,5 +268,9 @@
  },
  "jc-applied-technology": {
   "common": 209
+ },
+ "jc-irish-t1": {
+  "higher": 72,
+  "ordinary": 90
  }
 }
