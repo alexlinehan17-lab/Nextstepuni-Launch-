@@ -34,7 +34,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q1-a", topicId: "jc-classics-4-2", conceptId: "jc-classics-filling-both-greek-roman-names-god",
     section: "Q1", questionRef: "2026 CL Q1(a)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about the symbols of ancient Greek/ Roman gods and goddesses.",
+    stem: "Answer the following questions about the symbols of ancient Greek/ Roman gods and goddesses.",
     questionText: "Complete the following table by filling in both the Greek and Roman names of the god/ goddess associated with each symbol shown above. The first one has been completed as an example.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -97,7 +97,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q1-b", topicId: "jc-classics-4-2", conceptId: "jc-classics-gods-goddesses-part-associated-their-symbols",
     section: "Q1", questionRef: "2026 CL Q1(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about the symbols of ancient Greek/ Roman gods and goddesses.",
+    stem: "Answer the following questions about the symbols of ancient Greek/ Roman gods and goddesses.",
     questionText: "Explain why two gods/ goddesses in part (a) are associated with their symbols.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -132,7 +132,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q1-c", topicId: "jc-classics-4-2", additionalTopicIds: ["jc-classics-5-6"], conceptId: "jc-classics-greeks-romans-used-symbols-represent-gods",
     section: "Q1", questionRef: "2026 CL Q1(c)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about the symbols of ancient Greek/ Roman gods and goddesses.",
+    stem: "Answer the following questions about the symbols of ancient Greek/ Roman gods and goddesses.",
     questionText: "Why do you think the Greeks and Romans used symbols to represent gods and goddesses?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -167,7 +167,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q10-a", topicId: "jc-classics-7-5", additionalTopicIds: ["jc-classics-7-1"], conceptId: "jc-classics-features-classical-architecture-image",
     section: "Q10", questionRef: "2026 CL Q10(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about classical architecture in Ireland.",
+    stem: "Answer the following questions about classical architecture in Ireland.",
     questionText: "(a) Name and describe four features of classical architecture shown in Image A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
@@ -203,7 +203,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q10-b", topicId: "jc-classics-7-8", conceptId: "jc-classics-have-learnt-comparing-building-local-area",
     section: "Q10", questionRef: "2026 CL Q10(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about classical architecture in Ireland.",
+    stem: "Answer the following questions about classical architecture in Ireland.",
     questionText: "(b) Explain what you have learnt from comparing a building in your local area with a building in ancient Rome. Make two points.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -217,7 +217,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q11", topicId: "jc-classics-7-6", additionalTopicIds: ["jc-classics-7-2"], conceptId: "jc-classics-discuss-aspects-roman-history-society-public",
     section: "Q11", questionRef: "2026 CL Q11",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
     questionText: "Discuss three aspects of Roman history, society or public life which you explored in your study of Roman buildings, structures and public spaces.",
     tariffModel: {"kind":"fixed"}, totalMarks: 30,
     rows: [
@@ -231,7 +230,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q12-a-b", topicId: "jc-classics-7-9", additionalTopicIds: ["jc-classics-7-4"], conceptId: "jc-classics-briefly-historical-sources-would-prepare-guided",
     section: "Q12", questionRef: "2026 CL Q12(a)–(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImagine that you are giving a guided tour of your favourite ancient Roman building, structure or site, and answer the following questions.",
+    stem: "Imagine that you are giving a guided tour of your favourite ancient Roman building, structure or site, and answer the following questions.",
     questionText: "(a) Briefly describe two historical sources that you would use to prepare for your guided tour.\n(b) Explain how you would use one of the sources named in part (a) to prepare for your tour.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
@@ -246,7 +245,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q12-c", topicId: "jc-classics-7-4", conceptId: "jc-classics-would-consider-be-highlight-tour-may",
     section: "Q12", questionRef: "2026 CL Q12(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImagine that you are giving a guided tour of your favourite ancient Roman building, structure or site, and answer the following questions.",
+    stem: "Imagine that you are giving a guided tour of your favourite ancient Roman building, structure or site, and answer the following questions.",
     questionText: "What would you consider to be the highlight of your tour? You may include details about architecture, decoration, layout, and history of the building, structure or site.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -260,7 +259,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q13-a", topicId: "jc-classics-8-9", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-match-latin-legal-terms-their-english",
     section: "Q13", questionRef: "2026 CL Q13(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "(a) Match the following Latin legal terms to their English translations. Write the number of each Latin term into the table beside its translation. The first one has been completed as an example.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -300,7 +298,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q13-b", topicId: "jc-classics-8-9", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-other-latin-phrases-abbreviations-know-english",
     section: "Q13", questionRef: "2026 CL Q13(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "(b) Give two other Latin phrases or abbreviations that you know, and explain the English meaning of each one.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -336,7 +333,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q14-a-i-iii", topicId: "jc-classics-8-16", conceptId: "jc-classics-sets-english-words-latin-word-set",
     section: "Q14", questionRef: "2026 CL Q14(a)(i)–(iii)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "(a) For each of the following sets of English words, write the Latin word that the set derives from. The first one has been completed as an example.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -372,7 +368,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q14-b-c", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-choose-english-words-latin-word-derives",
     section: "Q14", questionRef: "2026 CL Q14(b)–(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "(b) Choose three of the English words below and give one Latin word which each derives from.\nurban; empire; senatorial; legal; judicial; nautical.\n(c) Explain the connection between the meaning of one English word from parts (a) or (b) and the meaning of the Latin word it derives from.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
@@ -408,7 +403,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q15", topicId: "jc-classics-8-2", additionalTopicIds: ["jc-classics-8-3"], conceptId: "jc-classics-match-images-myth-romulus-remus-their",
     section: "Q15", questionRef: "2026 CL Q15",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Match these images from the myth of Romulus and Remus to their descriptions below. Write the number of each image into the table beside its description.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
@@ -470,7 +464,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q16-a-b-c-d-e", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-8"], conceptId: "jc-classics-remus-romulus-both-nominative-case",
     section: "Q16", questionRef: "2026 CL Q16(a)–(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Read the following statements about Text A. Place a tick (✓) in each box below to indicate whether each statement is true or false.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -529,7 +523,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q17-a-b-c-d-e", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-sentence-english-translation-words-bold",
     section: "Q17", questionRef: "2026 CL Q17(a)–(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nThe following sentences are about the Vestal Virgins.",
+    stem: "The following sentences are about the Vestal Virgins.",
     questionText: "For each sentence, write the English translation of the words in bold.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -601,7 +595,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q18-a-b-c-d", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-romulus-populum-romae-multos-annos-ducebat",
     section: "Q18", questionRef: "2026 CL Q18(a)–(d)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nThe following sentences are based on Livy’s History of Rome.",
+    stem: "The following sentences are based on Livy’s History of Rome.",
     questionText: "In each sentence, change the Latin word in bold from singular to plural.\nAn example is given below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -676,7 +670,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q19-a", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-who-aeneas",
     section: "Q19", questionRef: "2026 CL Q19(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Who was Aeneas?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -713,7 +707,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q19-b", topicId: "jc-classics-8-3", conceptId: "jc-classics-list-members-aeneas-family-state-their",
     section: "Q19", questionRef: "2026 CL Q19(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "(b) List three members of Aeneas’ family and state their relationship to him.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -749,7 +743,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q19-c", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-ulysses-tell-men",
     section: "Q19", questionRef: "2026 CL Q19(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "What did Ulysses tell his men to do?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -785,7 +779,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q19-d", topicId: "jc-classics-8-3", conceptId: "jc-classics-trojans-happy",
     section: "Q19", questionRef: "2026 CL Q19(d)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Why were the Trojans happy?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -820,7 +814,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q19-e", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-aeneas-learn-hectors-ghost",
     section: "Q19", questionRef: "2026 CL Q19(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "What did Aeneas learn from Hector’s ghost?",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -855,7 +849,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q19-f", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-aeneas-see-when-he-woke",
     section: "Q19", questionRef: "2026 CL Q19(f)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "What did Aeneas see when he woke up?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -891,7 +885,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q19-g", topicId: "jc-classics-8-3", conceptId: "jc-classics-aeneas-unable",
     section: "Q19", questionRef: "2026 CL Q19(g)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "What was Aeneas unable to do?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -926,7 +920,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q19-h", topicId: "jc-classics-8-4", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-opinion-aeneas-successful-helping-family-escape",
     section: "Q19", questionRef: "2026 CL Q19(h)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read the following passage and answer the questions below in English. The passage tells the story of Aeneas’ escape from Troy. The underlined words are listed alphabetically in the glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "In your opinion, was Aeneas successful in helping his family to escape from Troy? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 7,
     rows: [
@@ -961,7 +955,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q2-a-i-v", topicId: "jc-classics-4-8", conceptId: "jc-classics-penelope-queen-ithaca",
     section: "Q2", questionRef: "2026 CL Q2(a)(i)–(v)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about Penelope, a character in the Odyssey, and answer the questions below.",
+    stem: "Read this passage about Penelope, a character in the Odyssey, and answer the questions below.",
     questionText: "(a) Read the following statements about the passage. Put a tick (✓) in the box to indicate whether each statement is true or false.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -1024,7 +1018,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q2-b", topicId: "jc-classics-4-8", additionalTopicIds: ["jc-classics-4-7"], conceptId: "jc-classics-opinion-penelopes-greatest-strength-support-answer",
     section: "Q2", questionRef: "2026 CL Q2(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about Penelope, a character in the Odyssey, and answer the questions below.",
+    stem: "Read this passage about Penelope, a character in the Odyssey, and answer the questions below.",
     questionText: "In your opinion, what was Penelope’s greatest strength? Support your answer with evidence from the passage.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
@@ -1059,7 +1053,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q2-c", topicId: "jc-classics-4-3", conceptId: "jc-classics-final-paragraph-passage-makes-good-ending",
     section: "Q2", questionRef: "2026 CL Q2(c)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about Penelope, a character in the Odyssey, and answer the questions below.",
+    stem: "Read this passage about Penelope, a character in the Odyssey, and answer the questions below.",
     questionText: "Do you think that the final paragraph in this passage makes for a good ending to the story? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1094,7 +1088,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q20", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-into-english-it-continues",
     section: "Q20", questionRef: "2026 CL Q20",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Translate the following passage into English. It continues the story from the previous question. The underlined words are listed alphabetically in the glossary below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 42,
     rows: [
@@ -1143,7 +1137,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q21-a", topicId: "jc-classics-8-1", conceptId: "jc-classics-match-ancient-greek-phrases-their-english",
     section: "Q21", questionRef: "2026 CL Q21(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "(a) Match the following Ancient Greek phrases to their English translations. Write the number of each phrase into the table beside its translation. The first one has been completed as an example.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -1192,7 +1185,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q21-b-i-iii", topicId: "jc-classics-8-6", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-transliterate-into-english-names-ancient-greek",
     section: "Q21", questionRef: "2026 CL Q21(b)(i)–(iii)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "(b) Transliterate into English the following names of Ancient Greek philosophers.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -1228,7 +1220,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q22-a-i-iii", topicId: "jc-classics-8-16", conceptId: "jc-classics-sets-english-words-ancient-greek-word",
     section: "Q22", questionRef: "2026 CL Q22(a)(i)–(iii)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "(a) For each of these sets of English words, write the Ancient Greek word that the set derives from. The first one has been completed as an example.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1264,7 +1255,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q22-b-c", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-choose-english-words-ancient-greek-word",
     section: "Q22", questionRef: "2026 CL Q22(b)–(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "(b) Choose three of the English words below and give one Ancient Greek word which each derives from.\nacoustics; philanthropist; protagonist; geography; megaphone; democracy.\n(c) Explain the connection between the meaning of one English word from parts (a) or (b) and the meaning of the Ancient Greek word which it derives from.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
@@ -1300,7 +1290,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q23", topicId: "jc-classics-8-2", additionalTopicIds: ["jc-classics-8-3"], conceptId: "jc-classics-match-images-homers-odyssey-their-descriptions",
     section: "Q23", questionRef: "2026 CL Q23",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "Match these images from Homer’s Odyssey to their descriptions below. Write the number of each image into the table beside its description.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
@@ -1362,7 +1351,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q24-a-b-c-d-e", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-8"], conceptId: "jc-classics-text-text-b-both-have-verb",
     section: "Q24", questionRef: "2026 CL Q24(a)–(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "Read the following statements about Text A and Text B. Place a tick (✓) in the box to indicate whether each statement is true or false.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1421,7 +1409,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q25-a-b-c-d-e", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-sentence-english-translation-words-bold",
     section: "Q25", questionRef: "2026 CL Q25(a)–(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nThe following sentences are about Agamemnon, the leader of the Greeks in Homer’s Iliad.",
+    stem: "The following sentences are about Agamemnon, the leader of the Greeks in Homer’s Iliad.",
     questionText: "For each sentence, write the English translation of the words in bold.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
@@ -1493,7 +1481,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q26-a-b-c-d", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-sentence-change-ancient-greek-word-bold",
     section: "Q26", questionRef: "2026 CL Q26(a)–(d)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "For each sentence below, change the Ancient Greek word in bold from singular to plural.\nAn example is given below.\nThese sentences are based on a comedy by Aristophanes, which tells the story of an old man who loves to go to the lawcourts and his son who wants to stop him.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -1568,7 +1555,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q27", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-into-english-it-about",
     section: "Q27", questionRef: "2026 CL Q27",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "Translate the following passage into English. It is about the trial of Socrates in Athens. The underlined words are listed alphabetically in the glossary below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 40,
     rows: [
@@ -1617,7 +1603,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q28-a", topicId: "jc-classics-8-3", conceptId: "jc-classics-we-learn-about-poseidon-first-sentence",
     section: "Q28", questionRef: "2026 CL Q28(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
     questionText: "What do we learn about Poseidon in the first sentence?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -1653,7 +1639,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q28-b", topicId: "jc-classics-8-3", conceptId: "jc-classics-we-learn-about-athena-first-sentence",
     section: "Q28", questionRef: "2026 CL Q28(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
     questionText: "What do we learn about Athena in the first sentence?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -1689,7 +1675,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q28-c", topicId: "jc-classics-8-3", conceptId: "jc-classics-personalities-poseidon-athena-different",
     section: "Q28", questionRef: "2026 CL Q28(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
     questionText: "How are the personalities of Poseidon and Athena different?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -1724,7 +1710,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q28-d", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-poseidon-athena-want-have-honour",
     section: "Q28", questionRef: "2026 CL Q28(d)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
     questionText: "Why did Poseidon and Athena want to have the honour of this particular city?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -1760,7 +1746,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q28-e", topicId: "jc-classics-8-3", conceptId: "jc-classics-who-judge-competition-he-chosen",
     section: "Q28", questionRef: "2026 CL Q28(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
     questionText: "Who was the judge of the competition and why was he chosen?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -1796,7 +1782,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q28-f", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-citizens-poseidons-gift",
     section: "Q28", questionRef: "2026 CL Q28(f)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
     questionText: "What did the citizens think of Poseidon’s gift?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -1832,7 +1818,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q28-g", topicId: "jc-classics-8-3", conceptId: "jc-classics-athena-chosen-as-winner",
     section: "Q28", questionRef: "2026 CL Q28(g)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
     questionText: "Explain why Athena was chosen as the winner.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1867,7 +1853,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q28-h", topicId: "jc-classics-8-3", conceptId: "jc-classics-citizens-honour-athena",
     section: "Q28", questionRef: "2026 CL Q28(h)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
     questionText: "How do the citizens honour Athena?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -1902,7 +1888,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q28-i", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-5"], conceptId: "jc-classics-identify-ancient-greek-prepositional-phrases-passage",
     section: "Q28", questionRef: "2026 CL Q28(i)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
+    stem: "Read this passage and answer the questions below in English. This passage is about the contest between Athena and Poseidon. The underlined words are listed alphabetically in the glossary below.",
     questionText: "(i) Identify two Ancient Greek prepositional phrases in the passage and translate them into English.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -1938,7 +1924,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q3-a", topicId: "jc-classics-4-2", conceptId: "jc-classics-identify-married-couple-image-person-couple",
     section: "Q3", questionRef: "2026 CL Q3(a)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nStudy these five images of married couples from Greek and Roman mythology.",
+    stem: "Study these five images of married couples from Greek and Roman mythology.",
     questionText: "Identify the married couple shown in one image. Give the name of each person in the couple and describe what is happening in the image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -1974,7 +1960,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q3-b", topicId: "jc-classics-4-6", conceptId: "jc-classics-discuss-theme-love-marriage-greek-roman",
     section: "Q3", questionRef: "2026 CL Q3(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nStudy these five images of married couples from Greek and Roman mythology.",
+    stem: "Study these five images of married couples from Greek and Roman mythology.",
     questionText: "Discuss the theme of love or marriage in Greek/ Roman myth. Support your answer with examples from any two myths you studied. You may refer to myths shown in Images A–E.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
@@ -2009,7 +1995,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q3-c", topicId: "jc-classics-4-6", conceptId: "jc-classics-opinion-myths-about-love-marriage-relevant",
     section: "Q3", questionRef: "2026 CL Q3(c)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nStudy these five images of married couples from Greek and Roman mythology.",
+    stem: "Study these five images of married couples from Greek and Roman mythology.",
     questionText: "In your opinion, are myths about love or marriage relevant in today's world? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -2044,7 +2030,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q4-a-i", topicId: "jc-classics-5-5", additionalTopicIds: ["jc-classics-7-9"], conceptId: "jc-classics-evidence-there-text-text-b-female",
     section: "Q4", questionRef: "2026 CL Q4(a)(i)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about public entertainment.",
+    stem: "Answer the following questions about public entertainment.",
     questionText: "(a) Use Text A and Text B to answer the questions below.\n(i) What evidence is there in Text A and Text B that female gladiator contests were rare?",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -2079,7 +2065,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q4-a-ii", topicId: "jc-classics-5-5", additionalTopicIds: ["jc-classics-4-7"], conceptId: "jc-classics-we-learn-text-b-about-attitudes",
     section: "Q4", questionRef: "2026 CL Q4(a)(ii)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about public entertainment.",
+    stem: "Answer the following questions about public entertainment.",
     questionText: "(a) Use Text A and Text B to answer the questions below.\n(ii) Explain what we learn from Text B about attitudes to women in ancient Rome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -2114,7 +2100,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q4-b", topicId: "jc-classics-5-8", additionalTopicIds: ["jc-classics-7-3"], conceptId: "jc-classics-another-type-public-entertainment-ancient-greece",
     section: "Q4", questionRef: "2026 CL Q4(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about public entertainment.",
+    stem: "Answer the following questions about public entertainment.",
     questionText: "Describe another type of public entertainment in ancient Greece or Rome. You may not write about gladiators.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2128,7 +2114,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q4-c", topicId: "jc-classics-5-8", additionalTopicIds: ["jc-classics-7-3"], conceptId: "jc-classics-public-entertainment-important-people-ancient-world",
     section: "Q4", questionRef: "2026 CL Q4(c)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about public entertainment.",
+    stem: "Answer the following questions about public entertainment.",
     questionText: "Do you think that public entertainment was important for people in the ancient world? Support your answer with details from any type of public entertainment in ancient Greece or Rome.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2142,7 +2128,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q5-a", topicId: "jc-classics-5-2", conceptId: "jc-classics-detailed-description-artefacts-images-f",
     section: "Q5", questionRef: "2026 CL Q5(a)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the questions below about the Roman artefacts shown in Images A–F.",
+    stem: "Answer the questions below about the Roman artefacts shown in Images A–F.",
     questionText: "Give a detailed description of one of the artefacts shown in Images A–F.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -2187,7 +2173,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q5-b", topicId: "jc-classics-5-2", additionalTopicIds: ["jc-classics-5-5"], conceptId: "jc-classics-artefacts-tell-us-about-ancient-romans",
     section: "Q5", questionRef: "2026 CL Q5(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the questions below about the Roman artefacts shown in Images A–F.",
+    stem: "Answer the questions below about the Roman artefacts shown in Images A–F.",
     questionText: "What do these artefacts tell us about the ancient Romans who owned them? Discuss at least two artefacts in your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 18,
     rows: [
@@ -2232,7 +2218,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q6-a-i", topicId: "jc-classics-5-7", additionalTopicIds: ["jc-classics-5-4"], conceptId: "jc-classics-list-responsibilities-women-who-lived-ancient",
     section: "Q6", questionRef: "2026 CL Q6(a)(i)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about daily life.",
+    stem: "Answer the following questions about daily life.",
     questionText: "(a) Read Text A and answer the following questions.\n(i) List two responsibilities of women who lived in the ancient Greek countryside.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -2267,7 +2253,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q6-a-ii", topicId: "jc-classics-5-5", conceptId: "jc-classics-life-ancient-greek-countryside-different-wealthy",
     section: "Q6", questionRef: "2026 CL Q6(a)(ii)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about daily life.",
+    stem: "Answer the following questions about daily life.",
     questionText: "(a) Read Text A and answer the following questions.\n(ii) How was life in the ancient Greek countryside different for wealthy women compared to poor women?",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -2302,7 +2288,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q6-b", topicId: "jc-classics-5-3", additionalTopicIds: ["jc-classics-5-6"], conceptId: "jc-classics-about-topic-list-list-b-include",
     section: "Q6", questionRef: "2026 CL Q6(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about daily life.",
+    stem: "Answer the following questions about daily life.",
     questionText: "(b) Write about one topic from List A or List B. Include detailed information and key terms in your answer. You may use a labelled diagram as part of your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
@@ -2338,7 +2324,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q7-a", topicId: "jc-classics-6-4", conceptId: "jc-classics-ticking-correct-box-indicate-whether-character",
     section: "Q7", questionRef: "2026 CL Q7(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
     questionText: "(a) Complete the following table by ticking the correct box to indicate whether this character from the Iliad is Trojan or Greek. The first one has been completed as an example.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2383,7 +2368,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q7-b", topicId: "jc-classics-6-2", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-epithets-characters-iliad",
     section: "Q7", questionRef: "2026 CL Q7(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
     questionText: "Write down the epithets of any two characters in the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -2397,7 +2381,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q7-c", topicId: "jc-classics-6-2", conceptId: "jc-classics-epithets-add-storytelling-iliad",
     section: "Q7", questionRef: "2026 CL Q7(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
     questionText: "What do epithets add to the storytelling in the Iliad?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -2411,7 +2394,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q7-d", topicId: "jc-classics-6-10", additionalTopicIds: ["jc-classics-6-8"], conceptId: "jc-classics-army-trojan-war-acted-more-honourably",
     section: "Q7", questionRef: "2026 CL Q7(d)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
     questionText: "Which army in the Trojan War do you think acted more honourably, the Greeks or the Trojans? Explain your answer with examples from the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -2425,7 +2407,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q8-a", topicId: "jc-classics-6-7", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-similarities-between-c-chulainn-achilles-based",
     section: "Q8", questionRef: "2026 CL Q8(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nRead Text A, which is similar to the story of the Iliad, and answer the following questions.\nText A is based on the Táin, an Irish epic poem which tells the story of the Irish hero Cú Chulainn.",
+    stem: "Read Text A, which is similar to the story of the Iliad, and answer the following questions.\nText A is based on the Táin, an Irish epic poem which tells the story of the Irish hero Cú Chulainn.",
     questionText: "Give two similarities between Cú Chulainn and Achilles based on Text A and your study of the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -2460,7 +2442,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q8-b", topicId: "jc-classics-6-11", additionalTopicIds: ["jc-classics-6-8"], conceptId: "jc-classics-does-iliad-explore-theme-anger-support",
     section: "Q8", questionRef: "2026 CL Q8(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
     questionText: "How does the Iliad explore the theme of anger? Support your answer with examples.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2474,7 +2455,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q8-c-i-ii", topicId: "jc-classics-6-11", conceptId: "jc-classics-does-source-say-about-views-values",
     section: "Q8", questionRef: "2026 CL Q8(c)(i)–(ii)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\n(b) How does the Iliad explore the theme of anger?",
+    stem: "(b) How does the Iliad explore the theme of anger?",
     questionText: "(c) (i) Identify another ancient Greek or Roman source which deals with anger.\n(ii) What does this source say about views or values related to anger in the ancient world?",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -2489,7 +2470,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q9-a", topicId: "jc-classics-6-5", additionalTopicIds: ["jc-classics-6-9"], conceptId: "jc-classics-writing-letter-god-goddess-beside-correct",
     section: "Q9", questionRef: "2026 CL Q9(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nStudy these sculptures of gods and goddesses who are in the Iliad.",
+    stem: "Study these sculptures of gods and goddesses who are in the Iliad.",
     questionText: "(a) Complete the table by writing the letter of each god/ goddess shown beside the correct description below. The first one has been completed as an example.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -2551,7 +2532,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q9-b", topicId: "jc-classics-6-5", conceptId: "jc-classics-identified-gods-goddesses-images-e",
     section: "Q9", questionRef: "2026 CL Q9(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nStudy these sculptures of gods and goddesses who are in the Iliad.",
+    stem: "Study these sculptures of gods and goddesses who are in the Iliad.",
     questionText: "Explain how you identified two of the gods/ goddesses in Images A–E.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -2586,7 +2567,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2026 Common Level — © State Examinations Commission.",
     id: "jc-classics-2026-cl-q9-c", topicId: "jc-classics-6-9", conceptId: "jc-classics-detailed-account-scene-iliad-features-god",
     section: "Q9", questionRef: "2026 CL Q9(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nStudy these sculptures of gods and goddesses who are in the Iliad.",
+    stem: "Study these sculptures of gods and goddesses who are in the Iliad.",
     questionText: "Give a detailed account of one scene from the Iliad which features any god/ goddess. You may discuss gods/ goddesses in Images A–E.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
@@ -2621,7 +2602,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q1-a", topicId: "jc-classics-4-2", conceptId: "jc-classics-filling-hero-above-images",
     section: "Q1", questionRef: "2025 CL Q1(a)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about ancient Greek / Roman heroes.",
+    stem: "Answer the following questions about ancient Greek / Roman heroes.",
     questionText: "Complete the following table by filling in the name of the hero in each of the above images.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2656,7 +2637,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q1-b", topicId: "jc-classics-4-2", conceptId: "jc-classics-choose-image-part-list-details-image",
     section: "Q1", questionRef: "2025 CL Q1(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about ancient Greek / Roman heroes.",
+    stem: "Answer the following questions about ancient Greek / Roman heroes.",
     questionText: "Choose one image from part (a), and list three details from the image which helped you identify the hero.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -2691,7 +2672,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q1-c", topicId: "jc-classics-4-8", additionalTopicIds: ["jc-classics-4-7"], conceptId: "jc-classics-choose-myth-about-hero-have-studied",
     section: "Q1", questionRef: "2025 CL Q1(c)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nAnswer the following questions about ancient Greek / Roman heroes.",
+    stem: "Answer the following questions about ancient Greek / Roman heroes.",
     questionText: "(c) Choose a myth about a hero you have studied, and describe the role of any female character in that myth. You may choose a myth about a hero shown in Images 1-4.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -2726,7 +2707,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q10-a", topicId: "jc-classics-6-9", conceptId: "jc-classics-detail-results-apollos-action-text",
     section: "Q10", questionRef: "2025 CL Q10(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nRead Text A and answer the questions below.",
+    stem: "Read Text A and answer the questions below.",
     questionText: "Describe in detail the results of Apollo’s action in Text A.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2761,7 +2742,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q10-b", topicId: "jc-classics-6-9", conceptId: "jc-classics-gods-goddesses-responsible-suffering-iliad-answer",
     section: "Q10", questionRef: "2025 CL Q10(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nRead Text A and answer the questions below.",
+    stem: "Read Text A and answer the questions below.",
     questionText: "Do you think that the gods / goddesses are responsible for the suffering in the Iliad? Explain your answer with reference to Text A and other examples from the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -2796,7 +2777,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q10-c", topicId: "jc-classics-6-10", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-reasons-euphorbus-actions-not-follow-homeric",
     section: "Q10", questionRef: "2025 CL Q10(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nRead Text A and answer the questions below.",
+    stem: "Read Text A and answer the questions below.",
     questionText: "Give two reasons why Euphorbus’ actions do not follow the Homeric code for heroes.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -2831,7 +2812,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q11-a", topicId: "jc-classics-6-8", conceptId: "jc-classics-definition-ancient-greek-concepts",
     section: "Q11", questionRef: "2025 CL Q11(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about the world of Achilles.",
+    stem: "Answer the following questions about the world of Achilles.",
     questionText: "(a) Give a definition for four of these ancient Greek concepts.\n• kleos; timé; aidós; hubris; areté; heros.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -2845,7 +2826,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q11-b", topicId: "jc-classics-6-8", additionalTopicIds: ["jc-classics-6-10"], conceptId: "jc-classics-ancient-greek-concepts-part-still-relevant",
     section: "Q11", questionRef: "2025 CL Q11(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about the world of Achilles.",
+    stem: "Answer the following questions about the world of Achilles.",
     questionText: "Do you think that the ancient Greek concepts in part (a) are still relevant for teenagers today? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -2880,7 +2861,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q11-c", topicId: "jc-classics-6-7", additionalTopicIds: ["jc-classics-6-10"], conceptId: "jc-classics-opinion-heroes-achilles-hector-better-demonstrates",
     section: "Q11", questionRef: "2025 CL Q11(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about the world of Achilles.",
+    stem: "Answer the following questions about the world of Achilles.",
     questionText: "In your opinion, which of these two heroes, Achilles or Hector, better demonstrates the Homeric code in his actions? Support your answer with evidence from the Iliad.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -2894,7 +2875,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q12-a", topicId: "jc-classics-6-4", conceptId: "jc-classics-match-names-characters-their-descriptions-completing",
     section: "Q12", questionRef: "2025 CL Q12(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about non-combatant characters in the Iliad.",
+    stem: "Answer the following questions about non-combatant characters in the Iliad.",
     questionText: "(a) Match the names of the characters below to their descriptions by completing the table. The first one has been completed for you.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2934,7 +2915,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q12-b", topicId: "jc-classics-6-6", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-based-reading-iliad-non-combatant-character",
     section: "Q12", questionRef: "2025 CL Q12(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about non-combatant characters in the Iliad.",
+    stem: "Answer the following questions about non-combatant characters in the Iliad.",
     questionText: "Based on your reading of the Iliad, explain how one non-combatant character was affected by the Trojan War. You may discuss a character listed in part (a).",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2969,7 +2950,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q12-c", topicId: "jc-classics-6-6", conceptId: "jc-classics-opinion-type-character-iliad-more-interesting",
     section: "Q12", questionRef: "2025 CL Q12(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nAnswer the following questions about non-combatant characters in the Iliad.",
+    stem: "Answer the following questions about non-combatant characters in the Iliad.",
     questionText: "(c) In your opinion, which type of character in the Iliad is more interesting, hero or non-combatant? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -2983,7 +2964,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q13-a", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-1"], conceptId: "jc-classics-number-latin-phrase-abbreviation-into-beside",
     section: "Q13", questionRef: "2025 CL Q13(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "(a) Write the number of each Latin phrase or abbreviation below into the table beside its meaning.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -3024,7 +3004,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q13-b", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-latin-phrases-abbreviations-still-used-today",
     section: "Q13", questionRef: "2025 CL Q13(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Why do you think that Latin phrases and abbreviations are still used today? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -3038,7 +3017,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q14-a", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-about-english-adjectives-box-derived-latin",
     section: "Q14", questionRef: "2025 CL Q14(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "(a) Complete the following table about the English adjectives in Box A which are derived from Latin nouns. The first one has been completed for you.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -3077,7 +3055,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q14-b", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-writing-first-principal-parts-latin-verb",
     section: "Q14", questionRef: "2025 CL Q14(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "(b) Complete the table below by writing in the first three principal parts of the Latin verb that each English adjective derives from. The first one has been completed for you.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -3114,7 +3091,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q15", topicId: "jc-classics-8-2", additionalTopicIds: ["jc-classics-8-9"], conceptId: "jc-classics-match-images-their-descriptions",
     section: "Q15", questionRef: "2025 CL Q15",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Match these images to their descriptions below.\nWrite the number of each image in the box beside its description.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
@@ -3176,7 +3152,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q16", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-9"], conceptId: "jc-classics-passage-about-roman-hospitality-writing-number",
     section: "Q16", questionRef: "2025 CL Q16",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Complete the following passage about Roman hospitality by writing the number of the correct missing word from the list below into each blank space. The first one has been completed for you.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -3238,7 +3214,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q17-a-b-c-d-e", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-identify-correct-option-fill-blank-space",
     section: "Q17", questionRef: "2025 CL Q17(a)–(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nThe following sentences tell the myth of queen Dido welcoming Aeneas and the Trojans to Carthage.",
+    stem: "The following sentences tell the myth of queen Dido welcoming Aeneas and the Trojans to Carthage.",
     questionText: "Identify the correct option to fill the blank space by placing a tick (✓) in the correct box. Tick one box only in each case. Do not write in the blank space.\n(a) rēgīna, nōmine Dīdō, ____________ accipit.\nTrōiānī; Trōiānīs; Trōiānōs.\n(b) Dīdō servōs cēnam magnam ____________ iubet.\nparat; parāre; parāvit.\n(c) Dīdō Aenēān ____________ dē itinere eius rogat.\nmulta; multīs; multō.\n(d) tum dux Trōiānus omnia dē bellō ____________.\nnārrant; nārrat; nārrāmus.\n(e) omnēs, ____________ eum audiunt, lacrimant.\nquem; quōs; quī.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -3256,7 +3232,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q18-a-b-c-d-e", topicId: "jc-classics-8-5", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-choose-correct-translation-words-bold-placing",
     section: "Q18", questionRef: "2025 CL Q18(a)–(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nThe following sentences are also about the myth of Dido and Aeneas.",
+    stem: "The following sentences are also about the myth of Dido and Aeneas.",
     questionText: "Choose the correct translation of the words in bold by placing a tick (✓) in the correct box. Tick one box only in each case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -3332,7 +3308,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q19-a", topicId: "jc-classics-8-3", conceptId: "jc-classics-first-thing-jupiter-mercury-did-when",
     section: "Q19", questionRef: "2025 CL Q19(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "What was the first thing that Jupiter and Mercury did when they arrived at the marsh?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -3377,7 +3353,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q19-b", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-both-gods-want",
     section: "Q19", questionRef: "2025 CL Q19(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "What did both gods want to do?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -3422,7 +3398,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q19-c", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-did-men-women-marsh-treat-jupiter",
     section: "Q19", questionRef: "2025 CL Q19(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "How did the men and women in the marsh treat Jupiter and Mercury?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -3466,7 +3442,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q19-d", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-gods-finally-find",
     section: "Q19", questionRef: "2025 CL Q19(d)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "What did the gods finally find?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -3511,7 +3487,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q19-e", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-baucis-when-she-saw-jupiter",
     section: "Q19", questionRef: "2025 CL Q19(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "What did Baucis do when she saw Jupiter and Mercury?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -3555,7 +3531,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q19-f", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-2"], conceptId: "jc-classics-did-baucis-words-please-jupiter",
     section: "Q19", questionRef: "2025 CL Q19(f)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Why did Baucis’ words please Jupiter?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -3599,7 +3575,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q19-g", topicId: "jc-classics-8-3", conceptId: "jc-classics-miraculous-thing-happened-when-gods-drank",
     section: "Q19", questionRef: "2025 CL Q19(g)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "What miraculous thing happened when the gods drank all the wine?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -3644,7 +3620,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q19-h", topicId: "jc-classics-8-3", conceptId: "jc-classics-did-philemon-guests-gods",
     section: "Q19", questionRef: "2025 CL Q19(h)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural\nRead the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes how Philemon and Baucis showed hospitality to the gods.\nAll underlined words are listed alphabetically in the vocabulary glossary below.\nIn Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Why did Philemon think that his guests were gods?",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -3689,7 +3665,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q2-a-i-v", topicId: "jc-classics-4-8", conceptId: "jc-classics-romulus-father-remus",
     section: "Q2", questionRef: "2025 CL Q2(a)(i)–(v)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about the myth of Romulus and Remus, and answer the following questions.",
+    stem: "Read this passage about the myth of Romulus and Remus, and answer the following questions.",
     questionText: "(a) Read the following statements about the passage. Place a tick (✓) in the box to indicate whether each statement is true or false.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -3752,7 +3728,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q2-b", topicId: "jc-classics-4-8", conceptId: "jc-classics-identify-actions-taken-romulus-remus-passage",
     section: "Q2", questionRef: "2025 CL Q2(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about the myth of Romulus and Remus, and answer the following questions.",
+    stem: "Read this passage about the myth of Romulus and Remus, and answer the following questions.",
     questionText: "Identify two actions taken by Romulus or Remus in the passage above, and explain why each action was taken.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -3787,7 +3763,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q2-c", topicId: "jc-classics-4-6", conceptId: "jc-classics-based-version-myth-romulus-remus-values",
     section: "Q2", questionRef: "2025 CL Q2(c)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nRead this passage about the myth of Romulus and Remus, and answer the following questions.",
+    stem: "Read this passage about the myth of Romulus and Remus, and answer the following questions.",
     questionText: "Based on this version of the myth of Romulus and Remus, what are two values which you think were important to the Romans? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -3822,7 +3798,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q20", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-into-english-it-continues",
     section: "Q20", questionRef: "2025 CL Q20",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection C*: Latin – Classical Language\nAttempt all questions\n* In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
+    stem: "In Section C, the vocabulary glossaries use the following abbreviations:\nm. = masculine f. = feminine n. = neuter pl. = plural",
     questionText: "Translate the passage below into English. It continues the story of Baucis and Philemon from the previous question. All underlined words are listed alphabetically in the vocabulary glossary below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 57,
     rows: [
@@ -3864,7 +3840,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q21-a-b-c-d-e-f", topicId: "jc-classics-8-6", additionalTopicIds: ["jc-classics-8-16"], conceptId: "jc-classics-match-english-word-original-ancient-greek",
     section: "Q21", questionRef: "2025 CL Q21(a)–(f)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "The following six medical conditions are transliterations of Ancient Greek words.\nMatch each English word to its original Ancient Greek spelling by writing its letter in the box of the equivalent Ancient Greek word.",
     tariffModel: {"kind":"fixed"}, totalMarks: 12,
     rows: [
@@ -3905,7 +3880,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q21-g-i-iv", topicId: "jc-classics-8-16", conceptId: "jc-classics-arachnophobia-fear-spiders",
     section: "Q21", questionRef: "2025 CL Q21(g)(i)–(iv)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "(g) The following phobias (fears) are derived from Ancient Greek words. Explain what each phobia means in English. The first one has been completed for you.",
     tariffModel: {"kind":"fixed"}, totalMarks: 9,
     rows: [
@@ -3943,7 +3917,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q22-a", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-choose-english-word-sentence-ancient-greek",
     section: "Q22", questionRef: "2025 CL Q22(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nSentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
+    stem: "Sentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
     questionText: "(a) Choose one English word from Sentence A, and write down one Ancient Greek word in Box A that it derives from.",
     tariffModel: {"kind":"fixed"}, totalMarks: 4,
     rows: [
@@ -3979,7 +3953,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q22-b", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-choose-different-english-word-sentence-ancient",
     section: "Q22", questionRef: "2025 CL Q22(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nSentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
+    stem: "Sentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
     questionText: "(b) Choose a different English word from Sentence A, and write down two Ancient Greek words in Box A that it derives from.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -4015,7 +3989,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q22-c", topicId: "jc-classics-8-16", additionalTopicIds: ["jc-classics-8-15"], conceptId: "jc-classics-ancient-greek-words-box-combine-make",
     section: "Q22", questionRef: "2025 CL Q22(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nSentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
+    stem: "Sentence A contains English words that derive from Ancient Greek words.\nRead Sentence A, and use the words in Box A to answer the following questions.",
     questionText: "(c) Two Ancient Greek words in Box A, γερων and ἰατρευω, combine to make the English word ‘geriatrics’. What do you think the English word ‘geriatrics’ means? Explain your answer with reference to the meaning of both Ancient Greek words.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -4052,7 +4026,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q23", topicId: "jc-classics-8-2", additionalTopicIds: ["jc-classics-8-3"], conceptId: "jc-classics-match-images-illness-healing-their-descriptions",
     section: "Q23", questionRef: "2025 CL Q23",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "Match these images of illness and healing to their descriptions below.\nWrite the number of each image in the box beside its description.",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
@@ -4115,7 +4088,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q24-a-b-c-d-e", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-5"], conceptId: "jc-classics-identify-correct-translation-word-phrase-bold",
     section: "Q24", questionRef: "2025 CL Q24(a)–(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nThe following sentences tell the story of a Persian king and a Greek doctor.",
+    stem: "The following sentences tell the story of a Persian king and a Greek doctor.",
     questionText: "Identify the correct translation of the word or phrase in bold in the following sentences by putting a tick (✓) in the appropriate box. Tick one box only in each case.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -4191,7 +4164,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q25-a-b-c-d-e", topicId: "jc-classics-8-8", additionalTopicIds: ["jc-classics-8-11"], conceptId: "jc-classics-",
     section: "Q25", questionRef: "2025 CL Q25(a)–(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nThe following sentences tell a story about Achilles and Patroklos.",
+    stem: "The following sentences tell a story about Achilles and Patroklos.",
     questionText: "Put a tick (✓) in the box of the correct form needed to complete the sentence. Tick one box in each case. Do not write the answers in the blank space.\n(a) Πατροκλος, ὁς στρατιωτης ἠν, τον ___________ ἐν τῃ μαχῃ ἐβλαψεν.\nβραχιονα; βραχιονος; βραχιονι.\n(b) “οὐκ ἐθελω ______________,” Πατροκλος εἰπεν.\nἀποθνῃσκω; ἀποθνῃσκουσιν; ἀποθανειν.\n(c) “μη φροντιζε. ἐξεστι ___________ σε ἰατρευειν,” Ἀχιλλευς εἰπεν.\nμου; με; μοι.\n(d) “____________, δυο, τρεις,” Ἀχιλλευς εἰπε και ἐκ του βραχιονος το τοξευμα ἐλαβεν.\nἐκ; εἱς; εἰς.\n(e) “ὠ φιλε, _______ μεν στρατιωτης εἶ, καλος δε ἰατρος,” Πατροκλος εἰπεν.\nἀνδρειος; ἀνδρεια; ἀνδρειας.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -4209,7 +4182,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q26-a", topicId: "jc-classics-8-3", conceptId: "jc-classics-we-learn-about-koronis-first-sentence",
     section: "Q26", questionRef: "2025 CL Q26(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(a) What do we learn about Koronis in the first sentence? Give two pieces of information.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4244,7 +4217,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q26-b", topicId: "jc-classics-8-3", conceptId: "jc-classics-at-beginning-story-apollo-happy",
     section: "Q26", questionRef: "2025 CL Q26(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(b) At the beginning of this story, why is Apollo happy?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4279,7 +4252,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q26-c", topicId: "jc-classics-8-3", additionalTopicIds: ["jc-classics-8-12"], conceptId: "jc-classics-koronis-loves-apollo-reason-answer",
     section: "Q26", questionRef: "2025 CL Q26(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(c) Do you think that Koronis loves Apollo? Give a reason for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4315,7 +4288,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q26-d", topicId: "jc-classics-8-3", conceptId: "jc-classics-does-apollo-crow-after-he-hears",
     section: "Q26", questionRef: "2025 CL Q26(d)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(d) What does Apollo do to the crow after he hears its announcement?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4350,7 +4323,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q26-e", topicId: "jc-classics-8-3", conceptId: "jc-classics-asklepios-saved-when-mother-killed",
     section: "Q26", questionRef: "2025 CL Q26(e)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(e) How is Asklepios saved when his mother is killed?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4385,7 +4358,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q26-f", topicId: "jc-classics-8-3", conceptId: "jc-classics-where-does-apollo-bring-asklepios",
     section: "Q26", questionRef: "2025 CL Q26(f)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(f) Where does Apollo bring Asklepios?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4420,7 +4393,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q26-g", topicId: "jc-classics-8-3", conceptId: "jc-classics-things-does-asklepios-learn",
     section: "Q26", questionRef: "2025 CL Q26(g)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(g) What two things does Asklepios learn?",
     tariffModel: {"kind":"fixed"}, totalMarks: 3,
     rows: [
@@ -4455,7 +4428,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q26-h", topicId: "jc-classics-8-3", conceptId: "jc-classics-things-asklepios-able-mortals",
     section: "Q26", questionRef: "2025 CL Q26(h)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(h) What two things is Asklepios able to do for mortals?",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -4491,7 +4464,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q26-i", topicId: "jc-classics-8-11", conceptId: "jc-classics-sentence-taken-first-paragraph-passage-case",
     section: "Q26", questionRef: "2025 CL Q26(i)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nRead the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Read the following passage, and answer the questions below in English. The passage describes the birth and upbringing of Apollo’s son, Asklepios, the ancient Greek god of healing.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(i) The sentence below is taken from the first paragraph of this passage. Write the case, gender and number of one of the words in bold.",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
@@ -4552,7 +4525,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q27", topicId: "jc-classics-8-5", conceptId: "jc-classics-translate-passage-into-english-it-continues",
     section: "Q27", questionRef: "2025 CL Q27",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions",
     questionText: "Translate the following passage into English. It continues the story from the previous question. All underlined words are listed alphabetically in the vocabulary glossary below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 54,
     rows: [
@@ -4593,7 +4565,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q28-a-i-iv", topicId: "jc-classics-8-11", additionalTopicIds: ["jc-classics-8-5"], conceptId: "jc-classics-names-apollo-asklepios-hygeia-all-accusative",
     section: "Q28", questionRef: "2025 CL Q28(a)(i)–(iv)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nText A is from an oath by the ancient Greek doctor Hippocrates.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Text A is from an oath by the ancient Greek doctor Hippocrates.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(a) Read the following statements about Text A. Place a tick (✓) in the box to indicate whether each statement is true or false.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -4655,7 +4627,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q28-b", topicId: "jc-classics-8-9", additionalTopicIds: ["jc-classics-8-12"], conceptId: "jc-classics-doctors-today-still-swear-modern-version",
     section: "Q28", questionRef: "2025 CL Q28(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection D: Ancient Greek – Classical Language\nAttempt all questions\nText A is from an oath by the ancient Greek doctor Hippocrates.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
+    stem: "Text A is from an oath by the ancient Greek doctor Hippocrates.\nAll underlined words are listed alphabetically in the vocabulary glossary below.",
     questionText: "(b) Why do you think that doctors today still swear by a modern version of this ancient Greek oath? Explain your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -4690,7 +4662,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q3-a", topicId: "jc-classics-4-9", conceptId: "jc-classics-differences-between-versions-myth-text-text",
     section: "Q3", questionRef: "2025 CL Q3(a)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nText A and Text B are different versions of the myth of Orpheus and Eurydice. Read both texts, and answer the questions below.",
+    stem: "Text A and Text B are different versions of the myth of Orpheus and Eurydice. Read both texts, and answer the questions below.",
     questionText: "Give two differences between the versions of the myth in Text A and Text B.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -4725,7 +4697,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q3-b", topicId: "jc-classics-4-9", additionalTopicIds: ["jc-classics-4-3"], conceptId: "jc-classics-version-myth-prefer-text-text-b",
     section: "Q3", questionRef: "2025 CL Q3(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nText A and Text B are different versions of the myth of Orpheus and Eurydice. Read both texts, and answer the questions below.",
+    stem: "Text A and Text B are different versions of the myth of Orpheus and Eurydice. Read both texts, and answer the questions below.",
     questionText: "Which version of the myth do you prefer, Text A or Text B? Explain your answer by analysing details from both texts.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -4760,7 +4732,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q3-c", topicId: "jc-classics-4-9", conceptId: "jc-classics-there-different-versions-ancient-greek-roman",
     section: "Q3", questionRef: "2025 CL Q3(c)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
     questionText: "Explain why there are different versions of ancient Greek / Roman myths.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -4774,7 +4745,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q4-a", topicId: "jc-classics-5-2", additionalTopicIds: ["jc-classics-5-8"], conceptId: "jc-classics-can-we-learn-about-diet-dining",
     section: "Q4", questionRef: "2025 CL Q4(a)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions\nStudy these three images of archaeological artefacts from the ancient world.\nAnswer the questions that follow.",
+    stem: "Study these three images of archaeological artefacts from the ancient world.\nAnswer the questions that follow.",
     questionText: "What can we learn about diet and dining in ancient Greece and Rome from these images? In your answer refer to at least one detail from each image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -4809,7 +4780,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q4-b", topicId: "jc-classics-5-1", additionalTopicIds: ["jc-classics-5-8"], conceptId: "jc-classics-young-people-today-experience-food-same",
     section: "Q4", questionRef: "2025 CL Q4(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
     questionText: "Do young people today experience food in the same way as young people did in ancient Greece or Rome? Give reasons for your answer, including specific details.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -4823,7 +4793,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q5", topicId: "jc-classics-5-5", conceptId: "jc-classics-choose-person-list-choose-person-list",
     section: "Q5", questionRef: "2025 CL Q5",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
     questionText: "Choose one person from List A and choose one person from List B.\nGive four pieces of information about each person’s experience in society. You should include specific details about topics, such as: daily routine, home life, social status, and occupation.",
     tariffModel: {"kind":"fixed"}, totalMarks: 32,
     rows: [
@@ -4860,7 +4829,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q6-a", topicId: "jc-classics-5-6", conceptId: "jc-classics-opinion-strangest-custom-practice-people-living",
     section: "Q6", questionRef: "2025 CL Q6(a)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
     questionText: "In your opinion, what was the strangest custom or practice of people living in ancient Greece or Rome? Give reasons for your answer.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
@@ -4874,7 +4842,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q6-b", topicId: "jc-classics-5-1", conceptId: "jc-classics-has-learning-about-ancient-greece-rome",
     section: "Q6", questionRef: "2025 CL Q6(b)",
-    stem: "All candidates must answer Section A: Myth and Daily Life.\nAttempt all questions",
     questionText: "(b) How has learning about ancient Greece and Rome helped you to understand the world we live in today? In your answer, you may discuss your study of myth and/ or daily life.",
     tariffModel: {"kind":"fixed"}, totalMarks: 14,
     rows: [
@@ -4888,7 +4855,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q7-a", topicId: "jc-classics-7-1", additionalTopicIds: ["jc-classics-7-5"], conceptId: "jc-classics-identify-types-building-images-1-3",
     section: "Q7", questionRef: "2025 CL Q7(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nThe three images below show different types of buildings in ancient Rome.",
+    stem: "The three images below show different types of buildings in ancient Rome.",
     questionText: "Identify the types of building in Images 1-3 by writing the number of each image in the table below.",
     tariffModel: {"kind":"fixed"}, totalMarks: 5,
     rows: [
@@ -4947,7 +4914,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q7-b", topicId: "jc-classics-7-5", additionalTopicIds: ["jc-classics-7-1"], conceptId: "jc-classics-choose-image-part-architectural-features-image",
     section: "Q7", questionRef: "2025 CL Q7(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nThe three images below show different types of buildings in ancient Rome.",
+    stem: "The three images below show different types of buildings in ancient Rome.",
     questionText: "(b) Choose one image from part (a), and describe three architectural features in the image.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -4982,7 +4949,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q7-c", topicId: "jc-classics-7-2", conceptId: "jc-classics-function-ancient-roman-buildings-structures-public",
     section: "Q7", questionRef: "2025 CL Q7(c)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
     questionText: "(c) Explain the function of any two ancient Roman buildings, structures or public spaces which you have studied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
@@ -4996,7 +4962,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q8-a", topicId: "jc-classics-7-3", additionalTopicIds: ["jc-classics-7-4"], conceptId: "jc-classics-event-activity-including-details-about-points",
     section: "Q8", questionRef: "2025 CL Q8(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.",
+    stem: "Imagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.",
     questionText: "(a) Describe the event / activity, including details about the points below.\nYou may support your answer with a diagram in the space on the next page.\n• who is present\n• what is happening\n• your personal experience of attending or participating\n• layout of the building, structure or public space where it takes place.",
     tariffModel: {"kind":"fixed"}, totalMarks: 22,
     rows: [
@@ -5012,7 +4978,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q8-b", topicId: "jc-classics-7-2", additionalTopicIds: ["jc-classics-7-3"], conceptId: "jc-classics-event-activity-part-takes-place-specific",
     section: "Q8", questionRef: "2025 CL Q8(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.",
+    stem: "Imagine that you are attending an event or participating in an activity at a public location in ancient Rome, and answer the questions below.",
     questionText: "Explain why the event / activity in part (a) takes place in this specific building, structure or public space.",
     tariffModel: {"kind":"fixed"}, totalMarks: 8,
     rows: [
@@ -5026,7 +4992,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q9-a", topicId: "jc-classics-7-7", additionalTopicIds: ["jc-classics-7-6"], conceptId: "jc-classics-did-romans-include-works-art-like",
     section: "Q9", questionRef: "2025 CL Q9(a)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions\nImage A shows a sculpture which decorated a monument commissioned by the Roman emperor Marcus Aurelius. Answer the questions below.",
+    stem: "Image A shows a sculpture which decorated a monument commissioned by the Roman emperor Marcus Aurelius. Answer the questions below.",
     questionText: "Why did Romans include works of art, like the sculpture shown in Image A, when they commissioned buildings, structures or public spaces? Explain your answer, referring to at least one example you have studied. This answer box continues onto the next page",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [
@@ -5061,7 +5027,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2025 Common Level — © State Examinations Commission.",
     id: "jc-classics-2025-cl-q9-b", topicId: "jc-classics-7-9", additionalTopicIds: ["jc-classics-7-6"], conceptId: "jc-classics-opinion-art-architecture-useful-as-historical",
     section: "Q9", questionRef: "2025 CL Q9(b)",
-    stem: "This examination paper will be graded based on a total of 360 marks awarded from two sections:\n180 marks from Section A\nand\n180 marks from one other section (B, C, or D).\nSection B: The World of Achilles, Rome – Classical Studies\nAttempt all questions",
     questionText: "In your opinion, is art / architecture useful as an historical source? Give reasons for your answer with evidence from at least one building, structure or public space you have studied.",
     tariffModel: {"kind":"fixed"}, totalMarks: 15,
     rows: [

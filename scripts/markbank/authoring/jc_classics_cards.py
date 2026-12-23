@@ -6,9 +6,11 @@
 The paper has four sections of 180 marks: every candidate answers Section A and
 one of Sections B, C (Latin) and D (Ancient Greek), so the cover prints 360.
 Every section is carded: the cards of each section add up to its 180, and
-Section A with any one other section to the printed 360. Each card carries the
-paper's own rubric for its section (the cover's lines, in the paper's words),
-so a student sees which sections are answered.
+Section A with any one other section to the printed 360. A card holds only its
+own question: its stem starts at the question's own lead-in, and nothing printed
+between a section's heading and its first question enters it (desk, 23 Dec). The
+one exception is Section C's abbreviations line (m., f., n., pl.), which follows
+the lead-in on a card whose pictures show a glossary that uses them.
 
 The sitting file (jc-classics-sittings/<year>.json) says how each printed part
 is carded: which parts share a card and why, which sources go with it, the
@@ -126,6 +128,24 @@ def source_material(year, src):
         # List B"), which the picture rules would otherwise leave behind a button.
         out = {'kind': out['kind'], 'displayInline': True, **{k: v for k, v in out.items() if k != 'kind'}}
     return out
+
+
+# A glossary's gender and number marks ("-ae f.", "n. pl."): a mark after a space, comma or bracket, so "p.m." is not one.
+ABBREVIATION = re.compile(r'(?:^|(?<=[\s,(]))(m|f|n|pl)\.(?=[\s,;)]|$)', re.M)
+
+
+def uses_abbreviations(year, srcs):
+    """True when a card's pictures show a glossary that uses Section C's printed abbreviations."""
+    with fitz.open(P.paper_path(year)) as doc:
+        return any(ABBREVIATION.search(doc[p - 1].get_text('text', clip=fitz.Rect(*b)))
+                   for src in srcs for p, b in boxes(src))
+
+
+def abbreviation_lines(rubric):
+    """Section C's abbreviations line as printed, from its introduction on; the asterisk that ties it to the section
+    heading (which the card does not carry) is left off."""
+    start = next(i for i, line in enumerate(rubric) if 'abbreviations' in line)
+    return [re.sub(r'^\* ', '', line) for line in rubric[start:]]
 
 
 def make_row(spec, ids):
@@ -325,10 +345,12 @@ def build(year):
             qtext = leaf[(q, parts[0] if parts else '')]['text']
         else:
             qtext = '\n'.join(f'({p.split("-")[-1]}) ' + leaf[(q, p)]['text'] for p in parts)
-        # A card's introduction: its section's rubric from the cover, then its question's own opening lines,
-        # unless the card says otherwise (an opening that points at a picture the card does not show).
+        # A card's introduction: its question's own opening lines, unless the card says otherwise (an opening that
+        # points at a picture the card does not show). The section's rubric is not the question's and stays off.
         section = sections[q]
-        stem = list(sit['rubric'][section]) + (spec['intro'] if 'intro' in spec else qs.get('intro', []))
+        stem = list(spec['intro'] if 'intro' in spec else qs.get('intro', []))
+        if section == 'C' and uses_abbreviations(year, [qs['sources'][s] for s in spec['sources']]):
+            stem += abbreviation_lines(sit['rubric']['C'])
         for line in qtext.split('\n') + stem:
             words = re.sub(r'^\([a-z]+\) ', '', line).split(SEP)[0]
             if not found(words, pforms):

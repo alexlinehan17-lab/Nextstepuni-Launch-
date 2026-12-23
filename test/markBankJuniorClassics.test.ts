@@ -83,6 +83,18 @@ describe('Junior Cycle Classics deck', () => {
     expect(pointing).toEqual([]);
   });
 
+  // A card holds only its own question (desk, 23 Dec 2026): the instructions printed between a section's heading and
+  // its first question are the paper's, not the question's, and never open a stem. Section C's abbreviations line
+  // stays only on a card that shows a glossary using it.
+  it('no stem carries the section instructions, and only a glossary card carries the abbreviations line', () => {
+    const RUBRIC = /This examination paper will be graded|All candidates must answer|Attempt all questions/;
+    expect(authored.filter(card => card.stem && RUBRIC.test(card.stem)).map(card => card.id)).toEqual([]);
+    const abbreviating = authored.filter(card => card.stem?.includes('m. = masculine'));
+    expect(abbreviating.every(card => /glossary/i.test(JSON.stringify([card.sourceMaterial, card.additionalSourceMaterials])))).toBe(true);
+    expect(abbreviating.length).toBeGreaterThan(0);
+    expect(abbreviating.every(card => ['Q16', 'Q19', 'Q20'].includes(card.section))).toBe(true);
+  });
+
   // The paper letters its true-or-false lines itself (2026 Q24), and the scheme pays 2 for the first right and 1 for
   // each other: one set with falling steps, whichever lines are right, never a fixed mark per line.
   it('a true-or-false set pays its steps in falling order, whichever statements are right', () => {
