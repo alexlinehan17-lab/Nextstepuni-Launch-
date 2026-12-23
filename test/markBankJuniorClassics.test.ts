@@ -28,7 +28,7 @@ const filings = JSON.parse(readFileSync(resolve(ROOT, 'scripts/atlas-model/filin
 const tags: TagPaper[] = JSON.parse(readFileSync(resolve(ROOT, 'scripts/paper-trail/topic-tags/tags/jc-classics.json'), 'utf8'));
 
 // The scheme's total for each question, as it prints them, section by section (A Q1-6, B Q7-12, C Q13-20, D Q21-28
-// in 2026; 2024 runs A Q1-6, B Q7-14, C Q15-22, D Q23-29; 2023 A Q1-6, B Q7-13, C Q14-22, D Q23-30). A part the paper prints as an alternative ("answer
+// in 2026; 2024 runs A Q1-6, B Q7-14, C Q15-22, D Q23-29; 2023 A Q1-6, B Q7-13, C Q14-22, D Q23-30; 2022 A Q1-8, B Q9-16, C Q17-24, D Q25-32). A part the paper prints as an alternative ("answer
 // (i) or (ii)", 2024 Q6(b)) is carded twice; the second card is named here against its partner and counted once.
 const SITTINGS: Record<number, { cards: number; sections: Record<string, number[]>; alternatives?: Record<string, string> }> = {
   2026: {
@@ -66,6 +66,15 @@ const SITTINGS: Record<number, { cards: number; sections: Record<string, number[
       B: [10, 15, 20, 45, 25, 15, 50],
       C: [16, 20, 20, 4, 10, 15, 50, 30, 15],
       D: [18, 17, 20, 15, 10, 40, 50, 10],
+    },
+  },
+  2022: {
+    cards: 72,
+    sections: {
+      A: [20, 20, 49, 15, 15, 40, 6, 15],
+      B: [24, 33, 27, 20, 2, 10, 24, 40],
+      C: [16, 8, 20, 20, 20, 40, 38, 18],
+      D: [12, 19, 20, 15, 15, 16, 40, 43],
     },
   },
 };

@@ -167,12 +167,25 @@
      "kind": "source-illustration",
      "label": "Images A and B",
      "title": "Image A: an excavated thermopolium in Pompeii; Image B: an artist’s reconstruction of a small restaurant",
-     "p": 13,
-     "box": [
-      142,
-      126,
-      452,
-      545
+     "boxes": [
+      [
+       13,
+       [
+        170,
+        120,
+        444,
+        333
+       ]
+      ],
+      [
+       13,
+       [
+        131,
+        336,
+        465,
+        560
+       ]
+      ]
      ]
     }
    }
@@ -373,9 +386,9 @@
      "p": 26,
      "box": [
       56,
-      492,
+      486,
       540,
-      560
+      565
      ],
      "inline": true
     }
@@ -404,9 +417,9 @@
      "p": 27,
      "box": [
       55,
-      458,
+      456,
       541,
-      732
+      738
      ],
      "inline": true
     }
@@ -1251,6 +1264,7 @@
     "e"
    ],
    "sources": [
+    "passage",
     "image"
    ],
    "schemePages": [
@@ -1298,8 +1312,9 @@
    "parts": [
     "f"
    ],
-   "intro": [],
-   "sources": [],
+   "sources": [
+    "passage"
+   ],
    "schemePages": [
     7
    ],
@@ -1650,7 +1665,7 @@
    "rows": [
     {
      "kind": "criterion",
-     "verbatim": "Clearly identifies the event. Correctly locates it in a venue in Greece /Rome. Very detailed description of attending the event",
+     "verbatim": "Clearly identifies the event",
      "marks": 40,
      "slide": [
       40
@@ -2001,8 +2016,10 @@
    "parts": [
     "d"
    ],
-   "intro": [],
-   "sources": [],
+   "sources": [
+    "passage",
+    "image"
+   ],
    "schemePages": [
     14
    ],
@@ -2013,7 +2030,7 @@
    "rows": [
     {
      "kind": "criterion",
-     "verbatim": "Clearly identifies an appropriate speech/scene. Accurately names characters involved. Thoroughly explains how speech/scene is dramatic",
+     "verbatim": "Clearly identifies an appropriate speech/scene",
      "marks": 15,
      "slide": [
       15
@@ -2160,7 +2177,7 @@
    "rows": [
     {
      "kind": "criterion",
-     "verbatim": "Clear opinion as to whether they match. Reference to information in both passage and image. Three detailed observations to support opinion.",
+     "verbatim": "Clear opinion as to whether they match",
      "marks": 10,
      "steps": [
       0,
@@ -2207,7 +2224,7 @@
    "rows": [
     {
      "kind": "criterion",
-     "verbatim": "Explicitly gives an opinion. Engages with concept of ‘innovative/impressive’ skills/techniques. Discusses ‘brilliance’ of Roman architecture, engineering or construction",
+     "verbatim": "Explicitly gives an opinion",
      "marks": 20,
      "slide": [
       20
@@ -2388,6 +2405,9 @@
    "parts": [
     ""
    ],
+   "intro": [
+    "Doric; Dome; Portico; Arch"
+   ],
    "text": [
     "Describe an ancient Roman building / structure that you have studied that uses one of the features listed in question 15. You may not use a building / structure that appears in this section of the paper. You should use a labelled diagram as part of your answer."
    ],
@@ -2403,7 +2423,7 @@
    "rows": [
     {
      "kind": "criterion",
-     "verbatim": "Building or structure named. Explanation of use/purpose of building/structure. Very detailed description of at least three architectural features",
+     "verbatim": "Building or structure named",
      "marks": 40,
      "slide": [
       40

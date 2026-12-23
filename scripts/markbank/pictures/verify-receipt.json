@@ -1,7 +1,7 @@
 {
  "attached": {
   "missing": {},
-  "sources": 56821
+  "sources": 56895
  },
  "cuts": {
   "checked": 5663,
@@ -30,7 +30,7 @@
   "italian": "7dc4b8c318fd7375",
   "japanese": "ec32f166027fd8ed",
   "jc-applied-technology": "8c8647bfbf40fdad",
-  "jc-classics": "010698d758c42cfb",
+  "jc-classics": "029e0bc7c1fbd129",
   "jc-engineering": "fc24b35c29d62782",
   "jc-english": "ed3e44b8aa58dc1d",
   "jc-geography": "06f7a6c9ac5c79d0",
