@@ -589,6 +589,9 @@ JUNIOR_SUBJECTS = {
     # One Common Level paper in Sections A, B and C, Questions 1-15 numbered
     # straight through, with lettered parts (2026 Q6(a) has romans).
     'jc-religious-education': {'mode': 'merged'},
+    # One Common Level paper in Sections A, B and C, Questions 1-15 numbered
+    # straight through, with lettered parts.
+    'jc-jewish-studies': {'mode': 'merged'},
     # One Common Level paper, Questions 1-4 all answered; its own reader
     # (jc_wood_technology_paper.py).
     'jc-wood-technology': {'mode': 'merged', 'walker': 'jcwt'},
