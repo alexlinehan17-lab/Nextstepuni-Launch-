@@ -194,6 +194,101 @@
      "inline": true
     }
    }
+  },
+  "7": {
+   "schemeTotal": 10,
+   "intro": [],
+   "sources": {
+    "map": {
+     "kind": "source-illustration",
+     "label": "Map",
+     "title": "Map of Greece and Troy with five place names",
+     "p": 17,
+     "box": [
+      100,
+      202,
+      493,
+      497
+     ]
+    }
+   }
+  },
+  "8": {
+   "schemeTotal": 15,
+   "intro": [
+    "Complete these multiple-choice questions about characters and events in Homer’s Iliad.",
+    "Tick (✓) the box to indicate your answer. You may tick one box only for each question."
+   ],
+   "sources": {}
+  },
+  "9": {
+   "schemeTotal": 20,
+   "intro": [
+    "Answer these questions about the events which led to the Trojan War."
+   ],
+   "sources": {}
+  },
+  "10": {
+   "schemeTotal": 45,
+   "intro": [
+    "Read these two texts from Homer’s Iliad and answer the questions that follow."
+   ],
+   "sources": {
+    "textA": {
+     "kind": "source-text",
+     "label": "Text A",
+     "title": "Text A: Iliad, Book 3",
+     "p": 20,
+     "box": [
+      78,
+      102,
+      388,
+      284
+     ]
+    },
+    "textB": {
+     "kind": "source-text",
+     "label": "Text B",
+     "title": "Text B: Iliad, Book 22",
+     "p": 20,
+     "box": [
+      78,
+      576,
+      394,
+      728
+     ]
+    }
+   }
+  },
+  "11": {
+   "schemeTotal": 25,
+   "intro": [],
+   "sources": {}
+  },
+  "12": {
+   "schemeTotal": 15,
+   "intro": [],
+   "sources": {
+    "labels": {
+     "kind": "source-illustration",
+     "label": "Images",
+     "title": "Cork Courthouse and St. Stephen’s Green, Dublin, with boxes (a) to (g)",
+     "p": 23,
+     "box": [
+      44,
+      144,
+      564,
+      714
+     ]
+    }
+   }
+  },
+  "13": {
+   "schemeTotal": 50,
+   "intro": [
+    "Answer the following questions."
+   ],
+   "sources": {}
   }
  },
  "cards": [
@@ -860,6 +955,648 @@
       "1-5 marks: Brief/ basic account of the chosen topic in general or related to teenager experience",
       "Or",
       "An account including mostly inaccurate information"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 7,
+   "parts": [
+    ""
+   ],
+   "sources": [
+    "map"
+   ],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-3",
+   "also": [
+    "jc-classics-6-4"
+   ],
+   "matching": "pairs",
+   "text": [
+    "This map shows the names of the places where five characters in the Iliad are from.",
+    "Write the correct place name next to each character’s name in the box below."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Achilles — Phthia",
+     "marks": 2,
+     "contextNote": [
+      "Question 7: 10 marks (5 x 2 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Agamemnon — Mycenae",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Menelaus — Sparta",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Nestor — Pylos",
+     "marks": 2
+    },
+    {
+     "kind": "point",
+     "verbatim": "Hector — Troy",
+     "marks": 2
+    }
+   ]
+  },
+  {
+   "q": 8,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e"
+   ],
+   "sources": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-6-4",
+   "also": [
+    "jc-classics-6-9"
+   ],
+   "matching": [
+    "(a) Apollo",
+    "(b) size and strength",
+    "(c) death of Patrocles",
+    "(d) the queen of Troy",
+    "(e) Agamemnon and Menelaus"
+   ],
+   "text": [
+    "(a) Which god / goddess helps the Trojans throughout the war?",
+    "Athena; Apollo; Dionysus.",
+    "(b) Which trait is the Greek hero Ajax known for?",
+    "size and strength; wisdom; speed.",
+    "(c) Which event drove Achilles back into battle?",
+    "Nestor’s speech; the death of Patroclus; Agamemnon taking Briseis.",
+    "(d) Who is Hecuba?",
+    "the mother of Helen; an Amazon warrior; the queen of Troy.",
+    "(e) Who are the sons of Atreus (the Atreidae)?",
+    "Agamemnon and Menelaus; Paris and Hector; Sarpedon and Glaucus."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Which god / goddess helps the Trojans throughout the war? — Apollo",
+     "marks": 3,
+     "contextNote": [
+      "Question 8: 15 marks (5 x 3 marks)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "Which trait is the Greek hero Ajax known for? — size and strength",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Which event drove Achilles back into battle? — death of Patrocles",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Who is Hecuba? — the queen of Troy",
+     "marks": 3
+    },
+    {
+     "kind": "point",
+     "verbatim": "Who are the sons of Atreus (the Atreidae)? — Agamemnon and Menelaus",
+     "marks": 3
+    }
+   ]
+  },
+  {
+   "q": 9,
+   "parts": [
+    "a",
+    "b"
+   ],
+   "sources": [],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-6-1",
+   "matching": [
+    "4 Paris and Helen sail to Troy",
+    "5 one thousand ships sail from Greece",
+    "2 the Judgement of Paris",
+    "1 the wedding of Peleus and Thetis",
+    "3 Paris visits Menelaus"
+   ],
+   "text": [
+    "(a) Put these events into chronological order by numbering the boxes, 1-5.",
+    "Paris and Helen sail to Troy",
+    "one thousand ships sail from Greece",
+    "the Judgement of Paris",
+    "the wedding of Peleus and Thetis",
+    "Paris visits Menelaus",
+    "(b) Choose one of the events in part (a).",
+    "Give a brief summary of what took place and explain why this event was significant."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Paris and Helen sail to Troy — 4",
+     "marks": 1,
+     "contextNote": [
+      "5 marks (5 x 1 mark)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "one thousand ships sail from Greece — 5",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "the Judgement of Paris — 2",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "the wedding of Peleus and Thetis — 1",
+     "marks": 1
+    },
+    {
+     "kind": "point",
+     "verbatim": "Paris visits Menelaus — 3",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "An excellent summary of the chosen event, using specific details (at least five accurate points)",
+     "marks": 15,
+     "slide": [
+      15
+     ],
+     "contextNote": [
+      "15 marks (NB: Summary should be weighted more than significance)",
+      "13-15 marks: An excellent summary of the chosen event, using specific details (at least five accurate points)",
+      "Includes proper names of relevant people and places",
+      "Explains significance well",
+      "10-12 marks: Very good summary of the chosen event, using specific details (at least three accurate points)",
+      "Includes proper names of relevant people and places",
+      "Explains significance",
+      "Or",
+      "Excellent summary without any statement of significance (12 marks max)",
+      "6-9 marks: Good summary of the chosen event, using mostly generic details (1-2 points, which may not be fully accurate)",
+      "Only mentions significance, if at all",
+      "1-5 marks: Very brief summary or gives some information relevant to chosen event",
+      "0 marks: Not attempted or not an event from part (a)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "textA"
+   ],
+   "schemePages": [
+    9
+   ],
+   "topic": "jc-classics-6-2",
+   "text": [
+    "(a) Identify two epithets in Text A."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Any two from Text A",
+     "marks": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks: Any two from Text A",
+      "3 marks: Any one from Text A",
+      "0 marks: Not attempted, epithets incorrectly identified"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "textA"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-6-4",
+   "also": [
+    "jc-classics-6-6"
+   ],
+   "text": [
+    "(b) In your own words, describe in detail what Helen is doing in Text A."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Very good description, which accounts for most of the details in Text A",
+     "marks": 8,
+     "steps": [
+      0,
+      3,
+      5,
+      8
+     ],
+     "contextNote": [
+      "8 marks: Very good description, which accounts for most of the details in Text A",
+      "All in own words",
+      "5 marks: Good description, which accounts for many of the details in Text A",
+      "Mostly in own words",
+      "3 marks: Very brief description",
+      "Or a longer description, but overly reliant on quotations from Text A",
+      "0 marks: Not attempted / only relies on quotations"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "textB"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-6-4",
+   "also": [
+    "jc-classics-6-6"
+   ],
+   "text": [
+    "(c) Explain two ways in which Text B shows that Andromache loves her husband, Hector."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Very good explanation, using two developed points supported by evidence from Text B",
+     "marks": 12,
+     "steps": [
+      0,
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12
+     ],
+     "contextNote": [
+      "10-12 marks: Very good explanation, using two developed points supported by evidence from Text B",
+      "Includes analysis of text",
+      "6-8 marks: Good explanation, using two points supported by evidence from Text B",
+      "4 marks: Very brief explanation or gives some commentary about Andromache loving Hector, reliant on quotations from Text B"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 10,
+   "parts": [
+    "d"
+   ],
+   "sources": [
+    "textA",
+    "textB"
+   ],
+   "schemePages": [
+    10
+   ],
+   "topic": "jc-classics-6-6",
+   "also": [
+    "jc-classics-6-4"
+   ],
+   "text": [
+    "(d) Do you think Text A and Text B are typical portrayals of female characters in the Iliad?",
+    "Explain your answer with evidence from Text A, Text B and other evidence from the Iliad."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear opinion on typical portrayal of female characters",
+     "marks": 20,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      20
+     ],
+     "contextNote": [
+      "Indicative points",
+      "- Text A: women not involved in the action or decision making; observers rather than participants; weaving as a woman’s role",
+      "- Text B: worry about men at war and their own fate, which depend on the outcome of war",
+      "- treated like objects and subjected to violence: Briseis, Chryseis",
+      "- powerless even though queens/princesses: Hecuba, Cassandra, Andromache",
+      "- powerful female goddesses in contrast to mortal women",
+      "20 marks: Clear opinion on typical portrayal of female characters",
+      "Excellent explanation, with at least two well-developed points",
+      "Discusses relevant evidence from Text A, Text B and another section of Iliad",
+      "Evidence/analysis is contextualised, showing high level of understanding of Iliad",
+      "16 marks: Clear opinion on typical portrayal of female characters",
+      "Very good explanation, with at least two developed points",
+      "Discusses relevant evidence from Text A, Text B and another section of Iliad",
+      "12 marks: Opinion on (typical) portrayal of female characters",
+      "Good explanation, with at least one point",
+      "Includes evidence from at least two: Text A, Text B and another section of Iliad",
+      "Might include inaccuracies or opinion is less clear / lacking evidence",
+      "1-8 marks: Brief or basic explanation / attempt to give opinion on portrayal of female characters",
+      "Refers to any one: Text A, Text B and another section of Iliad",
+      "Or",
+      "Makes any general point about female portrayal in myth / classical literature"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 11,
+   "parts": [
+    ""
+   ],
+   "sources": [],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-6-10",
+   "also": [
+    "jc-classics-6-8"
+   ],
+   "text": [
+    "In your opinion, which hero in the Iliad most closely follows the code of behaviour for a Homeric hero? Explain your answer with evidence from your reading of the Iliad."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear opinion given about one hero in the Iliad",
+     "marks": 25,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      25
+     ],
+     "contextNote": [
+      "Indicative points",
+      "- definition of timé, kleos, aidós, areté, or pathos",
+      "- connection between Homeric code and life in Homeric society",
+      "- decisions and actions made by the hero",
+      "- candidate’s own values / personal code of honour",
+      "- analysis of Iliad, heroism, specific heroes",
+      "25 marks: Clear opinion given about one hero in the Iliad",
+      "Good explanation, using 2-3 developed points",
+      "Discusses evidence from study of the Iliad",
+      "Demonstrates an understanding of the Homeric code of behaviour",
+      "15 – 20 marks: Opinion given about one hero in the Iliad",
+      "Explains opinion, using at least 2 points",
+      "Includes evidence from study of Iliad",
+      "Demonstrates and understanding of heroics/ implicit reference to Homeric code",
+      "Might include inaccuracies or opinion is less clear / lacking evidence",
+      "1 – 10 marks: Very brief/basic/generic explanation",
+      "Refers to evidence from study of Iliad / Homeric society but is mostly description of events rather than referring to heroic behaviour",
+      "OR",
+      "Makes any general point(s) about decisions/actions/personality of one hero in the Iliad"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 12,
+   "parts": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+   ],
+   "sources": [
+    "labels"
+   ],
+   "schemePages": [
+    11
+   ],
+   "topic": "jc-classics-7-5",
+   "text": [
+    "Use this list of architectural terms to label any five architectural features in the images below.",
+    "You may only write one term in each of the boxes below.",
+    "arch; capital; column; dome; base; pediment; cornice."
+   ],
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "(a) dome, (b) pediment, (c) capital, (d) column, (e) cornice, (f) arch, (g) base.",
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [
+       "(a) dome",
+       "(b) pediment",
+       "(c) capital",
+       "(d) column",
+       "(e) cornice",
+       "(f) arch",
+       "(g) base"
+      ]
+     },
+     "contextNote": [
+      "Question 12: 15 marks (5 x 3 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "a",
+    "b",
+    "c"
+   ],
+   "sources": [],
+   "schemePages": [
+    12
+   ],
+   "topic": "jc-classics-7-7",
+   "also": [
+    "jc-classics-7-4"
+   ],
+   "text": [
+    "(a) Name one ancient Roman building / structure and the person who commissioned it.",
+    "(b) Describe in detail the appearance of the building / structure you named in part (a).",
+    "In your answer, include details related to key points, such as:",
+    "• architectural features; decoration; interior; exterior; design / layout.",
+    "(c) Write about the life of the person who commissioned the building / structure in part (a)."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "correct building",
+     "marks": 2,
+     "contextNote": [
+      "3 marks: 2 marks for correct building, 1 mark for correct person",
+      "(Do not penalise for spelling errors)"
+     ]
+    },
+    {
+     "kind": "point",
+     "verbatim": "correct person",
+     "marks": 1
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Comprehensive description of the building / structure",
+     "marks": 15,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      9,
+      12,
+      15
+     ],
+     "contextNote": [
+      "In your answer, include details related to key points, such as:",
+      "• architectural features; decoration; interior; exterior; design / layout.",
+      "15 marks: Comprehensive description of the building / structure",
+      "Includes excellent details related to at least four key architectural features",
+      "12 marks: Very good description of the building / structure",
+      "Includes specific details related at least three key architectural features",
+      "9 marks: Good description of the building / structure",
+      "Includes details related to least two architectural features",
+      "1-5 marks: Very brief / basic description of the building / structure",
+      "Or",
+      "A description including mostly generic or inaccurate architectural information"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Very good account, including a range of accurate, specific information about the person",
+     "marks": 12,
+     "slide": [
+      12
+     ],
+     "contextNote": [
+      "Indicative points",
+      "- personal life: family, personality, death",
+      "- public life: political or military career, successes and failures",
+      "10-12 marks: Very good account, including a range of accurate, specific information about the person",
+      "Two (well) developed points or five factual statements, which are detailed and specific",
+      "6-9 marks: Good account, including mostly accurate and specific information about the person",
+      "One developed point or at least three factual statements.",
+      "1-5 marks: Very brief/ basic account or makes some accurate statements",
+      "At least one valid point"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 13,
+   "parts": [
+    "d"
+   ],
+   "sources": [],
+   "schemePages": [
+    13
+   ],
+   "topic": "jc-classics-7-7",
+   "also": [
+    "jc-classics-7-6"
+   ],
+   "text": [
+    "(d) In your opinion, are Roman buildings / structures a good way of commemorating people or events? Explain your reasons with evidence from your study of Roman architecture."
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Clear opinion given about commemorative use of Roman architecture",
+     "marks": 20,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      12,
+      16,
+      20
+     ],
+     "contextNote": [
+      "Indicative points",
+      "- material and methods meant they were built to last",
+      "- public architecture, seen by citizens and foreigners alike",
+      "- impressive structures convey a sense of power",
+      "- public benefited from the use of these spaces",
+      "- many people were illiterate, so architecture as a means of communicating messages widely",
+      "- part of propaganda, leaders concerned with legacy and self-image, competitive",
+      "- historical importance",
+      "20 marks: Clear opinion given about commemorative use of Roman architecture",
+      "Excellent explanation, with at least two well-developed points",
+      "Discusses relevant and specific evidence from study of Roman architecture",
+      "Includes analysis",
+      "16 marks: Clear opinion given about commemorative use of Roman architecture",
+      "Very good explanation, with two developed points or one well-developed points",
+      "Discusses relevant and specific evidence from study of Roman architecture",
+      "12 marks: Opinion given about (commemorative use of) Roman architecture",
+      "Good explanation, with at least one point",
+      "Includes evidence from study of Roman architecture",
+      "Might include inaccuracies or opinion is less clear / lacking evidence",
+      "1-8 marks: Very brief explanation / attempt to give opinion about Roman architecture",
+      "Refers to evidence from study of Roman architecture",
+      "Or",
+      "Makes any general point about function/purpose/legacy of Roman architecture"
      ]
     }
    ]

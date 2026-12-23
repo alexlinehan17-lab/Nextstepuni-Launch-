@@ -95,8 +95,9 @@ def scheme_forms(year):
     md = re.sub(r'^(Junior Cycle Classics Examination|\d{4} Marking Scheme|\d{1,2})\s*$', '', md, flags=re.M)
     # 2023 prints its bands in two columns, a range over the word "marks" ("8-10" / "marks") beside the band's lines,
     # so the reader sets "marks" at the head of the band's second line. The cell put back together ("8-10 marks Full
-    # summary ...") is a second form; "marks" moves only when it opens the line after a line opened by a range.
-    cells = re.sub(r'^(\d+\s*-\s*\d+|\d+) (.*)\n(?:\s*\n)*marks(?: |$)', r'\1 marks \2\n', md, flags=re.M)
+    # summary ...", "15 – 20 marks Opinion ...") is a second form; "marks" moves only when it opens the line after a
+    # line opened by a range.
+    cells = re.sub(r'^(\d+\s*[-–]\s*\d+|\d+) (.*)\n(?:\s*\n)*marks(?: |$)', r'\1 marks \2\n', md, flags=re.M)
     return [norm(md), norm(cells)]
 
 
