@@ -333,7 +333,8 @@ export function resolvePaperFileid(subjectId, year, level, section, sitting = 'm
   // tokens. German and Spanish reach the Aural Paper through build-deck's own
   // listening branch and are not routed here.
   if ((subjectId === 'italian' && section === 'L')
-      || (['polish', 'portuguese', 'lithuanian'].includes(subjectId) && /^L[A-E]$/.test(String(section ?? '')))) {
+      || (['polish', 'portuguese', 'lithuanian'].includes(subjectId) && /^L[A-E]$/.test(String(section ?? '')))
+      || (subjectId === 'mandarin-chinese' && /^L[A-F]$/.test(String(section ?? '')))) {
     const aural = entry.papers.filter(p => /^Aural Paper$/i.test(String(p.label ?? '').trim()));
     if (aural.length === 1) return stripPdf(aural[0].doc?.f);
   }
