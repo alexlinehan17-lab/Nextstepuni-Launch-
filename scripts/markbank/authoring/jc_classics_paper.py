@@ -37,7 +37,7 @@ LEVEL = 'common'
 LEVEL_TOKEN = {'common': 'cl'}
 HEAD = re.compile(r'^Question (\d{1,2})$')
 LETTER = re.compile(r'^\(([a-i])\)\s*(.*)$')
-ROMAN = re.compile(r'^\((i|ii|iii|iv|v|vi)\)\s*(.*)$')
+ROMAN = re.compile(r'^\((i|ii|iii|iv|v|vi|vii|viii|ix|x)\)\s*(.*)$')
 # 2023-2026 print the total on the instructions page ("a total of 360 marks awarded from two sections"); 2022
 # prints it only on the cover ("Afternoon 1:30 - 3:30 360 marks").
 COVER_TOTAL = re.compile(r'total of (\d{3}) marks|\d:\d\d - \d:\d\d (\d{3}) marks')
