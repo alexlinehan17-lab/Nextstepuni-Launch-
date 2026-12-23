@@ -813,19 +813,19 @@
     "refsHash": "e676a44d8c9193a8"
   },
   "latin": {
-    "cards": 231,
-    "contentHash": "1824b58aa2fa3d6a",
-    "coveragePct": 27.0,
-    "covered": 241,
-    "excluded": 87,
+    "cards": 293,
+    "contentHash": "48139e4fceb20428",
+    "coveragePct": 30.4,
+    "covered": 305,
+    "excluded": 64,
     "leaves": 1213,
-    "open": 885,
+    "open": 844,
     "orphans": 0,
     "papers": {
       "count": 30,
       "hash": "a0c2528352166fcb"
     },
-    "refsHash": "1068c61a33369766"
+    "refsHash": "460c85a6923c6235"
   },
   "latvian": {
     "cards": 167,

@@ -2919,7 +2919,25 @@ const lcvpAdditionIds = new Set<string>([...LCVP_OLDER_ADDED_IDS, ...LCVP_2014_A
  * unseen passages, carded with the translation panel, and the 21 asks of
  * Ancient Greek 2022 Ordinary, a paper the SEC published no marking scheme
  * for. Every card frozen before them keeps its id. */
-const treatmentAdditionIds = new Set([...LATIN_HIGHER, ...AGREEK_ORDINARY.filter(card => card.year === 2022)]
+const latinHigherAdditions = new Set([
+  'lat-2023-hl-a-q1', 'lat-2023-hl-a-q3-i', 'lat-2023-hl-b-q3-i', 'lat-2023-hl-q4-ii',
+  'lat-2023-hl-q4-iii', 'lat-2024-hl-a-q1', 'lat-2024-hl-a-q2-i', 'lat-2024-hl-a-q2-ii',
+  'lat-2024-hl-a-q3-i', 'lat-2024-hl-b-q2-i', 'lat-2024-hl-b-q2-ii', 'lat-2024-hl-b-q3-i',
+  'lat-2024-hl-q4-ii', 'lat-2024-hl-q4-iii', 'lat-2025-hl-a-q1', 'lat-2025-hl-a-q2-i',
+  'lat-2025-hl-a-q2-ii', 'lat-2025-hl-a-q3-i', 'lat-2025-hl-b-q2-i', 'lat-2025-hl-b-q2-ii',
+  'lat-2025-hl-b-q3-i', 'lat-2025-hl-q4-ii', 'lat-2025-hl-q4-iii', 'lat-2026-hl-a-q1',
+  'lat-2026-hl-a-q2-i', 'lat-2026-hl-a-q2-ii', 'lat-2026-hl-a-q3-i', 'lat-2026-hl-a-q3-iia',
+  'lat-2026-hl-a-q3-iib', 'lat-2026-hl-a-q3-iic', 'lat-2026-hl-a-q3-iid', 'lat-2026-hl-a-q3-iie',
+  'lat-2026-hl-b-q1-i', 'lat-2026-hl-b-q1-ii', 'lat-2026-hl-b-q1-iii', 'lat-2026-hl-b-q1-iv',
+  'lat-2026-hl-b-q1-ix', 'lat-2026-hl-b-q1-v', 'lat-2026-hl-b-q1-vi', 'lat-2026-hl-b-q1-vii',
+  'lat-2026-hl-b-q1-viii', 'lat-2026-hl-b-q1-x', 'lat-2026-hl-b-q1-xi', 'lat-2026-hl-b-q1-xii',
+  'lat-2026-hl-b-q2-i', 'lat-2026-hl-b-q2-ii', 'lat-2026-hl-b-q3-i', 'lat-2026-hl-b-q3-iia',
+  'lat-2026-hl-b-q3-iib', 'lat-2026-hl-b-q3-iic', 'lat-2026-hl-b-q3-iid', 'lat-2026-hl-b-q3-iie',
+  'lat-2026-hl-q4-ia', 'lat-2026-hl-q4-ib', 'lat-2026-hl-q4-ii', 'lat-2026-hl-q4-iii',
+  'lat-2026-hl-q5-i', 'lat-2026-hl-q5-ii', 'lat-2026-hl-q5-iii', 'lat-2026-hl-q5-iv',
+  'lat-2026-hl-q5-v', 'lat-2026-hl-q5-via-c',
+]);
+const treatmentAdditionIds = new Set([...LATIN_HIGHER.filter(card => card.year === 2023 && card.section === 'Q2'), ...AGREEK_ORDINARY.filter(card => card.year === 2022)]
   .filter(card => (card.kind === 'rubric' && card.rubric.system === 'translation')
     || ((card.kind === 'question' || card.kind === 'diagram') && card.noScheme === true))
   .map(card => card.id));
@@ -2978,7 +2996,7 @@ const frozenIds = (name: string, cards: readonly { id: string }[]) => {
   if (name.startsWith('classical-studies:')) return ids.filter(id => !classicalReviewedAdditionIds.has(id));
   if (name.startsWith('ancient-greek:')) return ids.filter(id =>
     !ancientGreekAuditAdditionIds.has(id) && !treatmentAdditionIds.has(id) && !ancientGreekCompletionIds.has(id));
-  if (name === 'latin:higher') return ids.filter(id => !treatmentAdditionIds.has(id));
+  if (name === 'latin:higher') return ids.filter(id => !latinHigherAdditions.has(id) && !treatmentAdditionIds.has(id));
   if (name.startsWith('history:')) return ids.filter(id => !historyEssayIds.has(id));
   if (name === 'lcvp:common') return ids.filter(id => !lcvpAdditionIds.has(id));
   if (name.startsWith('russian:')) {
@@ -3764,6 +3782,8 @@ describe('Mark Bank card preservation', () => {
   });
 
   it('pins the review pack 1 prototypes beside the frozen set', () => {
+    expect(LATIN_HIGHER.filter(card => latinHigherAdditions.has(card.id)).map(card => card.id).sort())
+      .toEqual([...latinHigherAdditions].sort());
     expect([...treatmentAdditionIds].sort()).toEqual([
       'agr-2022-ol-a-q1', 'agr-2022-ol-b-q1', 'agr-2022-ol-c-q1', 'agr-2022-ol-d-q1', 'agr-2022-ol-q2-i',
       'agr-2022-ol-q2-ii-a', 'agr-2022-ol-q2-ii-b', 'agr-2022-ol-q2-ii-c', 'agr-2022-ol-q2-ii-d', 'agr-2022-ol-q2-ii-e',
@@ -3954,7 +3974,7 @@ describe('Mark Bank card preservation', () => {
         : name.startsWith('dcg:') ? cards.filter(card => isDcgAdded(card.id)).length
         : name.startsWith('ancient-greek:') ? cards.filter(card =>
           ancientGreekAuditAdditionIds.has(card.id) || treatmentAdditionIds.has(card.id) || ancientGreekCompletionIds.has(card.id)).length
-        : name === 'latin:higher' ? cards.filter(card => treatmentAdditionIds.has(card.id)).length
+        : name === 'latin:higher' ? cards.filter(card => latinHigherAdditions.has(card.id) || treatmentAdditionIds.has(card.id)).length
         : name.startsWith('italian:') ? cards.filter(card => isItalianAdded(card.id)).length
         : name.startsWith('arabic:') ? cards.filter(card => isArabicAdded(card.id)).length
         // The small languages (Claude queue 5): sl_additions.json, on top of each frozen deck.
@@ -4004,7 +4024,7 @@ describe('Mark Bank card preservation', () => {
         + physicsAdditionIds.size - physicsAliasIds.length + homeEconomicsAdditionIds.size - homeEconomicsAliasIds.length
         + japaneseAdditionIds.size - japaneseAliasIds.length + lcvpAdditionIds.size
         // Review pack 1 prototypes: Latin 4 + Ancient Greek 21.
-        + treatmentAdditionIds.size + ancientGreekAuditAdditionIds.size + 348
+        + treatmentAdditionIds.size + ancientGreekAuditAdditionIds.size + ancientGreekCompletionIds.size + latinHigherAdditions.size
         // Italian (classics-italian lane): every card on top of the frozen 350.
         + italianAddedCount
         // Arabic (Arabic lane): every card on top of the frozen 250.

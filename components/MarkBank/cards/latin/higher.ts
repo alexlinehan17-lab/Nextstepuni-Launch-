@@ -3608,4 +3608,2266 @@ export const CARDS: SecCard[] = [
           "presentationNote": "The photographs exactly as the examination printed them, on their own pages at the back of the booklet."
     },
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-a-q3-iia", topicId: "latin-3-3", conceptId: "lat-arrangements-attack-defend-hannibal’s",
+    section: "Q3", questionRef: "2026 HL Section A Q3(ii)(a)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Describe the arrangements to defend Rome from Hannibal’s attack in Book XXVI.",
+    tariffModel: {"kind":"orderedSplit","notation":"5+5"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Arrangements to defend Rome – At the direction of the senate Quintus Fulvius returned to Rome from the siege of Capua with 15,000 foot soldiers and 1,000 horsemen;", marks: null },
+    { id: "r-2", kind: "point", verbatim: "In the city, guards were posted on the citadel, Capitol and walls;", marks: null },
+    { id: "r-3", kind: "point", verbatim: "The senate granted Fulvius consular power to prevent his military authority lapsing when he entered the city;", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Fulvius sent his cavalry to engage Hannibal at the Colline Gate;", marks: null },
+    { id: "r-5", kind: "point", verbatim: "1,200 Numidian deserters were deployed to the Esquiline Hill causing confusion and panic amongst the Roman citizenry;", marks: null },
+    { id: "r-6", kind: "point", verbatim: "The senate granted emergency military powers to all previous consuls and dictators;", marks: null },
+    { id: "r-7", kind: "point", verbatim: "The Roman army was arrayed against Hannibal’s forces but inclement weather prevented a battle and Hannibal withdrew", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-a-q3-iib", topicId: "latin-3-3", conceptId: "lat-carthaginians-deception-strategy-use",
+    section: "Q3", questionRef: "2026 HL Section A Q3(ii)(b)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Discuss how the Carthaginians use deception as a strategy of war in Book XXVI.",
+    tariffModel: {"kind":"orderedSplit","notation":"5 +5"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "How Carthage used deception- Hannibal sending men dressed in Latin clothes and able to speak Latin into the midst of the Roman camp during the siege of Capua and ordering them to give instructions to the Romans to break off the siege and flee;", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Hannibal sending a message to the Capuans using the ruse of a deserter with a letter entering the Roman camp which was besieging the city;", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Hannibal’s ostensible attack on Rome as a diversion to draw the Romans away from the siege of Capua;", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Bostar and Hanno’s attempt to relay a letter to Hannibal using a deserter sent through the Roman camp;", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Hasdrubal delaying negotiations and secretly withdrawing his forces from the Black Stones valley;", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-a-q3-iic", topicId: "latin-3-3", conceptId: "lat-actions-take-vibius-virrius",
+    section: "Q3", questionRef: "2026 HL Section A Q3(ii)(c)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Who was Vibius Virrius and what actions does he take in Book XXVI?",
+    tariffModel: {"kind":"orderedSplit","notation":"4 (who?)+ 3 + 3 (actions)"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Who –Vibius Virrius- One of the Campanian senators and noblemen who had been responsible for the city’s defection to Hannibal", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Actions – Made a speech in which he counselled the Campanian senators against surrendering themselves to Rome;", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Proposed instead that they take their own lives to avoid being enslaved or executed by the Romans;", marks: null },
+    { id: "r-4", kind: "point", verbatim: "To that end, hosted a banquet at his house at which some 27 senators feasted and then took a lethal dose of poison;", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Arranged for a pyre to be built and for the bodies of the poisoned senators to be cremated before the city fell to the Romans", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-a-q3-iid", topicId: "latin-3-3", conceptId: "lat-between-capuan-claudius-concerning",
+    section: "Q3", questionRef: "2026 HL Section A Q3(ii)(d)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Explain the disagreement between Claudius and Fulvius concerning the punishment of the Capuan senators.",
+    tariffModel: {"kind":"orderedSplit","notation":"5 + 5"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Punishment of Capuan senators – Claudius – Was more lenient and sought to refer the matter to the Roman senate before exacting punishment; Sought to delay punishment to first establish whether the Capuans had colluded with other Latin towns", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Fulvius– Opposed investigating collusion of other Latin towns lest it undermine existing alliances or lead to false allegations;", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Did not want to wait for correspondence from the senate;", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Exacted punishment without consulting the senate by beheading all the remaining Capuan senators", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-a-q3-iie", topicId: "latin-3-3", conceptId: "lat-bostar-cornelius-hanno-loesius",
+    section: "Q3", questionRef: "2026 HL Section A Q3(ii)(e)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Write notes on any two of the following: Seppius Loesius; Bostar & Hanno; Vibellius Taurea; P. Cornelius Scipio.",
+    tariffModel: {"kind":"orderedSplit","notation":"(3+2) + (3+2)"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Seppius Loesius – The last medix tuticus or chief magistrate of Capua; Did not descend from an aristocratic family and was offered the magistracy only after the other nobles had turned it down in the face of Capua’s beleaguered fortunes;", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "His mother had received a prophecy that he would one day lead Capua to which she responded that by this time the affairs of the city will be in ruins", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "Bostar & Hanno – Carthaginian prefects of the garrison at Capua; Felt abandoned by Hannibal after he withdrew from Rome into Bruttium and did not return to relieve the siege of Capua;", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "Wrote a letter for Hannibal expressing their discontent and readiness to break the Roman siege with his assistance; Sent a messenger into the Roman camp under the guise of desertion to slip out the far side and deliver the letter to Hannibal;", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "Their messenger was detected along with other false deserters, beaten and sent back to Capua", marks: null, openList: true },
+    { id: "r-6", kind: "point", verbatim: "Vibellius Taurea – A Campanian who witnessed Fulvius’ execution of the Capuan senators and subsequently challenged Fulvius to put him to death, goading the Roman by asking whether he dared to put one to death who was much braver than himself; When Fulvius refused, Taurea commented on the injustice that his city and kinsmen had been taken from him and that he had to slay his own family to avoid them being captured;", marks: null, openList: true },
+    { id: "r-7", kind: "point", verbatim: "Taurea then took his own life with a concealed knife in front of Fulvius; Livy cites another historical source which claimed that Taurea was one of those sentenced to death by Fulvius and that he issued the same challenge when he was being tied to the stake;", marks: null, openList: true },
+    { id: "r-8", kind: "point", verbatim: "according to this latter version, Taurea was the first to be executed by Fulvius and did not take his own life", marks: null, openList: true },
+    { id: "r-9", kind: "point", verbatim: "Cornelius Scipio – Elected commander of Roman forces in Spain at the young age of 24; Son of a father of the same name who had been killed in action in Spain and nephew of Calvus Scipio who had also recently been killed in battle;", marks: null, openList: true },
+    { id: "r-10", kind: "point", verbatim: "There was some trepidation about Scipio’s election owing both to his young age and the fact that he would have to fight in the very arena where his father and uncle had recently been killed; Scipio went on to secure victory for the Romans in the Second Punic War and was awarded the title Africanus after his success at the battle of Zama", marks: null, openList: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-i", topicId: "latin-3-1", conceptId: "lat-ground-made-opening",
+    section: "Q1", questionRef: "2026 HL Section B Q1(i)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "What made the opening in the ground?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Great floods / water", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-ii", topicId: "latin-3-1", conceptId: "lat-discovered-gyges-horse",
+    section: "Q1", questionRef: "2026 HL Section B Q1(ii)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "Describe the horse which Gyges discovered.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It was made of bronze", marks: 4 },
+    { id: "r-2", kind: "point", verbatim: "it had doors on its sides", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-iii", topicId: "latin-3-1", conceptId: "lat-find-golden-gyges-ring",
+    section: "Q1", questionRef: "2026 HL Section B Q1(iii)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "Where did Gyges find the golden ring?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 6,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "The body of a dead man had a golden ring on its finger", marks: 6 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-iv", topicId: "latin-3-1", conceptId: "lat-found-gyges-ring-when",
+    section: "Q1", questionRef: "2026 HL Section B Q1(iv)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "What did Gyges do with the ring when he found it?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Took the ring off the dead man’s finger", marks: 2 },
+    { id: "r-2", kind: "point", verbatim: "and put it on his own hand", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-ix", topicId: "latin-3-1", conceptId: "lat-cicero-happen-person-ring",
+    section: "Q1", questionRef: "2026 HL Section B Q1(ix)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "What does Cicero say would happen if a wise person were to have such a ring?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "He would think himself no more permitted to commit wrong than if he did not have the ring", marks: 8 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-v", topicId: "latin-3-1", conceptId: "lat-gyges-hand-happened-palm",
+    section: "Q1", questionRef: "2026 HL Section B Q1(v)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "What happened when Gyges turned the ring towards the palm of his hand?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 8,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "He was seen by no (5) one", marks: 5, contextNote: "He was seen by no (5) one but could see everything himself (3)" },
+    { id: "r-2", kind: "point", verbatim: "but could see everything himself", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-vi", topicId: "latin-3-1", conceptId: "lat-back-gyges-happened-into",
+    section: "Q1", questionRef: "2026 HL Section B Q1(vi)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "What happened when Gyges turned the ring back into place?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "He became visible again", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-vii", topicId: "latin-3-1", conceptId: "lat-actions-carry-gyges-out",
+    section: "Q1", questionRef: "2026 HL Section B Q1(vii)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "What three actions did Gyges carry out by using the ring?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 12,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "He brought disgrace on the queen", marks: 5 },
+    { id: "r-2", kind: "point", verbatim: "he killed the king with her help", marks: 5 },
+    { id: "r-3", kind: "point", verbatim: "he removed those whom he thought were in his way", marks: 2 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-viii", topicId: "latin-3-1", conceptId: "lat-achieve-advantage-gyges-position",
+    section: "Q1", questionRef: "2026 HL Section B Q1(viii)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "What position did Gyges achieve from the advantage of the ring?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 4,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "King of Lydia", marks: 4 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-x", topicId: "latin-3-1", conceptId: "lat-believe-cicero-good-men",
+    section: "Q1", questionRef: "2026 HL Section B Q1(x)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "What does Cicero believe about good men?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Good men seek honest things", marks: 4 },
+    { id: "r-2", kind: "point", verbatim: "not secret ones", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-xi", topicId: "latin-3-1", conceptId: "lat-according-cicero-philosophers-reject",
+    section: "Q1", questionRef: "2026 HL Section B Q1(xi)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "According to Cicero, why do some philosophers reject this story?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 7,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It is fictional / they say it could not have happened", marks: 7 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q1-xii", topicId: "latin-3-1", conceptId: "lat-gyges-story",
+    section: "Q1", questionRef: "2026 HL Section B Q1(xii)",
+    stem: "Read the following passage and answer, in English, all the questions which follow. (Cicero tells the story of the shepherd Gyges, originally told by Plato) Olim magnae aquae hiatum longum in terra fecerunt. Gyges in illum hiatum descendit et ibi aeneum equum invenit, cuius in lateribus portae erant. Quibus apertis, corpus hominis mortui vidit anulumque aureum in manu; quem, ut detraxit, ipse induit; tum in concilium pastorum se recepit. Ibi cum anulum ad palmam convertisset, a nullo videbatur, ipse autem omnia videbat; Gyges rursus apparuit, cum in locum anulum invertisset. Itaque hac oportunitate anuli usus, reginae stuprum intulit eaque adiutrice regem occidit, sustulit quos obstare arbitrabatur, nec in his eum criminibus quisquam potuit videre. Sic repente anuli beneficio rex factus est Lydiae. Hunc igitur ipsum anulum si habeat sapiens, nihil plus sibi licere putet peccare, quam si non haberet; honesta enim a bonis viris, non occulta quaeruntur. Atque hoc loco philosophi quidam dicunt illam fabulam, prolatam a Platone, fictam esse. Negant id fieri posse. hiatus, -us (m.): opening. aeneus, -a, -um: of bronze. anulus, -i (m.): ring. concilium, -i (n.): assembly. stuprum, -i (n.): disgrace. adiutrix, adiutricis (f.): assistant. beneficium, -i (n.): advantage. Lydia, -ae (f.): Lydia (a country in Asia Minor.) pecco, -are: I sin, do wrong. occultus, -a, -um: secret. Plato, Platonis (m.): Plato.",
+    questionText: "What is your opinion of Gyges? Explain your answer with reference to the story.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Any valid characteristic, e.g. unscrupulous/immoral, acquisitive, self-interested etc. + reason", marks: 5 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q3-iia", topicId: "latin-3-4", conceptId: "lat-aeneas-aeneid-good-leader",
+    section: "Q3", questionRef: "2026 HL Section B Q3(ii)(a)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Do you think that Aeneas is a good leader in Book VI of the Aeneid? Explain your answer.",
+    tariffModel: {"kind":"orderedSplit","notation":"5 + 5"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Aeneas as a good leader – He is described as “praecipue pius Aeneas,” and is seen as the first (primus) amongst the Trojans who hew down trees for Misenus’ pyre;", marks: null },
+    { id: "r-2", kind: "point", verbatim: "he encourages his followers in this scene by setting an example and by urging them on in their work;", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Aeneas’ devotion to the gods is evident in the opening scene where he seeks out the temple of Apollo to pray and is again referred to as “pius Aeneas”;", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Aeneas’ bravery is seen when he brandishes his sword on entering the underworld and is prepared to charge headlong into the formless ghosts;", marks: null },
+    { id: "r-5", kind: "point", verbatim: "that Aeneas has been chosen by the fates to lead is evident from his ability to snap off the golden branch which the prophetess tells him would not otherwise have been broken by any strength", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q3-iib", topicId: "latin-3-4", conceptId: "lat-aeneid-honoured-misenus",
+    section: "Q3", questionRef: "2026 HL Section B Q3(ii)(b)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Who was Misenus and how was he honoured in Book VI of the Aeneid?",
+    tariffModel: {"kind":"orderedSplit","notation":"5+5"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Who-Misenus – Aeneas’ trumpeter and one of the Trojan companions;", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Son of Aeolus;", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Formerly follower of Hector;", marks: null },
+    { id: "r-4", kind: "point", verbatim: "After Hector was slain by Achilles, he joined Aeneas;", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Said to be outstanding in spear and trumpet and to rouse troops to war with his clarion call;", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Inadvertently challenged Triton to a musical contest and was drowned by the sea god as punishment. Honoured: his dead body washes up on the Italian shore and is honoured by the Trojans;", marks: null },
+    { id: "r-7", kind: "point", verbatim: "Trojans fell trees and build a funeral pyre;", marks: null },
+    { id: "r-8", kind: "point", verbatim: "They lay Misenus’ corpse on this along with his glittering weapons;", marks: null },
+    { id: "r-9", kind: "point", verbatim: "They wash his body with boiling water before laying purple robes over it and lighting the pyre in the manner of their ancestors;", marks: null },
+    { id: "r-10", kind: "point", verbatim: "After his remains are cremated, they gather the ashes and bones, and Corynaeus stores these in a vessel;", marks: null },
+    { id: "r-11", kind: "point", verbatim: "They then build a tomb for him beneath the headland which they name after him, the modern-day Cape Miseno", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q3-iic", topicId: "latin-3-4", conceptId: "lat-aeneas-aeneid-guides-sibyl",
+    section: "Q3", questionRef: "2026 HL Section B Q3(ii)(c)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Explain how the Sibyl guides Aeneas in Book VI of the Aeneid.",
+    tariffModel: {"kind":"orderedSplit","notation":"5+5"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Sibyl guiding Aeneas – Instructs him to pray to Apollo before he can hear her predictions;", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Advises him on the coming war against Turnus and how he will seek aid from Evander;", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Instructs him to seek the Golden Bough;", marks: null },
+    { id: "r-4", kind: "point", verbatim: "Instructs him to sacrifice black cattle;", marks: null },
+    { id: "r-5", kind: "point", verbatim: "Instructs him to bury Misenus;", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Guides him through the underworld and tells him that he will not be able to strike at the insubstantial shades with his sword;", marks: null },
+    { id: "r-7", kind: "point", verbatim: "Encourages him to be firm of heart as he ventures into the underworld;", marks: null },
+    { id: "r-8", kind: "point", verbatim: "Explains to him why the souls of the unburied must linger on the banks of the Styx for a hundred years before being ferried into the underworld", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q3-iid", topicId: "latin-3-4", conceptId: "lat-aeneid-expresses-loss-sadness",
+    section: "Q3", questionRef: "2026 HL Section B Q3(ii)(d)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Discuss how Virgil expresses sadness and loss in Book VI of the Aeneid.",
+    tariffModel: {"kind":"orderedSplit","notation":"5+5"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Loss – Descriptions of the ghosts of mothers, heroes, boys and unmarried girls and those who died before their parents;", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Simile of the great number of ghosts like the great number of leaves which are lost by the trees in the autumn. Sadness: Images of the souls desperately stretching out their hands with love of the far bank, begging Charon to ferry them across the Styx;", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Sadness of death evoked in the autumnal simile and the simile of the cold weather driving birds to flock to sunnier lands", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q3-iie", topicId: "latin-3-4", conceptId: "lat-gorgons-hades-minos-rivers",
+    section: "Q3", questionRef: "2026 HL Section B Q3(ii)(e)",
+    stem: "Answer any three of the five questions below. Each question carries ten marks.",
+    questionText: "Write notes on any two of the following: Gorgons; Minos; the rivers in Hades; Venus.",
+    tariffModel: {"kind":"orderedSplit","notation":"(3+2) (3+2)"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Gorgons – three fabulous sisters of whom the most famous was Medusa whose gaze turned men to stone; others were Sthenno and Euryale", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "Minos – King of Crete who offended Neptune by failing to sacrifice a white bull;", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "Was cursed in revenge and his wife, Pasiphae, gave birth to the minotaur;", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "Forced Daedalus to construct a labyrinth in which to imprison the minotaur;", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "After the death of his son Androgeos fought a war against Athens the peace terms of which were that the Athenians had to send 7 young men each year to be fed to the minotaur", marks: null, openList: true },
+    { id: "r-6", kind: "point", verbatim: "Rivers of Hades – Acheron, river of woe;", marks: null, openList: true },
+    { id: "r-7", kind: "point", verbatim: "Cocytus, river of lamentation;", marks: null, openList: true },
+    { id: "r-8", kind: "point", verbatim: "Lethe, river of forgetfulness;", marks: null, openList: true },
+    { id: "r-9", kind: "point", verbatim: "Phlegethon, river of fire;", marks: null, openList: true },
+    { id: "r-10", kind: "point", verbatim: "Styx, river of unbreakable oaths which souls must cross to enter the underworld, guarded by Charon", marks: null, openList: true },
+    { id: "r-11", kind: "point", verbatim: "Venus – Mother of Aeneas; sends her doves to guide Aeneas to the Golden Bough in the forest", marks: null, openList: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q5-i", topicId: "latin-3-6", conceptId: "lat-actium-antony-battle-between",
+    section: "Q5", questionRef: "2026 HL Q5(i)",
+    stem: "Answer any three of the six questions below. Each question carries twenty-five marks. [75]",
+    questionText: "Discuss how tensions between Octavian and Mark Antony led to the battle of Actium.",
+    tariffModel: {"kind":"orderedSplit","notation":"Four points on tensions (7+6+6+6)"}, totalMarks: 25,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Tensions – Long-running rivalry between Octavian and Mark Antony stemming from Antony’s initial refusal to release funds to Octavian from Julius Caesar’s will;", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "Exacerbated by differences in approach to triumvirate, e.g. Octavian’s decision to dismiss Lepidus from triumvirate without consulting Antony, Octavian’s subsequent acquisition of Lepidus’ territory in Africa and Sextus Pompeius’ territory in Sicily;", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "Tensions prior to treaty of Brundisium, regarding Antony landing troops in southern Italy;", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "Tensions resulting from Antony’s failed marriage to Octavian’s sister, Octavia, and his committing bigamy with Cleopatra;", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "Tensions of the donations of Alexandria followed by Octavian’s declaration of “iustum bellum” on Cleopatra, leading directly to the battle of Actium", marks: null, openList: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q5-ii", topicId: "latin-3-6", conceptId: "lat-administration-caligula’s-characterised-disorder",
+    section: "Q5", questionRef: "2026 HL Q5(ii)",
+    stem: "Answer any three of the six questions below. Each question carries twenty-five marks. [75]",
+    questionText: "‘Caligula’s reign was characterised by poor administration in Rome and disorder in the provinces.’ Discuss this view.",
+    tariffModel: {"kind":"orderedSplit","notation":"Poor administration in Rome and disorder in provinces (7+6+6+6 – at least one point on Provinces/Rome)"}, totalMarks: 25,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Poor administration in Rome - Return of treason trials;", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "Introduction of new taxes and cult of emperor worship;", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "Famed for indulgent and capricious stunts such as constructing bridge of boats over bay of Baiae and riding across it, eating pearls dissolved in vinegar, inviting guests to the imperial palace in name of his horse, Incitatus, constructing lavish marble stables for Incitatus", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "Disorder in the Provinces – Disquiet in Judea at proposal of erecting statue of emperor in Temple in Jerusalem;", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "Conspiracy of Lentulus Gaetulicus and Aemilius Lepidus on the Rhine;", marks: null, openList: true },
+    { id: "r-6", kind: "point", verbatim: "Fake triumphs held in Gaul;", marks: null, openList: true },
+    { id: "r-7", kind: "point", verbatim: "Abortive invasion of Britain / instruction to troops to gather sea shells as spoils of war on northern coast of Gaul;", marks: null, openList: true },
+    { id: "r-8", kind: "point", verbatim: "Assassination of king Ptolemy of Mauretania and destabilisation of Rome’s client kingdom in Armenia", marks: null, openList: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q5-iii", topicId: "latin-3-6", conceptId: "lat-agrippa-nero-nerva-poppaea",
+    section: "Q5", questionRef: "2026 HL Q5(iii)",
+    stem: "Answer any three of the six questions below. Each question carries twenty-five marks. [75]",
+    questionText: "Write notes on any two of the following: Agrippa; Sejanus; Poppaea Sabina (wife of Nero); Seneca; Nerva.",
+    tariffModel: {"kind":"orderedSplit","notation":"(7+6) + (6+6)"}, totalMarks: 25,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Agrippa – Roman general and statesman who was a friend of Augistus; defeated Anthony at battle of Actium;", marks: null },
+    { id: "r-2", kind: "point", verbatim: "responsible for the construction of several buildings including the Pantheon; served as a tribune;", marks: null },
+    { id: "r-3", kind: "point", verbatim: "fought in battle of Philippi; defeated Sextus Pompeius at Naulochus;", marks: null },
+    { id: "r-4", kind: "point", verbatim: "was married to Julia daughter of Augustus; had three sons with Julia;", marks: null },
+    { id: "r-5", kind: "point", verbatim: "died in 12 BC Sejanus – Prefect of Praetorian guard during reign of Tiberius; Implicated in murder of Drusus, son of Tiberius;", marks: null },
+    { id: "r-6", kind: "point", verbatim: "Plotted to usurp Tiberius by marrying Drusilla, widow of Drusus; Ruthlessly administered law of maiestas and treason trials during Tiberius’ absence on Capri;", marks: null },
+    { id: "r-7", kind: "point", verbatim: "Persecuted family of Germanicus, leading to deaths of his sons, Nero and Drusus, and his wife Agrippina the Elder; Was replaced as praetorian prefect by Sutorius Macro following a tip-off to the emperor by Antonia (Germanicus’ mother) and executed by being hurled from the Tarpeian rock", marks: null },
+    { id: "r-8", kind: "point", verbatim: "Poppaea Sabina – Wife of Roman governor of Lusitania (and briefly emperor) Otho; Mistress and second wife of emperor Nero; Said to have goaded Nero over his subordination to his mother, Agrippina the Younger, and to have encouraged him to commit matricide;", marks: null },
+    { id: "r-9", kind: "point", verbatim: "Unusually for Roman women of ruling class seems to have practised Judaism; Was kicked to death by Nero while pregnant with her third child", marks: null },
+    { id: "r-10", kind: "point", verbatim: "Seneca – Playwright, philosopher and tutor of Nero; Wrote Nero’s inauguration speech of the senate; Accused of conspiracy against emperor and ordered to take own life in 65CE", marks: null },
+    { id: "r-11", kind: "point", verbatim: "Nerva – Twelfth emperor of Rome and first of five good emperors; Remembered principally for restoring stability and positive relations with Roman senate; Introduced alimenta system;", marks: null },
+    { id: "r-12", kind: "point", verbatim: "Built Forum Nervae, repaired Flavian amphitheatre, expanded road network; Was held ransom by Casperius Alianus and forced to surrender Domitian’s assassins; Subsequently adopted Trajan as heir who then sentenced Alianus to death;", marks: null },
+    { id: "r-13", kind: "point", verbatim: "Retired to villa of Sallust and died in 98CE", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q5-iv", topicId: "latin-3-6", conceptId: "lat-ancient-author-either-life",
+    section: "Q5", questionRef: "2026 HL Q5(iv)",
+    stem: "Answer any three of the six questions below. Each question carries twenty-five marks. [75]",
+    questionText: "Give an account of the life and works of either Livy or Virgil. What does this author teach us about the values of ancient Rome?",
+    tariffModel: {"kind":"orderedSplit","notation":"Life (4+3+3). Works (4+3+3). Lessons about values of ancient Rome 5"}, totalMarks: 25,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Life of Livy – Born 59BCE in Patavium, had one son and one daughter; wrote under patronage of Augustus in Rome; claimed to have sought refuge from hardships of his own age in study of history;", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "also wrote poetry; returned to Patavium before death in 17CE", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "Works – Ab Urbe Condita detailing history of Rome from its foundation in 753BCE to the reign of Augustus; 142 books long of which 35 remain;", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "noted for speeches, lively character sketches, vivid scenes; one of main sources of history of Punic wars;", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "had some shortcomings such as inaccurate dates, inconsistent treatment of different eras; not checking accuracy of other historical sources, inaccurate geography;", marks: null, openList: true },
+    { id: "r-6", kind: "point", verbatim: "ultimately proposed view of history as didactic and formative; constructed national history of Rome and formed part of Augustan project of empire building / was historical complement to Virgil’s national mythology", marks: null, openList: true },
+    { id: "r-7", kind: "point", verbatim: "Lessons about Ancient Rome – Shows us how the Romans perceived themselves / their own history; Shows the value which Augustus placed on recording and transmitting Roman history; Emphasis Roman audience placed on history as a form of story-telling;", marks: null, openList: true },
+    { id: "r-8", kind: "point", verbatim: "Centrality of military operations to Roman identity; Provides examples of customs and values which Romans promoted, e.g. operation of the senate, practice of augury etc", marks: null, openList: true },
+    { id: "r-9", kind: "point", verbatim: "Life of Virgil – Born 70BCE in Mantua; Educated in Milan, Cremona and Rome; son of a farmer;", marks: null, openList: true },
+    { id: "r-10", kind: "point", verbatim: "Avoided losing farm in Octavian’s land confiscations following battle of Philippi; Commissioned by Maecenas to produce Eclogues, Georgics and Aeneid; Left instructions for Aeneid to be destroyed after death as was deemed unfinished (these were disregarded by Augustus);", marks: null, openList: true },
+    { id: "r-11", kind: "point", verbatim: "Fell ill on return journey from Greece where he was editing the Aeneid and died at Brundisium in 19BCE", marks: null, openList: true },
+    { id: "r-12", kind: "point", verbatim: "Works – Eclogues: pastoral poems describing scenes of rural life including descriptions of Octavian’s land confiscations; Georgics: four books of poetry on farm management including topics such as bee-keeping, viticulture, animal husbandry, signs of the weather as well as a retelling of the Orpheus and Eurydice myth. Aeneid: magnum opus, 12 books of hexameter poetry detailing Aeneas’ escape from Troy after the Trojan war, arrival in Italy and war against Turnus and the Rutulians", marks: null, openList: true },
+    { id: "r-13", kind: "point", verbatim: "Lessons about Ancient Rome – The Aeneid shows how Romans perceived their own mythology and foundational stories; It also contains examples of Roman values and traditions such as Augustan pietas and the origin stories of the Penates and the flame of Vesta;", marks: null, openList: true },
+    { id: "r-14", kind: "point", verbatim: "Works show the emphasis Romans placed on mythology and the importance Augustus placed on artistic production as part of the establishment of empire; Works such as the Georgics teach us about Roman agriculture", marks: null, openList: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q5-v", topicId: "latin-3-6", conceptId: "lat-ancient-art-contains-daily",
+    section: "Q5", questionRef: "2026 HL Q5(v)",
+    stem: "Answer any three of the six questions below. Each question carries twenty-five marks. [75]",
+    questionText: "‘Roman art contains many examples of scenes from daily life in the ancient world.’ Discuss this view, with reference to at least two of the following: wall painting; mosaic; portrait sculpture.",
+    tariffModel: {"kind":"orderedSplit","notation":"Four examples of scenes from daily life in at least two types art – two examples in each (wall painting, mosaics, relief sculptures) (7+6+6+6) or (13 +12) for very detailed answers."}, totalMarks: 25,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Description of any four examples of Roman art depicting daily life – e.g. Wall paintings: “Sale of Bread Fresco” from House of the Baker in Pompeii;", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "“Riot in the Amphitheatre Fresco” from House of the Gladiator in Pompeii;", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "“Lararium Fresco” in House of Aulus Vettius Pompeii. Mosaics: “Female Athletes Mosaic” in Piazza Armerina;", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "“Strolling Musicians Mosaic” by Dioscurides;", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "“Cave Canem Mosaic” from House of the Tragic Poet, Pompeii. Relief Sculptures: Scenes from daily life in the army on Trajan’s column, e.g. Roman siege works and the testudo at Muncel, bridge building on the Danube;", marks: null, openList: true },
+    { id: "r-6", kind: "point", verbatim: "Scenes of triumphs on the arch of Titus, e.g. Titus and Vespasian in quadriga, plunder of the temple of Jerusalem carried in procession;", marks: null, openList: true },
+    { id: "r-7", kind: "point", verbatim: "Scenes of Roman senators and the imperial family on the Ara Pacis", marks: null, openList: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q5-via-c", topicId: "latin-3-6", conceptId: "lat-architectural-artistic-building-considered",
+    section: "Q5", questionRef: "2026 HL Q5(vi)(a)–(c)",
+    stem: "Look at Photographs A, B, and C, and answer two of the following questions.",
+    questionText: "(a) Name the type of building shown in Photograph A and describe its layout, using architectural terms. (b) Photograph B shows a cross-section of the Pantheon. Explain why this building is considered a masterpiece of Roman engineering. (c) Name the monument in Photograph C. Describe the relief sculptures on this monument and comment on their artistic qualities.",
+    tariffModel: {"kind":"orderedSplit","notation":"(a) Type of building (3/2); two aspects of building (5+5) (b) Three points on features of engineering (4/5+4+4) (c) Name (3/2) two points on artistic aspects of sculptures (5+5)"}, totalMarks: 25,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Theatre – Curved banked seating of cavea ensured all spectators could see actors and improved acoustics in auditorium;", marks: null, openList: true },
+    { id: "r-2", kind: "point", verbatim: "Vaulted substructure and horizontal gangways ensured spectators could access seats;", marks: null, openList: true },
+    { id: "r-3", kind: "point", verbatim: "Scaenae frons provided backdrop for actors;", marks: null, openList: true },
+    { id: "r-4", kind: "point", verbatim: "Velarium over stage sheltered actors;", marks: null, openList: true },
+    { id: "r-5", kind: "point", verbatim: "Orchestra provided space for chorus between actors and audience", marks: null, openList: true },
+    { id: "r-6", kind: "point", verbatim: "Description of engineering features: - Domed rotunda;", marks: null, openList: true },
+    { id: "r-7", kind: "point", verbatim: "Rectangular coffering;", marks: null, openList: true },
+    { id: "r-8", kind: "point", verbatim: "oculus;", marks: null, openList: true },
+    { id: "r-9", kind: "point", verbatim: "Hidden relieving arches;", marks: null, openList: true },
+    { id: "r-10", kind: "point", verbatim: "Exedrae with two Corinthian columns and two Corinthian pilasters;", marks: null, openList: true },
+    { id: "r-11", kind: "point", verbatim: "Diameter of rotunda equal to height of dome", marks: null, openList: true },
+    { id: "r-12", kind: "point", verbatim: "Trajan’s Column: Spiral marble relief that tells of Trajan’s Dacian campaigns;", marks: null, openList: true },
+    { id: "r-13", kind: "point", verbatim: "there are 155 scenes with 2,500 individual figures;", marks: null, openList: true },
+    { id: "r-14", kind: "point", verbatim: "Trajan himself appears 58 times on the column;", marks: null, openList: true },
+    { id: "r-15", kind: "point", verbatim: "scenes show sacrifices being held, army setting out on a campaign, soldiers constructing walls and ramparts, cutting trees;", marks: null, openList: true },
+    { id: "r-16", kind: "point", verbatim: "crossing of the Danube is show", marks: null, openList: true },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "Photograph A, Photograph B, Photograph C",
+          "title": "The plates printed with this question",
+          "pages": [
+                8,
+                9
+          ],
+          "attribution": "SEC Latin 2026 Higher Level examination paper — © State Examinations Commission.",
+          "presentationNote": "The photographs exactly as the examination printed them, on their own pages at the back of the booklet."
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-a-q1", topicId: "latin-3-0", conceptId: "lat-advanced-all-anser-anseris",
+    section: "Q1", questionRef: "2026 HL Section A Q1",
+    questionText: "Translate into Latin. When the Gauls saw a messenger walking to the top of the hill, they discovered a secret road. One of the Gauls was chosen to climb by this road. At night, the rest of the Gauls followed him. They advanced so silently that they did not wake up the Roman guards. However, the geese of Rome, which were sacred to Juno, heard the Gauls. All of the geese made a noise and woke up Manlius, the leader of the Romans. Manlius ordered his soldiers to resist the Gauls. The Romans threw rocks and weapons onto the Gauls and finally conquered them. Gauls: Galli,-orum (m.) secret: occultus, -a, -um goose: anser, anseris (m.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 75,
+    rows: [
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 75, contextNote: "A positive marking scheme will be applied. Candidates will be awarded marks for each word correctly translated. The marks allocated will range from a half (1/2) to three marks (3).", permittedMarks: [0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23,23.5,24,24.5,25,25.5,26,26.5,27,27.5,28,28.5,29,29.5,30,30.5,31,31.5,32,32.5,33,33.5,34,34.5,35,35.5,36,36.5,37,37.5,38,38.5,39,39.5,40,40.5,41,41.5,42,42.5,43,43.5,44,44.5,45,45.5,46,46.5,47,47.5,48,48.5,49,49.5,50,50.5,51,51.5,52,52.5,53,53.5,54,54.5,55,55.5,56,56.5,57,57.5,58,58.5,59,59.5,60,60.5,61,61.5,62,62.5,63,63.5,64,64.5,65,65.5,66,66.5,67,67.5,68,68.5,69,69.5,70,70.5,71,71.5,72,72.5,73,73.5,74,74.5,75], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2026 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2026-hl-a-q2-i", topicId: "latin-3-2", conceptId: "lat-advice-aeneas-aged-alto",
+    section: "Q2", questionRef: "2026 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Jupiter sends the ghost of Anchises to tell Aeneas to follow the advice of the elder Nautes. Anchises explains to him what will happen when he reaches Italy and how the Sibyl will help.) “imperio Iovis huc venio, qui classibus ignem depulit, et caelo tandem miseratus ab alto est. consiliis pare, quae nunc pulcherrima Nautes dat senior; lectos iuvenes, fortissima corda, defer in Italiam. gens dura atque aspera cultu debellanda tibi Latio est. ... huc casta Sibylla nigrarum multo pecudum te sanguine ducet. tum genus omne tuum et quae dentur moenia disces.” dixerat et tenues fugit ceu fumus in auras. Virgil depello, -ere: I drive off. miseror, -ari: I take pity. senior: “aged”. lectus, -a, -um: chosen. cor, cordis (n.): heart. defero, deferre: I lead. cultus, -us (m.): culture. debello, -are: I defeat. Latium, -i (n.): Latium. castus, -a, -um: holy. niger, -a, -um: black. pecus, pecudis (f.): sheep. ceu: just like.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "“imperio Iovis huc venio, qui classibus ignem depulit,",
+                      "marks": 8
+                },
+                {
+                      "id": "u2",
+                      "text": "et caelo tandem miseratus ab alto est.",
+                      "marks": 6
+                },
+                {
+                      "id": "u3",
+                      "text": "consiliis pare, quae nunc pulcherrima Nautes dat senior;",
+                      "marks": 8
+                },
+                {
+                      "id": "u4",
+                      "text": "lectos iuvenes, fortissima corda, defer in Italiam.",
+                      "marks": 8
+                },
+                {
+                      "id": "u5",
+                      "text": "gens dura atque aspera cultu debellanda tibi Latio est.",
+                      "marks": 9
+                },
+                {
+                      "id": "u6",
+                      "text": "huc casta Sibylla nigrarum multo pecudum te sanguine ducet.",
+                      "marks": 10
+                },
+                {
+                      "id": "u7",
+                      "text": "tum genus omne tuum et quae dentur moenia disces.”",
+                      "marks": 8
+                },
+                {
+                      "id": "u8",
+                      "text": "dixerat et tenuis fugit ceu fumus in auras.",
+                      "marks": 8
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2026 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2026-hl-a-q2-ii", topicId: "latin-3-2", conceptId: "lat-aderat-angulus-appearance-ausonia",
+    section: "Q2", questionRef: "2026 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Ovid cries while describing the grief in his house on the night before he went into exile.) cum subit illius tristissima noctis imago, quae mihi supremum tempus in urbe fuit, cum repeto noctem, qua tot mihi cara reliqui, labitur ex oculis nunc quoque gutta meis. iam prope lux aderat, qua me discedere Caesar finibus extremae iusserat Ausoniae. femina virque meo pueri quoque funere maerent, inque domo lacrimas angulus omnis habet. si licet exemplis in parvis grandibus uti, haec facies Troiae, cum caperetur, erat. Ovid subit = ‘comes to mind’. imago, -inis (f.): memory. supremus, -a, -um: final. repeto, -ere: I recall. gutta, -ae (f.): tear. prope: nearly. Ausonia, -ae (f.): Italy. maereo, -ere: I mourn, grieve. angulus, -i (m.): corner. grandis, -is, -e: grandiose, grand. facies, -ei (f.): appearance, look.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "cum subit illius tristissima noctis imago,",
+                      "marks": 7
+                },
+                {
+                      "id": "u2",
+                      "text": "quae mihi supremum tempus in urbe fuit.",
+                      "marks": 6
+                },
+                {
+                      "id": "u3",
+                      "text": "cum repeto noctem, qua tot mihi cara reliqui,",
+                      "marks": 7
+                },
+                {
+                      "id": "u4",
+                      "text": "labitur ex oculis nunc quoque gutta meis.",
+                      "marks": 6
+                },
+                {
+                      "id": "u5",
+                      "text": "iam prope lux aderat, qua me discedere Caesar finibus extremae iusserat Ausoniae.",
+                      "marks": 13
+                },
+                {
+                      "id": "u6",
+                      "text": "femina virque meo pueri quoque funere maerent,",
+                      "marks": 7
+                },
+                {
+                      "id": "u7",
+                      "text": "inque domo lacrimas angulus omnis habet.",
+                      "marks": 6
+                },
+                {
+                      "id": "u8",
+                      "text": "si licet exemplis in parvis grandibus uti,",
+                      "marks": 7
+                },
+                {
+                      "id": "u9",
+                      "text": "haec facies Troiae, cum caperetur, erat.",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2026 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q2-i", topicId: "latin-3-2", conceptId: "lat-advance-alia-aliud-apollinis",
+    section: "Q2", questionRef: "2026 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(The decemvirs organise a religious procession in honour of Juno.) Statim ad aliud sacrificium divae ab decemviris edicta dies: a templo Apollinis boves feminae candidae duae porta duplici in urbem ductae sunt; post eas duo signa cupressea Iunonis Reginae portabantur; tum septem et viginti virgines, longam indutae vestem, carmen in Iunonem Reginam cantantes ibant. Virginum ordinem sequebantur decemviri gerentes coronas laureas praetextatique. Ab alia porta in forum venerunt. In foro pompa constitit, et in manibus restem tenentes, virgines sonum vocis pulsu pedum modulantes incesserunt. Inde templum Iunonis Reginae perrectum et ibi duae boves ab decemviris immolatae et signa cupressea in templum inlata. Livy decemviri, -um (m. pl.): decemvirs (magistrates). edico, -ere: I decree. duplex, duplicis: double. signum, -i (n.): statue. cupresseus, -a, -um: cypress, made of cypress wood. indutus, -a, -um: clothed in. laureus, -a, -um: laurel, made of a laurel tree. praetextatus, -a, -um: wearing a toga with a purple stripe. pompa, -ae (f.): procession. consisto, -ere: I stop, halt. restis, -is (f.): rope. sonus, -i (m.): sound. modulor, -ari: I keep time to. pergo: I advance. immolo, -are: I offer as a sacrifice.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Statim ad aliud sacrificium divae ab decemviris edicta dies",
+                      "marks": 5
+                },
+                {
+                      "id": "u2",
+                      "text": "a templo Apollinis boves feminae candidae duae porta duplici in urbem ductae sunt;",
+                      "marks": 9
+                },
+                {
+                      "id": "u3",
+                      "text": "post eas duo signa cupressea Iunonis Reginae portabantur",
+                      "marks": 5
+                },
+                {
+                      "id": "u4",
+                      "text": "tum septem et viginti virgines, longam indutae vestem, carmen in Iunonem Reginam cantantes ibant",
+                      "marks": 9
+                },
+                {
+                      "id": "u5",
+                      "text": "Virginum ordinem sequebantur decemviri gerentes coronas laureas praetextatique",
+                      "marks": 9
+                },
+                {
+                      "id": "u6",
+                      "text": "Ab alia porta in forum venerunt. In foro pompa constitit",
+                      "marks": 5
+                },
+                {
+                      "id": "u7",
+                      "text": "et in manibus restem tenentes, virgines sonum vocis pulsu pedum modulantes incesserunt",
+                      "marks": 9
+                },
+                {
+                      "id": "u8",
+                      "text": "Inde templum Iunonis Reginae perrectum",
+                      "marks": 5
+                },
+                {
+                      "id": "u9",
+                      "text": "et ibi duae boves ab decemviris immolatae et signa cupressea in templum inlata.",
+                      "marks": 9
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2026 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q2-ii", topicId: "latin-3-2", conceptId: "lat-achieve-adportata-aedificiis-after",
+    section: "Q2", questionRef: "2026 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Cicero praises Marcellus for how he dealt with spoils after defeating Syracuse.) Marcellus, cum tam claram urbem vi copiisque cepisset, non putavit ad laudem populi Romani hoc pertinere, urbis huius pulchritudinem delere et exstinguere. Itaque aedificiis omnibus, publicis privatis, sacris profanis, sic pepercit, quasi ad ea defendenda cum exercitu, non oppugnanda venisset. In ornatu urbis habuit victoriae rationem, habuit humanitatis. Propter victoriam multa ornamenta Romam deportare volebat, propter humanitatem non aperte exspoliare putabat urbem, quam conservare voluisset. In hac partitione ornatus non plus victoria Marcelli populo Romano appetivit, quam humanitas Marcelli Syracusanis reservavit. Ea, Romam quae adportata sunt, in locis publicis videmus. Marcellus nihil domo, nihil in hortis, nihil in villa posuit. Cicero laus, laudis (f.): praise, glory. pertineo, -ere: I apply to, suit. pulchritudo, -inis (f.): beauty. privatus, -a, -um: private. profanus, -a, -um: common, not holy. ornatus, -us (m.): decoration. habeo rationem (+genitive): I take account of, have regard for. humanitas, -atis (f.): humanity. exspolio, -are: I plunder, pillage. partitio, -onis (f.): division. appeto, -ere: I achieve. Syracusani, -orum (m.pl.): Syracusans.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Marcellus, cum tam claram urbem vi copiisque cepisset,",
+                      "marks": 4
+                },
+                {
+                      "id": "u2",
+                      "text": "non putavit ad laudem populi Romani hoc pertinere",
+                      "marks": 4
+                },
+                {
+                      "id": "u3",
+                      "text": "urbis huius pulchritudinem delere et exstinguere",
+                      "marks": 4
+                },
+                {
+                      "id": "u4",
+                      "text": "Itaque aedificiis omnibus, publicis privatis, sacris profanis, sic pepercit,",
+                      "marks": 6
+                },
+                {
+                      "id": "u5",
+                      "text": "quasi ad ea defendenda cum exercitu, non oppugnanda venisset",
+                      "marks": 7
+                },
+                {
+                      "id": "u6",
+                      "text": "In ornatu urbis habuit victoriae rationem, habuit humanitatis",
+                      "marks": 5
+                },
+                {
+                      "id": "u7",
+                      "text": "Propter victoriam multa ornamenta Romam deportare volebat",
+                      "marks": 5
+                },
+                {
+                      "id": "u8",
+                      "text": "propter humanitatem non aperte exspoliare putabat urbem, quam conservare voluisset",
+                      "marks": 8
+                },
+                {
+                      "id": "u9",
+                      "text": "In hac partitione ornatus non plus victoria Marcelli populo Romano appetivit",
+                      "marks": 7
+                },
+                {
+                      "id": "u10",
+                      "text": "quam humanitas Marcelli Syracusanis reservavit",
+                      "marks": 4
+                },
+                {
+                      "id": "u11",
+                      "text": "Ea, Romam quae adportata sunt, in locis publicis videmus",
+                      "marks": 6
+                },
+                {
+                      "id": "u12",
+                      "text": "Marcellus nihil domo, nihil in hortis, nihil in villa posuit",
+                      "marks": 5
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2026 Higher Level, p.5 — © State Examinations Commission.",
+    id: "lat-2026-hl-a-q3-i", topicId: "latin-3-3", conceptId: "lat-accipiunt-adfertur-adfingentium-aefulana",
+    section: "Q3", questionRef: "2026 HL Section A Q3(i)",
+    questionText: "Translate into English. Romam Fregellanus nuntius, diem noctemque itinere continuato, ingentem attulit terrorem; tumultuosius, quam quod allatam erat, concursus hominum adfingentium vana auditis totam urbem concitat. Ploratus mulierum non ex privatis solum domibus exaudiebatur, sed undique matronae in publicum effusae circa deum delubra discurrunt, crinibus passis aras verrentes, nixae genibus, supinas manus ad caelum ac deos tendentes orantesque ut urbem Romanam e manibus hostium eriperent matresque Romanas et liberos parvos inviolatos servarent. Senatus magistratibus in foro praesto est, si quid consulere velint. Alii accipiunt imperia disceduntque ad suas quisque officiorum partes, alii offerunt se, si quo usus operae sit. Praesidia in arce, in Capitolio, in muris, circa urbem, in monte etiam Albano atque arce Aefulana ponuntur. Inter hunc tumultum Q. Fulvium proconsulem profectum cum exercitu Capua adfertur. Livy",
+    totalMarks: 60,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "(60) Translate"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Romam Fregellanus nuntius, diem noctemque itinere continuato, ingentem attulit terrorem",
+                      "marks": 6
+                },
+                {
+                      "id": "u2",
+                      "text": "tumultuosius, quam quod allatam erat, concursus hominum adfingentium vana auditis totam urbem concitat.",
+                      "marks": 7
+                },
+                {
+                      "id": "u3",
+                      "text": "Ploratus mulierum non ex privatis solum domibus exaudiebatur",
+                      "marks": 5
+                },
+                {
+                      "id": "u4",
+                      "text": "sed undique matronae in publicum effusae circa deum delubra discurrunt, crinibus passis aras verrentes",
+                      "marks": 7
+                },
+                {
+                      "id": "u5",
+                      "text": "nixae genibus, supinas manus ad caelum ac deos tendentes orantesque ut urbem Romanam e manibus hostium eriperent matresque Romanas et liberos parvos inviolatos servarent.",
+                      "marks": 12
+                },
+                {
+                      "id": "u6",
+                      "text": "Senatus magistratibus in foro praesto est, si quid consulere velint.",
+                      "marks": 4
+                },
+                {
+                      "id": "u7",
+                      "text": "Alii accipiunt imperia disceduntque ad suas quisque officiorum partes",
+                      "marks": 4
+                },
+                {
+                      "id": "u8",
+                      "text": "alii offerunt se, si quo usus operae sit.",
+                      "marks": 3
+                },
+                {
+                      "id": "u9",
+                      "text": "Praesidia in arce, in Capitolio, in muris, circa urbem, in monte etiam Albano atque arce Aefulana ponuntur.",
+                      "marks": 6
+                },
+                {
+                      "id": "u10",
+                      "text": "Inter hunc tumultum Q. Fulvium proconsulem profectum cum exercitu Capua adfertur.",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2026 Higher Level, p.7 — © State Examinations Commission.",
+    id: "lat-2026-hl-b-q3-i", topicId: "latin-3-4", conceptId: "lat-adirem-alciden-alma-alterna",
+    section: "Q3", questionRef: "2026 HL Section B Q3(i)",
+    questionText: "Translate into English: “illum ego per flammas et mille sequentia tela eripui his umeris medioque ex hoste recepi; ille meum comitatus iter maria omnia mecum atque omnes pelagique minas caelique ferebat, invalidus, vires ultra sortemque senectae. quin, ut te supplex peterem et tua limina adirem, idem orans mandata dabat. natique patrisque, alma, precor, miserere; potes namque omnia, nec te nequiquam lucis Hecate praefecit Avernis. si potuit Manes arcessere coniugis Orpheus, Threïcia fretus cithara fidibusque canoris; si fratrem Pollux alterna morte redemit itque reditque viam totiens – quid Thesea magnum, quid memorem Alciden? – et mi genus ab Iove summo.” Virgil",
+    totalMarks: 60,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "(60) Translate"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "“illum ego per flammas et mille sequentia tela eripui his umeris medioque ex hoste recepi;",
+                      "marks": 8
+                },
+                {
+                      "id": "u2",
+                      "text": "ille meum comitatus iter maria omnia mecum",
+                      "marks": 4
+                },
+                {
+                      "id": "u3",
+                      "text": "atque omnis pelagique minas caelique ferebat,",
+                      "marks": 4
+                },
+                {
+                      "id": "u4",
+                      "text": "invalidus, vires ultra sortemque senectae.",
+                      "marks": 4
+                },
+                {
+                      "id": "u5",
+                      "text": "quin, ut te supplex peterem et tua limina adirem,",
+                      "marks": 4
+                },
+                {
+                      "id": "u6",
+                      "text": "idem orans mandata dabat",
+                      "marks": 3
+                },
+                {
+                      "id": "u7",
+                      "text": "natique patrisque, alma, precor, miserere",
+                      "marks": 4
+                },
+                {
+                      "id": "u8",
+                      "text": "potes namque omnia, nec te nequiquam lucis Hecate praefecit Avernis",
+                      "marks": 6
+                },
+                {
+                      "id": "u9",
+                      "text": "si potuit Manes arcessere coniugis Orpheus",
+                      "marks": 4
+                },
+                {
+                      "id": "u10",
+                      "text": "Threicia fretus cithara fidibusque canoris",
+                      "marks": 4
+                },
+                {
+                      "id": "u11",
+                      "text": "si fratrem Pollux alterna morte redemit",
+                      "marks": 4
+                },
+                {
+                      "id": "u12",
+                      "text": "itque reditque viam totiens – quid Thesea magnum,",
+                      "marks": 5
+                },
+                {
+                      "id": "u13",
+                      "text": "quid memorem Alciden? – et mi genus ab Iove summon",
+                      "marks": 6
+                }
+          ],
+          "schemePages": [
+                7
+          ],
+          "markingGuideNote": "The scheme prints “Avernis/.6”. The other units total 54 of 60 marks.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q4-ia", topicId: "latin-3-5", conceptId: "lat-arce-aventinum-capitolioque-captum",
+    section: "Q4", questionRef: "2026 HL Q4(i)(a)",
+    questionText: "Name and explain the case of arce, and the forms of the verbs of decurrentes and vidissent in the following lines: Quos cum ex arce Capitolioque clivo Publicio in equis decurrentes quidam vidissent, captum Aventinum conclamaverunt.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "arce: abl after ex", marks: 4 },
+    { id: "r-2", kind: "point", verbatim: "decurrenres: present partic.", marks: 3, contextNote: "The paper prints “decurrentes”. The scheme prints “decurrenres”." },
+    { id: "r-3", kind: "point", verbatim: "vidissent: PP subj after cum", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q4-ib", topicId: "latin-3-5", conceptId: "lat-case-effatus-ferant-lines",
+    section: "Q4", questionRef: "2026 HL Q4(i)(b)",
+    questionText: "Name and explain the case of effatus and vestigia, and the mood of ferant in the following lines: sic effatus vestigia pressit observans, quae signa ferant, quo tendere pergant.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "effatus: perfect partic.", marks: 4 },
+    { id: "r-2", kind: "point", verbatim: "vestigia: acc case after pressit.", marks: 3 },
+    { id: "r-3", kind: "point", verbatim: "ferant: subjunctive in indirect question", marks: 3 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q4-ii", topicId: "latin-3-5", conceptId: "lat-cado-fero-parts-principal",
+    section: "Q4", questionRef: "2026 HL Q4(ii)",
+    questionText: "Give the principal parts of any three of the following verbs: cado, traho, scio, fero, sequor.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 10, contextNote: "(2+1+1) to max of 10. (2+2 for sequor) (10)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2026, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2026 Higher Level — © State Examinations Commission.",
+    id: "lat-2026-hl-q4-iii", topicId: "latin-3-5", conceptId: "lat-amnis-decurrens-imbres-line",
+    section: "Q4", questionRef: "2026 HL Q4(iii)",
+    questionText: "Name the metre of the following line and mark the quanitities: monte decurrens velut amnis imbres",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Sapphic", marks: 2 },
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 8, contextNote: "Metre (Sapphic) 2 marks. -2 for any wrong syllables (10)", permittedMarks: [0,2,4,6,8], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2025 Higher Level — © State Examinations Commission.",
+    id: "lat-2025-hl-a-q1", topicId: "latin-3-0", conceptId: "lat-astonished-back-because-believed",
+    section: "Q1", questionRef: "2025 HL Section A Q1",
+    questionText: "Translate into Latin. When Porsenna was besieging Rome, a young man called Mucius promised that he would kill the king. Mucius hid a sword beneath his toga and entered the camp of the enemy in secret. He saw a secretary, who was giving money to the soldiers, and, because he believed that this secretary was the king, killed him at once. The guards captured Mucius and dragged him to the true king. Porsenna ordered the guards to punish Mucius. Mucius, however, without fear, put his hand into the king’s fire in order to show his courage. Porsenna was so astonished that he sent the young man back to Rome. Porsenna: Porsenna, -ae (m.) in secret: clam secretary: scriba, -ae (m.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 75,
+    rows: [
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 75, contextNote: "A positive marking scheme will be applied. Candidates will be awarded marks for each word correctly translated. The marks allocated will range from a half (1/2) to three marks (2).", permittedMarks: [0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23,23.5,24,24.5,25,25.5,26,26.5,27,27.5,28,28.5,29,29.5,30,30.5,31,31.5,32,32.5,33,33.5,34,34.5,35,35.5,36,36.5,37,37.5,38,38.5,39,39.5,40,40.5,41,41.5,42,42.5,43,43.5,44,44.5,45,45.5,46,46.5,47,47.5,48,48.5,49,49.5,50,50.5,51,51.5,52,52.5,53,53.5,54,54.5,55,55.5,56,56.5,57,57.5,58,58.5,59,59.5,60,60.5,61,61.5,62,62.5,63,63.5,64,64.5,65,65.5,66,66.5,67,67.5,68,68.5,69,69.5,70,70.5,71,71.5,72,72.5,73,73.5,74,74.5,75], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2025 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2025-hl-a-q2-i", topicId: "latin-3-2", conceptId: "lat-adludens-adludo-adorea-adoreus",
+    section: "Q2", questionRef: "2025 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Iulus jokes about the way Aeneas’ hungry followers eat their wheat cakes. As Aeneas listens to Iulus, he is reminded of a prophecy about his new homeland.) Aeneas primique duces et pulcher Iulus corpora sub ramis deponunt arboris altae, instituuntque dapes et adorea liba per herbam subiciunt epulis (sic Iuppiter ipse monebat). 'heus, etiam mensas consumimus?' inquit Iulus, nec plura, adludens. ea vox audita laborum prima tulit finem, primamque loquentis ab ore eripuit pater ac stupefactus numine pressit. continuo 'salve fatis mihi debita tellus vosque' ait 'o fidi Troiae salvete penates: hic domus, haec patria est’. Virgil ramus, -i (m.): branch. daps, dapis (f.): feast. adoreus, -a, -um: wheaten. libum, -i (n.): cake. epulae, -arum (f. pl.): foods. heus: look! consumo, -ere: I eat. adludo, -ere: I joke. eripuit = ‘heard, caught’. stupefactus, -a, -um: amazed. premo, -ere: I stop, hold back. continuo: at once.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Aeneas primique duces et pulcher Iulus",
+                      "marks": 6
+                },
+                {
+                      "id": "u2",
+                      "text": "corpora sub ramis deponunt arboris altae,",
+                      "marks": 6
+                },
+                {
+                      "id": "u3",
+                      "text": "instituuntque dapes et adorea liba per herbam subiciunt epulis",
+                      "marks": 9
+                },
+                {
+                      "id": "u4",
+                      "text": "(sic Iuppiter ipse monebat)",
+                      "marks": 3
+                },
+                {
+                      "id": "u5",
+                      "text": "'heus, etiam mensas consumimus?' inquit Iulus,",
+                      "marks": 6
+                },
+                {
+                      "id": "u6",
+                      "text": "nec plura, adludens.",
+                      "marks": 3
+                },
+                {
+                      "id": "u7",
+                      "text": "ea vox audita laborum prima tulit finem",
+                      "marks": 6
+                },
+                {
+                      "id": "u8",
+                      "text": "primamque loquentis ab ore eripuit pater",
+                      "marks": 6
+                },
+                {
+                      "id": "u9",
+                      "text": "ac stupefactus numine pressit.",
+                      "marks": 3
+                },
+                {
+                      "id": "u10",
+                      "text": "continuo 'salve fatis mihi debita tellus",
+                      "marks": 6
+                },
+                {
+                      "id": "u11",
+                      "text": "vosque' ait 'o fidi Troiae salvete penates:",
+                      "marks": 6
+                },
+                {
+                      "id": "u12",
+                      "text": "hic domus, haec patria est.",
+                      "marks": 5
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2025 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2025-hl-a-q2-ii", topicId: "latin-3-2", conceptId: "lat-aestimatio-aestimatione-aestimationis-asini",
+    section: "Q2", questionRef: "2025 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Catullus criticises Marrucinius for the theft of a napkin. He demands the return of this souvenir and threatens to bombard Marrucinius with poetry.) Marrucine Asini, manu sinistra non belle uteris: in ioco atque vino tollis lintea neglegentiorum. hoc salsum esse putas? fugit te, inepte: quamvis sordida res et invenusta est. non credis mihi? quare aut hendecasyllabos trecentos exspecta, aut mihi linteum remitte, quod me non movet aestimatione, verum est mnemosynum mei sodalis. Catullus Marrucinus Asinius (m.): Marrucinius Asinius. belle: well, gracefully. iocus, -i (m.): jest, joking. tollo, -ere: I steal. linteum, -i (n.): napkin. neglegentiorum = ‘of careless people’. salsus, -a, -um: funny. ineptus, -a, -um: foolish. invenustus, -a, -um : unattractive. quare: therefore. hendecasyllabi, -orum (m. pl.): eleven-syllable verses. aestimatio, aestimationis (f.): value. mnemosynum, -i (n.): souvenir. sodalis, sodalis (m.): buddy, friend.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Marrucine Asini, manu sinistra non belle uteris:",
+                      "marks": 10
+                },
+                {
+                      "id": "u2",
+                      "text": "in ioco atque vino tollis lintea neglegentiorum.",
+                      "marks": 10
+                },
+                {
+                      "id": "u3",
+                      "text": "hoc salsum esse putas? fugit te, inepte:",
+                      "marks": 7
+                },
+                {
+                      "id": "u4",
+                      "text": "quamvis sordida res et invenusta est.",
+                      "marks": 7
+                },
+                {
+                      "id": "u5",
+                      "text": "non credis mihi?",
+                      "marks": 3
+                },
+                {
+                      "id": "u6",
+                      "text": "quare aut hendecasyllabos trecentos exspecta,",
+                      "marks": 8
+                },
+                {
+                      "id": "u7",
+                      "text": "aut mihi linteum remitte,",
+                      "marks": 6
+                },
+                {
+                      "id": "u8",
+                      "text": "quod me non movet aestimatione,",
+                      "marks": 7
+                },
+                {
+                      "id": "u9",
+                      "text": "verum est mnemosynum mei sodalis.",
+                      "marks": 7
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2025 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2025-hl-b-q2-i", topicId: "latin-3-2", conceptId: "lat-advena-advenis-africani-africanus",
+    section: "Q2", questionRef: "2025 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(A statue of Diana is brought back to Segesta after P. Africanus retrieves it from Carthage. Cicero gives a description of the statue and tells of Verres’ plan to steal it.) Illo tempore Segestanis maxima cum cura haec Diana redditur; reportatur Segestam; in suis antiquis sedibus summa cum gratulatione civium reponitur. Haec erat posita excelsa in basi, in qua magnis litteris P. Africani nomen erat incisum eumque Carthagine capta Dianam restituisse scriptum. Colebatur a civibus, ab omnibus advenis videbatur; cum quaestor essem, nihil mihi ab illis est demonstratum prius. Erat ampla et excelsa statua cum stola; sagittae pendebant ab umero, sinistra manu retinebat arcum, dextra ardentem facem praeferebat. Hanc cum iste religionum hostis praedoque vidisset, quasi illa ipsa face percussus esset, ita ardere cupiditate coepit. Cicero Segestani, -orum (m. pl.): people of Segesta. Diana, -ae (f.) = ‘statue of Diana’. Segesta, -ae (f.): town of Segesta. gratulatio, gratulationis (f.): joy, rejoicing. excelsus, -a, -um: high in basi = ‘on a pedestal’. incido, -ere: I carve advena, -ae (m.): foreigner, stranger. quaestor, quaestoris (m.): quaestor. amplus, -a, -um: large. stola, -ae (f.): gown, robe. pendo, -ere: I hang. arcus, -us (m.): bow. praedo, praedonis (m.): pirate. percutio, -ere: I strike. cupiditas, cupiditatis (f.): desire.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Illo tempore Segestanis maxima cum cura haec Diana redditur",
+                      "marks": 6
+                },
+                {
+                      "id": "u2",
+                      "text": "reportatur Segestam;",
+                      "marks": 2
+                },
+                {
+                      "id": "u3",
+                      "text": "in suis antiquis sedibus summa cum gratulatione civium reponitur",
+                      "marks": 7
+                },
+                {
+                      "id": "u4",
+                      "text": "Haec erat posita excelsa in basi,",
+                      "marks": 3
+                },
+                {
+                      "id": "u5",
+                      "text": "in qua magnis litteris P. Africani nomen erat incisum",
+                      "marks": 5
+                },
+                {
+                      "id": "u6",
+                      "text": "eumque Carthagine capta Dianam restituisse scriptum.",
+                      "marks": 5
+                },
+                {
+                      "id": "u7",
+                      "text": "Colebatur a civibus, ab omnibus advenis videbatur;",
+                      "marks": 5
+                },
+                {
+                      "id": "u8",
+                      "text": "cum quaestor essem, nihil mihi ab illis est demonstratum prius.",
+                      "marks": 7
+                },
+                {
+                      "id": "u9",
+                      "text": "Erat ampla et excelsa statua cum stola;",
+                      "marks": 4
+                },
+                {
+                      "id": "u10",
+                      "text": "sagittae pendebant ab umero, sinistra manu retinebat arcum, dextra ardentem facem praeferebat.",
+                      "marks": 9
+                },
+                {
+                      "id": "u11",
+                      "text": "Hanc cum iste religionum hostis praedoque vidisset,",
+                      "marks": 5
+                },
+                {
+                      "id": "u12",
+                      "text": "quasi illa ipsa face percussus esset",
+                      "marks": 4
+                },
+                {
+                      "id": "u13",
+                      "text": "ita ardere cupiditate coepit.",
+                      "marks": 3
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2025 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2025-hl-b-q2-ii", topicId: "latin-3-2", conceptId: "lat-accipite-adire-agendae-allows",
+    section: "Q2", questionRef: "2025 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Pacuvius Calavius deceives the senators of Capua, telling them that he will protect them in the senate house. However, he then allows the people of Campania to choose which senators to execute and the candidates to replace them.) Pacuvius Calavius Capuae erat nobilis ac popularis homo. Senatum convocavit et dixit, ‘claudam in curia vos et viam saluti vestrae inveniam.’ Fide data, egressus est et claudi curiam iubet praesidiumque in vestibulo relinquit ne quis adire curiam neve egredi possit. Tum vocato ad contionem populo, ‘quod saepe’ inquit, ‘optavistis, Campani: clausos omnes senatores in curia accipite, solos, inermes. De capite singulorum vobis ius sententiae dicendae dabo ut quisque poenas, quas meruit, pendat. Quamquam, ut opinor, odistis senatores, nullum senatum habere non vultis. Itaque duae res simul agendae vobis sunt. Citari singulos senatores iubebo de quorum capite vos consulam sed, priusquam supplicium sumatur, in eius locum novum senatorem cooptabitis.’ Livy vestibulum, -i (n.): entrance. Campani, -orum (m. pl.): people of Campania. caput, capitis (n.): life. ius, iuris (n.): right sententia, -ae (f.): prison sentence. poenas pendo, -ere: I pay the penalty. opinor, opinari: I think. odi, odisse: I hate. cito, -are: I summon. consulo, -ere: I consult. supplicium, -i (n.): punishment. coopto, -are: I choose.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Pacuvius Calavius Capuae erat nobilis ac popularis homo.",
+                      "marks": 5
+                },
+                {
+                      "id": "u2",
+                      "text": "Senatum convocavit et dixit,",
+                      "marks": 2
+                },
+                {
+                      "id": "u3",
+                      "text": "“claudam in curia vos et viam saluti vestrae inveniam.",
+                      "marks": 5
+                },
+                {
+                      "id": "u4",
+                      "text": "Fide data, egressus est et claudi curiam iubet",
+                      "marks": 4
+                },
+                {
+                      "id": "u5",
+                      "text": "praesidiumque in vestibulo relinquit ne quis adire curiam neve egredi possit.",
+                      "marks": 8
+                },
+                {
+                      "id": "u6",
+                      "text": "Tum vocato ad contionem populo,",
+                      "marks": 3
+                },
+                {
+                      "id": "u7",
+                      "text": "“quod saepe” inquit, “optavistis, Campani",
+                      "marks": 4
+                },
+                {
+                      "id": "u8",
+                      "text": "clausos omnes senatores in curia accipite, solos, inermes.",
+                      "marks": 5
+                },
+                {
+                      "id": "u9",
+                      "text": "De capite singulorum vobis ius sententiae dicendae dabo",
+                      "marks": 4
+                },
+                {
+                      "id": "u10",
+                      "text": "ut quisque poenas, quas meruit, pendat",
+                      "marks": 3
+                },
+                {
+                      "id": "u11",
+                      "text": "Quamquam, ut opinor, odistis senatores, nullum senatum habere non vultis",
+                      "marks": 7
+                },
+                {
+                      "id": "u12",
+                      "text": "Itaque duae res simul agendae vobis sunt",
+                      "marks": 3
+                },
+                {
+                      "id": "u13",
+                      "text": "Citari singulos senatores iubebo",
+                      "marks": 3
+                },
+                {
+                      "id": "u14",
+                      "text": "de quorum capite vos consulam sed, priusquam supplicium sumatur",
+                      "marks": 6
+                },
+                {
+                      "id": "u15",
+                      "text": "in eius locum novum senatorem cooptabitis”",
+                      "marks": 3
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2025 Higher Level, p.5 — © State Examinations Commission.",
+    id: "lat-2025-hl-a-q3-i", topicId: "latin-3-3", conceptId: "lat-addit-adpellatum-advocari-alii",
+    section: "Q3", questionRef: "2025 HL Section A Q3(i)",
+    questionText: "Translate into English: Postero die, ut a praesenti motu averteret animum eius, in tribunal escendit et contionem advocari iussit. Ibi Masinissam, primum regem adpellatum eximiisque ornatum laudibus, aurea corona, aurea patera, sella curuli et scipione eburno, toga picta et palmata tunica donat. Addit verbis honorem: neque magnificentius quicquam triumpho apud Romanos neque triumphantibus ampliorem eo ornatum esse, quo unum omnium externorum dignum Masinissam populus Romanus ducat. Laelium deinde et ipsum collaudatum aurea corona donat. Et alii militares viri, prout a quoque navata opera erat, donati. His honoribus mollitus regis animus, erectusque in spem propinquam sublato Syphace omnis Numidiae potiundae. Livy",
+    totalMarks: 60,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "(60) Translate"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Postero die, ut a praesenti motu averteret animum eius, in tribunal escendit et contionem advocari iussit",
+                      "marks": 9
+                },
+                {
+                      "id": "u2",
+                      "text": "Ibi Masinissam, primum regem adpellatum eximiisque ornatum laudibus, aurea corona, aurea patera",
+                      "marks": 9
+                },
+                {
+                      "id": "u3",
+                      "text": "sella curuli et scipione eburno, toga picta et palmata tunica donat",
+                      "marks": 6
+                },
+                {
+                      "id": "u4",
+                      "text": "Addit verbis honorem",
+                      "marks": 2
+                },
+                {
+                      "id": "u5",
+                      "text": "neque magnificentius quicquam triumpho apud Romanos neque triumphantibus ampliorem eo ornatum esse",
+                      "marks": 9
+                },
+                {
+                      "id": "u6",
+                      "text": "quo unum omnium externorum dignum Masinissam populus Romanus ducat",
+                      "marks": 6
+                },
+                {
+                      "id": "u7",
+                      "text": "Laelium deinde et ipsum collaudatum aurea corona donat",
+                      "marks": 4
+                },
+                {
+                      "id": "u8",
+                      "text": "Et alii militares viri, prout a quoque navata opera erat, donati",
+                      "marks": 5
+                },
+                {
+                      "id": "u9",
+                      "text": "His honoribus mollitus regis animus, erectusque in spem propinquam sublato Syphace omnis Numidiae potiundae.",
+                      "marks": 10
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2025, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2025 Higher Level, p.6 — © State Examinations Commission.",
+    id: "lat-2025-hl-b-q3-i", topicId: "latin-3-4", conceptId: "lat-accingunt-aperit-arce-arma",
+    section: "Q3", questionRef: "2025 HL Section B Q3(i)",
+    questionText: "Translate into English: dividimus muros et moenia pandimus urbis. accingunt omnes operi pedibusque rotarum subiciunt lapsus et stuppea vincula collo intendunt. scandit fatalis machina muros, feta armis. pueri circum innuptaeque puellae sacra canunt funemque manu contingere gaudent; illa subit mediaeque minans inlabitur urbi. o patria, o divom domus Ilium et incluta bello moenia Dardanidum! quater ipso in limine portae substitit, atque utero sonitum quater arma dedere: instamus tamen immemores caecique furore et monstrum infelix sacrata sistimus arce. tunc etiam fatis aperit Cassandra futuris ora, dei iussu non umquam credita Teucris. Virgil",
+    totalMarks: 60,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "(60) Translate"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "dividimus muros et moenia pandimus urbis",
+                      "marks": 4
+                },
+                {
+                      "id": "u2",
+                      "text": "accingunt omnes operi pedibusque rotarum subiciunt lapsus",
+                      "marks": 6
+                },
+                {
+                      "id": "u3",
+                      "text": "et stuppea vincula collo intendunt",
+                      "marks": 3
+                },
+                {
+                      "id": "u4",
+                      "text": "scandit fatalis machina muros, feta armis.",
+                      "marks": 4
+                },
+                {
+                      "id": "u5",
+                      "text": "pueri circum innuptaeque puellae sacra canunt",
+                      "marks": 4
+                },
+                {
+                      "id": "u6",
+                      "text": "funemque manu contingere gaudent;",
+                      "marks": 4
+                },
+                {
+                      "id": "u7",
+                      "text": "illa subit mediaeque minans inlabitur urbi",
+                      "marks": 4
+                },
+                {
+                      "id": "u8",
+                      "text": "o patria, o divom domus Ilium et incluta bello moenia Dardanidum",
+                      "marks": 6
+                },
+                {
+                      "id": "u9",
+                      "text": "! quater ipso in limine portae substitit",
+                      "marks": 4
+                },
+                {
+                      "id": "u10",
+                      "text": "atque utero sonitum quater arma dedere",
+                      "marks": 4
+                },
+                {
+                      "id": "u11",
+                      "text": "instamus tamen immemores caecique furore",
+                      "marks": 4
+                },
+                {
+                      "id": "u12",
+                      "text": "et monstrum infelix sacrata sistimus arce.",
+                      "marks": 4
+                },
+                {
+                      "id": "u13",
+                      "text": "tunc etiam fatis aperit Cassandra futuris ora",
+                      "marks": 5
+                },
+                {
+                      "id": "u14",
+                      "text": "dei iussu non umquam credita Teucris",
+                      "marks": 4
+                }
+          ],
+          "schemePages": [
+                6
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2025 Higher Level — © State Examinations Commission.",
+    id: "lat-2025-hl-q4-ii", topicId: "latin-3-5", conceptId: "lat-capio-credo-iubeo-loquor",
+    section: "Q4", questionRef: "2025 HL Q4(ii)",
+    questionText: "Give the principal parts of any three of the following verbs: iubeo, credo, tollo, capio, loquor",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 10, contextNote: "(2+1 to+1) max of 10. (2+2 for loquor) (10)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2025, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2025 Higher Level — © State Examinations Commission.",
+    id: "lat-2025-hl-q4-iii", topicId: "latin-3-5", conceptId: "lat-alta-candidum-line-mark",
+    section: "Q4", questionRef: "2025 HL Q4(iii)",
+    questionText: "Name the metre of the following line and mark the quantities: vides ut alta stet nive candidum",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Alcaic", marks: 2 },
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 8, contextNote: "Metre 2 marks. -2 for any wrong syllables (10)—Alcaic line", permittedMarks: [0,2,4,6,8], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2024 Higher Level — © State Examinations Commission.",
+    id: "lat-2024-hl-a-q1", topicId: "latin-3-0", conceptId: "lat-able-across-after-beneath",
+    section: "Q1", questionRef: "2024 HL Section A Q1",
+    questionText: "Translate into Latin. When Hannibal was staying at Capua, he invited Calavius and his son to dinner. The young man said that he was sick; therefore, Hannibal was not able to persuade him to drink the wine. After dinner on the same night, the young man led his father into the garden in order to speak to him. The son had a sword hidden beneath his toga and said that he would kill Hannibal. The father wept and said, “If you do this, my son, the guards will certainly kill you.” He was so moved by the tears and prayers of his father that he immediately threw his sword across the wall of the garden.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 75,
+    rows: [
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 75, contextNote: "A positive marking scheme will be applied. Candidates will be awarded marks for each word correctly translated. The marks allocated will range from a half (1/2) to two marks (2).", permittedMarks: [0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23,23.5,24,24.5,25,25.5,26,26.5,27,27.5,28,28.5,29,29.5,30,30.5,31,31.5,32,32.5,33,33.5,34,34.5,35,35.5,36,36.5,37,37.5,38,38.5,39,39.5,40,40.5,41,41.5,42,42.5,43,43.5,44,44.5,45,45.5,46,46.5,47,47.5,48,48.5,49,49.5,50,50.5,51,51.5,52,52.5,53,53.5,54,54.5,55,55.5,56,56.5,57,57.5,58,58.5,59,59.5,60,60.5,61,61.5,62,62.5,63,63.5,64,64.5,65,65.5,66,66.5,67,67.5,68,68.5,69,69.5,70,70.5,71,71.5,72,72.5,73,73.5,74,74.5,75], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2024 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2024-hl-a-q2-i", topicId: "latin-3-2", conceptId: "lat-addita-adlabi-adlabor-aeneas",
+    section: "Q2", questionRef: "2024 HL Section A Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Aeneas rallies his troops and sails back towards the Trojan camp. The Rutulians and Italians are amazed to see them returning.) Principio sociis edicit signa sequantur atque animos aptent armis pugnaeque parent se. iamque in conspectu Teucros habet et sua castra, stans celsa in puppi, clipeum cum deinde sinistra extulit ardentem. clamorem ad sidera tollunt Dardanidae e muris. spes addita suscitat iras. at Rutulo regi ducibusque ea mira videri Ausoniis, donec versas ad litora puppes respiciunt totumque adlabi classibus aequor. Virgil Teucri, -orum (m. pl.): Trojans. celsus, -a, -um: high. clipeus, -i (m.): shield. effero, efferre: I lift up. Dardanidae, -arum (m. pl): Trojans. suscito, -are: I rouse, incite. Rutulus -a, -um: Rutulian. mirus, -a, -um: astonishing. Ausonii, -orum (m. pl.): Italians. adlabor, adlabi: I move, slip.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Principio sociis edicit signa sequantur",
+                      "marks": 7
+                },
+                {
+                      "id": "u2",
+                      "text": "atque animos aptent armis pugnaeque parent se.",
+                      "marks": 7
+                },
+                {
+                      "id": "u3",
+                      "text": "iamque in conspectu Teucros habet et sua castra,",
+                      "marks": 7
+                },
+                {
+                      "id": "u4",
+                      "text": "stans celsa in puppi,",
+                      "marks": 4
+                },
+                {
+                      "id": "u5",
+                      "text": "clipeum cum deinde sinistra extulit ardentem.",
+                      "marks": 7
+                },
+                {
+                      "id": "u6",
+                      "text": "clamorem ad sidera tollunt Dardanidae e muris.",
+                      "marks": 7
+                },
+                {
+                      "id": "u7",
+                      "text": "spes addita suscitat iras.",
+                      "marks": 4
+                },
+                {
+                      "id": "u8",
+                      "text": "at Rutulo regi ducibusque ea mira videri Ausoniis,",
+                      "marks": 8
+                },
+                {
+                      "id": "u9",
+                      "text": "donec versas ad litora puppes respiciunt totumque adlabi classibus aequor.",
+                      "marks": 14
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2024 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2024-hl-a-q2-ii", topicId: "latin-3-2", conceptId: "lat-aqua-artis-aspexi-attigero",
+    section: "Q2", questionRef: "2024 HL Section A Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Ovid describes his fears as he goes into exile. The helmsman despairs at the stormy seas, but Ovid confesses that an even greater fear awaits him on land.) ipse gubernator tollens ad sidera palmas exposcit votis, immemor artis, opem. quocumque aspexi, nihil est nisi mortis imago, quam dubia timeo mente timensque precor. attigero portum, portu terrebor ab ipso: plus habet infesta terra timoris aqua. nam simul insidiis hominum pelagique laboro, et faciunt geminos ensis et unda metus. Ovid gubernator, -is (m.): helmsman. palma, -ae (f.): hand. exposco, -ere: I beg for. ops, opis (f.): help. quocumque: to wherever. attigero = ‘If I reach’. infestus, -a, -um: hostile. insidiis...laboro = ‘I endure the deceptions’. pelagus, -i (n.): sea. geminus, -a, -um: double.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "ipse gubernator tollens ad sidera palmas",
+                      "marks": 8
+                },
+                {
+                      "id": "u2",
+                      "text": "exposcit votis, immemor artis, opem.",
+                      "marks": 8
+                },
+                {
+                      "id": "u3",
+                      "text": "quocumque aspexi, nihil est nisi mortis imago,",
+                      "marks": 8
+                },
+                {
+                      "id": "u4",
+                      "text": "quam dubia timeo mente timensque precor.",
+                      "marks": 8
+                },
+                {
+                      "id": "u5",
+                      "text": "attigero portum, portu terrebor ab ipso:",
+                      "marks": 8
+                },
+                {
+                      "id": "u6",
+                      "text": "plus habet infesta terra timoris aqua.",
+                      "marks": 8
+                },
+                {
+                      "id": "u7",
+                      "text": "nam simul insidiis hominum pelagique laboro,",
+                      "marks": 9
+                },
+                {
+                      "id": "u8",
+                      "text": "et faciunt geminos ensis et unda metus.",
+                      "marks": 8
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2024 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2024-hl-b-q2-i", topicId: "latin-3-2", conceptId: "lat-acceperunt-accepit-accessit-acciperet",
+    section: "Q2", questionRef: "2024 HL Section B Q2(i)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(Cornelius collects a statue of the goddess Cybele. He gives it to the Roman women who bring it back to Rome, and set it up on the Palatine Hill.) P. Cornelius cum omnibus matronis obviam ire statuae deae iussus est ut eam de nave acciperet et in terram elatam matronis traderet. Postquam navis ad ostium amnis Tiberini accessit, sicut erat iussus, Cornelius, in mare evectus, ab sacerdotibus deam accepit extulitque in terram. Matronae primores civitatis, inter quas unius Claudiae Quintae insigne est nomen, statuam acceperunt; cuius fama clariorem ad posteros pudicitiam fecit. Eae matronae, per manus tradentes aliae aliis, omni effusa civitate, deam in aedem Victoriae, quae est in Palatio, pertulerunt pridie idus Apriles; isque dies festus fuit. Populus frequens dona deae in Palatium tulit et ludi fuere. Livy ostium, -i (n.): mouth (of a river). amnis Tiberinus, amnis Tiberini (m.): river Tiber. eveho, -ere: I carry out. sacerdos, sacerdotis (f.): priestess. primoris, -is, -e: foremost. posteri, -orum (m. pl.): posterity. pudicitia, -ae (f.): virtue, purity. pridie idus Apriles = ‘on the day before the Ides of April’. festus, -a, -um: holiday.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "P. Cornelius cum omnibus matronis obviam ire statuae deae iussus est ut eam de nave acciperet",
+                      "marks": 9
+                },
+                {
+                      "id": "u2",
+                      "text": "et in terram elatam matronis traderet",
+                      "marks": 4
+                },
+                {
+                      "id": "u3",
+                      "text": "Postquam navis ad ostium amnis Tiberini accessit",
+                      "marks": 4
+                },
+                {
+                      "id": "u4",
+                      "text": "sicut erat iussus, Cornelius, in mare evectus, ab sacerdotibus deam accepit extulitque in terram",
+                      "marks": 10
+                },
+                {
+                      "id": "u5",
+                      "text": "Matronae primores civitatis, inter quas unius Claudiae Quintae insigne est nomen, statuam acceperunt;",
+                      "marks": 10
+                },
+                {
+                      "id": "u6",
+                      "text": "cuius fama clariorem ad posteros pudicitiam fecit",
+                      "marks": 6
+                },
+                {
+                      "id": "u7",
+                      "text": "Eae matronae, per manus tradentes aliae aliis, omni effusa civitate",
+                      "marks": 6
+                },
+                {
+                      "id": "u8",
+                      "text": "deam in aedem Victoriae, quae est in Palatio, pertulerunt pridie idus Apriles;",
+                      "marks": 6
+                },
+                {
+                      "id": "u9",
+                      "text": "isque dies festus fuit",
+                      "marks": 3
+                },
+                {
+                      "id": "u10",
+                      "text": "Populus frequens dona deae in Palatium tulit, et ludi fuere.",
+                      "marks": 7
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2024 Higher Level, p.4 — © State Examinations Commission.",
+    id: "lat-2024-hl-b-q2-ii", topicId: "latin-3-2", conceptId: "lat-adfore-africa-antevenio-antevenit",
+    section: "Q2", questionRef: "2024 HL Section B Q2(ii)",
+    stem: "Translate into English one passage from Section A and one passage from Section B.",
+    questionText: "(The Romans try to lure Jugurtha out by attacking Zama, but Jugurtha refuses to fight; instead, he attacks Marius while he is searching for food.) Romanus imperator, ubi nullam videt occasionem pugnandi ab hoste dari, urbem Zamam statuit oppugnare, ratus Jugurtham suis laborantibus auxilio venturum, ibique proelium futurum. At ille, cum a perfugis cognovisset quae pararentur, magnis itineribus Metellum antevenit atque oppidanos hortatur ut moenia defendant; praeterea pollicetur se in tempore cum exercitu adfore. Ita compositis rebus, in loca quam maxima occulta discedit, ac paulo postea cognoscit Marium ex itinere frumentatum cum paucis cohortibus Siccam missum esse; quod oppidum nuper ad Romanos defecerat. Eo cum delectis equitibus noctu contendit, et iam egredientibus Romanis in porta proelium commisit. Sallust reor, reri: I think. laboro, -are: I struggle, am in difficulty. antevenio, -ire: I arrive before. compono, -ere: I arrange. occultus, -a, -um: hidden. frumentatum = ‘in order to find food’. Sicca, -ae (f.): Sicca (a city in Africa). deficio, -ere: I desert, switch sides. deligo, -ere: I select.",
+    totalMarks: 65,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate one passage from Section A and one passage from Section B (130)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Romanus imperator, ubi nullam videt occasionem pugnandi ab hoste dari,",
+                      "marks": 6
+                },
+                {
+                      "id": "u2",
+                      "text": "urbem Zamam statuit oppugnare,",
+                      "marks": 4
+                },
+                {
+                      "id": "u3",
+                      "text": "ratus Jugurtham suis laborantibus auxilio venturum,",
+                      "marks": 5
+                },
+                {
+                      "id": "u4",
+                      "text": "ibique proelium futurum.",
+                      "marks": 3
+                },
+                {
+                      "id": "u5",
+                      "text": "At ille, cum a perfugis cognovisset quae pararentur,",
+                      "marks": 5
+                },
+                {
+                      "id": "u6",
+                      "text": "magnis itineribus Metellum antevenit atque oppidanos hortatur ut moenia defendant",
+                      "marks": 8
+                },
+                {
+                      "id": "u7",
+                      "text": "praeterea pollicetur se in tempore cum exercitu adfore.",
+                      "marks": 6
+                },
+                {
+                      "id": "u8",
+                      "text": "Ita compositis rebus, in loca quam maxima occulta discedit,",
+                      "marks": 5
+                },
+                {
+                      "id": "u9",
+                      "text": "ac paulo postea cognoscit Marium ex itinere frumentatum cum paucis cohortibus Siccam missum esse;",
+                      "marks": 10
+                },
+                {
+                      "id": "u10",
+                      "text": "quod oppidum nuper ad Romanos defecerat",
+                      "marks": 4
+                },
+                {
+                      "id": "u11",
+                      "text": "Eo cum delectis equitibus noctu contendit",
+                      "marks": 4
+                },
+                {
+                      "id": "u12",
+                      "text": "et iam egredientibus Romanis in porta proelium commisit",
+                      "marks": 5
+                }
+          ],
+          "schemePages": [
+                4
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2024 Higher Level, p.5 — © State Examinations Commission.",
+    id: "lat-2024-hl-a-q3-i", topicId: "latin-3-3", conceptId: "lat-accederent-accepturum-advenisse-aliquot",
+    section: "Q3", questionRef: "2024 HL Section A Q3(i)",
+    questionText: "Translate into English. Inde, ne mora atque otium animos sollicitaret, cum reliquis copiis Pyrenaeum transgreditur et ad oppidum Iliberri castra locat. Galli quamquam Italiae bellum inferri audiebant, tamen, quia vi subactos trans Pyrenaeum Hispanos fama erat praesidiaque valida imposita, metu servitutis ad arma consternati Ruscinonem aliquot populi conveniunt. Quod ubi Hannibali nuntiatum est, moram magis quam bellum metuens, oratores ad regulos eorum misit: colloqui semet ipsum cum iis velle; et vel illi propius Iliberrim accederent, vel se Ruscinonem processurum, ut ex propinquo congressus facilior esset; nam et accepturum eos in castra sua se laetum nec cunctanter se ipsum ad eos venturum. Hospitem enim se Galliae non hostem advenisse, nec stricturum ante gladium, si per Gallos liceat, quam in Italiam venisset. Livy",
+    totalMarks: 60,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "(60) Translate"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Inde, ne mora atque otium animos sollicitaret, cum reliquis copiis Pyrenaeum transgreditur et ad oppidum Iliberri castra locat",
+                      "marks": 8
+                },
+                {
+                      "id": "u2",
+                      "text": "Galli quamquam Italiae bellum inferri audiebant, tamen, quia vi subactos trans Pyrenaeum Hispanos fama erat praesidiaque valida imposita,",
+                      "marks": 8
+                },
+                {
+                      "id": "u3",
+                      "text": "metu servitutis ad arma consternati Ruscinonem aliquot populi convenient",
+                      "marks": 6
+                },
+                {
+                      "id": "u4",
+                      "text": "Quod ubi Hannibali nuntiatum est, moram magis quam bellum metuens, oratores ad regulos eorum misit:",
+                      "marks": 8
+                },
+                {
+                      "id": "u5",
+                      "text": "colloqui semet ipsum cum iis velle",
+                      "marks": 4
+                },
+                {
+                      "id": "u6",
+                      "text": "et vel illi propius Iliberrim accederent, vel se Ruscinonem processurum, ut ex propinquo congressus facilior esset;",
+                      "marks": 8
+                },
+                {
+                      "id": "u7",
+                      "text": "nam et accepturum eos in castra sua se laetum nec cunctanter se ipsum ad eos venturum.",
+                      "marks": 8
+                },
+                {
+                      "id": "u8",
+                      "text": "Hospitem enim se Galliae non hostem advenisse, nec stricturum ante gladium, si per Gallos liceat, quam in Italiam venisset.",
+                      "marks": 10
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2024, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2024 Higher Level, p.6 — © State Examinations Commission.",
+    id: "lat-2024-hl-b-q3-i", topicId: "latin-3-4", conceptId: "lat-acciri-addunt-aenean-agitat",
+    section: "Q3", questionRef: "2024 HL Section B Q3(i)",
+    questionText: "Translate into English. tum quoque communi portam statione tenebant. Nisus ait: “dine hunc ardorem mentibus addunt, Euryale, an sua cuique deus fit dira cupido? aut pugnam aut aliquid iamdudum invadere magnum mens agitat mihi, nec placida contenta quiete est. cernis quae Rutulos habeat fiducia rerum: lumina rara micant, somno vinoque soluti procubuere, silent late loca. percipe porro quid dubitem et quae nunc animo sententia surgat. Aenean acciri omnes, populusque patresque, exposcunt, mittique viros qui certa reportent. si tibi quae posco promittunt – nam mihi facti fama sat est – tumulo videor reperire sub illo posse viam ad muros et moenia Pallantea.” Virgil",
+    totalMarks: 60,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "(60) Translate"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "tum quoque communi portam statione tenebant.",
+                      "marks": 4
+                },
+                {
+                      "id": "u2",
+                      "text": "Nisus ait: “dine hunc ardorem mentibus addunt,",
+                      "marks": 4
+                },
+                {
+                      "id": "u3",
+                      "text": "Euryale, an sua cuique deus fit dira cupido?",
+                      "marks": 4
+                },
+                {
+                      "id": "u4",
+                      "text": "aut pugnam aut aliquid iamdudum invadere magnum mens agitat mihi",
+                      "marks": 6
+                },
+                {
+                      "id": "u5",
+                      "text": "nec placida contenta quiete est.",
+                      "marks": 3
+                },
+                {
+                      "id": "u6",
+                      "text": "cernis quae Rutulos habeat fiducia rerum:",
+                      "marks": 4
+                },
+                {
+                      "id": "u7",
+                      "text": "lumina rara micant, somno vinoque soluti procubuere, silent late loca.",
+                      "marks": 6
+                },
+                {
+                      "id": "u8",
+                      "text": "percipe porro quid dubitem et quae nunc animo sententia surgat.",
+                      "marks": 6
+                },
+                {
+                      "id": "u9",
+                      "text": "Aenean acciri omnes, populusque patresque, exposcunt, mittique viros qui certa reportent.",
+                      "marks": 8
+                },
+                {
+                      "id": "u10",
+                      "text": "si tibi quae posco promittunt – nam mihi facti fama sat est",
+                      "marks": 7
+                },
+                {
+                      "id": "u11",
+                      "text": "– tumulo videor reperire sub illo posse viam ad muros et moenia Pallantea.",
+                      "marks": 8
+                }
+          ],
+          "schemePages": [
+                6
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2024 Higher Level — © State Examinations Commission.",
+    id: "lat-2024-hl-q4-ii", topicId: "latin-3-5", conceptId: "lat-colligo-iungo-obsideo-parts",
+    section: "Q4", questionRef: "2024 HL Q4(ii)",
+    questionText: "Give the principal parts of any three of the following verbs: obsideo, colligo, iungo, sentio, precor",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 10, contextNote: "(2+1+1) to max of 10. (2+2 for precor) (10)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2024, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2024 Higher Level — © State Examinations Commission.",
+    id: "lat-2024-hl-q4-iii", topicId: "latin-3-5", conceptId: "lat-hispidos-imbres-line-mark",
+    section: "Q4", questionRef: "2024 HL Q4(iii)",
+    questionText: "Name the metre of the following line and mark the quantities: non semper imbres nubibus hispidos",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Alcaic", marks: 2 },
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 8, contextNote: "Metre-Alcaic= 2 marks. -2 for any wrong syllables (10)", permittedMarks: [0,2,4,6,8], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2023 Higher Level — © State Examinations Commission.",
+    id: "lat-2023-hl-a-q1", topicId: "latin-3-0", conceptId: "lat-advanced-angry-approaching-arms",
+    section: "Q1", questionRef: "2023 HL Section A Q1",
+    questionText: "Translate into Latin. In the morning, the commander of the fleet saw the enemy approaching in the distance. He immediately called together the sailors and ordered them to prepare to fight the enemy. However, when the men saw the enemy fleet, they were so terrified that they were unwilling to seize arms. The commander was very angry and spoke to his men as follows: ‘Unless you prepare to attack the enemy without delay, the Roman people will believe that you are traitors.’ The sailors were disturbed by these words and asked their tribunes what they should do. Finally, the men decided to take up arms and then they advanced. traitor: proditor, proditoris (m.)",
+    tariffModel: {"kind":"fixed"}, totalMarks: 75,
+    rows: [
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 75, contextNote: "A positive marking scheme will be applied. Candidates will be awarded marks for each word correctly translated. The marks allocated will range from a half (1/2) to two marks (2).", permittedMarks: [0,0.5,1,1.5,2,2.5,3,3.5,4,4.5,5,5.5,6,6.5,7,7.5,8,8.5,9,9.5,10,10.5,11,11.5,12,12.5,13,13.5,14,14.5,15,15.5,16,16.5,17,17.5,18,18.5,19,19.5,20,20.5,21,21.5,22,22.5,23,23.5,24,24.5,25,25.5,26,26.5,27,27.5,28,28.5,29,29.5,30,30.5,31,31.5,32,32.5,33,33.5,34,34.5,35,35.5,36,36.5,37,37.5,38,38.5,39,39.5,40,40.5,41,41.5,42,42.5,43,43.5,44,44.5,45,45.5,46,46.5,47,47.5,48,48.5,49,49.5,50,50.5,51,51.5,52,52.5,53,53.5,54,54.5,55,55.5,56,56.5,57,57.5,58,58.5,59,59.5,60,60.5,61,61.5,62,62.5,63,63.5,64,64.5,65,65.5,66,66.5,67,67.5,68,68.5,69,69.5,70,70.5,71,71.5,72,72.5,73,73.5,74,74.5,75], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2023 Higher Level, p.5 — © State Examinations Commission.",
+    id: "lat-2023-hl-a-q3-i", topicId: "latin-3-3", conceptId: "lat-aditu-adventuque-alias-alios",
+    section: "Q3", questionRef: "2023 HL Section A Q3(i)",
+    questionText: "Translate into English. Ab eodem imperatore classem magnam et ornatam, quae ducibus Sertorianis ad Italiam studio inflammata raperetur, superatam esse atque depressam; magnas hostium praeterea copias multis proeliis esse deletas patefactumque nostris legionibus esse Pontum, qui antea populo Romano ex omni aditu clausus fuisset; Sinopen atque Amisum, quibus in oppidis erant domicilia regis, omnibus rebus ornatas ac refertas ceterasque urbes Ponti et Cappadociae permultas uno aditu adventuque esse captas; regem spoliatum regno patrio atque avito ad alios se reges atque alias gentes supplicem contulisse; atque haec omnia salvis populi Romani sociis atque integris vectigalibus esse gesta. Satis opinor haec esse laudis, atque ita, Quirites, ut hoc vos intellegatis, a nullo istorum, qui huic obtrectant legi atque causae, L. Lucullum similiter ex hoc loco esse laudatum. Cicero",
+    totalMarks: 60,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate (60)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "Ab eodem imperatore classem magnam et ornatam, quae ducibus Sertorianis ad Italiam studio inflammata raperetur, superatam esse atque depressam;",
+                      "marks": 10
+                },
+                {
+                      "id": "u2",
+                      "text": "magnas hostium praeterea copias multis proeliis esse deletas patefactumque nostris legionibus esse Pontum,",
+                      "marks": 8
+                },
+                {
+                      "id": "u3",
+                      "text": "qui antea populo Romano ex omni aditu clausus fuisset;",
+                      "marks": 5
+                },
+                {
+                      "id": "u4",
+                      "text": "Sinopen atque Amisum, quibus in oppidis erant domicilia regis, omnibus rebus ornatas ac refertas ceterasque urbes Ponti et Cappadociae permultas uno aditu adventuque esse captas;",
+                      "marks": 12
+                },
+                {
+                      "id": "u5",
+                      "text": "regem spoliatum regno patrio atque avito ad alios se reges atque alias gentes supplicem contulisse;",
+                      "marks": 7
+                },
+                {
+                      "id": "u6",
+                      "text": "atque haec omnia salvis populi Romani sociis atque integris vectigalibus esse gesta.",
+                      "marks": 6
+                },
+                {
+                      "id": "u7",
+                      "text": "Satis opinor haec esse laudis, atque ita, Quirites, ut hoc vos intellegatis, a nullo istorum, qui huic obtrectant legi atque causae, L. Lucullum similiter ex hoc loco esse laudatum.",
+                      "marks": 12
+                }
+          ],
+          "schemePages": [
+                5
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "rubric",
+    year: 2023, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Units and marks quoted from the SEC marking scheme, Latin 2023 Higher Level, p.6 — © State Examinations Commission.",
+    id: "lat-2023-hl-b-q3-i", topicId: "latin-3-4", conceptId: "lat-accesserit-achate-aeneas-alma",
+    section: "Q3", questionRef: "2023 HL Section B Q3(i)",
+    questionText: "Translate into English. at pius Aeneas, per noctem plurima volvens, ut primum lux alma data est, exire locosque explorare novos, quas vento accesserit oras, qui teneant—nam inculta videt—hominesne feraene, quaerere constituit sociisque exacta referre. classem in convexo nemorum sub rupe cavata arboribus clausam circum atque horrentibus umbris occulit; ipse uno graditur comitatus Achate, bina manu lato crispans hastilia ferro. cui mater media sese tulit obvia silva, virginis os habitumque gerens et virginis arma Spartanae, vel qualis equos Threissa fatigat Harpalyce volucremque fuga praevertitur Hebrum. Virgil",
+    totalMarks: 60,
+    rubric: {
+          "system": "translation",
+          "schemeGuidance": [
+                "Translate (60)"
+          ],
+          "sourceLanguage": "la",
+          "units": [
+                {
+                      "id": "u1",
+                      "text": "at pius Aeneas, per noctem plurima volvens,",
+                      "marks": 4
+                },
+                {
+                      "id": "u2",
+                      "text": "ut primum lux alma data est,",
+                      "marks": 3
+                },
+                {
+                      "id": "u3",
+                      "text": "exire locosque explorare novos, quas vento accesserit oras,",
+                      "marks": 6
+                },
+                {
+                      "id": "u4",
+                      "text": "qui teneant—nam inculta videt—hominesne feraene",
+                      "marks": 5
+                },
+                {
+                      "id": "u5",
+                      "text": "quaerere constituit sociosque exacta referre,",
+                      "marks": 4
+                },
+                {
+                      "id": "u6",
+                      "text": "classem in convexo nemorum sub rupe cavata",
+                      "marks": 5
+                },
+                {
+                      "id": "u7",
+                      "text": "arboribus clausam circum atque horrentibus umbris occulit;",
+                      "marks": 6
+                },
+                {
+                      "id": "u8",
+                      "text": "ipse uno graditur comitatus Achate,",
+                      "marks": 4
+                },
+                {
+                      "id": "u9",
+                      "text": "bina manu lato crispans hastilia ferro.",
+                      "marks": 4
+                },
+                {
+                      "id": "u10",
+                      "text": "cui mater media sese tulit obvia silva,",
+                      "marks": 5
+                },
+                {
+                      "id": "u11",
+                      "text": "virginis os habitumque gerens et virginis arma Spartanae,",
+                      "marks": 6
+                },
+                {
+                      "id": "u12",
+                      "text": "vel qualis equos Threissa fatigat Harpalyce",
+                      "marks": 4
+                },
+                {
+                      "id": "u13",
+                      "text": "volucremque fuga praevertitur Hebrum",
+                      "marks": 4
+                }
+          ],
+          "schemePages": [
+                6
+          ],
+          "markingGuideNote": "Use the marking scheme’s units to assess your translation.",
+          "schemeFileid": "LC006ALP000EV"
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2023 Higher Level — © State Examinations Commission.",
+    id: "lat-2023-hl-q4-ii", topicId: "latin-3-5", conceptId: "lat-adsto-condo-iuvo-parts",
+    section: "Q4", questionRef: "2023 HL Q4(ii)",
+    questionText: "Give the principal parts of any three of the following verbs: premo, adsto, condo, iuvo, utor.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 10, contextNote: "(2+1+1) for each verb (utor:2+2), to max of 10. (10)", permittedMarks: [0,1,2,3,4,5,6,7,8,9,10], unprinted: true },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2023, level: "higher",
+    paperFileid: "LC006ALP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Latin 2023 Higher Level — © State Examinations Commission.",
+    id: "lat-2023-hl-q4-iii", topicId: "latin-3-5", conceptId: "lat-agrestes-frondes-line-mark",
+    section: "Q4", questionRef: "2023 HL Q4(iii)",
+    questionText: "Name the metre of the following line and mark the quantities: spargit agrestes tibi silva frondes",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Sapphic", marks: 2 },
+    { id: "unprinted", kind: "criterion", verbatim: "The scheme prints no answer for this part.", marks: 8, contextNote: "Sapphic Metre: 2 marks. -2 for any wrong syllables (10)", permittedMarks: [0,2,4,6,8], unprinted: true },
+    ],
+  } as SecCard,
 ];
