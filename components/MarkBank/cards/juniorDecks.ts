@@ -31,6 +31,9 @@ export const JUNIOR_DECKS: Record<string, Partial<Record<JuniorLevel, DeckLoader
   'jc-geography': {
     common: () => import('./jc-geography/common'),
   },
+  'jc-graphics': {
+    common: () => import('./jc-graphics/common'),
+  },
   'jc-history': {
     common: () => import('./jc-history/common'),
   },
