@@ -78,12 +78,14 @@ def topics():
 
 
 def paper_forms(year):
-    """The paper's text in reading order, twice: as printed, and the left-hand column alone (a table's example
-    answer or a part's answer box sits between the lines of its statement)."""
+    """The paper's text in reading order, three times: as printed, and the left-hand column alone (a table's example
+    answer or a part's answer box sits between the lines of its statement), and the options column alone."""
     lines = P.lines(year)
     full = ''.join(norm(t) for (_, _, _, _, t) in lines)
     left = ''.join(norm(t) for (_, x, _, _, t) in lines if x < 400)
-    return [full, left]
+    # A picture's own words beside a part's options fall between their lines (2024 Q15(c), its speech bubble at x 393).
+    options = ''.join(norm(t) for (_, x, _, _, t) in lines if x < 330)
+    return [full, left, options]
 
 
 def scheme_forms(year):
