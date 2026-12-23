@@ -588,11 +588,11 @@ export interface SecCardBase extends CardBase {
   // and no lettered section, so it files the same way, 'Q1' to 'Q17'.
   // Junior Cycle Geography prints ten questions, every one answered: 'Q1' to 'Q10'.
   | 'Q9' | 'Q10' | 'Q11' | 'Q12' | 'Q13' | 'Q14' | 'Q15' | 'Q16' | 'Q17'
-  // Junior Cycle Classics prints twenty-eight or twenty-nine questions numbered
+  // Junior Cycle Classics prints twenty-eight to thirty questions numbered
   // straight through four sections (2026: A Q1-6, B Q7-12, C Latin Q13-20, D
-  // Ancient Greek Q21-28; 2024: D Q23-29) and files each under its question:
-  // 'Q19' to 'Q29'.
-  | 'Q19' | 'Q20' | 'Q21' | 'Q22' | 'Q23' | 'Q24' | 'Q25' | 'Q26' | 'Q27' | 'Q28' | 'Q29'
+  // Ancient Greek Q21-28; 2024: D Q23-29; 2023: D Q23-30) and files each under
+  // its question: 'Q19' to 'Q30'.
+  | 'Q19' | 'Q20' | 'Q21' | 'Q22' | 'Q23' | 'Q24' | 'Q25' | 'Q26' | 'Q27' | 'Q28' | 'Q29' | 'Q30'
   | `Topic ${number}(${'i' | 'ii' | 'iii' | 'iv' | 'v'})`;
   /** Real paper numbering, e.g. "2025 HL Q6(a)–(b)". */
   questionRef: string;

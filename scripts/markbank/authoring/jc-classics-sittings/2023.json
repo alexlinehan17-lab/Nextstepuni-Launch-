@@ -1,0 +1,868 @@
+{
+ "year": 2023,
+ "reviewedAt": "2026-12-23",
+ "rubric": {
+  "A": [
+   "All candidates must answer Section A: Myth and Daily Life.",
+   "Attempt all questions"
+  ],
+  "B": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section B: The World of Achilles, Rome – Classical Studies",
+   "Attempt all questions"
+  ],
+  "C": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section C*: Latin – Classical Language",
+   "Attempt all questions",
+   "* In Section C, the vocabulary glossaries use the following abbreviations:",
+   "m. = masculine f. = feminine n. = neuter pl. = plural"
+  ],
+  "D": [
+   "This examination paper will be graded based on a total of 360 marks awarded from two sections:",
+   "180 marks from Section A",
+   "and",
+   "180 marks from one other section (B, C, or D).",
+   "Section D: Ancient Greek – Classical Language",
+   "Attempt all questions"
+  ]
+ },
+ "questions": {
+  "1": {
+   "schemeTotal": 30,
+   "intro": [],
+   "sources": {
+    "table1a": {
+     "kind": "source-table",
+     "label": "Table",
+     "title": "Role, Greek name, Roman name, number of image",
+     "p": 4,
+     "box": [
+      54,
+      162,
+      542,
+      382
+     ],
+     "inline": true
+    },
+    "gods": {
+     "kind": "source-illustration",
+     "label": "Images 1–6",
+     "title": "Six images of gods and goddesses",
+     "p": 4,
+     "box": [
+      54,
+      382,
+      540,
+      749
+     ]
+    }
+   }
+  },
+  "2": {
+   "schemeTotal": 30,
+   "intro": [
+    "Image A and Image B show scenes of sacrifice from ancient Greece and Rome.",
+    "Study the images and answer the following questions."
+   ],
+   "sources": {
+    "images": {
+     "kind": "source-illustration",
+     "label": "Images A and B",
+     "title": "Image A: Greek vase painting; Image B: Roman sculpture",
+     "p": 6,
+     "box": [
+      54,
+      106,
+      546,
+      363
+     ]
+    }
+   }
+  },
+  "3": {
+   "schemeTotal": 30,
+   "intro": [
+    "The passage below and Image A are based on Homer’s Odyssey, which tells the story of the Greek hero Odysseus as he journeys home after the Trojan War.",
+    "Read the passage, study Image A and answer the following questions."
+   ],
+   "sources": {
+    "passage": {
+     "kind": "source-text",
+     "label": "Passage",
+     "title": "Odysseus, Scylla and Charybdis, Circe and the Sirens",
+     "p": 8,
+     "box": [
+      54,
+      130,
+      542,
+      406
+     ]
+    },
+    "imageA": {
+     "kind": "source-illustration",
+     "label": "Image A",
+     "title": "Image A: Greek vase painting with a scene from the Odyssey",
+     "p": 8,
+     "box": [
+      89,
+      409,
+      507,
+      731
+     ]
+    }
+   }
+  },
+  "4": {
+   "schemeTotal": 30,
+   "intro": [
+    "In this text, the Roman poet Virgil describes the female warrior Camilla.",
+    "Read this text from Virgil’s Aeneid and answer the following questions."
+   ],
+   "sources": {
+    "text": {
+     "kind": "source-text",
+     "label": "Text",
+     "title": "Virgil, Aeneid: Camilla",
+     "p": 10,
+     "box": [
+      108,
+      326,
+      402,
+      479
+     ]
+    }
+   }
+  },
+  "5": {
+   "schemeTotal": 30,
+   "intro": [
+    "Answer the following questions."
+   ],
+   "sources": {
+    "housing": {
+     "kind": "source-table",
+     "label": "Terms",
+     "title": "Ancient Greek and Latin housing terms, and their definitions",
+     "p": 13,
+     "box": [
+      54,
+      382,
+      545,
+      621
+     ],
+     "inline": true
+    }
+   }
+  },
+  "6": {
+   "schemeTotal": 30,
+   "intro": [
+    "Study these four images of archaeological artefacts from the Roman Empire.",
+    "Answer the questions that follow."
+   ],
+   "sources": {
+    "artefacts": {
+     "kind": "source-illustration",
+     "label": "Images A–D",
+     "title": "Four archaeological artefacts from the Roman Empire",
+     "p": 14,
+     "box": [
+      54,
+      334,
+      541,
+      739
+     ]
+    },
+    "aspects": {
+     "kind": "source-table",
+     "label": "Options",
+     "title": "farming, medicine, politics, games",
+     "p": 15,
+     "box": [
+      80,
+      97,
+      474,
+      124
+     ],
+     "inline": true
+    }
+   }
+  }
+ },
+ "cards": [
+  {
+   "q": 1,
+   "parts": [
+    "a"
+   ],
+   "text": [
+    "Write the correct information into the table below for the gods and goddesses shown in these six images. The first row of the table has been completed for you."
+   ],
+   "sources": [
+    "gods",
+    "table1a"
+   ],
+   "schemePages": [
+    3
+   ],
+   "topic": "jc-classics-4-2",
+   "matching": "pairs",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Goddess of wheat and the harvest — Demeter / Ceres / 5",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "contextNote": [
+      "15 marks (15 x 1 mark)",
+      "NB: if Greek and Roman names are correct but swapped for a god/goddess, award 1 mark"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Goddess of love and beauty — Aphrodite / Venus / 6",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "God of the sea and horses — Poseidon / Neptune / 4",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "God of wine and theatre — Dionysus / Bacchus / 1",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "God of the sky and weather. — Zeus / Jupiter / 3",
+     "marks": 3,
+     "steps": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "q": 1,
+   "parts": [
+    "b",
+    "c"
+   ],
+   "text": [
+    "(b) Write a brief summary of a myth that features your favourite god / goddess. In your answer, describe the role that this god / goddess plays in this myth.",
+    "(c) Explain why the god / goddess from part (b) is your favourite. Give reasons for your answer."
+   ],
+   "sources": [],
+   "schemePages": [
+    3
+   ],
+   "topic": "jc-classics-4-4",
+   "also": [
+    "jc-classics-4-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Full summary of myth, including accurate information (e.g. proper names)",
+     "marks": 10,
+     "slide": [
+      10
+     ],
+     "contextNote": [
+      "8-10 marks: Full summary of myth, including accurate information (e.g. proper names)",
+      "Fully describes role/involvement of favourite god/ goddess in myth",
+      "5-7 marks: Somehow lacking in its completeness, such as:",
+      "- summary lacks key detail(s)",
+      "- role of favourite god / goddess is not fully stated",
+      "- some inaccurate/overly generic information, showing incomplete understanding",
+      "1-4 marks: Answer is overly basic or generic, such as:",
+      "- very brief summary",
+      "- short statement of role of favourite god / goddess",
+      "- includes several inaccuracies",
+      "Or only writes the name of the god/goddess"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "Full and clear explanation, including at least two developed reasons",
+     "marks": 5,
+     "steps": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ],
+     "contextNote": [
+      "5 marks: Full and clear explanation, including at least two developed reasons, such as:",
+      "- specific actions god / goddess takes",
+      "- importance of domain in ancient Greek / Roman society",
+      "- importance to candidate",
+      "- appearance or symbols",
+      "- personality traits",
+      "- affinity for hero /heroine they support or other myths",
+      "1-3 marks: Explanation lacks clarity, is very brief, or reasons lack development",
+      "- 1-2 reasons given, with some explanation",
+      "- Not very developed, points are more generic or inaccurate"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "images"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-6"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Full description of chosen image, drawing attention to specific details (4-6)",
+     "marks": 10,
+     "slide": [
+      10
+     ],
+     "contextNote": [
+      "8-10 marks: Full description of chosen image, drawing attention to specific details (4-6) such as:",
+      "Image A: priestess, in centre, elaborate clothing, pouring libation / vase with liquid, onto altar with flames, incense holder on other side, sense of symmetry / peacefulness / sacred / serious.",
+      "Image B: group of men, each doing different things, one priest with robes over his head, one boy holding vessels, one holding bull and axe, altar in middle, sense of space / movement /focus on middle.",
+      "5-7 marks: Partial description of chosen image (3 points/details), lacking important details or overall sense of image, but describes some observations well.",
+      "1-4 marks: Very basic description, brief statement of what is happening",
+      "Overreliance on information about sacrifice or religion, rather than describing what is in the image."
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "images"
+   ],
+   "schemePages": [
+    4
+   ],
+   "topic": "jc-classics-5-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Discusses role/importance of religious rituals, including at least two developed points",
+     "marks": 10,
+     "slide": [
+      10
+     ],
+     "contextNote": [
+      "8-10 marks: Discusses role/importance of religious rituals, including at least two developed points, such as:",
+      "- performing rituals for the gods",
+      "- rituals in times of trouble or celebration",
+      "- religious beliefs about divine wrath or benevolence",
+      "- communal experience /social aspects",
+      "- meat and sacrifice",
+      "- names or description of specific rituals to support point on importance",
+      "5-7 marks: Discusses role/importance of religious rituals, including two points or one developed point",
+      "1-4 marks: Very basic statement(s) about role/importance of religious rituals, including one point"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 2,
+   "parts": [
+    "c"
+   ],
+   "sources": [
+    "images"
+   ],
+   "schemePages": [
+    4,
+    5
+   ],
+   "topic": "jc-classics-5-6",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Gives a full account of a named religious event",
+     "marks": 10,
+     "slide": [
+      10
+     ],
+     "contextNote": [
+      "8-10 marks: Gives a full account of a named religious event, including specific details or description of accurate information related to at least three different areas of knowledge, such as:",
+      "- location",
+      "- roles of participants",
+      "- name of god / goddess worshipped",
+      "- wider purpose or cultural significance.",
+      "5-7 marks: Gives a clear account of a named religious event, including specific details or description (may include minor inaccuracies) related to two different areas of knowledge",
+      "2-4 marks: Attempts to give an account of a religious event, including generic details or description (may include several inaccuracies) related to one point.",
+      "1 mark: Names an appropriate religious event and does not include an account"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "passage",
+    "imageA"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-8",
+   "also": [
+    "jc-classics-4-2"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)",
+     "marks": 15,
+     "slide": [
+      15
+     ],
+     "contextNote": [
+      "13-15 marks: Correct identification (image is Odysseus sailing past Sirens / from the last paragraph)",
+      "Refers to at least two details from passage and describes how they are shown in the image, such as:",
+      "- Odysseus tied to mast at centre, so he wouldn’t jump overboard",
+      "- Odysseus looking up at sirens, listening because ears aren’t blocked with wax",
+      "- Sirens perched and flying, creatures with wings (and women’s faces)",
+      "- Siren flying at Odysseus and his men, tempting them with song",
+      "- Men rowing undistracted, because of wax in ears",
+      "10-12 marks: Correct identification",
+      "Refers to at least one detail from passage and says how they are shown in the image",
+      "6-9 marks: Correct identification and includes 1-2 details from passage or image",
+      "1-5 marks: Basic statement about passage or image, without clear identification of moment",
+      "May include inaccuracies"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 3,
+   "parts": [
+    "b"
+   ],
+   "text": [
+    "Outline three ways in which this passage is similar to the stories of other heroes / heroines that you have studied. Support your answer with evidence from other myths."
+   ],
+   "sources": [
+    "passage",
+    "imageA"
+   ],
+   "schemePages": [
+    5
+   ],
+   "topic": "jc-classics-4-6",
+   "also": [
+    "jc-classics-4-3"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Similarity clearly explained, including link with Odysseus passage",
+     "marks": 15,
+     "slide": [
+      5,
+      5,
+      5
+     ],
+     "steps": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "partLabel": "Similarity",
+     "contextNote": [
+      "15 marks (3 x 5marks)",
+      "5 marks: Similarity clearly explained, including link with Odysseus passage",
+      "Detailed example from other myth, including name of hero/heroine or relevant character",
+      "(e.g. Odysseus is leader of crew on voyage, like Jason & the Argonauts sail to Colchis.)",
+      "3 marks: Similarity not clearly explained or link with Odysseus passage is not clear",
+      "Example given from myth, including name of hero/heroine or relevant character",
+      "Or very brief statement of similarity / link, no elaborated",
+      "Or good analysis of Odysseus passage as fitting with hero themes, but no specific example",
+      "1 mark: Hero/heroine named, but example is fully inaccurate or not linked to Odysseus",
+      "Or repetition of same similarity with a different hero",
+      "Or myth doesn’t involve hero/heroine"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-4-7",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Awareness that it was unusual for women to be warriors. Includes very good analysis of text",
+     "marks": 6,
+     "slide": [
+      6
+     ],
+     "contextNote": [
+      "5-6 marks: Awareness that it was unusual for women to be warriors",
+      "Includes very good analysis of text",
+      "3-4 marks: Awareness that it was unusual for women to be warriors",
+      "Includes good analysis of text",
+      "Or",
+      "Very good analysis of text related to Camilla being impressive, but doesn’t mention that it is unusual for women to be warriors",
+      "1-2 marks: Awareness that it was unusual for women to be warriors, very basic analysis",
+      "Or",
+      "Any attempt (even if very brief or unsuccessful) to engage with analysis of text"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "text"
+   ],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-9",
+   "also": [
+    "jc-classics-5-5"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Discusses life experience of women in ancient Greece or Rome with specific details",
+     "marks": 12,
+     "slide": [
+      12
+     ],
+     "contextNote": [
+      "NB: May include comment on how gender portrayal in myth differs from historical sources",
+      "10-12 marks: Discusses life experience of women in ancient Greece or Rome with specific details",
+      "Demonstrates a very good understanding of difference with at least two developed points",
+      "6-9 marks: Gives an account life experience of women in ancient Greece or Rome, relying more on generic details",
+      "Demonstrates a good understanding of difference with two points or one developed point",
+      "- more scope for development or further explanation that candidate has missed",
+      "1-5 marks: Gives basic information about experience of women in ancient Greece or Rome",
+      "Demonstrates some understanding of difference with one point, generic statement or reference to the text"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 4,
+   "parts": [
+    "c"
+   ],
+   "sources": [],
+   "intro": [],
+   "schemePages": [
+    6
+   ],
+   "topic": "jc-classics-5-5",
+   "also": [
+    "jc-classics-5-1"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Discusses an opinion about female experience in daily life of Greece or Rome",
+     "marks": 12,
+     "slide": [
+      12
+     ],
+     "contextNote": [
+      "10-12 marks: Discusses an opinion about female experience in daily life of Greece or Rome",
+      "Supports opinion with developed points about specific aspects of life for a girl / young woman",
+      "May include comparison between Greece and Rome",
+      "6-9 marks: States an opinion about female experience in daily life of Greece or Rome",
+      "Supports opinion with points about more generic aspects of life for a girl / young woman",
+      "Argues against, rather than explaining preference (7 marks max)",
+      "1-5 marks: Gives some relevant information about daily life in Greece or Rome",
+      "Makes at least one basic point about female experience"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "a"
+   ],
+   "text": [
+    "Match any five of these Ancient Greek and Latin housing terms with their definitions. Write the number of the term into the box beside its definition."
+   ],
+   "sources": [
+    "housing"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-10",
+   "also": [
+    "jc-classics-5-3"
+   ],
+   "matching": "pairs",
+   "rows": [
+    {
+     "kind": "anyN",
+     "verbatim": "a house in ancient Greece — 8. oikos / a house in ancient Rome — 4. domus / bedroom — 2. cubiculum / couches — 7. klinai / garden — 6. hortus / kitchen — 3. culina / men’s quarters — 1. andron / women’s quarters — 5. gynaikon",
+     "group": {
+      "claimMax": 5,
+      "perOption": 3,
+      "options": [
+       "a house in ancient Greece — 8. oikos",
+       "a house in ancient Rome — 4. domus",
+       "bedroom — 2. cubiculum",
+       "couches — 7. klinai",
+       "garden — 6. hortus",
+       "kitchen — 3. culina",
+       "men’s quarters — 1. andron",
+       "women’s quarters — 5. gynaikon"
+      ]
+     },
+     "contextNote": [
+      "15 marks (5 x 3 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 5,
+   "parts": [
+    "b",
+    "c"
+   ],
+   "text": [
+    "(b) Name a modern word that comes from an Ancient Greek or Latin word related to the house. You may use one of the Ancient Greek or Latin terms above.",
+    "(c) Explain how the meanings of the words chosen for part (b) relate to each other."
+   ],
+   "sources": [
+    "housing"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-10",
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Accurate word that is derived from Ancient Greek or Latin related to the house",
+     "marks": 5,
+     "steps": [
+      0,
+      5
+     ],
+     "contextNote": [
+      "5 marks: Accurate word that is derived from Ancient Greek or Latin related to the house",
+      "0 marks: Not attempted or incorrect word (not related to the house)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "meaning of the ancient Greek/Latin word",
+     "marks": 2,
+     "steps": [
+      0,
+      2
+     ],
+     "contextNote": [
+      "10 marks - meaning of the ancient Greek/Latin word (2 marks)",
+      "- meaning of the modern word (3 marks)",
+      "- explanation of the link between the two words (3 or 5 marks based on quality)"
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "meaning of the modern word",
+     "marks": 3,
+     "steps": [
+      0,
+      3
+     ]
+    },
+    {
+     "kind": "criterion",
+     "verbatim": "explanation of the link between the two words",
+     "marks": 5,
+     "steps": [
+      0,
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "a"
+   ],
+   "sources": [
+    "artefacts",
+    "aspects"
+   ],
+   "schemePages": [
+    7
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "text": [
+    "What aspect of daily life do these four artefacts relate to? Tick (✓) one box to indicate your answer."
+   ],
+   "rows": [
+    {
+     "kind": "point",
+     "verbatim": "Games",
+     "marks": 3,
+     "contextNote": [
+      "3 marks Games"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "b"
+   ],
+   "sources": [
+    "artefacts"
+   ],
+   "schemePages": [
+    7,
+    8
+   ],
+   "topic": "jc-classics-5-2",
+   "also": [
+    "jc-classics-5-1"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Discusses what we can learn from these artefacts in at least two developed points",
+     "marks": 12,
+     "slide": [
+      12
+     ],
+     "contextNote": [
+      "10-12 marks: Discusses what we can learn from these artefacts in at least two developed points",
+      "Demonstrates very good critical/creative thinking to make link(s) between artefacts and daily life for young people",
+      "Uses specific details from at least two images to support discussion",
+      "6-9 marks: States what we can learn from these artefacts in at least two points",
+      "Demonstrates good critical/creative thinking to make link(s) between artefacts and daily life for young people",
+      "Uses some details from two images to support discussion",
+      "1-5 marks: Briefly states what we can learn from artefacts generally in at least one point",
+      "Attempts to make link between these artefacts and daily life for young people",
+      "Or",
+      "Refers to at least one image"
+     ]
+    }
+   ]
+  },
+  {
+   "q": 6,
+   "parts": [
+    "c"
+   ],
+   "text": [
+    "Choose one of the following topics and give an account of how a teenager in ancient Rome or ancient Greece may have experienced it:",
+    "• education; clothing; food."
+   ],
+   "sources": [],
+   "intro": [],
+   "schemePages": [
+    8
+   ],
+   "topic": "jc-classics-5-1",
+   "also": [
+    "jc-classics-5-8"
+   ],
+   "rows": [
+    {
+     "kind": "criterion",
+     "verbatim": "Comprehensive account of the chosen topic, showing breadth and depth of knowledge",
+     "marks": 15,
+     "slide": [
+      15
+     ],
+     "contextNote": [
+      "13-15 marks: Comprehensive account of the chosen topic, showing breadth and depth of knowledge",
+      "Makes at least five factual points",
+      "Includes and explains relevant key terms (eg. paedagogos, rhetor, toga, stola, prandium, cena.)",
+      "Must refer to teenage experience for the full 15 marks",
+      "10-12 marks: Very good account of the chosen topic, showing breadth or depth of knowledge",
+      "Makes at least three factual points",
+      "Includes relevant key terms",
+      "6-9 marks: Good account of the chosen topic, using mostly generic information",
+      "Makes 1-2 points, which may not be fully accurate",
+      "Or in-depth account of one key point within the topic",
+      "1-5 marks: Brief/ basic account of the chosen topic in general or related to teenager experience",
+      "Or",
+      "An account including mostly inaccurate information"
+     ]
+    }
+   ]
+  }
+ ]
+}
