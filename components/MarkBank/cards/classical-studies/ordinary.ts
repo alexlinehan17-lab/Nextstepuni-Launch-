@@ -14152,4 +14152,1975 @@ export const CARDS: SecCard[] = [
           }
     ],
   } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t1ia", topicId: "classical-studies-legacy-1", conceptId: "sufferings-athenians-during-plague-430",
+    section: "Topic 1(i)", questionRef: "2019 OL Topic 1(i) Q(a)",
+    questionText: "Describe the sufferings of the Athenians during the Plague of 430 BC.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Symptoms of the plague as described by Thucydides included:\n\nPeople in perfect health suddenly had burning feelings in their heads and their eyes went red. They had bleeding from the throat and tongue, bad breath, hoarseness and sneezing, chest pain and vomiting. People also experienced pain and spasms, red skin with ulcers, feeling of burning so they couldn’t bear the touch of even the lightest garments. They wanted to plunge into cold water, they suffered from thirst, insomnia, and terrible restlessness. Death usually came on the 7th or 8th day, but if not there was violent diarrhoea, sometimes blindness, loss of limbs or loss of memory occurred. The dead lay unburied (untouched by birds who disappeared). Other illnesses disappeared. Strong and weak were equally hit. The worst aspect was the hopelessness and despair of sufferers “dying like sheep”. Often people died untended. Those who tried to do the right thing lost their own lives. Examples of bad behaviour are the unprecedented lawlessness and the absence of fear of sanctions from gods or men. A particular example is the practice of stealing pyres prepared for others. He says that the Plague was more virulent in Athens than anywhere else; that the doctors could not cope with the numbers of sick and they had the highest mortality rates of all; there was complete ignorance of how to treat the illness. Initially the people tried making sacrifices and consulting the oracles but gave up, overcome by suffering, when they did no good. At first they thought the Spartans had poisoned their reservoirs. Even lamentations for the dead were abandoned. Survivors didn’t catch the disease again or if they did, it wasn’t fatal. They felt immortal. The worst affected were those who had fled from the country into the city. They “died like flies”. Bodies piled up, half dead people staggered about.\n\nThree points. (7, 7, 6.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t1ib", topicId: "classical-studies-legacy-1", conceptId: "kind-lawless-behaviour-does-thucydides-during",
+    section: "Topic 1(i)", questionRef: "2019 OL Topic 1(i) Q(b)",
+    stem: "(a) Describe the sufferings of the Athenians during the Plague of 430 BC.",
+    questionText: "What kind of lawless behaviour does Thucydides describe during the Plague?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "“Men became indifferent to every rule of religion or law”. Some people threw bodies onto the pyres of others’. There was “unprecedented lawlessness”. Some people began to spend all their money on pleasure as if there was no tomorrow. Honour was abandoned, as the only honour was “the pleasure of the moment”. There was no fear of the gods at all because good and evil died indiscriminately. The justice system collapsed as everyone had a death sentence hanging over them.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t1ic", topicId: "classical-studies-legacy-1", conceptId: "ways-did-plague-bring-out-best",
+    section: "Topic 1(i)", questionRef: "2019 OL Topic 1(i) Q(c)",
+    stem: "(a) Describe the sufferings of the Athenians during the Plague of 430 BC.",
+    questionText: "In what ways did the Plague bring out the best in some of the Athenians?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Many caught the disease through nursing others, risking their own lives. Many visited those stricken as a point of honour, those who had suffered the illness and survived were particularly kind to sufferers.\n\nOne point. (10.) (10 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t1iia", topicId: "classical-studies-legacy-1", conceptId: "arguments-did-cleon-use-persuade-athenians",
+    section: "Topic 1(ii)", questionRef: "2019 OL Topic 1(ii) Q(a)",
+    stem: "In 427 BC there was a debate in the Athenian Assembly to decide the fate of Mytilene which had revolted against Athens.",
+    questionText: "What arguments did Cleon use to persuade the Athenians to execute the entire male population of Mytilene?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Cleon, responsible for putting forward the original motion to kill the Mytilenians was very violent in his speech and very influential. His arguments include: democracy is incapable of ruling others; compassion is a form of weakness; leadership depends on strength, not goodwill; allies will try to get away with anything if you show weakness; you must be consistent in enforcing laws and reprisal must be immediate; stop listening to fancy speeches and conserve your fine feelings for friends, not your enemies; Mytilene committed an act of calculated aggression, they became greedy and arrogant because we treated them too well; Need to make an example of them so that other allies won’t act up; If you are not prepared to make tough decisions, you should give up the empire.\n\nThree points. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t1iib", topicId: "classical-studies-legacy-1", conceptId: "did-mytilene-escape-terrible-punishment",
+    section: "Topic 1(ii)", questionRef: "2019 OL Topic 1(ii) Q(b)",
+    stem: "In 427 BC there was a debate in the Athenian Assembly to decide the fate of Mytilene which had revolted against Athens.\n\n(a) What arguments did Cleon use to persuade the Athenians to execute the entire male population of Mytilene?",
+    questionText: "How did Mytilene escape this terrible punishment?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "A ship was sent to carry out the execution, but then Diodotus’ arguments that treating people fairly rather than giving them nothing to lose narrowly won the vote and a second ship was sent, arriving just in time to prevent a massacre of the Mytilenians.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t1iiia", topicId: "classical-studies-legacy-1", conceptId: "account-battle",
+    section: "Topic 1(iii)", questionRef: "2019 OL Topic 1(iii) Q(a)",
+    stem: "In 418 BC the Spartans under King Agis defeated the Athenians at the Battle of Mantinea.",
+    questionText: "Give an account of the battle.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The battle of Mantinea took place in 418-417 BC. The Spartans with their allies invaded the territory of Mantinea and laid waste the countryside. Agis was leading the men into battle when an old man urged him to turn back, that the enemy was in too good a position. He then decided to try to divert a river prone to flooding towards Mantinea to force the Argives out of their high position. The Argives, mystified by the Spartan change of mind, went down to the plain. The Spartans were taken by surprise and had a very short time to prepare. The generals spoke to their armies. The Mantineans were reminded that they were fighting for their country, for power or slavery. The Athenians were told of what a great victory it would be to defeat the Spartans in the Peloponnese. The Spartans called out to each other and sang, realising that long discipline in action is worth more than any words. The Argives sped into action, the Spartans moved slowly in time with their flute players to stay in formation. Agis saw that his line was becoming too extended to the right due to each man trying to stay protected behind the shield of the man to his right, so he ordered the Sciritae on the left wing to move left and two other units to fill the gap in the line which would open up. Two commanders refused to do this (later executed) and the gap did open up but the Spartans fought very bravely in the other areas, causing the enemy to flee. The Athenians were now outflanked but most of them managed to escape. Typically of the Spartans, they did not pursue the enemy for slaughter, but stayed put. They lost about 300 men, the enemy lost about 1100.\n\nA coherent account. (14, 13, 13.) (40 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t1iiib", topicId: "classical-studies-legacy-1", conceptId: "victory-important-agis",
+    section: "Topic 1(iii)", questionRef: "2019 OL Topic 1(iii) Q(b)",
+    stem: "In 418 BC the Spartans under King Agis defeated the Athenians at the Battle of Mantinea.",
+    questionText: "Why was this victory so important for Agis?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The reason this was so important for King Agis was that the Spartans had been furious with him for failing to capture Argos with a large force of allies and for letting the enemy capture Orochomenus. They were ready to burn down his house and fine him 10,000 drachma. But he persuaded them that he would atone for his mistakes and he did by succeeding at Mantinea.\n\nOne point. (10 marks) (10 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t1iv", topicId: "classical-studies-legacy-1", conceptId: "write-notes-archidamus-spartan-king-pericles",
+    section: "Topic 1(iv)", questionRef: "2019 OL Topic 1(iv)",
+    questionText: "Write notes on any two of the following: Archidamus, the Spartan King; Pericles, the Athenian politician; Cleon, the Athenian general and politician.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Cleon was an outspoken politician who sided with the poor and knew how to play on the emotions of the Athenian crowd. He was an opponent of Pericles. In 427 BC, he argued that the Mytilenians should be put to death and that Athens needed to show its strength and make an example of them so that everyone else would fear them. He criticised the generals about Pylos. He was given command and won a great success when he captured the Spartans on Sphacteria. However, he was responsible for the Athenian defeat at Amphipolis and was killed in the battle.\n\nThree points. (9, 8, 8.) (25 marks)\n\nPericles: Pericles was the Athenian leader under whom the Peloponnesian War began. He was nicknamed The Olympian because of his integrity. He ran an aggressive foreign policy based on no big land battles instead trusting in naval superiority. He was passionate in his patriotism, as exemplified in his funeral oration for the Athenian dead. His death from the plague was a huge loss. Thucydides admired him very much and felt that there was no one of equal stature to replace him.\n\nThree points. (9, 8, 8.) (25 marks)\n\nArchidamus: He was king of Sparta at the time the Peloponnesian War began. The first stage of the war is named after him. He argued against rushing into war with the Athenians and said to the Spartans that they might regret being too hasty and allowing war to happen before they were prepared. He was over-ruled by the pro war party and then led several invasions of Attica. He besieged the city of Plataea, even though they claimed that Sparta had vowed never to do so. He died in 427 BC and was succeeded by his son, Agis.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t2i", topicId: "classical-studies-legacy-2", conceptId: "write-notes-gordian-knot-burning-persepolis",
+    section: "Topic 2(i)", questionRef: "2019 OL Topic 2(i)",
+    questionText: "Write notes on any two of the following: the Gordian Knot; the burning of Persepolis; the Rock of Aornos.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The Gordian Knot: Candidates need not go into the history of the knot. It was a knot made of cornel wood which fixed the yoke of a wagon. It was so cunningly tied that no one could see where it began or ended. The significance of it for Alexander was the prophecy that whoever untied it would be master of Asia. The two possible methods used by Alexander to “undo” the knot, were (a) that Alexander unhitched the yoke from the wagon and thus untangled the knot or (b) is that he simply sliced through the knot with his sword. The episode tells us that Alexander was superstitious and had a keen interest and belief in oracles and omens. His ambition to become ruler of Asia is clear here. The episode also shows that Alexander couldn’t resist a challenge. Above all, his sheer determination and willpower is shown in his methods of fulfilling the oracle.\n\nThree points. (9, 8, 8.) (25 marks)\n\nPersepolis: This was the great palace of the Persian king in modern day Iran. Arrian’s account of the destruction of the palace by fire says that Alexander decided as a matter of strategy, to burn down the palace at Persepolis and that it was a matter of policy rather than a rash act of destruction. This was against the advice of Parmenio, who pointed out that he was, in fact, burning down his own property. The men were now hopeful that he would decide to return home.\n\nThree points. (9, 8, 8.) (25 marks)\n\nAornos: The Rock was regarded as impregnable and Heracles had failed to capture it therefore, the capture of it would demonstrate to others the utter futility of resistance to Alexander. It was the centre of Indian resistance. The challenges at Aornos were enormous and seemed insurmountable. Craterus stayed at Embolima while Ptolemy went ahead and guided by locals, took up a good (unobserved) position. Alexander managed to join him, despite attempts by natives to stop the two armies joining up. Alexander got each man to cut 100 stakes to build a huge mound across a ravine to the rock. In one day it was 600 feet high and it took 3 days to cross. The natives were shocked into seeking terms but hoped to scatter. Alexander attacked them before they could disappear. (A sketch would be acceptable as part of the answer).\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t2iia", topicId: "classical-studies-legacy-2", conceptId: "did-alexander-decide-adopt-persian-dress",
+    section: "Topic 2(ii)", questionRef: "2019 OL Topic 2(ii) Q(a)",
+    questionText: "Why did Alexander decide to adopt Persian dress and customs?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "It seems that Alexander and some of the men close to him found the Persian style appealing. This caused a lot of tension in the camp. It may have appealed to Alexander that the Persian style of kingship was much grander and more majestic than that of Macedonian kings. He wore the headgear of the Persian king, but never went so far as to wear trousers. The Persians bowed down low, even prostrating themselves on the floor, before their king. It is probable that Alexander’s attempt to introduce prostration as a court practice was due to his desire to place Macedonians and Persians on an equal footing. On the other hand, he may have taken on some of the trappings of Persian style just to appeal to his new subjects and to be more acceptable to them and soften their hearts.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t2iib", topicId: "classical-studies-legacy-2", conceptId: "reactions-macedonians-development",
+    section: "Topic 2(ii)", questionRef: "2019 OL Topic 2(ii) Q(b)",
+    stem: "(a) Why did Alexander decide to adopt Persian dress and customs?",
+    questionText: "Describe the reactions of the Macedonians to this development.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The Macedonians reacted badly to this development. The obvious example is the episode of proskynesis and the speech of Callisthenes urging Alexander not to get his men to bow down and reminding him that he was a man, not a god. The Macedonians approve of Callisthenes’ speech and will not accept proskynesis. Candidates could also mention Cleitus objecting to his being compared to the great heroes and trying to behave like a god when he is just a man. The other major objection is expressed at the mutiny at Opis where the men are furious at being sent home, at the appointment of the epigonoi (the successors), and especially at how he seems to favour the Persians over them, treating them as kin.\n\nTwo points. (15, 15.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t2iiia", topicId: "classical-studies-legacy-2", conceptId: "account-violent-quarrel-led-death-cleitus",
+    section: "Topic 2(iii)", questionRef: "2019 OL Topic 2(iii) Q(a)",
+    stem: "In 328 BC Alexander killed Cleitus, one of his senior officers.",
+    questionText: "Give an account of the violent quarrel which led to the death of Cleitus.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The events began at a party where there was too much drink consumed by everyone. But even before this, Arrian tells us that Cleitus deplored Alexander’s increasingly oriental style of leadership. General flattery was going on and Alexander was being compared to a god. Cleitus couldn’t stand this. He talked about Philip and how his achievements were much greater than Alexander’s. Cleitus complained about the access the Persians had to the king, but that the only happy Macedonians were the dead. He raised his hand and reminded Alexander that he had saved his life at the Granicus. Alexander called out for him to be captured but no one acted and he ran him through with a spear. Arrian has it that Cleitus was removed from the scene, but came back in, taunting Alexander.\n\nA coherent account. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t2iiib", topicId: "classical-studies-legacy-2", conceptId: "opinion-alexander-part-episode",
+    section: "Topic 2(iii)", questionRef: "2019 OL Topic 2(iii) Q(b)",
+    stem: "In 328 BC Alexander killed Cleitus, one of his senior officers.",
+    questionText: "What is your opinion of Alexander’s part in this episode? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may argue that Alexander’s actions were provoked by Cleitus. On the other hand they may suggest that nothing could excuse the drunken murder of an old friend, even if he was being disrespectful and insulting. Cleitus was the brother of Alexander’s nanny and he had saved Alexander’s life at the battle of Granicus. It is a blight on Alexander’s kingship that he allowed himself to get so out of control as to do this. His own grief afterwards is evidence of his guilt.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t2iva", topicId: "classical-studies-legacy-2", conceptId: "alexander-tricked-indian-king-porus-succeeded",
+    section: "Topic 2(iv)", questionRef: "2019 OL Topic 2(iv) Q(a)",
+    questionText: "Describe how Alexander tricked the Indian king, Porus, and succeeded in crossing the River Hydaspes in 326 BC.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may describe the location of the camp; the ploys used to keep Porus guessing and awake at night by getting his men to go up and down the bank of the river making noise; monsoon season; the bringing of boats from the Indus; the splitting of the army into three; the instruction to Craterus to remain back at the camp with much of the cavalry because of the elephants; Meleager at the halfway point; The point on the river at which he chose to cross where there was a bend in the Hydaspes and woodland and an island afforded him a screen. Alexander and the picked troops crossed the river with some difficulty due to the weather conditions and the mistake about the islands. The belated arrival of Porus’s son with a small army and his failure to tackle Alexander as he landed on the river bank was another factor in Alexander’s success here.\n\nA coherent description. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t2ivb", topicId: "classical-studies-legacy-2", conceptId: "did-learn-character-alexander-his-behaviour",
+    section: "Topic 2(iv)", questionRef: "2019 OL Topic 2(iv) Q(b)",
+    questionText: "What did you learn about the character of Alexander from his behaviour during and after the Battle of the Hydaspes?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The main indicators of the character of Alexander here are his determination to get across the river during the monsoon season and in a terrible storm; the lengths to which he went to get the ships over from the Indus; the cleverness of the ploy to fool Porus; his tactics to defeat the elephants; the dignity and generosity with which he treats Porus after the battle.\n\nTwo points. (8, 7.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t3ia", topicId: "classical-studies-legacy-3", conceptId: "reading-plutarch-life-caesar-qualities-admire",
+    section: "Topic 3(i)", questionRef: "2019 OL Topic 3(i) Q(a)",
+    questionText: "From your reading of Plutarch’s Life of Caesar, what are the qualities that you admire in Caesar? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Qualities which candidates might choose could include his bravery; his championing of the popular cause; his generosity; his great relationship with his soldiers; his willingness to take risks, his capacity to show mercy and his efficiency. Candidates should be able to show examples of whichever qualities they choose from the text.\n\nTwo points. (15, 15.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t3ib", topicId: "classical-studies-legacy-3", conceptId: "qualities-dislike-caesar",
+    section: "Topic 3(i)", questionRef: "2019 OL Topic 3(i) Q(b)",
+    stem: "(a) From your reading of Plutarch’s Life of Caesar, what are the qualities that you admire in Caesar? Explain your answer.",
+    questionText: "What are the qualities that you dislike about Caesar? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Common choices will probably include his extreme ambition; his ruthlessness, even cruelty; his deviousness; his over-reaching for power. Candidates should refer to a few examples of his behaviour to illustrate their answer.\n\nTwo points. (10, 10) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t3iia", topicId: "classical-studies-legacy-3", conceptId: "account-battle-pharsalus-pompey-defeated-julius",
+    section: "Topic 3(ii)", questionRef: "2019 OL Topic 3(ii) Q(a)",
+    questionText: "Give an account of the Battle of Pharsalus in which Pompey was defeated by Julius Caesar.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The Battle of Pharsalus was the decisive battle between Caesar and Pompey in Greece. Already Pompey had lost ground by failing to follow up his victory at Dyrrhachium. Even before the battle began, Caesar had pre-empted Pompey by moving contingents of cavalry round to counter his troops. Crucially, Pompey decided to order his men not to charge forward but to stand still and receive the enemy’s advance. Initially, the battle was evenly poised but Pompey was slow in using his cavalry to encircle Caesar’s left flank. It was then that Caesar threw his reserve cohorts of 3,000 men at the enemy cavalry. This infantry aimed their javelins at the faces of the horsemen who, in their inexperience, panicked and fled. Caesar’s men then turned in on Pompey’s infantry, while his tenth legion attacked from the front. Pompey saw what was happening, he left the battle in a daze, abandoning his men to their fate.\n\nA coherent account. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t3iib", topicId: "classical-studies-legacy-3", conceptId: "pompey-met-his-death-egypt-soon",
+    section: "Topic 3(ii)", questionRef: "2019 OL Topic 3(ii) Q(b)",
+    questionText: "Describe how Pompey met his death in Egypt soon after the Battle of Pharsalus.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "After the disastrous battle of Pharsalus, Pompey fled with a few followers to Egypt, in the hope of finding sanctuary there. But as his boat arrived near the shore, it became obvious that he was not going to receive a great welcome. He was brought to shore in a rowing boat where Ptolemy had him killed by Achillas, Septimius and Salvius. He was beheaded and his body was left on the shore where it was buried by an old soldier of his, Philip. His head was sent to Caesar.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t3iiia", topicId: "classical-studies-legacy-3", conceptId: "brief-account-conspiracy-catiline",
+    section: "Topic 3(iii)", questionRef: "2019 OL Topic 3(iii) Q(a)",
+    questionText: "Give a brief account of the conspiracy of Catiline.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 40,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The Catiline Conspiracy was Catiline’s plan to kill the consuls and to take over Rome. He had dramatic plans for solving the debt crisis in Rome and rallied many plebeians to his side along with several disaffected patricians. He was condemned in front of the senate by Cicero and fled to Etruria to join his forces. The envoys of the Allobroges now arrived in Rome and were contacted by the conspirators whom they betrayed to the Senate. Cicero rounded up and killed the leaders (despite protests by Julius Caesar). Catiline was denounced and led a small army which was defeated at Pistoria where he fought very bravely himself.\n\nA coherent account. (14, 13, 13.) (40 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t3iiib", topicId: "classical-studies-legacy-3", conceptId: "sallust-kind-man-catiline",
+    section: "Topic 3(iii)", questionRef: "2019 OL Topic 3(iii) Q(b)",
+    questionText: "According to Sallust what kind of man was Catiline?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "According to Sallust, Catiline was very intelligent, but flawed. He had great personal bravery, but also a cruel streak. He was very arrogant. Sallust portrays him as talented but depraved, reckless and cunning. He paints a picture of a generous but dishonest man. Catiline’s followers, based on the relevant Sallust extract, included criminals, bankrupts, idlers, and those who longed for war to change their situation. He was filled with ambition. His courage and his determination to fight to the bitter end are notable too. Overall he is depicted as dangerous and immoral.\n\nOne point. (10.) (10 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t3iva", topicId: "classical-studies-legacy-3", conceptId: "favourite-poem-catullus-course-like",
+    section: "Topic 3(iv)", questionRef: "2019 OL Topic 3(iv) Q(a)",
+    questionText: "Which is your favourite poem by Catullus on the course? Explain why you like it.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may choose any poem as long as they show familiarity with the poem and can refer to it as well as giving at least one good reason for their choice.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t3ivb", topicId: "classical-studies-legacy-3", conceptId: "reading-poems-catullus-course-did-find",
+    section: "Topic 3(iv)", questionRef: "2019 OL Topic 3(iv) Q(b)",
+    questionText: "From reading the poems by Catullus on your course, did you find him a likeable person? Give reasons for your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates will probably find him likeable. Points they could make might include: he is very open about his emotions, both negative and positive and he wears his heart on his sleeve; he is deeply empathetic with others, especially his friends and his brother and shows a great capacity for sympathy; he comes across as very genuine, even when he is overwhelming in his feelings towards Lesbia, he is always sincere. Candidates who do not find him likeable might mention his complete obsession with love, to the extent that it is almost an addiction with him; some might find him overly emotional.\n\nThree reasons. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t4ia", topicId: "classical-studies-legacy-4", conceptId: "role-played-livia-during-reign-her",
+    section: "Topic 4(i)", questionRef: "2019 OL Topic 4(i) Q(a)",
+    questionText: "Describe the role played by Livia during the reign of her husband Augustus.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Augustus divorced his first wife and married the pregnant and recently divorced Livia. She had great influence over him. Her two sons were Drusus and Tiberius. Livia and Augustus created a very traditional domestic life which was favoured by the Romans as unpretentious and simple. He is known to have had numerous affairs but we don’t know how she felt about that. She wore simple clothes and little jewellery. She even wove some of Augustus’s clothes herself. On Augustus’ death she inherited one-third of his estate and the title ‘Augusta’. She had Augustus “firmly under control”. Tacitus even implies she might have been involved in the death of Augustus, possibly poisoning him with figs.\n\nThree elements of her role. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t4ib", topicId: "classical-studies-legacy-4", conceptId: "her-relationship-her-son-tiberius",
+    section: "Topic 4(i)", questionRef: "2019 OL Topic 4(i) Q(b)",
+    stem: "(a) Describe the role played by Livia during the reign of her husband Augustus.",
+    questionText: "Briefly describe her relationship with her son Tiberius.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "When her son Tiberius went away, Livia tried to persuade Augustus to let him return from Rhodes. She also worked successfully to have her son adopted by Augustus. Relations between mother and son, which seemed to be cordial early on in his reign, deteriorated and remained very poor right up to the time of her death, possibly because she was too domineering. He didn’t even return from Capri for her funeral.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t4ii", topicId: "classical-studies-legacy-4", conceptId: "write-notes-julia-augustus-daughter-sejanus",
+    section: "Topic 4(ii)", questionRef: "2019 OL Topic 4(ii)",
+    questionText: "Write notes on any two of the following: Julia (Augustus’s daughter); Sejanus (Praetorian Prefect); Germanicus (nephew of Tiberius).",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 50,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Julia was the daughter of Augustus and his first wife Scribonia. She was married off to Augustus’s general Marcus Agrippa, many years her senior after her first husband, Marcellus had died. She bore Agrippa five children. When Agrippa died, Julia was married to Livia’s son, Tiberius who was forced to divorce his wife. The marriage was not a success. Julia led a wild social life, with a lot of partying and lovers. She was seen drunk in public and among her lovers was Mark Anthony’s son by his first wife. In 2 BC the gossip was getting so out of hand that Augustus could not ignore it. He decided to make an example of her to all of the women of Rome. She was exiled. No men were ever allowed to visit her and she was under constant guard. She was never allowed to return to Rome. Augustus’s treatment of Julia is described as cruel and unnatural because her punishment was very harsh. However, she did very much go against his principles and he felt that his attempt to restore moral standards in the city would be weakened if he didn’t make an example of her.\n\nThree points. (9, 8, 8.) (25 marks)\n\nSejanus was prefect of the Praetorian Guard. He was an ambitious manipulator of Tiberius and made himself indispensable to him. He seduced Livilla and arranged the death of Drusus and Agrippina and two of her sons by turning Tiberius against them. He saved Tiberius’ life and was trusted by him utterly till the truth came out about his plotting. Consequently Tiberius had Sejanus and his followers executed.\n\nThree points. (9, 8, 8.) (25 marks)\n\nGermanicus campaigned in Germany where he did not have great success and was recalled by Tiberius. He then became the man in charge of the Eastern Empire, conferred on him by Tiberius. He ill-advisedly visited Egypt (unauthorised). He clashed with Piso, governor of Syria; he ordered Piso out of Syria and shortly after he died in mysterious circumstances in Syria. He was married to Agrippina.\n\nThree points. (9, 8, 8.) (25 marks) Any two of the above. (50 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t4iiia", topicId: "classical-studies-legacy-4", conceptId: "games-entertainments-augustus-provided-people-rome",
+    section: "Topic 4(iii)", questionRef: "2019 OL Topic 4(iii) Q(a)",
+    questionText: "Describe the games and entertainments Augustus provided for the people of Rome.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Augustus surpassed all others in his provision of games and entertainments. He records himself that he put on 4 sets of games for the people of Rome on his own account and 23 sets for other magistrates who could not afford to do so. He put on all sorts of performances in the streets and at various venues all over the city in different languages including plays but also beast fights and wrestling matches, and even a naval battle. He put on chariot races and foot races with excellent competitors and his own favourite was the staging of the Trojan games with boys of different ages taking part. He also displayed exotic animals such as huge snakes, a rhinoceros and a tiger for public entertainment. He sorted out the confused seating arrangements at the games so it was less chaotic and he even increased the number of soldiers around the city while games were on to prevent burglary and looting.\n\nA coherent description. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t4iiib", topicId: "classical-studies-legacy-4", conceptId: "opinion-did-augustus-regard-provision-public",
+    section: "Topic 4(iii)", questionRef: "2019 OL Topic 4(iii) Q(b)",
+    questionText: "In your opinion why did Augustus regard the provision of public entertainment as so important?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The reason that Augustus thought the provision of games was so important was that they were a sure way to gain popularity with the people and they brought him great prestige as well. He also felt that showing people excellence was a good influence on them and good for the spirit of nobility in the youths who took part in athletic events. He also really enjoyed them himself, especially the wrestling.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t4iva", topicId: "classical-studies-legacy-4", conceptId: "account-lifestyle-emperor-tiberius-island-capri",
+    section: "Topic 4(iv)", questionRef: "2019 OL Topic 4(iv) Q(a)",
+    questionText: "Give an account of the lifestyle of the Emperor Tiberius on the island of Capri.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Suetonius’ account depicts Tiberius as engaging in the most depraved and vicious actions on Capri. He says that Tiberius let affairs of state slide. He engaged in secret orgies, vicious passions and idle malevolent thoughts. His lusts were criminal and he lived like an oriental tyrant, drinking and feasting excessively. Freeborn children were victims of his lust as he was fascinated by innocence and youth. Slaves procured and even sometimes kidnapped his victims and he invented new vices. He had rooms done up with indecent images and indecent manuals. He had boys and girls dressed as pans and nymphs around his grounds in grottoes of debauchery. He listened to many false accusations coming from Sejanus in Rome and many were punished on his command.\n\nA coherent account. (9, 9, 8.) (25 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t4ivb", topicId: "classical-studies-legacy-4", conceptId: "roman-people-delighted-news-his-death",
+    section: "Topic 4(iv)", questionRef: "2019 OL Topic 4(iv) Q(b)",
+    stem: "(a) Give an account of the lifestyle of the Emperor Tiberius on the island of Capri.",
+    questionText: "Why were the Roman people so delighted at the news of his death?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "There such joy in Rome at death of Tiberius because he was immensely unpopular. His personality was gloomy and unattractive, people did not relate to him. He had a very mean streak which meant that he did not court popularity by putting on games and entertainments. The main episodes which contributed to his unpopularity are dreadful treatment of Germanicus and his family; the rise and fall of Sejanus and the Treason Trials which practically amounted to a reign of terror, even forcing many aristocratic Romans into suicide. His behaviour in Capri is described as depraved and vicious. He has a deplorable record in his treatment of former friends and colleagues. The obvious example here is Sejanus whose former associates were executed in a “frenzy of bloodshed”. Sextus Vistilius, Considius Proculus and Sextus Marius could be mentioned here and the old lady Vitia. His approach towards the accused was grim and terrifying and he freely allowed the “delatores” or informers to bring accusations out of personal spite.\n\nTwo points (13, 12.) (25 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5ia", topicId: "classical-studies-legacy-5", conceptId: "meeting-between-medea-king-aegeus-euripides",
+    section: "Topic 5(i)", questionRef: "2019 OL Topic 5(i) Q(a)",
+    questionText: "Describe the meeting between Medea and King Aegeus in Euripides’ play Medea.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Medea has been informed by Creon that she and her children must leave the city by the next day. By chance, Aegeus, King of Athens is travelling through Corinth on his way back from consulting the Oracle of Apollo at Delphi. He meets Medea who finds out that he is anxious to have a child and has consulted Apollo about this problem. He notices that Medea looks pale and she explains her predicament. He is shocked that this should have happened to her and when she asks for refuge in Athens, (promising him help with his fertility), he agrees. He says she must make her own way there though, as he does not want to fall out with the royal house of Corinth. Medea talks him into taking a solemn oath to give her sanctuary.\n\nA coherent description. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5ib", topicId: "classical-studies-legacy-5", conceptId: "scene-important-plot-play",
+    section: "Topic 5(i)", questionRef: "2019 OL Topic 5(i) Q(b)",
+    stem: "(a) Describe the meeting between Medea and King Aegeus in Euripides’ play Medea.",
+    questionText: "Why is this scene so important to the plot of the play?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "She secures a safe haven in Athens by capitalizing on Aegeus’ predicament. Now she can carry out her revenge secure in the knowledge that she has a place of refuge to which she can flee.\n\nOne point. (10.) (10 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5ic", topicId: "classical-studies-legacy-5", conceptId: "does-scene-reveal-medea-character",
+    section: "Topic 5(i)", questionRef: "2019 OL Topic 5(i) Q(c)",
+    stem: "(a) Describe the meeting between Medea and King Aegeus in Euripides’ play Medea.",
+    questionText: "What does this scene reveal about Medea’s character?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Here we see Medea at her most clever and manipulative. She is thinking ahead and uses Aegeus’s desire to have a child to help her own situation. By making him swear an oath, he won’t be able to go back on his word so she will be safe. Her devious and controlling nature is clear.\n\nOne point. (10.) (10 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5iia", topicId: "classical-studies-legacy-5", conceptId: "sophocles-play-oedipus-king-does-oedipus-t5iia",
+    section: "Topic 5(ii)", questionRef: "2019 OL Topic 5(ii) Q(a)",
+    questionText: "In Sophocles’ play Oedipus the King, how does Oedipus react when he finds out the terrible truth about himself?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "At first Oedipus doesn’t seem able to take in what has happened. He can’t believe that Jocasta has handed over her own child, but then it gradually dawns on him that he is that child. He calls himself cursed and runs into the palace. From the messenger we hear that he rushed, like a mad beast, calling for a sword (presumably to kill Jocasta), but he finds her dead by her own hand, hanging over their bed. He gently cut her down and laid her on the bed and then ripped off her brooches and used them to gouge out his own eyes. Then he came out to speak to the people of Thebes.\n\nThree elements of his reaction. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5iib", topicId: "classical-studies-legacy-5", conceptId: "reason-does-oedipus-not-committing-suicide",
+    section: "Topic 5(ii)", questionRef: "2019 OL Topic 5(ii) Q(b)",
+    stem: "(a) In Sophocles’ play Oedipus the King, how does Oedipus react when he finds out the terrible truth about himself?",
+    questionText: "What reason does Oedipus give for not committing suicide when he learns the terrible truth?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Oedipus says that he has committed crimes too huge for hanging. He says that death would not have helped in that he would have had to go to the underworld and see his father and mother there, a meeting which could not face.\n\nOne point. (10.) (10 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5iic", topicId: "classical-studies-legacy-5", conceptId: "favours-oedipus-asks-creon-end-play",
+    section: "Topic 5(ii)", questionRef: "2019 OL Topic 5(ii) Q(c)",
+    stem: "(a) In Sophocles’ play Oedipus the King, how does Oedipus react when he finds out the terrible truth about himself?",
+    questionText: "Identify one of the favours Oedipus asks of Creon at the end of the play.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "Oedipus first asks Creon if he will exile him; he asks if he can have a last meeting with his daughters; The very last favour he asks is that Creon would give him his hand as confirmation that he will take care of his daughters", marks: null, group: {"claimMax":1,"perOption":10,"options":["Oedipus first asks Creon if he will exile him","he asks if he can have a last meeting with his daughters","The very last favour he asks is that Creon would give him his hand as confirmation that he will take care of his daughters"]} },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5iiia", topicId: "classical-studies-legacy-5", conceptId: "euripides-play-medea-medea-gets-her",
+    section: "Topic 5(iii)", questionRef: "2019 OL Topic 5(iii) Q(a)",
+    questionText: "In Euripides’ play Medea, describe how Medea gets her revenge on her husband, Jason.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Initially it seems that Medea is going to murder Jason and his new wife, but she moves on to another plan. She decides that the best way to hurt him is to kill everyone close to him. She starts by tricking Jason into thinking that she has repented and getting him to ask Glauce to let the boys stay in Corinth. The boys bring her gifts of the poisoned dress and the diadem. When Glauce puts on these beautiful gifts, the poison in the dress starts to eat away at her skin and the diadem burns into her skull and she dies a gruesome death. As everyone stands back in horror, her father, Creon, enters and embraces her disfigured corpse, becomes infused with the poison and also dies horribly. When Jason hears of this terrible deed, he rushes to protect the children from any reprisal of the angered Corinthians, but by now Medea has killed the children. Thus, everyone close to him is dead and his family line is wiped out completely. Medea completes her revenge by not even allowing him to touch or bury the bodies of his children. She says that her own loss was a fair price to take away his smile.\n\nA coherent description of her revenge. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5iiib", topicId: "classical-studies-legacy-5", conceptId: "opinion-medea-justified-her-actions",
+    section: "Topic 5(iii)", questionRef: "2019 OL Topic 5(iii) Q(b)",
+    stem: "(a) In Euripides’ play Medea, describe how Medea gets her revenge on her husband, Jason.",
+    questionText: "In your opinion, was Medea justified in her actions?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may agree or disagree with this. If in agreement they may argue that Jason had sworn an oath before the gods to marry her and stay loyal and he has now broken that oath, so he deserves his fate; He treated her badly, abandoning her, despite her loyalty, for a new woman; He didn’t even care that she and his two sons were going to be exiled.\n\nIf not in agreement they may suggest that Jason had treated Medea badly and had broken an oath, but no one could deserve the terrible vengeance wreaked on him by Medea; nothing can possibly excuse the murder of innocent children, especially by their own mother; Therefore, Medea’s vengeance cannot be justified.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5iva", topicId: "classical-studies-legacy-5", conceptId: "sophocles-play-oedipus-king-does-oedipus-t5iva",
+    section: "Topic 5(iv)", questionRef: "2019 OL Topic 5(iv) Q(a)",
+    questionText: "In Sophocles’ play Oedipus the King, why does Oedipus send for the prophet Tiresias?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Creon has reported that the oracle at Delphi has stated that the cause of the plague is the presence in the city of Laius’ murderer. Oedipus has sent for the blind prophet Tiresias to try to name the killer of Laius so that he can be exiled or executed. In this way they could rid the city of the effects of the plague.\n\nOne point. (10.) (10 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5ivb", topicId: "classical-studies-legacy-5", conceptId: "account-meeting-between-oedipus-tiresias",
+    section: "Topic 5(iv)", questionRef: "2019 OL Topic 5(iv) Q(b)",
+    stem: "(a) In Sophocles’ play Oedipus the King, why does Oedipus send for the prophet Tiresias?",
+    questionText: "Give an account of the meeting between Oedipus and Tiresias.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Tiresias is slow to arrive and Oedipus is impatient. Even when he does arrive, he seems reluctant. The prophet asks to be sent home and does not want to speak at all. At first Oedipus begs him to speak and then loses his temper when Tiresias refuses. Oedipus accuses the prophet of having a hand in the murder of Laius. Goaded by this, the prophet names Oedipus as the murderer of Laius. Outraged by this claim, Oedipus jumps to the conclusion that Tiresias and Creon are plotting to frame him for the murder of Laius and he accuses him of being a false prophet. He threatens the old man with physical violence and calls him a fraud. The king points out that Tiresias failed to solve the riddle of the Sphinx, boasting how he solved it himself. Tiresias finally leaves with a dire warning to Oedipus about his identity. He gives some information to Oedipus, but not all. He says that he is not who he thinks he is and that he should find out who his parents really are. The prophet says that he lives steeped in guilt with his family, mired in corruption and does not know the truth of his marriage. He says that one who today is rich will end up a blind beggar and that today will bring about Oedipus’s “birth and destruction”.\n\nA coherent account. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t5ivc", topicId: "classical-studies-legacy-5", conceptId: "does-meeting-tell-character-oedipus",
+    section: "Topic 5(iv)", questionRef: "2019 OL Topic 5(iv) Q(c)",
+    stem: "(a) In Sophocles’ play Oedipus the King, why does Oedipus send for the prophet Tiresias?\n\n(b) Give an account of the meeting between Oedipus and Tiresias.",
+    questionText: "What does this meeting tell you about the character of Oedipus?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Here we see Oedipus’s decisiveness and authority. He is ahead of everyone in trying to sort out the problem. But we also see that he is impatient and has a very hot temper. He gets very angry with Tiresias and threatens him, insulting him and accusing him of being a liar. He jumps to conclusions in an irrational way. He is boastful and cruel.\n\nOne point. (10.) (10 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6ia", topicId: "classical-studies-legacy-6", conceptId: "virgil-aeneid-who-laocoon",
+    section: "Topic 6(i)", questionRef: "2019 OL Topic 6(i) Q(a)",
+    questionText: "In Virgil’s Aeneid who was Laocoon?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Laocoon was a high priest of Neptune in Troy.", marks: 10 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6ib", topicId: "classical-studies-legacy-6", conceptId: "advice-did-laocoon-trojans-wooden-horse",
+    section: "Topic 6(i)", questionRef: "2019 OL Topic 6(i) Q(b)",
+    stem: "(a) In Virgil’s Aeneid who was Laocoon?",
+    questionText: "What advice did Laocoon give to the Trojans about the Wooden Horse?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "He runs down to the horse and throws a spear at it, telling the Trojans that they are mad to consider bringing it in to the city. He asks them: “Do you think that a Greek could offer a gift without treachery in it?” Later he asserts: “Whatever it proves to be, I still fear the Greeks, even when bearing gift.”\n\nTwo points. (8, 7.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6ic", topicId: "classical-studies-legacy-6", conceptId: "laocoon-death",
+    section: "Topic 6(i)", questionRef: "2019 OL Topic 6(i) Q(c)",
+    stem: "(a) In Virgil’s Aeneid who was Laocoon?",
+    questionText: "Describe Laocoon’s death.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Laocoon, with his two young sons, is targeted by two horrific serpents which arrive in from the sea. They proceed to tear Laocoon and the two boys limb from limb in front of all the Trojans, sliding back under the statue of Athene when they are finished.\n\nA coherent description. (13, 12.) (25 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6iia", topicId: "classical-studies-legacy-6", conceptId: "homer-odyssey-did-penelope-delay-marriage",
+    section: "Topic 6(ii)", questionRef: "2019 OL Topic 6(ii) Q(a)",
+    questionText: "In Homer’s Odyssey how did Penelope delay marriage with the Suitors?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Penelope delays marriage to one of the Suitors by saying that she is weaving a shroud for Laertes, her old father-in-law. She weaves during the day and unravels the weaving at night so it goes on. Eventually a disloyal servant girl tells the Suitors of her trick.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6iib", topicId: "classical-studies-legacy-6", conceptId: "does-penelope-test-odysseus-when-reunited",
+    section: "Topic 6(ii)", questionRef: "2019 OL Topic 6(ii) Q(b)",
+    stem: "(a) In Homer’s Odyssey how did Penelope delay marriage with the Suitors?",
+    questionText: "How does Penelope test Odysseus when they are reunited?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Penelope greets Odysseus very coldly at their reunion, as she thinks that it might be a trick and that this might not be him at all. She is rebuked by Telemachus for her coldness, but does not relent. Eventually when Odysseus gets angry, she orders their marriage bed to be removed from the room. Odysseus points out that this cannot be done, as one of the bedposts is an olive tree, rooted in the ground. This tells her that it must be Odysseus indeed, as no one else would know that detail. She now embraces him warmly, sure of his identity.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6iic", topicId: "classical-studies-legacy-6", conceptId: "did-admire-penelope",
+    section: "Topic 6(ii)", questionRef: "2019 OL Topic 6(ii) Q(c)",
+    stem: "(a) In Homer’s Odyssey how did Penelope delay marriage with the Suitors?",
+    questionText: "Did you admire Penelope? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates will probably admire her. Some reasons might include: her loyalty; her ingenuity; her devotion to her husband and son; her grace under pressure; her hospitality and kindness to strangers; her willingness to rebuke the Suitors for their treatment of the beggar. If they do not admire her, reasons might include: her over protectiveness towards Telemachus; her passive acceptance of his rudeness; the fact that she does not really stand up against the Suitors.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6iiia", topicId: "classical-studies-legacy-6", conceptId: "account-odysseus-encounter-cyclops-homer-odyssey",
+    section: "Topic 6(iii)", questionRef: "2019 OL Topic 6(iii) Q(a)",
+    questionText: "Give an account of Odysseus’ encounter with the Cyclops in Homer’s Odyssey.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "When they arrive on a luxuriant island close to the land of Cyclopes, Odysseus insists that they explore and they find the cave of Polyphemus. Having discovered a cave, the men want to plunder what they can of the great stores of food but Odysseus wants to stay in the hope of receiving rich gifts. When Polyphemus arrives with his flock of sheep, he closes over the entrance to the cave with a mighty boulder. On being discovered and questioned by the giant, Odysseus has the foresight to tell him that his name is “Nobody”. Polyphemus proceeds to dash the heads of some of the men against the wall and devour them. Odysseus thinks of a plan and he gives him a gift of very strong wine, getting the Cyclops drunk. Then, he and his men sharpen an olive branch, burn it and blind Polyphemus. Polyphemus in answer to the neighbouring Cyclopes tells them that “Nobody” is hurting him. In the morning, he has to let out his sheep and the men escape, tied under the bellies of the sheep. As they get away on the ship, Odysseus calls out his name to the Cyclops which almost results in their deaths.\n\nA coherent account. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6iiib", topicId: "classical-studies-legacy-6", conceptId: "agree-episode-shows-odysseus-true-hero",
+    section: "Topic 6(iii)", questionRef: "2019 OL Topic 6(iii) Q(b)",
+    stem: "(a) Give an account of Odysseus’ encounter with the Cyclops in Homer’s Odyssey.",
+    questionText: "Do you agree that this episode shows Odysseus as a true hero? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates will probably agree that he is a true hero here, although they might point out that it was his own rashness and greed for gifts that caused them to end up locked in the cave and several men were lost. His heroic traits here include: his forethought in calling himself “Nobody” which meant that the other Cyclops didn’t come to help Polyphemus when he was blinded; his cleverness in thinking of a way that they could escape from the cave, even though the boulder was too big to shift. His resourcefulness in thinking of the brilliant plan of getting Polyphemus drunk and then blinding him with the olive stake so that they would have that advantage and finally the smartness of the escape, hanging on to the underbelly of the sheep. All of these mark out the bravery and cleverness of the hero. Candidates may also point out that he stupidly calls out his name to the Cyclops at the end and nearly gets them all killed as they are escaping.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6iva", topicId: "classical-studies-legacy-6", conceptId: "virgil-aeneid-must-aeneas-before-enter",
+    section: "Topic 6(iv)", questionRef: "2019 OL Topic 6(iv) Q(a)",
+    questionText: "In Virgil’s Aeneid what must Aeneas do before he can enter the Underworld?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Before he enters the Underworld, Aeneas must pick the golden bough off a tree in the middle of the forest. He is guided here by two doves sent by his mother, Venus.", marks: 10 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6ivb", topicId: "classical-studies-legacy-6", conceptId: "happens-when-aeneas-meets-dido-underworld",
+    section: "Topic 6(iv)", questionRef: "2019 OL Topic 6(iv) Q(b)",
+    stem: "(a) In Virgil’s Aeneid what must Aeneas do before he can enter the Underworld?",
+    questionText: "Describe what happens when Aeneas meets Dido in the Underworld.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Aeneas first thinks that he sees Dido in the gloom, like a glimpse of a new moon through the clouds. He then realizes that it is indeed Dido and goes forward to speak to her. But she remains cold as marble and will not speak to him at all. He is horrified that the rumour he heard was true, and above all that he was responsible for her suicide. He pleads with her and says that he did love her, but that he had no choice but to leave as he was called on by the gods. But she turns away towards Sychaeus and will not engage with him.\n\nA coherent description. (13, 12.) (25 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t6ivc", topicId: "classical-studies-legacy-6", conceptId: "does-his-father-anchises-tell-aeneas",
+    section: "Topic 6(iv)", questionRef: "2019 OL Topic 6(iv) Q(c)",
+    stem: "(a) In Virgil’s Aeneid what must Aeneas do before he can enter the Underworld?",
+    questionText: "What does his father, Anchises, tell Aeneas about the future Roman race when he meets him there?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Anchises first reveals to him his own descendants, including his son Silvius who will be born after he dies. He picks out the great Romans of the future, including Julius Caesar and Augustus and shows Aeneas how worthwhile his mission is. Most importantly he spells out to him the great destiny of the Roman race in the world. Although others may be better at poetry, astronomy and oratory, Romans are destined to impose civilization and peace on the world and are born to rule over all.\n\nTwo points. (8, 7.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t7ia", topicId: "classical-studies-legacy-7", conceptId: "his-poetry-propertius-often-tortured-jealousy",
+    section: "Topic 7(i)", questionRef: "2019 OL Topic 7(i) Q(a)",
+    questionText: "“In his poetry Propertius is often tortured by jealousy and rarely happy.” Do you agree with this statement? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates will probably say that Propertius is an unhappy and jealous lover. In Two Requests, he addresses his new love as one who is bound to hurt him. Even before he has the relationship, he knows that love will not be happy for him. From Gone to Clitumnus it is clear that he is a very possessive person and doesn’t trust his lover to be true to him. It is as if he wants to own her. This is clear in Gone as well. He is very bitter about his ex-girlfriend and the damage he feels that she has done to him. Even in the light-hearted Cupid, he says that it is appropriate for love to be shown as arrows which cause great pain. His violent approach to Cynthia in Cynthia shows us that he is a fearful man who seems to cling to his lover in a needy way and sometimes even brutally, not in a happy, well-adjusted way. Although he loves love, it does not seem to give him any ease. Evidence for this could include: His brutal attitude to Cynthia and his fear of death; his certainty that love will lead to pain for him; his bitterness towards the lover who has left him and his devastation when Cynthia is dead, and he is alone in the chilly empire of his bed.\n\nThree points. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t7ib", topicId: "classical-studies-legacy-7", conceptId: "poems-propertius-favourite-reasons",
+    section: "Topic 7(i)", questionRef: "2019 OL Topic 7(i) Q(b)",
+    questionText: "Which of the poems of Propertius is your favourite? Give reasons for your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may choose any of the poems of Propertius as long as they back up their choice with reference to the poem and with a valid reason for choosing it.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t7iia", topicId: "classical-studies-legacy-7", conceptId: "horrors-monsters-meet-underworld",
+    section: "Topic 7(ii)", questionRef: "2019 OL Topic 7(ii) Q(a)",
+    stem: "In Virgil’s Aeneid the Sibyl leads Aeneas down into the Underworld.",
+    questionText: "Describe the horrors and monsters they meet with in the Underworld.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The horrors begin as they enter the Underworld, the howling of dogs, the earth shaking and darkness descending. There are personifications of all sorts of horrors at the entrance: worries, diseases, old age, poverty and the horrific creature, Civil War, with a bloody headband, screaming in a cage. Also there are centaurs, Scylla, Briareus and other weird and horrible creatures. Later Aeneas meets other frightening monsters such as the three-headed hound, Cerberus and the Fury, Tisiphone at the gates of Tartarus. Candidates could include the horrible ferryman Charon and the miseries of the suicides and the lost souls as well as the physical description of the awful sounds, sights and smells of the place.\n\nA coherent description. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t7iib", topicId: "classical-studies-legacy-7", conceptId: "explanation-given-sibyl-souls-crowding-bank",
+    section: "Topic 7(ii)", questionRef: "2019 OL Topic 7(ii) Q(b)",
+    stem: "In Virgil’s Aeneid the Sibyl leads Aeneas down into the Underworld.",
+    questionText: "What explanation is given by the Sibyl for the souls crowding the bank of the River Styx?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "These souls are those who have not yet received a proper burial while those on Charon’s boat have been properly buried.", marks: 15 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t7iiia", topicId: "classical-studies-legacy-7", conceptId: "ovid-poem-baucis-philemon-happens-when",
+    section: "Topic 7(iii)", questionRef: "2019 OL Topic 7(iii) Q(a)",
+    questionText: "In Ovid’s poem Baucis and Philemon, describe what happens when the old couple are visited by Jupiter and Mercury.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Jupiter and Mercury were disguised as weary travelers in order to test the goodness of humans. No one welcomed them into their homes, except Baucis and Philemon, a poor and simple elderly couple. They go to a huge amount of trouble, making the travellers comfortable and serving up a wholesome, simple meal for the gods with wine to drink. Every little detail of the furnishing and the meal are described. However, the couple noticed that the flagon refilled itself miraculously, making them afraid. When they realise that the gods have visited them, they try to kill their goose, but the gods calm them down and tell them that they have done well.\n\nA coherent description. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t7iiib", topicId: "classical-studies-legacy-7", conceptId: "gods-reward-baucis-philemon-hospitality",
+    section: "Topic 7(iii)", questionRef: "2019 OL Topic 7(iii) Q(b)",
+    stem: "(a) In Ovid’s poem Baucis and Philemon, describe what happens when the old couple are visited by Jupiter and Mercury.",
+    questionText: "How do the gods reward Baucis and Philemon for their hospitality?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The gods take the old couple up the mountain nearby. There they watched the land being drowned in marshy water, their humble cottage becoming a temple. Then the gods granted their wishes and made them priests to serve in the temple and allowing them to die together. Accordingly, when they were very old the gods turn Baucis and Philomen into two entwining trees.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t7iva", topicId: "classical-studies-legacy-7", conceptId: "own-words-tell-story-bore-horace",
+    section: "Topic 7(iv)", questionRef: "2019 OL Topic 7(iv) Q(a)",
+    questionText: "In your own words, tell the story of The Bore by Horace.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "While Horace is out walking, a fellow only known by name to the poet, approaches him and walks alongside him. He tells Horace that he is an excellent writer and talks about himself a lot. Horace tries to get rid of him but with no success. He makes up all sorts of reasons why the Bore should not continue with him and eventually ends up like a “sullen donkey” when he won’t take the hint. He wishes he had a certain friend’s temper so he could just be rude and tell him to go away. When he discovers that the Bore has no one at home, he presumes that he must have killed them all by being so boring.\n\nA coherent summary. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t7ivb", topicId: "classical-studies-legacy-7", conceptId: "did-enjoy-story",
+    section: "Topic 7(iv)", questionRef: "2019 OL Topic 7(iv) Q(b)",
+    stem: "(a) In your own words, tell the story of The Bore by Horace.",
+    questionText: "Did you enjoy this story? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Any one reason for enjoying (or not enjoying) the poem is fine as long as it is based on the text. Anyone who has met someone who does not take a hint will recognize the humour in the situation described by Horace. The Bore’s refusal to take the hint is funny as is his over-inflated view of his importance. Horace’s ability to laugh at himself is amusing too, he knows he can’t be really rude enough and ends up sulking and assuming the Bore will finish him off.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8ia", topicId: "classical-studies-legacy-8", conceptId: "order-greek-architecture-these-temples-built",
+    section: "Topic 8(i)", questionRef: "2019 OL Topic 8(i) Q(a)",
+    stem: "Photograph A on Paper X shows the Temple of Hera in Paestum. Photograph B on Paper X shows the Parthenon in Athens.",
+    questionText: "In which order of Greek Architecture are these temples built?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Both temples are built in the Doric Order.", marks: 10 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph A, Photograph B",
+          "title": "Paper X — the printed images",
+          "pages": [
+                1,
+                2
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. Photograph B: http://oneonta.eu. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0869,
+                            0.3244,
+                            0.9064,
+                            0.7052
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.0869,
+                            0.093,
+                            0.8889,
+                            0.4887
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8ib", topicId: "classical-studies-legacy-8", conceptId: "features-marked-photograph",
+    section: "Topic 8(i)", questionRef: "2019 OL Topic 8(i) Q(b)",
+    stem: "Photograph A on Paper X shows the Temple of Hera in Paestum.",
+    questionText: "Identify the features marked a, b and c on Photograph A.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "a-pediment", marks: 5 },
+    { id: "r-2", kind: "point", verbatim: "b-triglyph", marks: 5 },
+    { id: "r-3", kind: "point", verbatim: "c-architrave", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph A",
+          "title": "Paper X — the printed images",
+          "pages": [
+                1
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0869,
+                            0.3244,
+                            0.9064,
+                            0.7052
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8ic", topicId: "classical-studies-legacy-8", conceptId: "ways-does-parthenon-differ-temple-hera",
+    section: "Topic 8(i)", questionRef: "2019 OL Topic 8(i) Q(c)",
+    stem: "Photograph A on Paper X shows the Temple of Hera in Paestum. Photograph B on Paper X shows the Parthenon in Athens.",
+    questionText: "In what ways does the Parthenon differ from the Temple of Hera?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The differences between the two temples include: The Temple of Hera has 6 columns along the front and back and the Parthenon has 8. There are 13 columns along the sides of the Temple of Hera and 16 along the sides of the Parthenon. The columns on the Temple of Hera are a good deal chunkier and heavier looking and closer together. The Temple of Hera has the remains of a stairway and two tiers of columns in the naos while the Parthenon’s interior is all gone. The main differences lie in the refinements of the Parthenon, including the 9:4 ratio; the inward lean of the columns; the curve built in throughout the building and the entasis on the columns. Another major difference is in the richness of the sculptural decoration on the Parthenon while the Temple of Hera is quite plain.\n\nThree points. (9, 8, 8.) (25 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph A, Photograph B",
+          "title": "Paper X — the printed images",
+          "pages": [
+                1,
+                2
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. Photograph B: http://oneonta.eu. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 1,
+                      "r": [
+                            0.0869,
+                            0.3244,
+                            0.9064,
+                            0.7052
+                      ]
+                },
+                {
+                      "p": 2,
+                      "r": [
+                            0.0869,
+                            0.093,
+                            0.8889,
+                            0.4887
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8iia", topicId: "classical-studies-legacy-8", conceptId: "female-figure-relief",
+    section: "Topic 8(ii)", questionRef: "2019 OL Topic 8(ii) Q(a)",
+    stem: "Photograph C on Paper X shows a votive relief.",
+    questionText: "Identify the female figure in this relief.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "This is the figure of the goddess Athena.", marks: 10 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph C",
+          "title": "Paper X — the printed images",
+          "pages": [
+                3
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.8522,
+                            0.6722
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8iib", topicId: "classical-studies-legacy-8", conceptId: "meant-relief-sculpture",
+    section: "Topic 8(ii)", questionRef: "2019 OL Topic 8(ii) Q(b)",
+    stem: "Photograph C on Paper X shows a votive relief.",
+    questionText: "Explain what is meant by “relief sculpture”.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 15,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "A relief sculpture is a sculpture which is not free-standing. It stands out from the background, but is still attached to it.", marks: 15 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph C",
+          "title": "Paper X — the printed images",
+          "pages": [
+                3
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.8522,
+                            0.6722
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8iic", topicId: "classical-studies-legacy-8", conceptId: "photograph-paper-shows-votive-relief-sculpture",
+    section: "Topic 8(ii)", questionRef: "2019 OL Topic 8(ii) Q(c)",
+    stem: "Photograph C on Paper X shows a votive relief.",
+    questionText: "What might this sculpture have been used for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It would have been used as a votive (offering to a god) or as a stele or gravestone.", marks: 10 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph C",
+          "title": "Paper X — the printed images",
+          "pages": [
+                3
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.8522,
+                            0.6722
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8iid", topicId: "classical-studies-legacy-8", conceptId: "opinion-attractive-sculpture",
+    section: "Topic 8(ii)", questionRef: "2019 OL Topic 8(ii) Q(d)",
+    stem: "Photograph C on Paper X shows a votive relief.",
+    questionText: "In your opinion what is attractive about this sculpture?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "It is very majestic and simple. The drapery of the goddess’s chiton falls very elegantly and her stance is quite realistic, with one hand on a hip and the other up to her face as a sign of grief. Her left hand is beautifully observed and there is fine detail on her hair and helmet. A very nice shape is created by the leaning figure and the spear, leaning in the opposite direction.\n\nTwo points. (13, 12.) (25 marks)", marks: null, contextNote: "The paper prints 15 marks for this part; the marking scheme prints 25." },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph C",
+          "title": "Paper X — the printed images",
+          "pages": [
+                3
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 3,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.8522,
+                            0.6722
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8iiia", topicId: "classical-studies-legacy-8", conceptId: "photograph-paper-shows-kore-sculpture-used",
+    section: "Topic 8(iii)", questionRef: "2019 OL Topic 8(iii) Q(a)",
+    stem: "Photograph D on Paper X shows a Kore.",
+    questionText: "What might this sculpture have been used for?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "A grave marker or a votive offering to a god.", marks: 10 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph D",
+          "title": "Paper X — the printed images",
+          "pages": [
+                4
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.6762,
+                            0.8379
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8iiib", topicId: "classical-studies-legacy-8", conceptId: "period-greek-art-does-sculpture-belong",
+    section: "Topic 8(iii)", questionRef: "2019 OL Topic 8(iii) Q(b)",
+    stem: "Photograph D on Paper X shows a Kore.",
+    questionText: "To which period of Greek Art does this sculpture belong?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "It belongs to the early archaic era (660-580 BC).", marks: 10 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph D",
+          "title": "Paper X — the printed images",
+          "pages": [
+                4
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.6762,
+                            0.8379
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8iiic", topicId: "classical-studies-legacy-8", conceptId: "ways-sculpture-typical-its-period",
+    section: "Topic 8(iii)", questionRef: "2019 OL Topic 8(iii) Q(c)",
+    stem: "Photograph D on Paper X shows a Kore.",
+    questionText: "In what ways is this sculpture typical of its period?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The features of the sculpture typical of its era are: a very stylized, formal and stiff stance. The pose is frontal and she is quite geometric in shape. Her head, feet and hand are out of proportion to the rest of her body. She has an archaic smile, typical of the period and her eye and brow are very cartoonish and flat. Her pose is very still and her drapery is not completely realistic. She does have a recognizable female shape, but it is very simple and her skirt falls in a way that does not suggest any legs underneath. The pattern on her skirt is also geometrical with no suggestion of a body beneath the garment. Her hand is large and stylized as are her squared off toes. Her hair is highly stylized and patterned rather than natural, indicated by a series of squares.\n\nThree points. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph D",
+          "title": "Paper X — the printed images",
+          "pages": [
+                4
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 4,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.6762,
+                            0.8379
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8iva", topicId: "classical-studies-legacy-8", conceptId: "photograph-paper-shows-famous-greek-sculpture",
+    section: "Topic 8(iv)", questionRef: "2019 OL Topic 8(iv) Q(a)",
+    stem: "Photograph E on Paper X shows a famous Greek sculpture.",
+    questionText: "Describe what is happening in this sculpture.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "In this sculpture, a Gaul is slaying himself and supporting the body of his wife whom he has just killed. He is doing this to avoid being killed or taken by the Attalids.\n\nA brief description. (8, 7.) (15 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph E",
+          "title": "Paper X — the printed images",
+          "pages": [
+                5
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.8083,
+                            0.7958
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8ivb", topicId: "classical-studies-legacy-8", conceptId: "sculpture-typical-hellenistic-period",
+    section: "Topic 8(iv)", questionRef: "2019 OL Topic 8(iv) Q(b)",
+    stem: "Photograph E on Paper X shows a famous Greek sculpture.",
+    questionText: "How is this sculpture typical of the Hellenistic Period?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "This sculpture is very typical of the Hellenistic age. Above all, the drama, movement and intensity of the figures are very Hellenistic. The subject matter is very emotional which is a hallmark of this period. The dramatic contrast between the strength and vigour of the Gaul and the heavy lifelessness of his wife make for extreme contrast and movement which is typical of the Pergamene style. The detailed sculpture of the muscles and deep carving of the hair is also typical of the very expressive style of the period.\n\nTwo points. (13, 12.) (25 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph E",
+          "title": "Paper X — the printed images",
+          "pages": [
+                5
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.8083,
+                            0.7958
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t8ivc", topicId: "classical-studies-legacy-8", conceptId: "like-sculpture-reason",
+    section: "Topic 8(iv)", questionRef: "2019 OL Topic 8(iv) Q(c)",
+    stem: "Photograph E on Paper X shows a famous Greek sculpture.",
+    questionText: "Do you like this sculpture? Give a reason for your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may say that they like or dislike the sculpture. Reasons will be subjective. Possible reasons for liking it are the high quality of the representation of the human bodies, the emotion and drama of the subject matter, the lovely folds of the drapery on the dying wife and the contrast between the strength of the Gaul and his sinking, fading wife. In terms of disliking the sculpture, candidates might mention that it is perhaps over-dramatic and lacking in subtlety.\n\nOne reason. (10.) (10 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph E",
+          "title": "Paper X — the printed images",
+          "pages": [
+                5
+          ],
+          "attribution": "Photographs A, C, D and E are taken from, A Handbook of Greek Art, G. Richter, Phaidon Press. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 5,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.8083,
+                            0.7958
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t9ia", topicId: "classical-studies-legacy-9", conceptId: "account-plato-simile-cave",
+    section: "Topic 9(i)", questionRef: "2019 OL Topic 9(i) Q(a)",
+    questionText: "Give an account of Plato’s Simile of the Cave.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Socrates uses the simile of the cave to illustrate the Enlightenment or the ignorance of the human condition. The philosopher asks his companions to imagine the following scenario. An underground chamber with an entrance open to the daylight runs a long way underground. In this chamber are men who have been imprisoned there since childhood, their legs and necks so fastened that they can only look straight ahead and cannot turn their heads. Behind and above these men a fire is burning. Between the fire and the prisoners runs a road, also on a higher level. In front of this road a low curtain wall has been built, like the screen above which puppeteers show their puppets. Behind the curtain wall, men are carrying along the road and above their heads all sorts of objects, including figures of men and animals made of different materials. Some of these men are talking, others are not. The prisoners would not see anything of themselves or of their fellow prisoners, except the shadows thrown by the fire onto the wall of a cave in front of them. Consequently, if they were able to talk to each other, they would assume the shadows they saw were real things. And if the wall facing them reflected sound, they would suppose a voice from any of the passers-by moving along the road behind them belonged to the shadow passing in front of them. Therefore they would believe that the shadows of the objects (moving along above the curtain wall behind them) were in all respects real. If one of these prisoners was set free and compelled to turn his head and look and walk towards the fire, his actions would be painful to him and he would be too blind to see properly the objects whose shadows he used to see. He would be at a loss and think that the shadows he used to see were more real than the objects they reflected. If he were then made to look directly at the light of the fire, it would hurt his eyes and he would turn back and seek refuge in the things he could see and think them far clearer than the objects being shown to him. If the released prisoner were forcibly dragged up and out of the underground chamber into the sunlight, his eyes would be so overwhelmed by the brightness that he would not be able to see a single one of the things he was now told were real. He would first need to grow accustomed to the light before he could see the things outside the cave. Initially he would look at the shadows and then at reflections of men and objects in water, and later at the objects themselves. Next he would find it easier to observe the heavenly bodies and the sky at night rather than by day, and to look at the light of the moon and the stars, rather than at the sun and its light. The last thing he would be able to do would be to look directly at the sun itself, just as it is, without using reflections of it in water or in any other medium. Later still he would realise that the sun controls everything in the visible world and is responsible in a sense for everything he and his fellow prisoners used to see in their prison. He would then be delighted by his good fortune and pity those still in the cave, preferring any existence to a life like theirs. If he were allowed to return to his old seat in the cave, his eyes would be blinded by the darkness, because he had suddenly come from the daylight. And if, while he was still blinded, he had to distinguish between the different shadows in competition with the other prisoners, he would make a fool of himself. They would say that his visit to the upper world was worthless and had ruined his sight. And if anyone attempted to set them free and lead them up into the sunlight, they would kill him if they could lay hands on him.\n\nA coherent account. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t9ib", topicId: "classical-studies-legacy-9", conceptId: "opinion-meaning-simile",
+    section: "Topic 9(i)", questionRef: "2019 OL Topic 9(i) Q(b)",
+    stem: "(a) Give an account of Plato’s Simile of the Cave.",
+    questionText: "In your opinion, what is the meaning of this simile?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Socrates is suggesting that the prisoners represent current society and the released prisoner experience details the painful journey of the philosopher to enlightenment. The message is that the released prisoner must then return to cave to try to enlighten his fellow men as to the truth, even though it will not enrich him or make him at all popular. By means of this simile Socrates links the ascent into the upper world and the sight of the objects there with the upward progress of the mind into the intelligible realm. The final thing to be perceived in this intelligible realm, but only with great difficulty, is the absolute form of Good. Once seen, it is considered to be responsible for everything right and good, producing in the visible world light and a source of light, and in the intelligible world being the controlling source of reality and intelligence. The philosopher believes that anyone who is going to act rationally, either in public or in private, must understand this absolute form of Good. Not surprisingly, those who get so far will be unwilling to return to ordinary concerns and their minds will remain on higher things.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t9iia", topicId: "classical-studies-legacy-9", conceptId: "does-socrates-justify-his-claim-wealth",
+    section: "Topic 9(ii)", questionRef: "2019 OL Topic 9(ii) Q(a)",
+    questionText: "How does Socrates justify his claim that wealth and poverty can ruin the workers?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Socrates says that wealth makes workers uninterested and lazy. He says that the acquisition of wealth turns people from the ideal of service to the state and towards private enrichment. He states that poverty makes workers unable to do their work and could lead to revolution. Socrates believes that it is the duty of the Guardians to prevent wealth and poverty from slipping unobserved into the state and corrupting his Third Class. A potter who becomes rich will also become careless and idle, and so a bad potter. At the other extreme, a potter who is too poor to provide himself with tools and the other necessities of his trade will produce inferior pots and his apprentices will be badly trained.\n\nThree points. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t9iib", topicId: "classical-studies-legacy-9", conceptId: "socrates-will-his-ideal-capable-defeating",
+    section: "Topic 9(ii)", questionRef: "2019 OL Topic 9(ii) Q(b)",
+    questionText: "According to Socrates why will his Ideal State be capable of defeating richer states?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "In explaining how a state with little wealth will be able to fight a war, especially one against an enemy that is both large and wealthy, Socrates uses the analogy of the perfectly trained boxer who is easily able to defeat two opponents who are not boxers, but rich and fat. Therefore, his Auxiliaries should be a match for two or three times their own number. A clever strategy in a war against two states is to send envoys to one of them, offering it all the gold and silver the other state has in return for a military alliance against the third state. Socrates claims that any state hearing such an offer would prefer to fight alongside Socrates’ tough watch dogs against fat and tender sheep. The philosopher also has a solution to the problem that would arise if the other two states pooled their resources against his. He is confident that this is unlikely to happen because no other state possesses internal unity. They will all have at least two opposing factions, the rich and the poor. By playing one off against the other, Socrates is confident that his state will have many allies and very few enemies.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t9iiia", topicId: "classical-studies-legacy-9", conceptId: "arguments-does-socrates-use-prove-his",
+    section: "Topic 9(iii)", questionRef: "2019 OL Topic 9(iii) Q(a)",
+    stem: "In Plato’s Republic, Socrates argues that women are equally capable of doing all the different kinds of work in his Ideal State.",
+    questionText: "What arguments does Socrates use to prove his case?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Plato states that the only really important difference between men and women is that women bear children and men beget them. Thus, he says, there is no real reason why women can’t be fully educated, contribute to the state in the same way and generally do the same jobs as men. However, he does say that in general, men will perform duties better than women do. He bases his argument on the observation of guard dogs which can be both male and female. Difference in gender does not affect their performance of the job. Likewise, bald and longhaired men do not perform tasks noticeably differently. The main difference, he maintains, is in how they are educated and trained. They are not equal in every respect. Plato seems to accept that within each category, men are superior to women and there is also the question of superior physical strength. So, full equality in every way is not argued here.\n\nThree points. (12, 12, 11.) (35 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t9iiib", topicId: "classical-studies-legacy-9", conceptId: "agree-socrates",
+    section: "Topic 9(iii)", questionRef: "2019 OL Topic 9(iii) Q(b)",
+    stem: "In Plato’s Republic, Socrates argues that women are equally capable of doing all the different kinds of work in his Ideal State.",
+    questionText: "Do you agree with Socrates? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may argue either way as long as they engage with Socrates’ arguments and back up their own. Obvious points may include that few jobs today have a gender bar, except some very physical types of labour and there are plenty of examples of highly successful women in all walks of life.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t9iva", topicId: "classical-studies-legacy-9", conceptId: "types-music-song-does-socrates-consider",
+    section: "Topic 9(iv)", questionRef: "2019 OL Topic 9(iv) Q(a)",
+    questionText: "Which types of music and song does Socrates consider suitable for his Ideal State?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Firstly, it is taken for granted that music is an integral part of life, not an optional extra. It is understood that music has a profound effect on the person and a deep influence on our thoughts and actions which is why it matters so much. He is mostly concerned with the type of music listened to by the Guardians and certainly believes that our behaviour is deeply linked to the effects certain types of music have on us. Some types of music have a good effect on us, for instance, marching songs for soldiers such as the ones which the Dorians and Phrygians use are good in their effect. The only acceptable modes are the Dorian and the Phrygian – one stern, the other pleasant. The first (stern) mode will represent the voice and accent of a brave man on military service or on some other dangerous undertaking where he faces injury, death, or any other misfortune with great endurance. The second (pleasant) mode will represent him in the ordinary, voluntary occupations of peace time – persuading someone to grant a request, praying to a god, giving out to a neighbour, submitting himself to the requests, instructions or persuasion of others. In all these, he will show no conceit, but moderation, common sense and a willingness to accept the outcome. These two types express courage and moderation in good fortune and in bad. Only the lyre and cithara, the instruments of Apollo, will be required. Metre and tune must be adapted to the words and not vice-versa. However, Socrates admits he is unable to say which rhythms are suited to which way of life. But Socrates has no doubt that beauty will result from good rhythm. Good rhythm is the result of good music that suits good poetry and bad rhythm is the opposite. The words must determine the style and rhythm of the music and not the other way around.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t9ivb", topicId: "classical-studies-legacy-9", conceptId: "types-music-song-socrates-ban-his",
+    section: "Topic 9(iv)", questionRef: "2019 OL Topic 9(iv) Q(b)",
+    questionText: "Which types of music and song would Socrates ban in his Ideal State?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 20,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Dirges and laments in the Mixed Lydian and Extreme Lydian modes must be rejected and even respectable women, let alone men, must not use them.", marks: 10 },
+    { id: "r-2", kind: "point", verbatim: "Secondly, because drunkenness, softness or idleness are qualities most unsuitable in Guardians, then the relaxing Lydian modes used in drinking songs are to be rejected because they will be of no use for training soldiers.", marks: 10 },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t9ivc", topicId: "classical-studies-legacy-9", conceptId: "agree-his-opinions-music",
+    section: "Topic 9(iv)", questionRef: "2019 OL Topic 9(iv) Q(c)",
+    stem: "(a) Which types of music and song does Socrates consider suitable for his Ideal State?\n\n(b) Which types of music and song would Socrates ban in his Ideal State?",
+    questionText: "Do you agree with his opinions on music? Explain your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may agree or disagree as long as they give a reason for their answer.\n\nOne point. (10.) (10 marks)", marks: null },
+    ],
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10ia", topicId: "classical-studies-legacy-10", conceptId: "photograph-paper-shows-relief-arch-titus",
+    section: "Topic 10(i)", questionRef: "2019 OL Topic 10(i) Q(a)",
+    stem: "Photograph F on Paper X shows a relief from the Arch of Titus in Rome.",
+    questionText: "Describe what is happening in this sculpture.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "This sculpture shows the procession of the victorious emperor Titus after his conquest of Judaea (or Jerusalem) in 71AD. He is in a chariot drawn by four horses, being led by the goddess Roma. His soldiers with their spears are also to be seen. The emperor is standing in the chariot with the figure of winged goddess Victoria crowning him.\n\nA brief description. (10, 10.) (20 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph F",
+          "title": "Paper X — the printed images",
+          "pages": [
+                6
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.7291,
+                            0.3854
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10ib", topicId: "classical-studies-legacy-10", conceptId: "meant-high-relief-low-relief",
+    section: "Topic 10(i)", questionRef: "2019 OL Topic 10(i) Q(b)",
+    stem: "Photograph F on Paper X shows a relief from the Arch of Titus in Rome.",
+    questionText: "Explain what is meant by high relief and low relief.",
+    tariffModel: {"kind":"orderedSplit","notation":"8 + 7"}, totalMarks: 15,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "High relief is when the carving stands out far from the background", marks: null },
+    { id: "r-2", kind: "point", verbatim: "low relief is when the carving is shallow and barely stands out from the background", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph F",
+          "title": "Paper X — the printed images",
+          "pages": [
+                6
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.7291,
+                            0.3854
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10ic", topicId: "classical-studies-legacy-10", conceptId: "sculptor-highlighted-importance-emperor-titus-sculpture",
+    section: "Topic 10(i)", questionRef: "2019 OL Topic 10(i) Q(c)",
+    stem: "Photograph F on Paper X shows a relief from the Arch of Titus in Rome.",
+    questionText: "How has the sculptor highlighted the importance of the Emperor Titus in this sculpture?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The sculptor makes Titus stand out in two main ways. He is the tallest figure as he stands on his chariot. Also he is the only figure whose face (now damaged), is directed outwards towards the viewer, an example of frontality. All of the other figures are facing in different directions.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph F",
+          "title": "Paper X — the printed images",
+          "pages": [
+                6
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.7291,
+                            0.3854
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10iia", topicId: "classical-studies-legacy-10", conceptId: "description-exterior-building",
+    section: "Topic 10(ii)", questionRef: "2019 OL Topic 10(ii) Q(a)",
+    stem: "Photograph G on Paper X shows the model of an apartment block in ancient Ostia.",
+    questionText: "Give a description of the exterior of this building.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "This is a reconstruction of a five storey apartment block or insula at Ostia. It is faced with brick and roofed with tiles. The ground floor has several large entrances, designed for shop fronts. There are arches over the second storey windows. The top three floors have smaller windows, some rectangular, some arched. Simple cornices adorn the exterior wall.\n\nA brief description. (8, 7.) (15 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph G",
+          "title": "Paper X — the printed images",
+          "pages": [
+                6
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0869,
+                            0.3926,
+                            0.7795,
+                            0.7266
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10iib", topicId: "classical-studies-legacy-10", conceptId: "ground-floor-used",
+    section: "Topic 10(ii)", questionRef: "2019 OL Topic 10(ii) Q(b)",
+    stem: "Photograph G on Paper X shows the model of an apartment block in ancient Ostia.",
+    questionText: "How was the ground floor used?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 5,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "The ground floor would have been used for shops or businesses.", marks: 5 },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph G",
+          "title": "Paper X — the printed images",
+          "pages": [
+                6
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0869,
+                            0.3926,
+                            0.7795,
+                            0.7266
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10iic", topicId: "classical-studies-legacy-10", conceptId: "materials-used-construction-building",
+    section: "Topic 10(ii)", questionRef: "2019 OL Topic 10(ii) Q(c)",
+    stem: "Photograph G on Paper X shows the model of an apartment block in ancient Ostia.",
+    questionText: "What materials were used in the construction of the building?",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "brick; cement; wood; tiles", marks: null, group: {"claimMax":2,"perOption":5,"options":["brick","cement","wood","tiles"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph G",
+          "title": "Paper X — the printed images",
+          "pages": [
+                6
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0869,
+                            0.3926,
+                            0.7795,
+                            0.7266
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10iid", topicId: "classical-studies-legacy-10", conceptId: "like-lived-roman-apartment-block-like",
+    section: "Topic 10(ii)", questionRef: "2019 OL Topic 10(ii) Q(d)",
+    stem: "Photograph G on Paper X shows the model of an apartment block in ancient Ostia.",
+    questionText: "Would you like to have lived in a Roman apartment block like this one? Give reasons for your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may answer either way. Possible reasons in favour of living here might include that the building looks very similar to many modern apartment blocks. It looks solid and attractive and would be well lit. Reasons for not liking to live in an insula might include that it would not have had modern amenities such as sanitation, heating and other such comforts. These structures were badly built and were prone to collapse and fire. Poor sanitation caused diseases and a high mortality rate.\n\nTwo reasons. (10, 10.) (20 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph G",
+          "title": "Paper X — the printed images",
+          "pages": [
+                6
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 6,
+                      "r": [
+                            0.0869,
+                            0.3926,
+                            0.7795,
+                            0.7266
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10iiia", topicId: "classical-studies-legacy-10", conceptId: "use-plan-full-description-stabian-baths",
+    section: "Topic 10(iii)", questionRef: "2019 OL Topic 10(iii) Q(a)",
+    stem: "Photograph H shows a plan of the Stabian Baths at Pompeii.",
+    questionText: "Use this plan to give a full description of the Stabian Baths.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 30,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "The Stabian Baths at Pompeii are irregular in shape as they are an early example of Roman baths. At (a)are the two entrances leading in. (j)is the palaestra or exercise area in the centre surrounded by columns. Off that are the public toilet at (c) and the swimming pool at (k). There are two sets of facilities for men and women, each including a changing room (d), a tepidarium (warm room)(e), a calidarium (hot room) (f), a domed frigidarium (cold room) (h) and g is where the hypocaust heating system is located.\n\nA coherent description. (10, 10, 10.) (30 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph H",
+          "title": "Paper X — the printed images",
+          "pages": [
+                7
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.8846,
+                            0.5626
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10iiib", topicId: "classical-studies-legacy-10", conceptId: "baths-such-popular",
+    section: "Topic 10(iii)", questionRef: "2019 OL Topic 10(iii) Q(b)",
+    stem: "Photograph H shows a plan of the Stabian Baths at Pompeii.",
+    questionText: "Why were baths such as this one so popular?",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "These baths were really well organized to allow Roman citizens spend an enjoyable few hours socializing with their friends. They were open to all and not expensive. People could exercise, they could wash and cool down on a hot day. They could buy snacks and have a massage. They were popular for the same reasons that many people today like to go to the gym or on a spa break. There were fewer distractions for people in ancient Rome, such as TV, cinema, video games so the baths were very popular.\n\nTwo points. (10, 10.) (20 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph H",
+          "title": "Paper X — the printed images",
+          "pages": [
+                7
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 7,
+                      "r": [
+                            0.0869,
+                            0.0663,
+                            0.8846,
+                            0.5626
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10iva", topicId: "classical-studies-legacy-10", conceptId: "principal-figures-shown-painting",
+    section: "Topic 10(iv)", questionRef: "2019 OL Topic 10(iv) Q(a)",
+    stem: "Photograph I shows a wall painting from Pompeii.",
+    questionText: "Name the three principal figures shown in the painting.",
+    tariffModel: {"kind":"orderedSplit","notation":"4 + 3 + 3"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "point", verbatim: "Achilles", marks: null },
+    { id: "r-2", kind: "point", verbatim: "Odysseus", marks: null },
+    { id: "r-3", kind: "point", verbatim: "Diomedes", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph I",
+          "title": "Paper X — the printed images",
+          "pages": [
+                8
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0869,
+                            0.0662,
+                            0.9207,
+                            0.821
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10ivb", topicId: "classical-studies-legacy-10", conceptId: "happening-painting",
+    section: "Topic 10(iv)", questionRef: "2019 OL Topic 10(iv) Q(b)",
+    stem: "Photograph I shows a wall painting from Pompeii.",
+    questionText: "Describe what is happening in the painting.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "In this painting, Achilles has disguised himself as a woman to avoid being called up for the Trojan War. Odysseus has played a trick on him. When a big box of gifts is brought in, Achilles straight away grabs the sword instead of the clothes and jewels.\n\nTwo points. (8, 7.) (15 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph I",
+          "title": "Paper X — the printed images",
+          "pages": [
+                8
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0869,
+                            0.0662,
+                            0.9207,
+                            0.821
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10ivc", topicId: "classical-studies-legacy-10", conceptId: "does-painting-appeal-reason",
+    section: "Topic 10(iv)", questionRef: "2019 OL Topic 10(iv) Q(c)",
+    stem: "Photograph I shows a wall painting from Pompeii.",
+    questionText: "Does this painting appeal to you? Give a reason for your answer.",
+    answerPresentation: "reference",
+    tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
+    rows: [
+    { id: "guidance", kind: "point", verbatim: "Candidates may agree or disagree as long as they give a good reason. If they agree they might mention that it is a lively painting, very dramatic and captures the moment Achilles is caught. The Odysseus figure is well painted in the way he urgently grabs Achilles with a very intense expression. If they disagree they could argue that both the face and figure of Achilles look clumsily painted. Wheeler calls the face gross and suggests that it might have been added by a later painter.\n\nOne point. (15.) (15 marks)", marks: null },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph I",
+          "title": "Paper X — the printed images",
+          "pages": [
+                8
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0869,
+                            0.0662,
+                            0.9207,
+                            0.821
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
+  {
+    ...base, kind: "question",
+    year: 2019, level: "ordinary",
+    paperFileid: "LC008GLP000EV",
+    schemeCitation: "Marking points quoted from the SEC marking scheme, Classical Studies 2019 Ordinary Level — © State Examinations Commission.",
+    id: "clas-2019-ol-t10ivd", topicId: "classical-studies-legacy-10", conceptId: "example-other-subject-found-wall-paintings",
+    section: "Topic 10(iv)", questionRef: "2019 OL Topic 10(iv) Q(d)",
+    stem: "Photograph I shows a wall painting from Pompeii.",
+    questionText: "Give an example of one other subject found in the wall paintings of Pompeii.",
+    tariffModel: {"kind":"fixed"}, totalMarks: 10,
+    rows: [
+    { id: "r-1", kind: "anyN", verbatim: "still lives; pastoral scenes with shrines; theatre scenes; garden scenes; fanciful architecture", marks: null, openList: true, group: {"claimMax":1,"perOption":10,"options":["still lives","pastoral scenes with shrines","theatre scenes","garden scenes","fanciful architecture"]} },
+    ],
+    sourceMaterial: {
+          "kind": "source-illustration",
+          "label": "PAPER X — Photograph I",
+          "title": "Paper X — the printed images",
+          "pages": [
+                8
+          ],
+          "attribution": "Photographs F, G, H and I are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2019 Ordinary Level Paper X — © State Examinations Commission.",
+          "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+          "sourceFileid": "LC008GLP004EV",
+          "regions": [
+                {
+                      "p": 8,
+                      "r": [
+                            0.0869,
+                            0.0662,
+                            0.9207,
+                            0.821
+                      ]
+                }
+          ]
+    },
+  } as SecCard,
 ];
