@@ -541,10 +541,10 @@ print(f'{tot[0]} of {tot[1]} tasks carry rows', file=sys.stderr)
 SPANS=json.load(open(os.path.join(HERE, 'acc_spans.json')))
 for c in cards:
     if c['id'] not in SPANS: continue
-    p,y0,y1=SPANS[c['id']]
+    p,y0,y1,*block=SPANS[c['id']]   # a fourth value, true: one block, whatever marks are printed inside it
     ls=[l for l in page_lines(c['year'],c['paperFileid'],p) if y0<=l['yf']<=y1]
     got=rows_of(ls,[c['totalMarks']]) if ls else []
-    if sum(r['marks'] for r in got)!=c['totalMarks']:
+    if block or sum(r['marks'] for r in got)!=c['totalMarks']:
         got=[{'text':' '.join(t for l in answer_lines(ls) for *_,t in l['ws'] if not BOX.match(t) and not MARK.match(t)),'figure':None,'marks':c['totalMarks'],'p':p,'y':round(ls[0]['y']),'block':True}]
     out[c['id']]={'scale':1,'how':'span','rows':got}
 def row_id(i, r): return f"r{i+1}"

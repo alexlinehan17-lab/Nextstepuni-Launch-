@@ -3244,10 +3244,10 @@
    "rows": [
     {
      "id": "r1",
-     "text": ": 1",
+     "text": "(c) (i) The Current Ratio 2009 is 2.03 : 1 The Acid Test Ratio 2009 is 1.12 :1 (ii) The current ratio has improved by 0.23 from previous year. The Acid Test has fallen from 1.4:1 to 1.1:1 but is still above the recommended ratio of 1:1. This means that for every €1 they owe they have €1.12 available to pay.",
      "marks": 10,
      "page": 9,
-     "figure": "1"
+     "block": true
     }
    ]
   },
@@ -38085,13 +38085,13 @@
    ]
   },
   "acc-2019-hl-q5(a)(iii)": {
-   "how": "partition",
+   "how": "span",
    "rows": [
     {
      "id": "r1",
-     "text": "(c) (i) The current ratio is 1.29:1. This is below the ideal ratio of 2:1. The acid test ratio is 0.68:1. This is also below the ideal of 1:1. (ii) Gener8 Ltd is not liquid which is very serious, as a company that is not liquid may be forced into bankruptcy. Therefore Shannon plc will want to know can the company take any positive action to improve its liquidity position. The poor liquidity of Gener8 Ltd could be a significant factor in whether Shannon plc decides to buy this company or not.",
+     "text": "(iii) Dividend cover net profit – preference dividend Ordinary dividend 90,000 ‐ 20,000 = 2 times 35,000",
      "marks": 10,
-     "page": 13,
+     "page": 11,
      "block": true
     }
    ]
