@@ -30,6 +30,10 @@
         "destination": "/certle.html"
       },
       {
+        "source": "/research/the-dropout-equation",
+        "destination": "/research-the-dropout-equation.html"
+      },
+      {
         "source": "/research/the-geography-of-ambition",
         "destination": "/research-the-geography-of-ambition.html"
       },

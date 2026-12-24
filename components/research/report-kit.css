@@ -602,3 +602,26 @@
     drop-shadow(var(--diag) var(--diag) 0 white) drop-shadow(var(--reverse) var(--reverse) 0 white)
     drop-shadow(var(--diag) var(--reverse) 0 white) drop-shadow(var(--reverse) var(--diag) 0 white);
 }
+
+.report-kit .orbit-art,
+.report-kit .orbit-art canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+@keyframes stardust-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  46% {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .report-kit .orbit-art canvas + canvas {
+    animation: stardust-pulse 4.7s ease-in-out infinite;
+  }
+}

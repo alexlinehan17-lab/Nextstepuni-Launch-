@@ -9,6 +9,6 @@ import "./components/research/research.css";
 const root = document.getElementById("root");
 if (root) {
   const view = root.dataset.view;
-  const report = view === 'the-geography-of-ambition' || view === 'the-choice-you-never-had' || view === 'around-the-corner';
+  const report = view === 'the-dropout-equation' || view === 'the-geography-of-ambition' || view === 'the-choice-you-never-had' || view === 'around-the-corner';
   createRoot(root).render(<ResearchPage view={report ? view : 'index'} />);
 }

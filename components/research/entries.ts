@@ -32,6 +32,18 @@ export interface ResearchEntry {
 export const RESEARCH_ENTRIES: ResearchEntry[] = [
   {
     kind: 'Report',
+    title: 'The Dropout Equation',
+    deck: 'Of 4,465 first-year students missing from Irish higher education rolls the following March, 1,770 had education records in 2024. What helps students stay, switch course or return?',
+    date: 'December 2026',
+    href: '/research/the-dropout-equation',
+    cover: {
+      src: '/assets/research/the-dropout-equation/cover.png',
+      alt: 'A student with an orange backpack reaches through a trail of stardust for a graduation cap.',
+      width: 1122, height: 1402,
+    },
+  },
+  {
+    kind: 'Report',
     title: 'The Geography of Ambition',
     deck: 'Two students can earn the same points and put different courses first. How much does the journey from home shape the list?',
     date: 'December 2026',

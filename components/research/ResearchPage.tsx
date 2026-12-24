@@ -147,14 +147,22 @@ const ResearchFooter: React.FC = () => (
   </footer>
 );
 
+const Dropout = React.lazy(() => import('./Dropout'));
 const Ambition = React.lazy(() => import('./Ambition'));
 const Choice = React.lazy(() => import('./Choice'));
 
-const ResearchPage: React.FC<{ view: 'index' | 'the-geography-of-ambition' | 'around-the-corner' | 'the-choice-you-never-had' }> = ({ view }) => {
+const ResearchPage: React.FC<{ view: 'index' | 'the-dropout-equation' | 'the-geography-of-ambition' | 'around-the-corner' | 'the-choice-you-never-had' }> = ({ view }) => {
   const [dark, setDark] = usePublicTheme();
   return <div className="concept landing-page research-page">
     <PublicHeader dark={dark} onTheme={() => setDark(!dark)} />
-    <main>{view === 'index' ? <Index /> : view === 'around-the-corner' ? <AroundTheCorner dark={dark} /> : <React.Suspense fallback={<p role="status">Loading report…</p>}>{view === 'the-choice-you-never-had' ? <Choice /> : <Ambition />}</React.Suspense>}</main>
+    <main>
+      {view === 'index' ? <Index /> : view === 'around-the-corner' ? <AroundTheCorner dark={dark} /> : (
+        <React.Suspense fallback={<p role="status">Loading report…</p>}>
+          {view === 'the-dropout-equation' ? <Dropout dark={dark} /> :
+            view === 'the-choice-you-never-had' ? <Choice /> : <Ambition />}
+        </React.Suspense>
+      )}
+    </main>
     <ResearchFooter />
   </div>;
 };

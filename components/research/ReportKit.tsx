@@ -1,15 +1,15 @@
 import React, { useState } from 'react';
 import './report-kit.css';
-export function Crew({ src }: { src: string }) {
+export function Crew({ src, orbit }: { src: string; orbit?: React.ReactNode }) {
   const cleanAlpha = React.useId();
   return (
     <div aria-hidden="true" className="sky">
-      <div className="trackline">
+      {orbit ?? <div className="trackline">
         <i />
         <i />
         <i />
         <i />
-      </div>
+      </div>}
       <div className="rider">
         {/* Remove faint transparency noise before the sticker outline amplifies it. */}
         <svg width="0" height="0" style={{ position: 'absolute' }}>
@@ -23,7 +23,7 @@ export function Crew({ src }: { src: string }) {
         </svg>
         <img src={src} alt="" style={{ filter: `url("#${cleanAlpha}")` }} />
       </div>
-      {[
+      {!orbit && [
         [6, 26, 17],
         [24, 12, 10],
         [82, 12, 21],
@@ -49,12 +49,14 @@ export function ReportOpening({
   title,
   deck,
   art,
+  orbit,
   chapters,
 }: {
   topic: string;
   title: React.ReactNode;
   deck: string;
   art: string;
+  orbit?: React.ReactNode;
   chapters: string[];
 }) {
   const [active, set] = useState(0);
@@ -71,7 +73,7 @@ export function ReportOpening({
           </h1>
           <p className="report-lede">{deck}</p>
         </div>
-        <Crew src={art} />
+        <Crew src={art} orbit={orbit} />
       </header>
       <nav
         aria-label="Report sections"
