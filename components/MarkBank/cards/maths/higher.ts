@@ -41555,7 +41555,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q4-a-ii", topicId: "maths-3-3", conceptId: "p1-project-q4-a-ii",
     section: "A", questionRef: "2013 HL Paper 1 Q4(a)(ii) — Project Maths",
-    stem: "Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Part (a)(i): the equivalent monthly interest rate is 0·327%, correct to 3 decimal places.",
+    stem: "Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%.",
     questionText: "Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -41582,7 +41582,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q4-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q4-a-ii.png",
           "srcHash": "4e9797dfd161a51e0edd82e2c89374a3",
-          "alt": "The question as printed on the paper — Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Part (a)(i): the equivalent monthly interest rate is 0·327%, correct to 3 decimal places. Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?",
+          "alt": "The question as printed on the paper — Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -41649,7 +41649,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-hl-p1-project-q5-a", topicId: "maths-5-2", conceptId: "p1-project-q5-a",
     section: "A", questionRef: "2013 HL Paper 1 Q5(a) — Project Maths",
     stem: "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order).",
-    questionText: "Complete the table by matching the function to its first derivative and its second derivative. Rows: Quadratic, Cubic, Trigonometric, Exponential. Columns: Function, First derivative, Second derivative.",
+    questionText: "Complete the table below by matching the function to its first derivative and its second derivative.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-hl-p1-project-q5-a-solution-1", kind: "point", verbatim: "Low Partial Credit — One or two correct entries", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -41672,7 +41672,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q5-a.png",
           "srcHash": "49d94b1c6f04281ced85103925600bc4",
-          "alt": "The question as printed on the paper — Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order). Complete the table by matching the function to its first derivative and its second derivative. Rows: Quadratic, Cubic, Trigonometric, Exponential. Columns: Function, First derivative, Second derivative.",
+          "alt": "The question as printed on the paper — Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order). Complete the table below by matching the function to its first derivative and its second derivative.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -41737,7 +41737,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q6-a", topicId: "maths-5-1", conceptId: "p1-project-q6-a",
     section: "A", questionRef: "2013 HL Paper 1 Q6(a) — Project Maths",
-    stem: "The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. The table lists x = 0, π/6, π/3, π/2, 2π/3, 5π/6, π, with y values left blank.",
+    stem: "The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ.",
     questionText: "Complete the table below, correct to three decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -41760,7 +41760,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q6-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q6-a.png",
           "srcHash": "d52f8b03f50dd566427ec6015b9f6999",
-          "alt": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. The table lists x = 0, π/6, π/3, π/2, 2π/3, 5π/6, π, with y values left blank. Complete the table below, correct to three decimal places.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. Complete the table below, correct to three decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -41781,7 +41781,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q6-b", topicId: "maths-3-4", conceptId: "p1-project-q6-b",
     section: "A", questionRef: "2013 HL Paper 1 Q6(b) — Project Maths",
-    stem: "The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. The table lists x = 0, π/6, π/3, π/2, 2π/3, 5π/6, π, with y values left blank.",
+    stem: "The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ.",
     questionText: "Use the trapezoidal rule to find the approximate area of the region enclosed between the curve and the x-axis in the given domain.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -41804,7 +41804,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q6-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q6-b.png",
           "srcHash": "734dd49ad26fc2e9b5eeed6f31368d2d",
-          "alt": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. The table lists x = 0, π/6, π/3, π/2, 2π/3, 5π/6, π, with y values left blank. Use the trapezoidal rule to find the approximate area of the region enclosed between the curve and the x-axis in the given domain.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. Use the trapezoidal rule to find the approximate area of the region enclosed between the curve and the x-axis in the given domain.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -41825,7 +41825,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q6-c", topicId: "maths-5-2", conceptId: "p1-project-q6-c",
     section: "A", questionRef: "2013 HL Paper 1 Q6(c) — Project Maths",
-    stem: "The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. The table lists x = 0, π/6, π/3, π/2, 2π/3, 5π/6, π, with y values left blank.",
+    stem: "The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ.",
     questionText: "Use integration to find the actual area of the region shown above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -41848,7 +41848,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q6-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q6-c.png",
           "srcHash": "66068e7d5885b54a849cd125aea042ba",
-          "alt": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. The table lists x = 0, π/6, π/3, π/2, 2π/3, 5π/6, π, with y values left blank. Use integration to find the actual area of the region shown above.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. Use integration to find the actual area of the region shown above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -41869,7 +41869,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q6-d", topicId: "maths-3-1", conceptId: "p1-project-q6-d",
     section: "A", questionRef: "2013 HL Paper 1 Q6(d) — Project Maths",
-    stem: "The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. The table lists x = 0, π/6, π/3, π/2, 2π/3, 5π/6, π, with y values left blank. Part (b): use the trapezoidal rule to approximate the area. Part (c): use integration to find the actual area.",
+    stem: "The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ.",
     questionText: "Find the percentage error in your answer to (b) above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -41891,7 +41891,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q6-d",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q6-d.png",
           "srcHash": "26e1592fc33051d5d76c7cad397b7ede",
-          "alt": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. The table lists x = 0, π/6, π/3, π/2, 2π/3, 5π/6, π, with y values left blank. Part (b): use the trapezoidal rule to approximate the area. Part (c): use integration to find the actual area. Find the percentage error in your answer to (b) above.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. Find the percentage error in your answer to (b) above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42088,7 +42088,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q7-e", topicId: "maths-5-1", conceptId: "p1-project-q7-e",
     section: "B", questionRef: "2013 HL Paper 1 Q7(e) — Project Maths",
-    stem: "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. Part (d): find the ticket price that maximises expected income.",
+    stem: "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people.",
     questionText: "Find this maximum expected income.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -42111,7 +42111,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q7-e.png",
           "srcHash": "f3946c41df2ebd2e3f35e1131bf27583",
-          "alt": "The question as printed on the paper — A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. Part (d): find the ticket price that maximises expected income. Find this maximum expected income.",
+          "alt": "The question as printed on the paper — A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. Find this maximum expected income.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42181,7 +42181,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q7-g", topicId: "maths-4-2", conceptId: "p1-project-q7-g",
     section: "B", questionRef: "2013 HL Paper 1 Q7(g) — Project Maths",
-    stem: "The stadium can hold 25 000 people.",
+    stem: "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people.",
     questionText: "The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for €16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was €365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by €14 000. How many family tickets were sold?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -42212,7 +42212,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q7-g",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q7-g.png",
           "srcHash": "ce9a88ffcd16c834106fc75ff391957d",
-          "alt": "The question as printed on the paper — The stadium can hold 25 000 people. The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for €16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was €365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by €14 000. How many family tickets were sold?",
+          "alt": "The question as printed on the paper — A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for €16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was €365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by €14 000. How many family tickets were sold?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42233,7 +42233,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q8-a", topicId: "maths-5-1", conceptId: "p1-project-q8-a",
     section: "B", questionRef: "2013 HL Paper 1 Q8(a) — Project Maths",
-    stem: "The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0·3t² − 0·01t³ for 0 ≤ t ≤ 10, and k(t − 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant.",
+    stem: "The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity.",
     questionText: "How far has this raindrop fallen after 10 seconds?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -42257,7 +42257,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q8-a.png",
           "srcHash": "8fc32c2b3cd9c8bda438036468b2b070",
-          "alt": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0·3t² − 0·01t³ for 0 ≤ t ≤ 10, and k(t − 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant. How far has this raindrop fallen after 10 seconds?",
+          "alt": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. How far has this raindrop fallen after 10 seconds?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42278,7 +42278,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q8-b", topicId: "maths-5-2", conceptId: "p1-project-q8-b",
     section: "B", questionRef: "2013 HL Paper 1 Q8(b) — Project Maths",
-    stem: "The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0·3t² − 0·01t³ for 0 ≤ t ≤ 10, and k(t − 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant.",
+    stem: "The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity.",
     questionText: "After how many seconds is the raindrop falling at a speed of 8·25 metres per second?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -42301,7 +42301,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q8-b.png",
           "srcHash": "31bb739352b3202d11055f265f3909cb",
-          "alt": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0·3t² − 0·01t³ for 0 ≤ t ≤ 10, and k(t − 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant. After how many seconds is the raindrop falling at a speed of 8·25 metres per second?",
+          "alt": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. After how many seconds is the raindrop falling at a speed of 8·25 metres per second?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42322,7 +42322,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q8-c", topicId: "maths-5-2", conceptId: "p1-project-q8-c",
     section: "B", questionRef: "2013 HL Paper 1 Q8(c) — Project Maths",
-    stem: "The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0·3t² − 0·01t³ for 0 ≤ t ≤ 10, and k(t − 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant.",
+    stem: "The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity.",
     questionText: "The acceleration of the raindrop is decreasing for the first 10 seconds of its fall. Find the value of t for which the acceleration is 0·006 m s⁻².",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -42345,7 +42345,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q8-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q8-c.png",
           "srcHash": "eee0ba699b85a17c86df0981f831965b",
-          "alt": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0·3t² − 0·01t³ for 0 ≤ t ≤ 10, and k(t − 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant. The acceleration of the raindrop is decreasing for the first 10 seconds of its fall. Find the value of t for which the acceleration is 0·006 m s⁻².",
+          "alt": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The acceleration of the raindrop is decreasing for the first 10 seconds of its fall. Find the value of t for which the acceleration is 0·006 m s⁻².",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42366,7 +42366,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-project-q8-d", topicId: "maths-5-2", conceptId: "p1-project-q8-d",
     section: "B", questionRef: "2013 HL Paper 1 Q8(d) — Project Maths",
-    stem: "The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0·3t² − 0·01t³ for 0 ≤ t ≤ 10, and k(t − 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant.",
+    stem: "The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity.",
     questionText: "The raindrop falls vertically from a height of 620 metres. How long will it take the raindrop to fall to ground level?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -42393,7 +42393,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-project-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-project-q8-d.png",
           "srcHash": "7f01b15dde4ec65d21baef880b2b4596",
-          "alt": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0·3t² − 0·01t³ for 0 ≤ t ≤ 10, and k(t − 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant. The raindrop falls vertically from a height of 620 metres. How long will it take the raindrop to fall to ground level?",
+          "alt": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The raindrop falls vertically from a height of 620 metres. How long will it take the raindrop to fall to ground level?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42726,7 +42726,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q1-a-i", topicId: "maths-1-2", conceptId: "p2-project-q1-a-i",
     section: "A", questionRef: "2013 HL Paper 2 Q1(a)(i) — Project Maths",
-    questionText: "Explain the following term: Sample space.",
+    questionText: "Explain each of the following terms: Sample space",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-project-q1-a-i-solution-1", kind: "point", verbatim: "Partial Credit — Incomplete statement but with some merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -42749,7 +42749,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q1-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q1-a-i.png",
           "srcHash": "c9379efeec28784f5e953779978b3fd7",
-          "alt": "The question as printed on the paper — Explain the following term: Sample space.",
+          "alt": "The question as printed on the paper — Explain each of the following terms: Sample space",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42770,7 +42770,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q1-a-ii", topicId: "maths-1-2", conceptId: "p2-project-q1-a-ii",
     section: "A", questionRef: "2013 HL Paper 2 Q1(a)(ii) — Project Maths",
-    questionText: "Explain the following term: Mutually exclusive events.",
+    questionText: "Explain each of the following terms: Mutually exclusive events",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-project-q1-a-ii-solution-1", kind: "point", verbatim: "Partial Credit — Incomplete statement but with some merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -42794,7 +42794,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q1-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q1-a-ii.png",
           "srcHash": "98aa9f981fce78843d1c64464c602ea5",
-          "alt": "The question as printed on the paper — Explain the following term: Mutually exclusive events.",
+          "alt": "The question as printed on the paper — Explain each of the following terms: Mutually exclusive events",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -42815,7 +42815,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q1-a-iii", topicId: "maths-1-2", conceptId: "p2-project-q1-a-iii",
     section: "A", questionRef: "2013 HL Paper 2 Q1(a)(iii) — Project Maths",
-    questionText: "Explain the following term: Independent events.",
+    questionText: "Explain each of the following terms: Independent events.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-project-q1-a-iii-solution-1", kind: "point", verbatim: "Partial Credit — Incomplete statement but with some merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -42838,7 +42838,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q1-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q1-a-iii.png",
           "srcHash": "4c186abf4569aab4003abf3b010fdbee",
-          "alt": "The question as printed on the paper — Explain the following term: Independent events.",
+          "alt": "The question as printed on the paper — Explain each of the following terms: Independent events.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43001,8 +43001,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q2-b", topicId: "maths-1-7", conceptId: "p2-project-q2-b",
     section: "A", questionRef: "2013 HL Paper 2 Q2(b) — Project Maths",
-    stem: "The heights of a certain type of plant at harvest are normally distributed with mean μ. Three hormones are tested on different large samples, whose heights remain normally distributed at harvest. Diagrams A, B and C show the expected distributions without hormones.",
-    questionText: "Sketch, on each diagram, a new distribution to show the effect of the hormone. A: increases the height of all plants. B: reduces the number of really small and really tall plants, with the mean unchanged. C: increases the number of small and tall plants, with the mean unchanged.",
+    stem: "The heights of a certain type of plant, when ready to harvest, are known to be normally distributed, with a mean of μ. A company tests the effects of three different growth hormones on this type of plant. The three hormones were used on a different large sample of the crop. After applying each hormone, it was found that the heights of the plants in the samples were still normally distributed at harvest time.",
+    questionText: "The diagrams A, B and C, on the next page, show the expected distribution of the heights of the plants, at harvest time, without the use of the hormones. The effect, on plant growth, of each of the hormones is described on the next page. Sketch, on each diagram, a new distribution to show the effect of the hormone. Hormone A The effect of hormone A was to increase the height of all of the plants. Hormone B The effect of hormone B was to reduce the number of really small plants and the number of really tall plants. The mean was unchanged. Hormone C The effect of hormone C was to increase the number of small plants and the number of tall plants. The mean was unchanged.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-project-q2-b-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -43026,7 +43026,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q2-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q2-b.png",
           "srcHash": "9b4fdb476b40073377b7520ff8465349",
-          "alt": "The question as printed on the paper — The heights of a certain type of plant at harvest are normally distributed with mean μ. Three hormones are tested on different large samples, whose heights remain normally distributed at harvest. Diagrams A, B and C show the expected distributions without hormones. Sketch, on each diagram, a new distribution to show the effect of the hormone. A: increases the height of all plants. B: reduces the number of really small and really tall plants, with the mean unchanged. C: increases the number of small and tall plants, with the mean unchanged.",
+          "alt": "The question as printed on the paper — The heights of a certain type of plant, when ready to harvest, are known to be normally distributed, with a mean of μ. A company tests the effects of three different growth hormones on this type of plant. The three hormones were used on a different large sample of the crop. After applying each hormone, it was found that the heights of the plants in the samples were still normally distributed at harvest time. The diagrams A, B and C, on the next page, show the expected distribution of the heights of the plants, at harvest time, without the use of the hormones. The effect, on plant growth, of each of the hormones is described on the next page. Sketch, on each diagram, a new distribution to show the effect of the hormone. Hormone A The effect of hormone A was to increase the height of all of the plants. Hormone B The effect of hormone B was to reduce the number of really small plants and the number of really tall plants. The mean was unchanged. Hormone C The effect of hormone C was to increase the number of small plants and the number of tall plants. The mean was unchanged.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43047,8 +43047,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q3-a", topicId: "maths-2-2", conceptId: "p2-project-q3-a",
     section: "A", questionRef: "2013 HL Paper 2 Q3(a) — Project Maths",
-    stem: "The equations of six lines are given: h: x = 3 − y; i: 2x − 4y = 3; k: y = −¼(2x − 7); l: 4x − 2y − 5 = 0; m: x + √3y − 10 = 0; n: √3x + y − 10 = 0.",
-    questionText: "Complete the table by matching each description to one or more of the lines: slope 2; intersects the y-axis at (0, −2½); equal intercepts on the axes; angle 150° with the positive sense of the x-axis; two perpendicular lines.",
+    stem: "The equations of six lines are given:",
+    questionText: "Complete the table below by matching each description given to one or more of the lines.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-project-q3-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any one correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -43072,7 +43072,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q3-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q3-a.png",
           "srcHash": "3ce3a2319b78916a54e29021b18afe16",
-          "alt": "The question as printed on the paper — The equations of six lines are given: h: x = 3 − y; i: 2x − 4y = 3; k: y = −¼(2x − 7); l: 4x − 2y − 5 = 0; m: x + √3y − 10 = 0; n: √3x + y − 10 = 0. Complete the table by matching each description to one or more of the lines: slope 2; intersects the y-axis at (0, −2½); equal intercepts on the axes; angle 150° with the positive sense of the x-axis; two perpendicular lines.",
+          "alt": "The question as printed on the paper — The equations of six lines are given: Complete the table below by matching each description given to one or more of the lines.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43138,8 +43138,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q4-a", topicId: "maths-2-2", conceptId: "p2-project-q4-a",
     section: "A", questionRef: "2013 HL Paper 2 Q4(a) — Project Maths",
-    stem: "The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent.",
-    questionText: "Complete the table: the equation of c₁, and the centre and radius of c₂.",
+    stem: "The circles c₁ and c₂ touch externally as shown.",
+    questionText: "Complete the following table:",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-project-q4-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any one correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -43163,7 +43163,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q4-a.png",
           "srcHash": "16229ad083f1a6b171cc0868dc7ba0f6",
-          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent. Complete the table: the equation of c₁, and the centre and radius of c₂.",
+          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. Complete the following table:",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43184,7 +43184,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q4-b-i", topicId: "maths-2-2", conceptId: "p2-project-q4-b-i",
     section: "A", questionRef: "2013 HL Paper 2 Q4(b)(i) — Project Maths",
-    stem: "The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent.",
+    stem: "The circles c₁ and c₂ touch externally as shown.",
     questionText: "Find the co-ordinates of the point of contact of c₁ and c₂.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -43211,7 +43211,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q4-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q4-b-i.png",
           "srcHash": "a401bf21bc8d6d6f36160054d514fb6c",
-          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent. Find the co-ordinates of the point of contact of c₁ and c₂.",
+          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. Find the co-ordinates of the point of contact of c₁ and c₂.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43232,7 +43232,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q4-b-ii", topicId: "maths-2-2", conceptId: "p2-project-q4-b-ii",
     section: "A", questionRef: "2013 HL Paper 2 Q4(b)(ii) — Project Maths",
-    stem: "The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent. Part (b)(i): find the point of contact.",
+    stem: "The circles c₁ and c₂ touch externally as shown.",
     questionText: "Hence, or otherwise, find the equation of the tangent, t, common to c₁ and c₂.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -43256,7 +43256,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q4-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q4-b-ii.png",
           "srcHash": "57fab9a9ffe537e933901d090153ff9a",
-          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent. Part (b)(i): find the point of contact. Hence, or otherwise, find the equation of the tangent, t, common to c₁ and c₂.",
+          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. Hence, or otherwise, find the equation of the tangent, t, common to c₁ and c₂.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43460,7 +43460,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q6a-a", topicId: "maths-2-1", conceptId: "p2-project-q6a-a",
     section: "A", questionRef: "2013 HL Paper 2 Q6A(a)(i), (a)(ii), (a)(iii) — Project Maths",
-    questionText: "Complete each statement: (i) The circumcentre of a triangle is the point of intersection of . (ii) The incentre of a triangle is the point of intersection of . (iii) The centroid of a triangle is the point of intersection of .",
+    questionText: "Complete each of the following statements. (i) The circumcentre of a triangle is the point of intersection of (ii) The incentre of a triangle is the point of intersection of (iii) The centroid of a triangle is the point of intersection of",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-project-q6a-a-solution-1", kind: "point", verbatim: "Low Partial Credit — One partially correct statement", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -43487,7 +43487,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q6A-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q6A-a-i.png",
           "srcHash": "0b71ad3d0b30babe9e53d87df406fc46",
-          "alt": "The question as printed on the paper — Complete each statement: (i) The circumcentre of a triangle is the point of intersection of ____. (ii) The incentre of a triangle is the point of intersection of ____. (iii) The centroid of a triangle is the point of intersection of ____.",
+          "alt": "The question as printed on the paper — Complete each of the following statements. (i) The circumcentre of a triangle is the point of intersection of ____ (ii) The incentre of a triangle is the point of intersection of ____ (iii) The centroid of a triangle is the point of intersection of ____",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43646,7 +43646,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q6b-b", topicId: "maths-2-1", conceptId: "p2-project-q6b-b",
     section: "A", questionRef: "2013 HL Paper 2 Q6B(b) — Project Maths",
-    questionText: "In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
+    stem: "In the parallelogram ABCD, DE is perpendicular to AC. BF is perpendicular to AC.",
+    questionText: "Prove that EBFD is a parallelogram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-hl-p2-project-q6b-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any correct step e.g.,", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -43671,7 +43672,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q6B-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q6B-b.png",
           "srcHash": "1bdf978dd4cf61c7bc8ae1df5a43d935",
-          "alt": "The question as printed on the paper — In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
+          "alt": "The question as printed on the paper — In the parallelogram ABCD, DE is perpendicular to AC. BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43692,7 +43693,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-a-i", topicId: "maths-1-4", conceptId: "p2-project-q7-a-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(a)(i) — Project Maths",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
     questionText: "Go Fast Airlines used a stratified random sample to conduct the survey. Explain what is meant by a stratified random sample.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -43716,7 +43717,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-a-i.png",
           "srcHash": "d10721d0e7d4755295377782f9b3bb54",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Go Fast Airlines used a stratified random sample to conduct the survey. Explain what is meant by a stratified random sample.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Go Fast Airlines used a stratified random sample to conduct the survey. Explain what is meant by a stratified random sample.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43737,7 +43738,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-a-ii", topicId: "maths-1-4", conceptId: "p2-project-q7-a-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(a)(ii) — Project Maths",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. The sample was a stratified random sample.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Go Fast Airlines used a stratified random sample to conduct the survey.",
     questionText: "Write down 4 different passenger groups that the company might have included in their sample.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -43761,7 +43762,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-a-ii.png",
           "srcHash": "e977043ef0a54378d55415b9f63b67dc",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. The sample was a stratified random sample. Write down 4 different passenger groups that the company might have included in their sample.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Go Fast Airlines used a stratified random sample to conduct the survey. Write down 4 different passenger groups that the company might have included in their sample.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43782,8 +43783,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-b-i", topicId: "maths-1-2", conceptId: "p2-project-q7-b-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(b)(i) — Project Maths",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
-    questionText: "What is the probability that a passenger selected at random from this sample (1) had his/her flight delayed; (2) was not satisfied with the overall service?",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+    questionText: "What is the probability that a passenger selected at random from this sample ▪ had his/her flight delayed ▪ was not satisfied with the overall service.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-project-q7-b-i-solution-1", kind: "point", verbatim: "Partial Credit — One correct probability", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -43806,7 +43807,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-b-i.png",
           "srcHash": "743dd893d1f96fd5aebd81c6fa2cc1ce",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. What is the probability that a passenger selected at random from this sample (1) had his/her flight delayed; (2) was not satisfied with the overall service?",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. What is the probability that a passenger selected at random from this sample ▪ had his/her flight delayed ▪ was not satisfied with the overall service.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43827,8 +43828,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-b-ii", topicId: "maths-1-2", conceptId: "p2-project-q7-b-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(b)(ii) — Project Maths",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (b)(i): calculate the probability of a delayed flight and the probability of dissatisfaction.",
-    questionText: "An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be the product of the two probabilities in (i). Do you agree? Give a reason.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be equal to the product of the two probabilities in (i) above.",
+    questionText: "Do you agree with the employee? Give a reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-project-q7-b-ii-solution-1", kind: "point", verbatim: "Partial Credit — Correct answer without explanation", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -43851,7 +43852,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-b-ii.png",
           "srcHash": "59aa3cb95afdee5af80d9984655380f5",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (b)(i): calculate the probability of a delayed flight and the probability of dissatisfaction. An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be the product of the two probabilities in (i). Do you agree? Give a reason.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be equal to the product of the two probabilities in (i) above. Do you agree with the employee? Give a reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43873,7 +43874,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-hl-p2-project-q7-c", topicId: "maths-1-6", conceptId: "p2-project-q7-c",
     section: "B", questionRef: "2013 HL Paper 2 Q7(c) — Project Maths",
     stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
-    questionText: "Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
+    questionText: "Which of the graphs below do you think is most likely to represent the distribution of the weights of passenger baggage?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-project-q7-c-solution-1", kind: "point", verbatim: "Partial Credit — Correct answer without explanation", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -43896,7 +43897,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-c.png",
           "srcHash": "92eaef5c0f16b11903a713b454453df3",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Which of the graphs below do you think is most likely to represent the distribution of the weights of passenger baggage?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43917,7 +43918,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-d-i", topicId: "maths-1-6", conceptId: "p2-project-q7-d-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(d)(i) — Project Maths",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
     questionText: "Draw a sketch of the possible distribution of the ages of the passengers based on the data in the survey.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -43940,7 +43941,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-d-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-d-i.png",
           "srcHash": "68b8bd21bdd5c773a159f5bdbc233b52",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Draw a sketch of the possible distribution of the ages of the passengers based on the data in the survey.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Draw a sketch of the possible distribution of the ages of the passengers based on the data in the survey.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -43961,8 +43962,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-d-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-d-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(d)(ii) — Project Maths",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (d)(i): sketch a possible distribution of passenger ages.",
-    questionText: "Explain your answer to (d)(i).",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+    questionText: "Explain your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-project-q7-d-ii-solution-1", kind: "point", verbatim: "Partial Credit — Mention of mean and median but interpretation not related to candidate’s curve", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -43984,7 +43985,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-d-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-d-ii.png",
           "srcHash": "a74feaad11ed1e2516f9d2b9efb52493",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (d)(i): sketch a possible distribution of passenger ages. Explain your answer to (d)(i).",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Explain your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44005,7 +44006,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-e-i", topicId: "maths-1-7", conceptId: "p2-project-q7-e-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(e)(i) — Project Maths",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
     questionText: "The company repeatedly asserts that 70% of their customers are satisfied with their overall service. Use an hypothesis test at the 5% level of significance to decide whether there is sufficient evidence to conclude that their claim is valid in May. Write the null hypothesis and state your conclusion clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -44034,7 +44035,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-e-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-e-i.png",
           "srcHash": "2a5a4ece0f448ec766ccc17944c6d6fc",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. The company repeatedly asserts that 70% of their customers are satisfied with their overall service. Use an hypothesis test at the 5% level of significance to decide whether there is sufficient evidence to conclude that their claim is valid in May. Write the null hypothesis and state your conclusion clearly.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The company repeatedly asserts that 70% of their customers are satisfied with their overall service. Use an hypothesis test at the 5% level of significance to decide whether there is sufficient evidence to conclude that their claim is valid in May. Write the null hypothesis and state your conclusion clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44056,8 +44057,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-e-ii", topicId: "maths-1-7", conceptId: "p2-project-q7-e-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(e)(ii) — Project Maths",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month.",
-    questionText: "A manager says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+    questionText: "A manager of the airline says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-project-q7-e-ii-solution-1", kind: "point", verbatim: "Partial Credit — Correct answer but no explanation", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -44080,7 +44081,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-e-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-e-ii.png",
           "srcHash": "6a8af820b19a29a77e0e7c2605acdaf5",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. A manager says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. A manager of the airline says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44101,7 +44102,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-f-i", topicId: "maths-1-6", conceptId: "p2-project-q7-f-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(f)(i) — Project Maths",
-    stem: "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30).",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
     questionText: "Draw a scatter plot of the data.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -44125,7 +44126,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-f-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-f-i.png",
           "srcHash": "1bc465168ccf385171075219c45feb24",
-          "alt": "The question as printed on the paper — Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Draw a scatter plot of the data.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. Draw a scatter plot of the data.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44146,7 +44147,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-f-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-f-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(f)(ii) — Project Maths",
-    stem: "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30).",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
     questionText: "Calculate the correlation coefficient between passenger age and in-flight spend.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44168,7 +44169,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-f-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-f-ii.png",
           "srcHash": "5ba32309d4ada42551c956f06ee8f25c",
-          "alt": "The question as printed on the paper — Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Calculate the correlation coefficient between passenger age and in-flight spend.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. Calculate the correlation coefficient between passenger age and in-flight spend.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44189,7 +44190,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-f-iii", topicId: "maths-1-6", conceptId: "p2-project-q7-f-iii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(f)(iii) — Project Maths",
-    stem: "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Parts (f)(i) and (ii): draw the scatter plot and calculate the correlation coefficient.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
     questionText: "What can you conclude from the completed scatter plot and the correlation coefficient?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44212,7 +44213,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-f-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-f-iii.png",
           "srcHash": "6c57fa41964eb0dd6b173e672dfe1b51",
-          "alt": "The question as printed on the paper — Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Parts (f)(i) and (ii): draw the scatter plot and calculate the correlation coefficient. What can you conclude from the completed scatter plot and the correlation coefficient?",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. What can you conclude from the completed scatter plot and the correlation coefficient?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44233,7 +44234,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-project-q7-f-iv", topicId: "maths-1-6", conceptId: "p2-project-q7-f-iv",
     section: "B", questionRef: "2013 HL Paper 2 Q7(f)(iv) — Project Maths",
-    stem: "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Part (f)(i): draw the scatter plot.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
     questionText: "Sketch the line of best fit in the completed scatter plot above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44255,7 +44256,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-f-iv",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-f-iv.png",
           "srcHash": "7e76140e43d9b09372db1aa94a194526",
-          "alt": "The question as printed on the paper — Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Part (f)(i): draw the scatter plot. Sketch the line of best fit in the completed scatter plot above.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. Sketch the line of best fit in the completed scatter plot above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -44555,7 +44556,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-hl-p2-project-q9-c-i", topicId: "maths-3-4", conceptId: "p2-project-q9-c-i",
     section: "B", questionRef: "2013 HL Paper 2 Q9(c)(i) — Project Maths",
     stem: "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
-    questionText: "Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
+    questionText: "Complete the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-project-q9-c-i-solution-1", kind: "point", verbatim: "Partial Credit — Two correct entries", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -44577,7 +44578,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-c-i.png",
           "srcHash": "d17b6e69ae981656c5bdf980ecc9e862",
-          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
+          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Complete the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45093,7 +45094,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q4-a-ii", topicId: "maths-3-3", conceptId: "p1-q4-a-ii",
     section: "A", questionRef: "2013 HL Paper 1 Q4(a)(ii)",
-    stem: "Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Part (a)(i): the equivalent monthly interest rate is 0·327%, correct to 3 decimal places.",
+    stem: "Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%.",
     questionText: "Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -45120,7 +45121,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q4-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q4-a-ii.png",
           "srcHash": "0ceb54250a4b41269f6597d2d2be4774",
-          "alt": "The question as printed on the paper — Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Part (a)(i): the equivalent monthly interest rate is 0·327%, correct to 3 decimal places. Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?",
+          "alt": "The question as printed on the paper — Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45361,7 +45362,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q5-e", topicId: "maths-5-1", conceptId: "p1-q5-e",
     section: "B", questionRef: "2013 HL Paper 1 Q5(e)",
-    stem: "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. Part (d): find the ticket price that maximises expected income.",
+    stem: "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people.",
     questionText: "Find this maximum expected income.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45384,7 +45385,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q5-e",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q5-e.png",
           "srcHash": "467e9f782460bb201306da30c6695aaf",
-          "alt": "The question as printed on the paper — A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. Part (d): find the ticket price that maximises expected income. Find this maximum expected income.",
+          "alt": "The question as printed on the paper — A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. Find this maximum expected income.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45454,7 +45455,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q5-g", topicId: "maths-4-2", conceptId: "p1-q5-g",
     section: "B", questionRef: "2013 HL Paper 1 Q5(g)",
-    stem: "The stadium can hold 25 000 people.",
+    stem: "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people.",
     questionText: "The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for €16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was €365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by €14 000. How many family tickets were sold?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45485,7 +45486,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q5-g",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q5-g.png",
           "srcHash": "70cdc35b6fc5ce06ae3de9953726bc79",
-          "alt": "The question as printed on the paper — The stadium can hold 25 000 people. The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for €16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was €365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by €14 000. How many family tickets were sold?",
+          "alt": "The question as printed on the paper — A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for €16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was €365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by €14 000. How many family tickets were sold?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -45857,7 +45858,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q7-b-ii", topicId: "maths-5-2", conceptId: "p1-q7-b-ii",
     section: "C", questionRef: "2013 HL Paper 1 Q7(b)(ii)",
-    stem: "A curve is defined by the parametric equations x = 1 + e^(−t), y = t² + 2e^t. Part (b)(i): dy/dx = −2e^t(t + e^t).",
+    stem: "A curve is defined by the parametric equations x = 1 + e^(−t), y = t² + 2e^t.",
     questionText: "Hence, find the equation of the tangent to the curve at the point x = 2.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45883,7 +45884,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q7-b-ii.png",
           "srcHash": "797b2d76d848887856b6fb720d04980b",
-          "alt": "The question as printed on the paper — A curve is defined by the parametric equations x = 1 + e^(−t), y = t² + 2e^t. Part (b)(i): dy/dx = −2e^t(t + e^t). Hence, find the equation of the tangent to the curve at the point x = 2.",
+          "alt": "The question as printed on the paper — A curve is defined by the parametric equations x = 1 + e^(−t), y = t² + 2e^t. Hence, find the equation of the tangent to the curve at the point x = 2.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46078,8 +46079,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q8-b-ii", topicId: "maths-5-2", conceptId: "p1-q8-b-ii",
     section: "C", questionRef: "2013 HL Paper 1 Q8(b)(ii)",
-    stem: "The function f(x) = x³ + ax² + bx has turning points at x = 2 and x = −4/3. Part (b)(i): find a and b.",
-    questionText: "Find the co-ordinates of the turning points and then draw a sketch of the curve y = f(x).",
+    stem: "The function f(x) = x³ + ax² + bx has turning points at x = 2 and x = −4/3.",
+    questionText: "Find the co-ordinates of the turning points and hence draw a sketch of the curve y = f(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p1-q8-b-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Curve of correct shape", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46101,7 +46102,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q8-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q8-b-ii.png",
           "srcHash": "a736752f9b132d50734ea6a12f36e386",
-          "alt": "The question as printed on the paper — The function f(x) = x³ + ax² + bx has turning points at x = 2 and x = −4/3. Part (b)(i): find a and b. Find the co-ordinates of the turning points and then draw a sketch of the curve y = f(x).",
+          "alt": "The question as printed on the paper — The function f(x) = x³ + ax² + bx has turning points at x = 2 and x = −4/3. Find the co-ordinates of the turning points and hence draw a sketch of the curve y = f(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46164,7 +46165,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q8-c-ii", topicId: "maths-5-2", conceptId: "p1-q8-c-ii",
     section: "C", questionRef: "2013 HL Paper 1 Q8(c)(ii)",
-    stem: "The graphs are y = 4x and y = x³ in the domain −2 ≤ x ≤ 2, x ∈ ℝ.",
     questionText: "Find the area of the region in the first quadrant enclosed by the two graphs.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -46190,7 +46190,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q8-c-ii.png",
           "srcHash": "7f9a167d4edbfca1c34674950bc9d590",
-          "alt": "The question as printed on the paper — The graphs are y = 4x and y = x³ in the domain −2 ≤ x ≤ 2, x ∈ ℝ. Find the area of the region in the first quadrant enclosed by the two graphs.",
+          "alt": "The question as printed on the paper — Find the area of the region in the first quadrant enclosed by the two graphs.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46211,7 +46211,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p1-q8-c-iii", topicId: "maths-5-2", conceptId: "p1-q8-c-iii",
     section: "C", questionRef: "2013 HL Paper 1 Q8(c)(iii)",
-    stem: "The graphs are y = 4x and y = x³ in the domain −2 ≤ x ≤ 2, x ∈ ℝ. Part (c)(ii): find the area enclosed in the first quadrant.",
     questionText: "Write down the total area enclosed between the two graphs and give a reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -46233,7 +46232,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p1-q8-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p1-q8-c-iii.png",
           "srcHash": "2234d0d5feac680f7c25d7f0720259e1",
-          "alt": "The question as printed on the paper — The graphs are y = 4x and y = x³ in the domain −2 ≤ x ≤ 2, x ∈ ℝ. Part (c)(ii): find the area enclosed in the first quadrant. Write down the total area enclosed between the two graphs and give a reason for your answer.",
+          "alt": "The question as printed on the paper — Write down the total area enclosed between the two graphs and give a reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46254,7 +46253,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q1-a-i", topicId: "maths-1-2", conceptId: "p2-q1-a-i",
     section: "A", questionRef: "2013 HL Paper 2 Q1(a)(i)",
-    questionText: "Explain the following term: Sample space.",
+    questionText: "Explain each of the following terms: Sample space",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-q1-a-i-solution-1", kind: "point", verbatim: "Partial Credit — Incomplete statement but with some merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46277,7 +46276,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q1-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q1-a-i.png",
           "srcHash": "c9379efeec28784f5e953779978b3fd7",
-          "alt": "The question as printed on the paper — Explain the following term: Sample space.",
+          "alt": "The question as printed on the paper — Explain each of the following terms: Sample space",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46298,7 +46297,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q1-a-ii", topicId: "maths-1-2", conceptId: "p2-q1-a-ii",
     section: "A", questionRef: "2013 HL Paper 2 Q1(a)(ii)",
-    questionText: "Explain the following term: Mutually exclusive events.",
+    questionText: "Explain each of the following terms: Mutually exclusive events",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-q1-a-ii-solution-1", kind: "point", verbatim: "Partial Credit — Incomplete statement but with some merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46322,7 +46321,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q1-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q1-a-ii.png",
           "srcHash": "98aa9f981fce78843d1c64464c602ea5",
-          "alt": "The question as printed on the paper — Explain the following term: Mutually exclusive events.",
+          "alt": "The question as printed on the paper — Explain each of the following terms: Mutually exclusive events",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46343,7 +46342,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q1-a-iii", topicId: "maths-1-2", conceptId: "p2-q1-a-iii",
     section: "A", questionRef: "2013 HL Paper 2 Q1(a)(iii)",
-    questionText: "Explain the following term: Independent events.",
+    questionText: "Explain each of the following terms: Independent events.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-q1-a-iii-solution-1", kind: "point", verbatim: "Partial Credit — Incomplete statement but with some merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46366,7 +46365,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q1-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q1-a-iii.png",
           "srcHash": "4c186abf4569aab4003abf3b010fdbee",
-          "alt": "The question as printed on the paper — Explain the following term: Independent events.",
+          "alt": "The question as printed on the paper — Explain each of the following terms: Independent events.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46529,8 +46528,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q2-b", topicId: "maths-1-7", conceptId: "p2-q2-b",
     section: "A", questionRef: "2013 HL Paper 2 Q2(b)",
-    stem: "The heights of a certain type of plant at harvest are normally distributed with mean μ. Three hormones are tested on different large samples, whose heights remain normally distributed at harvest. Diagrams A, B and C show the expected distributions without hormones.",
-    questionText: "Sketch, on each diagram, a new distribution to show the effect of the hormone. A: increases the height of all plants. B: reduces the number of really small and really tall plants, with the mean unchanged. C: increases the number of small and tall plants, with the mean unchanged.",
+    stem: "The heights of a certain type of plant, when ready to harvest, are known to be normally distributed, with a mean of μ. A company tests the effects of three different growth hormones on this type of plant. The three hormones were used on a different large sample of the crop. After applying each hormone, it was found that the heights of the plants in the samples were still normally distributed at harvest time.",
+    questionText: "The diagrams A, B and C, on the next page, show the expected distribution of the heights of the plants, at harvest time, without the use of the hormones. The effect, on plant growth, of each of the hormones is described on the next page. Sketch, on each diagram, a new distribution to show the effect of the hormone. Hormone A The effect of hormone A was to increase the height of all of the plants. Hormone B The effect of hormone B was to reduce the number of really small plants and the number of really tall plants. The mean was unchanged. Hormone C The effect of hormone C was to increase the number of small plants and the number of tall plants. The mean was unchanged.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-q2-b-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46554,7 +46553,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q2-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q2-b.png",
           "srcHash": "9b4fdb476b40073377b7520ff8465349",
-          "alt": "The question as printed on the paper — The heights of a certain type of plant at harvest are normally distributed with mean μ. Three hormones are tested on different large samples, whose heights remain normally distributed at harvest. Diagrams A, B and C show the expected distributions without hormones. Sketch, on each diagram, a new distribution to show the effect of the hormone. A: increases the height of all plants. B: reduces the number of really small and really tall plants, with the mean unchanged. C: increases the number of small and tall plants, with the mean unchanged.",
+          "alt": "The question as printed on the paper — The heights of a certain type of plant, when ready to harvest, are known to be normally distributed, with a mean of μ. A company tests the effects of three different growth hormones on this type of plant. The three hormones were used on a different large sample of the crop. After applying each hormone, it was found that the heights of the plants in the samples were still normally distributed at harvest time. The diagrams A, B and C, on the next page, show the expected distribution of the heights of the plants, at harvest time, without the use of the hormones. The effect, on plant growth, of each of the hormones is described on the next page. Sketch, on each diagram, a new distribution to show the effect of the hormone. Hormone A The effect of hormone A was to increase the height of all of the plants. Hormone B The effect of hormone B was to reduce the number of really small plants and the number of really tall plants. The mean was unchanged. Hormone C The effect of hormone C was to increase the number of small plants and the number of tall plants. The mean was unchanged.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46575,8 +46574,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q3-a", topicId: "maths-2-2", conceptId: "p2-q3-a",
     section: "A", questionRef: "2013 HL Paper 2 Q3(a)",
-    stem: "The equations of six lines are given: h: x = 3 − y; i: 2x − 4y = 3; k: y = −¼(2x − 7); l: 4x − 2y − 5 = 0; m: x + √3y − 10 = 0; n: √3x + y − 10 = 0.",
-    questionText: "Complete the table by matching each description to one or more of the lines: slope 2; intersects the y-axis at (0, −2½); equal intercepts on the axes; angle 150° with the positive sense of the x-axis; two perpendicular lines.",
+    stem: "The equations of six lines are given:",
+    questionText: "Complete the table below by matching each description given to one or more of the lines.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-q3-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any one correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46600,7 +46599,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q3-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q3-a.png",
           "srcHash": "3ce3a2319b78916a54e29021b18afe16",
-          "alt": "The question as printed on the paper — The equations of six lines are given: h: x = 3 − y; i: 2x − 4y = 3; k: y = −¼(2x − 7); l: 4x − 2y − 5 = 0; m: x + √3y − 10 = 0; n: √3x + y − 10 = 0. Complete the table by matching each description to one or more of the lines: slope 2; intersects the y-axis at (0, −2½); equal intercepts on the axes; angle 150° with the positive sense of the x-axis; two perpendicular lines.",
+          "alt": "The question as printed on the paper — The equations of six lines are given: Complete the table below by matching each description given to one or more of the lines.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46666,8 +46665,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q4-a", topicId: "maths-2-2", conceptId: "p2-q4-a",
     section: "A", questionRef: "2013 HL Paper 2 Q4(a)",
-    stem: "The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent.",
-    questionText: "Complete the table: the equation of c₁, and the centre and radius of c₂.",
+    stem: "The circles c₁ and c₂ touch externally as shown.",
+    questionText: "Complete the following table:",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-q4-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any one correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46691,7 +46690,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q4-a.png",
           "srcHash": "16229ad083f1a6b171cc0868dc7ba0f6",
-          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent. Complete the table: the equation of c₁, and the centre and radius of c₂.",
+          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. Complete the following table:",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46712,7 +46711,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q4-b-i", topicId: "maths-2-2", conceptId: "p2-q4-b-i",
     section: "A", questionRef: "2013 HL Paper 2 Q4(b)(i)",
-    stem: "The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent.",
+    stem: "The circles c₁ and c₂ touch externally as shown.",
     questionText: "Find the co-ordinates of the point of contact of c₁ and c₂.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -46739,7 +46738,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q4-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q4-b-i.png",
           "srcHash": "a401bf21bc8d6d6f36160054d514fb6c",
-          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent. Find the co-ordinates of the point of contact of c₁ and c₂.",
+          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. Find the co-ordinates of the point of contact of c₁ and c₂.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46760,7 +46759,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q4-b-ii", topicId: "maths-2-2", conceptId: "p2-q4-b-ii",
     section: "A", questionRef: "2013 HL Paper 2 Q4(b)(ii)",
-    stem: "The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent. Part (b)(i): find the point of contact.",
+    stem: "The circles c₁ and c₂ touch externally as shown.",
     questionText: "Hence, or otherwise, find the equation of the tangent, t, common to c₁ and c₂.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -46784,7 +46783,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q4-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q4-b-ii.png",
           "srcHash": "57fab9a9ffe537e933901d090153ff9a",
-          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent. Part (b)(i): find the point of contact. Hence, or otherwise, find the equation of the tangent, t, common to c₁ and c₂.",
+          "alt": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. Hence, or otherwise, find the equation of the tangent, t, common to c₁ and c₂.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -46988,7 +46987,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q6a-a", topicId: "maths-2-1", conceptId: "p2-q6a-a",
     section: "A", questionRef: "2013 HL Paper 2 Q6A(a)(i), (a)(ii), (a)(iii)",
-    questionText: "Complete each statement: (i) The circumcentre of a triangle is the point of intersection of . (ii) The incentre of a triangle is the point of intersection of . (iii) The centroid of a triangle is the point of intersection of .",
+    questionText: "Complete each of the following statements. (i) The circumcentre of a triangle is the point of intersection of (ii) The incentre of a triangle is the point of intersection of (iii) The centroid of a triangle is the point of intersection of",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-q6a-a-solution-1", kind: "point", verbatim: "Low Partial Credit — One partially correct statement", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47015,7 +47014,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q6A-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q6A-a-i.png",
           "srcHash": "0b71ad3d0b30babe9e53d87df406fc46",
-          "alt": "The question as printed on the paper — Complete each statement: (i) The circumcentre of a triangle is the point of intersection of ____. (ii) The incentre of a triangle is the point of intersection of ____. (iii) The centroid of a triangle is the point of intersection of ____.",
+          "alt": "The question as printed on the paper — Complete each of the following statements. (i) The circumcentre of a triangle is the point of intersection of ____ (ii) The incentre of a triangle is the point of intersection of ____ (iii) The centroid of a triangle is the point of intersection of ____",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47174,7 +47173,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q6b-b", topicId: "maths-2-1", conceptId: "p2-q6b-b",
     section: "A", questionRef: "2013 HL Paper 2 Q6B(b)",
-    questionText: "In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
+    stem: "In the parallelogram ABCD, DE is perpendicular to AC. BF is perpendicular to AC.",
+    questionText: "Prove that EBFD is a parallelogram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-hl-p2-q6b-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any correct step e.g.,", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47199,7 +47199,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q6B-b",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q6B-b.png",
           "srcHash": "1bdf978dd4cf61c7bc8ae1df5a43d935",
-          "alt": "The question as printed on the paper — In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
+          "alt": "The question as printed on the paper — In the parallelogram ABCD, DE is perpendicular to AC. BF is perpendicular to AC. Prove that EBFD is a parallelogram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47220,7 +47220,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-a-i", topicId: "maths-1-4", conceptId: "p2-q7-a-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(a)(i)",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
     questionText: "Go Fast Airlines used a stratified random sample to conduct the survey. Explain what is meant by a stratified random sample.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47244,7 +47244,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-a-i.png",
           "srcHash": "d10721d0e7d4755295377782f9b3bb54",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Go Fast Airlines used a stratified random sample to conduct the survey. Explain what is meant by a stratified random sample.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Go Fast Airlines used a stratified random sample to conduct the survey. Explain what is meant by a stratified random sample.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47265,7 +47265,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-a-ii", topicId: "maths-1-4", conceptId: "p2-q7-a-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(a)(ii)",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. The sample was a stratified random sample.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Go Fast Airlines used a stratified random sample to conduct the survey.",
     questionText: "Write down 4 different passenger groups that the company might have included in their sample.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47289,7 +47289,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-a-ii.png",
           "srcHash": "e977043ef0a54378d55415b9f63b67dc",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. The sample was a stratified random sample. Write down 4 different passenger groups that the company might have included in their sample.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Go Fast Airlines used a stratified random sample to conduct the survey. Write down 4 different passenger groups that the company might have included in their sample.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47310,8 +47310,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-b-i", topicId: "maths-1-2", conceptId: "p2-q7-b-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(b)(i)",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
-    questionText: "What is the probability that a passenger selected at random from this sample (1) had his/her flight delayed; (2) was not satisfied with the overall service?",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+    questionText: "What is the probability that a passenger selected at random from this sample ▪ had his/her flight delayed ▪ was not satisfied with the overall service.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-q7-b-i-solution-1", kind: "point", verbatim: "Partial Credit — One correct probability", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47334,7 +47334,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-b-i.png",
           "srcHash": "743dd893d1f96fd5aebd81c6fa2cc1ce",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. What is the probability that a passenger selected at random from this sample (1) had his/her flight delayed; (2) was not satisfied with the overall service?",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. What is the probability that a passenger selected at random from this sample ▪ had his/her flight delayed ▪ was not satisfied with the overall service.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47355,8 +47355,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-b-ii", topicId: "maths-1-2", conceptId: "p2-q7-b-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(b)(ii)",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (b)(i): calculate the probability of a delayed flight and the probability of dissatisfaction.",
-    questionText: "An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be the product of the two probabilities in (i). Do you agree? Give a reason.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be equal to the product of the two probabilities in (i) above.",
+    questionText: "Do you agree with the employee? Give a reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-q7-b-ii-solution-1", kind: "point", verbatim: "Partial Credit — Correct answer without explanation", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47379,7 +47379,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-b-ii.png",
           "srcHash": "59aa3cb95afdee5af80d9984655380f5",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (b)(i): calculate the probability of a delayed flight and the probability of dissatisfaction. An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be the product of the two probabilities in (i). Do you agree? Give a reason.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be equal to the product of the two probabilities in (i) above. Do you agree with the employee? Give a reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47401,7 +47401,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-hl-p2-q7-c", topicId: "maths-1-6", conceptId: "p2-q7-c",
     section: "B", questionRef: "2013 HL Paper 2 Q7(c)",
     stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
-    questionText: "Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
+    questionText: "Which of the graphs below do you think is most likely to represent the distribution of the weights of passenger baggage?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-q7-c-solution-1", kind: "point", verbatim: "Partial Credit — Correct answer without explanation", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47424,7 +47424,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-c.png",
           "srcHash": "92eaef5c0f16b11903a713b454453df3",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Which of the graphs below do you think is most likely to represent the distribution of the weights of passenger baggage?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47445,7 +47445,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-d-i", topicId: "maths-1-6", conceptId: "p2-q7-d-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(d)(i)",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
     questionText: "Draw a sketch of the possible distribution of the ages of the passengers based on the data in the survey.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47468,7 +47468,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-d-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-d-i.png",
           "srcHash": "68b8bd21bdd5c773a159f5bdbc233b52",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Draw a sketch of the possible distribution of the ages of the passengers based on the data in the survey.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Draw a sketch of the possible distribution of the ages of the passengers based on the data in the survey.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47489,8 +47489,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-d-ii", topicId: "maths-1-6", conceptId: "p2-q7-d-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(d)(ii)",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (d)(i): sketch a possible distribution of passenger ages.",
-    questionText: "Explain your answer to (d)(i).",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+    questionText: "Explain your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-q7-d-ii-solution-1", kind: "point", verbatim: "Partial Credit — Mention of mean and median but interpretation not related to candidate’s curve", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47512,7 +47512,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-d-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-d-ii.png",
           "srcHash": "a74feaad11ed1e2516f9d2b9efb52493",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (d)(i): sketch a possible distribution of passenger ages. Explain your answer to (d)(i).",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Explain your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47533,7 +47533,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-e-i", topicId: "maths-1-7", conceptId: "p2-q7-e-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(e)(i)",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
     questionText: "The company repeatedly asserts that 70% of their customers are satisfied with their overall service. Use an hypothesis test at the 5% level of significance to decide whether there is sufficient evidence to conclude that their claim is valid in May. Write the null hypothesis and state your conclusion clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47562,7 +47562,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-e-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-e-i.png",
           "srcHash": "2a5a4ece0f448ec766ccc17944c6d6fc",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. The company repeatedly asserts that 70% of their customers are satisfied with their overall service. Use an hypothesis test at the 5% level of significance to decide whether there is sufficient evidence to conclude that their claim is valid in May. Write the null hypothesis and state your conclusion clearly.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The company repeatedly asserts that 70% of their customers are satisfied with their overall service. Use an hypothesis test at the 5% level of significance to decide whether there is sufficient evidence to conclude that their claim is valid in May. Write the null hypothesis and state your conclusion clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47584,8 +47584,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-e-ii", topicId: "maths-1-7", conceptId: "p2-q7-e-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(e)(ii)",
-    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month.",
-    questionText: "A manager says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+    questionText: "A manager of the airline says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-hl-p2-q7-e-ii-solution-1", kind: "point", verbatim: "Partial Credit — Correct answer but no explanation", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47608,7 +47608,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-e-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-e-ii.png",
           "srcHash": "6a8af820b19a29a77e0e7c2605acdaf5",
-          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. A manager says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. A manager of the airline says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47629,7 +47629,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-f-i", topicId: "maths-1-6", conceptId: "p2-q7-f-i",
     section: "B", questionRef: "2013 HL Paper 2 Q7(f)(i)",
-    stem: "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30).",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
     questionText: "Draw a scatter plot of the data.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47653,7 +47653,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-f-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-f-i.png",
           "srcHash": "1bc465168ccf385171075219c45feb24",
-          "alt": "The question as printed on the paper — Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Draw a scatter plot of the data.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. Draw a scatter plot of the data.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47674,7 +47674,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-f-ii", topicId: "maths-1-6", conceptId: "p2-q7-f-ii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(f)(ii)",
-    stem: "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30).",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
     questionText: "Calculate the correlation coefficient between passenger age and in-flight spend.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47696,7 +47696,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-f-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-f-ii.png",
           "srcHash": "5ba32309d4ada42551c956f06ee8f25c",
-          "alt": "The question as printed on the paper — Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Calculate the correlation coefficient between passenger age and in-flight spend.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. Calculate the correlation coefficient between passenger age and in-flight spend.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47717,7 +47717,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-f-iii", topicId: "maths-1-6", conceptId: "p2-q7-f-iii",
     section: "B", questionRef: "2013 HL Paper 2 Q7(f)(iii)",
-    stem: "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Parts (f)(i) and (ii): draw the scatter plot and calculate the correlation coefficient.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
     questionText: "What can you conclude from the completed scatter plot and the correlation coefficient?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47740,7 +47740,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-f-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-f-iii.png",
           "srcHash": "6c57fa41964eb0dd6b173e672dfe1b51",
-          "alt": "The question as printed on the paper — Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Parts (f)(i) and (ii): draw the scatter plot and calculate the correlation coefficient. What can you conclude from the completed scatter plot and the correlation coefficient?",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. What can you conclude from the completed scatter plot and the correlation coefficient?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -47761,7 +47761,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Higher Level — © State Examinations Commission.",
     id: "maths-2013-hl-p2-q7-f-iv", topicId: "maths-1-6", conceptId: "p2-q7-f-iv",
     section: "B", questionRef: "2013 HL Paper 2 Q7(f)(iv)",
-    stem: "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Part (f)(i): draw the scatter plot.",
+    stem: "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
     questionText: "Sketch the line of best fit in the completed scatter plot above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47783,7 +47783,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q7-f-iv",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q7-f-iv.png",
           "srcHash": "7e76140e43d9b09372db1aa94a194526",
-          "alt": "The question as printed on the paper — Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Part (f)(i): draw the scatter plot. Sketch the line of best fit in the completed scatter plot above.",
+          "alt": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. Sketch the line of best fit in the completed scatter plot above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },
@@ -48083,7 +48083,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-hl-p2-q9-c-i", topicId: "maths-3-4", conceptId: "p2-q9-c-i",
     section: "B", questionRef: "2013 HL Paper 2 Q9(c)(i)",
     stem: "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
-    questionText: "Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
+    questionText: "Complete the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-hl-p2-q9-c-i-solution-1", kind: "point", verbatim: "Partial Credit — Two correct entries", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -48105,7 +48105,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-HL-ask-p2-project-q9-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-HL-ask-p2-project-q9-c-i.png",
           "srcHash": "d17b6e69ae981656c5bdf980ecc9e862",
-          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row.",
+          "alt": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Complete the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Higher Level — © State Examinations Commission"
     },

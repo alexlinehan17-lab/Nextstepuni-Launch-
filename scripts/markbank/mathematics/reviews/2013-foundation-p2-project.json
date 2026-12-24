@@ -120,7 +120,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "questionText": "Give the probability of each event: certain to happen; will never happen; has a 50:50 chance of happening."
+      "questionText": "Answer each of the following: What is the probability of an event that is certain to happen? What is the probability of an event that will never happen? What is the probability of an event that has a 50:50 chance of happening? ____."
     },
     {
       "id": "maths-2013-fl-p2-project-q1-a-ii",
@@ -146,7 +146,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "questionText": "A standard fair die is tossed. Give one example of each: an event with a 50:50 chance of happening; an event that will never happen; an event certain to happen."
+      "questionText": "In an experiment a standard fair die is tossed. In the context of that experiment give one example of each of the following: an event that has a 50:50 chance of happening; an event that will never happen; an event that is certain to happen."
     },
     {
       "id": "maths-2013-fl-p2-project-q1-b-i",
@@ -171,7 +171,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only.",
+      "stem": "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French.",
       "questionText": "How many students study both German and French?"
     },
     {
@@ -198,7 +198,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only.",
+      "stem": "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class.",
       "questionText": "A student is picked at random. Find the probability that the student studies both German and French."
     },
     {
@@ -225,7 +225,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only.",
+      "stem": "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class.",
       "questionText": "A student is picked at random. Find the probability that the student studies French but not German."
     },
     {
@@ -252,7 +252,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
+      "stem": "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table:",
       "questionText": "Find the percentage of the population in blood group O."
     },
     {
@@ -279,7 +279,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
+      "stem": "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table:",
       "questionText": "Find the percentage of the population with rhesus positive blood."
     },
     {
@@ -307,8 +307,8 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
-      "questionText": "A person is picked at random. Find all five probabilities: is in blood group A+; is in AB; is in A or B; has rhesus negative blood; is not in O."
+      "stem": "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: The table below has statements about a person’s blood group. A person is picked at random from the population.",
+      "questionText": "In each case, find the probability that the statement is true for that person."
     },
     {
       "id": "maths-2013-fl-p2-project-q2-c",
@@ -337,8 +337,8 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
-      "questionText": "Over a period, 8000 people donate blood. How many would you expect to donate (i) type AB blood, (ii) rhesus negative blood, and (iii) rhesus positive blood?"
+      "stem": "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Over a period, 8000 people donate blood at a clinic.",
+      "questionText": "How many of these 8000 people would you expect to donate each of the following blood types? (i) Type AB blood. (ii) Rhesus negative blood. (iii) Rhesus positive blood."
     },
     {
       "id": "maths-2013-fl-p2-project-q3-a-meal-01",
@@ -364,7 +364,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream.",
+      "stem": "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
       "questionText": "Write one three-course lunch that Sarah could select.",
       "selectionChoice": {
         "groupId": "q3-a-menu",
@@ -460,7 +460,7 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream.",
+      "stem": "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
       "questionText": "How many possible different selections can Sarah make?"
     },
     {
@@ -488,8 +488,8 @@
       "examTopicIds": [
         "mathematics-foundation-probability"
       ],
-      "stem": "Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream.",
-      "questionText": "Assuming each selection is equally likely, find all three probabilities: smoked salmon as starter; smoked salmon followed by roast beef; smoked salmon followed by roast beef followed by fruit salad or ice cream."
+      "stem": "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
+      "questionText": "Assuming that each selection is equally likely, what is the probability that she selects: ▪ smoked salmon for her starter ▪ smoked salmon for her starter followed by roast beef for her main course ▪ smoked salmon for her starter followed by roast beef followed by fruit salad or ice cream for her dessert?"
     },
     {
       "id": "maths-2013-fl-p2-project-q4-a",
@@ -514,7 +514,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+      "stem": "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
       "questionText": "How many patients visited the accident department during the two-hour period?"
     },
     {
@@ -540,7 +540,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+      "stem": "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
       "questionText": "What was the age of the oldest patient?"
     },
     {
@@ -566,7 +566,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+      "stem": "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
       "questionText": "What was the modal age?"
     },
     {
@@ -592,7 +592,7 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+      "stem": "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
       "questionText": "Find the median age."
     },
     {
@@ -619,8 +619,8 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
-      "questionText": "List the ages of all patients aged between 30 and 60."
+      "stem": "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
+      "questionText": "List the ages of the patients, aged between 30 and 60, who visited the accident department."
     },
     {
       "id": "maths-2013-fl-p2-project-q5-a",
@@ -647,7 +647,7 @@
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
       "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
-      "questionText": "Write down the coordinates of B and C."
+      "questionText": "Write down the co-ordinates of the points:"
     },
     {
       "id": "maths-2013-fl-p2-project-q5-b-i",
@@ -674,7 +674,7 @@
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
       "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
-      "questionText": "On the diagram mark M, the midpoint of [AB]."
+      "questionText": "On the diagram, mark the point M, the midpoint of [AB]."
     },
     {
       "id": "maths-2013-fl-p2-project-q5-b-ii",
@@ -701,7 +701,7 @@
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
       "stem": "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
-      "questionText": "Use a formula to find the coordinates of M, the midpoint of [AB]."
+      "questionText": "Use a formula to find the co-ordinates of M."
     },
     {
       "id": "maths-2013-fl-p2-project-q5-c",
@@ -755,8 +755,8 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0.",
-      "questionText": "Plot P and Q on the supplied grid and show line l₁."
+      "stem": "The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0.",
+      "questionText": "Plot P and Q on the diagram and show the line l₁."
     },
     {
       "id": "maths-2013-fl-p2-project-q6-b",
@@ -782,8 +782,8 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0.",
-      "questionText": "Find the slope of line l₁."
+      "stem": "The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0.",
+      "questionText": "Find the slope of the line l₁."
     },
     {
       "id": "maths-2013-fl-p2-project-q6-c",
@@ -809,8 +809,8 @@
       "examTopicIds": [
         "mathematics-foundation-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0.",
-      "questionText": "State whether l₁ and l₂ are perpendicular. Give a reason."
+      "stem": "The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0.",
+      "questionText": "State whether or not the two lines l₁ and l₂ are perpendicular to each other. Give a reason for your answer."
     },
     {
       "id": "maths-2013-fl-p2-project-q7-a",
@@ -838,7 +838,7 @@
         "mathematics-foundation-geometry"
       ],
       "stem": "The diagram shows the point C and the right angled triangle XYZ.",
-      "questionText": "Construct X′Y′Z′ on the supplied diagram."
+      "questionText": "Construct X′Y′Z′, the image of the triangle XYZ, under an enlargement of centre C and scale factor 2·5."
     },
     {
       "id": "maths-2013-fl-p2-project-q7-b-i",
@@ -924,7 +924,7 @@
         "mathematics-foundation-area-volume"
       ],
       "stem": "The diagram shows the point C and the right angled triangle XYZ.",
-      "questionText": "Find the area of triangle XYZ.",
+      "questionText": "Find the area of the triangle XYZ.",
       "fullCreditMinusOne": true
     },
     {
@@ -952,7 +952,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "questionText": "Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line."
+      "questionText": "Construct a triangle PQR in which |PQ| = 7 cm, |QR| = 5 cm and |∠PQR| = 80°. The point P is marked for you."
     },
     {
       "id": "maths-2013-fl-p2-project-q8a-b",
@@ -979,8 +979,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
-      "questionText": "On your diagram from part (a), construct the image of triangle PQR under central symmetry in P."
+      "questionText": "On the diagram in part (a), construct the image of the triangle PQR under the central symmetry in the point P."
     },
     {
       "id": "maths-2013-fl-p2-project-q8a-c",
@@ -1005,8 +1004,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
-      "questionText": "Use your protractor to measure ∠RPQ."
+      "questionText": "Use your protractor to measure the angle RPQ."
     },
     {
       "id": "maths-2013-fl-p2-project-q8b-a",
@@ -1151,7 +1149,7 @@
         "mathematics-foundation-geometry"
       ],
       "stem": "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
-      "questionText": "Construct the image of ABCD under axial symmetry in line AB on the supplied diagram."
+      "questionText": "Construct the image of the parallelogram ABCD under the axial symmetry in the line AB on the diagram above."
     },
     {
       "id": "maths-2013-fl-p2-project-q9-a",
@@ -1177,7 +1175,7 @@
         "mathematics-foundation-data-statistics"
       ],
       "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-      "questionText": "On which day did Michelle spend the most?"
+      "questionText": "On which day of the week did Michelle spend the most?"
     },
     {
       "id": "maths-2013-fl-p2-project-q9-b",
@@ -1204,7 +1202,7 @@
         "mathematics-foundation-data-statistics"
       ],
       "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-      "questionText": "Find the difference between the most and least amount Michelle spent in a day."
+      "questionText": "Find the difference between the most and the least amount that Michelle spent in a day."
     },
     {
       "id": "maths-2013-fl-p2-project-q9-c",
@@ -1231,7 +1229,7 @@
         "mathematics-foundation-data-statistics"
       ],
       "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-      "questionText": "Draw a bar chart to show the amount Michelle spent each day."
+      "questionText": "Draw a bar chart to illustrate the amount Michelle spent each day."
     },
     {
       "id": "maths-2013-fl-p2-project-q9-d",
@@ -1289,7 +1287,7 @@
         "mathematics-foundation-data-statistics"
       ],
       "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
-      "questionText": "Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?"
+      "questionText": "How much did he spend on Saturday?"
     },
     {
       "id": "maths-2013-fl-p2-project-q9-f",
@@ -1316,8 +1314,8 @@
       "examTopicIds": [
         "mathematics-foundation-data-statistics"
       ],
-      "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-      "questionText": "Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement."
+      "stem": "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On average Jerry spent €4 per day more than Michelle.",
+      "questionText": "Justify this statement."
     },
     {
       "id": "maths-2013-fl-p2-project-q10-a-i",
@@ -1342,7 +1340,7 @@
       "examTopicIds": [
         "mathematics-foundation-trigonometry"
       ],
-      "stem": "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h.",
+      "stem": "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°.",
       "questionText": "Find tan 35°."
     },
     {
@@ -1369,8 +1367,8 @@
       "examTopicIds": [
         "mathematics-foundation-trigonometry"
       ],
-      "stem": "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h.",
-      "questionText": "Find h, the height of the balloon.",
+      "stem": "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°.",
+      "questionText": "Find the height, h, of the balloon.",
       "fullCreditMinusOne": true
     },
     {
@@ -1397,7 +1395,7 @@
       "examTopicIds": [
         "mathematics-foundation-trigonometry"
       ],
-      "stem": "The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d.",
+      "stem": "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown.",
       "questionText": "Find the new angle of elevation to the top of the balloon."
     },
     {
@@ -1425,8 +1423,8 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d.",
-      "questionText": "Use the Theorem of Pythagoras to find d, the distance from Tom to the top of the balloon.",
+      "stem": "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown.",
+      "questionText": "Use the Theorem of Pythagoras to find the distance d from Tom’s position to the top of the balloon.",
       "fullCreditMinusOne": true
     },
     {
@@ -1454,7 +1452,8 @@
       "examTopicIds": [
         "mathematics-foundation-area-volume"
       ],
-      "questionText": "Tom estimates that the volume of air in the balloon equals the volume of a sphere of radius 11 m. Find his estimate.",
+      "stem": "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Tom estimates that the volume of air in the balloon is the same as the volume of a sphere of radius 11 m.",
+      "questionText": "Find Tom’s estimate of the volume of air in the balloon.",
       "fullCreditMinusOne": true
     }
   ],

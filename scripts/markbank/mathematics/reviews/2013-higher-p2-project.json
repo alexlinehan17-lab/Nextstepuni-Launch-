@@ -131,7 +131,7 @@
       "examTopicIds": [
         "mathematics-higher-probability"
       ],
-      "questionText": "Explain the following term: Sample space."
+      "questionText": "Explain each of the following terms: Sample space"
     },
     {
       "id": "maths-2013-hl-p2-project-q1-a-ii",
@@ -156,7 +156,7 @@
       "examTopicIds": [
         "mathematics-higher-probability"
       ],
-      "questionText": "Explain the following term: Mutually exclusive events."
+      "questionText": "Explain each of the following terms: Mutually exclusive events"
     },
     {
       "id": "maths-2013-hl-p2-project-q1-a-iii",
@@ -181,7 +181,7 @@
       "examTopicIds": [
         "mathematics-higher-probability"
       ],
-      "questionText": "Explain the following term: Independent events."
+      "questionText": "Explain each of the following terms: Independent events."
     },
     {
       "id": "maths-2013-hl-p2-project-q1-b",
@@ -292,8 +292,8 @@
       "examTopicIds": [
         "mathematics-higher-statistics-z-scores"
       ],
-      "stem": "The heights of a certain type of plant at harvest are normally distributed with mean μ. Three hormones are tested on different large samples, whose heights remain normally distributed at harvest. Diagrams A, B and C show the expected distributions without hormones.",
-      "questionText": "Sketch, on each diagram, a new distribution to show the effect of the hormone. A: increases the height of all plants. B: reduces the number of really small and really tall plants, with the mean unchanged. C: increases the number of small and tall plants, with the mean unchanged."
+      "stem": "The heights of a certain type of plant, when ready to harvest, are known to be normally distributed, with a mean of μ. A company tests the effects of three different growth hormones on this type of plant. The three hormones were used on a different large sample of the crop. After applying each hormone, it was found that the heights of the plants in the samples were still normally distributed at harvest time.",
+      "questionText": "The diagrams A, B and C, on the next page, show the expected distribution of the heights of the plants, at harvest time, without the use of the hormones. The effect, on plant growth, of each of the hormones is described on the next page. Sketch, on each diagram, a new distribution to show the effect of the hormone. Hormone A The effect of hormone A was to increase the height of all of the plants. Hormone B The effect of hormone B was to reduce the number of really small plants and the number of really tall plants. The mean was unchanged. Hormone C The effect of hormone C was to increase the number of small plants and the number of tall plants. The mean was unchanged."
     },
     {
       "id": "maths-2013-hl-p2-project-q3-a",
@@ -320,8 +320,8 @@
       "examTopicIds": [
         "mathematics-higher-co-ordinate-geometry-of-the-line"
       ],
-      "stem": "The equations of six lines are given: h: x = 3 − y; i: 2x − 4y = 3; k: y = −¼(2x − 7); l: 4x − 2y − 5 = 0; m: x + √3y − 10 = 0; n: √3x + y − 10 = 0.",
-      "questionText": "Complete the table by matching each description to one or more of the lines: slope 2; intersects the y-axis at (0, −2½); equal intercepts on the axes; angle 150° with the positive sense of the x-axis; two perpendicular lines."
+      "stem": "The equations of six lines are given:",
+      "questionText": "Complete the table below by matching each description given to one or more of the lines."
     },
     {
       "id": "maths-2013-hl-p2-project-q3-b",
@@ -375,8 +375,8 @@
       "examTopicIds": [
         "mathematics-higher-co-ordinate-geometry-of-the-circle"
       ],
-      "stem": "The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent.",
-      "questionText": "Complete the table: the equation of c₁, and the centre and radius of c₂."
+      "stem": "The circles c₁ and c₂ touch externally as shown.",
+      "questionText": "Complete the following table:"
     },
     {
       "id": "maths-2013-hl-p2-project-q4-b-i",
@@ -403,7 +403,7 @@
       "examTopicIds": [
         "mathematics-higher-co-ordinate-geometry-of-the-circle"
       ],
-      "stem": "The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent.",
+      "stem": "The circles c₁ and c₂ touch externally as shown.",
       "questionText": "Find the co-ordinates of the point of contact of c₁ and c₂."
     },
     {
@@ -430,7 +430,7 @@
       "examTopicIds": [
         "mathematics-higher-co-ordinate-geometry-of-the-circle"
       ],
-      "stem": "The circles c₁ and c₂ touch externally as shown. The table gives c₁ with centre (−3, −2) and radius 2, and c₂ with equation x² + y² − 2x − 2y − 7 = 0. The line t is their common tangent. Part (b)(i): find the point of contact.",
+      "stem": "The circles c₁ and c₂ touch externally as shown.",
       "questionText": "Hence, or otherwise, find the equation of the tangent, t, common to c₁ and c₂."
     },
     {
@@ -569,7 +569,7 @@
       "examTopicIds": [
         "mathematics-higher-geometry-constructions-proofs"
       ],
-      "questionText": "Complete each statement: (i) The circumcentre of a triangle is the point of intersection of ____. (ii) The incentre of a triangle is the point of intersection of ____. (iii) The centroid of a triangle is the point of intersection of ____."
+      "questionText": "Complete each of the following statements. (i) The circumcentre of a triangle is the point of intersection of ____ (ii) The incentre of a triangle is the point of intersection of ____ (iii) The centroid of a triangle is the point of intersection of ____"
     },
     {
       "id": "maths-2013-hl-p2-project-q6a-b",
@@ -674,7 +674,8 @@
       "examTopicIds": [
         "mathematics-higher-geometry-constructions-proofs"
       ],
-      "questionText": "In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram."
+      "stem": "In the parallelogram ABCD, DE is perpendicular to AC. BF is perpendicular to AC.",
+      "questionText": "Prove that EBFD is a parallelogram."
     },
     {
       "id": "maths-2013-hl-p2-project-q7-a-i",
@@ -699,7 +700,7 @@
       "examTopicIds": [
         "mathematics-higher-statistics-descriptive-statistics"
       ],
-      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
       "questionText": "Go Fast Airlines used a stratified random sample to conduct the survey. Explain what is meant by a stratified random sample."
     },
     {
@@ -726,7 +727,7 @@
       "examTopicIds": [
         "mathematics-higher-statistics-descriptive-statistics"
       ],
-      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. The sample was a stratified random sample.",
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Go Fast Airlines used a stratified random sample to conduct the survey.",
       "questionText": "Write down 4 different passenger groups that the company might have included in their sample."
     },
     {
@@ -753,8 +754,8 @@
       "examTopicIds": [
         "mathematics-higher-probability"
       ],
-      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
-      "questionText": "What is the probability that a passenger selected at random from this sample (1) had his/her flight delayed; (2) was not satisfied with the overall service?"
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+      "questionText": "What is the probability that a passenger selected at random from this sample ▪ had his/her flight delayed ▪ was not satisfied with the overall service."
     },
     {
       "id": "maths-2013-hl-p2-project-q7-b-ii",
@@ -780,8 +781,8 @@
       "examTopicIds": [
         "mathematics-higher-probability"
       ],
-      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (b)(i): calculate the probability of a delayed flight and the probability of dissatisfaction.",
-      "questionText": "An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be the product of the two probabilities in (i). Do you agree? Give a reason."
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be equal to the product of the two probabilities in (i) above.",
+      "questionText": "Do you agree with the employee? Give a reason for your answer."
     },
     {
       "id": "maths-2013-hl-p2-project-q7-c",
@@ -808,7 +809,7 @@
         "mathematics-higher-statistics-descriptive-statistics"
       ],
       "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
-      "questionText": "Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason."
+      "questionText": "Which of the graphs below do you think is most likely to represent the distribution of the weights of passenger baggage?"
     },
     {
       "id": "maths-2013-hl-p2-project-q7-d-i",
@@ -834,7 +835,7 @@
       "examTopicIds": [
         "mathematics-higher-statistics-descriptive-statistics"
       ],
-      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
       "questionText": "Draw a sketch of the possible distribution of the ages of the passengers based on the data in the survey."
     },
     {
@@ -861,8 +862,8 @@
       "examTopicIds": [
         "mathematics-higher-statistics-descriptive-statistics"
       ],
-      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98. Part (d)(i): sketch a possible distribution of passenger ages.",
-      "questionText": "Explain your answer to (d)(i)."
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+      "questionText": "Explain your answer."
     },
     {
       "id": "maths-2013-hl-p2-project-q7-e-i",
@@ -890,7 +891,7 @@
       "examTopicIds": [
         "mathematics-higher-statistics-inferential-statistics"
       ],
-      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean €18·65, median €32·18; flight delayed: yes 231, no 748, don’t know 21; overall service: satisfied 664, not satisfied 238, don’t know 98.",
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
       "questionText": "The company repeatedly asserts that 70% of their customers are satisfied with their overall service. Use an hypothesis test at the 5% level of significance to decide whether there is sufficient evidence to conclude that their claim is valid in May. Write the null hypothesis and state your conclusion clearly."
     },
     {
@@ -917,8 +918,8 @@
       "examTopicIds": [
         "mathematics-higher-statistics-inferential-statistics"
       ],
-      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month.",
-      "questionText": "A manager says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer."
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below.",
+      "questionText": "A manager of the airline says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer."
     },
     {
       "id": "maths-2013-hl-p2-project-q7-f-i",
@@ -944,7 +945,7 @@
       "examTopicIds": [
         "mathematics-higher-statistics-descriptive-statistics"
       ],
-      "stem": "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30).",
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
       "questionText": "Draw a scatter plot of the data."
     },
     {
@@ -969,7 +970,7 @@
       "examTopicIds": [
         "mathematics-higher-statistics-descriptive-statistics"
       ],
-      "stem": "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30).",
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
       "questionText": "Calculate the correlation coefficient between passenger age and in-flight spend."
     },
     {
@@ -995,7 +996,7 @@
       "examTopicIds": [
         "mathematics-higher-statistics-descriptive-statistics"
       ],
-      "stem": "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Parts (f)(i) and (ii): draw the scatter plot and calculate the correlation coefficient.",
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
       "questionText": "What can you conclude from the completed scatter plot and the correlation coefficient?"
     },
     {
@@ -1021,7 +1022,7 @@
       "examTopicIds": [
         "mathematics-higher-statistics-descriptive-statistics"
       ],
-      "stem": "Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Part (f)(i): draw the scatter plot.",
+      "stem": "Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below.",
       "questionText": "Sketch the line of best fit in the completed scatter plot above."
     },
     {
@@ -1218,7 +1219,7 @@
         "mathematics-higher-area-volume"
       ],
       "stem": "To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃.",
-      "questionText": "Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row."
+      "questionText": "Complete the table."
     },
     {
       "id": "maths-2013-hl-p2-project-q9-c-ii",

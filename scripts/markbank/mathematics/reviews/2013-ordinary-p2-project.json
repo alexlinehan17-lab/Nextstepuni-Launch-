@@ -229,8 +229,8 @@
       "examTopicIds": [
         "mathematics-ordinary-probability"
       ],
-      "stem": "An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. Part (a)(ii): list all possible outcomes of three successive spins.",
-      "questionText": "A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2. Complete the table of required outcomes for winnings of €0, €1, €2 and €3."
+      "stem": "An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2.",
+      "questionText": "Complete the following table:"
     },
     {
       "id": "maths-2013-ol-p2-project-q2-c",
@@ -365,7 +365,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-the-circle"
       ],
-      "stem": "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA].",
+      "stem": "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA].",
       "questionText": "Find the equation of c₁."
     },
     {
@@ -393,7 +393,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-the-circle"
       ],
-      "stem": "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA].",
+      "stem": "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA].",
       "questionText": "Find the equation of c₂."
     },
     {
@@ -420,7 +420,7 @@
       "examTopicIds": [
         "mathematics-ordinary-co-ordinate-geometry-the-circle"
       ],
-      "stem": "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA].",
+      "stem": "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA].",
       "questionText": "The circle c₂ cuts the x-axis at the point P. Find the co-ordinates of P."
     },
     {
@@ -561,7 +561,6 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry-proofs-and-constructions"
       ],
-      "stem": "Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you.",
       "questionText": "On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB.",
       "measurementRequired": true
     },
@@ -588,7 +587,6 @@
       "examTopicIds": [
         "mathematics-ordinary-geometry-proofs-and-constructions"
       ],
-      "stem": "Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you. Part (b): construct the reflected triangle in AB.",
       "questionText": "Justify the statement “AC′BC is a parallelogram” where C′ is the image of C under the axial symmetry in AB."
     },
     {
@@ -645,8 +643,8 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
-      "questionText": "Complete the back to back stem and leaf plot to show the marriage rate and death rate in Ireland during the period covered by the table."
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
+      "questionText": "Complete the back to back stem and leaf plot below to show the marriage rate and death rate in Ireland during the period covered in the table above."
     },
     {
       "id": "maths-2013-ol-p2-project-q7-b",
@@ -672,7 +670,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (a): complete the back to back stem and leaf plot.",
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
       "questionText": "State one difference that can be observed between the distributions of the marriage rate and the death rate in your plot."
     },
     {
@@ -700,7 +698,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
       "questionText": "Find the median and interquartile range of the yearly marriage rates in Ireland from 1990 to 2010."
     },
     {
@@ -728,7 +726,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
       "questionText": "Find the mean of the death rate in Ireland from 1990 to 2010. Give your answer correct to one decimal place.",
       "fullCreditMinusOne": true
     },
@@ -758,8 +756,8 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (d)(i): find the mean death rate correct to one decimal place.",
-      "questionText": "The standard deviation of the death rates in the table is 10·3. List all of the death rates that are within 1 standard deviation of the mean."
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. The standard deviation of the death rates in the table over is 10·3.",
+      "questionText": "List all of the death rates that are within 1 standard deviation of the mean."
     },
     {
       "id": "maths-2013-ol-p2-project-q7-e",
@@ -786,7 +784,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
       "questionText": "In 2010, the number of children born in Ireland was 75 174. Use this number to estimate the total population of Ireland in 2010."
     },
     {
@@ -814,7 +812,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (e): use 75 174 births in 2010 to estimate the total population.",
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
       "questionText": "Use your answer to (e) to estimate the number of people who died in Ireland in 2010."
     },
     {
@@ -841,7 +839,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
       "questionText": "“More children were born in Ireland in 1990 than in 2000.” Give a reason, based on the data, why this statement is not necessarily true."
     },
     {
@@ -869,7 +867,7 @@
       "examTopicIds": [
         "mathematics-ordinary-statistics"
       ],
-      "stem": "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+      "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
       "questionText": "Find the ratio, Birth rate : Death rate, for the two years 1990 and 2010. Based on your answers for the two years, what would you predict about the population of Ireland in future years? Give a reason for your answer."
     },
     {

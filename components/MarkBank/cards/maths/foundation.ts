@@ -14624,7 +14624,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q1", topicId: "maths-3-1", conceptId: "p1-project-q1",
     section: "A", questionRef: "2013 FL Paper 1 Q1(a), (b), (c) — Project Maths",
-    questionText: "Use your calculator. (a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to √70 × tan 56°.",
+    stem: "Use your calculator to answer the following.",
+    questionText: "(a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to the value of √70 × tan 56°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
     { id: "maths-2013-fl-p1-project-q1-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -14649,7 +14650,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q1-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q1-a.png",
           "srcHash": "207d4d89792d5223d133e78da555eb60",
-          "alt": "The question as printed on the paper — Use your calculator. (a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to √70 × tan 56°.",
+          "alt": "The question as printed on the paper — Use your calculator to answer the following. (a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to the value of √70 × tan 56°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14671,7 +14672,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-project-q2-a", topicId: "maths-3-1", conceptId: "p1-project-q2-a",
     section: "A", questionRef: "2013 FL Paper 1 Q2(a)(i), (a)(ii) — Project Maths",
     stem: "The table below shows a list of numbers and a list of sets that a number could be an element of.",
-    questionText: "(i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
+    questionText: "(i) Tick each box opposite the number if the number belongs to that set. (ii) Mark each of the numbers in the table above on the number line below and label each number clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-fl-p1-project-q2-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -14696,7 +14697,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q2-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q2-a-i.png",
           "srcHash": "fcd5f88b3234a2715a5a95a0072cf044",
-          "alt": "The question as printed on the paper — The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
+          "alt": "The question as printed on the paper — The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite the number if the number belongs to that set. (ii) Mark each of the numbers in the table above on the number line below and label each number clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14718,7 +14719,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-project-q2-b", topicId: "maths-3-1", conceptId: "p1-project-q2-b",
     section: "A", questionRef: "2013 FL Paper 1 Q2(b)(i), (b)(ii) — Project Maths",
     stem: "The average distance from the earth to the moon is 3·84 × 10⁵ km.",
-    questionText: "(i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel from earth to the moon. Find their average speed in km per hour.",
+    questionText: "(i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel to the moon from earth. Find their average speed in km per hour.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p1-project-q2-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -14742,7 +14743,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q2-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q2-b-i.png",
           "srcHash": "3e28f13dcd44dd0e6eeec1db38d8a316",
-          "alt": "The question as printed on the paper — The average distance from the earth to the moon is 3·84 × 10⁵ km. (i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel from earth to the moon. Find their average speed in km per hour.",
+          "alt": "The question as printed on the paper — The average distance from the earth to the moon is 3·84 × 10⁵ km. (i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel to the moon from earth. Find their average speed in km per hour.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14764,7 +14765,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-project-q3-a", topicId: "maths-3-4", conceptId: "p1-project-q3-a",
     section: "A", questionRef: "2013 FL Paper 1 Q3(a)(i), (a)(ii) — Project Maths",
     stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
-    questionText: "(i) Find the length of the soccer pitch. (ii) Find its perimeter.",
+    questionText: "(i) Find the length of the soccer pitch. (ii) Find the length of the perimeter of the soccer pitch.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-fl-p1-project-q3-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -14788,7 +14789,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q3-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q3-a-i.png",
           "srcHash": "2cdc87dcada651109354486ed2cc8bc4",
-          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. (i) Find the length of the soccer pitch. (ii) Find its perimeter.",
+          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. (i) Find the length of the soccer pitch. (ii) Find the length of the perimeter of the soccer pitch.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14809,8 +14810,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q3-b", topicId: "maths-3-4", conceptId: "p1-project-q3-b",
     section: "A", questionRef: "2013 FL Paper 1 Q3(b)(i), (b)(ii) — Project Maths",
-    stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
-    questionText: "The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
+    stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle of the soccer pitch has a radius of 9·15 m.",
+    questionText: "(i) Calculate the area of the centre circle on the soccer pitch. (ii) Find the correct radius of the centre circle for Liam’s scaled diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p1-project-q3-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -14833,7 +14834,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q3-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q3-b-i.png",
           "srcHash": "bec59df7ffd9a44b6bc1285c0b0c748e",
-          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
+          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle of the soccer pitch has a radius of 9·15 m. (i) Calculate the area of the centre circle on the soccer pitch. (ii) Find the correct radius of the centre circle for Liam’s scaled diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14854,7 +14855,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q4-a", topicId: "maths-3-3", conceptId: "p1-project-q4-a",
     section: "A", questionRef: "2013 FL Paper 1 Q4(a) — Project Maths",
-    stem: "Mary buys a new car costing €26 000. The garage gives her €8400 for her old car and she has savings of €5600. She borrows the remainder.",
+    stem: "Mary buys a new car which costs €26 000. The garage gives her €8400 for her old car. She also has savings of €5600. She borrows the remainder of the cost.",
     questionText: "How much does she borrow?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -14877,7 +14878,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q4-a.png",
           "srcHash": "04d4bf895045425e4e8ff8a436477c73",
-          "alt": "The question as printed on the paper — Mary buys a new car costing €26 000. The garage gives her €8400 for her old car and she has savings of €5600. She borrows the remainder. How much does she borrow?",
+          "alt": "The question as printed on the paper — Mary buys a new car which costs €26 000. The garage gives her €8400 for her old car. She also has savings of €5600. She borrows the remainder of the cost. How much does she borrow?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -14898,8 +14899,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q4-b", topicId: "maths-3-3", conceptId: "p1-project-q4-b",
     section: "A", questionRef: "2013 FL Paper 1 Q4(b) — Project Maths",
-    stem: "Mary buys a new car costing €26 000. The garage gives her €8400 for her old car and she has savings of €5600. She borrows the remainder.",
-    questionText: "She borrows the money for three years at an annual equivalent rate (AER) of 11%. She repays all the money and interest in one repayment at the end of the three years. How much interest will she pay?",
+    stem: "Mary borrows the money for three years at an annual equivalent rate (AER) of 11%. She will repay all the money and interest in one repayment at the end of the three years.",
+    questionText: "How much interest will she pay?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-project-q4-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -14923,7 +14924,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q4-b.png",
           "srcHash": "6d8e40d7c52b20b5124cfbd398b734b1",
-          "alt": "The question as printed on the paper — Mary buys a new car costing €26 000. The garage gives her €8400 for her old car and she has savings of €5600. She borrows the remainder. She borrows the money for three years at an annual equivalent rate (AER) of 11%. She repays all the money and interest in one repayment at the end of the three years. How much interest will she pay?",
+          "alt": "The question as printed on the paper — Mary borrows the money for three years at an annual equivalent rate (AER) of 11%. She will repay all the money and interest in one repayment at the end of the three years. How much interest will she pay?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15119,7 +15120,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q6-b", topicId: "maths-4-1", conceptId: "p1-project-q6-b",
     section: "A", questionRef: "2013 FL Paper 1 Q6(b) — Project Maths",
-    stem: "In part (a), a = 20 and b = 21.",
     questionText: "Given that a² + b² = c², find the value of c.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -15141,7 +15141,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q6-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q6-b.png",
           "srcHash": "e4e8d412f9ebe28b6d915d2a74da7987",
-          "alt": "The question as printed on the paper — In part (a), a = 20 and b = 21. Given that a² + b² = c², find the value of c.",
+          "alt": "The question as printed on the paper — Given that a² + b² = c², find the value of c.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15345,8 +15345,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q8-a-i", topicId: "maths-5-1", conceptId: "p1-project-q8-a-i",
     section: "A", questionRef: "2013 FL Paper 1 Q8(a)(i) — Project Maths",
-    stem: "The two lines are x − y = 1 and 3x + y = 7. Both tables use x = −1, 1, 3. The first has rows x, −1, y and already gives y = −2, 0 for x = −1, 1; the second has rows −3x, +7, y and already gives y = 10, −2 for x = −1, 3.",
-    questionText: "Complete the two tables for the lines.",
+    questionText: "For each of the lines x − y = 1 and 3x + y = 7 complete the tables below.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p1-project-q8-a-i-solution-1", kind: "point", verbatim: "Low Partial Credit — One or two values correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -15369,7 +15368,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q8-a-i.png",
           "srcHash": "a98faf37a82c90c28d611f74bec739df",
-          "alt": "The question as printed on the paper — The two lines are x − y = 1 and 3x + y = 7. Both tables use x = −1, 1, 3. The first has rows x, −1, y and already gives y = −2, 0 for x = −1, 1; the second has rows −3x, +7, y and already gives y = 10, −2 for x = −1, 3. Complete the two tables for the lines.",
+          "alt": "The question as printed on the paper — For each of the lines x − y = 1 and 3x + y = 7 complete the tables below.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15390,8 +15389,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q8-a-ii", topicId: "maths-5-1", conceptId: "p1-project-q8-a-ii",
     section: "A", questionRef: "2013 FL Paper 1 Q8(a)(ii) — Project Maths",
-    stem: "The two lines are x − y = 1 and 3x + y = 7. Both tables use x = −1, 1, 3. The first has rows x, −1, y and already gives y = −2, 0 for x = −1, 1; the second has rows −3x, +7, y and already gives y = 10, −2 for x = −1, 3.",
-    questionText: "Draw the graph of each line on the supplied grid.",
+    questionText: "Draw the graph of each line, on the grid below.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-project-q8-a-ii-solution-1", kind: "point", verbatim: "Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -15413,7 +15411,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q8-a-ii.png",
           "srcHash": "29619605c98f548528bcec50562d1bbb",
-          "alt": "The question as printed on the paper — The two lines are x − y = 1 and 3x + y = 7. Both tables use x = −1, 1, 3. The first has rows x, −1, y and already gives y = −2, 0 for x = −1, 1; the second has rows −3x, +7, y and already gives y = 10, −2 for x = −1, 3. Draw the graph of each line on the supplied grid.",
+          "alt": "The question as printed on the paper — Draw the graph of each line, on the grid below.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15434,7 +15432,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q8-a-iii", topicId: "maths-5-1", conceptId: "p1-project-q8-a-iii",
     section: "A", questionRef: "2013 FL Paper 1 Q8(a)(iii) — Project Maths",
-    stem: "The two lines are x − y = 1 and 3x + y = 7. Both tables use x = −1, 1, 3. The first has rows x, −1, y and already gives y = −2, 0 for x = −1, 1; the second has rows −3x, +7, y and already gives y = 10, −2 for x = −1, 3. Part (ii): draw both lines on the supplied grid.",
     questionText: "Write down the co-ordinates of the point at which the lines cross on your graph.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -15457,7 +15454,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q8-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q8-a-iii.png",
           "srcHash": "2f6c538155b1787fd8f7739269190917",
-          "alt": "The question as printed on the paper — The two lines are x − y = 1 and 3x + y = 7. Both tables use x = −1, 1, 3. The first has rows x, −1, y and already gives y = −2, 0 for x = −1, 1; the second has rows −3x, +7, y and already gives y = 10, −2 for x = −1, 3. Part (ii): draw both lines on the supplied grid. Write down the co-ordinates of the point at which the lines cross on your graph.",
+          "alt": "The question as printed on the paper — Write down the co-ordinates of the point at which the lines cross on your graph.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15478,7 +15475,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q8-b", topicId: "maths-4-2", conceptId: "p1-project-q8-b",
     section: "A", questionRef: "2013 FL Paper 1 Q8(b) — Project Maths",
-    questionText: "Solve the simultaneous equations x − y = 1 and 3x + y = 7.",
+    questionText: "Solve the simultaneous equations; x − y = 1 3x + y = 7.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-project-q8-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -15500,7 +15497,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q8-b.png",
           "srcHash": "6c0b919b655f4815d7bd8b702c377653",
-          "alt": "The question as printed on the paper — Solve the simultaneous equations x − y = 1 and 3x + y = 7.",
+          "alt": "The question as printed on the paper — Solve the simultaneous equations; x − y = 1 3x + y = 7.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15521,8 +15518,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q9-a-i", topicId: "maths-3-1", conceptId: "p1-project-q9-a-i",
     section: "B", questionRef: "2013 FL Paper 1 Q9(a)(i) — Project Maths",
-    stem: "Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon.",
-    questionText: "Give the flight numbers for both their outbound flight and their return flight.",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon.",
+    questionText: "The flight number for the outbound flight is . The flight number for the return flight is .",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p1-project-q9-a-i-solution-1", kind: "point", verbatim: "Partial Credit — One correct answer", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -15545,7 +15542,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-a-i.png",
           "srcHash": "7abb5950820088dc0a850a4388a4b8d8",
-          "alt": "The question as printed on the paper — Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. Give the flight numbers for both their outbound flight and their return flight.",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. The flight number for the outbound flight is ____. The flight number for the return flight is ____.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15566,8 +15563,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q9-a-ii", topicId: "maths-3-1", conceptId: "p1-project-q9-a-ii",
     section: "B", questionRef: "2013 FL Paper 1 Q9(a)(ii) — Project Maths",
-    stem: "Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon.",
-    questionText: "The latest check-in time at Dublin is 1 hour 50 minutes before departure. What is the latest check-in time for their outbound flight?",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. The latest check-in time at Dublin is 1 hour 50 minutes before the flight departure time.",
+    questionText: "What is the latest check-in time for their outbound flight?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-project-q9-a-ii-solution-1", kind: "point", verbatim: "Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -15589,7 +15586,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-a-ii.png",
           "srcHash": "6eaedd393ee5ac62e3ac6fcf62344e34",
-          "alt": "The question as printed on the paper — Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. The latest check-in time at Dublin is 1 hour 50 minutes before departure. What is the latest check-in time for their outbound flight?",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. The latest check-in time at Dublin is 1 hour 50 minutes before the flight departure time. What is the latest check-in time for their outbound flight?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15610,7 +15607,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q9-a-iii", topicId: "maths-3-1", conceptId: "p1-project-q9-a-iii",
     section: "B", questionRef: "2013 FL Paper 1 Q9(a)(iii) — Project Maths",
-    stem: "Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon.",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon.",
     questionText: "How long does their flight from Dublin to Arrecife take?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -15633,7 +15630,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-a-iii.png",
           "srcHash": "4d411573fd25f8a77d10ec2cd9e2975e",
-          "alt": "The question as printed on the paper — Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. How long does their flight from Dublin to Arrecife take?",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. How long does their flight from Dublin to Arrecife take?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15654,8 +15651,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q9-a-iv", topicId: "maths-3-1", conceptId: "p1-project-q9-a-iv",
     section: "B", questionRef: "2013 FL Paper 1 Q9(a)(iv) — Project Maths",
-    stem: "Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon.",
-    questionText: "Their return flight is delayed by 1 hour 40 minutes. At what time does it arrive back in Dublin?",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. Their return flight from Arrecife to Dublin was delayed by 1 hour 40 minutes.",
+    questionText: "At what time did their flight arrive back in Dublin?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-project-q9-a-iv-solution-1", kind: "point", verbatim: "Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -15677,7 +15674,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-a-iv",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-a-iv.png",
           "srcHash": "bb26c4934b28b9d51538495abc59105a",
-          "alt": "The question as printed on the paper — Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. Their return flight is delayed by 1 hour 40 minutes. At what time does it arrive back in Dublin?",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. Their return flight from Arrecife to Dublin was delayed by 1 hour 40 minutes. At what time did their flight arrive back in Dublin?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15698,7 +15695,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q9-b-i", topicId: "maths-3-3", conceptId: "p1-project-q9-b-i",
     section: "B", questionRef: "2013 FL Paper 1 Q9(b)(i) — Project Maths",
-    stem: "The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person.",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person.",
     questionText: "Find the total cost of the airfares for the Murphy family.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -15722,7 +15719,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-b-i.png",
           "srcHash": "fe8164c96ede2b4d80e63bce30736420",
-          "alt": "The question as printed on the paper — The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person. Find the total cost of the airfares for the Murphy family.",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person. Find the total cost of the airfares for the Murphy family.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15743,7 +15740,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q9-b-ii", topicId: "maths-3-3", conceptId: "p1-project-q9-b-ii",
     section: "B", questionRef: "2013 FL Paper 1 Q9(b)(ii) — Project Maths",
-    stem: "The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person.",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person.",
     questionText: "Find the total cost of the holiday for the Murphy family.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -15768,7 +15765,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-b-ii.png",
           "srcHash": "69af62c39caf223b046b839412c7d141",
-          "alt": "The question as printed on the paper — The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person. Find the total cost of the holiday for the Murphy family.",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person. Find the total cost of the holiday for the Murphy family.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15789,8 +15786,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q9-b-iii", topicId: "maths-3-3", conceptId: "p1-project-q9-b-iii",
     section: "B", questionRef: "2013 FL Paper 1 Q9(b)(iii) — Project Maths",
-    stem: "The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person.",
-    questionText: "An internet booking gives a discount of 5% of the total cost. How much money could the Murphys save?",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person. A discount of 5% of the total cost is given if the booking is made on the internet.",
+    questionText: "How much money could the Murphys save by booking their holiday on the internet?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p1-project-q9-b-iii-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -15814,7 +15811,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-b-iii.png",
           "srcHash": "ca0207a70d09e6aad27d13e9532f2e68",
-          "alt": "The question as printed on the paper — The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person. An internet booking gives a discount of 5% of the total cost. How much money could the Murphys save?",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person. A discount of 5% of the total cost is given if the booking is made on the internet. How much money could the Murphys save by booking their holiday on the internet?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -15968,7 +15965,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-project-q10-e", topicId: "maths-4-1", conceptId: "p1-project-q10-e",
     section: "B", questionRef: "2013 FL Paper 1 Q10(e) — Project Maths",
     stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer.",
-    questionText: "Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
+    questionText: "Write an algebraic expression to represent Ann’s rule, using x to represent the number of posts and y to represent the number of rails.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-project-q10-e-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -15989,7 +15986,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-e.png",
           "srcHash": "4835a93a3dbe2e0064432e3a7e3f1cc2",
-          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression to represent Ann’s rule, using x to represent the number of posts and y to represent the number of rails.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16011,7 +16008,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-project-q10-f", topicId: "maths-4-1", conceptId: "p1-project-q10-f",
     section: "B", questionRef: "2013 FL Paper 1 Q10(f)(i), (f)(ii) — Project Maths",
     stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
-    questionText: "Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
+    questionText: "(i) Use Ann’s rule to find how many rails are needed if 10 posts are used. (ii) Use Ann’s rule to find how many posts are used if 228 rails are needed.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-project-q10-f-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16034,7 +16031,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-f-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-f-i.png",
           "srcHash": "bcbdac23b8354e8ebb908b75a315155a",
-          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. (i) Use Ann’s rule to find how many rails are needed if 10 posts are used. (ii) Use Ann’s rule to find how many posts are used if 228 rails are needed.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16056,7 +16053,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-project-q10-g", topicId: "maths-5-1", conceptId: "p1-project-q10-g",
     section: "B", questionRef: "2013 FL Paper 1 Q10(g) — Project Maths",
     stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
-    questionText: "Draw the graph representing Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ, on the supplied grid.",
+    questionText: "Draw the graph to represent Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p1-project-q10-g-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct point", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16082,7 +16079,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-g",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-g.png",
           "srcHash": "4c0164453fe3b90f1eff1873f8f456d6",
-          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Draw the graph representing Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ, on the supplied grid.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Draw the graph to represent Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16103,8 +16100,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-project-q10-h", topicId: "maths-5-1", conceptId: "p1-project-q10-h",
     section: "B", questionRef: "2013 FL Paper 1 Q10(h) — Project Maths",
-    stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
-    questionText: "Ann needs 180 rails for another fence built in the same way. Use your graph to find the number of posts.",
+    stem: "Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann needed 180 rails for another fences she built in the same way.",
+    questionText: "Use your graph to find the number of posts she used in this fence.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-project-q10-h-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16127,7 +16124,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q10-h",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q10-h.png",
           "srcHash": "e8992f12aa925fcc29d638f10d6e690b",
-          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann needs 180 rails for another fence built in the same way. Use your graph to find the number of posts.",
+          "alt": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann needed 180 rails for another fences she built in the same way. Use your graph to find the number of posts she used in this fence.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16148,7 +16145,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q1-a-i", topicId: "maths-1-2", conceptId: "p2-project-q1-a-i",
     section: "A", questionRef: "2013 FL Paper 2 Q1(a)(i) — Project Maths",
-    questionText: "Give the probability of each event: certain to happen; will never happen; has a 50:50 chance of happening.",
+    questionText: "Answer each of the following: What is the probability of an event that is certain to happen? What is the probability of an event that will never happen? What is the probability of an event that has a 50:50 chance of happening? .",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q1-a-i-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct answer or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16170,7 +16167,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-a-i.png",
           "srcHash": "5955309738bdcfccbf4eff907d59fca0",
-          "alt": "The question as printed on the paper — Give the probability of each event: certain to happen; will never happen; has a 50:50 chance of happening.",
+          "alt": "The question as printed on the paper — Answer each of the following: What is the probability of an event that is certain to happen? What is the probability of an event that will never happen? What is the probability of an event that has a 50:50 chance of happening? ____.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16191,7 +16188,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q1-a-ii", topicId: "maths-1-2", conceptId: "p2-project-q1-a-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q1(a)(ii) — Project Maths",
-    questionText: "A standard fair die is tossed. Give one example of each: an event with a 50:50 chance of happening; an event that will never happen; an event certain to happen.",
+    questionText: "In an experiment a standard fair die is tossed. In the context of that experiment give one example of each of the following: an event that has a 50:50 chance of happening; an event that will never happen; an event that is certain to happen.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q1-a-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct answer or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16213,7 +16210,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-a-ii.png",
           "srcHash": "f8e9115233c09ffedca593b5fbf92df9",
-          "alt": "The question as printed on the paper — A standard fair die is tossed. Give one example of each: an event with a 50:50 chance of happening; an event that will never happen; an event certain to happen.",
+          "alt": "The question as printed on the paper — In an experiment a standard fair die is tossed. In the context of that experiment give one example of each of the following: an event that has a 50:50 chance of happening; an event that will never happen; an event that is certain to happen.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16234,7 +16231,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q1-b-i", topicId: "maths-1-2", conceptId: "p2-project-q1-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q1(b)(i) — Project Maths",
-    stem: "The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only.",
+    stem: "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French.",
     questionText: "How many students study both German and French?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16256,7 +16253,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-b-i.png",
           "srcHash": "f7934358cf0d0b39d572fc59c09b5312",
-          "alt": "The question as printed on the paper — The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only. How many students study both German and French?",
+          "alt": "The question as printed on the paper — The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. How many students study both German and French?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16277,7 +16274,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q1-b-ii", topicId: "maths-1-2", conceptId: "p2-project-q1-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q1(b)(ii) — Project Maths",
-    stem: "The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only.",
+    stem: "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class.",
     questionText: "A student is picked at random. Find the probability that the student studies both German and French.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16301,7 +16298,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-b-ii.png",
           "srcHash": "6304e532ba28707696e052f3cd6c152a",
-          "alt": "The question as printed on the paper — The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only. A student is picked at random. Find the probability that the student studies both German and French.",
+          "alt": "The question as printed on the paper — The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class. A student is picked at random. Find the probability that the student studies both German and French.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16322,7 +16319,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q1-b-iii", topicId: "maths-1-2", conceptId: "p2-project-q1-b-iii",
     section: "A", questionRef: "2013 FL Paper 2 Q1(b)(iii) — Project Maths",
-    stem: "The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only.",
+    stem: "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class.",
     questionText: "A student is picked at random. Find the probability that the student studies French but not German.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16346,7 +16343,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-b-iii.png",
           "srcHash": "91b73a79ee1508791df06e476792d4c8",
-          "alt": "The question as printed on the paper — The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only. A student is picked at random. Find the probability that the student studies French but not German.",
+          "alt": "The question as printed on the paper — The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class. A student is picked at random. Find the probability that the student studies French but not German.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16367,7 +16364,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q2-a-i", topicId: "maths-1-2", conceptId: "p2-project-q2-a-i",
     section: "A", questionRef: "2013 FL Paper 2 Q2(a)(i) — Project Maths",
-    stem: "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
+    stem: "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table:",
     questionText: "Find the percentage of the population in blood group O.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -16390,7 +16387,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q2-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q2-a-i.png",
           "srcHash": "fb469f76ca3fa9a42802da45f27881d9",
-          "alt": "The question as printed on the paper — The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. Find the percentage of the population in blood group… Full card prompt: The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. Find the percentage of the population in blood group O.",
+          "alt": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Find the percentage of the population in blood group O.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16411,7 +16408,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q2-a-ii", topicId: "maths-1-2", conceptId: "p2-project-q2-a-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q2(a)(ii) — Project Maths",
-    stem: "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
+    stem: "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table:",
     questionText: "Find the percentage of the population with rhesus positive blood.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16434,7 +16431,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q2-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q2-a-ii.png",
           "srcHash": "084ff0677aa3d32fd08b882a3259869d",
-          "alt": "The question as printed on the paper — The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. Find the percentage of the population with rhesus positive blood.",
+          "alt": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Find the percentage of the population with rhesus positive blood.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16455,8 +16452,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q2-b", topicId: "maths-1-2", conceptId: "p2-project-q2-b",
     section: "A", questionRef: "2013 FL Paper 2 Q2(b) — Project Maths",
-    stem: "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
-    questionText: "A person is picked at random. Find all five probabilities: is in blood group A+; is in AB; is in A or B; has rhesus negative blood; is not in O.",
+    stem: "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: The table below has statements about a person’s blood group. A person is picked at random from the population.",
+    questionText: "In each case, find the probability that the statement is true for that person.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q2-b-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct entry or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16479,7 +16476,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q2-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q2-b.png",
           "srcHash": "9633ab708ad2596e4a1b4d14d55451cc",
-          "alt": "The question as printed on the paper — The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. A person is picked at random. Find all five probabilities: is in blood group A+; is in AB; is in A or B; has rhesus negative blood; is not in O.",
+          "alt": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: The table below has statements about a person’s blood group. A person is picked at random from the population. In each case, find the probability that the statement is true for that person.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16500,8 +16497,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q2-c", topicId: "maths-1-2", conceptId: "p2-project-q2-c",
     section: "A", questionRef: "2013 FL Paper 2 Q2(c)(i), (c)(ii), (c)(iii) — Project Maths",
-    stem: "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
-    questionText: "Over a period, 8000 people donate blood. How many would you expect to donate (i) type AB blood, (ii) rhesus negative blood, and (iii) rhesus positive blood?",
+    stem: "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Over a period, 8000 people donate blood at a clinic.",
+    questionText: "How many of these 8000 people would you expect to donate each of the following blood types? (i) Type AB blood. (ii) Rhesus negative blood. (iii) Rhesus positive blood.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q2-c-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct part or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16524,7 +16521,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q2-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q2-c-i.png",
           "srcHash": "9eddc62d50b967c89696bd19b84d2117",
-          "alt": "The question as printed on the paper — The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. Over a period, 8000 people donate blood. How many would you expect to donate (i) type AB blood, (ii) rhesus negative blood, and (iii) rhesus positive blood?",
+          "alt": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Over a period, 8000 people donate blood at a clinic. How many of these 8000 people would you expect to donate each of the following blood types? (i) Type AB blood. (ii) Rhesus negative blood. (iii) Rhesus positive blood.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16545,7 +16542,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q3-a-meal-01", topicId: "maths-1-2", conceptId: "p2-project-q3-a-meal-01",
     section: "A", questionRef: "2013 FL Paper 2 Q3(a) — Project Maths",
-    stem: "Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream.",
+    stem: "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
     questionText: "Write one three-course lunch that Sarah could select.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -16569,7 +16566,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q3-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q3-a.png",
           "srcHash": "a3158755d1cb187df439ba10c36fb4a5",
-          "alt": "The question as printed on the paper — Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream. Write one three-course lunch that Sarah could select.",
+          "alt": "The question as printed on the paper — Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below. Write one three-course lunch that Sarah could select.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16591,7 +16588,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q3-b", topicId: "maths-1-2", conceptId: "p2-project-q3-b",
     section: "A", questionRef: "2013 FL Paper 2 Q3(b) — Project Maths",
-    stem: "Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream.",
+    stem: "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
     questionText: "How many possible different selections can Sarah make?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16614,7 +16611,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q3-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q3-b.png",
           "srcHash": "ebf8c38843f8b6071145ec0b5959039d",
-          "alt": "The question as printed on the paper — Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream. How many possible different selections can Sarah make?",
+          "alt": "The question as printed on the paper — Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below. How many possible different selections can Sarah make?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16635,8 +16632,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q3-c", topicId: "maths-1-2", conceptId: "p2-project-q3-c",
     section: "A", questionRef: "2013 FL Paper 2 Q3(c) — Project Maths",
-    stem: "Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream.",
-    questionText: "Assuming each selection is equally likely, find all three probabilities: smoked salmon as starter; smoked salmon followed by roast beef; smoked salmon followed by roast beef followed by fruit salad or ice cream.",
+    stem: "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
+    questionText: "Assuming that each selection is equally likely, what is the probability that she selects: ▪ smoked salmon for her starter ▪ smoked salmon for her starter followed by roast beef for her main course ▪ smoked salmon for her starter followed by roast beef followed by fruit salad or ice cream for her dessert?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q3-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16659,7 +16656,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q3-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q3-c.png",
           "srcHash": "a990711b3b822dc162be52aecf22a963",
-          "alt": "The question as printed on the paper — Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream. Assuming each selection is equally likely, find all three probabilities: smoked salmon as starter; smoked salmon followed by roast beef; smoked salmon followed by roast beef followed by fruit salad or ice cream.",
+          "alt": "The question as printed on the paper — Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below. Assuming that each selection is equally likely, what is the probability that she selects: ▪ smoked salmon for her starter ▪ smoked salmon for her starter followed by roast beef for her main course ▪ smoked salmon for her starter followed by roast beef followed by fruit salad or ice cream for her dessert?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16680,7 +16677,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q4-a", topicId: "maths-1-6", conceptId: "p2-project-q4-a",
     section: "A", questionRef: "2013 FL Paper 2 Q4(a) — Project Maths",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
     questionText: "How many patients visited the accident department during the two-hour period?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16702,7 +16699,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-a.png",
           "srcHash": "dad8f8ec0f6a8b86ec927219bd750c77",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. How many patients visited the accident department during the two-hour period?",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 How many patients visited the accident department during the two-hour period?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16723,7 +16720,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q4-b", topicId: "maths-1-6", conceptId: "p2-project-q4-b",
     section: "A", questionRef: "2013 FL Paper 2 Q4(b) — Project Maths",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
     questionText: "What was the age of the oldest patient?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16745,7 +16742,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-b.png",
           "srcHash": "ef8e59d81317c67e97b4b074f3991e96",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. What was the age of the oldest patient?",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 What was the age of the oldest patient?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16766,7 +16763,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q4-c", topicId: "maths-1-6", conceptId: "p2-project-q4-c",
     section: "A", questionRef: "2013 FL Paper 2 Q4(c) — Project Maths",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
     questionText: "What was the modal age?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16788,7 +16785,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-c.png",
           "srcHash": "e31fc227fe37f2126ae2362c1ab69517",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. What was the modal age?",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 What was the modal age?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16809,7 +16806,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q4-d", topicId: "maths-1-6", conceptId: "p2-project-q4-d",
     section: "A", questionRef: "2013 FL Paper 2 Q4(d) — Project Maths",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
     questionText: "Find the median age.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -16831,7 +16828,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-d",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-d.png",
           "srcHash": "84b6136085cdccf115e53bc630e6699e",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. Find the median age.",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 Find the median age.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16852,8 +16849,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q4-e", topicId: "maths-1-6", conceptId: "p2-project-q4-e",
     section: "A", questionRef: "2013 FL Paper 2 Q4(e) — Project Maths",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
-    questionText: "List the ages of all patients aged between 30 and 60.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
+    questionText: "List the ages of the patients, aged between 30 and 60, who visited the accident department.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q4-e-solution-1", kind: "point", verbatim: "Low Partial Credit — Less than three correct entries", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16875,7 +16872,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-e.png",
           "srcHash": "e6e4ef745996f8da2ddffc04191cf0f3",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. List the ages of all patients aged between 30 and 60.",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 List the ages of the patients, aged between 30 and 60, who visited the accident department.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16898,7 +16895,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q5-a", topicId: "maths-2-2", conceptId: "p2-project-q5-a",
     section: "A", questionRef: "2013 FL Paper 2 Q5(a) — Project Maths",
     stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
-    questionText: "Write down the coordinates of B and C.",
+    questionText: "Write down the co-ordinates of the points:",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-project-q5-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16921,7 +16918,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-a.png",
           "srcHash": "e6e442d28abe2bc4f9d0134d2f705ecd",
-          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Write down the coordinates of B and C.",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Write down the co-ordinates of the points:",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16943,7 +16940,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q5-b-i", topicId: "maths-2-2", conceptId: "p2-project-q5-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q5(b)(i) — Project Maths",
     stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
-    questionText: "On the diagram mark M, the midpoint of [AB].",
+    questionText: "On the diagram, mark the point M, the midpoint of [AB].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q5-b-i-solution-1", kind: "point", verbatim: "Low Partial Credit — Incorrect midpoint identified", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -16964,7 +16961,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-b-i.png",
           "srcHash": "04db2730a78aa6d041acc46d19a1aecb",
-          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). On the diagram mark M, the midpoint of [AB].",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). On the diagram, mark the point M, the midpoint of [AB].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -16986,7 +16983,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q5-b-ii", topicId: "maths-2-2", conceptId: "p2-project-q5-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q5(b)(ii) — Project Maths",
     stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
-    questionText: "Use a formula to find the coordinates of M, the midpoint of [AB].",
+    questionText: "Use a formula to find the co-ordinates of M.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q5-b-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Identifies the correct formula", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17008,7 +17005,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-b-ii.png",
           "srcHash": "1b6e9be7eb45a1c025be1c594f40b0d3",
-          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the coordinates of M, the midpoint of [AB].",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the co-ordinates of M.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17073,8 +17070,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q6-a", topicId: "maths-2-2", conceptId: "p2-project-q6-a",
     section: "A", questionRef: "2013 FL Paper 2 Q6(a) — Project Maths",
-    stem: "Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0.",
-    questionText: "Plot P and Q on the supplied grid and show line l₁.",
+    stem: "The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0.",
+    questionText: "Plot P and Q on the diagram and show the line l₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-fl-p2-project-q6-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17098,7 +17095,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q6-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q6-a.png",
           "srcHash": "daf25703afdc4d68f008c85807e3f9b4",
-          "alt": "The question as printed on the paper — Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0. Plot P and Q on the supplied grid and show line l₁.",
+          "alt": "The question as printed on the paper — The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0. Plot P and Q on the diagram and show the line l₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17119,8 +17116,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q6-b", topicId: "maths-2-2", conceptId: "p2-project-q6-b",
     section: "A", questionRef: "2013 FL Paper 2 Q6(b) — Project Maths",
-    stem: "Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0.",
-    questionText: "Find the slope of line l₁.",
+    stem: "The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0.",
+    questionText: "Find the slope of the line l₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q6-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Identifies the correct formula", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17142,7 +17139,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q6-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q6-b.png",
           "srcHash": "d3151998814ffd54b88e648430119f0e",
-          "alt": "The question as printed on the paper — Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0. Find the slope of line l₁.",
+          "alt": "The question as printed on the paper — The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0. Find the slope of the line l₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17163,8 +17160,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q6-c", topicId: "maths-2-2", conceptId: "p2-project-q6-c",
     section: "A", questionRef: "2013 FL Paper 2 Q6(c) — Project Maths",
-    stem: "Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0.",
-    questionText: "State whether l₁ and l₂ are perpendicular. Give a reason.",
+    stem: "The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0.",
+    questionText: "State whether or not the two lines l₁ and l₂ are perpendicular to each other. Give a reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q6-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any meaningful attempt at a correct reason", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17186,7 +17183,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q6-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q6-c.png",
           "srcHash": "b11bdfe74a6f0bae97e2f8655b94864f",
-          "alt": "The question as printed on the paper — Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0. State whether l₁ and l₂ are perpendicular. Give a reason.",
+          "alt": "The question as printed on the paper — The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0. State whether or not the two lines l₁ and l₂ are perpendicular to each other. Give a reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17208,7 +17205,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q7-a", topicId: "maths-2-4", conceptId: "p2-project-q7-a",
     section: "A", questionRef: "2013 FL Paper 2 Q7(a) — Project Maths",
     stem: "The diagram shows the point C and the right angled triangle XYZ.",
-    questionText: "Construct X′Y′Z′ on the supplied diagram.",
+    questionText: "Construct X′Y′Z′, the image of the triangle XYZ, under an enlargement of centre C and scale factor 2·5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-project-q7-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17231,7 +17228,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-a.png",
           "srcHash": "293e8a2237377936c28b105233a4ecea",
-          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Construct X′Y′Z′ on the supplied diagram.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Construct X′Y′Z′, the image of the triangle XYZ, under an enlargement of centre C and scale factor 2·5.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17343,7 +17340,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q7-b-iii", topicId: "maths-3-4", conceptId: "p2-project-q7-b-iii",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(iii) — Project Maths",
     stem: "The diagram shows the point C and the right angled triangle XYZ.",
-    questionText: "Find the area of triangle XYZ.",
+    questionText: "Find the area of the triangle XYZ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q7-b-iii-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit e.g. formula written", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17366,7 +17363,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-iii.png",
           "srcHash": "6813fb3b88625890342939a0ac426e01",
-          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Find the area of triangle XYZ.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Find the area of the triangle XYZ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17387,7 +17384,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q8a-a", topicId: "maths-2-1", conceptId: "p2-project-q8a-a",
     section: "A", questionRef: "2013 FL Paper 2 Q8A(a) — Project Maths",
-    questionText: "Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
+    questionText: "Construct a triangle PQR in which |PQ| = 7 cm, |QR| = 5 cm and |∠PQR| = 80°. The point P is marked for you.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-project-q8a-a-solution-1", kind: "point", verbatim: "Low Partial Credit — One side constructed or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17410,7 +17407,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8A-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8A-a.png",
           "srcHash": "52cbc8163a51a6a1ada61124a5da4768",
-          "alt": "The question as printed on the paper — Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
+          "alt": "The question as printed on the paper — Construct a triangle PQR in which |PQ| = 7 cm, |QR| = 5 cm and |∠PQR| = 80°. The point P is marked for you.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17431,8 +17428,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q8a-b", topicId: "maths-2-1", conceptId: "p2-project-q8a-b",
     section: "A", questionRef: "2013 FL Paper 2 Q8A(b) — Project Maths",
-    stem: "Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
-    questionText: "On your diagram from part (a), construct the image of triangle PQR under central symmetry in P.",
+    questionText: "On the diagram in part (a), construct the image of the triangle PQR under the central symmetry in the point P.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-project-q8a-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17455,7 +17451,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8A-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8A-b.png",
           "srcHash": "fd0b87318c9bc777a2e86fc09da5ee2b",
-          "alt": "The question as printed on the paper — Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line. On your diagram from part (a), construct the image of triangle PQR under central symmetry in P.",
+          "alt": "The question as printed on the paper — On the diagram in part (a), construct the image of the triangle PQR under the central symmetry in the point P.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17476,8 +17472,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q8a-c", topicId: "maths-2-1", conceptId: "p2-project-q8a-c",
     section: "A", questionRef: "2013 FL Paper 2 Q8A(c) — Project Maths",
-    stem: "Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
-    questionText: "Use your protractor to measure ∠RPQ.",
+    questionText: "Use your protractor to measure the angle RPQ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q8a-c-solution-1", kind: "point", verbatim: "Partial Credit — Measures incorrect angle", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17498,7 +17493,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8A-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8A-c.png",
           "srcHash": "0ab7c5a76b75f9c12ba747df7f196c79",
-          "alt": "The question as printed on the paper — Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line. Use your protractor to measure ∠RPQ.",
+          "alt": "The question as printed on the paper — Use your protractor to measure the angle RPQ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17693,7 +17688,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q8b-e", topicId: "maths-2-1", conceptId: "p2-project-q8b-e",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(e) — Project Maths",
     stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
-    questionText: "Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
+    questionText: "Construct the image of the parallelogram ABCD under the axial symmetry in the line AB on the diagram above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q8b-e-solution-1", kind: "point", verbatim: "Low Partial Credit — Image of one side or one point constructed", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17715,7 +17710,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8B-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8B-e.png",
           "srcHash": "7a8c37d9380b8a876df69d2a53c57cf4",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Construct the image of the parallelogram ABCD under the axial symmetry in the line AB on the diagram above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17737,7 +17732,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q9-a", topicId: "maths-1-6", conceptId: "p2-project-q9-a",
     section: "B", questionRef: "2013 FL Paper 2 Q9(a) — Project Maths",
     stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-    questionText: "On which day did Michelle spend the most?",
+    questionText: "On which day of the week did Michelle spend the most?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q9-a-solution-1", kind: "point", verbatim: "Partial Credit — Incorrect day chosen", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17758,7 +17753,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-a.png",
           "srcHash": "55d93fc2cc72f8abc9868b5b48ab26fd",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On which day did Michelle spend the most?",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On which day of the week did Michelle spend the most?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17780,7 +17775,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q9-b", topicId: "maths-1-6", conceptId: "p2-project-q9-b",
     section: "B", questionRef: "2013 FL Paper 2 Q9(b) — Project Maths",
     stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-    questionText: "Find the difference between the most and least amount Michelle spent in a day.",
+    questionText: "Find the difference between the most and the least amount that Michelle spent in a day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q9-b-solution-1", kind: "point", verbatim: "Low Partial Credit — One amount identified", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17802,7 +17797,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-b.png",
           "srcHash": "0d3a7e22c561f773253e391cbc6abe38",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Find the difference between the most and least amount Michelle spent in a day.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Find the difference between the most and the least amount that Michelle spent in a day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17824,7 +17819,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q9-c", topicId: "maths-1-6", conceptId: "p2-project-q9-c",
     section: "B", questionRef: "2013 FL Paper 2 Q9(c) — Project Maths",
     stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-    questionText: "Draw a bar chart to show the amount Michelle spent each day.",
+    questionText: "Draw a bar chart to illustrate the amount Michelle spent each day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-fl-p2-project-q9-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17846,7 +17841,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-c.png",
           "srcHash": "33a5d2fde44b285ac8707e848ed7ed26",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Draw a bar chart to show the amount Michelle spent each day.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Draw a bar chart to illustrate the amount Michelle spent each day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17914,7 +17909,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-project-q9-e", topicId: "maths-1-6", conceptId: "p2-project-q9-e",
     section: "B", questionRef: "2013 FL Paper 2 Q9(e) — Project Maths",
     stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
-    questionText: "Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
+    questionText: "How much did he spend on Saturday?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-project-q9-e-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17938,7 +17933,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-e.png",
           "srcHash": "81295fe010204dbc1004cf65c50f2b8b",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday. Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -17959,8 +17954,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q9-f", topicId: "maths-1-6", conceptId: "p2-project-q9-f",
     section: "B", questionRef: "2013 FL Paper 2 Q9(f) — Project Maths",
-    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-    questionText: "Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On average Jerry spent €4 per day more than Michelle.",
+    questionText: "Justify this statement.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q9-f-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -17983,7 +17978,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-f",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-f.png",
           "srcHash": "a49ee322a4e203c47a6f64d784e3a48c",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On average Jerry spent €4 per day more than Michelle. Justify this statement.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18004,7 +17999,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q10-a-i", topicId: "maths-2-3", conceptId: "p2-project-q10-a-i",
     section: "B", questionRef: "2013 FL Paper 2 Q10(a)(i) — Project Maths",
-    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°.",
     questionText: "Find tan 35°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -18026,7 +18021,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-a-i.png",
           "srcHash": "444e0fdb1e55a907ba7ff69b5f810d4a",
-          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h. Find tan 35°.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Find tan 35°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18047,8 +18042,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q10-a-ii", topicId: "maths-2-3", conceptId: "p2-project-q10-a-ii",
     section: "B", questionRef: "2013 FL Paper 2 Q10(a)(ii) — Project Maths",
-    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h.",
-    questionText: "Find h, the height of the balloon.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°.",
+    questionText: "Find the height, h, of the balloon.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-project-q10-a-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18070,7 +18065,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-a-ii.png",
           "srcHash": "95d53cb3c46e0186eed07693f91210bc",
-          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h. Find h, the height of the balloon.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Find the height, h, of the balloon.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18091,7 +18086,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q10-b-i", topicId: "maths-2-3", conceptId: "p2-project-q10-b-i",
     section: "B", questionRef: "2013 FL Paper 2 Q10(b)(i) — Project Maths",
-    stem: "The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown.",
     questionText: "Find the new angle of elevation to the top of the balloon.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -18113,7 +18108,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-b-i.png",
           "srcHash": "e5f7b10c8fd4d0ff4ba237c4989c1316",
-          "alt": "The question as printed on the paper — The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d. Find the new angle of elevation to the top of the balloon.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown. Find the new angle of elevation to the top of the balloon.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18134,8 +18129,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q10-b-ii", topicId: "maths-2-1", conceptId: "p2-project-q10-b-ii",
     section: "B", questionRef: "2013 FL Paper 2 Q10(b)(ii) — Project Maths",
-    stem: "The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d.",
-    questionText: "Use the Theorem of Pythagoras to find d, the distance from Tom to the top of the balloon.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown.",
+    questionText: "Use the Theorem of Pythagoras to find the distance d from Tom’s position to the top of the balloon.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-project-q10-b-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18158,7 +18153,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-b-ii.png",
           "srcHash": "4f0e5e044b81bf35af63aba92aa89fc6",
-          "alt": "The question as printed on the paper — The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d. Use the Theorem of Pythagoras to find d, the distance from Tom to the top of the balloon.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown. Use the Theorem of Pythagoras to find the distance d from Tom’s position to the top of the balloon.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18179,7 +18174,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-project-q10-c", topicId: "maths-3-4", conceptId: "p2-project-q10-c",
     section: "B", questionRef: "2013 FL Paper 2 Q10(c) — Project Maths",
-    questionText: "Tom estimates that the volume of air in the balloon equals the volume of a sphere of radius 11 m. Find his estimate.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Tom estimates that the volume of air in the balloon is the same as the volume of a sphere of radius 11 m.",
+    questionText: "Find Tom’s estimate of the volume of air in the balloon.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-project-q10-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit e.g. formula written", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18202,7 +18198,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-c.png",
           "srcHash": "46d9ee708f616561d3215819f4a8dd9b",
-          "alt": "The question as printed on the paper — Tom estimates that the volume of air in the balloon equals the volume of a sphere of radius 11 m. Find his estimate.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Tom estimates that the volume of air in the balloon is the same as the volume of a sphere of radius 11 m. Find Tom’s estimate of the volume of air in the balloon.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18223,7 +18219,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q1", topicId: "maths-3-1", conceptId: "p1-q1",
     section: "A", questionRef: "2013 FL Paper 1 Q1(a), (b), (c)",
-    questionText: "Use your calculator. (a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to √70 × tan 56°.",
+    stem: "Use your calculator to answer the following.",
+    questionText: "(a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to the value of √70 × tan 56°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
     { id: "maths-2013-fl-p1-q1-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18248,7 +18245,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q1-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q1-a.png",
           "srcHash": "b244bc538bb23eef31b29bfbc7416045",
-          "alt": "The question as printed on the paper — Use your calculator. (a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to √70 × tan 56°.",
+          "alt": "The question as printed on the paper — Use your calculator to answer the following. (a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to the value of √70 × tan 56°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18270,7 +18267,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-q2-a", topicId: "maths-3-1", conceptId: "p1-q2-a",
     section: "A", questionRef: "2013 FL Paper 1 Q2(a)(i), (a)(ii)",
     stem: "The table below shows a list of numbers and a list of sets that a number could be an element of.",
-    questionText: "(i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
+    questionText: "(i) Tick each box opposite the number if the number belongs to that set. (ii) Mark each of the numbers in the table above on the number line below and label each number clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-fl-p1-q2-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18295,7 +18292,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q2-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q2-a-i.png",
           "srcHash": "8fb493f5d410a691d82a06b81c5d8c5d",
-          "alt": "The question as printed on the paper — The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly.",
+          "alt": "The question as printed on the paper — The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite the number if the number belongs to that set. (ii) Mark each of the numbers in the table above on the number line below and label each number clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18317,7 +18314,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-q2-b", topicId: "maths-3-1", conceptId: "p1-q2-b",
     section: "A", questionRef: "2013 FL Paper 1 Q2(b)(i), (b)(ii)",
     stem: "The average distance from the earth to the moon is 3·84 × 10⁵ km.",
-    questionText: "(i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel from earth to the moon. Find their average speed in km per hour.",
+    questionText: "(i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel to the moon from earth. Find their average speed in km per hour.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p1-q2-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18341,7 +18338,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q2-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q2-b-i.png",
           "srcHash": "6dcfb9a5646203235d3948dc9b1b04a3",
-          "alt": "The question as printed on the paper — The average distance from the earth to the moon is 3·84 × 10⁵ km. (i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel from earth to the moon. Find their average speed in km per hour.",
+          "alt": "The question as printed on the paper — The average distance from the earth to the moon is 3·84 × 10⁵ km. (i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel to the moon from earth. Find their average speed in km per hour.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18363,7 +18360,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-q3-a", topicId: "maths-3-4", conceptId: "p1-q3-a",
     section: "A", questionRef: "2013 FL Paper 1 Q3(a)(i), (a)(ii)",
     stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
-    questionText: "(i) Find the length of the soccer pitch. (ii) Find its perimeter.",
+    questionText: "(i) Find the length of the soccer pitch. (ii) Find the length of the perimeter of the soccer pitch.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-fl-p1-q3-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18387,7 +18384,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q3-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q3-a-i.png",
           "srcHash": "2cdc87dcada651109354486ed2cc8bc4",
-          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. (i) Find the length of the soccer pitch. (ii) Find its perimeter.",
+          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. (i) Find the length of the soccer pitch. (ii) Find the length of the perimeter of the soccer pitch.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18408,8 +18405,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q3-b", topicId: "maths-3-4", conceptId: "p1-q3-b",
     section: "A", questionRef: "2013 FL Paper 1 Q3(b)(i), (b)(ii)",
-    stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle.",
-    questionText: "The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
+    stem: "Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle of the soccer pitch has a radius of 9·15 m.",
+    questionText: "(i) Calculate the area of the centre circle on the soccer pitch. (ii) Find the correct radius of the centre circle for Liam’s scaled diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p1-q3-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18432,7 +18429,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q3-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q3-b-i.png",
           "srcHash": "bec59df7ffd9a44b6bc1285c0b0c748e",
-          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram.",
+          "alt": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle of the soccer pitch has a radius of 9·15 m. (i) Calculate the area of the centre circle on the soccer pitch. (ii) Find the correct radius of the centre circle for Liam’s scaled diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18453,7 +18450,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q4-a", topicId: "maths-3-3", conceptId: "p1-q4-a",
     section: "A", questionRef: "2013 FL Paper 1 Q4(a)",
-    stem: "Mary buys a new car costing €26 000. The garage gives her €8400 for her old car and she has savings of €5600. She borrows the remainder.",
+    stem: "Mary buys a new car which costs €26 000. The garage gives her €8400 for her old car. She also has savings of €5600. She borrows the remainder of the cost.",
     questionText: "How much does she borrow?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 20,
     rows: [
@@ -18476,7 +18473,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q4-a.png",
           "srcHash": "04d4bf895045425e4e8ff8a436477c73",
-          "alt": "The question as printed on the paper — Mary buys a new car costing €26 000. The garage gives her €8400 for her old car and she has savings of €5600. She borrows the remainder. How much does she borrow?",
+          "alt": "The question as printed on the paper — Mary buys a new car which costs €26 000. The garage gives her €8400 for her old car. She also has savings of €5600. She borrows the remainder of the cost. How much does she borrow?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18497,8 +18494,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q4-b", topicId: "maths-3-3", conceptId: "p1-q4-b",
     section: "A", questionRef: "2013 FL Paper 1 Q4(b)",
-    stem: "Mary buys a new car costing €26 000. The garage gives her €8400 for her old car and she has savings of €5600. She borrows the remainder.",
-    questionText: "She borrows the money for three years at an annual equivalent rate (AER) of 11%. She repays all the money and interest in one repayment at the end of the three years. How much interest will she pay?",
+    stem: "Mary borrows the money for three years at an annual equivalent rate (AER) of 11%. She will repay all the money and interest in one repayment at the end of the three years.",
+    questionText: "How much interest will she pay?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-q4-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18522,7 +18519,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q4-b.png",
           "srcHash": "98bd9547167731f07efddb44c17ed3f9",
-          "alt": "The question as printed on the paper — Mary buys a new car costing €26 000. The garage gives her €8400 for her old car and she has savings of €5600. She borrows the remainder. She borrows the money for three years at an annual equivalent rate (AER) of 11%. She repays all the money and interest in one repayment at the end of the three years. How much interest will she pay?",
+          "alt": "The question as printed on the paper — Mary borrows the money for three years at an annual equivalent rate (AER) of 11%. She will repay all the money and interest in one repayment at the end of the three years. How much interest will she pay?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18719,7 +18716,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q6-b", topicId: "maths-4-1", conceptId: "p1-q6-b",
     section: "A", questionRef: "2013 FL Paper 1 Q6(b)",
-    stem: "In part (a), a = 20 and b = 21.",
     questionText: "Given that a² + b² = c², find the value of c.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -18741,7 +18737,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q6-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q6-b.png",
           "srcHash": "a179a26df253b86ae78e5f61895f0113",
-          "alt": "The question as printed on the paper — In part (a), a = 20 and b = 21. Given that a² + b² = c², find the value of c.",
+          "alt": "The question as printed on the paper — Given that a² + b² = c², find the value of c.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18945,8 +18941,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q8-a-i", topicId: "maths-3-1", conceptId: "p1-q8-a-i",
     section: "B", questionRef: "2013 FL Paper 1 Q8(a)(i)",
-    stem: "Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon.",
-    questionText: "Give the flight numbers for both their outbound flight and their return flight.",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon.",
+    questionText: "The flight number for the outbound flight is . The flight number for the return flight is .",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p1-q8-a-i-solution-1", kind: "point", verbatim: "Partial Credit — One correct answer", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -18969,7 +18965,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-a-i.png",
           "srcHash": "7abb5950820088dc0a850a4388a4b8d8",
-          "alt": "The question as printed on the paper — Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. Give the flight numbers for both their outbound flight and their return flight.",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. The flight number for the outbound flight is ____. The flight number for the return flight is ____.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -18990,8 +18986,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q8-a-ii", topicId: "maths-3-1", conceptId: "p1-q8-a-ii",
     section: "B", questionRef: "2013 FL Paper 1 Q8(a)(ii)",
-    stem: "Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon.",
-    questionText: "The latest check-in time at Dublin is 1 hour 50 minutes before departure. What is the latest check-in time for their outbound flight?",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. The latest check-in time at Dublin is 1 hour 50 minutes before the flight departure time.",
+    questionText: "What is the latest check-in time for their outbound flight?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-q8-a-ii-solution-1", kind: "point", verbatim: "Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19013,7 +19009,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-a-ii.png",
           "srcHash": "6eaedd393ee5ac62e3ac6fcf62344e34",
-          "alt": "The question as printed on the paper — Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. The latest check-in time at Dublin is 1 hour 50 minutes before departure. What is the latest check-in time for their outbound flight?",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. The latest check-in time at Dublin is 1 hour 50 minutes before the flight departure time. What is the latest check-in time for their outbound flight?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19034,7 +19030,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q8-a-iii", topicId: "maths-3-1", conceptId: "p1-q8-a-iii",
     section: "B", questionRef: "2013 FL Paper 1 Q8(a)(iii)",
-    stem: "Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon.",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon.",
     questionText: "How long does their flight from Dublin to Arrecife take?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19057,7 +19053,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-a-iii.png",
           "srcHash": "4d411573fd25f8a77d10ec2cd9e2975e",
-          "alt": "The question as printed on the paper — Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. How long does their flight from Dublin to Arrecife take?",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. How long does their flight from Dublin to Arrecife take?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19078,8 +19074,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q8-a-iv", topicId: "maths-3-1", conceptId: "p1-q8-a-iv",
     section: "B", questionRef: "2013 FL Paper 1 Q8(a)(iv)",
-    stem: "Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon.",
-    questionText: "Their return flight is delayed by 1 hour 40 minutes. At what time does it arrive back in Dublin?",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. Their return flight from Arrecife to Dublin was delayed by 1 hour 40 minutes.",
+    questionText: "At what time did their flight arrive back in Dublin?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-q8-a-iv-solution-1", kind: "point", verbatim: "Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19101,7 +19097,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-a-iv",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-a-iv.png",
           "srcHash": "bb26c4934b28b9d51538495abc59105a",
-          "alt": "The question as printed on the paper — Mr and Mrs Murphy and their three children plan a week’s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45–10:40; E117 Saturday, 13:15–17:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55–15:55; E118 Saturday, 18:40–22:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. Their return flight is delayed by 1 hour 40 minutes. At what time does it arrive back in Dublin?",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. Their return flight from Arrecife to Dublin was delayed by 1 hour 40 minutes. At what time did their flight arrive back in Dublin?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19122,7 +19118,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q8-b-i", topicId: "maths-3-3", conceptId: "p1-q8-b-i",
     section: "B", questionRef: "2013 FL Paper 1 Q8(b)(i)",
-    stem: "The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person.",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person.",
     questionText: "Find the total cost of the airfares for the Murphy family.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -19146,7 +19142,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-b-i.png",
           "srcHash": "fe8164c96ede2b4d80e63bce30736420",
-          "alt": "The question as printed on the paper — The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person. Find the total cost of the airfares for the Murphy family.",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person. Find the total cost of the airfares for the Murphy family.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19167,7 +19163,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q8-b-ii", topicId: "maths-3-3", conceptId: "p1-q8-b-ii",
     section: "B", questionRef: "2013 FL Paper 1 Q8(b)(ii)",
-    stem: "The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person.",
+    stem: "Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person.",
     questionText: "Find the total cost of the holiday for the Murphy family.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19192,7 +19188,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-project-q9-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-project-q9-b-ii.png",
           "srcHash": "69af62c39caf223b046b839412c7d141",
-          "alt": "The question as printed on the paper — The Murphy family consists of two adults and three children. Return airfare is €360 per adult and €270 per child. A week’s hotel accommodation costs €420 per adult and €210 for each of the first two children; the third child is free. Insurance costs €18·75 per person. Find the total cost of the holiday for the Murphy family.",
+          "alt": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person. Find the total cost of the holiday for the Murphy family.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19346,7 +19342,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-q9-e", topicId: "maths-4-1", conceptId: "p1-q9-e",
     section: "B", questionRef: "2013 FL Paper 1 Q9(e)",
     stem: "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer.",
-    questionText: "Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
+    questionText: "Write an algebraic expression to represent Ann’s rule, using x to represent the number of posts and y to represent the number of rails.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-q9-e-solution-1", kind: "point", verbatim: "Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19367,7 +19363,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q9-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q9-e.png",
           "srcHash": "dbc5d120fdb714d3b8879dd8608ce509",
-          "alt": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression for Ann’s rule using x for posts and y for rails.",
+          "alt": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression to represent Ann’s rule, using x to represent the number of posts and y to represent the number of rails.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19389,7 +19385,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p1-q9-f", topicId: "maths-4-1", conceptId: "p1-q9-f",
     section: "B", questionRef: "2013 FL Paper 1 Q9(f)(i), (f)(ii)",
     stem: "Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3.",
-    questionText: "Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
+    questionText: "(i) Use Ann’s rule to find how many rails are needed if 10 posts are used. (ii) Use Ann’s rule to find how many posts are used if 228 rails are needed.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p1-q9-f-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19412,7 +19408,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q9-f-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q9-f-i.png",
           "srcHash": "690a3d9995ba2067d5cff37a71e9a80a",
-          "alt": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed.",
+          "alt": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. (i) Use Ann’s rule to find how many rails are needed if 10 posts are used. (ii) Use Ann’s rule to find how many posts are used if 228 rails are needed.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19433,8 +19429,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q10-a", topicId: "maths-5-1", conceptId: "p1-q10-a",
     section: "C", questionRef: "2013 FL Paper 1 Q10(a)",
-    stem: "Let f(x) = 2x² − 3x − 6, for −2 ≤ x ≤ 3, x ∈ ℝ.",
-    questionText: "Draw the graph of the function f on the supplied grid.",
+    questionText: "Draw the graph of the function f: 2x² − 3x − 6, for −2 ≤ x ≤ 3, x ∈ ℝ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 35,
     rows: [
     { id: "maths-2013-fl-p1-q10-a-solution-1", kind: "point", verbatim: "Points / Low Partial Credit — One point correct", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19462,7 +19457,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q10-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q10-a.png",
           "srcHash": "7bf7d0f1f293ce1c22f86cdcfc3063dc",
-          "alt": "The question as printed on the paper — Let f(x) = 2x² − 3x − 6, for −2 ≤ x ≤ 3, x ∈ ℝ. Draw the graph of the function f on the supplied grid.",
+          "alt": "The question as printed on the paper — Draw the graph of the function f: 2x² − 3x − 6, for −2 ≤ x ≤ 3, x ∈ ℝ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19483,8 +19478,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p1-q10-b", topicId: "maths-5-1", conceptId: "p1-q10-b",
     section: "C", questionRef: "2013 FL Paper 1 Q10(b)(i), (b)(ii), (b)(iii), (b)(iv)",
-    stem: "Let f(x) = 2x² − 3x − 6, for −2 ≤ x ≤ 3, x ∈ ℝ. Part (a): draw the graph on the supplied grid.",
-    questionText: "Use your graph to estimate: (i) f(1·5); (ii) the minimum value of f(x); (iii) the values of x for which f(x) = 2; (iv) the range of values of x for which f(x) is decreasing.",
+    questionText: "Use your graph to estimate the following: (i) the value of f(1·5) (ii) the minimum value of f(x) (iii) the values of x for which f(x) = 2 (iv) the range of values of x for which f(x) is decreasing.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-fl-p1-q10-b-solution-1", kind: "point", verbatim: "Low Partial Credit — One or two correct answers", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19508,7 +19502,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p1-q10-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p1-q10-b-i.png",
           "srcHash": "b7159f68cf2a612910982b2bf9752abe",
-          "alt": "The question as printed on the paper — Let f(x) = 2x² − 3x − 6, for −2 ≤ x ≤ 3, x ∈ ℝ. Part (a): draw the graph on the supplied grid. Use your graph to estimate: (i) f(1·5); (ii) the minimum value of f(x); (iii) the values of x for which f(x) = 2; (iv) the range of values of x for which f(x) is decreasing.",
+          "alt": "The question as printed on the paper — Use your graph to estimate the following: (i) the value of f(1·5) (ii) the minimum value of f(x) (iii) the values of x for which f(x) = 2 (iv) the range of values of x for which f(x) is decreasing.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19529,7 +19523,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q1-a-i", topicId: "maths-1-2", conceptId: "p2-q1-a-i",
     section: "A", questionRef: "2013 FL Paper 2 Q1(a)(i)",
-    questionText: "Give the probability of each event: certain to happen; will never happen; has a 50:50 chance of happening.",
+    questionText: "Answer each of the following: What is the probability of an event that is certain to happen? What is the probability of an event that will never happen? What is the probability of an event that has a 50:50 chance of happening? .",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q1-a-i-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct answer or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19551,7 +19545,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-a-i.png",
           "srcHash": "5955309738bdcfccbf4eff907d59fca0",
-          "alt": "The question as printed on the paper — Give the probability of each event: certain to happen; will never happen; has a 50:50 chance of happening.",
+          "alt": "The question as printed on the paper — Answer each of the following: What is the probability of an event that is certain to happen? What is the probability of an event that will never happen? What is the probability of an event that has a 50:50 chance of happening? ____.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19572,7 +19566,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q1-a-ii", topicId: "maths-1-2", conceptId: "p2-q1-a-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q1(a)(ii)",
-    questionText: "A standard fair die is tossed. Give one example of each: an event with a 50:50 chance of happening; an event that will never happen; an event certain to happen.",
+    questionText: "In an experiment a standard fair die is tossed. In the context of that experiment give one example of each of the following: an event that has a 50:50 chance of happening; an event that will never happen; an event that is certain to happen.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q1-a-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct answer or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19594,7 +19588,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-a-ii.png",
           "srcHash": "f8e9115233c09ffedca593b5fbf92df9",
-          "alt": "The question as printed on the paper — A standard fair die is tossed. Give one example of each: an event with a 50:50 chance of happening; an event that will never happen; an event certain to happen.",
+          "alt": "The question as printed on the paper — In an experiment a standard fair die is tossed. In the context of that experiment give one example of each of the following: an event that has a 50:50 chance of happening; an event that will never happen; an event that is certain to happen.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19615,7 +19609,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q1-b-i", topicId: "maths-1-2", conceptId: "p2-q1-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q1(b)(i)",
-    stem: "The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only.",
+    stem: "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French.",
     questionText: "How many students study both German and French?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19637,7 +19631,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-b-i.png",
           "srcHash": "f7934358cf0d0b39d572fc59c09b5312",
-          "alt": "The question as printed on the paper — The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only. How many students study both German and French?",
+          "alt": "The question as printed on the paper — The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. How many students study both German and French?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19658,7 +19652,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q1-b-ii", topicId: "maths-1-2", conceptId: "p2-q1-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q1(b)(ii)",
-    stem: "The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only.",
+    stem: "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class.",
     questionText: "A student is picked at random. Find the probability that the student studies both German and French.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19682,7 +19676,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-b-ii.png",
           "srcHash": "6304e532ba28707696e052f3cd6c152a",
-          "alt": "The question as printed on the paper — The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only. A student is picked at random. Find the probability that the student studies both German and French.",
+          "alt": "The question as printed on the paper — The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class. A student is picked at random. Find the probability that the student studies both German and French.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19703,7 +19697,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q1-b-iii", topicId: "maths-1-2", conceptId: "p2-q1-b-iii",
     section: "A", questionRef: "2013 FL Paper 2 Q1(b)(iii)",
-    stem: "The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only.",
+    stem: "The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class.",
     questionText: "A student is picked at random. Find the probability that the student studies French but not German.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19727,7 +19721,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q1-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q1-b-iii.png",
           "srcHash": "91b73a79ee1508791df06e476792d4c8",
-          "alt": "The question as printed on the paper — The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only. A student is picked at random. Find the probability that the student studies French but not German.",
+          "alt": "The question as printed on the paper — The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class. A student is picked at random. Find the probability that the student studies French but not German.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19748,7 +19742,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q2-a-i", topicId: "maths-1-2", conceptId: "p2-q2-a-i",
     section: "A", questionRef: "2013 FL Paper 2 Q2(a)(i)",
-    stem: "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
+    stem: "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table:",
     questionText: "Find the percentage of the population in blood group O.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -19771,7 +19765,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q2-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q2-a-i.png",
           "srcHash": "fb469f76ca3fa9a42802da45f27881d9",
-          "alt": "The question as printed on the paper — The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. Find the percentage of the population in blood group… Full card prompt: The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. Find the percentage of the population in blood group O.",
+          "alt": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Find the percentage of the population in blood group O.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19792,7 +19786,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q2-a-ii", topicId: "maths-1-2", conceptId: "p2-q2-a-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q2(a)(ii)",
-    stem: "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
+    stem: "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table:",
     questionText: "Find the percentage of the population with rhesus positive blood.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19815,7 +19809,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q2-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q2-a-ii.png",
           "srcHash": "084ff0677aa3d32fd08b882a3259869d",
-          "alt": "The question as printed on the paper — The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. Find the percentage of the population with rhesus positive blood.",
+          "alt": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Find the percentage of the population with rhesus positive blood.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19836,8 +19830,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q2-b", topicId: "maths-1-2", conceptId: "p2-q2-b",
     section: "A", questionRef: "2013 FL Paper 2 Q2(b)",
-    stem: "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
-    questionText: "A person is picked at random. Find all five probabilities: is in blood group A+; is in AB; is in A or B; has rhesus negative blood; is not in O.",
+    stem: "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: The table below has statements about a person’s blood group. A person is picked at random from the population.",
+    questionText: "In each case, find the probability that the statement is true for that person.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q2-b-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct entry or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19860,7 +19854,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q2-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q2-b.png",
           "srcHash": "9633ab708ad2596e4a1b4d14d55451cc",
-          "alt": "The question as printed on the paper — The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. A person is picked at random. Find all five probabilities: is in blood group A+; is in AB; is in A or B; has rhesus negative blood; is not in O.",
+          "alt": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: The table below has statements about a person’s blood group. A person is picked at random from the population. In each case, find the probability that the statement is true for that person.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19881,8 +19875,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q2-c", topicId: "maths-1-2", conceptId: "p2-q2-c",
     section: "A", questionRef: "2013 FL Paper 2 Q2(c)(i), (c)(ii), (c)(iii)",
-    stem: "The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative.",
-    questionText: "Over a period, 8000 people donate blood. How many would you expect to donate (i) type AB blood, (ii) rhesus negative blood, and (iii) rhesus positive blood?",
+    stem: "There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Over a period, 8000 people donate blood at a clinic.",
+    questionText: "How many of these 8000 people would you expect to donate each of the following blood types? (i) Type AB blood. (ii) Rhesus negative blood. (iii) Rhesus positive blood.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q2-c-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct part or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -19905,7 +19899,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q2-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q2-c-i.png",
           "srcHash": "9eddc62d50b967c89696bd19b84d2117",
-          "alt": "The question as printed on the paper — The paper’s blood-group table gives percentages O+: 8, O−: 47, A+: 5, A−: 26, B+: 2, B−: 9, AB+: 1, AB−: 2. The + and − signs indicate rhesus positive and negative. Over a period, 8000 people donate blood. How many would you expect to donate (i) type AB blood, (ii) rhesus negative blood, and (iii) rhesus positive blood?",
+          "alt": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Over a period, 8000 people donate blood at a clinic. How many of these 8000 people would you expect to donate each of the following blood types? (i) Type AB blood. (ii) Rhesus negative blood. (iii) Rhesus positive blood.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19926,7 +19920,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q3-a-meal-01", topicId: "maths-1-2", conceptId: "p2-q3-a-meal-01",
     section: "A", questionRef: "2013 FL Paper 2 Q3(a)",
-    stem: "Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream.",
+    stem: "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
     questionText: "Write one three-course lunch that Sarah could select.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -19950,7 +19944,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q3-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q3-a.png",
           "srcHash": "a3158755d1cb187df439ba10c36fb4a5",
-          "alt": "The question as printed on the paper — Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream. Write one three-course lunch that Sarah could select.",
+          "alt": "The question as printed on the paper — Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below. Write one three-course lunch that Sarah could select.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -19972,7 +19966,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q3-b", topicId: "maths-1-2", conceptId: "p2-q3-b",
     section: "A", questionRef: "2013 FL Paper 2 Q3(b)",
-    stem: "Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream.",
+    stem: "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
     questionText: "How many possible different selections can Sarah make?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -19996,7 +19990,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q3-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q3-b.png",
           "srcHash": "ebf8c38843f8b6071145ec0b5959039d",
-          "alt": "The question as printed on the paper — Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream. How many possible different selections can Sarah make?",
+          "alt": "The question as printed on the paper — Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below. How many possible different selections can Sarah make?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20017,8 +20011,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q3-c", topicId: "maths-1-2", conceptId: "p2-q3-c",
     section: "A", questionRef: "2013 FL Paper 2 Q3(c)",
-    stem: "Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream.",
-    questionText: "Assuming each selection is equally likely, find all three probabilities: smoked salmon as starter; smoked salmon followed by roast beef; smoked salmon followed by roast beef followed by fruit salad or ice cream.",
+    stem: "Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below.",
+    questionText: "Assuming that each selection is equally likely, what is the probability that she selects: ▪ smoked salmon for her starter ▪ smoked salmon for her starter followed by roast beef for her main course ▪ smoked salmon for her starter followed by roast beef followed by fruit salad or ice cream for her dessert?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q3-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20041,7 +20035,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q3-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q3-c.png",
           "srcHash": "a990711b3b822dc162be52aecf22a963",
-          "alt": "The question as printed on the paper — Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream. Assuming each selection is equally likely, find all three probabilities: smoked salmon as starter; smoked salmon followed by roast beef; smoked salmon followed by roast beef followed by fruit salad or ice cream.",
+          "alt": "The question as printed on the paper — Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below. Assuming that each selection is equally likely, what is the probability that she selects: ▪ smoked salmon for her starter ▪ smoked salmon for her starter followed by roast beef for her main course ▪ smoked salmon for her starter followed by roast beef followed by fruit salad or ice cream for her dessert?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20062,7 +20056,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q4-a", topicId: "maths-1-6", conceptId: "p2-q4-a",
     section: "A", questionRef: "2013 FL Paper 2 Q4(a)",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
     questionText: "How many patients visited the accident department during the two-hour period?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20084,7 +20078,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-a.png",
           "srcHash": "dad8f8ec0f6a8b86ec927219bd750c77",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. How many patients visited the accident department during the two-hour period?",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 How many patients visited the accident department during the two-hour period?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20105,7 +20099,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q4-b", topicId: "maths-1-6", conceptId: "p2-q4-b",
     section: "A", questionRef: "2013 FL Paper 2 Q4(b)",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
     questionText: "What was the age of the oldest patient?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20127,7 +20121,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-b.png",
           "srcHash": "ef8e59d81317c67e97b4b074f3991e96",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. What was the age of the oldest patient?",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 What was the age of the oldest patient?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20148,7 +20142,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q4-c", topicId: "maths-1-6", conceptId: "p2-q4-c",
     section: "A", questionRef: "2013 FL Paper 2 Q4(c)",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
     questionText: "What was the modal age?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20170,7 +20164,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-c.png",
           "srcHash": "e31fc227fe37f2126ae2362c1ab69517",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. What was the modal age?",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 What was the modal age?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20191,7 +20185,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q4-d", topicId: "maths-1-6", conceptId: "p2-q4-d",
     section: "A", questionRef: "2013 FL Paper 2 Q4(d)",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
     questionText: "Find the median age.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -20213,7 +20207,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-d",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-d.png",
           "srcHash": "84b6136085cdccf115e53bc630e6699e",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. Find the median age.",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 Find the median age.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20234,8 +20228,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q4-e", topicId: "maths-1-6", conceptId: "p2-q4-e",
     section: "A", questionRef: "2013 FL Paper 2 Q4(e)",
-    stem: "The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43.",
-    questionText: "List the ages of all patients aged between 30 and 60.",
+    stem: "The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43",
+    questionText: "List the ages of the patients, aged between 30 and 60, who visited the accident department.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q4-e-solution-1", kind: "point", verbatim: "Low Partial Credit — Less than three correct entries", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20257,7 +20251,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q4-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q4-e.png",
           "srcHash": "e6e4ef745996f8da2ddffc04191cf0f3",
-          "alt": "The question as printed on the paper — The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. List the ages of all patients aged between 30 and 60.",
+          "alt": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 List the ages of the patients, aged between 30 and 60, who visited the accident department.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20279,7 +20273,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q5-a", topicId: "maths-2-2", conceptId: "p2-q5-a",
     section: "A", questionRef: "2013 FL Paper 2 Q5(a)",
     stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
-    questionText: "Write down the coordinates of B and C.",
+    questionText: "Write down the co-ordinates of the points:",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-q5-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20302,7 +20296,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-a.png",
           "srcHash": "e6e442d28abe2bc4f9d0134d2f705ecd",
-          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Write down the coordinates of B and C.",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Write down the co-ordinates of the points:",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20324,7 +20318,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q5-b-i", topicId: "maths-2-2", conceptId: "p2-q5-b-i",
     section: "A", questionRef: "2013 FL Paper 2 Q5(b)(i)",
     stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
-    questionText: "On the diagram mark M, the midpoint of [AB].",
+    questionText: "On the diagram, mark the point M, the midpoint of [AB].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q5-b-i-solution-1", kind: "point", verbatim: "Low Partial Credit — Incorrect midpoint identified", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20346,7 +20340,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-b-i.png",
           "srcHash": "04db2730a78aa6d041acc46d19a1aecb",
-          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). On the diagram mark M, the midpoint of [AB].",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). On the diagram, mark the point M, the midpoint of [AB].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20368,7 +20362,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q5-b-ii", topicId: "maths-2-2", conceptId: "p2-q5-b-ii",
     section: "A", questionRef: "2013 FL Paper 2 Q5(b)(ii)",
     stem: "The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4).",
-    questionText: "Use a formula to find the coordinates of M, the midpoint of [AB].",
+    questionText: "Use a formula to find the co-ordinates of M.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q5-b-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Identifies the correct formula", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20390,7 +20384,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q5-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q5-b-ii.png",
           "srcHash": "1b6e9be7eb45a1c025be1c594f40b0d3",
-          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the coordinates of M, the midpoint of [AB].",
+          "alt": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the co-ordinates of M.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20455,8 +20449,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q6-a", topicId: "maths-2-2", conceptId: "p2-q6-a",
     section: "A", questionRef: "2013 FL Paper 2 Q6(a)",
-    stem: "Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0.",
-    questionText: "Plot P and Q on the supplied grid and show line l₁.",
+    stem: "The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0.",
+    questionText: "Plot P and Q on the diagram and show the line l₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-fl-p2-q6-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20480,7 +20474,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q6-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q6-a.png",
           "srcHash": "daf25703afdc4d68f008c85807e3f9b4",
-          "alt": "The question as printed on the paper — Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0. Plot P and Q on the supplied grid and show line l₁.",
+          "alt": "The question as printed on the paper — The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0. Plot P and Q on the diagram and show the line l₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20501,8 +20495,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q6-b", topicId: "maths-2-2", conceptId: "p2-q6-b",
     section: "A", questionRef: "2013 FL Paper 2 Q6(b)",
-    stem: "Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0.",
-    questionText: "Find the slope of line l₁.",
+    stem: "The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0.",
+    questionText: "Find the slope of the line l₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q6-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Identifies the correct formula", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20524,7 +20518,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q6-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q6-b.png",
           "srcHash": "d3151998814ffd54b88e648430119f0e",
-          "alt": "The question as printed on the paper — Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0. Find the slope of line l₁.",
+          "alt": "The question as printed on the paper — The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0. Find the slope of the line l₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20545,8 +20539,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q6-c", topicId: "maths-2-2", conceptId: "p2-q6-c",
     section: "A", questionRef: "2013 FL Paper 2 Q6(c)",
-    stem: "Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0.",
-    questionText: "State whether l₁ and l₂ are perpendicular. Give a reason.",
+    stem: "The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0.",
+    questionText: "State whether or not the two lines l₁ and l₂ are perpendicular to each other. Give a reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q6-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any meaningful attempt at a correct reason", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20568,7 +20562,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q6-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q6-c.png",
           "srcHash": "b11bdfe74a6f0bae97e2f8655b94864f",
-          "alt": "The question as printed on the paper — Line l₁ passes through P(1, 6) and Q(4, 2). Line l₂ has equation 3x − 4y − 4 = 0. State whether l₁ and l₂ are perpendicular. Give a reason.",
+          "alt": "The question as printed on the paper — The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0. State whether or not the two lines l₁ and l₂ are perpendicular to each other. Give a reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20590,7 +20584,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q7-a", topicId: "maths-2-4", conceptId: "p2-q7-a",
     section: "A", questionRef: "2013 FL Paper 2 Q7(a)",
     stem: "The diagram shows the point C and the right angled triangle XYZ.",
-    questionText: "Construct X′Y′Z′ on the supplied diagram.",
+    questionText: "Construct X′Y′Z′, the image of the triangle XYZ, under an enlargement of centre C and scale factor 2·5.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-q7-a-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20614,7 +20608,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-a.png",
           "srcHash": "293e8a2237377936c28b105233a4ecea",
-          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Construct X′Y′Z′ on the supplied diagram.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Construct X′Y′Z′, the image of the triangle XYZ, under an enlargement of centre C and scale factor 2·5.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20726,7 +20720,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q7-b-iii", topicId: "maths-3-4", conceptId: "p2-q7-b-iii",
     section: "A", questionRef: "2013 FL Paper 2 Q7(b)(iii)",
     stem: "The diagram shows the point C and the right angled triangle XYZ.",
-    questionText: "Find the area of triangle XYZ.",
+    questionText: "Find the area of the triangle XYZ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q7-b-iii-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit e.g. formula written", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20749,7 +20743,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q7-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q7-b-iii.png",
           "srcHash": "6813fb3b88625890342939a0ac426e01",
-          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Find the area of triangle XYZ.",
+          "alt": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Find the area of the triangle XYZ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20770,7 +20764,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q8a-a", topicId: "maths-2-1", conceptId: "p2-q8a-a",
     section: "A", questionRef: "2013 FL Paper 2 Q8A(a)",
-    questionText: "Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
+    questionText: "Construct a triangle PQR in which |PQ| = 7 cm, |QR| = 5 cm and |∠PQR| = 80°. The point P is marked for you.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-q8a-a-solution-1", kind: "point", verbatim: "Low Partial Credit — One side constructed or relevant work", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20794,7 +20788,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8A-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8A-a.png",
           "srcHash": "52cbc8163a51a6a1ada61124a5da4768",
-          "alt": "The question as printed on the paper — Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
+          "alt": "The question as printed on the paper — Construct a triangle PQR in which |PQ| = 7 cm, |QR| = 5 cm and |∠PQR| = 80°. The point P is marked for you.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20815,8 +20809,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q8a-b", topicId: "maths-2-1", conceptId: "p2-q8a-b",
     section: "A", questionRef: "2013 FL Paper 2 Q8A(b)",
-    stem: "Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
-    questionText: "On your diagram from part (a), construct the image of triangle PQR under central symmetry in P.",
+    questionText: "On the diagram in part (a), construct the image of the triangle PQR under the central symmetry in the point P.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-q8a-b-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20840,7 +20833,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q8A-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q8A-b.png",
           "srcHash": "fd0b87318c9bc777a2e86fc09da5ee2b",
-          "alt": "The question as printed on the paper — Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line. On your diagram from part (a), construct the image of triangle PQR under central symmetry in P.",
+          "alt": "The question as printed on the paper — On the diagram in part (a), construct the image of the triangle PQR under the central symmetry in the point P.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -20861,8 +20854,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q8a-c", topicId: "maths-2-1", conceptId: "p2-q8a-c",
     section: "A", questionRef: "2013 FL Paper 2 Q8A(c)",
-    stem: "Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line.",
-    questionText: "Use your protractor to measure ∠RPQ.",
+    questionText: "Use your protractor to measure the angle RPQ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q8a-c-solution-1", kind: "point", verbatim: "Partial Credit — Measures incorrect angle", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -20884,7 +20876,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-q8A-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-q8A-c.png",
           "srcHash": "7959a53db399f9e267c4e164ee3423ad",
-          "alt": "The question as printed on the paper — Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line. Use your protractor to measure ∠RPQ.",
+          "alt": "The question as printed on the paper — Use your protractor to measure the angle RPQ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21080,7 +21072,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q8b-e", topicId: "maths-2-1", conceptId: "p2-q8b-e",
     section: "A", questionRef: "2013 FL Paper 2 Q8B(e)",
     stem: "ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°.",
-    questionText: "Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
+    questionText: "Construct the image of the parallelogram ABCD under the axial symmetry in the line AB on the diagram above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q8b-e-solution-1", kind: "point", verbatim: "Low Partial Credit — Image of one side or one point constructed", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -21103,7 +21095,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-q8B-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-q8B-e.png",
           "srcHash": "8d87fe0c949c3b46acec69a174e4c653",
-          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram.",
+          "alt": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Construct the image of the parallelogram ABCD under the axial symmetry in the line AB on the diagram above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21125,7 +21117,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q9-a", topicId: "maths-1-6", conceptId: "p2-q9-a",
     section: "B", questionRef: "2013 FL Paper 2 Q9(a)",
     stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-    questionText: "On which day did Michelle spend the most?",
+    questionText: "On which day of the week did Michelle spend the most?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q9-a-solution-1", kind: "point", verbatim: "Partial Credit — Incorrect day chosen", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -21146,7 +21138,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-a",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-a.png",
           "srcHash": "55d93fc2cc72f8abc9868b5b48ab26fd",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On which day did Michelle spend the most?",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On which day of the week did Michelle spend the most?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21168,7 +21160,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q9-b", topicId: "maths-1-6", conceptId: "p2-q9-b",
     section: "B", questionRef: "2013 FL Paper 2 Q9(b)",
     stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-    questionText: "Find the difference between the most and least amount Michelle spent in a day.",
+    questionText: "Find the difference between the most and the least amount that Michelle spent in a day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q9-b-solution-1", kind: "point", verbatim: "Low Partial Credit — One amount identified", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -21190,7 +21182,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-b",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-b.png",
           "srcHash": "0d3a7e22c561f773253e391cbc6abe38",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Find the difference between the most and least amount Michelle spent in a day.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Find the difference between the most and the least amount that Michelle spent in a day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21212,7 +21204,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q9-c", topicId: "maths-1-6", conceptId: "p2-q9-c",
     section: "B", questionRef: "2013 FL Paper 2 Q9(c)",
     stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-    questionText: "Draw a bar chart to show the amount Michelle spent each day.",
+    questionText: "Draw a bar chart to illustrate the amount Michelle spent each day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-fl-p2-q9-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -21234,7 +21226,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-c.png",
           "srcHash": "33a5d2fde44b285ac8707e848ed7ed26",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Draw a bar chart to show the amount Michelle spent each day.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Draw a bar chart to illustrate the amount Michelle spent each day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21302,7 +21294,7 @@ export const CARDS: SecCard[] = [
     id: "maths-2013-fl-p2-q9-e", topicId: "maths-1-6", conceptId: "p2-q9-e",
     section: "B", questionRef: "2013 FL Paper 2 Q9(e)",
     stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday.",
-    questionText: "Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
+    questionText: "How much did he spend on Saturday?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-q9-e-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -21326,7 +21318,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-e",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-e.png",
           "srcHash": "81295fe010204dbc1004cf65c50f2b8b",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday. Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday. How much did he spend on Saturday?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21347,8 +21339,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q9-f", topicId: "maths-1-6", conceptId: "p2-q9-f",
     section: "B", questionRef: "2013 FL Paper 2 Q9(f)",
-    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below.",
-    questionText: "Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
+    stem: "Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On average Jerry spent €4 per day more than Michelle.",
+    questionText: "Justify this statement.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q9-f-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -21371,7 +21363,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q9-f",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q9-f.png",
           "srcHash": "a49ee322a4e203c47a6f64d784e3a48c",
-          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement.",
+          "alt": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On average Jerry spent €4 per day more than Michelle. Justify this statement.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21392,7 +21384,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q10-a-i", topicId: "maths-2-3", conceptId: "p2-q10-a-i",
     section: "B", questionRef: "2013 FL Paper 2 Q10(a)(i)",
-    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°.",
     questionText: "Find tan 35°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -21414,7 +21406,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-a-i.png",
           "srcHash": "444e0fdb1e55a907ba7ff69b5f810d4a",
-          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h. Find tan 35°.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Find tan 35°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21435,8 +21427,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q10-a-ii", topicId: "maths-2-3", conceptId: "p2-q10-a-ii",
     section: "B", questionRef: "2013 FL Paper 2 Q10(a)(ii)",
-    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h.",
-    questionText: "Find h, the height of the balloon.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°.",
+    questionText: "Find the height, h, of the balloon.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-q10-a-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -21458,7 +21450,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-a-ii.png",
           "srcHash": "95d53cb3c46e0186eed07693f91210bc",
-          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35°. Its height is h. Find h, the height of the balloon.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Find the height, h, of the balloon.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21479,7 +21471,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q10-b-i", topicId: "maths-2-3", conceptId: "p2-q10-b-i",
     section: "B", questionRef: "2013 FL Paper 2 Q10(b)(i)",
-    stem: "The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown.",
     questionText: "Find the new angle of elevation to the top of the balloon.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -21502,7 +21494,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-b-i.png",
           "srcHash": "e5f7b10c8fd4d0ff4ba237c4989c1316",
-          "alt": "The question as printed on the paper — The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d. Find the new angle of elevation to the top of the balloon.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown. Find the new angle of elevation to the top of the balloon.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21523,8 +21515,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q10-b-ii", topicId: "maths-2-1", conceptId: "p2-q10-b-ii",
     section: "B", questionRef: "2013 FL Paper 2 Q10(b)(ii)",
-    stem: "The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d.",
-    questionText: "Use the Theorem of Pythagoras to find d, the distance from Tom to the top of the balloon.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown.",
+    questionText: "Use the Theorem of Pythagoras to find the distance d from Tom’s position to the top of the balloon.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-fl-p2-q10-b-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -21547,7 +21539,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-b-ii.png",
           "srcHash": "4f0e5e044b81bf35af63aba92aa89fc6",
-          "alt": "The question as printed on the paper — The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d. Use the Theorem of Pythagoras to find d, the distance from Tom to the top of the balloon.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown. Use the Theorem of Pythagoras to find the distance d from Tom’s position to the top of the balloon.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },
@@ -21568,7 +21560,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Foundation Level — © State Examinations Commission.",
     id: "maths-2013-fl-p2-q10-c", topicId: "maths-3-4", conceptId: "p2-q10-c",
     section: "B", questionRef: "2013 FL Paper 2 Q10(c)",
-    questionText: "Tom estimates that the volume of air in the balloon equals the volume of a sphere of radius 11 m. Find his estimate.",
+    stem: "Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Tom estimates that the volume of air in the balloon is the same as the volume of a sphere of radius 11 m.",
+    questionText: "Find Tom’s estimate of the volume of air in the balloon.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-fl-p2-q10-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Any work of merit e.g. formula written", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -21591,7 +21584,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-FL-ask-p2-project-q10-c",
           "src": "/exam-figures/maths/markbank/maths-2013-FL-ask-p2-project-q10-c.png",
           "srcHash": "46d9ee708f616561d3215819f4a8dd9b",
-          "alt": "The question as printed on the paper — Tom estimates that the volume of air in the balloon equals the volume of a sphere of radius 11 m. Find his estimate.",
+          "alt": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Tom estimates that the volume of air in the balloon is the same as the volume of a sphere of radius 11 m. Find Tom’s estimate of the volume of air in the balloon.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Foundation Level — © State Examinations Commission"
     },

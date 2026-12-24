@@ -13311,7 +13311,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q4(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Part (a)(i): the equivalent monthly interest rate is 0\u00b7327%, correct to 3 decimal places. Niamh has \u20ac15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?"
+  "description": "The question as printed on the paper — Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?"
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q4-b.png",
@@ -13325,7 +13325,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q5(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order). Complete the table by matching the function to its first derivative and its second derivative. Rows: Quadratic, Cubic, Trigonometric, Exponential. Columns: Function, First derivative, Second derivative."
+  "description": "The question as printed on the paper \u2014 Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order). Complete the table below by matching the function to its first derivative and its second derivative."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q5-b.png",
@@ -13339,28 +13339,28 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the graph of the function y = sin x in the domain 0 \u2264 x \u2264 \u03c0, x \u2208 \u211d. The table lists x = 0, \u03c0/6, \u03c0/3, \u03c0/2, 2\u03c0/3, 5\u03c0/6, \u03c0, with y values left blank. Complete the table below, correct to three decimal places."
+  "description": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. Complete the table below, correct to three decimal places."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q6-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the graph of the function y = sin x in the domain 0 \u2264 x \u2264 \u03c0, x \u2208 \u211d. The table lists x = 0, \u03c0/6, \u03c0/3, \u03c0/2, 2\u03c0/3, 5\u03c0/6, \u03c0, with y values left blank. Use the trapezoidal rule to find the approximate area of the region enclosed between the curve and the x-axis in the given domain."
+  "description": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. Use the trapezoidal rule to find the approximate area of the region enclosed between the curve and the x-axis in the given domain."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q6-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the graph of the function y = sin x in the domain 0 \u2264 x \u2264 \u03c0, x \u2208 \u211d. The table lists x = 0, \u03c0/6, \u03c0/3, \u03c0/2, 2\u03c0/3, 5\u03c0/6, \u03c0, with y values left blank. Use integration to find the actual area of the region shown above."
+  "description": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. Use integration to find the actual area of the region shown above."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q6-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q6(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the graph of the function y = sin x in the domain 0 \u2264 x \u2264 \u03c0, x \u2208 \u211d. The table lists x = 0, \u03c0/6, \u03c0/3, \u03c0/2, 2\u03c0/3, 5\u03c0/6, \u03c0, with y values left blank. Part (b): use the trapezoidal rule to approximate the area. Part (c): use integration to find the actual area. Find the percentage error in your answer to (b) above."
+  "description": "The question as printed on the paper — The diagram shows the graph of the function y = sin x in the domain 0 ≤ x ≤ π, x ∈ ℝ. Find the percentage error in your answer to (b) above."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q7-a.png",
@@ -13395,7 +13395,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q7(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is \u20ac20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every \u20ac1 reduction, from \u20ac20, in the ticket price, the expected attendance would increase by 1000 people. Part (d): find the ticket price that maximises expected income. Find this maximum expected income."
+  "description": "The question as printed on the paper — A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. Find this maximum expected income."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q7-f.png",
@@ -13409,35 +13409,35 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q7(g) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The stadium can hold 25 000 people. The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for \u20ac16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was \u20ac365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by \u20ac14 000. How many family tickets were sold?"
+  "description": "The question as printed on the paper — A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for €16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was €365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by €14 000. How many family tickets were sold?"
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q8-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q8(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0\u00b73t\u00b2 \u2212 0\u00b701t\u00b3 for 0 \u2264 t \u2264 10, and k(t \u2212 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant. How far has this raindrop fallen after 10 seconds?"
+  "description": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. How far has this raindrop fallen after 10 seconds?"
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q8-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q8(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0\u00b73t\u00b2 \u2212 0\u00b701t\u00b3 for 0 \u2264 t \u2264 10, and k(t \u2212 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant. After how many seconds is the raindrop falling at a speed of 8\u00b725 metres per second?"
+  "description": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. After how many seconds is the raindrop falling at a speed of 8·25 metres per second?"
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q8-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q8(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0\u00b73t\u00b2 \u2212 0\u00b701t\u00b3 for 0 \u2264 t \u2264 10, and k(t \u2212 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant. The acceleration of the raindrop is decreasing for the first 10 seconds of its fall. Find the value of t for which the acceleration is 0\u00b7006 m s\u207b\u00b2."
+  "description": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The acceleration of the raindrop is decreasing for the first 10 seconds of its fall. Find the value of t for which the acceleration is 0·006 m s⁻²."
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q8-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q8(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The distance, s metres, it falls is given by s(t) = 6t + 0\u00b73t\u00b2 \u2212 0\u00b701t\u00b3 for 0 \u2264 t \u2264 10, and k(t \u2212 10) for t > 10, as printed. Here t is the time in seconds from the instant the raindrop begins to fall and k is a constant. The raindrop falls vertically from a height of 620 metres. How long will it take the raindrop to fall to ground level?"
+  "description": "The question as printed on the paper — The speed at which a raindrop falls increases until a maximum speed, called its terminal velocity, is reached. The raindrop then continues to fall at this terminal velocity. The raindrop falls vertically from a height of 620 metres. How long will it take the raindrop to fall to ground level?"
  },
  {
   "file": "maths-2013-HL-ask-p1-project-q8-e.png",
@@ -13493,21 +13493,21 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q1(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Explain the following term: Sample space."
+  "description": "The question as printed on the paper — Explain each of the following terms: Sample space"
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q1-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q1(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Explain the following term: Mutually exclusive events."
+  "description": "The question as printed on the paper — Explain each of the following terms: Mutually exclusive events"
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q1-a-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q1(a)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Explain the following term: Independent events."
+  "description": "The question as printed on the paper — Explain each of the following terms: Independent events."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q1-b-i.png",
@@ -13535,14 +13535,14 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q2(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The heights of a certain type of plant at harvest are normally distributed with mean \u03bc. Three hormones are tested on different large samples, whose heights remain normally distributed at harvest. Diagrams A, B and C show the expected distributions without hormones. Sketch, on each diagram, a new distribution to show the effect of the hormone. A: increases the height of all plants. B: reduces the number of really small and really tall plants, with the mean unchanged. C: increases the number of small and tall plants, with the mean unchanged."
+  "description": "The question as printed on the paper — The heights of a certain type of plant, when ready to harvest, are known to be normally distributed, with a mean of μ. A company tests the effects of three different growth hormones on this type of plant. The three hormones were used on a different large sample of the crop. After applying each hormone, it was found that the heights of the plants in the samples were still normally distributed at harvest time. The diagrams A, B and C, on the next page, show the expected distribution of the heights of the plants, at harvest time, without the use of the hormones. The effect, on plant growth, of each of the hormones is described on the next page. Sketch, on each diagram, a new distribution to show the effect of the hormone. Hormone A The effect of hormone A was to increase the height of all of the plants. Hormone B The effect of hormone B was to reduce the number of really small plants and the number of really tall plants. The mean was unchanged. Hormone C The effect of hormone C was to increase the number of small plants and the number of tall plants. The mean was unchanged."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q3-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q3(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The equations of six lines are given: h: x = 3 \u2212 y; i: 2x \u2212 4y = 3; k: y = \u2212\u00bc(2x \u2212 7); l: 4x \u2212 2y \u2212 5 = 0; m: x + \u221a3y \u2212 10 = 0; n: \u221a3x + y \u2212 10 = 0. Complete the table by matching each description to one or more of the lines: slope 2; intersects the y-axis at (0, \u22122\u00bd); equal intercepts on the axes; angle 150\u00b0 with the positive sense of the x-axis; two perpendicular lines."
+  "description": "The question as printed on the paper — The equations of six lines are given: Complete the table below by matching each description given to one or more of the lines."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q3-b.png",
@@ -13556,21 +13556,21 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q4(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The circles c\u2081 and c\u2082 touch externally as shown. The table gives c\u2081 with centre (\u22123, \u22122) and radius 2, and c\u2082 with equation x\u00b2 + y\u00b2 \u2212 2x \u2212 2y \u2212 7 = 0. The line t is their common tangent. Complete the table: the equation of c\u2081, and the centre and radius of c\u2082."
+  "description": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. Complete the following table:"
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q4-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q4(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The circles c\u2081 and c\u2082 touch externally as shown. The table gives c\u2081 with centre (\u22123, \u22122) and radius 2, and c\u2082 with equation x\u00b2 + y\u00b2 \u2212 2x \u2212 2y \u2212 7 = 0. The line t is their common tangent. Find the co-ordinates of the point of contact of c\u2081 and c\u2082."
+  "description": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. Find the co-ordinates of the point of contact of c₁ and c₂."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q4-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q4(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The circles c\u2081 and c\u2082 touch externally as shown. The table gives c\u2081 with centre (\u22123, \u22122) and radius 2, and c\u2082 with equation x\u00b2 + y\u00b2 \u2212 2x \u2212 2y \u2212 7 = 0. The line t is their common tangent. Part (b)(i): find the point of contact. Hence, or otherwise, find the equation of the tangent, t, common to c\u2081 and c\u2082."
+  "description": "The question as printed on the paper — The circles c₁ and c₂ touch externally as shown. Hence, or otherwise, find the equation of the tangent, t, common to c₁ and c₂."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q5-a.png",
@@ -13605,7 +13605,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q6A(a)(i), (a)(ii), (a)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Complete each statement: (i) The circumcentre of a triangle is the point of intersection of ____. (ii) The incentre of a triangle is the point of intersection of ____. (iii) The centroid of a triangle is the point of intersection of ____."
+  "description": "The question as printed on the paper — Complete each of the following statements. (i) The circumcentre of a triangle is the point of intersection of ____ (ii) The incentre of a triangle is the point of intersection of ____ (iii) The centroid of a triangle is the point of intersection of ____"
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q6A-b.png",
@@ -13633,98 +13633,98 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q6B(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper — In the parallelogram ABCD, DE is perpendicular to AC and BF is perpendicular to AC. Prove that EBFD is a parallelogram."
+  "description": "The question as printed on the paper \u2014 In the parallelogram ABCD, DE is perpendicular to AC. BF is perpendicular to AC. Prove that EBFD is a parallelogram."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-a-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean \u20ac18\u00b765, median \u20ac32\u00b718; flight delayed: yes 231, no 748, don\u2019t know 21; overall service: satisfied 664, not satisfied 238, don\u2019t know 98. Go Fast Airlines used a stratified random sample to conduct the survey. Explain what is meant by a stratified random sample."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Go Fast Airlines used a stratified random sample to conduct the survey. Explain what is meant by a stratified random sample."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean \u20ac18\u00b765, median \u20ac32\u00b718; flight delayed: yes 231, no 748, don\u2019t know 21; overall service: satisfied 664, not satisfied 238, don\u2019t know 98. The sample was a stratified random sample. Write down 4 different passenger groups that the company might have included in their sample."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Go Fast Airlines used a stratified random sample to conduct the survey. Write down 4 different passenger groups that the company might have included in their sample."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean \u20ac18\u00b765, median \u20ac32\u00b718; flight delayed: yes 231, no 748, don\u2019t know 21; overall service: satisfied 664, not satisfied 238, don\u2019t know 98. What is the probability that a passenger selected at random from this sample (1) had his/her flight delayed; (2) was not satisfied with the overall service?"
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. What is the probability that a passenger selected at random from this sample ▪ had his/her flight delayed ▪ was not satisfied with the overall service."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean \u20ac18\u00b765, median \u20ac32\u00b718; flight delayed: yes 231, no 748, don\u2019t know 21; overall service: satisfied 664, not satisfied 238, don\u2019t know 98. Part (b)(i): calculate the probability of a delayed flight and the probability of dissatisfaction. An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be the product of the two probabilities in (i). Do you agree? Give a reason."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. An employee suggests that the probability of selecting a passenger whose flight was delayed and who was not satisfied with the overall service should be equal to the product of the two probabilities in (i) above. Do you agree with the employee? Give a reason for your answer."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Which of the three graphs is most likely to represent the distribution of the weights of passenger baggage? Give a reason."
+  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Which of the graphs below do you think is most likely to represent the distribution of the weights of passenger baggage?"
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-d-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(d)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean \u20ac18\u00b765, median \u20ac32\u00b718; flight delayed: yes 231, no 748, don\u2019t know 21; overall service: satisfied 664, not satisfied 238, don\u2019t know 98. Draw a sketch of the possible distribution of the ages of the passengers based on the data in the survey."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Draw a sketch of the possible distribution of the ages of the passengers based on the data in the survey."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-d-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(d)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean \u20ac18\u00b765, median \u20ac32\u00b718; flight delayed: yes 231, no 748, don\u2019t know 21; overall service: satisfied 664, not satisfied 238, don\u2019t know 98. Part (d)(i): sketch a possible distribution of passenger ages. Explain your answer to (d)(i)."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. Explain your answer."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-e-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(e)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. May survey: male 479, female 521; previously flown: yes 682, no 318; would fly again: yes 913, no 87; age: mean 42, median 31; in-flight spend: mean \u20ac18\u00b765, median \u20ac32\u00b718; flight delayed: yes 231, no 748, don\u2019t know 21; overall service: satisfied 664, not satisfied 238, don\u2019t know 98. The company repeatedly asserts that 70% of their customers are satisfied with their overall service. Use an hypothesis test at the 5% level of significance to decide whether there is sufficient evidence to conclude that their claim is valid in May. Write the null hypothesis and state your conclusion clearly."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The company repeatedly asserts that 70% of their customers are satisfied with their overall service. Use an hypothesis test at the 5% level of significance to decide whether there is sufficient evidence to conclude that their claim is valid in May. Write the null hypothesis and state your conclusion clearly."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-e-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(e)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. Long haul tickets are economy, business or executive class. All passengers have a baggage allowance of 20 kg and pay per kg above it. The company surveys 1000 passengers each month. A manager says: \u201cIf we survey 2000 passengers from June on, we will halve the margin of error in our surveys.\u201d Is the manager correct? Explain your answer."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. A manager of the airline says: “If we survey 2000 passengers from June on, we will halve the margin of error in our surveys.” Is the manager correct? Explain your answer."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-f-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(f)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Draw a scatter plot of the data."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. Draw a scatter plot of the data."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-f-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(f)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Calculate the correlation coefficient between passenger age and in-flight spend."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. Calculate the correlation coefficient between passenger age and in-flight spend."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-f-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(f)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Parts (f)(i) and (ii): draw the scatter plot and calculate the correlation coefficient. What can you conclude from the completed scatter plot and the correlation coefficient?"
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. What can you conclude from the completed scatter plot and the correlation coefficient?"
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q7-f-iv.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q7(f)(iv) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Responses from ten passengers are given as (age in years, in-flight spend in euro): (46,30), (29,15), (37,20), (18,0), (25,10), (75,45), (52,25), (35,20), (40,20), (31,30). Part (f)(i): draw the scatter plot. Sketch the line of best fit in the completed scatter plot above."
+  "description": "The question as printed on the paper — Go Fast Airlines provides internal flights in Ireland, short haul flights to Europe and long haul flights to America and Asia. On long haul flights the company sells economy class, business class and executive class tickets. All passengers have a baggage allowance of 20 kg and must pay a cost per kg for any weight over the 20 kg allowance. Each month the company carries out a survey among 1000 passengers. Some of the results of the survey for May are shown below. The responses of ten individual passengers to the questions on age and in-flight spend are given below. Sketch the line of best fit in the completed scatter plot above."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q8-a-i.png",
@@ -13773,7 +13773,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 2 Q9(c)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper — To investigate the area of an arbelos, a student fixed the value of r₁ at 6 cm and completed the following table for different values of r₂ and r₃. Complete the table for r₂ = 1, 2, 3, 4, 5: fill in r₃ and the area of the arbelos for each row."
+  "description": "The question as printed on the paper \u2014 To investigate the area of an arbelos, a student fixed the value of r\u2081 at 6 cm and completed the following table for different values of r\u2082 and r\u2083. Complete the table."
  },
  {
   "file": "maths-2013-HL-ask-p2-project-q9-c-ii.png",
@@ -13822,14 +13822,14 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q2(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the graph of f(x) = 6x \u2212 x\u00b2 in the domain 0 \u2264 x \u2264 6, x \u2208 \u211d. Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table."
+  "description": "The question as printed on the paper — The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q2-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q2(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the graph of f(x) = 6x \u2212 x\u00b2 in the domain 0 \u2264 x \u2264 6, x \u2208 \u211d. Part (a): evaluate the function at every integer from 0 to 6. Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain."
+  "description": "The question as printed on the paper — The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q3-a.png",
@@ -13843,14 +13843,14 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q3(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table contains A: 2\u00b71; B: \u221a5; C: 243/85; D: tan 70\u00b0; E: 3\u03c0/4; F: 250%; G: (1 + 1/10)\u00b9\u2070. A is already written as 2\u00b710. Write each number as a decimal correct to two decimal places. Complete the table."
+  "description": "The question as printed on the paper — Write each of the numbers below as a decimal correct to two decimal places."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q3-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q3(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table contains A: 2\u00b71; B: \u221a5; C: 243/85; D: tan 70\u00b0; E: 3\u03c0/4; F: 250%; G: (1 + 1/10)\u00b9\u2070. A is already written as 2\u00b710. Mark five of the numbers on the number line and label each clearly."
+  "description": "The question as printed on the paper — Mark 5 of the numbers in the table on the number line below and label each number clearly."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q3-c.png",
@@ -13892,126 +13892,126 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q6(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the quadratic function f(x) = x\u00b2 + 3x \u2212 1, x \u2208 \u211d, and line l\u2081. Line l\u2081 passes through (2, 0) and is a tangent to the curve at (\u22121, \u22123). Find the slope of l\u2081, using a slope formula."
+  "description": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Find the slope of l₁, using a slope formula."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q6-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q6(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the quadratic function f(x) = x\u00b2 + 3x \u2212 1, x \u2208 \u211d, and line l\u2081. Line l\u2081 passes through (2, 0) and is a tangent to the curve at (\u22121, \u22123). Find f\u2032(x), the derivative of f(x)."
+  "description": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Find f′(x), the derivative of f(x)."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q6-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q6(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the quadratic function f(x) = x\u00b2 + 3x \u2212 1, x \u2208 \u211d, and line l\u2081. Line l\u2081 passes through (2, 0) and is a tangent to the curve at (\u22121, \u22123). Part (a): find the slope of l\u2081. Verify your answer to (a) above by finding the value of f\u2032(x) at x = \u22121."
+  "description": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Verify your answer to (a) above by finding the value of f′(x) at x = −1."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q6-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q6(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The diagram shows the quadratic function f(x) = x\u00b2 + 3x \u2212 1, x \u2208 \u211d, and line l\u2081. Line l\u2081 passes through (2, 0) and is a tangent to the curve at (\u22121, \u22123). Line l\u2082 is perpendicular to l\u2081 and is also a tangent to f(x). Find the co-ordinates of the point at which l\u2082 touches the curve."
+  "description": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). The line l₂ is perpendicular to l₁ and is also a tangent to the curve f(x). Find the co-ordinates of the point at which l₂ touches the curve."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q7-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7\u00b75 cm every 10 seconds. Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above."
+  "description": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q7-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7\u00b75 cm every 10 seconds. Each tank is 1 m in height. Find how long it takes to fill each tank."
+  "description": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Each tank is 1 m in height. Find how long it takes to fill each tank."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q7-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7\u00b75 cm every 10 seconds. For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used."
+  "description": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q7-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7\u00b75 cm every 10 seconds. For each tank, draw the graph to represent the depth of water over the 2 minutes. Use the supplied axes, time 0\u2013120 seconds and depth 0\u2013100 cm."
+  "description": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. For each tank, draw the graph to represent the depth of water in the tank over the 2 minutes."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q7-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7\u00b75 cm every 10 seconds. Part (d): graph both depths over the first two minutes. Find, from your graphs, how much time passes before the depth of water is the same in each tank."
+  "description": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Find, from your graphs, how much time passes before the depth of water is the same in each tank."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q7-f.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(f) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7\u00b75 cm every 10 seconds. Part (c): write depth as a function of time for each tank. Part (e): find graphically when both depths are equal. Verify your answer to part (e) using your formulas from part (c)."
+  "description": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Verify your answer to part (e) using your formulas from part (c)."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q8-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. Complete the table, showing the annual salary of each for the years 2005 to 2010."
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Complete the table, showing the annual salary of each brother for the years 2005 to 2010."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q8-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. In what year will both brothers earn the same amount?"
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. In what year will both brothers earn the same amount?"
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q8-c-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(c)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence. Explain what an arithmetic sequence is."
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence. Explain what an arithmetic sequence is."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q8-c-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(c)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence. Do you agree with Eoin? Explain your answer."
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence. Do you agree with Eoin? Explain your answer."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q8-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. Find, in terms of n, a formula that gives Eoin\u2019s salary in the nth year of the pattern."
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Find, in terms of n, a formula that gives Eoin’s salary in the nth year of the pattern."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q8-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (d): find Eoin\u2019s salary in the nth year. Using your formula, or otherwise, find Eoin\u2019s salary in 2015."
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Using your formula, or otherwise, find Eoin’s salary in 2015."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q8-f.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(f) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern."
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q8-g.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(g) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Eoin and Peter began work in 2005 on starting salaries of \u20ac20 000 and \u20ac17 000 per annum, respectively. Eoin\u2019s salary increased by \u20ac500 per annum and Peter\u2019s by \u20ac1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (f): find the sum of Peter\u2019s first n annual salaries. Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end of 2015."
+  "description": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end 2015."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q8-h.png",
@@ -14025,42 +14025,42 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q9(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A company\u2019s daily cost in euro to produce x items is C(x) = 5x\u00b2 + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. The company produces 20 items in one day. Find the production cost and total income for the 20 items."
+  "description": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. The company produces 20 items in one day. Find the production cost and total income for the 20 items."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q9-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q9(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A company\u2019s daily cost in euro to produce x items is C(x) = 5x\u00b2 + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. It produces and sells 20 items that day. Find the profit the company makes on that day."
+  "description": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. Find the profit the company makes on that day."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q9-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q9(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A company\u2019s daily cost in euro to produce x items is C(x) = 5x\u00b2 + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. Find a general expression for the profit the company makes from the production of x items."
+  "description": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. Find a general expression for the profit the company makes from the production of x items."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q9-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q9(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A company\u2019s daily cost in euro to produce x items is C(x) = 5x\u00b2 + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. How many items will the company have to produce and sell in order to make a maximum profit?"
+  "description": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. How many of these items will the company have to produce and sell in order to make a maximum profit?"
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q9-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q9(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A company\u2019s daily cost in euro to produce x items is C(x) = 5x\u00b2 + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. Find the maximum profit that the company can make."
+  "description": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. Find the maximum profit the company can make."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q9-f.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q9(f) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A company\u2019s daily cost in euro to produce x items is C(x) = 5x\u00b2 + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. The production costs on a particular day amount to \u20ac11 000. Find the number of items produced on that day."
+  "description": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. The production costs on a particular day amount to €11 000. Find the number of items produced on that day."
  },
  {
   "file": "maths-2013-OL-ask-p1-project-q1-b.png",
@@ -14102,7 +14102,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q2(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. Part (a)(ii): list all possible outcomes of three successive spins. A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins \u20ac1; otherwise the player wins nothing. For example, if the outcome of one game is \u201cgreen, red, green\u201d the player wins \u20ac2. Complete the table of required outcomes for winnings of \u20ac0, \u20ac1, \u20ac2 and \u20ac3."
+  "description": "The question as printed on the paper — An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2. Complete the following table:"
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q2-c.png",
@@ -14137,21 +14137,21 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q4(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c\u2081 and c\u2082. c\u2081 has centre (0, 0) and radius |OA|; c\u2082 has a diameter of [OA]. Find the equation of c\u2081."
+  "description": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA]. Find the equation of c₁."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q4-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q4(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c\u2081 and c\u2082. c\u2081 has centre (0, 0) and radius |OA|; c\u2082 has a diameter of [OA]. Find the equation of c\u2082."
+  "description": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA]. Find the equation of c₂."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q4-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q4(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c\u2081 and c\u2082. c\u2081 has centre (0, 0) and radius |OA|; c\u2082 has a diameter of [OA]. The circle c\u2082 cuts the x-axis at the point P. Find the co-ordinates of P."
+  "description": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA]. The circle c₂ cuts the x-axis at the point P. Find the co-ordinates of P."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q5-a.png",
@@ -14186,14 +14186,14 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q6A(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you. On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB."
+  "description": "The question as printed on the paper — On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q6A-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q6A(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you. Part (b): construct the reflected triangle in AB. Justify the statement \u201cAC\u2032BC is a parallelogram\u201d where C\u2032 is the image of C under the axial symmetry in AB."
+  "description": "The question as printed on the paper — Justify the statement “AC′BC is a parallelogram” where C′ is the image of C under the axial symmetry in AB."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q6B.png",
@@ -14207,63 +14207,63 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Complete the back to back stem and leaf plot to show the marriage rate and death rate in Ireland during the period covered by the table."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Complete the back to back stem and leaf plot below to show the marriage rate and death rate in Ireland during the period covered in the table above."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (a): complete the back to back stem and leaf plot. State one difference that can be observed between the distributions of the marriage rate and the death rate in your plot."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. State one difference that can be observed between the distributions of the marriage rate and the death rate in your plot."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Find the median and interquartile range of the yearly marriage rates in Ireland from 1990 to 2010."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Find the median and interquartile range of the yearly marriage rates in Ireland from 1990 to 2010."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-d-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(d)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Find the mean of the death rate in Ireland from 1990 to 2010. Give your answer correct to one decimal place."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Find the mean of the death rate in Ireland from 1990 to 2010. Give your answer correct to one decimal place."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-d-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(d)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (d)(i): find the mean death rate correct to one decimal place. The standard deviation of the death rates in the table is 10\u00b73. List all of the death rates that are within 1 standard deviation of the mean."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. The standard deviation of the death rates in the table over is 10·3. List all of the death rates that are within 1 standard deviation of the mean."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. In 2010, the number of children born in Ireland was 75 174. Use this number to estimate the total population of Ireland in 2010."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. In 2010, the number of children born in Ireland was 75 174. Use this number to estimate the total population of Ireland in 2010."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-f.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(f) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (e): use 75 174 births in 2010 to estimate the total population. Use your answer to (e) to estimate the number of people who died in Ireland in 2010."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Use your answer to (e) to estimate the number of people who died in Ireland in 2010."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-g.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(g) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. \u201cMore children were born in Ireland in 1990 than in 2000.\u201d Give a reason, based on the data, why this statement is not necessarily true."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. “More children were born in Ireland in 1990 than in 2000.” Give a reason, based on the data, why this statement is not necessarily true."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-h.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 2 Q7(h) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Find the ratio, Birth rate : Death rate, for the two years 1990 and 2010. Based on your answers for the two years, what would you predict about the population of Ireland in future years? Give a reason for your answer."
+  "description": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Find the ratio, Birth rate : Death rate, for the two years 1990 and 2010. Based on your answers for the two years, what would you predict about the population of Ireland in future years? Give a reason for your answer."
  },
  {
   "file": "maths-2013-OL-ask-p2-project-q7-i.png",
@@ -14354,49 +14354,49 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q1(a), (b), (c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Use your calculator. (a) Find \u221b264\u00b73, correct to two decimal places. (b) Find the exact value of 1/(0\u00b75)\u00b2 \u2212 (1\u00b72)\u00b3. (c) Write down the whole number closest to \u221a70 \u00d7 tan 56\u00b0."
+  "description": "The question as printed on the paper — Use your calculator to answer the following. (a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to the value of √70 × tan 56°."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q2-a-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q2(a)(i), (a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper — The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly."
+  "description": "The question as printed on the paper \u2014 The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite the number if the number belongs to that set. (ii) Mark each of the numbers in the table above on the number line below and label each number clearly."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q2-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q2(b)(i), (b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The average distance from the earth to the moon is 3\u00b784 \u00d7 10\u2075 km. (i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel from earth to the moon. Find their average speed in km per hour."
+  "description": "The question as printed on the paper — The average distance from the earth to the moon is 3·84 × 10⁵ km. (i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel to the moon from earth. Find their average speed in km per hour."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q3-a-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q3(a)(i), (a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. (i) Find the length of the soccer pitch. (ii) Find its perimeter."
+  "description": "The question as printed on the paper \u2014 Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6\u00b725 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. (i) Find the length of the soccer pitch. (ii) Find the length of the perimeter of the soccer pitch."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q3-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q3(b)(i), (b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6·25 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle has radius 9·15 m. (i) Calculate its area on the soccer pitch. (ii) Find the correct radius for Liam’s scaled diagram."
+  "description": "The question as printed on the paper \u2014 Liam wants to draw a scaled diagram of a soccer pitch using a scale of 1 cm = 6\u00b725 m. He begins by drawing a rectangle measuring 16 cm long and 11 cm wide and adds in the centre circle. The centre circle of the soccer pitch has a radius of 9\u00b715 m. (i) Calculate the area of the centre circle on the soccer pitch. (ii) Find the correct radius of the centre circle for Liam\u2019s scaled diagram."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q4-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q4(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Mary buys a new car costing \u20ac26 000. The garage gives her \u20ac8400 for her old car and she has savings of \u20ac5600. She borrows the remainder. How much does she borrow?"
+  "description": "The question as printed on the paper — Mary buys a new car which costs €26 000. The garage gives her €8400 for her old car. She also has savings of €5600. She borrows the remainder of the cost. How much does she borrow?"
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q4-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q4(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Mary buys a new car costing \u20ac26 000. The garage gives her \u20ac8400 for her old car and she has savings of \u20ac5600. She borrows the remainder. She borrows the money for three years at an annual equivalent rate (AER) of 11%. She repays all the money and interest in one repayment at the end of the three years. How much interest will she pay?"
+  "description": "The question as printed on the paper — Mary borrows the money for three years at an annual equivalent rate (AER) of 11%. She will repay all the money and interest in one repayment at the end of the three years. How much interest will she pay?"
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q5-a.png",
@@ -14431,7 +14431,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q6(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 In part (a), a = 20 and b = 21. Given that a\u00b2 + b\u00b2 = c\u00b2, find the value of c."
+  "description": "The question as printed on the paper — Given that a² + b² = c², find the value of c."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q6-c.png",
@@ -14466,77 +14466,77 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q8(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The two lines are x \u2212 y = 1 and 3x + y = 7. Both tables use x = \u22121, 1, 3. The first has rows x, \u22121, y and already gives y = \u22122, 0 for x = \u22121, 1; the second has rows \u22123x, +7, y and already gives y = 10, \u22122 for x = \u22121, 3. Complete the two tables for the lines."
+  "description": "The question as printed on the paper — For each of the lines x − y = 1 and 3x + y = 7 complete the tables below."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q8-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q8(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The two lines are x \u2212 y = 1 and 3x + y = 7. Both tables use x = \u22121, 1, 3. The first has rows x, \u22121, y and already gives y = \u22122, 0 for x = \u22121, 1; the second has rows \u22123x, +7, y and already gives y = 10, \u22122 for x = \u22121, 3. Draw the graph of each line on the supplied grid."
+  "description": "The question as printed on the paper — Draw the graph of each line, on the grid below."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q8-a-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q8(a)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The two lines are x \u2212 y = 1 and 3x + y = 7. Both tables use x = \u22121, 1, 3. The first has rows x, \u22121, y and already gives y = \u22122, 0 for x = \u22121, 1; the second has rows \u22123x, +7, y and already gives y = 10, \u22122 for x = \u22121, 3. Part (ii): draw both lines on the supplied grid. Write down the co-ordinates of the point at which the lines cross on your graph."
+  "description": "The question as printed on the paper — Write down the co-ordinates of the point at which the lines cross on your graph."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q8-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q8(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Solve the simultaneous equations x \u2212 y = 1 and 3x + y = 7."
+  "description": "The question as printed on the paper — Solve the simultaneous equations; x − y = 1 3x + y = 7."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q9-a-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Mr and Mrs Murphy and their three children plan a week\u2019s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45\u201310:40; E117 Saturday, 13:15\u201317:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55\u201315:55; E118 Saturday, 18:40\u201322:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. Give the flight numbers for both their outbound flight and their return flight."
+  "description": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. The flight number for the outbound flight is ____. The flight number for the return flight is ____."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q9-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Mr and Mrs Murphy and their three children plan a week\u2019s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45\u201310:40; E117 Saturday, 13:15\u201317:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55\u201315:55; E118 Saturday, 18:40\u201322:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. The latest check-in time at Dublin is 1 hour 50 minutes before departure. What is the latest check-in time for their outbound flight?"
+  "description": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. The latest check-in time at Dublin is 1 hour 50 minutes before the flight departure time. What is the latest check-in time for their outbound flight?"
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q9-a-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(a)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Mr and Mrs Murphy and their three children plan a week\u2019s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45\u201310:40; E117 Saturday, 13:15\u201317:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55\u201315:55; E118 Saturday, 18:40\u201322:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. How long does their flight from Dublin to Arrecife take?"
+  "description": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. How long does their flight from Dublin to Arrecife take?"
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q9-a-iv.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(a)(iv) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Mr and Mrs Murphy and their three children plan a week\u2019s holiday from Dublin to Arrecife. Outbound E107 operates Monday, Thursday, Friday and Saturday, 06:45\u201310:40; E117 Saturday, 13:15\u201317:25. Return E108 operates Monday, Thursday, Friday and Saturday, 11:55\u201315:55; E118 Saturday, 18:40\u201322:35. They book the early outbound flight on Saturday and the latest return flight on the following Saturday afternoon. Their return flight is delayed by 1 hour 40 minutes. At what time does it arrive back in Dublin?"
+  "description": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The Murphys book the early flight outbound on Saturday and the latest return flight on the following Saturday afternoon. Their return flight from Arrecife to Dublin was delayed by 1 hour 40 minutes. At what time did their flight arrive back in Dublin?"
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q9-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The Murphy family consists of two adults and three children. Return airfare is \u20ac360 per adult and \u20ac270 per child. A week\u2019s hotel accommodation costs \u20ac420 per adult and \u20ac210 for each of the first two children; the third child is free. Insurance costs \u20ac18\u00b775 per person. Find the total cost of the airfares for the Murphy family."
+  "description": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person. Find the total cost of the airfares for the Murphy family."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q9-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The Murphy family consists of two adults and three children. Return airfare is \u20ac360 per adult and \u20ac270 per child. A week\u2019s hotel accommodation costs \u20ac420 per adult and \u20ac210 for each of the first two children; the third child is free. Insurance costs \u20ac18\u00b775 per person. Find the total cost of the holiday for the Murphy family."
+  "description": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person. Find the total cost of the holiday for the Murphy family."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q9-b-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(b)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The Murphy family consists of two adults and three children. Return airfare is \u20ac360 per adult and \u20ac270 per child. A week\u2019s hotel accommodation costs \u20ac420 per adult and \u20ac210 for each of the first two children; the third child is free. Insurance costs \u20ac18\u00b775 per person. An internet booking gives a discount of 5% of the total cost. How much money could the Murphys save?"
+  "description": "The question as printed on the paper — Mr. and Mrs. Murphy and their three children want to fly from Dublin to Arrecife for a weeks holiday. They look up the airline timetable below. The following information was used to calculate the cost of their holiday. ▪ The return airfare is €360 for an adult and €270 for a child. ▪ The cost of hotel accommodation for a week is €420 for an adult and €210 for each of the first two children. The third child is free. ▪ Holiday insurance costs €18·75 per person. A discount of 5% of the total cost is given if the booking is made on the internet. How much money could the Murphys save by booking their holiday on the internet?"
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-a.png",
@@ -14564,168 +14564,168 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression for Ann’s rule using x for posts and y for rails."
+  "description": "The question as printed on the paper \u2014 Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression to represent Ann\u2019s rule, using x to represent the number of posts and y to represent the number of rails."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-f-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(f)(i), (f)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Use Ann’s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed."
+  "description": "The question as printed on the paper \u2014 Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. (i) Use Ann\u2019s rule to find how many rails are needed if 10 posts are used. (ii) Use Ann\u2019s rule to find how many posts are used if 228 rails are needed."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-g.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(g) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Draw the graph representing Ann’s rule for 0 ≤ x ≤ 75, x ∈ ℝ, on the supplied grid."
+  "description": "The question as printed on the paper \u2014 Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Draw the graph to represent Ann\u2019s rule for 0 \u2264 x \u2264 75, x \u2208 \u211d."
  },
  {
   "file": "maths-2013-FL-ask-p1-project-q10-h.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(h) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann needs 180 rails for another fence built in the same way. Use your graph to find the number of posts."
+  "description": "The question as printed on the paper \u2014 Jim builds a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins to draw up a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann needed 180 rails for another fences she built in the same way. Use your graph to find the number of posts she used in this fence."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q1-a-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q1(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Give the probability of each event: certain to happen; will never happen; has a 50:50 chance of happening."
+  "description": "The question as printed on the paper — Answer each of the following: What is the probability of an event that is certain to happen? What is the probability of an event that will never happen? What is the probability of an event that has a 50:50 chance of happening? ____."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q1-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q1(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 A standard fair die is tossed. Give one example of each: an event with a 50:50 chance of happening; an event that will never happen; an event certain to happen."
+  "description": "The question as printed on the paper — In an experiment a standard fair die is tossed. In the context of that experiment give one example of each of the following: an event that has a 50:50 chance of happening; an event that will never happen; an event that is certain to happen."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q1-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q1(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only. How many students study both German and French?"
+  "description": "The question as printed on the paper — The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. How many students study both German and French?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q1-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q1(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only. A student is picked at random. Find the probability that the student studies both German and French."
+  "description": "The question as printed on the paper — The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class. A student is picked at random. Find the probability that the student studies both German and French."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q1-b-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q1(b)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The Venn diagram represents 30 students studying German and French: 10 study German only, 5 study both, and 15 study French only. A student is picked at random. Find the probability that the student studies French but not German."
+  "description": "The question as printed on the paper — The sets in the Venn diagram below represent the students in a class of 30 students who study German and French. A student is picked at random from the class. A student is picked at random. Find the probability that the student studies French but not German."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q2-a-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q2(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The paper\u2019s blood-group table gives percentages O+: 8, O\u2212: 47, A+: 5, A\u2212: 26, B+: 2, B\u2212: 9, AB+: 1, AB\u2212: 2. The + and \u2212 signs indicate rhesus positive and negative. Find the percentage of the population in blood group O."
+  "description": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Find the percentage of the population in blood group O."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q2-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q2(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The paper\u2019s blood-group table gives percentages O+: 8, O\u2212: 47, A+: 5, A\u2212: 26, B+: 2, B\u2212: 9, AB+: 1, AB\u2212: 2. The + and \u2212 signs indicate rhesus positive and negative. Find the percentage of the population with rhesus positive blood."
+  "description": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Find the percentage of the population with rhesus positive blood."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q2-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q2(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The paper\u2019s blood-group table gives percentages O+: 8, O\u2212: 47, A+: 5, A\u2212: 26, B+: 2, B\u2212: 9, AB+: 1, AB\u2212: 2. The + and \u2212 signs indicate rhesus positive and negative. A person is picked at random. Find all five probabilities: is in blood group A+; is in AB; is in A or B; has rhesus negative blood; is not in O."
+  "description": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: The table below has statements about a person’s blood group. A person is picked at random from the population. In each case, find the probability that the statement is true for that person."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q2-c-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q2(c)(i), (c)(ii), (c)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The paper\u2019s blood-group table gives percentages O+: 8, O\u2212: 47, A+: 5, A\u2212: 26, B+: 2, B\u2212: 9, AB+: 1, AB\u2212: 2. The + and \u2212 signs indicate rhesus positive and negative. Over a period, 8000 people donate blood. How many would you expect to donate (i) type AB blood, (ii) rhesus negative blood, and (iii) rhesus positive blood?"
+  "description": "The question as printed on the paper — There are four main blood groups: Group O, Group A, Group B and Group AB. The blood in each group is further classed as either rhesus positive (+) or rhesus negative (₋). In Ireland the percentage of the population in each blood group is given in the following table: Over a period, 8000 people donate blood at a clinic. How many of these 8000 people would you expect to donate each of the following blood types? (i) Type AB blood. (ii) Rhesus negative blood. (iii) Rhesus positive blood."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q3-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q3(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream. Write one three-course lunch that Sarah could select."
+  "description": "The question as printed on the paper — Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below. Write one three-course lunch that Sarah could select."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q3-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q3(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream. How many possible different selections can Sarah make?"
+  "description": "The question as printed on the paper — Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below. How many possible different selections can Sarah make?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q3-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q3(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Sarah selects a starter, a main course and a dessert. Starters: Melon, Soup, Goats cheese salad, Smoked salmon. Main courses: Roast beef, Fish of the day, Vegetation curry (as printed). Desserts: Fruit salad, Chocolate brownie, Apple crumble, Pear flan, Ice cream. Assuming each selection is equally likely, find all three probabilities: smoked salmon as starter; smoked salmon followed by roast beef; smoked salmon followed by roast beef followed by fruit salad or ice cream."
+  "description": "The question as printed on the paper — Sarah has a three-course lunch at a restaurant. She selects a starter, a main course and a dessert from the menu below. Assuming that each selection is equally likely, what is the probability that she selects: ▪ smoked salmon for her starter ▪ smoked salmon for her starter followed by roast beef for her main course ▪ smoked salmon for her starter followed by roast beef followed by fruit salad or ice cream for her dessert?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q4-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q4(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. How many patients visited the accident department during the two-hour period?"
+  "description": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 How many patients visited the accident department during the two-hour period?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q4-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q4(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. What was the age of the oldest patient?"
+  "description": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 What was the age of the oldest patient?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q4-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q4(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. What was the modal age?"
+  "description": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 What was the modal age?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q4-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q4(d) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. Find the median age."
+  "description": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 Find the median age."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q4-e.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q4(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The stem-and-leaf plot records patient ages over two hours. Rows: 0 | 6,8,8,9; 1 | 0,4,5,6,8; 2 | 4,4,7; 3 | 1,2,6,6,6,9; 4 | 3,6; 5 | 0,0,5,8; 6 | 2,2,7,9; 7 | 1,4,5,5,6,8; 8 | 2,3,7. Key: 4 | 3 = 43. List the ages of all patients aged between 30 and 60."
+  "description": "The question as printed on the paper — The stem and leaf plot shows the age, in years, of each patient who visited the accident department in a hospital over a two hour period. Key: 4 | 3 = 43 List the ages of the patients, aged between 30 and 60, who visited the accident department."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q5-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q5(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Write down the coordinates of B and C."
+  "description": "The question as printed on the paper \u2014 The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Write down the co-ordinates of the points:"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q5-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q5(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). On the diagram mark M, the midpoint of [AB]."
+  "description": "The question as printed on the paper \u2014 The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). On the diagram, mark the point M, the midpoint of [AB]."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q5-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q5(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper — The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the coordinates of M, the midpoint of [AB]."
+  "description": "The question as printed on the paper \u2014 The diagram shows the triangle ABC. The co-ordinates of the point A are (5, 4). Use a formula to find the co-ordinates of M."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q5-c.png",
@@ -14739,28 +14739,28 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q6(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Line l\u2081 passes through P(1, 6) and Q(4, 2). Line l\u2082 has equation 3x \u2212 4y \u2212 4 = 0. Plot P and Q on the supplied grid and show line l\u2081."
+  "description": "The question as printed on the paper — The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0. Plot P and Q on the diagram and show the line l₁."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q6-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q6(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Line l\u2081 passes through P(1, 6) and Q(4, 2). Line l\u2082 has equation 3x \u2212 4y \u2212 4 = 0. Find the slope of line l\u2081."
+  "description": "The question as printed on the paper — The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0. Find the slope of the line l₁."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q6-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q6(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Line l\u2081 passes through P(1, 6) and Q(4, 2). Line l\u2082 has equation 3x \u2212 4y \u2212 4 = 0. State whether l\u2081 and l\u2082 are perpendicular. Give a reason."
+  "description": "The question as printed on the paper — The line l₁ passes through the points P(1, 6) and Q(4, 2). The line l₂ has equation 3x − 4y − 4 = 0. State whether or not the two lines l₁ and l₂ are perpendicular to each other. Give a reason for your answer."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q7-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q7(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Construct X′Y′Z′ on the supplied diagram."
+  "description": "The question as printed on the paper \u2014 The diagram shows the point C and the right angled triangle XYZ. Construct X\u2032Y\u2032Z\u2032, the image of the triangle XYZ, under an enlargement of centre C and scale factor 2\u00b75."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q7-b-i.png",
@@ -14781,28 +14781,28 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q7(b)(iii) \u2014 Project Maths",
-  "description": "The question as printed on the paper — The diagram shows the point C and the right angled triangle XYZ. Find the area of triangle XYZ."
+  "description": "The question as printed on the paper \u2014 The diagram shows the point C and the right angled triangle XYZ. Find the area of the triangle XYZ."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q8A-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8A(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and \u2220PQR = 80\u00b0. P is marked on the supplied line."
+  "description": "The question as printed on the paper — Construct a triangle PQR in which |PQ| = 7 cm, |QR| = 5 cm and |∠PQR| = 80°. The point P is marked for you."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q8A-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8A(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and \u2220PQR = 80\u00b0. P is marked on the supplied line. On your diagram from part (a), construct the image of triangle PQR under central symmetry in P."
+  "description": "The question as printed on the paper — On the diagram in part (a), construct the image of the triangle PQR under the central symmetry in the point P."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q8A-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8A(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and \u2220PQR = 80\u00b0. P is marked on the supplied line. Use your protractor to measure \u2220RPQ."
+  "description": "The question as printed on the paper — Use your protractor to measure the angle RPQ."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q8B-a.png",
@@ -14837,28 +14837,28 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram."
+  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |\u2220DAB| = 60\u00b0. Construct the image of the parallelogram ABCD under the axial symmetry in the line AB on the diagram above."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(a) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On which day did Michelle spend the most?"
+  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On which day of the week did Michelle spend the most?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(b) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Find the difference between the most and least amount Michelle spent in a day."
+  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Find the difference between the most and the least amount that Michelle spent in a day."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Draw a bar chart to show the amount Michelle spent each day."
+  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Draw a bar chart to illustrate the amount Michelle spent each day."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-d.png",
@@ -14872,49 +14872,49 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(e) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of €140 during the week. He spent equal amounts on Saturday and Sunday. Jerry spent €140 during the week and equal amounts on Saturday and Sunday. How much did he spend on Saturday?"
+  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent a total of \u20ac140 during the week. He spent equal amounts on Saturday and Sunday. How much did he spend on Saturday?"
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q9-f.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q9(f) \u2014 Project Maths",
-  "description": "The question as printed on the paper — Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. Jerry spent €140 during the week. On average he spent €4 per day more than Michelle. Justify this statement."
+  "description": "The question as printed on the paper \u2014 Michelle and Jerry visit their local shop each day. The amount each of them spent in the shop during one week is given in the table below. On average Jerry spent \u20ac4 per day more than Michelle. Justify this statement."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q10-a-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q10(a)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35\u00b0. Its height is h. Find tan 35\u00b0."
+  "description": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Find tan 35°."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q10-a-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q10(a)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to its top is 35\u00b0. Its height is h. Find h, the height of the balloon."
+  "description": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Find the height, h, of the balloon."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q10-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q10(b)(i) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d. Find the new angle of elevation to the top of the balloon."
+  "description": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown. Find the new angle of elevation to the top of the balloon."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q10-b-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q10(b)(ii) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 The balloon rises vertically until its top is 70 m above the ground. Tom moves to a position 50 m horizontally from the point vertically under the basket. The diagram labels the distance from Tom to the top as d. Use the Theorem of Pythagoras to find d, the distance from Tom to the top of the balloon."
+  "description": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. The balloon rises vertically until the highest point on the balloon is 70 m above the ground. Tom moves to a new position 50 m from the point vertically under the basket of the balloon, as shown. Use the Theorem of Pythagoras to find the distance d from Tom’s position to the top of the balloon."
  },
  {
   "file": "maths-2013-FL-ask-p2-project-q10-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q10(c) \u2014 Project Maths",
-  "description": "The question as printed on the paper \u2014 Tom estimates that the volume of air in the balloon equals the volume of a sphere of radius 11 m. Find his estimate."
+  "description": "The question as printed on the paper — Tom stands 40 m from the base of the basket of a hot-air balloon. The angle of elevation to the top of the balloon is 35°. Tom estimates that the volume of air in the balloon is the same as the volume of a sphere of radius 11 m. Find Tom’s estimate of the volume of air in the balloon."
  },
  {
   "file": "maths-2013-HL-ask-p1-q2-a.png",
@@ -14956,7 +14956,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q4(a)(ii)",
-  "description": "The question as printed on the paper — Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Part (a)(i): the equivalent monthly interest rate is 0·327%, correct to 3 decimal places. Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?"
+  "description": "The question as printed on the paper \u2014 Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Niamh has \u20ac15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?"
  },
  {
   "file": "maths-2013-HL-ask-p1-q4-b.png",
@@ -14998,7 +14998,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q5(e)",
-  "description": "The question as printed on the paper — A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. Part (d): find the ticket price that maximises expected income. Find this maximum expected income."
+  "description": "The question as printed on the paper \u2014 A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is \u20ac20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every \u20ac1 reduction, from \u20ac20, in the ticket price, the expected attendance would increase by 1000 people. Find this maximum expected income."
  },
  {
   "file": "maths-2013-HL-ask-p1-q5-f.png",
@@ -15012,7 +15012,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q5(g)",
-  "description": "The question as printed on the paper — The stadium can hold 25 000 people. The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for €16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was €365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by €14 000. How many family tickets were sold?"
+  "description": "The question as printed on the paper \u2014 A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is \u20ac20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every \u20ac1 reduction, from \u20ac20, in the ticket price, the expected attendance would increase by 1000 people. The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for \u20ac16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was \u20ac365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by \u20ac14 000. How many family tickets were sold?"
  },
  {
   "file": "maths-2013-HL-ask-p1-q6-a-i.png",
@@ -15075,7 +15075,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q7(b)(ii)",
-  "description": "The question as printed on the paper — A curve is defined by the parametric equations x = 1 + e^(−t), y = t² + 2e^t. Part (b)(i): dy/dx = −2e^t(t + e^t). Hence, find the equation of the tangent to the curve at the point x = 2."
+  "description": "The question as printed on the paper \u2014 A curve is defined by the parametric equations x = 1 + e^(\u2212t), y = t\u00b2 + 2e^t. Hence, find the equation of the tangent to the curve at the point x = 2."
  },
  {
   "file": "maths-2013-HL-ask-p1-q7-c-i.png",
@@ -15110,7 +15110,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q8(b)(ii)",
-  "description": "The question as printed on the paper — The function f(x) = x³ + ax² + bx has turning points at x = 2 and x = −4/3. Part (b)(i): find a and b. Find the co-ordinates of the turning points and then draw a sketch of the curve y = f(x)."
+  "description": "The question as printed on the paper \u2014 The function f(x) = x\u00b3 + ax\u00b2 + bx has turning points at x = 2 and x = \u22124/3. Find the co-ordinates of the turning points and hence draw a sketch of the curve y = f(x)."
  },
  {
   "file": "maths-2013-HL-ask-p1-q8-c-i.png",
@@ -15124,14 +15124,14 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q8(c)(ii)",
-  "description": "The question as printed on the paper — The graphs are y = 4x and y = x³ in the domain −2 ≤ x ≤ 2, x ∈ ℝ. Find the area of the region in the first quadrant enclosed by the two graphs."
+  "description": "The question as printed on the paper \u2014 Find the area of the region in the first quadrant enclosed by the two graphs."
  },
  {
   "file": "maths-2013-HL-ask-p1-q8-c-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 HL Paper 1 Q8(c)(iii)",
-  "description": "The question as printed on the paper — The graphs are y = 4x and y = x³ in the domain −2 ≤ x ≤ 2, x ∈ ℝ. Part (c)(ii): find the area enclosed in the first quadrant. Write down the total area enclosed between the two graphs and give a reason for your answer."
+  "description": "The question as printed on the paper \u2014 Write down the total area enclosed between the two graphs and give a reason for your answer."
  },
  {
   "file": "maths-2013-OL-ask-p1-q4-c.png",
@@ -15173,28 +15173,28 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(c)(i)",
-  "description": "The question as printed on the paper \u2014 The diagram shows the quadratic function f(x) = x\u00b2 + 3x \u2212 1, x \u2208 \u211d, and line l\u2081. Line l\u2081 passes through (2, 0) and is a tangent to the curve at (\u22121, \u22123). Find the slope of l\u2081, using a slope formula."
+  "description": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Find the slope of l₁, using a slope formula."
  },
  {
   "file": "maths-2013-OL-ask-p1-q7-c-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(c)(ii)",
-  "description": "The question as printed on the paper \u2014 The diagram shows the quadratic function f(x) = x\u00b2 + 3x \u2212 1, x \u2208 \u211d, and line l\u2081. Line l\u2081 passes through (2, 0) and is a tangent to the curve at (\u22121, \u22123). Find f\u2032(x), the derivative of f(x)."
+  "description": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Find f′(x), the derivative of f(x)."
  },
  {
   "file": "maths-2013-OL-ask-p1-q7-c-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(c)(iii)",
-  "description": "The question as printed on the paper \u2014 The diagram shows the quadratic function f(x) = x\u00b2 + 3x \u2212 1, x \u2208 \u211d, and line l\u2081. Line l\u2081 passes through (2, 0) and is a tangent to the curve at (\u22121, \u22123). Part (i): find the slope of l\u2081. Verify your answer to (i) above by finding the value of f\u2032(x) at x = \u22121."
+  "description": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Verify your answer to (i) above by finding the value of f′(x) at x = −1."
  },
  {
   "file": "maths-2013-OL-ask-p1-q7-c-iv.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q7(c)(iv)",
-  "description": "The question as printed on the paper \u2014 The diagram shows the quadratic function f(x) = x\u00b2 + 3x \u2212 1, x \u2208 \u211d, and line l\u2081. Line l\u2081 passes through (2, 0) and is a tangent to the curve at (\u22121, \u22123). Line l\u2082 is perpendicular to l\u2081 and is also a tangent to f(x). Find the co-ordinates of the point at which l\u2082 touches the curve."
+  "description": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). The line l₂ is perpendicular to l₁ and is also a tangent to the curve f(x). Find the co-ordinates of the point at which l₂ touches the curve."
  },
  {
   "file": "maths-2013-OL-ask-p1-q8-a.png",
@@ -15215,70 +15215,70 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(b)(ii)",
-  "description": "The question as printed on the paper \u2014 Let g(x) = x\u00b3 \u2212 9x\u00b2 + 24x \u2212 20, where x \u2208 \u211d. Part (i): find the co-ordinates of its local maximum and local minimum. Hence, draw a sketch of the function g."
+  "description": "The question as printed on the paper — Let g(x) = x³ − 9x² + 24x − 20, where x ∈ ℝ. Hence, draw a sketch of the function g."
  },
  {
   "file": "maths-2013-OL-ask-p1-q8-c-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(c)(i)",
-  "description": "The question as printed on the paper \u2014 A stone is thrown vertically upwards. Its height s metres after t seconds is given by s = 5(4t \u2212 t\u00b2). Find the height of the stone after 1 second."
+  "description": "The question as printed on the paper — A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Find the height of the stone after 1 second."
  },
  {
   "file": "maths-2013-OL-ask-p1-q8-c-ii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(c)(ii)",
-  "description": "The question as printed on the paper \u2014 A stone is thrown vertically upwards. Its height s metres after t seconds is given by s = 5(4t \u2212 t\u00b2). Show that the stone momentarily stops two seconds after being thrown, and find its height at that time."
+  "description": "The question as printed on the paper — A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Show that the stone momentarily stops two seconds after being thrown, and find its height at that time."
  },
  {
   "file": "maths-2013-OL-ask-p1-q8-c-iii.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q8(c)(iii)",
-  "description": "The question as printed on the paper \u2014 A stone is thrown vertically upwards. Its height s metres after t seconds is given by s = 5(4t \u2212 t\u00b2). Show that the acceleration of the stone is constant."
+  "description": "The question as printed on the paper — A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Show that the acceleration of the stone is constant."
  },
  {
   "file": "maths-2013-OL-ask-p1-q2-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q2(a)",
-  "description": "The question as printed on the paper \u2014 The diagram shows the graph of f(x) = 6x \u2212 x\u00b2 in the domain 0 \u2264 x \u2264 6, x \u2208 \u211d. Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table."
+  "description": "The question as printed on the paper — The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table."
  },
  {
   "file": "maths-2013-OL-ask-p1-q5-d.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 OL Paper 1 Q5(d)",
-  "description": "The question as printed on the paper \u2014 Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7\u00b75 cm every 10 seconds. For each tank, draw the graph to represent the depth of water over the 2 minutes. Use the supplied axes, time 0\u2013120 seconds and depth 0\u2013100 cm."
+  "description": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. For each tank, draw the graph to represent the depth of water in the tank over the 2 minutes."
  },
  {
   "file": "maths-2013-FL-ask-p1-q1-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q1(a), (b), (c)",
-  "description": "The question as printed on the paper — Use your calculator. (a) Find ∛264·3, correct to two decimal places. (b) Find the exact value of 1/(0·5)² − (1·2)³. (c) Write down the whole number closest to √70 × tan 56°."
+  "description": "The question as printed on the paper \u2014 Use your calculator to answer the following. (a) Find \u221b264\u00b73, correct to two decimal places. (b) Find the exact value of 1/(0\u00b75)\u00b2 \u2212 (1\u00b72)\u00b3. (c) Write down the whole number closest to the value of \u221a70 \u00d7 tan 56\u00b0."
  },
  {
   "file": "maths-2013-FL-ask-p1-q2-a-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q2(a)(i), (a)(ii)",
-  "description": "The question as printed on the paper \u2014 The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite a number if it belongs to that set. (ii) Mark every number in the table on the number line and label each clearly."
+  "description": "The question as printed on the paper — The table below shows a list of numbers and a list of sets that a number could be an element of. (i) Tick each box opposite the number if the number belongs to that set. (ii) Mark each of the numbers in the table above on the number line below and label each number clearly."
  },
  {
   "file": "maths-2013-FL-ask-p1-q2-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q2(b)(i), (b)(ii)",
-  "description": "The question as printed on the paper — The average distance from the earth to the moon is 3·84 × 10⁵ km. (i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel from earth to the moon. Find their average speed in km per hour."
+  "description": "The question as printed on the paper \u2014 The average distance from the earth to the moon is 3\u00b784 \u00d7 10\u2075 km. (i) Write this distance as a whole number of kilometres. (ii) It took Apollo astronauts 3 days and 4 hours to travel to the moon from earth. Find their average speed in km per hour."
  },
  {
   "file": "maths-2013-FL-ask-p1-q4-b.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q4(b)",
-  "description": "The question as printed on the paper — Mary buys a new car costing €26 000. The garage gives her €8400 for her old car and she has savings of €5600. She borrows the remainder. She borrows the money for three years at an annual equivalent rate (AER) of 11%. She repays all the money and interest in one repayment at the end of the three years. How much interest will she pay?"
+  "description": "The question as printed on the paper \u2014 Mary borrows the money for three years at an annual equivalent rate (AER) of 11%. She will repay all the money and interest in one repayment at the end of the three years. How much interest will she pay?"
  },
  {
   "file": "maths-2013-FL-ask-p1-q6-a.png",
@@ -15292,7 +15292,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q6(b)",
-  "description": "The question as printed on the paper — In part (a), a = 20 and b = 21. Given that a² + b² = c², find the value of c."
+  "description": "The question as printed on the paper \u2014 Given that a\u00b2 + b\u00b2 = c\u00b2, find the value of c."
  },
  {
   "file": "maths-2013-FL-ask-p1-q6-c.png",
@@ -15348,35 +15348,35 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(e)",
-  "description": "The question as printed on the paper \u2014 Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression for Ann\u2019s rule using x for posts and y for rails."
+  "description": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Ann thinks that an alternative rule to find the number of rails is to multiply the number of posts by 3 and then subtract 3 from the answer. Write an algebraic expression to represent Ann’s rule, using x to represent the number of posts and y to represent the number of rails."
  },
  {
   "file": "maths-2013-FL-ask-p1-q9-f-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q9(f)(i), (f)(ii)",
-  "description": "The question as printed on the paper \u2014 Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. Use Ann\u2019s rule. (i) Find how many rails are needed for 10 posts. (ii) Find how many posts are used if 228 rails are needed."
+  "description": "The question as printed on the paper — Jim constructs a fence by using three horizontal rails between each two vertical posts. Jim draws the diagrams below and begins a table to show the number of rails he will need depending on how many posts he uses. Jim thinks that to find the number of rails needed he should subtract 1 from the number of posts used and multiply the answer by 3. (i) Use Ann’s rule to find how many rails are needed if 10 posts are used. (ii) Use Ann’s rule to find how many posts are used if 228 rails are needed."
  },
  {
   "file": "maths-2013-FL-ask-p1-q10-a.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(a)",
-  "description": "The question as printed on the paper — Let f(x) = 2x² − 3x − 6, for −2 ≤ x ≤ 3, x ∈ ℝ. Draw the graph of the function f on the supplied grid."
+  "description": "The question as printed on the paper \u2014 Draw the graph of the function f: 2x\u00b2 \u2212 3x \u2212 6, for \u22122 \u2264 x \u2264 3, x \u2208 \u211d."
  },
  {
   "file": "maths-2013-FL-ask-p1-q10-b-i.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 1 Q10(b)(i), (b)(ii), (b)(iii), (b)(iv)",
-  "description": "The question as printed on the paper — Let f(x) = 2x² − 3x − 6, for −2 ≤ x ≤ 3, x ∈ ℝ. Part (a): draw the graph on the supplied grid. Use your graph to estimate: (i) f(1·5); (ii) the minimum value of f(x); (iii) the values of x for which f(x) = 2; (iv) the range of values of x for which f(x) is decreasing."
+  "description": "The question as printed on the paper \u2014 Use your graph to estimate the following: (i) the value of f(1\u00b75) (ii) the minimum value of f(x) (iii) the values of x for which f(x) = 2 (iv) the range of values of x for which f(x) is decreasing."
  },
  {
   "file": "maths-2013-FL-ask-p2-q8A-c.png",
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8A(c)",
-  "description": "The question as printed on the paper — Construct triangle PQR with |PQ| = 7 cm, |QR| = 5 cm and ∠PQR = 80°. P is marked on the supplied line. Use your protractor to measure ∠RPQ."
+  "description": "The question as printed on the paper \u2014 Use your protractor to measure the angle RPQ."
  },
  {
   "file": "maths-2013-FL-ask-p2-q8B-a.png",
@@ -15411,7 +15411,7 @@
   "kind": "figure",
   "truncated": false,
   "questionRef": "2013 FL Paper 2 Q8B(e)",
-  "description": "The question as printed on the paper \u2014 ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |\u2220DAB| = 60\u00b0. Construct the image of ABCD under axial symmetry in line AB on the supplied diagram."
+  "description": "The question as printed on the paper — ABCD is a parallelogram. The diagonals of ABCD intersect at O. |AB| = 9 cm, |BC| = 6 cm and |∠DAB| = 60°. Construct the image of the parallelogram ABCD under the axial symmetry in the line AB on the diagram above."
  },
  {
   "file": "maths-2012-HL-ask-p1-q1-a.png",

@@ -339,7 +339,7 @@
         "mathematics-higher-financial-maths",
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%. Part (a)(i): the equivalent monthly interest rate is 0·327%, correct to 3 decimal places.",
+      "stem": "Niamh has saved to buy a car. She saved an equal amount at the beginning of each month in an account that earned an annual equivalent rate (AER) of 4%.",
       "questionText": "Niamh has €15 000 in the account at the end of 36 months. How much has she saved each month, correct to the nearest euro?",
       "fullCreditMinusOne": true
     },
@@ -498,7 +498,7 @@
       "examTopicIds": [
         "mathematics-higher-functions"
       ],
-      "stem": "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people. Part (d): find the ticket price that maximises expected income.",
+      "stem": "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people.",
       "questionText": "Find this maximum expected income."
     },
     {
@@ -556,7 +556,7 @@
       "examTopicIds": [
         "mathematics-higher-algebra-simultaneous-equations"
       ],
-      "stem": "The stadium can hold 25 000 people.",
+      "stem": "A stadium can hold 25 000 people. People attending a regular event at the stadium must purchase a ticket in advance. When the ticket price is €20, the expected attendance at an event is 12 000 people. The results of a survey carried out by the owners suggest that for every €1 reduction, from €20, in the ticket price, the expected attendance would increase by 1000 people.",
       "questionText": "The stadium was full for a recent special event. Two types of tickets were sold, a single ticket for €16 and a family ticket (2 adults and 2 children) for a certain amount. The income from this event was €365 000. If 1000 more family tickets had been sold, the income from the event would have been reduced by €14 000. How many family tickets were sold?"
     },
     {
@@ -801,7 +801,7 @@
       "examTopicIds": [
         "mathematics-higher-differentiation-applications"
       ],
-      "stem": "A curve is defined by the parametric equations x = 1 + e^(−t), y = t² + 2e^t. Part (b)(i): dy/dx = −2e^t(t + e^t).",
+      "stem": "A curve is defined by the parametric equations x = 1 + e^(−t), y = t² + 2e^t.",
       "questionText": "Hence, find the equation of the tangent to the curve at the point x = 2."
     },
     {
@@ -935,8 +935,8 @@
       "examTopicIds": [
         "mathematics-higher-differentiation-applications"
       ],
-      "stem": "The function f(x) = x³ + ax² + bx has turning points at x = 2 and x = −4/3. Part (b)(i): find a and b.",
-      "questionText": "Find the co-ordinates of the turning points and then draw a sketch of the curve y = f(x)."
+      "stem": "The function f(x) = x³ + ax² + bx has turning points at x = 2 and x = −4/3.",
+      "questionText": "Find the co-ordinates of the turning points and hence draw a sketch of the curve y = f(x)."
     },
     {
       "id": "maths-2013-hl-p1-q8-c-i",
@@ -987,7 +987,6 @@
       "examTopicIds": [
         "mathematics-higher-integration"
       ],
-      "stem": "The graphs are y = 4x and y = x³ in the domain −2 ≤ x ≤ 2, x ∈ ℝ.",
       "questionText": "Find the area of the region in the first quadrant enclosed by the two graphs."
     },
     {
@@ -1013,7 +1012,6 @@
       "examTopicIds": [
         "mathematics-higher-integration"
       ],
-      "stem": "The graphs are y = 4x and y = x³ in the domain −2 ≤ x ≤ 2, x ∈ ℝ. Part (c)(ii): find the area enclosed in the first quadrant.",
       "questionText": "Write down the total area enclosed between the two graphs and give a reason for your answer."
     }
   ],

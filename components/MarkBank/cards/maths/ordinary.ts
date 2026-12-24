@@ -45102,7 +45102,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q2-a", topicId: "maths-5-1", conceptId: "p1-project-q2-a",
     section: "A", questionRef: "2013 OL Paper 1 Q2(a) — Project Maths",
-    stem: "The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
+    stem: "The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
     questionText: "Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -45126,7 +45126,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q2-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q2-a.png",
           "srcHash": "7cf51c5add16328f9ad4f744860363f3",
-          "alt": "The question as printed on the paper — The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45147,7 +45147,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q2-b", topicId: "maths-3-4", conceptId: "p1-project-q2-b",
     section: "A", questionRef: "2013 OL Paper 1 Q2(b) — Project Maths",
-    stem: "The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Part (a): evaluate the function at every integer from 0 to 6.",
+    stem: "The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
     questionText: "Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -45174,7 +45174,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q2-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q2-b.png",
           "srcHash": "f9dbe1e2e7a39f7529f760d59f50a212",
-          "alt": "The question as printed on the paper — The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Part (a): evaluate the function at every integer from 0 to 6. Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45238,8 +45238,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q3-b-i", topicId: "maths-3-1", conceptId: "p1-project-q3-b-i",
     section: "A", questionRef: "2013 OL Paper 1 Q3(b)(i) — Project Maths",
-    stem: "The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10.",
-    questionText: "Write each number as a decimal correct to two decimal places. Complete the table.",
+    questionText: "Write each of the numbers below as a decimal correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p1-project-q3-b-i-solution-1", kind: "point", verbatim: "Low Partial Credit — One or two numbers only (other than A) written correctly.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -45261,7 +45260,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q3-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q3-b-i.png",
           "srcHash": "ce1df6732d9af64f920a0500e83975c4",
-          "alt": "The question as printed on the paper — The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10. Write each number as a decimal correct to two decimal places. Complete the table.",
+          "alt": "The question as printed on the paper — Write each of the numbers below as a decimal correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45282,7 +45281,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q3-b-ii-abcde", topicId: "maths-3-1", conceptId: "p1-project-q3-b-ii-abcde",
     section: "A", questionRef: "2013 OL Paper 1 Q3(b)(ii) — Project Maths",
-    stem: "The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10.",
     questionText: "Mark 5 of the numbers in the table on the number line below and label each number clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45305,7 +45303,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q3-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q3-b-ii.png",
           "srcHash": "0f54b36a30a8aa60c2f50ca1e115c5d7",
-          "alt": "The question as printed on the paper — The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10. Mark five of the numbers on the number line and label each clearly.",
+          "alt": "The question as printed on the paper — Mark 5 of the numbers in the table on the number line below and label each number clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45555,7 +45553,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q6-a", topicId: "maths-2-4", conceptId: "p1-project-q6-a",
     section: "A", questionRef: "2013 OL Paper 1 Q6(a) — Project Maths",
-    stem: "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3).",
+    stem: "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
     questionText: "Find the slope of l₁, using a slope formula.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45579,7 +45577,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q6-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q6-a.png",
           "srcHash": "89dc50d681b4ee9158eebbd73db885f5",
-          "alt": "The question as printed on the paper — The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Find the slope of l₁, using a slope formula.",
+          "alt": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Find the slope of l₁, using a slope formula.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45600,7 +45598,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q6-b-i", topicId: "maths-5-2", conceptId: "p1-project-q6-b-i",
     section: "A", questionRef: "2013 OL Paper 1 Q6(b)(i) — Project Maths",
-    stem: "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3).",
+    stem: "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
     questionText: "Find f′(x), the derivative of f(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -45625,7 +45623,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q6-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q6-b-i.png",
           "srcHash": "5fd332af1935161a2d6dd99ef99b4c8e",
-          "alt": "The question as printed on the paper — The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Find f′(x), the derivative of f(x).",
+          "alt": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Find f′(x), the derivative of f(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45646,7 +45644,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q6-b-ii", topicId: "maths-5-2", conceptId: "p1-project-q6-b-ii",
     section: "A", questionRef: "2013 OL Paper 1 Q6(b)(ii) — Project Maths",
-    stem: "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Part (a): find the slope of l₁.",
+    stem: "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
     questionText: "Verify your answer to (a) above by finding the value of f′(x) at x = −1.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45669,7 +45667,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q6-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q6-b-ii.png",
           "srcHash": "3dca4b657f51b2d57a16d4c23d41b7b2",
-          "alt": "The question as printed on the paper — The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Part (a): find the slope of l₁. Verify your answer to (a) above by finding the value of f′(x) at x = −1.",
+          "alt": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Verify your answer to (a) above by finding the value of f′(x) at x = −1.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45690,8 +45688,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q6-c", topicId: "maths-5-2", conceptId: "p1-project-q6-c",
     section: "A", questionRef: "2013 OL Paper 1 Q6(c) — Project Maths",
-    stem: "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3).",
-    questionText: "Line l₂ is perpendicular to l₁ and is also a tangent to f(x). Find the co-ordinates of the point at which l₂ touches the curve.",
+    stem: "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). The line l₂ is perpendicular to l₁ and is also a tangent to the curve f(x).",
+    questionText: "Find the co-ordinates of the point at which l₂ touches the curve.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p1-project-q6-c-solution-1", kind: "point", verbatim: "Low Partial Credit — Correct answer without work shown.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -45715,7 +45713,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q6-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q6-c.png",
           "srcHash": "c0e97f422123ca34d9ca6ca1fdccb05b",
-          "alt": "The question as printed on the paper — The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Line l₂ is perpendicular to l₁ and is also a tangent to f(x). Find the co-ordinates of the point at which l₂ touches the curve.",
+          "alt": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). The line l₂ is perpendicular to l₁ and is also a tangent to the curve f(x). Find the co-ordinates of the point at which l₂ touches the curve.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45736,7 +45734,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q7-a", topicId: "maths-4-1", conceptId: "p1-project-q7-a",
     section: "B", questionRef: "2013 OL Paper 1 Q7(a) — Project Maths",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -45763,7 +45761,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-a.png",
           "srcHash": "9ca67dff722314482b5cb5433c8e6087",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45784,7 +45782,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q7-b", topicId: "maths-4-2", conceptId: "p1-project-q7-b",
     section: "B", questionRef: "2013 OL Paper 1 Q7(b) — Project Maths",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "Each tank is 1 m in height. Find how long it takes to fill each tank.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45808,7 +45806,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-b.png",
           "srcHash": "01aafb49a93d1c1098deaf6057631314",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Each tank is 1 m in height. Find how long it takes to fill each tank.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Each tank is 1 m in height. Find how long it takes to fill each tank.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45829,7 +45827,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q7-c", topicId: "maths-4-1", conceptId: "p1-project-q7-c",
     section: "B", questionRef: "2013 OL Paper 1 Q7(c) — Project Maths",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45852,7 +45850,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-c.png",
           "srcHash": "70be3431bfbc21a643baa861502316a2",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45873,8 +45871,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q7-d", topicId: "maths-5-1", conceptId: "p1-project-q7-d",
     section: "B", questionRef: "2013 OL Paper 1 Q7(d) — Project Maths",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
-    questionText: "For each tank, draw the graph to represent the depth of water over the 2 minutes. Use the supplied axes, time 0–120 seconds and depth 0–100 cm.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
+    questionText: "For each tank, draw the graph to represent the depth of water in the tank over the 2 minutes.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-ol-p1-project-q7-d-solution-1", kind: "point", verbatim: "Low Partial Credit — Correct point plotted for one line.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -45901,7 +45899,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-d",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-d.png",
           "srcHash": "20d2900cdb4a4e668ffb8355d4bd4538",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. For each tank, draw the graph to represent the depth of water over the 2 minutes. Use the supplied axes, time 0–120 seconds and depth 0–100 cm.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. For each tank, draw the graph to represent the depth of water in the tank over the 2 minutes.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45922,7 +45920,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q7-e", topicId: "maths-5-1", conceptId: "p1-project-q7-e",
     section: "B", questionRef: "2013 OL Paper 1 Q7(e) — Project Maths",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (d): graph both depths over the first two minutes.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "Find, from your graphs, how much time passes before the depth of water is the same in each tank.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45948,7 +45946,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-e.png",
           "srcHash": "4fbf3a4f6c659365323c8bb905d062bb",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (d): graph both depths over the first two minutes. Find, from your graphs, how much time passes before the depth of water is the same in each tank.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Find, from your graphs, how much time passes before the depth of water is the same in each tank.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45969,7 +45967,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q7-f", topicId: "maths-4-2", conceptId: "p1-project-q7-f",
     section: "B", questionRef: "2013 OL Paper 1 Q7(f) — Project Maths",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (c): write depth as a function of time for each tank. Part (e): find graphically when both depths are equal.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "Verify your answer to part (e) using your formulas from part (c).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45995,7 +45993,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-f",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-f.png",
           "srcHash": "3f5434e8426e23ecb440ce5ed2e9ecbd",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (c): write depth as a function of time for each tank. Part (e): find graphically when both depths are equal. Verify your answer to part (e) using your formulas from part (c).",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Verify your answer to part (e) using your formulas from part (c).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46016,8 +46014,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q8-a", topicId: "maths-4-1", conceptId: "p1-project-q8-a",
     section: "B", questionRef: "2013 OL Paper 1 Q8(a) — Project Maths",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
-    questionText: "Complete the table, showing the annual salary of each for the years 2005 to 2010.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
+    questionText: "Complete the table, showing the annual salary of each brother for the years 2005 to 2010.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-ol-p1-project-q8-a-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct entry.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46040,7 +46038,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-a.png",
           "srcHash": "bc08d7e5122403b2a92bfb53fcd98b43",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Complete the table, showing the annual salary of each for the years 2005 to 2010.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Complete the table, showing the annual salary of each brother for the years 2005 to 2010.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46061,7 +46059,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q8-b", topicId: "maths-4-1", conceptId: "p1-project-q8-b",
     section: "B", questionRef: "2013 OL Paper 1 Q8(b) — Project Maths",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "In what year will both brothers earn the same amount?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -46083,7 +46081,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-b.png",
           "srcHash": "be79383d7b8bc69bb63a76daf7ea4064",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. In what year will both brothers earn the same amount?",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. In what year will both brothers earn the same amount?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46104,7 +46102,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q8-c-i", topicId: "maths-4-1", conceptId: "p1-project-q8-c-i",
     section: "B", questionRef: "2013 OL Paper 1 Q8(c)(i) — Project Maths",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence.",
     questionText: "Explain what an arithmetic sequence is.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -46126,7 +46124,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-c-i.png",
           "srcHash": "78facd029ddf1a8a0df15d8c10ed5f53",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence. Explain what an arithmetic sequence is.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence. Explain what an arithmetic sequence is.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46147,7 +46145,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q8-c-ii", topicId: "maths-4-1", conceptId: "p1-project-q8-c-ii",
     section: "B", questionRef: "2013 OL Paper 1 Q8(c)(ii) — Project Maths",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence.",
     questionText: "Do you agree with Eoin? Explain your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -46170,7 +46168,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-c-ii.png",
           "srcHash": "a4278e29fff9d64e11ade78798b8bd7e",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence. Do you agree with Eoin? Explain your answer.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence. Do you agree with Eoin? Explain your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46191,7 +46189,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q8-d", topicId: "maths-4-1", conceptId: "p1-project-q8-d",
     section: "B", questionRef: "2013 OL Paper 1 Q8(d) — Project Maths",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "Find, in terms of n, a formula that gives Eoin’s salary in the nth year of the pattern.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -46214,7 +46212,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-d.png",
           "srcHash": "1bd6f7e458205170c2990970c283ce17",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Find, in terms of n, a formula that gives Eoin’s salary in the nth year of the pattern.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Find, in terms of n, a formula that gives Eoin’s salary in the nth year of the pattern.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46235,7 +46233,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q8-e", topicId: "maths-4-1", conceptId: "p1-project-q8-e",
     section: "B", questionRef: "2013 OL Paper 1 Q8(e) — Project Maths",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (d): find Eoin’s salary in the nth year.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "Using your formula, or otherwise, find Eoin’s salary in 2015.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -46262,7 +46260,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-e",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-e.png",
           "srcHash": "c05de58908c13bdf516b58edca088176",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (d): find Eoin’s salary in the nth year. Using your formula, or otherwise, find Eoin’s salary in 2015.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Using your formula, or otherwise, find Eoin’s salary in 2015.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46283,7 +46281,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q8-f", topicId: "maths-4-1", conceptId: "p1-project-q8-f",
     section: "B", questionRef: "2013 OL Paper 1 Q8(f) — Project Maths",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -46309,7 +46307,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-f",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-f.png",
           "srcHash": "0795bd24b976c1bbec4020bcb807ade4",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46330,8 +46328,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q8-g", topicId: "maths-4-1", conceptId: "p1-project-q8-g",
     section: "B", questionRef: "2013 OL Paper 1 Q8(g) — Project Maths",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (f): find the sum of Peter’s first n annual salaries.",
-    questionText: "Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end of 2015.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
+    questionText: "Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end 2015.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p1-project-q8-g-solution-1", kind: "point", verbatim: "Note — Accept candidate’s answers from (f).", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46361,7 +46359,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-g",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-g.png",
           "srcHash": "36651d193794493cecc7371a1b653942",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (f): find the sum of Peter’s first n annual salaries. Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end of 2015.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end 2015.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46426,7 +46424,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q9-a", topicId: "maths-5-1", conceptId: "p1-project-q9-a",
     section: "B", questionRef: "2013 OL Paper 1 Q9(a) — Project Maths",
-    stem: "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
+    stem: "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
     questionText: "The company produces 20 items in one day. Find the production cost and total income for the 20 items.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -46449,7 +46447,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q9-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q9-a.png",
           "srcHash": "746fec050b1f0183085298edfd063bf8",
-          "alt": "The question as printed on the paper — A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. The company produces 20 items in one day. Find the production cost and total income for the 20 items.",
+          "alt": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. The company produces 20 items in one day. Find the production cost and total income for the 20 items.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46470,7 +46468,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q9-b", topicId: "maths-3-1", conceptId: "p1-project-q9-b",
     section: "B", questionRef: "2013 OL Paper 1 Q9(b) — Project Maths",
-    stem: "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. It produces and sells 20 items that day.",
+    stem: "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
     questionText: "Find the profit the company makes on that day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -46493,7 +46491,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q9-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q9-b.png",
           "srcHash": "77afeb66ff055455c7a6e9e0115837da",
-          "alt": "The question as printed on the paper — A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. It produces and sells 20 items that day. Find the profit the company makes on that day.",
+          "alt": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. Find the profit the company makes on that day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46514,7 +46512,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q9-c", topicId: "maths-4-1", conceptId: "p1-project-q9-c",
     section: "B", questionRef: "2013 OL Paper 1 Q9(c) — Project Maths",
-    stem: "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
+    stem: "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
     questionText: "Find a general expression for the profit the company makes from the production of x items.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -46536,7 +46534,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q9-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q9-c.png",
           "srcHash": "f618cf44cb843d1db03f3b1059508577",
-          "alt": "The question as printed on the paper — A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. Find a general expression for the profit the company makes from the production of x items.",
+          "alt": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. Find a general expression for the profit the company makes from the production of x items.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46557,8 +46555,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q9-d", topicId: "maths-5-2", conceptId: "p1-project-q9-d",
     section: "B", questionRef: "2013 OL Paper 1 Q9(d) — Project Maths",
-    stem: "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
-    questionText: "How many items will the company have to produce and sell in order to make a maximum profit?",
+    stem: "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
+    questionText: "How many of these items will the company have to produce and sell in order to make a maximum profit?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p1-project-q9-d-solution-1", kind: "point", verbatim: "Low Partial Credit — Relevant trial and improvement work.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46581,7 +46579,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q9-d",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q9-d.png",
           "srcHash": "fd7d365ddf697f35890fa7a77be465a9",
-          "alt": "The question as printed on the paper — A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. How many items will the company have to produce and sell in order to make a maximum profit?",
+          "alt": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. How many of these items will the company have to produce and sell in order to make a maximum profit?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46602,8 +46600,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q9-e", topicId: "maths-5-2", conceptId: "p1-project-q9-e",
     section: "B", questionRef: "2013 OL Paper 1 Q9(e) — Project Maths",
-    stem: "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
-    questionText: "Find the maximum profit that the company can make.",
+    stem: "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
+    questionText: "Find the maximum profit the company can make.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p1-project-q9-e-solution-1", kind: "point", verbatim: "Note — Accept candidate’s answer from previous section.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46626,7 +46624,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q9-e",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q9-e.png",
           "srcHash": "6cc2ce5f5470e2ac877ad4f3e8223704",
-          "alt": "The question as printed on the paper — A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. Find the maximum profit that the company can make.",
+          "alt": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. Find the maximum profit the company can make.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46647,7 +46645,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q9-f", topicId: "maths-4-2", conceptId: "p1-project-q9-f",
     section: "B", questionRef: "2013 OL Paper 1 Q9(f) — Project Maths",
-    stem: "A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces.",
+    stem: "A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces.",
     questionText: "The production costs on a particular day amount to €11 000. Find the number of items produced on that day.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -46673,7 +46671,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q9-f",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q9-f.png",
           "srcHash": "0abf7fa5349913faf4a972bdf11c05ca",
-          "alt": "The question as printed on the paper — A company’s daily cost in euro to produce x items is C(x) = 5x² + 750x + 3000. Total daily income from selling x items is R(x) = 1200x. The company assumes it will sell all the items it produces. The production costs on a particular day amount to €11 000. Find the number of items produced on that day.",
+          "alt": "The question as printed on the paper — A company has calculated that the daily cost (in euro) to produce x items is given by the production cost function C(x) = 5x² + 750x + 3000. The total daily income from the sale of x items is given by the revenue function R(x) = 1200x. The company assumes that it will sell all the items it produces. The production costs on a particular day amount to €11 000. Find the number of items produced on that day.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46876,8 +46874,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q2-b", topicId: "maths-1-3", conceptId: "p2-project-q2-b",
     section: "A", questionRef: "2013 OL Paper 2 Q2(b) — Project Maths",
-    stem: "An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. Part (a)(ii): list all possible outcomes of three successive spins.",
-    questionText: "A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2. Complete the table of required outcomes for winnings of €0, €1, €2 and €3.",
+    stem: "An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2.",
+    questionText: "Complete the following table:",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-ol-p2-project-q2-b-solution-1", kind: "point", verbatim: "Note — Accept answers consistent with candidate’s answers listed in (a)(ii).", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -46902,7 +46900,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q2-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q2-b.png",
           "srcHash": "622ba1c8a0e07787e6054402a21047e2",
-          "alt": "The question as printed on the paper — An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. Part (a)(ii): list all possible outcomes of three successive spins. A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2. Complete the table of required outcomes for winnings of €0, €1, €2 and €3.",
+          "alt": "The question as printed on the paper — An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2. Complete the following table:",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47112,7 +47110,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q4-a", topicId: "maths-2-3", conceptId: "p2-project-q4-a",
     section: "A", questionRef: "2013 OL Paper 2 Q4(a) — Project Maths",
-    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA].",
+    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA].",
     questionText: "Find the equation of c₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47137,7 +47135,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q4-a.png",
           "srcHash": "026076765b9323ae5256d50cd9525c7e",
-          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA]. Find the equation of c₁.",
+          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA]. Find the equation of c₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47158,7 +47156,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q4-b", topicId: "maths-2-3", conceptId: "p2-project-q4-b",
     section: "A", questionRef: "2013 OL Paper 2 Q4(b) — Project Maths",
-    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA].",
+    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA].",
     questionText: "Find the equation of c₂.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47185,7 +47183,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q4-b.png",
           "srcHash": "9a754507093a04433a960417bff1a179",
-          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA]. Find the equation of c₂.",
+          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA]. Find the equation of c₂.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47206,7 +47204,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q4-c", topicId: "maths-2-3", conceptId: "p2-project-q4-c",
     section: "A", questionRef: "2013 OL Paper 2 Q4(c) — Project Maths",
-    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA].",
+    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA].",
     questionText: "The circle c₂ cuts the x-axis at the point P. Find the co-ordinates of P.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47231,7 +47229,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q4-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q4-c.png",
           "srcHash": "da22ccfc4e5451bbb3f45bd8013fbcf7",
-          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA]. The circle c₂ cuts the x-axis at the point P. Find the co-ordinates of P.",
+          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA]. The circle c₂ cuts the x-axis at the point P. Find the co-ordinates of P.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47448,7 +47446,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q6a-b", topicId: "maths-2-1", conceptId: "p2-project-q6a-b",
     section: "A", questionRef: "2013 OL Paper 2 Q6A(b) — Project Maths",
-    stem: "Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you.",
     questionText: "On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47473,7 +47470,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q6A-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q6A-b.png",
           "srcHash": "a57658c0415e774301f7cb99bfd62547",
-          "alt": "The question as printed on the paper — Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you. On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB.",
+          "alt": "The question as printed on the paper — On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47494,7 +47491,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q6a-c", topicId: "maths-2-1", conceptId: "p2-project-q6a-c",
     section: "A", questionRef: "2013 OL Paper 2 Q6A(c) — Project Maths",
-    stem: "Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you. Part (b): construct the reflected triangle in AB.",
     questionText: "Justify the statement “AC′BC is a parallelogram” where C′ is the image of C under the axial symmetry in AB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47516,7 +47512,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q6A-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q6A-c.png",
           "srcHash": "9707da14a2fd2593647c38e019dc1e7e",
-          "alt": "The question as printed on the paper — Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you. Part (b): construct the reflected triangle in AB. Justify the statement “AC′BC is a parallelogram” where C′ is the image of C under the axial symmetry in AB.",
+          "alt": "The question as printed on the paper — Justify the statement “AC′BC is a parallelogram” where C′ is the image of C under the axial symmetry in AB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47583,8 +47579,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-a", topicId: "maths-1-6", conceptId: "p2-project-q7-a",
     section: "B", questionRef: "2013 OL Paper 2 Q7(a) — Project Maths",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
-    questionText: "Complete the back to back stem and leaf plot to show the marriage rate and death rate in Ireland during the period covered by the table.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
+    questionText: "Complete the back to back stem and leaf plot below to show the marriage rate and death rate in Ireland during the period covered in the table above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-ol-p2-project-q7-a-solution-1", kind: "point", verbatim: "Low Partial Credit — A correct element of the plot entered.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47613,7 +47609,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-a.png",
           "srcHash": "8a46989cc3e111cffd73dbae4ab65d5f",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Complete the back to back stem and leaf plot to show the marriage rate and death rate in Ireland during the period covered by the table.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Complete the back to back stem and leaf plot below to show the marriage rate and death rate in Ireland during the period covered in the table above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47634,7 +47630,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-b", topicId: "maths-1-6", conceptId: "p2-project-q7-b",
     section: "B", questionRef: "2013 OL Paper 2 Q7(b) — Project Maths",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (a): complete the back to back stem and leaf plot.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "State one difference that can be observed between the distributions of the marriage rate and the death rate in your plot.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47657,7 +47653,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-b.png",
           "srcHash": "967262d975c77d8fe94bb242466a81e3",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (a): complete the back to back stem and leaf plot. State one difference that can be observed between the distributions of the marriage rate and the death rate in your plot.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. State one difference that can be observed between the distributions of the marriage rate and the death rate in your plot.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47678,7 +47674,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-c", topicId: "maths-1-6", conceptId: "p2-project-q7-c",
     section: "B", questionRef: "2013 OL Paper 2 Q7(c) — Project Maths",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "Find the median and interquartile range of the yearly marriage rates in Ireland from 1990 to 2010.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47706,7 +47702,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-c.png",
           "srcHash": "b3dd309c1727ff87d9c02d46f577e0bf",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Find the median and interquartile range of the yearly marriage rates in Ireland from 1990 to 2010.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Find the median and interquartile range of the yearly marriage rates in Ireland from 1990 to 2010.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47727,7 +47723,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-d-i", topicId: "maths-1-6", conceptId: "p2-project-q7-d-i",
     section: "B", questionRef: "2013 OL Paper 2 Q7(d)(i) — Project Maths",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "Find the mean of the death rate in Ireland from 1990 to 2010. Give your answer correct to one decimal place.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47756,7 +47752,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-d-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-d-i.png",
           "srcHash": "dd4ff2275d6d5c783e51e62ca45601c8",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Find the mean of the death rate in Ireland from 1990 to 2010. Give your answer correct to one decimal place.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Find the mean of the death rate in Ireland from 1990 to 2010. Give your answer correct to one decimal place.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47777,8 +47773,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-d-ii", topicId: "maths-1-6", conceptId: "p2-project-q7-d-ii",
     section: "B", questionRef: "2013 OL Paper 2 Q7(d)(ii) — Project Maths",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (d)(i): find the mean death rate correct to one decimal place.",
-    questionText: "The standard deviation of the death rates in the table is 10·3. List all of the death rates that are within 1 standard deviation of the mean.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. The standard deviation of the death rates in the table over is 10·3.",
+    questionText: "List all of the death rates that are within 1 standard deviation of the mean.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p2-project-q7-d-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Finds one correct boundary.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -47803,7 +47799,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-d-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-d-ii.png",
           "srcHash": "9a996cefb65e70435487e937a8422585",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (d)(i): find the mean death rate correct to one decimal place. The standard deviation of the death rates in the table is 10·3. List all of the death rates that are within 1 standard deviation of the mean.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. The standard deviation of the death rates in the table over is 10·3. List all of the death rates that are within 1 standard deviation of the mean.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47824,7 +47820,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-e", topicId: "maths-1-6", conceptId: "p2-project-q7-e",
     section: "B", questionRef: "2013 OL Paper 2 Q7(e) — Project Maths",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "In 2010, the number of children born in Ireland was 75 174. Use this number to estimate the total population of Ireland in 2010.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47849,7 +47845,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-e.png",
           "srcHash": "fe688cd5b057d60cac34d426d3fbdea6",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. In 2010, the number of children born in Ireland was 75 174. Use this number to estimate the total population of Ireland in 2010.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. In 2010, the number of children born in Ireland was 75 174. Use this number to estimate the total population of Ireland in 2010.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47870,7 +47866,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-f", topicId: "maths-1-6", conceptId: "p2-project-q7-f",
     section: "B", questionRef: "2013 OL Paper 2 Q7(f) — Project Maths",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (e): use 75 174 births in 2010 to estimate the total population.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "Use your answer to (e) to estimate the number of people who died in Ireland in 2010.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47896,7 +47892,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-f",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-f.png",
           "srcHash": "62dcfc2b5e0057eb52e247c730628fad",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (e): use 75 174 births in 2010 to estimate the total population. Use your answer to (e) to estimate the number of people who died in Ireland in 2010.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Use your answer to (e) to estimate the number of people who died in Ireland in 2010.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47917,7 +47913,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-g", topicId: "maths-1-6", conceptId: "p2-project-q7-g",
     section: "B", questionRef: "2013 OL Paper 2 Q7(g) — Project Maths",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "“More children were born in Ireland in 1990 than in 2000.” Give a reason, based on the data, why this statement is not necessarily true.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -47940,7 +47936,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-g",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-g.png",
           "srcHash": "885e1716aec6880adce7ac2538ef4d6f",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. “More children were born in Ireland in 1990 than in 2000.” Give a reason, based on the data, why this statement is not necessarily true.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. “More children were born in Ireland in 1990 than in 2000.” Give a reason, based on the data, why this statement is not necessarily true.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47961,7 +47957,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-h", topicId: "maths-1-6", conceptId: "p2-project-q7-h",
     section: "B", questionRef: "2013 OL Paper 2 Q7(h) — Project Maths",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "Find the ratio, Birth rate : Death rate, for the two years 1990 and 2010. Based on your answers for the two years, what would you predict about the population of Ireland in future years? Give a reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -47989,7 +47985,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-h",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-h.png",
           "srcHash": "06cb4f163f5886641553adbc2be1ace9",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Find the ratio, Birth rate : Death rate, for the two years 1990 and 2010. Based on your answers for the two years, what would you predict about the population of Ireland in future years? Give a reason for your answer.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Find the ratio, Birth rate : Death rate, for the two years 1990 and 2010. Based on your answers for the two years, what would you predict about the population of Ireland in future years? Give a reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48752,7 +48748,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q2-a", topicId: "maths-5-1", conceptId: "p1-q2-a",
     section: "A", questionRef: "2013 OL Paper 1 Q2(a)",
-    stem: "The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
+    stem: "The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
     questionText: "Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -48776,7 +48772,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q2-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q2-a.png",
           "srcHash": "bb0be78b73d43aea3a2d8f88488e9812",
-          "alt": "The question as printed on the paper — The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Find f(0), f(1), f(2), f(3), f(4), f(5) and f(6). Hence, complete the table.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48797,7 +48793,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q2-b", topicId: "maths-3-4", conceptId: "p1-q2-b",
     section: "A", questionRef: "2013 OL Paper 1 Q2(b)",
-    stem: "The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Part (a): evaluate the function at every integer from 0 to 6.",
+    stem: "The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ.",
     questionText: "Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
@@ -48824,7 +48820,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q2-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q2-b.png",
           "srcHash": "f9dbe1e2e7a39f7529f760d59f50a212",
-          "alt": "The question as printed on the paper — The diagram shows the graph of f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Part (a): evaluate the function at every integer from 0 to 6. Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain.",
+          "alt": "The question as printed on the paper — The diagram shows the graph of the function f(x) = 6x − x² in the domain 0 ≤ x ≤ 6, x ∈ ℝ. Use the trapezoidal rule to estimate the area of the region enclosed between the curve and the x-axis in the given domain.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48888,8 +48884,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q3-b-i", topicId: "maths-3-1", conceptId: "p1-q3-b-i",
     section: "A", questionRef: "2013 OL Paper 1 Q3(b)(i)",
-    stem: "The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10.",
-    questionText: "Write each number as a decimal correct to two decimal places. Complete the table.",
+    questionText: "Write each of the numbers below as a decimal correct to two decimal places.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p1-q3-b-i-solution-1", kind: "point", verbatim: "Low Partial Credit — One or two numbers only (other than A) written correctly.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -48911,7 +48906,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q3-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q3-b-i.png",
           "srcHash": "ce1df6732d9af64f920a0500e83975c4",
-          "alt": "The question as printed on the paper — The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10. Write each number as a decimal correct to two decimal places. Complete the table.",
+          "alt": "The question as printed on the paper — Write each of the numbers below as a decimal correct to two decimal places.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48932,7 +48927,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q3-b-ii-abcde", topicId: "maths-3-1", conceptId: "p1-q3-b-ii-abcde",
     section: "A", questionRef: "2013 OL Paper 1 Q3(b)(ii)",
-    stem: "The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10.",
     questionText: "Mark 5 of the numbers in the table on the number line below and label each number clearly.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48955,7 +48949,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q3-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q3-b-ii.png",
           "srcHash": "0f54b36a30a8aa60c2f50ca1e115c5d7",
-          "alt": "The question as printed on the paper — The table contains A: 2·1; B: √5; C: 243/85; D: tan 70°; E: 3π/4; F: 250%; G: (1 + 1/10)¹⁰. A is already written as 2·10. Mark five of the numbers on the number line and label each clearly.",
+          "alt": "The question as printed on the paper — Mark 5 of the numbers in the table on the number line below and label each number clearly.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49160,7 +49154,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q5-a", topicId: "maths-4-1", conceptId: "p1-q5-a",
     section: "B", questionRef: "2013 OL Paper 1 Q5(a)",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -49189,7 +49183,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-a.png",
           "srcHash": "9ca67dff722314482b5cb5433c8e6087",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Draw up a table showing the depth of water in each tank at 10 second intervals over two minutes, beginning at the time mentioned above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49210,7 +49204,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q5-b", topicId: "maths-4-2", conceptId: "p1-q5-b",
     section: "B", questionRef: "2013 OL Paper 1 Q5(b)",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "Each tank is 1 m in height. Find how long it takes to fill each tank.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49234,7 +49228,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-b.png",
           "srcHash": "01aafb49a93d1c1098deaf6057631314",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Each tank is 1 m in height. Find how long it takes to fill each tank.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Each tank is 1 m in height. Find how long it takes to fill each tank.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49255,7 +49249,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q5-c", topicId: "maths-4-1", conceptId: "p1-q5-c",
     section: "B", questionRef: "2013 OL Paper 1 Q5(c)",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49279,7 +49273,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-c.png",
           "srcHash": "70be3431bfbc21a643baa861502316a2",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. For each tank, write down a formula which gives the depth of water in the tank at any given time. State clearly the meaning of any letters used.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49300,8 +49294,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q5-d", topicId: "maths-5-1", conceptId: "p1-q5-d",
     section: "B", questionRef: "2013 OL Paper 1 Q5(d)",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds.",
-    questionText: "For each tank, draw the graph to represent the depth of water over the 2 minutes. Use the supplied axes, time 0–120 seconds and depth 0–100 cm.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
+    questionText: "For each tank, draw the graph to represent the depth of water in the tank over the 2 minutes.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-ol-p1-q5-d-solution-1", kind: "point", verbatim: "Low Partial Credit — Correct point plotted for one line.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -49328,7 +49322,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q5-d",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q5-d.png",
           "srcHash": "225e0474d29e174cff2f8bc3259c2309",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. For each tank, draw the graph to represent the depth of water over the 2 minutes. Use the supplied axes, time 0–120 seconds and depth 0–100 cm.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. For each tank, draw the graph to represent the depth of water in the tank over the 2 minutes.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49349,7 +49343,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q5-e", topicId: "maths-5-1", conceptId: "p1-q5-e",
     section: "B", questionRef: "2013 OL Paper 1 Q5(e)",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (d): graph both depths over the first two minutes.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "Find, from your graphs, how much time passes before the depth of water is the same in each tank.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49375,7 +49369,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-e.png",
           "srcHash": "4fbf3a4f6c659365323c8bb905d062bb",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (d): graph both depths over the first two minutes. Find, from your graphs, how much time passes before the depth of water is the same in each tank.",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Find, from your graphs, how much time passes before the depth of water is the same in each tank.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49396,7 +49390,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q5-f", topicId: "maths-4-2", conceptId: "p1-q5-f",
     section: "B", questionRef: "2013 OL Paper 1 Q5(f)",
-    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (c): write depth as a function of time for each tank. Part (e): find graphically when both depths are equal.",
+    stem: "Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds.",
     questionText: "Verify your answer to part (e) using your formulas from part (c).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49422,7 +49416,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q7-f",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q7-f.png",
           "srcHash": "3f5434e8426e23ecb440ce5ed2e9ecbd",
-          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in A is 25 cm deep and its depth increases steadily by 5 cm every 10 seconds. At the same time, the water in B is 10 cm deep and its depth increases steadily by 7·5 cm every 10 seconds. Part (c): write depth as a function of time for each tank. Part (e): find graphically when both depths are equal. Verify your answer to part (e) using your formulas from part (c).",
+          "alt": "The question as printed on the paper — Two identical cylindrical tanks, A and B, are being filled with water. At a particular time, the water in tank A is 25 cm deep and the depth of the water is increasing at a steady rate of 5 cm every 10 seconds. At the same time the water in tank B is 10 cm deep and the depth of the water is increasing at a steady rate of 7·5 cm every 10 seconds. Verify your answer to part (e) using your formulas from part (c).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49443,8 +49437,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q6-a", topicId: "maths-4-1", conceptId: "p1-q6-a",
     section: "B", questionRef: "2013 OL Paper 1 Q6(a)",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
-    questionText: "Complete the table, showing the annual salary of each for the years 2005 to 2010.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
+    questionText: "Complete the table, showing the annual salary of each brother for the years 2005 to 2010.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-ol-p1-q6-a-solution-1", kind: "point", verbatim: "Low Partial Credit — One correct entry.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -49467,7 +49461,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-a.png",
           "srcHash": "bc08d7e5122403b2a92bfb53fcd98b43",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Complete the table, showing the annual salary of each for the years 2005 to 2010.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Complete the table, showing the annual salary of each brother for the years 2005 to 2010.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49488,7 +49482,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q6-b", topicId: "maths-4-1", conceptId: "p1-q6-b",
     section: "B", questionRef: "2013 OL Paper 1 Q6(b)",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "In what year will both brothers earn the same amount?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49510,7 +49504,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-b.png",
           "srcHash": "be79383d7b8bc69bb63a76daf7ea4064",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. In what year will both brothers earn the same amount?",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. In what year will both brothers earn the same amount?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49531,7 +49525,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q6-c-i", topicId: "maths-4-1", conceptId: "p1-q6-c-i",
     section: "B", questionRef: "2013 OL Paper 1 Q6(c)(i)",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence.",
     questionText: "Explain what an arithmetic sequence is.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49553,7 +49547,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-c-i.png",
           "srcHash": "78facd029ddf1a8a0df15d8c10ed5f53",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence. Explain what an arithmetic sequence is.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence. Explain what an arithmetic sequence is.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49574,7 +49568,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q6-c-ii", topicId: "maths-4-1", conceptId: "p1-q6-c-ii",
     section: "B", questionRef: "2013 OL Paper 1 Q6(c)(ii)",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence.",
     questionText: "Do you agree with Eoin? Explain your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49597,7 +49591,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-c-ii.png",
           "srcHash": "a4278e29fff9d64e11ade78798b8bd7e",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Eoin claims their salaries over the years can be represented by an arithmetic sequence. Do you agree with Eoin? Explain your answer.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Eoin claims that their salaries over the years can be represented by an arithmetic sequence. Do you agree with Eoin? Explain your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49618,7 +49612,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q6-d", topicId: "maths-4-1", conceptId: "p1-q6-d",
     section: "B", questionRef: "2013 OL Paper 1 Q6(d)",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "Find, in terms of n, a formula that gives Eoin’s salary in the nth year of the pattern.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49642,7 +49636,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-d",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-d.png",
           "srcHash": "1bd6f7e458205170c2990970c283ce17",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Find, in terms of n, a formula that gives Eoin’s salary in the nth year of the pattern.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Find, in terms of n, a formula that gives Eoin’s salary in the nth year of the pattern.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49663,7 +49657,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q6-e", topicId: "maths-4-1", conceptId: "p1-q6-e",
     section: "B", questionRef: "2013 OL Paper 1 Q6(e)",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (d): find Eoin’s salary in the nth year.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "Using your formula, or otherwise, find Eoin’s salary in 2015.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -49690,7 +49684,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-e",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-e.png",
           "srcHash": "c05de58908c13bdf516b58edca088176",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (d): find Eoin’s salary in the nth year. Using your formula, or otherwise, find Eoin’s salary in 2015.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Using your formula, or otherwise, find Eoin’s salary in 2015.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49711,7 +49705,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q6-f", topicId: "maths-4-1", conceptId: "p1-q6-f",
     section: "B", questionRef: "2013 OL Paper 1 Q6(f)",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49738,7 +49732,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-f",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-f.png",
           "srcHash": "0795bd24b976c1bbec4020bcb807ade4",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Find, in terms of n, a formula that gives the total amount earned by Peter from the first to the nth year of the pattern.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49759,8 +49753,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q6-g", topicId: "maths-4-1", conceptId: "p1-q6-g",
     section: "B", questionRef: "2013 OL Paper 1 Q6(g)",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (f): find the sum of Peter’s first n annual salaries.",
-    questionText: "Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end of 2015.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
+    questionText: "Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end 2015.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p1-q6-g-solution-1", kind: "point", verbatim: "Note — Accept candidate’s answers from (f).", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -49792,7 +49786,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-g",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-g.png",
           "srcHash": "36651d193794493cecc7371a1b653942",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Part (f): find the sum of Peter’s first n annual salaries. Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end of 2015.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Using your formula, or otherwise, find the total amount earned by Peter from the start of 2005 up to the end 2015.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49995,7 +49989,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q7-c-i", topicId: "maths-2-4", conceptId: "p1-q7-c-i",
     section: "C", questionRef: "2013 OL Paper 1 Q7(c)(i)",
-    stem: "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3).",
+    stem: "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
     questionText: "Find the slope of l₁, using a slope formula.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50019,7 +50013,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q7-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q7-c-i.png",
           "srcHash": "d41b13f55a98c36daacf39f1dfe5cc25",
-          "alt": "The question as printed on the paper — The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Find the slope of l₁, using a slope formula.",
+          "alt": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Find the slope of l₁, using a slope formula.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50040,7 +50034,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q7-c-ii", topicId: "maths-5-2", conceptId: "p1-q7-c-ii",
     section: "C", questionRef: "2013 OL Paper 1 Q7(c)(ii)",
-    stem: "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3).",
+    stem: "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
     questionText: "Find f′(x), the derivative of f(x).",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -50065,7 +50059,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q7-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q7-c-ii.png",
           "srcHash": "531ca9f323593e68db48a2251e8b3667",
-          "alt": "The question as printed on the paper — The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Find f′(x), the derivative of f(x).",
+          "alt": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Find f′(x), the derivative of f(x).",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50086,7 +50080,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q7-c-iii", topicId: "maths-5-2", conceptId: "p1-q7-c-iii",
     section: "C", questionRef: "2013 OL Paper 1 Q7(c)(iii)",
-    stem: "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Part (i): find the slope of l₁.",
+    stem: "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3).",
     questionText: "Verify your answer to (i) above by finding the value of f′(x) at x = −1.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50111,7 +50105,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q7-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q7-c-iii.png",
           "srcHash": "b456ca2706bbc16c3dc395beb3317444",
-          "alt": "The question as printed on the paper — The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Part (i): find the slope of l₁. Verify your answer to (i) above by finding the value of f′(x) at x = −1.",
+          "alt": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). Verify your answer to (i) above by finding the value of f′(x) at x = −1.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50132,8 +50126,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q7-c-iv", topicId: "maths-5-2", conceptId: "p1-q7-c-iv",
     section: "C", questionRef: "2013 OL Paper 1 Q7(c)(iv)",
-    stem: "The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3).",
-    questionText: "Line l₂ is perpendicular to l₁ and is also a tangent to f(x). Find the co-ordinates of the point at which l₂ touches the curve.",
+    stem: "The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). The line l₂ is perpendicular to l₁ and is also a tangent to the curve f(x).",
+    questionText: "Find the co-ordinates of the point at which l₂ touches the curve.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p1-q7-c-iv-solution-1", kind: "point", verbatim: "Low Partial Credit — Attempt at finding slope of l₂.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -50159,7 +50153,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q7-c-iv",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q7-c-iv.png",
           "srcHash": "3047e9e77b6fd0d3e31a8f6a51e9ca65",
-          "alt": "The question as printed on the paper — The diagram shows the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ, and line l₁. Line l₁ passes through (2, 0) and is a tangent to the curve at (−1, −3). Line l₂ is perpendicular to l₁ and is also a tangent to f(x). Find the co-ordinates of the point at which l₂ touches the curve.",
+          "alt": "The question as printed on the paper — The diagram opposite shows graphs of the quadratic function f(x) = x² + 3x − 1, x ∈ ℝ and the line l₁. The line l₁ passes through the point (2, 0) and is a tangent to the curve at the point (−1, −3). The line l₂ is perpendicular to l₁ and is also a tangent to the curve f(x). Find the co-ordinates of the point at which l₂ touches the curve.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50277,7 +50271,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q8-b-ii", topicId: "maths-5-1", conceptId: "p1-q8-b-ii",
     section: "C", questionRef: "2013 OL Paper 1 Q8(b)(ii)",
-    stem: "Let g(x) = x³ − 9x² + 24x − 20, where x ∈ ℝ. Part (i): find the co-ordinates of its local maximum and local minimum.",
+    stem: "Let g(x) = x³ − 9x² + 24x − 20, where x ∈ ℝ.",
     questionText: "Hence, draw a sketch of the function g.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50299,7 +50293,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q8-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q8-b-ii.png",
           "srcHash": "bcc994de40033f78c183e39e9c96ceea",
-          "alt": "The question as printed on the paper — Let g(x) = x³ − 9x² + 24x − 20, where x ∈ ℝ. Part (i): find the co-ordinates of its local maximum and local minimum. Hence, draw a sketch of the function g.",
+          "alt": "The question as printed on the paper — Let g(x) = x³ − 9x² + 24x − 20, where x ∈ ℝ. Hence, draw a sketch of the function g.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50320,7 +50314,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q8-c-i", topicId: "maths-5-1", conceptId: "p1-q8-c-i",
     section: "C", questionRef: "2013 OL Paper 1 Q8(c)(i)",
-    stem: "A stone is thrown vertically upwards. Its height s metres after t seconds is given by s = 5(4t − t²).",
+    stem: "A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²).",
     questionText: "Find the height of the stone after 1 second.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50344,7 +50338,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q8-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q8-c-i.png",
           "srcHash": "f38e47b47e541285859328d4d5651516",
-          "alt": "The question as printed on the paper — A stone is thrown vertically upwards. Its height s metres after t seconds is given by s = 5(4t − t²). Find the height of the stone after 1 second.",
+          "alt": "The question as printed on the paper — A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Find the height of the stone after 1 second.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50365,7 +50359,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q8-c-ii", topicId: "maths-5-2", conceptId: "p1-q8-c-ii",
     section: "C", questionRef: "2013 OL Paper 1 Q8(c)(ii)",
-    stem: "A stone is thrown vertically upwards. Its height s metres after t seconds is given by s = 5(4t − t²).",
+    stem: "A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²).",
     questionText: "Show that the stone momentarily stops two seconds after being thrown, and find its height at that time.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50392,7 +50386,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q8-c-ii.png",
           "srcHash": "cea78a13399159acb249c964bedf7961",
-          "alt": "The question as printed on the paper — A stone is thrown vertically upwards. Its height s metres after t seconds is given by s = 5(4t − t²). Show that the stone momentarily stops two seconds after being thrown, and find its height at that time.",
+          "alt": "The question as printed on the paper — A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Show that the stone momentarily stops two seconds after being thrown, and find its height at that… Full card prompt: A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Show that the stone momentarily stops two seconds after being thrown, and find its height at that time.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50413,7 +50407,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q8-c-iii", topicId: "maths-5-2", conceptId: "p1-q8-c-iii",
     section: "C", questionRef: "2013 OL Paper 1 Q8(c)(iii)",
-    stem: "A stone is thrown vertically upwards. Its height s metres after t seconds is given by s = 5(4t − t²).",
+    stem: "A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²).",
     questionText: "Show that the acceleration of the stone is constant.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50437,7 +50431,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q8-c-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q8-c-iii.png",
           "srcHash": "1ec020811b371db402d33a967f1d049f",
-          "alt": "The question as printed on the paper — A stone is thrown vertically upwards. Its height s metres after t seconds is given by s = 5(4t − t²). Show that the acceleration of the stone is constant.",
+          "alt": "The question as printed on the paper — A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Show that the acceleration of the stone is constant.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50640,8 +50634,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q2-b", topicId: "maths-1-3", conceptId: "p2-q2-b",
     section: "A", questionRef: "2013 OL Paper 2 Q2(b)",
-    stem: "An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. Part (a)(ii): list all possible outcomes of three successive spins.",
-    questionText: "A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2. Complete the table of required outcomes for winnings of €0, €1, €2 and €3.",
+    stem: "An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2.",
+    questionText: "Complete the following table:",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
     { id: "maths-2013-ol-p2-q2-b-solution-1", kind: "point", verbatim: "Note — Accept answers consistent with candidate’s answers listed in (a)(ii).", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -50666,7 +50660,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q2-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q2-b.png",
           "srcHash": "622ba1c8a0e07787e6054402a21047e2",
-          "alt": "The question as printed on the paper — An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. Part (a)(ii): list all possible outcomes of three successive spins. A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2. Complete the table of required outcomes for winnings of €0, €1, €2 and €3.",
+          "alt": "The question as printed on the paper — An unbiased circular spinner has a movable pointer and five equal sectors, two coloured green and three coloured red. A game consists of spinning the spinner 3 times. Each time the spinner stops on green the player wins €1; otherwise the player wins nothing. For example, if the outcome of one game is “green, red, green” the player wins €2. Complete the following table:",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50879,7 +50873,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q4-a", topicId: "maths-2-3", conceptId: "p2-q4-a",
     section: "A", questionRef: "2013 OL Paper 2 Q4(a)",
-    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA].",
+    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA].",
     questionText: "Find the equation of c₁.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -50905,7 +50899,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q4-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q4-a.png",
           "srcHash": "026076765b9323ae5256d50cd9525c7e",
-          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA]. Find the equation of c₁.",
+          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA]. Find the equation of c₁.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50926,7 +50920,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q4-b", topicId: "maths-2-3", conceptId: "p2-q4-b",
     section: "A", questionRef: "2013 OL Paper 2 Q4(b)",
-    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA].",
+    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA].",
     questionText: "Find the equation of c₂.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -50954,7 +50948,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q4-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q4-b.png",
           "srcHash": "9a754507093a04433a960417bff1a179",
-          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA]. Find the equation of c₂.",
+          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA]. Find the equation of c₂.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -50975,7 +50969,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q4-c", topicId: "maths-2-3", conceptId: "p2-q4-c",
     section: "A", questionRef: "2013 OL Paper 2 Q4(c)",
-    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA].",
+    stem: "The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA].",
     questionText: "The circle c₂ cuts the x-axis at the point P. Find the co-ordinates of P.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51002,7 +50996,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q4-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q4-c.png",
           "srcHash": "da22ccfc4e5451bbb3f45bd8013fbcf7",
-          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|; c₂ has a diameter of [OA]. The circle c₂ cuts the x-axis at the point P. Find the co-ordinates of P.",
+          "alt": "The question as printed on the paper — The point A has co-ordinates (8, 6) and O is the origin. The diagram shows two circles c₁ and c₂. c₁ has centre (0, 0) and radius |OA|. c₂ has a diameter of [OA]. The circle c₂ cuts the x-axis at the point P. Find the co-ordinates of P.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51221,7 +51215,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q6a-b", topicId: "maths-2-1", conceptId: "p2-q6a-b",
     section: "A", questionRef: "2013 OL Paper 2 Q6A(b)",
-    stem: "Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you.",
     questionText: "On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51246,7 +51239,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q6A-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q6A-b.png",
           "srcHash": "a57658c0415e774301f7cb99bfd62547",
-          "alt": "The question as printed on the paper — Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you. On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB.",
+          "alt": "The question as printed on the paper — On the same diagram, construct the image of the triangle ABC under the axial symmetry in AB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51267,7 +51260,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q6a-c", topicId: "maths-2-1", conceptId: "p2-q6a-c",
     section: "A", questionRef: "2013 OL Paper 2 Q6A(c)",
-    stem: "Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you. Part (b): construct the reflected triangle in AB.",
     questionText: "Justify the statement “AC′BC is a parallelogram” where C′ is the image of C under the axial symmetry in AB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51289,7 +51281,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q6A-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q6A-c.png",
           "srcHash": "9707da14a2fd2593647c38e019dc1e7e",
-          "alt": "The question as printed on the paper — Part (a): Construct the triangle ABC such that |AB| = 8 cm, |BC| = |AC| = 5 cm. The point A is given to you. Part (b): construct the reflected triangle in AB. Justify the statement “AC′BC is a parallelogram” where C′ is the image of C under the axial symmetry in AB.",
+          "alt": "The question as printed on the paper — Justify the statement “AC′BC is a parallelogram” where C′ is the image of C under the axial symmetry in AB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51356,8 +51348,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-a", topicId: "maths-1-6", conceptId: "p2-q7-a",
     section: "B", questionRef: "2013 OL Paper 2 Q7(a)",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
-    questionText: "Complete the back to back stem and leaf plot to show the marriage rate and death rate in Ireland during the period covered by the table.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
+    questionText: "Complete the back to back stem and leaf plot below to show the marriage rate and death rate in Ireland during the period covered in the table above.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 15,
     rows: [
     { id: "maths-2013-ol-p2-q7-a-solution-1", kind: "point", verbatim: "Low Partial Credit — A correct element of the plot entered.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -51386,7 +51378,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-a.png",
           "srcHash": "8a46989cc3e111cffd73dbae4ab65d5f",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Complete the back to back stem and leaf plot to show the marriage rate and death rate in Ireland during the period covered by the table.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Complete the back to back stem and leaf plot below to show the marriage rate and death rate in Ireland during the period covered in the table above.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51407,7 +51399,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-b", topicId: "maths-1-6", conceptId: "p2-q7-b",
     section: "B", questionRef: "2013 OL Paper 2 Q7(b)",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (a): complete the back to back stem and leaf plot.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "State one difference that can be observed between the distributions of the marriage rate and the death rate in your plot.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51430,7 +51422,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-b.png",
           "srcHash": "967262d975c77d8fe94bb242466a81e3",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (a): complete the back to back stem and leaf plot. State one difference that can be observed between the distributions of the marriage rate and the death rate in your plot.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. State one difference that can be observed between the distributions of the marriage rate and the death rate in your plot.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51451,7 +51443,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-c", topicId: "maths-1-6", conceptId: "p2-q7-c",
     section: "B", questionRef: "2013 OL Paper 2 Q7(c)",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "Find the median and interquartile range of the yearly marriage rates in Ireland from 1990 to 2010.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51479,7 +51471,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-c.png",
           "srcHash": "b3dd309c1727ff87d9c02d46f577e0bf",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Find the median and interquartile range of the yearly marriage rates in Ireland from 1990 to 2010.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Find the median and interquartile range of the yearly marriage rates in Ireland from 1990 to 2010.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51500,7 +51492,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-d-i", topicId: "maths-1-6", conceptId: "p2-q7-d-i",
     section: "B", questionRef: "2013 OL Paper 2 Q7(d)(i)",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "Find the mean of the death rate in Ireland from 1990 to 2010. Give your answer correct to one decimal place.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51529,7 +51521,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-d-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-d-i.png",
           "srcHash": "dd4ff2275d6d5c783e51e62ca45601c8",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Find the mean of the death rate in Ireland from 1990 to 2010. Give your answer correct to one decimal place.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Find the mean of the death rate in Ireland from 1990 to 2010. Give your answer correct to one decimal place.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51550,8 +51542,8 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-d-ii", topicId: "maths-1-6", conceptId: "p2-q7-d-ii",
     section: "B", questionRef: "2013 OL Paper 2 Q7(d)(ii)",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (d)(i): find the mean death rate correct to one decimal place.",
-    questionText: "The standard deviation of the death rates in the table is 10·3. List all of the death rates that are within 1 standard deviation of the mean.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. The standard deviation of the death rates in the table over is 10·3.",
+    questionText: "List all of the death rates that are within 1 standard deviation of the mean.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
     { id: "maths-2013-ol-p2-q7-d-ii-solution-1", kind: "point", verbatim: "Low Partial Credit — Finds one correct boundary.", marks: null, contextNote: "Each point is labelled with the part of the printed scheme it comes from. The original scheme reader provides the full solution, including diagrams, tables and graphs." },
@@ -51576,7 +51568,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-d-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-d-ii.png",
           "srcHash": "9a996cefb65e70435487e937a8422585",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (d)(i): find the mean death rate correct to one decimal place. The standard deviation of the death rates in the table is 10·3. List all of the death rates that are within 1 standard deviation of the mean.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. The standard deviation of the death rates in the table over is 10·3. List all of the death rates that are within 1 standard deviation of the mean.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51597,7 +51589,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-e", topicId: "maths-1-6", conceptId: "p2-q7-e",
     section: "B", questionRef: "2013 OL Paper 2 Q7(e)",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "In 2010, the number of children born in Ireland was 75 174. Use this number to estimate the total population of Ireland in 2010.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51622,7 +51614,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-e",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-e.png",
           "srcHash": "fe688cd5b057d60cac34d426d3fbdea6",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. In 2010, the number of children born in Ireland was 75 174. Use this number to estimate the total population of Ireland in 2010.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. In 2010, the number of children born in Ireland was 75 174. Use this number to estimate the total population of Ireland in 2010.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51643,7 +51635,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-f", topicId: "maths-1-6", conceptId: "p2-q7-f",
     section: "B", questionRef: "2013 OL Paper 2 Q7(f)",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (e): use 75 174 births in 2010 to estimate the total population.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "Use your answer to (e) to estimate the number of people who died in Ireland in 2010.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51669,7 +51661,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-f",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-f.png",
           "srcHash": "62dcfc2b5e0057eb52e247c730628fad",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Part (e): use 75 174 births in 2010 to estimate the total population. Use your answer to (e) to estimate the number of people who died in Ireland in 2010.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Use your answer to (e) to estimate the number of people who died in Ireland in 2010.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51690,7 +51682,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-g", topicId: "maths-1-6", conceptId: "p2-q7-g",
     section: "B", questionRef: "2013 OL Paper 2 Q7(g)",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "“More children were born in Ireland in 1990 than in 2000.” Give a reason, based on the data, why this statement is not necessarily true.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51713,7 +51705,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-g",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-g.png",
           "srcHash": "885e1716aec6880adce7ac2538ef4d6f",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. “More children were born in Ireland in 1990 than in 2000.” Give a reason, based on the data, why this statement is not necessarily true.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. “More children were born in Ireland in 1990 than in 2000.” Give a reason, based on the data, why this statement is not necessarily true.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51734,7 +51726,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-h", topicId: "maths-1-6", conceptId: "p2-q7-h",
     section: "B", questionRef: "2013 OL Paper 2 Q7(h)",
-    stem: "The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "Find the ratio, Birth rate : Death rate, for the two years 1990 and 2010. Based on your answers for the two years, what would you predict about the population of Ireland in future years? Give a reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51762,7 +51754,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-h",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-h.png",
           "srcHash": "06cb4f163f5886641553adbc2be1ace9",
-          "alt": "The question as printed on the paper — The table shows the rates of births, marriages and deaths in Ireland from 1990 to 2010, per 10 000 of the estimated population. Rows (year: births, marriages, deaths): 1990: 151, 51, 90; 1991: 150, 49, 89; 1992: 144, 47, 87; 1993: 138, 47, 90; 1994: 135, 46, 86; 1995: 135, 43, 90; 1996: 140, 45, 87; 1997: 144, 43, 86; 1998: 146, 45, 85; 1999: 144, 50, 87; 2000: 145, 51, 83; 2001: 150, 50, 79; 2002: 155, 52, 76; 2003: 155, 51, 73; 2004: 153, 52, 71; 2005: 148, 52, 68; 2006: 154, 52, 67; 2007: 163, 52, 64; 2008: 168, 50, 63; 2009: 167, 48, 63; 2010: 165, 46, 61. Find the ratio, Birth rate : Death rate, for the two years 1990 and 2010. Based on your answers for the two years, what would you predict about the population of Ireland in future years? Give a reason for your answer.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. Find the ratio, Birth rate : Death rate, for the two years 1990 and 2010. Based on your answers for the two years, what would you predict about the population of Ireland in future years? Give a reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },

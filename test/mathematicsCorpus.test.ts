@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 import foundation2010project2 from '../scripts/markbank/mathematics/reviews/2010-foundation-p2-project.json';
 import foundation2010p2 from '../scripts/markbank/mathematics/reviews/2010-foundation-p2.json';
 import foundation2010p1 from '../scripts/markbank/mathematics/reviews/2010-foundation-p1.json';
@@ -142,12 +142,20 @@ const liftedStem = (card: SecQuestionCard) => {
 // paper's own words the same way (scripts/markbank/authoring/lift_maths_wording_20261223.py). A
 // card its record lists carries exactly the stem the record gives, and its question picture's text
 // opens with that stem; the diagram, table or earlier result the retelling restated is in the picture.
+// 24 Dec 2026: the rest of a year's retold stems and question texts followed, one record per year
+// (lift_maths_wording_asks_20261224.py); a card in a later record carries that record's words.
+type WordingEntry = { id: string; stemAfter: string | null; askAfter?: string };
+const WORDING_RECORDS: { file: string; cards: WordingEntry[] }[] =
+  readdirSync(`${__dirname}/../scripts/markbank/authoring/reviews`)
+    .filter(f => /^maths-wording-(\d{4}-)?\d{8}\.json$/.test(f))
+    .sort((a, b) => a.slice(-13).localeCompare(b.slice(-13)) || a.localeCompare(b))
+    .map(file => ({ file, cards: JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authoring/reviews/${file}`, 'utf8')).cards }));
 const WORDED_STEMS: Map<string, string | undefined> = new Map(
-  (JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authoring/reviews/maths-wording-20261223.json`, 'utf8')).cards as
-    { id: string; stemAfter: string | null }[])
-    .map(c => [c.id, c.stemAfter || undefined]));
+  WORDING_RECORDS.flatMap(r => r.cards.map(c => [c.id, c.stemAfter || undefined] as [string, string | undefined])));
+const WORDED_ASKS: Map<string, string> = new Map(
+  WORDING_RECORDS.flatMap(r => r.cards.filter(c => c.askAfter !== undefined).map(c => [c.id, c.askAfter!] as [string, string])));
 const expectWordedStem = (card: SecQuestionCard) => {
-  expect(WORDED_STEMS.has(card.id), `${card.id} is in the 23 Dec 2026 stem record`).toBe(true);
+  expect(WORDED_STEMS.has(card.id), `${card.id} is in a Maths wording record`).toBe(true);
   const stem = WORDED_STEMS.get(card.id);
   expect(card.stem).toBe(stem);
   expect((card.questionFigure?.alt ?? '').startsWith(`The question as printed on the paper — ${stem ? `${stem} ` : ''}`),
@@ -1735,6 +1743,21 @@ describe('Maths stems lifted from the paper, 23 Dec 2026', () => {
     expect(listed).toHaveLength(WORDED_STEMS.size);
     for (const c of listed) expectWordedStem(c);
   });
+
+  it('gives every card a 24 Dec record lists the printed question text, and its picture text is the printed words', () => {
+    expect(WORDING_RECORDS.filter(r => r.file.endsWith('-20261224.json')).length).toBeGreaterThan(0);
+    const decks = [...HIGHER, ...ORDINARY, ...FOUNDATION];
+    const listed = decks.filter(c => WORDED_ASKS.has(c.id));
+    expect(listed).toHaveLength(WORDED_ASKS.size);
+    // build-deck.mjs takes the answer lines out of the text of a card that shows its printed question
+    for (const c of listed) {
+      const stem = WORDED_STEMS.get(c.id);
+      const ask = WORDED_ASKS.get(c.id)!;
+      expect(c.questionText, c.id).toBe(c.questionFigure ? ask.replace(/_{3,}/g, '').replace(/\s+/g, ' ').trim() : ask);
+      if (c.questionFigure) expect(c.questionFigure.alt, c.id)
+        .toBe(`The question as printed on the paper — ${stem ? `${stem} ` : ''}${WORDED_ASKS.get(c.id)}`);
+    }
+  });
 });
 
 describe('2013 Higher Project Maths Paper 1', () => {
@@ -1900,7 +1923,7 @@ describe('2013 Ordinary Project Maths Paper 1', () => {
         .toEqual(expect.arrayContaining(task.examTopicIds));
     }
     expect(card('5').questionFigure?.alt).toContain('(c)');
-    expect(card('3-b-ii-abcde').questionFigure?.alt).toContain('Mark five');
+    expect(card('3-b-ii-abcde').questionFigure?.alt).toContain('Mark 5 of the numbers in the table');
     expect(card('9-b').questionFigure?.alt).toContain('20 items');
   });
 });
