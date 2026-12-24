@@ -1,0 +1,267 @@
+{
+  "sitting": "2013 ol",
+  "reader": "Codex, full90-part source text review",
+  "reviewedParts": 90,
+  "reviewedTopics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "units": {
+    "Topic 8(ii) (a)": {
+      "rows": [
+        [
+          "The Discobolos or discus thrower",
+          10
+        ]
+      ],
+      "why": "The complete statue name is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 8(ii) (b)": {
+      "rows": [
+        [
+          "Myron",
+          10
+        ]
+      ],
+      "why": "The complete sculptor name is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 8(ii) (c)": {
+      "rows": [
+        [
+          "This belongs to the Early Classical period 480-450 BC.",
+          10
+        ]
+      ],
+      "why": "The complete period is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 8(iii) (a)": {
+      "rows": [
+        [
+          "This is a Karyatid.",
+          10
+        ]
+      ],
+      "why": "The complete sculpture name is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 8(iii) (b)": {
+      "rows": [
+        [
+          "It is from the south porch of the Erechtheion on the Athenian acropolis.",
+          10
+        ]
+      ],
+      "why": "The complete location is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 8(iii) (c)": {
+      "rows": [
+        [
+          "It belongs to the high classical period, the second half of the 5th century BC.",
+          10
+        ]
+      ],
+      "why": "The complete period is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 8(iv) (a)": {
+      "rows": [
+        [
+          "The Mourning Athena",
+          10
+        ]
+      ],
+      "why": "The complete sculpture name is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 10(i) (a)": {
+      "rows": [
+        [
+          "The Arch of Constantine",
+          10
+        ]
+      ],
+      "why": "The complete arch name is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 10(i) (b)": {
+      "rows": [
+        [
+          "Triumphal arches were built by Roman generals and emperors in order to commemorate their victories in battle, as permanent reminders of their greatness.",
+          10
+        ]
+      ],
+      "why": "The complete complete short factual purpose is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 10(ii) (a)": {
+      "rows": [
+        [
+          "The man is dressed in a Roman toga.",
+          5
+        ]
+      ],
+      "why": "The complete clothing identification is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 10(ii) (b)": {
+      "rows": [
+        [
+          "Because he is dressed in a toga, he is clearly a Roman citizen.",
+          10
+        ]
+      ],
+      "why": "The complete citizenship identification is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 10(iii) (a)": {
+      "rows": [
+        [
+          "This painting is in the Fourth Style",
+          10
+        ]
+      ],
+      "why": "The complete style name is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 10(iv) (b)": {
+      "rows": [
+        [
+          "Hadrian built the Pantheon.",
+          10
+        ]
+      ],
+      "why": "The complete emperor name is printed in bold with its mark; type weight is not a reason to leave a factual answer unclaimable."
+    },
+    "Topic 1(i) (b)": {
+      "rows": [
+        [
+          "The Boeotians constructed an engine which directed fire against the wooden fortifications and destroyed them. This led to the capture of the fortress.",
+          15
+        ]
+      ],
+      "why": "One complete short factual answer, with the whole printed total. The word Impression does not turn the concrete fact into a discursive essay."
+    },
+    "Topic 8(iv) (b)": {
+      "rows": [
+        [
+          "Relief sculpture is sculpture which is not free-standing, rather is stands out from its background, still attached.",
+          15
+        ]
+      ],
+      "why": "One complete short factual answer, with the whole printed total. The word Impression does not turn the concrete fact into a discursive essay."
+    },
+    "Topic 8(i) (a)": {
+      "rows": [
+        [
+          "The Stoa of Attalus",
+          10
+        ],
+        [
+          "situated in the Agora in Athens.",
+          5
+        ]
+      ],
+      "why": "Two asked factual answers, matching printed10+5 in the same bold line."
+    },
+    "Topic 7(ii) (a)": {
+      "rows": [
+        [
+          "Propertius asks his beloved to see him more often.",
+          5
+        ],
+        [
+          "He also asks Calvus and Catullus to let him write wonderful poetry so that his beloved may be really famous.",
+          5
+        ]
+      ],
+      "why": "Two asked requests with their recipients, two complete factual sentences and printed5+5."
+    },
+    "Topic 5(ii) (c)": {
+      "rows": [
+        [
+          "Here he was told that he would sleep with his mother and kill his father.",
+          10
+        ],
+        [
+          "As a result, he flees as far as he can from Corinth and arrives at Thebes where he solves the riddle of the Sphinx.",
+          10
+        ]
+      ],
+      "why": "Two asked facts, oracle and resulting action, with printed10+10. Earlier biographical setup remains unpriced context if needed."
+    },
+    "Topic 4(iv)": {
+      "reference": true,
+      "sourceConflict": "Unscored practice: the paper asks about Agrippina, wife of Claudius, but the marking scheme gives an answer about Agrippina, wife of Germanicus. The printed question and scheme are preserved; their mismatch prevents a reliable score.",
+      "why": "Original question physical page3 and scheme physical page10 rendered and viewed; the named women differ in print."
+    }
+  },
+  "contextDependencies": {
+    "1ii": {
+      "b": "a"
+    },
+    "1iii": {
+      "b": "a"
+    },
+    "6i": {
+      "b": "a"
+    },
+    "6ii": {
+      "b": "a"
+    },
+    "7ii": {
+      "b": "a"
+    },
+    "7iii": {
+      "c": "a"
+    },
+    "8i": {
+      "b": "a",
+      "c": "a"
+    },
+    "8ii": {
+      "b": "a",
+      "c": "a",
+      "d": [
+        "a",
+        "c"
+      ]
+    },
+    "8iii": {
+      "b": "a",
+      "c": "a",
+      "d": "a"
+    },
+    "8iv": {
+      "c": "a",
+      "d": "a"
+    },
+    "9i": {
+      "b": "a"
+    },
+    "9ii": {
+      "b": "a",
+      "c": [
+        "a",
+        "b"
+      ]
+    },
+    "10i": {
+      "c": "a"
+    },
+    "10iii": {
+      "b": "a"
+    }
+  },
+  "pending": [
+    "2(iv): paper asks Olympias/Roxane/Parmenio; scheme also includes an unrelated Bessus answer. Preserve the three printed choices and their actual source entries, omit only the extra Bessus paragraph after a source-boundary review.",
+    "8(i)(b): exact split5+8 and5+7 for two named architectural orders and their descriptions. Preserve factual identifications and published description allocations through a supported source contract; do not make all25 one checkbox or arbitrarily price descriptive sentences.",
+    "1(iv),2(iv),4(iv) are three-way choose-two questions at25+25 without within-response point weights. Need supported choice scoring with complete response guidance.",
+    "Question2(iv) retains GROUP1:Topics1to4 before the page marker. Extend local furniture pattern for printed Arabic1 as well as Roman numerals, only at the trailing page boundary.",
+    "8(i)(c) one short factual stoa-function answer remains claimable automatically;10(iii)(c) explanatory purpose paragraph remains whole-response reference.",
+    "All90 source questions and scheme entries read. Final photo contact sheet, source gates and component review still due."
+  ],
+  "viewedConflictPages": {
+    "paper": 3,
+    "scheme": 10
+  }
+}

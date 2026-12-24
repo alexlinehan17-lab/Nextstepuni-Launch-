@@ -1,0 +1,238 @@
+{
+  "sitting": "2014 ol",
+  "reader": "Codex, full 95-part source text review",
+  "reviewedParts": 95,
+  "reviewedTopics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "units": {
+    "Topic 8(ii) (a)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "Zeus",
+          "Poseidon"
+        ]
+      },
+      "why": "Either identification is explicitly accepted; one named god earns10."
+    },
+    "Topic 8(iii) (a)": {
+      "rows": [
+        [
+          "Relief sculpture is not free-standing. It is sculpture which is carved shallowly or deeply into stone. It is sculpture which is still attached to its source stone.",
+          15
+        ]
+      ],
+      "why": "One complete short factual definition, with One point of explanation15. Do not retain a mere reference because the guide says explanation."
+    },
+    "Topic 8(iii) (c)": {
+      "rows": [
+        [
+          "This shows the birth of Aphrodite, she rose out of the ocean and she is being helped onto shore by two handmaidens.",
+          10
+        ]
+      ],
+      "why": "One asked identification of the event, one short factual statement, One point of explanation10."
+    },
+    "Topic 8(iv) (a)": {
+      "rows": [
+        [
+          "The central figure is Laocoon",
+          10
+        ],
+        [
+          "he and his sons are being devoured by two sea-serpents. He had violated the Trojan Horse by throwing a spear at it and is now being punished by Poseidon and Athene.",
+          10
+        ]
+      ],
+      "why": "Two asked things, name and action; two separately stated complete factual answers under Two points10,10."
+    },
+    "Topic 10(ii) (b)": {
+      "rows": [
+        [
+          "Alexander the Great",
+          5
+        ],
+        [
+          "Darius, King of Persia.",
+          5
+        ]
+      ],
+      "why": "Two asked identities with printed5,5, not a single10-mark row."
+    },
+    "Topic 10(iv) (a)": {
+      "rows": [
+        [
+          "a - open-air swimming bath",
+          4
+        ],
+        [
+          "b – frigidarium",
+          4
+        ],
+        [
+          "c – plunge baths",
+          4
+        ],
+        [
+          "d – tepidarium",
+          4
+        ],
+        [
+          "j – latrines.",
+          4
+        ]
+      ],
+      "why": "Five labelled features, five printed4-mark awards."
+    },
+    "Topic 1(i) (b)": {
+      "reference": true,
+      "why": "The question asks for the student’s opinion and explanation. The short scheme answer is indicative, not a factual10-mark checklist row. Preserve whole-total self-assessment."
+    },
+    "Topic 2(i) (b)": {
+      "rows": [
+        [
+          "After the city was captured, many citizens were slaughtered, 30,000 of them were then rounded up and enslaved.",
+          10
+        ],
+        [
+          "The city was razed to the ground (apart from the house of Pindar and some holy sites).",
+          10
+        ]
+      ],
+      "why": "Two asked factual outcomes, city and inhabitants, two printed 10-mark points; retain complete source sentences."
+    },
+    "Topic 4(iv) (b)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "Tiberius offered a public loan of a million gold pieces free of interest for 3 years to relieve an economic crisis.",
+          "He also paid for the rebuilding of houses on the Caelian Hill, which had been destroyed by fire.",
+          "After one victory he gave the people a dinner at a thousand tables and 30 sesterces to each man."
+        ]
+      },
+      "why": "Question asks one example; scheme supplies three factual examples under one 10-mark award."
+    },
+    "Topic 6(ii) (c)": {
+      "rows": [
+        [
+          "She gives him help in building a boat to transport him away and she offers him advice about the dangers of the sea.",
+          15
+        ]
+      ],
+      "why": "One asked factual act of help; complete short statement, printed One developed point15."
+    },
+    "Topic 9(iii) (b)": {
+      "rows": [
+        [
+          "Justice is defined by a state that has its three classes who each do their own jobs in their defined areas and mind their own business, not interfering in each other’s roles.",
+          10
+        ]
+      ],
+      "why": "One asked factual definition as Socrates gives it; one short complete source definition and explicit One point10."
+    },
+    "Topic 9(iii) (a)": {
+      "rows": [
+        [
+          "wisdom is found in the ruling class",
+          10
+        ],
+        [
+          "courage belongs to the soldiers or the auxiliaries",
+          10
+        ],
+        [
+          "self-discipline is not found in any one class but in the way the classes relate to one another so that the wiser section rules and the others agree to being ruled.",
+          10
+        ]
+      ],
+      "why": "Three named qualities with their separate factual locations, priced by Three points10,10,10. The next part separately asks the fourth quality, justice."
+    },
+    "Topic 1(ii)": {
+      "reference": true,
+      "sourceConflict": "Unscored practice: the paper asks for two of Alcibiades, Brasidas and Nicias, but the marking scheme gives answers for Alcibiades, Cleon and Agis. The printed question and scheme are preserved; their mismatch prevents a reliable score.",
+      "why": "Both original printed pages visually inspected: paper physical2, scheme physical4. Names genuinely conflict; do not substitute or invent missing answers."
+    }
+  },
+  "pending": [
+    "10(i)(d): three clearly delimited factual differences, anytwo at8,7; needs local perOptionSteps support. Options: there was no sanitation or cooking facilities / access was from outside staircases / there was no heating or electricity.",
+    "10(iii)(a): PhotographI only; (b),(c) PhotographJ only. Shared lead namesboth in one sentence, so explicit photoLetters override and stemLead empty are needed after verifying the cuts.",
+    "10(iv)(b): reader retains encoded blank-page footer %ODQN3DJH after(30). Inspect source font and page boundary, then remove only actual blank-page furniture.",
+    "Closing allocations on2014 schemes are at the head with final baretotal atfoot, outside current later-closing-line format; preserve original order and settle source-scoring route.",
+    "2(iii): genuine choose-two of three, 13+12 per response,25 each,50 total. Requires the shared choice scoring contract.",
+    "7(ii)(b): preserve the complete unborn-child relation and printed either/or in one source row. Do not present Augustus or Mark Antony themselves as the answer.",
+    "All95 questions and scheme entries read. Contact sheets and final generated-card context/scoring verification still due."
+  ],
+  "contextDependencies": {
+    "8iv": {
+      "c": "b"
+    },
+    "10ii": {
+      "b": "a",
+      "c": "a",
+      "d": "a"
+    },
+    "1iv": {
+      "b": "a"
+    },
+    "2iv": {
+      "b": "a"
+    },
+    "3iii": {
+      "b": "a"
+    },
+    "5i": {
+      "b": "a"
+    },
+    "5ii": {
+      "b": "a",
+      "c": "a"
+    },
+    "5iii": {
+      "b": "a",
+      "c": "a"
+    },
+    "6i": {
+      "b": "a"
+    },
+    "6iii": {
+      "b": "a"
+    },
+    "6iv": {
+      "b": "a",
+      "c": "a"
+    },
+    "7i": {
+      "b": "a"
+    },
+    "7ii": {
+      "b": "a"
+    },
+    "7iii": {
+      "b": "a"
+    },
+    "7iv": {
+      "b": "a"
+    },
+    "9i": {
+      "b": "a"
+    },
+    "9iii": {
+      "c": "b"
+    }
+  },
+  "resolvedReaderFaults": [
+    "Viewed physical scheme page23: the encoded Blank Page was furniture. Last answer now stops on page22. All first267 cards remain exactly unchanged."
+  ]
+}

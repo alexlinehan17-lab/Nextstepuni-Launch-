@@ -1,0 +1,11 @@
+{
+  "fixtureSha256": "77fd3b0f195e88543ff5887d2fee43f74dc4df37be83e6943d33afdda4ecdb33",
+  "readOnlyCoordinatorHead": "81f6c9774b0d",
+  "candidates": 27,
+  "metadataDifferences": [],
+  "guidanceNotPresent": [],
+  "applied": false,
+  "releaseReady": false,
+  "archPreservesMetadataAndCompleteGuidance": true,
+  "candidatesIncludingArch": 28
+}

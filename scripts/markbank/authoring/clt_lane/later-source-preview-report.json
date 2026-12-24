@@ -1,0 +1,252 @@
+[
+  {
+    "sitting": "2018-hl",
+    "expected": 78,
+    "drafted": 78,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2018-ol",
+    "expected": 101,
+    "drafted": 101,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2017-hl",
+    "expected": 89,
+    "drafted": 89,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2017-ol",
+    "expected": 100,
+    "drafted": 100,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2016-hl",
+    "expected": 83,
+    "drafted": 83,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "2016 HL8(ii)(d): era5 plus two factual reasons5,5 requires mixed scoring; inspect source before finalizing.",
+      "Inspect raw PDF page boundaries and draw/view every Paper X cut before acceptance.",
+      "Independent second Topic Atlas reading needed after first filing."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2016-ol",
+    "expected": 94,
+    "drafted": 94,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "3(iii) needs shared50 paper total split17/17/16 from scheme; see review-2016-ol-open-parts.json.",
+      "6(i)(a): scheme page14 prints Oedipus in opening sentence although paper and the rest of the answer name Odysseus. Preserve source, add a student-facing source note.",
+      "7(iv)(b): paper asks Summarise your chosen poem; scheme page17 refers to explaining enjoyment. Preserve source, clarify the difference on the answer side.",
+      "10(iv)(a): scheme page22 explicitly prices Achilles4, Diomedes3, Odysseus3, plus explanation10. Needs mixed factual rows and a10-mark explanation allocation with its unpriced example.",
+      "Inspect raw page boundaries and draw/view Paper X cuts; independent second filing remains required."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2015-hl",
+    "expected": 80,
+    "drafted": 80,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "8(i)(a): actual printed conflict. Rendered schemephysical page15 (printed13), viewed codex-review/2015-hl-page15.png. Parthenon8, Acropolis2, Athens3 totals13, but paper and scheme total10. Do not invent5; use existing source-conflict reference treatment with visible note.",
+      "8(i)(c): Pentelic marble3 plus EITHER marble roof tiles2 OR limestone foundation2. Needs mixedfixed-plus-choice scoring, explicit phrase instead of the other2.",
+      "10(iii)(a): Battle of Issus5, Alexander5, King Darius5 with trailing of Persia after lastprice; allthree must be claimable, preserve trailing context.",
+      "10(iv)(c): paper asksone difference; scheme asks Two points5,5. Keep source and clarify instruction difference; do not silently make a two-difference question.",
+      "3(i)(a): opening parenthesis belongs to the Impression guide but reader leaves it at end of answer. Check raw font runs and move it with its guide.",
+      "Many2015 extracted apostrophes are U+201F; inspect actual glyphs before normalizing anything.",
+      "Source boundaries and contact sheet review remain; first filing complete."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2015-ol",
+    "expected": 104,
+    "drafted": 104,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "10(i)(c): two of five named entertainments with ordered 8,7. Extend local ledger anyN perOptionSteps before writing; options animal shows / beast hunts / gladiatorial combats / trials and punishments of criminals / naval battles.",
+      "10(ii)(b): two of three named Hercules attributes with ordered 8,7: lion skin on his head and shoulders / a club / golden apples. Local anyN perOptionSteps needed.",
+      "Fix opening-parenthesis font split in reader, then ensure 8(iii)(b) and (c) no longer end with a stray opening parenthesis.",
+      "Check raw PDF for source repeated words in 5(ii)(c): sword as if to sword as if. Preserve actual printed words.",
+      "Visual review of photo cuts and representative scheme boundary pages still needed."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2014-hl",
+    "expected": 90,
+    "drafted": 90,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "9(i)(a): false marks mismatch. Guide says Wealth effect 13, Poverty effect 12; body closes with total 25, same as paper. Reader currently reports scheme12. Correct local source-total handling, not marksDiffer. Reference must retain maximum20 when potter omitted.",
+      "1(iv)(a): guide prints Three developed points (10,10,10) but paper/body total35. 1(iv)(b): Two reasons (10,10) but paper15. Verify actual PDF glyphs before applying source-conflict unscored practice notes; never invent replacement allocations.",
+      "7(i)(b): reader gives Two points (87.) for total15. Verify glyphs: may be missing printed punctuation or a source typo.",
+      "10(i)(c): explicit Description10 + Original purpose5. Mixed reference description allocation and factual 5-mark purpose require local structured-row support.",
+      "10(iii)(b): retain always-at-a-frequented-spot qualifier with the alternatives.",
+      "Preserve caps/conditions: 2(iii)(a) max20 for Siwah only; 6(i)(a) latter-part-epic example for full marks; 7(iii)(a) max24 if collapsing centre omitted; 10(iv)(c) max20 if four brightly coloured Trojans omitted.",
+      "Verify all photo cuts and representative scheme boundaries."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2014-ol",
+    "expected": 95,
+    "drafted": 95,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "10(i)(d): three clearly delimited factual differences, anytwo at8,7; needs local perOptionSteps support. Options: there was no sanitation or cooking facilities / access was from outside staircases / there was no heating or electricity.",
+      "10(iii)(a): PhotographI only; (b),(c) PhotographJ only. Shared lead namesboth in one sentence, so explicit photoLetters override and stemLead empty are needed after verifying the cuts.",
+      "10(iv)(b): reader retains encoded blank-page footer %ODQN3DJH after(30). Inspect source font and page boundary, then remove only actual blank-page furniture.",
+      "Closing allocations on2014 schemes are at the head with final baretotal atfoot, outside current later-closing-line format; preserve original order and settle source-scoring route.",
+      "2(iii): genuine choose-two of three, 13+12 per response,25 each,50 total. Requires the shared choice scoring contract.",
+      "7(ii)(b): preserve the complete unborn-child relation and printed either/or in one source row. Do not present Augustus or Mark Antony themselves as the answer.",
+      "All95 questions and scheme entries read. Contact sheets and final generated-card context/scoring verification still due."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2013-hl",
+    "expected": 86,
+    "drafted": 86,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "1(iv)(a): paper40, each named character has its own10+10 and total20. Reader falsely reports20 as whole-card total. Preserve two complete responses with20 each, not marksDiffer or40 duplicated.",
+      "8(iii)(a): guide One point10 plus A goddess4 partial. Body exact Aphrodite/sea/two nymphs answer totals10. Reader falsely reports4. Need full factual answer10 with explicitly printed partial-credit answer A goddess4, source-gated existing partial choice contract; no source-conflict note.",
+      "10(ii)(b): whole hypocaust description10 with explicit name-only hypocaust3. Preserve full and partial answer contracts without turning the remainder into an invented7-mark row.",
+      "3(ii): opening parenthesis regular weight, following17+17+16 guide bold; same font-boundary fault as2015. Repair punctuation ownership from source, then retain50 split.",
+      "5(i): named funny30/serious20 criteria, two points on each, exact text. Do not invent15+15 or10+10; route named criteria through approved shared scoring contract.",
+      "2013 allocations mostly at head with bare total at foot, sometimes plus notation, with source caps inside guide. Need supported source form, never rearrange into a closing footer.",
+      "Preserve all published caps:2(i)(a)max17without Theban gates;2(iii)(a)max7without epigonoi;5(iii)max40Medeaonly;5(iv)(b)max17without prediction;6(iv)max45voyageonly;7(i)(a)max30without bleakness;10(iv)(a)max10without names.",
+      "10(iii)(b): question is Roman portraits generally and source explicitly allows Philip. Exclude Greek Pericles PhotographH; use only the second shared lead/PhotographI if keeping a picture.",
+      "Questions1(i)(b),1(ii),1(iv)(a) have unusually long complete scheme entries; verify no source truncation or irrelevant page material.",
+      "Inspect photo contact sheet and final card boundaries; no authored additions yet."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2013-ol",
+    "expected": 90,
+    "drafted": 90,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "2(iv): paper asks Olympias/Roxane/Parmenio; scheme also includes an unrelated Bessus answer. Preserve the three printed choices and their actual source entries, omit only the extra Bessus paragraph after a source-boundary review.",
+      "8(i)(b): exact split5+8 and5+7 for two named architectural orders and their descriptions. Preserve factual identifications and published description allocations through a supported source contract; do not make all25 one checkbox or arbitrarily price descriptive sentences.",
+      "1(iv),2(iv),4(iv) are three-way choose-two questions at25+25 without within-response point weights. Need supported choice scoring with complete response guidance.",
+      "Question2(iv) retains GROUP1:Topics1to4 before the page marker. Extend local furniture pattern for printed Arabic1 as well as Roman numerals, only at the trailing page boundary.",
+      "8(i)(c) one short factual stoa-function answer remains claimable automatically;10(iii)(c) explanatory purpose paragraph remains whole-response reference.",
+      "All90 source questions and scheme entries read. Final photo contact sheet, source gates and component review still due."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2012-hl",
+    "expected": 82,
+    "drafted": 82,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "1(i)(a):40 total, separate Cleon and Diodotus responses20each, with10+10 inside each. Preserve both layers of printed allocation.",
+      "2(i)(b): scheme prints only Three developed points10,10,10, with total30 printed in paper. Do not invent a30marks heading in its original guidance. Source gate must bind the existing paper total.",
+      "5(i)(a): exact named allocations5 immediate danger,5 politicians,15 impression poets influence. Preserve the named contract; no invented per-sentence split.",
+      "8(i)(c): exact7forperiod plus threefeatures5,4,4. Period is a fact; features are a developed response. Requires mixed source contract.",
+      "8(ii)(a): paper asks designerANDperiod but scheme explicitly allows either full10:LibonofElis10,EarlyClassical10,Classical7. Preserve its partial alternative and visible either rule; no invented5+5.",
+      "2012 guidance puts marks and comma-separated allocations at head with intervening directions/qualifiers; cannot be rewritten into2011 short heading to fit shared predicate.",
+      "Check possible printed typos visually before any glyph repair:1(iv)(a)lo9nger;2(iii)(b)the destruction the destruction;10(i)(b)rally splendid. Keep actual printed mistakes.",
+      "Context/photo review:10(iii)(b) asks two OTHER portraits, so do not attach PhotographG as its required answer image. Use explicit emptyphotoLetters and stemLead if appropriate; the question stands alone.",
+      "Photo cuts and final card boundaries still require visual acceptance."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2012-ol",
+    "expected": 91,
+    "drafted": 91,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "4(ii)(a): scheme50 is explicitly for(a)+(b) combined. Paper40/10 and scheme(b)10 agree; this is a shared total, not a genuine paper/scheme conflict. Implement a source-reviewed combined-total ledger contract, retaining the original50 line and printed40/10 allocation.",
+      "8(ii)(b): Early Archaic earns10; Archaic earns7. Use the existing optionMarks/optionOf partial-alternative contract through the local reader; do not score both or discard the partial answer.",
+      "1(iv) and3(iii): one printed choose-two question, responses25each with13+12 inside each. Preserve both layers and the student choice.",
+      "7(i)(b),9(i)(b),2(iv)(b),2(i)(b),9(i)(a),9(iii)(a)/(b) have only generic assessment directions or allocation lines. Never invent missing answer examples. Check the existing source-only guidance route and content gate.",
+      "9(i)(b) prints15marks(5,5,5,) with a trailing comma. Preserve the exact source punctuation when determining a supported allocation route.",
+      "7(iii) contains a stray(a) under an undivided printed question; visually inspect before stripLead.",
+      "Preserve caps:10(ii)(c) maximum20 if the continuous style is not addressed;7(iii) and7(iv) maximum35 if either required element is omitted.",
+      "7(ii)(b) is a32-word narrative about Orpheus’s death; keep complete rather than treating separate sentences as separately priced answers.",
+      "All PaperX cuts viewed and accepted. Final cards still require current-design phone/laptop/light/dark review."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2010-hl",
+    "expected": 49,
+    "drafted": 49,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "2(ii): named15preparations/25battle/10consequences. Use the supported whole-response published allocations with the full source; do not price its examples.",
+      "2(iv)(b)/(c),3(ii)(a),5(iii)(b),8(i)(c)/(d),8(ii)(c) have printed splits. Validate each original2010heading through the existing allocation predicate.",
+      "8(iii)(d): period5, genericClassical3, plus reasons8+7. Preserve the mixed full/partial identification and developed-response allocation; no invented flat20checkbox.",
+      "8(iv)(b): named description15/whyunusual10 with explicit overlap marked inclusively. Needs the supported named-criterion route with its full original guidance.",
+      "Keep caps:6(i)35maximumwithoutmaids;8(i)(c)deduct5ifappropriatenessofsceneomitted.",
+      "7(ii)(a) gives only generic narrative guidance; retain it as guidance, never invent a model story."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2010-ol",
+    "expected": 69,
+    "drafted": 69,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "1(iv) is choose2of3, each25with13+12;4(iv) is choose2of3, each25whole. Preserve the printed choice contract, never split into three mandatory cards.",
+      "3(iv) whole50 is explicitly divided among named criteria lover25/friend15/brother10. Parser mistakes the first25for the total. Named-criterion source route required; not a genuine paper/scheme conflict.",
+      "8(iv)(b) is period5 plus reasons15(8,7), a mixed factual and developed-response contract.",
+      "10(ii)(d) prices variety15/depth10, with those words split between type weights. Preserve both named criteria and the full source."
+    ],
+    "releaseReady": false
+  },
+  {
+    "sitting": "2011-hl",
+    "expected": 50,
+    "drafted": 50,
+    "flags": [],
+    "readerProblems": [],
+    "unresolvedSourceReview": [
+      "All developed-response allocations must use their exact2011heading, retaining full guidance and printed requirements.4(ii) has five10allocations at the head, outside the existing opening-heading2–4guard; ask shared owner for that exact supported form.",
+      "6(iii) gives12,12,12,14 plus(4+3/4+3)and permits accumulated minor points. Retained#519source proposal uses the four top-level allocations; explicitly settle the nested/alternative rule before release.",
+      "8(iii)(d) gives three5point assessments of period features; do not price every indicative feature separately.",
+      "9(ii) gives assessment guidance without model opinion examples. Retain the honest criterion and its17,17,16allocation; never invent an opinion of Plato.",
+      "Original#519retained evidence remains useful for exact question/scheme crops and source proposals; its closure preserved all files. Some current local source proposals are already available from the prior28-card release; the rest remain on branch952e182e7967.",
+      "8(iv)(a): inspect the current component with the original inline(3) retained in the full identification. It must remain clear that the complete answer is5 and the two partials are3and2; no source wording may be silently altered."
+    ],
+    "releaseReady": false
+  }
+]

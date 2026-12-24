@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "id": "clas-2016-ol-t6ia",
+      "disclosure": "The paper asks about Odysseus. The marking scheme’s opening sentence says “Poseidon is an enemy of Oedipus”; the rest of the answer refers to Odysseus.",
+      "sourceQuotesVerified": true,
+      "untracedQuotesRejected": true,
+      "questionGuidanceMetadataAndScoringUnchanged": true
+    },
+    {
+      "id": "clas-2015-hl-t10ivc",
+      "disclosure": "The paper asks you to “Describe one difference”; the marking scheme prints “Two points (5,5) (10 marks)”.",
+      "sourceQuotesVerified": true,
+      "untracedQuotesRejected": true,
+      "questionGuidanceMetadataAndScoringUnchanged": true
+    }
+  ],
+  "firstBatchCardsExactlyUnchanged": 267,
+  "authoredWritten": false,
+  "visualAccepted": false,
+  "releaseReady": false
+}

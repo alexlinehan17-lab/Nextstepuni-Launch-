@@ -1,0 +1,17 @@
+{
+  "reader": "Codex independent review agent",
+  "filing": {
+    "clas-2018-hl-t7i": "power-and-identity",
+    "clas-2018-hl-t10iic": "power-and-identity",
+    "clas-2018-hl-t10iid": "power-and-identity",
+    "clas-2018-hl-t10iva": "art-and-material-culture",
+    "clas-2018-hl-t10ivb": "art-and-material-culture"
+  },
+  "reasons": {
+    "clas-2018-hl-t7i": "Discusses an Augustan writer’s representation of nature and rural life, without specifying a heroic episode or a myth to retell.",
+    "clas-2018-hl-t10iic": "Analyses the relief on the Arch of Titus, a Roman commemorative arch explicitly covered by this heading.",
+    "clas-2018-hl-t10iid": "Analyses perspective in the Arch of Titus relief, within the study of Roman commemorative arches.",
+    "clas-2018-hl-t10iva": "Asks for the stylistic classification of a wall painting, rather than its myth or a building’s function.",
+    "clas-2018-hl-t10ivb": "Asks about the formal features of a Roman painting style."
+  }
+}

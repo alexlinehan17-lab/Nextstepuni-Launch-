@@ -1,0 +1,173 @@
+{
+  "sitting": "2015 ol",
+  "reader": "Codex, full 104-part source text review",
+  "reviewedParts": 104,
+  "reviewedTopics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "units": {
+    "Topic 6(ii) (a)": {
+      "rows": [
+        [
+          "The Sirens are mermaid type creatures who sang beautifully on a rocky shore, luring unsuspecting sailors to their deaths.",
+          15
+        ]
+      ],
+      "why": "One asked definition and its danger, one short factual statement (19 words), with One point of explanation (15 marks)."
+    },
+    "Topic 7(i) (a)": {
+      "ordered": {
+        "notation": "8 + 7",
+        "rows": [
+          "Cacus steals four bulls and four heifers from Hercules as he is returning with the herd of cattle after killing Geryon.",
+          "Cacus drags them backwards by their tails to his cave so that the hoof prints look as if they were leaving there rather than going there."
+        ]
+      },
+      "why": "Two asked facts, the crime and its concealment. The scheme states each in a separate sentence and prints Two points (8,7). It assigns neither answer a specific 8."
+    },
+    "Topic 7(i) (b)": {
+      "rows": [
+        [
+          "Hercules discovers the crime when the herd is on the move, they low and in reply, one of the stolen heifers lows back, giving away the location of the stolen cattle.",
+          10
+        ]
+      ],
+      "why": "One asked fact, how the cattle are discovered, one complete 31-word statement under One point (10). Whole answer retained."
+    },
+    "Topic 8(i) (a)": {
+      "rows": [
+        [
+          "The Erechtheion",
+          5
+        ],
+        [
+          "on the Athenian Acropolis.",
+          5
+        ]
+      ],
+      "why": "Name and location each priced 5 in the scheme. Stray opening parenthesis belongs to the following total and requires the reader fix."
+    },
+    "Topic 8(iii) (a)": {
+      "rows": [
+        [
+          "The figures are a Lapith",
+          5
+        ],
+        [
+          "and a Centaur.",
+          5
+        ]
+      ],
+      "why": "Each figure explicitly priced 5. Stray opening parenthesis belongs to the total."
+    },
+    "Topic 10(ii) (d)": {
+      "marksDiffer": true,
+      "why": "Paper prints 10; scheme prints One developed point (15 marks). Keep the paper total 10 and expose the difference; other parts make this a 50-mark question on the paper."
+    },
+    "Topic 10(iii) (c)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "uniforms",
+          "weaponry",
+          "shields",
+          "standards",
+          "battle formations",
+          "siege equipment",
+          "helmets",
+          "building processes",
+          "details of camps and forts",
+          "uniforms/weaponry/armour of the Dacians"
+        ]
+      },
+      "why": "Scheme explicitly says Any of the following will do and One piece of information (10), followed by ten semicolon-delimited options."
+    },
+    "Topic 10(iv) (c)": {
+      "anyN": {
+        "claimMax": 1,
+        "perOption": 10,
+        "options": [
+          "the garden room of a Roman house",
+          "dining rooms",
+          "along corridors."
+        ]
+      },
+      "why": "Question asks location. Scheme states three accepted locations and One point (10). The optical-illusion explanation is context for the garden room, not a separately priced answer."
+    }
+  },
+  "contextDependencies": {
+    "1iv": {
+      "b": "a"
+    },
+    "2ii": {
+      "c": "b"
+    },
+    "2iv": {
+      "b": "a",
+      "c": "a"
+    },
+    "3i": {
+      "b": "a"
+    },
+    "5i": {
+      "b": "a"
+    },
+    "5ii": {
+      "b": "a",
+      "c": "a"
+    },
+    "5iii": {
+      "b": "a"
+    },
+    "5iv": {
+      "b": "a"
+    },
+    "6i": {
+      "b": "a",
+      "c": "a"
+    },
+    "6ii": {
+      "b": "a",
+      "c": "a"
+    },
+    "7i": {
+      "d": "a"
+    },
+    "7ii": {
+      "b": "a"
+    },
+    "8iv": {
+      "e": "d"
+    },
+    "9i": {
+      "b": "a"
+    },
+    "9iv": {
+      "b": "a"
+    }
+  },
+  "pending": [
+    "10(i)(c): two of five named entertainments with ordered 8,7. Extend local ledger anyN perOptionSteps before writing; options animal shows / beast hunts / gladiatorial combats / trials and punishments of criminals / naval battles.",
+    "10(ii)(b): two of three named Hercules attributes with ordered 8,7: lion skin on his head and shoulders / a club / golden apples. Local anyN perOptionSteps needed.",
+    "Fix opening-parenthesis font split in reader, then ensure 8(iii)(b) and (c) no longer end with a stray opening parenthesis.",
+    "Check raw PDF for source repeated words in 5(ii)(c): sword as if to sword as if. Preserve actual printed words.",
+    "Visual review of photo cuts and representative scheme boundary pages still needed."
+  ],
+  "visualSourceChecks": [
+    "Viewed 2015-ol-t8ia-p15.png: both inline5 awards and complete (10 marks) footer confirmed. Opening parenthesis belongs to total.",
+    "Viewed 2015-ol-t5iic-p11.png: repeated sword as if to is in print. Preserve it exactly; no silent editorial correction."
+  ],
+  "resolvedReaderFaults": [
+    "Opening parenthesis is kept with its bold marks line; Phidias and the preceding factual answer no longer retain a stray bracket. All first267 cards remain exactly unchanged."
+  ]
+}

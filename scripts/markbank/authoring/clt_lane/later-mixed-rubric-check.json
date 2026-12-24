@@ -1,0 +1,13 @@
+{
+  "candidates": 8,
+  "tariffsReconcile": 8,
+  "choiceContractsChecked": 0,
+  "mixedContractsChecked": 8,
+  "questionSpecificGuidanceTraced": true,
+  "sourceFailures": [],
+  "namedAppendixCells": "Separate exact PDF-cell evidence; anchor-table representation remains pending.",
+  "sourceGateAccepted": false,
+  "authoredWritten": false,
+  "visualAccepted": false,
+  "releaseReady": false
+}

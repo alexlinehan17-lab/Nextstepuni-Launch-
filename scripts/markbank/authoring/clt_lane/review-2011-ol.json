@@ -1,0 +1,97 @@
+{
+  "sitting": "2011 ol",
+  "reader": "Codex, full91-part question text review only",
+  "reviewedParts": 91,
+  "answersReviewed": 0,
+  "reviewedTopics": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "units": {},
+  "contextDependencies": {
+    "1iv": {
+      "b": "a"
+    },
+    "2i": {
+      "b": "a"
+    },
+    "2ii": {
+      "b": "a"
+    },
+    "3i": {
+      "b": "a"
+    },
+    "3iii": {
+      "b": "a"
+    },
+    "3iv": {
+      "b": "a"
+    },
+    "5iii": {
+      "b": "a"
+    },
+    "5iv": {
+      "b": "a",
+      "c": "a"
+    },
+    "6ii": {
+      "c": "b"
+    },
+    "6iii": {
+      "b": "a",
+      "c": "a"
+    },
+    "6iv": {
+      "b": "a",
+      "c": "a"
+    },
+    "7ii": {
+      "b": "a"
+    },
+    "7iii": {
+      "b": "a"
+    },
+    "7iv": {
+      "b": "a"
+    },
+    "8i": {
+      "b": "a",
+      "c": "a",
+      "d": "a"
+    },
+    "8iii": {
+      "b": "a",
+      "c": "a",
+      "d": "a",
+      "e": "a"
+    },
+    "8iv": {
+      "b": "a",
+      "c": "a",
+      "d": "a"
+    },
+    "9i": {
+      "b": "a"
+    },
+    "10i": {
+      "b": "a",
+      "c": "a"
+    }
+  },
+  "pending": [
+    "Correct marking scheme still unavailable locally: corpus markingschemes/2011/LC008GLP000EV.pdf is the question paper. Saved SEC catalogue lists a marking-scheme file; no-scheme wording is not justified. Coordinator alone handles authorised retrieval.",
+    "Question text and dependencies read for all91parts; answer and scoring review cannot start until the correct scheme is supplied. No card may be authored from the misfiled PDF."
+  ],
+  "visualSourceChecks": [
+    "Viewed all eight Paper X figures in 2011-ol-cuts-reviewed-reader.png; cuts include each full figure and exclude page furniture.",
+    "10(iv)(c) retains Photograph H and its printed shared lead because other excludes that pictured painting."
+  ]
+}

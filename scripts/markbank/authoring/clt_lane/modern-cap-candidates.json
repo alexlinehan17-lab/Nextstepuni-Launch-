@@ -1,0 +1,297 @@
+[
+  {
+    "id": "clas-2025-hl-q7a",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-2-1",
+    "conceptId": "strategies-alexander-great-used-expand-his",
+    "questionRef": "2025 HL Q7(a)",
+    "questionText": "Explain three strategies that Alexander the Great used to expand his empire. In your answer refer to political and military strategy.",
+    "totalMarks": 20,
+    "kind": "rubric",
+    "coversAsks": 1,
+    "rubric": {
+      "system": "language-points",
+      "count": 3,
+      "taskRequirements": [
+        "Any three strategies for full marks, based on quality of explanation of what strategy was\nand why it was strategic/ important. A least one example of each type of strategy, not\nnecessarily distinct/separate as link between military and political may also be address in a\nsingle strategy. (20 marks: 7+7+6, in any order)\n1 – 6 or 7 marks for each strategy based on quality of explanation\n6 or 7 marks: full, very good explanation of what strategy was and why it was\nstrategic/important\n4 marks: partial, good explanation of what strategy was or why it was strategic/important\n2 marks: basic, at least one accurate point\n**if military or political is not addressed, 14 marks max"
+      ],
+      "groups": [
+        {
+          "id": "response-1",
+          "label": "Strategy 1",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-1-quality",
+              "label": "Strategy 1",
+              "maxMarks": 7,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-2",
+          "label": "Strategy 2",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-2-quality",
+              "label": "Strategy 2",
+              "maxMarks": 7,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-3",
+          "label": "Strategy 3",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-3-quality",
+              "label": "Strategy 3",
+              "maxMarks": 7,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 20,
+        "sourceText": "Any three strategies for full marks, based on quality of explanation of what strategy was\nand why it was strategic/ important. A least one example of each type of strategy, not\nnecessarily distinct/separate as link between military and political may also be address in a\nsingle strategy. (20 marks: 7+7+6, in any order)",
+        "schemePages": [
+          8
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 14,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "military or political is not addressed"
+            },
+            "sourceText": "if military or political is not addressed, 14 marks max",
+            "schemePages": [
+              8
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "App scoring note: the scheme awards 7+7+6 in any order. Assess each strategy on the printed 1–7 range (zero means no credit); the combined score is capped at20. This gives the better permitted assignment to the printed columns, without tying the6-mark column to answer order. The separate published14-mark condition still applies when military or political strategy is missing."
+    },
+    "notes": "Coordinator scorer proposal only: equivalent placement control, not an authored or source-gate-accepted release card."
+  },
+  {
+    "id": "clas-2025-hl-q7b",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-2-1",
+    "conceptId": "strategies-julius-caesar-used-expand-his",
+    "questionRef": "2025 HL Q7(b)",
+    "questionText": "Explain three strategies that Julius Caesar used to expand his power in Rome. In your answer refer to political and military strategy.",
+    "totalMarks": 20,
+    "kind": "rubric",
+    "coversAsks": 1,
+    "rubric": {
+      "system": "language-points",
+      "count": 3,
+      "taskRequirements": [
+        "Any three strategies for full marks, based on quality of explanation of what strategy was\nand why it was strategic/ important. A least one example of each type of strategy, not\nnecessarily distinct/separate as link between military and political may also be address in a\nsingle strategy. (20 marks: 7+7+6, in any order)\n1 – 6 or 7 marks for each strategy based on quality of explanation\n6 or 7 marks: full, very good explanation of what strategy was and why it was\nstrategic/important\n4 marks: partial, good explanation of what strategy was or why it was strategic/important\n2 marks: basic, at least one accurate point\n**if military or political is not addressed, 14 marks max"
+      ],
+      "groups": [
+        {
+          "id": "response-1",
+          "label": "Strategy 1",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-1-quality",
+              "label": "Strategy 1",
+              "maxMarks": 7,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-2",
+          "label": "Strategy 2",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-2-quality",
+              "label": "Strategy 2",
+              "maxMarks": 7,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "guidance": []
+            }
+          ]
+        },
+        {
+          "id": "response-3",
+          "label": "Strategy 3",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-3-quality",
+              "label": "Strategy 3",
+              "maxMarks": 7,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 20,
+        "sourceText": "Any three strategies for full marks, based on quality of explanation of what strategy was\nand why it was strategic/ important. A least one example of each type of strategy, not\nnecessarily distinct/separate as link between military and political may also be address in a\nsingle strategy. (20 marks: 7+7+6, in any order)",
+        "schemePages": [
+          8
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 14,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "military or political is not addressed"
+            },
+            "sourceText": "if military or political is not addressed, 14 marks max",
+            "schemePages": [
+              8
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "App scoring note: the scheme awards 7+7+6 in any order. Assess each strategy on the printed 1–7 range (zero means no credit); the combined score is capped at20. This gives the better permitted assignment to the printed columns, without tying the6-mark column to answer order. The separate published14-mark condition still applies when military or political strategy is missing."
+    },
+    "notes": "Coordinator scorer proposal only: equivalent placement control, not an authored or source-gate-accepted release card."
+  },
+  {
+    "id": "clas-2025-hl-q9c",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2025,
+    "section": "A",
+    "topicId": "classical-studies-3-2",
+    "conceptId": "think-women-specific-roles-ancient-greek",
+    "questionRef": "2025 HL Q9(c)",
+    "questionText": "Why do you think that women had specific roles in ancient Greek or Roman funeral practices? Explain your answer.",
+    "totalMarks": 6,
+    "kind": "rubric",
+    "coversAsks": 1,
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "One developed point for full marks. (6 marks)\n6 marks – full, very detailed answer.\n4 marks – partial, detailed answer.\n2 marks – basic, generic answer.\n**max 3 marks if Greek and Roman roles/ practices are confused"
+      ],
+      "groups": [
+        {
+          "id": "response-1",
+          "label": "Developed point",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "response-1-quality",
+              "label": "Developed point",
+              "maxMarks": 6,
+              "permittedMarks": [
+                0,
+                2,
+                4,
+                6
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 6,
+        "sourceText": "One developed point for full marks. (6 marks)",
+        "schemePages": [
+          9
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 3,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "Greek and Roman roles/ practices are confused"
+            },
+            "sourceText": "max 3 marks if Greek and Roman roles/ practices are confused",
+            "schemePages": [
+              9
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the developed point against the original guidance. The printed condition caps the total without adding an answer requirement."
+    },
+    "notes": "Prepared source candidate using the existing grouped allocation cap. No model answer is printed or invented. Shared source-gate and current-design acceptance pending."
+  }
+]

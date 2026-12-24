@@ -1,0 +1,180 @@
+{
+  "reader": "Codex source and first Topic Atlas reading",
+  "parts": [
+    {
+      "questionRef": "2021 OL Topic 9(iv) Q(c)",
+      "questionText": "Do you agree with the opinions of Cephalus on old age? Give a reason for your opinion.",
+      "stem": "(a) Describe the views of Cephalus on old age in the introduction to Plato’s Republic.",
+      "marks": 15,
+      "guidance": "Candidates should show that they have engaged personally with the arguments and have formed their own opinion on the issue.\n\nOne reason. (15.) (15 marks)",
+      "guide": "One reason. (15.) (15 marks)",
+      "id": "clas-2021-ol-t9ivc",
+      "contextParts": [
+        "a"
+      ],
+      "photoLetters": [],
+      "scoringDecision": "Unsplit whole-response guidance; no factual answer is supplied or invented."
+    },
+    {
+      "questionRef": "2021 OL Topic 10(i) Q(d)",
+      "questionText": "Which of these sculptures do you prefer? Give a reason for your answer.",
+      "stem": "Photograph E on Paper X shows a portrait bust of the Emperor Commodus and Photograph F on Paper X shows a portrait bust of an old woman.",
+      "marks": 10,
+      "guidance": "Either one is valid. Candidates should give a good reason for their choice.\n\nOne reason. (10.) (10 marks)",
+      "guide": "One reason. (10.) (10 marks)",
+      "id": "clas-2021-ol-t10id",
+      "contextParts": [],
+      "photoLetters": [
+        "E",
+        "F"
+      ],
+      "scoringDecision": "Unsplit whole-response guidance; no factual answer is supplied or invented."
+    },
+    {
+      "questionRef": "2022 HL Topic 7(iii) Q(b)",
+      "questionText": "Which one of Ovid’s poems is your favourite? Give reasons for your choice.",
+      "stem": "",
+      "marks": 20,
+      "guidance": "Any of Ovid’s prescribed poems is valid so long as there is a reasonably good grasp of the theme, two good reasons for picking it and a couple of references from the poem in support.\n\nTwo reasons. (10, 10.) (20 marks)",
+      "guide": "Two reasons. (10, 10.) (20 marks)",
+      "id": "clas-2022-hl-t7iiib",
+      "contextParts": [],
+      "photoLetters": [],
+      "scoringDecision": "Published 10+10 developed-response allocations, with the original complete guidance."
+    },
+    {
+      "questionRef": "2022 OL Topic 3(ii) Q(c)",
+      "questionText": "Do you agree with Cicero’s opinion? Give a reason for your answer.",
+      "stem": "(a) Describe how Pythius, a banker of Syracuse, fooled a rich Roman called Canius into buying a house, as described by Cicero in How To Make Right Decisions.\n\n(b) What does Cicero think of Pythius’ behaviour in this incident?",
+      "marks": 10,
+      "guidance": "Candidates should give a personal response to this question which shows that they have engaged with the story and if they give a reason they can agree or disagree.\n\nOne point. (10.) (10 marks)",
+      "guide": "One point. (10.) (10 marks)",
+      "id": "clas-2022-ol-t3iic",
+      "contextParts": [
+        "a",
+        "b"
+      ],
+      "photoLetters": [],
+      "scoringDecision": "Unsplit whole-response guidance; no factual answer is supplied or invented."
+    },
+    {
+      "questionRef": "2022 OL Topic 10(iv) Q(c)",
+      "questionText": "Does the mosaic appeal to you? Give a reason for your answer.",
+      "stem": "Photograph K on Paper X shows a Roman mosaic of an unswept floor.",
+      "marks": 15,
+      "guidance": "Candidates should give a personal response to this question, but they must back it up with reference to the image itself.\n\nOne reason. (15.) (15 marks)",
+      "guide": "One reason. (15.) (15 marks)",
+      "id": "clas-2022-ol-t10ivc",
+      "contextParts": [],
+      "photoLetters": [
+        "K"
+      ],
+      "scoringDecision": "Unsplit whole-response guidance; no factual answer is supplied or invented."
+    },
+    {
+      "id": "clas-2025-hl-q7a",
+      "questionRef": "2025 HL Q7(a)",
+      "questionText": "Explain three strategies that Alexander the Great used to expand his empire. In your answer refer to political and military strategy.",
+      "stem": "",
+      "marks": 20,
+      "guidance": "Any three strategies for full marks, based on quality of explanation of what strategy was\nand why it was strategic/ important. A least one example of each type of strategy, not\nnecessarily distinct/separate as link between military and political may also be address in a\nsingle strategy. (20 marks: 7+7+6, in any order)\n1 – 6 or 7 marks for each strategy based on quality of explanation\n6 or 7 marks: full, very good explanation of what strategy was and why it was\nstrategic/important\n4 marks: partial, good explanation of what strategy was or why it was strategic/important\n2 marks: basic, at least one accurate point\n**if military or political is not addressed, 14 marks max",
+      "questionPage": 9,
+      "schemePage": 8,
+      "photoLetters": [],
+      "contextDecision": "The complete question does not ask about the adjacent image. Keep the work title for Crito; omit unrelated picture leads and printed answer-space numbers.",
+      "sourceReviewed": true
+    },
+    {
+      "id": "clas-2025-hl-q7b",
+      "questionRef": "2025 HL Q7(b)",
+      "questionText": "Explain three strategies that Julius Caesar used to expand his power in Rome. In your answer refer to political and military strategy.",
+      "stem": "",
+      "marks": 20,
+      "guidance": "Any three strategies for full marks, based on quality of explanation of what strategy was\nand why it was strategic/ important. A least one example of each type of strategy, not\nnecessarily distinct/separate as link between military and political may also be address in a\nsingle strategy. (20 marks: 7+7+6, in any order)\n1 – 6 or 7 marks for each strategy based on quality of explanation\n6 or 7 marks: full, very good explanation of what strategy was and why it was\nstrategic/important\n4 marks: partial, good explanation of what strategy was or why it was strategic/important\n2 marks: basic, at least one accurate point\n**if military or political is not addressed, 14 marks max",
+      "questionPage": 9,
+      "schemePage": 8,
+      "photoLetters": [],
+      "contextDecision": "The complete question does not ask about the adjacent image. Keep the work title for Crito; omit unrelated picture leads and printed answer-space numbers.",
+      "sourceReviewed": true
+    },
+    {
+      "id": "clas-2025-hl-q9c",
+      "questionRef": "2025 HL Q9(c)",
+      "questionText": "Why do you think that women had specific roles in ancient Greek or Roman funeral practices? Explain your answer.",
+      "stem": "",
+      "marks": 6,
+      "guidance": "One developed point for full marks. (6 marks)\n6 marks – full, very detailed answer.\n4 marks – partial, detailed answer.\n2 marks – basic, generic answer.\n**max 3 marks if Greek and Roman roles/ practices are confused",
+      "questionPage": 12,
+      "schemePage": 9,
+      "photoLetters": [],
+      "contextDecision": "The complete question does not ask about the adjacent image. Keep the work title for Crito; omit unrelated picture leads and printed answer-space numbers.",
+      "sourceReviewed": true
+    },
+    {
+      "id": "clas-2025-ol-q3c",
+      "questionRef": "2025 OL Q3(c)",
+      "questionText": "Mention two ways that ancient Greek and Roman funerary practices are similar to funerary practices today.",
+      "stem": "",
+      "marks": 12,
+      "guidance": "12 marks (9+3 banded, in any order), one valid point for each.\n9 marks: full + 3 marks: full\n4 marks: partial 1 mark: partial",
+      "questionPage": 5,
+      "schemePage": 7,
+      "photoLetters": [],
+      "contextDecision": "The complete question does not ask about the adjacent image. Keep the work title for Crito; omit unrelated picture leads and printed answer-space numbers.",
+      "sourceReviewed": true
+    },
+    {
+      "id": "clas-2026-ol-q5a",
+      "questionRef": "2026 OL Q5(a)",
+      "questionText": "Give two arguments that Crito makes when trying to convince Socrates to escape from prison.",
+      "stem": "Plato’s Crito.",
+      "marks": 10,
+      "guidance": "10 marks (6+4 marks in any order), based on level of understanding and accuracy\n6/4 marks: partial/full (good information, mostly accurate)\n2 marks: basic/very basic (some information, lacking accuracy)",
+      "questionPage": 7,
+      "schemePage": 8,
+      "photoLetters": [],
+      "contextDecision": "The complete question does not ask about the adjacent image. Keep the work title for Crito; omit unrelated picture leads and printed answer-space numbers.",
+      "sourceReviewed": true
+    },
+    {
+      "id": "clas-2026-ol-q5b",
+      "questionRef": "2026 OL Q5(b)",
+      "questionText": "Give two reasons why Socrates will not let his friends take him out of prison.",
+      "stem": "Plato’s Crito.",
+      "marks": 10,
+      "guidance": "10 marks (6+4 marks in any order), based on level of understanding and accuracy\n6/4 marks: partial/full (good information, mostly accurate)\n2 marks: basic/very basic (some information, lacking accuracy)",
+      "questionPage": 7,
+      "schemePage": 8,
+      "photoLetters": [],
+      "contextDecision": "The complete question does not ask about the adjacent image. Keep the work title for Crito; omit unrelated picture leads and printed answer-space numbers.",
+      "sourceReviewed": true
+    }
+  ],
+  "filing": {
+    "clas-2021-ol-t9ivc": "philosophy",
+    "clas-2021-ol-t10id": "power-and-identity",
+    "clas-2022-hl-t7iiib": "mythology",
+    "clas-2022-ol-t3iic": "philosophy",
+    "clas-2022-ol-t10ivc": "power-and-identity",
+    "clas-2025-hl-q7a": "power-and-identity",
+    "clas-2025-hl-q7b": "power-and-identity",
+    "clas-2025-hl-q9c": "funerary-practices",
+    "clas-2025-ol-q3c": "funerary-practices",
+    "clas-2026-ol-q5a": "philosophy",
+    "clas-2026-ol-q5b": "philosophy"
+  },
+  "visualSourceChecks": [
+    "Viewed 2025 Higher question physical pages9/12, 2025 Ordinary question p5, 2026 Ordinary question p7.",
+    "Viewed 2025 Higher scheme physical pages8/9, 2025 Ordinary scheme p7, 2026 Ordinary scheme p8.",
+    "2025 Higher Q7(a) and(b) are separate printed alternatives, each20; no40-mark combined card.",
+    "2025 Ordinary3(c) has two band columns:9/full4/partial plus3/full1/partial.",
+    "Viewed2021-ol-cuts-missing-parts.png: EandF each complete, own boundaries, suitable for the missing comparison part.",
+    "Viewed2022-ol-cuts-missing-parts.png: Kcomplete, own boundary and credit line separate; suitable for missing mosaic-opinion part."
+  ],
+  "pending": [
+    "2025 Higher7(a)/(b): three strategies7/7/6 with partial bands and conditional whole-answer maximum14 when either military or political is absent. Existing conditionalMarks cannot cap summed parts; no unscored fallback.",
+    "2025 Higher9(c):6/4/2 whole-answer bands, maximum3 if Greek/Roman roles are confused. Existing conditionalMarks requires at least two positive requirements; this is one source condition. Do not invent a second requirement or require both cultures.",
+    "2025 Ordinary3(c) and2026 Ordinary5(a)/(b): preserve the two unequal response allocations and their exact partial awards; do not make binary boxes or invent exemplars. Prepare and validate the existing criterion-parts route before seeking a shared change.",
+    "All11 independent Topic Atlas readings and current-design visual checks still required."
+  ]
+}

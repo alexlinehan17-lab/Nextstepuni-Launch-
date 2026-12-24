@@ -1,0 +1,620 @@
+[
+  {
+    "sitting": "2018-hl",
+    "file": "examiner-reports/classical-studies/schemes/2018-hl.pdf",
+    "sha256": "8d40df21269cb9bcbb8abd6a2aa1b59380f42d6329877d9d6cd9805487f667c8",
+    "page": 3,
+    "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question."
+  },
+  {
+    "sitting": "2017-hl",
+    "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+    "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+    "page": 3,
+    "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question."
+  },
+  {
+    "sitting": "2016-hl",
+    "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+    "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+    "page": 3,
+    "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question."
+  },
+  {
+    "sitting": "2015-hl",
+    "file": "examiner-reports/classical-studies/schemes/2015-hl.pdf",
+    "sha256": "c5d002678c8601cc5d3e867e5c9f3d55a9a9298bf50ef230daf89990d7ef2803",
+    "page": 3,
+    "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question."
+  },
+  {
+    "sitting": "2015-ol",
+    "file": "examiner-reports/classical-studies/schemes/2015-ol.pdf",
+    "sha256": "833f3ce4d0921ecf89aeab3dd01209dca2306e0fedf3bcefc57e06433b209782",
+    "page": 3,
+    "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub- question."
+  },
+  {
+    "sitting": "2014-hl",
+    "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+    "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+    "page": 3,
+    "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question."
+  },
+  {
+    "sitting": "2018-hl",
+    "file": "examiner-reports/classical-studies/schemes/2018-hl.pdf",
+    "sha256": "8d40df21269cb9bcbb8abd6a2aa1b59380f42d6329877d9d6cd9805487f667c8",
+    "page": 36,
+    "visuallyReviewed": true,
+    "criteria": [
+      {
+        "criterionId": "engagement",
+        "cells": [
+          {
+            "box": [
+              197.2,
+              259.9,
+              290.2,
+              377.3
+            ],
+            "text": "Engagement with the question 20marks Development e.g."
+          },
+          {
+            "box": [
+              290.5,
+              259.9,
+              409.9,
+              377.3
+            ],
+            "text": "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material"
+          },
+          {
+            "box": [
+              410.2,
+              259.9,
+              496.7,
+              377.3
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "development",
+        "cells": [
+          {
+            "box": [
+              197.2,
+              377.6,
+              290.2,
+              495.09999999999997
+            ],
+            "text": "The extent to which ideas are developed"
+          },
+          {
+            "box": [
+              290.5,
+              377.6,
+              409.9,
+              495.09999999999997
+            ],
+            "text": "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy"
+          },
+          {
+            "box": [
+              410.2,
+              377.6,
+              496.7,
+              495.09999999999997
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "overall-evaluation",
+        "cells": [
+          {
+            "box": [
+              197.2,
+              495.4,
+              290.2,
+              656.0
+            ],
+            "text": "The overall quality of the answer"
+          },
+          {
+            "box": [
+              290.5,
+              495.4,
+              409.9,
+              656.0
+            ],
+            "text": "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response"
+          },
+          {
+            "box": [
+              410.2,
+              495.4,
+              496.7,
+              656.0
+            ],
+            "text": "20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sitting": "2017-hl",
+    "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+    "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+    "page": 34,
+    "visuallyReviewed": true,
+    "criteria": [
+      {
+        "criterionId": "engagement",
+        "cells": [
+          {
+            "box": [
+              164.7,
+              123.5,
+              256.4,
+              259.7
+            ],
+            "text": "Engagement with the question"
+          },
+          {
+            "box": [
+              256.7,
+              123.5,
+              428.7,
+              259.7
+            ],
+            "text": "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material"
+          },
+          {
+            "box": [
+              429.0,
+              123.5,
+              479.2,
+              259.7
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "development",
+        "cells": [
+          {
+            "box": [
+              164.7,
+              260.0,
+              256.4,
+              410.59999999999997
+            ],
+            "text": "The extent to which ideas are developed"
+          },
+          {
+            "box": [
+              256.7,
+              260.0,
+              428.7,
+              410.59999999999997
+            ],
+            "text": "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy"
+          },
+          {
+            "box": [
+              429.0,
+              260.0,
+              479.2,
+              410.59999999999997
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "overall-evaluation",
+        "cells": [
+          {
+            "box": [
+              164.7,
+              410.9,
+              256.4,
+              534.8000000000001
+            ],
+            "text": "The overall quality of the answer"
+          },
+          {
+            "box": [
+              256.7,
+              410.9,
+              428.7,
+              534.8000000000001
+            ],
+            "text": "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response"
+          },
+          {
+            "box": [
+              429.0,
+              410.9,
+              479.2,
+              534.8000000000001
+            ],
+            "text": "20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sitting": "2015-hl",
+    "file": "examiner-reports/classical-studies/schemes/2015-hl.pdf",
+    "sha256": "c5d002678c8601cc5d3e867e5c9f3d55a9a9298bf50ef230daf89990d7ef2803",
+    "page": 21,
+    "visuallyReviewed": true,
+    "criteria": [
+      {
+        "criterionId": "engagement",
+        "cells": [
+          {
+            "box": [
+              204.3,
+              151.7,
+              305.7,
+              242.5
+            ],
+            "text": "Engagement with the question"
+          },
+          {
+            "box": [
+              306.0,
+              151.7,
+              440.9,
+              242.5
+            ],
+            "text": "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material"
+          },
+          {
+            "box": [
+              441.2,
+              151.7,
+              482.5,
+              242.5
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "development",
+        "cells": [
+          {
+            "box": [
+              204.3,
+              248.8,
+              305.7,
+              339.59999999999997
+            ],
+            "text": "The extent to which ideas are developed"
+          },
+          {
+            "box": [
+              306.0,
+              248.8,
+              440.9,
+              339.59999999999997
+            ],
+            "text": "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy"
+          },
+          {
+            "box": [
+              441.2,
+              248.8,
+              482.5,
+              339.59999999999997
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "overall-evaluation",
+        "cells": [
+          {
+            "box": [
+              204.3,
+              345.9,
+              305.7,
+              477.2
+            ],
+            "text": "The overall quality of the answer"
+          },
+          {
+            "box": [
+              306.0,
+              345.9,
+              440.9,
+              477.2
+            ],
+            "text": "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response"
+          },
+          {
+            "box": [
+              441.2,
+              345.9,
+              482.5,
+              477.2
+            ],
+            "text": "20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sitting": "2015-ol",
+    "file": "examiner-reports/classical-studies/schemes/2015-ol.pdf",
+    "sha256": "833f3ce4d0921ecf89aeab3dd01209dca2306e0fedf3bcefc57e06433b209782",
+    "page": 20,
+    "visuallyReviewed": true,
+    "criteria": [
+      {
+        "criterionId": "engagement",
+        "cells": [
+          {
+            "box": [
+              168.7,
+              193.2,
+              270.09999999999997,
+              284.0
+            ],
+            "text": "Engagement with the question"
+          },
+          {
+            "box": [
+              270.4,
+              193.2,
+              405.3,
+              284.0
+            ],
+            "text": "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material"
+          },
+          {
+            "box": [
+              405.6,
+              193.2,
+              446.9,
+              284.0
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "development",
+        "cells": [
+          {
+            "box": [
+              168.7,
+              290.3,
+              270.09999999999997,
+              381.09999999999997
+            ],
+            "text": "The extent to which ideas are developed"
+          },
+          {
+            "box": [
+              270.4,
+              290.3,
+              405.3,
+              381.09999999999997
+            ],
+            "text": "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy"
+          },
+          {
+            "box": [
+              405.6,
+              290.3,
+              446.9,
+              381.09999999999997
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "overall-evaluation",
+        "cells": [
+          {
+            "box": [
+              168.7,
+              387.4,
+              270.09999999999997,
+              518.7
+            ],
+            "text": "The overall quality of the answer"
+          },
+          {
+            "box": [
+              270.4,
+              387.4,
+              405.3,
+              518.7
+            ],
+            "text": "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response"
+          },
+          {
+            "box": [
+              405.6,
+              387.4,
+              446.9,
+              518.7
+            ],
+            "text": "20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sitting": "2014-hl",
+    "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+    "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+    "page": 29,
+    "visuallyReviewed": true,
+    "criteria": [
+      {
+        "criterionId": "engagement",
+        "cells": [
+          {
+            "box": [
+              164.7,
+              122.1,
+              256.8,
+              258.2
+            ],
+            "text": "Engagement with the question"
+          },
+          {
+            "box": [
+              257.1,
+              122.1,
+              429.9,
+              258.2
+            ],
+            "text": "e.g. Understanding of question, Focus/addressing the question, Clear aim, Quality of ideas, Relevance of material"
+          },
+          {
+            "box": [
+              430.2,
+              122.1,
+              480.9,
+              258.2
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "development",
+        "cells": [
+          {
+            "box": [
+              164.7,
+              258.5,
+              256.8,
+              408.9
+            ],
+            "text": "The extent to which ideas are developed"
+          },
+          {
+            "box": [
+              257.1,
+              258.5,
+              429.9,
+              408.9
+            ],
+            "text": "e.g. Depth of treatment, Analysis of ideas, Choice of references, Use of supporting/illustrative material, Management of material, Accuracy"
+          },
+          {
+            "box": [
+              430.2,
+              258.5,
+              480.9,
+              408.9
+            ],
+            "text": "40%"
+          }
+        ]
+      },
+      {
+        "criterionId": "overall-evaluation",
+        "cells": [
+          {
+            "box": [
+              164.7,
+              409.2,
+              256.8,
+              532.8000000000001
+            ],
+            "text": "The overall quality of the answer"
+          },
+          {
+            "box": [
+              257.1,
+              409.2,
+              429.9,
+              532.8000000000001
+            ],
+            "text": "e.g. Coherence of discussion, Structure of argument, Cogency of ideas, Overall persuasiveness, Convincing, Sustained piece, Comprehensiveness of response"
+          },
+          {
+            "box": [
+              430.2,
+              409.2,
+              480.9,
+              532.8000000000001
+            ],
+            "text": "20%"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sitting": "2017-hl",
+    "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+    "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+    "page": 34,
+    "visuallyReviewed": true,
+    "printedAnchorTable": {
+      "box": [
+        71,
+        684,
+        534,
+        767
+      ],
+      "text": "A \nB \nC \nD \nE \n20 Marks \n20 – 17  \n14 \n11 \n8 \n7-0 \n \n \nA \nB \nC \nD \nE \n10 Marks \n10-9 \n7 \n6 \n4 \n3-0"
+    },
+    "reviewNote": "Keep the actual A–E anchors; no missing ranges or scale for another maximum are inferred."
+  },
+  {
+    "sitting": "2016-hl",
+    "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+    "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+    "page": 31,
+    "visuallyReviewed": true,
+    "printedAnchorTable": {
+      "box": [
+        71,
+        505,
+        524,
+        624
+      ],
+      "text": "A \nB \nC \nD \nE \n20 Marks \n20 - 17 \n14 \n11 \n8 \n7 - 0 \n14 Marks \n14 - 12 \n10 \n8 \n6 \n5 - 0 \n12 Marks \n12 - 10 \n8 \n7 \n5 \n4 - 0 \n10 Marks \n10 - 9 \n7 \n6 \n4 \n3 - 0 \n7 Marks \n7 -6 \n5 \n4 \n3 \n2 - 0 \n6 Marks \n6 - 5 \n4 \n3 \n \n2 -0"
+    },
+    "reviewNote": "Keep the actual A–E anchors; no missing ranges or scale for another maximum are inferred. This appendix prints no qualitative criterion descriptions. Do not copy another year."
+  },
+  {
+    "sitting": "2014-hl",
+    "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+    "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+    "page": 29,
+    "visuallyReviewed": true,
+    "printedAnchorTable": {
+      "box": [
+        71,
+        677,
+        535,
+        756
+      ],
+      "text": "A \nB \nC \nD \nE \n20 Marks \n20 – 17  \n14 \n11 \n8 \n7-0 \n \nA \nB \nC \nD \nE \n10 Marks \n10-9 \n7 \n6 \n4 \n3-0"
+    },
+    "reviewNote": "Keep the actual A–E anchors; no missing ranges or scale for another maximum are inferred."
+  }
+]

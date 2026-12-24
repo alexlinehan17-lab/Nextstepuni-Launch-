@@ -1,0 +1,14 @@
+{
+  "candidates": 2,
+  "placementsPerCandidate": 512,
+  "checkedConditionalStates": 2048,
+  "fixtureSha256": "29fa7fea225a92b7e83b744b039359b5dbdebabb39d76e07d7b64185ce13eebc",
+  "numericSourceOracleMatchesActualScorer": true,
+  "tariffsReconcile": true,
+  "originalSourceAndMetadataPreserved": true,
+  "unselectedAwardsZero": true,
+  "sourceGateAccepted": false,
+  "visualAccepted": false,
+  "authoredWritten": false,
+  "releaseReady": false
+}

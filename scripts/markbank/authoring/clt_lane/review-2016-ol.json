@@ -1,0 +1,176 @@
+{
+  "sitting": "2016 ol",
+  "reader": "Codex, full source text review",
+  "reviewedParts": 94,
+  "opens": {
+    "Topic 3(iii) (b)": "Friend:",
+    "Topic 3(iii) (c)": "Brother:"
+  },
+  "units": {
+    "Topic 6(ii) (a)": {
+      "ordered": {
+        "notation": "8 + 7",
+        "rows": [
+          "Scylla was a terrible monster, part woman, part dog, with six heads. She rose up from the sea to capture sailors and eat them.",
+          "Right beside her was Charybdis which was a whirlpool monster who tried to suck ships down to the bottom of the ocean."
+        ]
+      },
+      "why": "Scheme page14 states two factual definitions, Scylla and Charybdis, under Two points8,7. No name is assigned the8; retain the complete definitions as an ordered split."
+    },
+    "Topic 8(i) (a)": {
+      "rows": [
+        [
+          "The Theatre",
+          5
+        ],
+        [
+          "at Epidaurus",
+          5
+        ]
+      ],
+      "why": "Scheme page17 prints5 for theatre and5 for Epidaurus; the final5 currently sits in the reader guide."
+    },
+    "Topic 8(iii) (b)": {
+      "ordered": {
+        "notation": "4 + 3 + 3",
+        "rows": [
+          "Poseidon",
+          "Apollo",
+          "Artemis"
+        ]
+      },
+      "why": "Scheme page18 names three gods and gives4,3,3 collectively; no particular god carries4."
+    },
+    "Topic 10(ii) (a)": {
+      "rows": [
+        [
+          "He is carrying the busts of his ancestors, perhaps at a funeral procession.",
+          10
+        ]
+      ],
+      "why": "Scheme page21 prints One point10 for the short factual explanation that the busts are his ancestors, perhaps in a funeral procession. Preserve the scheme qualification; the generic hedge filter must not turn this stated factual answer into an unpriced discussion."
+    },
+    "Topic 8(ii) (a)": {
+      "stemLead": "Photograph C shows the central figure in the pediment.",
+      "contextWhy": "This part asks about the central figure, shown by Photograph C; exclude the whole-pediment companion B."
+    },
+    "Topic 8(ii) (c)": {
+      "stemLead": "Photograph C shows the central figure in the pediment.",
+      "contextWhy": "This part asks about the central figure, shown by Photograph C; exclude the whole-pediment companion B."
+    },
+    "Topic 8(ii) (b)": {
+      "stemLead": "Photograph B on Paper X shows the sculptures from the west pediment of the Temple of Zeus at Olympia.",
+      "contextWhy": "This part asks about the whole pediment, shown by Photograph B; exclude the central-figure close-up C."
+    },
+    "Topic 8(ii) (d)": {
+      "stemLead": "Photograph B on Paper X shows the sculptures from the west pediment of the Temple of Zeus at Olympia.",
+      "contextWhy": "This part asks about the whole pediment, shown by Photograph B; exclude the central-figure close-up C."
+    },
+    "Topic 10(iv) (a)": {
+      "rows": [
+        [
+          "Achilles,",
+          4
+        ],
+        [
+          "Diomedes",
+          3
+        ],
+        [
+          "Odysseus.",
+          3
+        ],
+        [
+          "Achilles is being revealed by the other two who have come to get him to fight in the Trojan War. He is disguised as a girl, but was caught as he immediately went for the weapons in the big box of treasure.",
+          10
+        ]
+      ],
+      "why": "The source prints4/3/3for the three names and one10-mark explanation. Its complete two-sentence factual explanation is retained as that one10-mark answer, with no arbitrary sentence prices."
+    },
+    "Topic 7(iv) (b)": {
+      "reference": true,
+      "sourceConflict": "Unscored practice: The paper asks “Summarise your chosen poem.” The marking scheme instead refers to “the candidate’s explanation of whether or not he/she enjoyed it”.",
+      "why": "The scheme assesses an enjoyment explanation, while the paper requests a summary. Do not score the different task."
+    },
+    "Topic 6(i) (a)": {
+      "wordingNote": {
+        "paperQuote": "Odysseus",
+        "schemeQuote": "Poseidon is an enemy of Oedipus",
+        "text": "The paper asks about Odysseus. The marking scheme’s opening sentence says “Poseidon is an enemy of Oedipus”; the rest of the answer refers to Odysseus."
+      },
+      "why": "Preserve the printed name error and the actual Odyssey explanation. No award changes."
+    }
+  },
+  "contextDependencies": {
+    "1iii": {
+      "b": "a"
+    },
+    "2i": {
+      "b": "a",
+      "c": "a"
+    },
+    "2ii": {
+      "b": "a"
+    },
+    "5i": {
+      "b": "a"
+    },
+    "5ii": {
+      "b": "a"
+    },
+    "5iv": {
+      "b": "a"
+    },
+    "6i": {
+      "b": "a",
+      "c": "a"
+    },
+    "6ii": {
+      "b": "a",
+      "c": "b"
+    },
+    "7ii": {
+      "b": "a",
+      "c": "a"
+    },
+    "7iii": {
+      "b": "a"
+    },
+    "7iv": {
+      "b": "a",
+      "c": "a"
+    },
+    "9i": {
+      "b": "a"
+    },
+    "9iv": {
+      "b": "a"
+    }
+  },
+  "pending": [
+    "3(iii) needs shared50 paper total split17/17/16 from scheme; see review-2016-ol-open-parts.json.",
+    "6(i)(a): scheme page14 prints Oedipus in opening sentence although paper and the rest of the answer name Odysseus. Preserve source, add a student-facing source note.",
+    "7(iv)(b): paper asks Summarise your chosen poem; scheme page17 refers to explaining enjoyment. Preserve source, clarify the difference on the answer side.",
+    "10(iv)(a): scheme page22 explicitly prices Achilles4, Diomedes3, Odysseus3, plus explanation10. Needs mixed factual rows and a10-mark explanation allocation with its unpriced example.",
+    "Inspect raw page boundaries and draw/view Paper X cuts; independent second filing remains required."
+  ],
+  "paperTotalAllocations": {
+    "Topic 3(iii)": {
+      "total": 50,
+      "parts": {
+        "a": 17,
+        "b": 17,
+        "c": 16
+      },
+      "schemeMarkLines": {
+        "a": "One developed point. (17 marks)",
+        "b": "One developed point. (17 marks)",
+        "c": "One developed point. (16 marks)"
+      },
+      "why": "Viewed paper page3 prints50acrossa/b/c; scheme page9 pricesLover17/Friend17/Brother16."
+    }
+  },
+  "resolvedReaderFaults": [
+    "Retained the complete explicitly priced Achilles explanation10beside the three printed name awards4/3/3; source proof and final visual clarity remain required."
+  ]
+}

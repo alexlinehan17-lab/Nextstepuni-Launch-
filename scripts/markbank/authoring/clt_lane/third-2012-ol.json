@@ -1,0 +1,25 @@
+{
+  "reader": "Codex independent review agent atlas_batch2, third reading for2012–2014",
+  "filing": {
+    "clas-2012-ol-t3iia": "philosophy",
+    "clas-2012-ol-t3iib": "philosophy",
+    "clas-2012-ol-t6iva": "world-of-heroes",
+    "clas-2012-ol-t6ivc": "world-of-heroes",
+    "clas-2012-ol-t8iia": "temples",
+    "clas-2012-ol-t8iib": "temples",
+    "clas-2012-ol-t8iic": "temples",
+    "clas-2012-ol-t8iiia": "mythology",
+    "clas-2012-ol-t10iiic": "art-and-material-culture"
+  },
+  "reasons": {
+    "clas-2012-ol-t3iia": "Examines Cicero’s arguments about the desirable location of a city in his political-philosophical writing.",
+    "clas-2012-ol-t3iib": "Continues Cicero’s political-philosophical argument about Rome’s suitability as the site of a state.",
+    "clas-2012-ol-t6iva": "Asks for a scene encountered by Aeneas during the Underworld episode of the Aeneid.",
+    "clas-2012-ol-t6ivc": "Asks for Anchises’ prophecy within the Aeneid’s narrative and the hero’s understanding of his destiny.",
+    "clas-2012-ol-t8iia": "Identifies the Greek sculptural type, the kouros, without asking about burial or commemoration.",
+    "clas-2012-ol-t8iib": "Asks for the chronological period of a work of Greek sculpture.",
+    "clas-2012-ol-t8iic": "Asks which stylistic features make the Greek sculpture typical of its period.",
+    "clas-2012-ol-t8iiia": "Asks for the identities of the two gods, Hermes and Dionysus, represented by the sculptural group.",
+    "clas-2012-ol-t10iiic": "Asks how the artist creates drama and tension through pictorial treatment, rather than asking for the myth depicted."
+  }
+}

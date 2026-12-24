@@ -1,0 +1,252 @@
+[
+  {
+    "id": "clas-2021-ol-t9ivc",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2021,
+    "section": "Topic 9(iv)",
+    "topicId": "classical-studies-legacy-9",
+    "conceptId": "agree-opinions-cephalus-old-age-reason",
+    "questionRef": "2021 OL Topic 9(iv) Q(c)",
+    "questionText": "Do you agree with the opinions of Cephalus on old age? Give a reason for your opinion.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 15,
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Candidates should show that they have engaged personally with the arguments and have formed their own opinion on the issue.\n\nOne reason. (15.) (15 marks)",
+        "marks": null
+      }
+    ],
+    "notes": "clt_all.py: reference. The scheme prints 'One reason. (15.) (15 marks)' for this part. Ledger: Question, complete guidance and necessary context read against the source. Photograph cuts independently viewed; no unrelated figure or earlier part retained.",
+    "stem": "(a) Describe the views of Cephalus on old age in the introduction to Plato’s Republic.",
+    "coversAsks": 1
+  },
+  {
+    "id": "clas-2021-ol-t10id",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2021,
+    "section": "Topic 10(i)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "these-sculptures-prefer-reason",
+    "questionRef": "2021 OL Topic 10(i) Q(d)",
+    "questionText": "Which of these sculptures do you prefer? Give a reason for your answer.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 10,
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Either one is valid. Candidates should give a good reason for their choice.\n\nOne reason. (10.) (10 marks)",
+        "marks": null
+      }
+    ],
+    "notes": "clt_all.py: reference. The scheme prints 'One reason. (10.) (10 marks)' for this part. Ledger: Question, complete guidance and necessary context read against the source. Photograph cuts independently viewed; no unrelated figure or earlier part retained.",
+    "stem": "Photograph E on Paper X shows a portrait bust of the Emperor Commodus and Photograph F on Paper X shows a portrait bust of an old woman.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph E, Photograph F",
+      "title": "Paper X — the printed images",
+      "pages": [
+        4
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs E, F, G, H, I and J are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2021 Ordinary Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008GLP004EV",
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.0869,
+            0.0626,
+            0.5818,
+            0.4014
+          ]
+        },
+        {
+          "p": 4,
+          "r": [
+            0.0869,
+            0.4706,
+            0.5515,
+            0.8691
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1
+  },
+  {
+    "id": "clas-2022-hl-t7iiib",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2022,
+    "section": "Topic 7(iii)",
+    "topicId": "classical-studies-legacy-7",
+    "conceptId": "ovid-poems-favourite-reasons-choice",
+    "questionRef": "2022 HL Topic 7(iii) Q(b)",
+    "questionText": "Which one of Ovid’s poems is your favourite? Give reasons for your choice.",
+    "tariffModel": {
+      "kind": "fixed"
+    },
+    "totalMarks": 20,
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "criterion",
+        "verbatim": "Any of Ovid’s prescribed poems is valid so long as there is a reasonably good grasp of the theme, two good reasons for picking it and a couple of references from the poem in support.\n\nTwo reasons. (10, 10.) (20 marks)",
+        "marks": 20,
+        "permittedMarks": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "publishedAllocations": true,
+        "parts": [
+          {
+            "id": "allocation-1",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "id": "allocation-2",
+            "verbatim": "10",
+            "marks": 10,
+            "permittedMarks": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": "clt_all.py: published. The scheme prints 'Two reasons. (10, 10.) (20 marks)' for this part. Ledger: Question, complete guidance and necessary context read against the source. Photograph cuts independently viewed; no unrelated figure or earlier part retained.",
+    "coversAsks": 1
+  },
+  {
+    "id": "clas-2022-ol-t3iic",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2022,
+    "section": "Topic 3(ii)",
+    "topicId": "classical-studies-legacy-3",
+    "conceptId": "agree-cicero-opinion-reason",
+    "questionRef": "2022 OL Topic 3(ii) Q(c)",
+    "questionText": "Do you agree with Cicero’s opinion? Give a reason for your answer.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 10,
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Candidates should give a personal response to this question which shows that they have engaged with the story and if they give a reason they can agree or disagree.\n\nOne point. (10.) (10 marks)",
+        "marks": null
+      }
+    ],
+    "notes": "clt_all.py: reference. The scheme prints 'One point. (10.) (10 marks)' for this part. Ledger: Question, complete guidance and necessary context read against the source. Photograph cuts independently viewed; no unrelated figure or earlier part retained.",
+    "stem": "(a) Describe how Pythius, a banker of Syracuse, fooled a rich Roman called Canius into buying a house, as described by Cicero in How To Make Right Decisions.\n\n(b) What does Cicero think of Pythius’ behaviour in this incident?",
+    "coversAsks": 1
+  },
+  {
+    "id": "clas-2022-ol-t10ivc",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2022,
+    "section": "Topic 10(iv)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "does-mosaic-appeal-reason",
+    "questionRef": "2022 OL Topic 10(iv) Q(c)",
+    "questionText": "Does the mosaic appeal to you? Give a reason for your answer.",
+    "tariffModel": {
+      "kind": "questionTotal"
+    },
+    "totalMarks": 15,
+    "answerPresentation": "reference",
+    "rows": [
+      {
+        "id": "guidance",
+        "kind": "point",
+        "verbatim": "Candidates should give a personal response to this question, but they must back it up with reference to the image itself.\n\nOne reason. (15.) (15 marks)",
+        "marks": null
+      }
+    ],
+    "notes": "clt_all.py: reference. The scheme prints 'One reason. (15.) (15 marks)' for this part. Ledger: Question, complete guidance and necessary context read against the source. Photograph cuts independently viewed; no unrelated figure or earlier part retained.",
+    "stem": "Photograph K on Paper X shows a Roman mosaic of an unswept floor.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph K",
+      "title": "Paper X — the printed images",
+      "pages": [
+        6
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs F, G, H, I, J and K are taken from, Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2022 Ordinary Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008GLP004EV",
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.0869,
+            0.0764,
+            0.7579,
+            0.4106
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1
+  }
+]

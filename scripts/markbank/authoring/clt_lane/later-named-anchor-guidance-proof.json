@@ -1,0 +1,3658 @@
+{
+  "coordinatorDecisionSha256": "5b42ac205a881d6aa264b4229ef5bd7ac54d228bfe42f4fb084cb1e2e9200aea",
+  "sourceEvidenceSha256": "e2055a94c71d5669167226e2c01a27580f9bcf39c9d362149f72ed7762c3de31",
+  "beforeSha256": "3fbd0b5c441af11994aab01904ce2402181df39e1df466cfb83b0ef210d7c5d6",
+  "outputSha256": "a5d46f06ea6172658212580a32b18705a4e1e7b852080f1aed293b088878ac66",
+  "candidates": 82,
+  "criteriaWithAnchors": 84,
+  "numericScoringUnchanged": true,
+  "questionGuidanceMetadataUnchanged": true,
+  "decisions": [
+    {
+      "id": "clas-2018-hl-t1iv",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t2iv",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t3i",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t3ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t4i",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t4iia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t4iii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t4iv",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t5ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t5iii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t6ib",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t6ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t6iii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t6iv",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t7i",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t7ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t7iii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2018-hl-t9ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": true
+    },
+    {
+      "id": "clas-2016-hl-t1iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t2i",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t2iii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t3ib",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t3ii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t3iiia",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 12,
+          "anchors": [
+            [
+              "A",
+              "12 - 10"
+            ],
+            [
+              "B",
+              "8"
+            ],
+            [
+              "C",
+              "7"
+            ],
+            [
+              "D",
+              "5"
+            ],
+            [
+              "E",
+              "4 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 12,
+          "anchors": [
+            [
+              "A",
+              "12 - 10"
+            ],
+            [
+              "B",
+              "8"
+            ],
+            [
+              "C",
+              "7"
+            ],
+            [
+              "D",
+              "5"
+            ],
+            [
+              "E",
+              "4 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 6,
+          "anchors": [
+            [
+              "A",
+              "6 - 5"
+            ],
+            [
+              "B",
+              "4"
+            ],
+            [
+              "C",
+              "3"
+            ],
+            [
+              "D",
+              ""
+            ],
+            [
+              "E",
+              "2 -0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t3ivb",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t4ib",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t4iia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t4iiia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t4iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t5i",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t5ii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t5iii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t5iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t6iia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t6iiib",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t6iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t7ia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t7iiib",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 12,
+          "anchors": [
+            [
+              "A",
+              "12 - 10"
+            ],
+            [
+              "B",
+              "8"
+            ],
+            [
+              "C",
+              "7"
+            ],
+            [
+              "D",
+              "5"
+            ],
+            [
+              "E",
+              "4 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 12,
+          "anchors": [
+            [
+              "A",
+              "12 - 10"
+            ],
+            [
+              "B",
+              "8"
+            ],
+            [
+              "C",
+              "7"
+            ],
+            [
+              "D",
+              "5"
+            ],
+            [
+              "E",
+              "4 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 6,
+          "anchors": [
+            [
+              "A",
+              "6 - 5"
+            ],
+            [
+              "B",
+              "4"
+            ],
+            [
+              "C",
+              "3"
+            ],
+            [
+              "D",
+              ""
+            ],
+            [
+              "E",
+              "2 -0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2016-hl-t7iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 - 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10 - 9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3 - 0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2016-hl.pdf",
+            "sha256": "7486b9e97ea540d5eb24af55cdffea96b27ac7ab6d6537ccbbcac6454fa0fa7e",
+            "physicalPage": 31,
+            "rectangle": [
+              71,
+              505,
+              524,
+              624
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t1ia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t1iia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t2i",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t2iv",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t3ib",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t3ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t4ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t4iii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t5i",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t5ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t5iii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t5iv",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t6i",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t6ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t6iiia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t6iv",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t7ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t7iii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t7ivb",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-hl-t9iii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2014-hl-t2iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2014-hl-t4ii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2014-hl-t5i",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2014-hl-t6iii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2014-hl-t7ii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2014-hl.pdf",
+            "sha256": "086dbdf26f50216d86c51d62689313a30dfc7669cbd73d5de8caf3a4e59213d7",
+            "physicalPage": 29,
+            "rectangle": [
+              71,
+              677,
+              535,
+              756
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-ol-t3ii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub- question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2015-ol-t9iii",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub- question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t1i",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t2ia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t2iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t3iva",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t4iii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t5iib",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t5iii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t6i",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t6ii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t6iiia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t6iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t7iia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t7iii",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t7iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t9iiia",
+      "anchors": [],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    },
+    {
+      "id": "clas-2017-hl-t9iv",
+      "anchors": [
+        {
+          "criterionId": "engagement",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "development",
+          "maximum": 20,
+          "anchors": [
+            [
+              "A",
+              "20 – 17"
+            ],
+            [
+              "B",
+              "14"
+            ],
+            [
+              "C",
+              "11"
+            ],
+            [
+              "D",
+              "8"
+            ],
+            [
+              "E",
+              "7-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        },
+        {
+          "criterionId": "overall-evaluation",
+          "maximum": 10,
+          "anchors": [
+            [
+              "A",
+              "10-9"
+            ],
+            [
+              "B",
+              "7"
+            ],
+            [
+              "C",
+              "6"
+            ],
+            [
+              "D",
+              "4"
+            ],
+            [
+              "E",
+              "3-0"
+            ]
+          ],
+          "source": {
+            "file": "examiner-reports/classical-studies/schemes/2017-hl.pdf",
+            "sha256": "a7b3b70d7356eb15b15f5f4cc2812ba9fc3ba5b857eb2e66f62860f51769a8f1",
+            "physicalPage": 34,
+            "rectangle": [
+              71,
+              684,
+              534,
+              767
+            ]
+          }
+        }
+      ],
+      "fullRangeInstruction": "Examiners will make use of the full range of marks available for each question or sub-question.",
+      "sourceTypoDisclosed": false
+    }
+  ],
+  "sourcePageLinkInFinalAppPending": true,
+  "sourceGateAccepted": false,
+  "authoredWritten": false,
+  "visualAccepted": false,
+  "releaseReady": false,
+  "beforeNoteCorrectionSha256": "60b921f6280bd3d8b52faa1cd064b2967f0e8f08fba87746dd8f4dc751aa93a6",
+  "notePlacementCorrection": {
+    "reviewSha256": "e979a4214c6f6088a8ed3bd151699ce891d80383c6eda7ffbdd0b240440c5ecd",
+    "beforeSha256": "60b921f6280bd3d8b52faa1cd064b2967f0e8f08fba87746dd8f4dc751aa93a6",
+    "outputSha256": "a5d46f06ea6172658212580a32b18705a4e1e7b852080f1aed293b088878ac66",
+    "criteriaCorrected": 84,
+    "cardsCorrected": 28,
+    "numericQuestionGuidanceMetadataUnchanged": true,
+    "originalAnchorPairsUnchanged": true,
+    "authoredWritten": false,
+    "sourceGateAccepted": false,
+    "releaseReady": false
+  }
+}

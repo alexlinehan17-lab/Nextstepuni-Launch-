@@ -1,0 +1,28 @@
+{
+  "source": "examiner-reports/classical-studies/schemes/2025-ol.pdf",
+  "sha256": "dffa1122364dede08b6634282454b30222f1efdd7761d394b8efdbb308b1038f",
+  "physicalPage": 7,
+  "cells": [
+    {
+      "rect": [
+        95,
+        345,
+        190,
+        380
+      ],
+      "text": "9 marks: full 4 marks: partial"
+    },
+    {
+      "rect": [
+        354,
+        345,
+        438,
+        380
+      ],
+      "text": "3 marks: full 1 mark: partial"
+    }
+  ],
+  "questionAndSchemePagesViewed": true,
+  "runtimeAccepted": false,
+  "visualAccepted": false
+}

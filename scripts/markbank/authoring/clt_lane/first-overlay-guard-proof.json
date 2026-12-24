@@ -1,0 +1,9 @@
+{
+  "test": "test/classicalScoringOverlay.test.ts",
+  "passed": 1,
+  "session": 86159,
+  "readerConnected": false,
+  "mergedSourceGateIntegrationPending": true,
+  "authoredWritten": false,
+  "releaseReady": false
+}

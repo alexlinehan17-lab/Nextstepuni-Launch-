@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-15 00:57 UTC",
+  "roots": [
+    "~/Documents",
+    "~/nsu-design-work",
+    "~/Downloads"
+  ],
+  "includedIgnoredFiles": true,
+  "excluded": [
+    "node_modules",
+    ".git",
+    "dist"
+  ],
+  "matchingCopies": 86,
+  "uniquePDFs": 12,
+  "usableOrdinarySchemes": 0,
+  "driveMetadataSearches": [
+    {
+      "query": "LC008GLP000EV",
+      "matchingFiles": 0
+    },
+    {
+      "query": "classical 2011",
+      "matchingPDFs": 0,
+      "note": "Only unrelated native documents/spreadsheets returned; none opened."
+    },
+    {
+      "filter": "PDF names containing LC008/classical/Classical",
+      "matchingFiles": 0
+    },
+    {
+      "filter": "Folders named MarkBank/Mark Bank/Classical/classical",
+      "matchingFolders": 0
+    }
+  ],
+  "SECRequests": 0,
+  "conclusion": "No usable2011Ordinary scheme found in this scoped local/Drive search. Does not establish SEC nonpublication; existing source/timing permission dependency remains."
+}

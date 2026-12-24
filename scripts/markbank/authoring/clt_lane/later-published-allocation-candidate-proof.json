@@ -1,0 +1,74 @@
+{
+  "prepared": 428,
+  "reports": [
+    {
+      "sitting": "2010-hl",
+      "allocationCards": 6,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2010-ol",
+      "allocationCards": 10,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2011-hl",
+      "allocationCards": 19,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2012-ol",
+      "allocationCards": 19,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2015-hl",
+      "allocationCards": 37,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2015-ol",
+      "allocationCards": 50,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2016-hl",
+      "allocationCards": 35,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2016-ol",
+      "allocationCards": 54,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2017-hl",
+      "allocationCards": 49,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2017-ol",
+      "allocationCards": 57,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2018-hl",
+      "allocationCards": 35,
+      "sourceFlags": []
+    },
+    {
+      "sitting": "2018-ol",
+      "allocationCards": 57,
+      "sourceFlags": []
+    }
+  ],
+  "sourceFlags": 0,
+  "predicateAccepted": 428,
+  "authoredWritten": false,
+  "sourceClarificationsStillRequired": [
+    "clas-2016-ol-t6ia",
+    "clas-2015-hl-t10ivc"
+  ],
+  "visualAccepted": false,
+  "releaseReady": false
+}

@@ -1,0 +1,1155 @@
+[
+  {
+    "id": "clas-2014-hl-t2iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2014,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "did-alexander-achieve-his-visit-egypt",
+    "questionRef": "2014 HL Topic 2(iii) Q(a)",
+    "questionText": "What did Alexander achieve by his visit to Egypt?",
+    "totalMarks": 30,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (10,10,10.)' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "Three points. (10,10,10.)\n\nThere are several aspects to his visit that are important. Firstly he set up very good relations with the immensely rich and resource-laden region. They had long resented Persian rule and the Egyptians welcomed him and crowned him pharaoh in Thebes. This added to his list of titles and indeed to his aura of divinity. Also adding to his mythic aura of potential divinity was his visit to the shrine of Zeus Ammon at Siwah. Here, he hears what he had come to hear, as he put it. Although this was very vague the speculation was that he had it confirmed that he was son of Zeus Ammon. Plutarch has the story of the priest at the shrine addressing him, by mistake as “Son of Zeus” instead of “My child”. From this time on, stories of his possible divinity spread. He mints coins showing his profile with the ram’s horns of Zeus Ammon. Stories of how the gods helped him to find his way across the desert after a storm also indicated that the gods were on his side and that he was a man of destiny. Another achievement was his founding of the great city port of Alexandria, still the second city in Egypt. Maximum of 20 marks for a treatment of Siwah only. (30)"
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 30,
+        "sourceText": "Three points. (10,10,10.)",
+        "schemePages": [
+          7
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 20,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "a treatment of Siwah only"
+            },
+            "sourceText": "Maximum of 20 marks for a treatment of Siwah only.",
+            "schemePages": [
+              7
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  },
+  {
+    "id": "clas-2014-hl-t7iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2014,
+    "section": "Topic 7(iii)",
+    "topicId": "classical-studies-legacy-7",
+    "conceptId": "livy-tactics-used-hannibal-against-romans",
+    "questionRef": "2014 HL Topic 7(iii) Q(a)",
+    "questionText": "According to Livy, what were the tactics used by Hannibal against the Romans at the Battle of Cannae?",
+    "totalMarks": 35,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (12,12,11.)' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "Three points. (12,12,11.)\n\nTactics used by Hannibal at Cannae include: his using the Numidian cavalry to provoke the Romans into a battle which caused strife in the camp; sending them to attack the Romans collecting water from the small camp which stirred them into action; when Varro led the Romans out, Hannibal sent in the Balearic slingers first with other light-armed troops. The main line up was the Spanish and Gallic cavalry on the left wing by the river; the Numidian cavalry on the right wing and the centre composed\n\nof infantry with the Gauls and Spaniards in the middle, but heavily weighted African units at each side (40,000 infantry and 10,000 cavalry). Hannibal and his brother Mago were in the centre, Hasdrubal on the left flank and Maharbal on the right. First the light armed troops engaged, then the Carthaginian left engaged with the Roman cavalry on the right in a very close action. When the main infantry collision took place, the Gallic and Spanish centre (in a curved shape), fell back, drawing in the enemy who rushed towards the centre. Then the African infantry moved in from each side, encircling the Romans who could not use their superior numbers. Thus the Romans were shut in and exhausted as well as fighting fresh troops. Another tactic was his trick of the 500 Numidian horsemen who feigned surrender, but had swords concealed in their breastplates. The Romans disarmed them and placed them in the rear. But when the battle was at its height, the Numidians took out their swords and attacked the Romans from the rear, targeting their hamstrings and backs. This caused panic and now Hasdrubal sent the African cavalry in pursuit of the fleeing Romans, replacing them in the centre with Gallic and Spanish cavalry. Candidates may use a diagram to help them to illustrate their answer. Maximum of 24 marks if the collapsing centre is not treated. (35)"
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 11,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 35,
+        "sourceText": "Three points. (12,12,11.)",
+        "schemePages": [
+          19,
+          20
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 24,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "the collapsing centre is not treated"
+            },
+            "sourceText": "Maximum of 24 marks if the collapsing centre is not treated.",
+            "schemePages": [
+              19,
+              20
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  },
+  {
+    "id": "clas-2014-hl-t10ivc",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2014,
+    "section": "Topic 10(iv)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "does-artist-convey-drama-scene",
+    "questionRef": "2014 HL Topic 10(iv) Q(c)",
+    "questionText": "How does the artist convey the drama of the scene?",
+    "totalMarks": 25,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points. (9,8,8.)' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "stem": "Photograph J on Paper X shows a wall painting from Pompeii.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph J",
+      "title": "Paper X — the printed images",
+      "pages": [
+        6
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs G, H, I and J are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2014 Higher Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008ALP004EV",
+      "regions": [
+        {
+          "p": 6,
+          "r": [
+            0.0393,
+            0.0218,
+            0.8549,
+            0.449
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "Three points. (9,8,8.)\n\nThe artist conveys the drama of the scene in several ways. Firstly, the almost impressionistic brushstrokes are very vigorous and lively with a great sense of motion and energy. The leaning Trojan figures are impressive. The splayed legs of the horse imply it is heavy with the weight of Greeks. The strong diagonals are very dramatic, especially the men dragging the horse, highlighted in the foreground. The stillness of the soldiers in the background suggests they believe the conflict is over and makes a great contrast with the urgency of the running figure (possibly Laocoon) warning of doom. There is the suggestion too that the gods watch the unfolding drama, powerless to prevent the impending fate of Troy. It is reasonable to speculate that one of the figures sitting to our left in the foreground is a smug Sinon observing as his schemes have the desired effect. Although it is little more than a sketch the painting captures all the main elements and characters in Troy’s fall. Maximum of 20 marks for the answer which fails to focus on the four brightly coloured Trojans. (25)"
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 25,
+        "sourceText": "Three points. (9,8,8.)",
+        "schemePages": [
+          28
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 20,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "the answer which fails to focus on the four brightly coloured Trojans"
+            },
+            "sourceText": "Maximum of 20 marks for the answer which fails to focus on the four brightly coloured Trojans.",
+            "schemePages": [
+              28
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  },
+  {
+    "id": "clas-2013-hl-t2ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2013,
+    "section": "Topic 2(i)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "335-alexander-besieged-city-thebes-account",
+    "questionRef": "2013 HL Topic 2(i) Q(a)",
+    "questionText": "In 335 BC Alexander besieged the city of Thebes. Give an account of the siege.",
+    "totalMarks": 20,
+    "notes": "clt_all.py: reference. The scheme prints 'A coherent account (7+7+6) Omission of the failure of the Thebans to close the gates = max 17.' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "A coherent account (7+7+6) Omission of the failure of the Thebans to close the gates = max 17.\n\n335 BC, the people of Thebes and Athens rebelled against Alexander who was fighting in the north. While Alexander was in the north fighting hill tribes, the news arrived of Philip’s death and the Thebans were incited to rebel against Macedonian control. A false rumour spread that Alexander had died in the north but he marched to Thebes in 13 days across several mountain ranges. He was only a few miles away when it was confirmed to the Thebans that he was, in fact, alive. He first gave the city time to submit, but they sent out some infantry and cavalry to attack the Macedonians who moved around to the gate facing towards Attica. Some in the city wanted to come to terms but the rebels held sway. The first attack was made, on his own initiative, by Perdiccas who breached the palisade and was wounded. This was followed by a full attack by Alexander which, initially was powerfully repelled by the Thebans who inflicted a lot of casualties on the Macedonians. But the Macedonians rallied and drove the Thebans back inside the town where there was a mistake made and the gates were left open, allowing the Macedonians to flood in and slaughter the Thebans. (20)"
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 7,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 7,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 6,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 20,
+        "sourceText": "A coherent account (7+7+6) Omission of the failure of the Thebans to close the gates = max 17.",
+        "schemePages": [
+          8
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 17,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "Omission of the failure of the Thebans to close the gates"
+            },
+            "sourceText": "Omission of the failure of the Thebans to close the gates = max 17.",
+            "schemePages": [
+              8
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  },
+  {
+    "id": "clas-2013-hl-t2iiia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2013,
+    "section": "Topic 2(iii)",
+    "topicId": "classical-studies-legacy-2",
+    "conceptId": "macedonians-mutinied-opis-324",
+    "questionRef": "2013 HL Topic 2(iii) Q(a)",
+    "questionText": "Explain why the Macedonians mutinied at Opis in 324 BC.",
+    "totalMarks": 10,
+    "notes": "clt_all.py: reference. The scheme prints 'Two points (5+5) No mention of the epigonoi = max 7.' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "Two points (5+5) No mention of the epigonoi = max 7.\n\nThe Macedonians mutinied at Opis because Alexander had announced that the older and more unfit among them were to journey home without him. Effectively they were being dismissed and were being replaced by the 30,000 successors/epigonoi. This was the last straw in the build up of Macedonian resentment against the favour being shown to the Persians and their own sense of being pushed away by Alexander."
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 5,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 10,
+        "sourceText": "Two points (5+5) No mention of the epigonoi = max 7.",
+        "schemePages": [
+          9
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 7,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "No mention of the epigonoi"
+            },
+            "sourceText": "No mention of the epigonoi = max 7.",
+            "schemePages": [
+              9
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  },
+  {
+    "id": "clas-2013-hl-t5iii",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2013,
+    "section": "Topic 5(iii)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "role-women-society-central-euripides-play",
+    "questionRef": "2013 HL Topic 5(iii)",
+    "questionText": "The role of women in society is central to Euripides’ play Medea. Discuss this statement with reference to the play.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints '(17+17+16) Max 40 for treatment of Medea only.' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "(17+17+16) Max 40 for treatment of Medea only.\n\nThe role of women in society is central to Euripides’ Medea. First, the protagonist is a woman and the chorus are the women of Thebes. The prologue is given by a woman, the nurse, and all of the men in the play are rather weak and unintelligent. The nurse first says that Medea has always been obedient in her marriage and that is the saving thing in a marriage. This shows us that the woman’s position was subordinate. When Medea comes out, she immediately deals with the woman’s position in Greek society and talks of “buying” a husband and not being able to do anything about it if he is no good. She says that she would rather stand three times in the front line of battle than bear one child and dismisses men’s arguments of how they are the defenders and women are safe at home. This was probably highly shocking at the time. Even the chorus who are her friends urge her to get over Jason’s departure as the thing “is common”. Jason’s angle on women is that they are there for the purpose of producing heirs and furthering a man’s status in society. He points out that he is marrying Glauce for social advancement which is what matters to him and that this is a favour for the whole family. He wishes children could be got some other way as women are nothing but trouble and consumed with sexual jealousy. Interestingly, Medea says that she could understand Jason leaving her if she had not produced sons, so this was obviously a major expectation of a woman at the time. The choral ode about how things are being reversed reveals a strong misogynistic streak in Greek society – obviously women were considered to be untrustworthy and dishonest, traditionally. Creon and Aegeus’s assumption of Medea’s helplessness is probably revealing of the position of women in Greek society at the time. It is important that the candidate deals with the position of women rather than with the character of Medea in this question. (50)"
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 17,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 17,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 16,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 50,
+        "sourceText": "(17+17+16) Max 40 for treatment of Medea only.",
+        "schemePages": [
+          15
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 40,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "treatment of Medea only"
+            },
+            "sourceText": "Max 40 for treatment of Medea only.",
+            "schemePages": [
+              15
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  },
+  {
+    "id": "clas-2013-hl-t5ivb",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2013,
+    "section": "Topic 5(iv)",
+    "topicId": "classical-studies-legacy-5",
+    "conceptId": "encounter-between-tiresias-oedipus-sophocles-play",
+    "questionRef": "2013 HL Topic 5(iv) Q(b)",
+    "questionText": "Describe the encounter between Tiresias and Oedipus in Sophocles’ play Oedipus The King.",
+    "totalMarks": 25,
+    "notes": "clt_all.py: reference. The scheme prints 'A coherent account of the encounter with some mention of the prophet’s prediction for the king. Max 17 without the prediction. (9+8+8)' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "A coherent account of the encounter with some mention of the prophet’s prediction for the king. Max 17 without the prediction. (9+8+8)\n\nFirstly, Tiresias arrives very reluctantly and does not want to deal with Oedipus at all. He says “How terrible to see the truth when the truth is only pain to him who sees”. Because of this Oedipus quickly loses his temper with the old man and threatens him. He cannot see why he would not want to help his city. When driven to it by threats, Tiresias points the finger at Oedipus and tells him that he is the murderer he seeks. He asks him if he knows who his parents are. Oedipus is furious and accuses him of being a fake, “eyes peeled for his own profit” and blind to the truth. He jumps to the conclusion that both Creon and Tiresias are trying to frame him for the murder of Laius. He wonders where Tiresias was when the riddling Sphinx was terrorising the city and points out that it was he, himself who solved the problem. Tiresias predicts the future to a by now inattentive Oedipus."
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 9,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 8,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 25,
+        "sourceText": "A coherent account of the encounter with some mention of the prophet’s prediction for the king. Max 17 without the prediction. (9+8+8)",
+        "schemePages": [
+          15
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 17,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "without the prediction"
+            },
+            "sourceText": "Max 17 without the prediction.",
+            "schemePages": [
+              15
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  },
+  {
+    "id": "clas-2013-hl-t6iv",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2013,
+    "section": "Topic 6(iv)",
+    "topicId": "classical-studies-legacy-6",
+    "conceptId": "study-odyssey-agree-odysseus-great-leader",
+    "questionRef": "2013 HL Topic 6(iv)",
+    "questionText": "From your study of the Odyssey do you agree that Odysseus was a great leader of men? Support your answer with reference to the text.",
+    "totalMarks": 50,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points (17+17+16). Max 45 if the candidate only deals with Odysseus’ voyage.' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "Three points (17+17+16). Max 45 if the candidate only deals with Odysseus’ voyage.\n\nOdysseus can be described as a great leader of men, but candidates could argue against this too. In favour, he saves his men from the Lotus Eaters and from Circe. He protects them from the Sirens and tries to prevent them from angering the Sun God on the island of his cattle. On the other hand, his men refused to heed Odysseus’ orders to leave Ismarus; he clashes with them on Circe’s island where they clearly don’t trust his judgement because he was so wrong in leading them into the cave of Polyphemus. This was entirely his mistake and led to the deaths of some of his men. Their mistrust of him is also revealed in the bag of winds episode where he did not tell them what was in the bag. Finally, he arrives at Ithaca without a single member of his crew, which could be described as a failure. However, it could be argued that this was due, not to his leadership, but to his men’s stupidity in eating the cattle of the Sun God. We hear stories of Odysseus’ leadership at Troy from Nestor and Menelaus. Finally he leads his men in the battle against the suitors with success and rallies his men for the subsequent attack from the suitors’ relatives. (50)"
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 17,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 17,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 16,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 50,
+        "sourceText": "Three points (17+17+16). Max 45 if the candidate only deals with Odysseus’ voyage.",
+        "schemePages": [
+          17
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 45,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "the candidate only deals with Odysseus’ voyage"
+            },
+            "sourceText": "Max 45 if the candidate only deals with Odysseus’ voyage.",
+            "schemePages": [
+              17
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  },
+  {
+    "id": "clas-2013-hl-t7ia",
+    "subjectId": "classical-studies",
+    "level": "higher",
+    "year": 2013,
+    "section": "Topic 7(i)",
+    "topicId": "classical-studies-legacy-7",
+    "conceptId": "virgil-underworld-does-poet-create-atmosphere",
+    "questionRef": "2013 HL Topic 7(i) Q(a)",
+    "questionText": "In Virgil’s Underworld, how does the poet create an atmosphere of horror and bleakness?",
+    "totalMarks": 35,
+    "notes": "clt_all.py: reference. The scheme prints 'Three points (12+12+11) Max 30 without reference to the bleakness.' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "Three points (12+12+11) Max 30 without reference to the bleakness.\n\nIn this excerpt from Virgil’s Aeneid, the mood of horror and bleakness is created by Virgil’s use of language and powerful imagery. He evokes sounds, smells and sights such as the “curst light of the wavering moon” and the world “uncoloured” which makes for a sinister start. He describes the awful creatures such as disease, poverty and fear that linger at the doorway of the Underworld and the Furies with snake hair tied with blood red ribbons. There is a combination of gloom and danger in his descriptions. Terrifying beasts including Scylla, the Hydra and Briareus, the Chimaera and the Gorgons add to the mood of fear, so that even Aeneas draws his sword to fight. There is a graphic description of the stinking marsh “foul ooze…belching” where the filthy and ancient Charon in his rusty boat awaits. The bleakness is added to by the famous simile of the souls compared to autumn leaves or migrating birds. His description is very vivid and atmospheric."
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 12,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 11,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 35,
+        "sourceText": "Three points (12+12+11) Max 30 without reference to the bleakness.",
+        "schemePages": [
+          17,
+          18
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 30,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "without reference to the bleakness"
+            },
+            "sourceText": "Max 30 without reference to the bleakness.",
+            "schemePages": [
+              17,
+              18
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  },
+  {
+    "id": "clas-2012-ol-t10iic",
+    "subjectId": "classical-studies",
+    "level": "ordinary",
+    "year": 2012,
+    "section": "Topic 10(ii)",
+    "topicId": "classical-studies-legacy-10",
+    "conceptId": "description-monument-showing-wheeler-words-continuous",
+    "questionRef": "2012 OL Topic 10(ii) Q(c)",
+    "questionText": "Give a description of the monument showing how, in Wheeler’s words, “the continuous style works.”",
+    "totalMarks": 30,
+    "notes": "clt_all.py: reference. The scheme prints '30 marks (10, 10, 10) Max 20 if ‘continuous’ is not treated.' for this part. Prepared grouped-cap candidate only; source gate and app acceptance pending.",
+    "stem": "(a) Identify the monument shown in Photograph F on Paper X.",
+    "sourceMaterial": {
+      "kind": "source-illustration",
+      "label": "PAPER X — Photograph F",
+      "title": "Paper X — the printed images",
+      "pages": [
+        4
+      ],
+      "sourceLabel": "Picture/Illustration",
+      "attribution": "Photographs E, F, G and H are taken from Roman Art and Architecture, M. Wheeler, Thames & Hudson. SEC Classical Studies 2012 Ordinary Level Paper X — © State Examinations Commission.",
+      "presentationNote": "The accompanying illustration booklet, exactly as it was printed for the examination.",
+      "sourceFileid": "LC008GLP004EV",
+      "regions": [
+        {
+          "p": 4,
+          "r": [
+            0.0393,
+            0.0248,
+            0.8388,
+            0.4039
+          ]
+        }
+      ]
+    },
+    "coversAsks": 1,
+    "kind": "rubric",
+    "rubric": {
+      "system": "language-points",
+      "count": 1,
+      "taskRequirements": [
+        "30 marks (10, 10, 10) Max 20 if ‘continuous’ is not treated.\n\nFeatures of the structure are accepted as relevant here as well the relief sculpture. A Doric column, of Parian marble; it has a base which is the funerary chamber containing the ashes of Trajan and his wife. Wheeler points out the importance of the figure of Trajan who is present in all the scenes and almost acts as a linking figure. The sculptor allows one scene to blend into another in a continuous flow. There is “a long succession of mounting episodes”; “action flows unhesitatingly from episode to episode”. What at first glance looks like a confused jumble of figures turns into a compelling narrative."
+      ],
+      "groups": [
+        {
+          "id": "response",
+          "label": "Complete response",
+          "rows": [],
+          "criteria": [
+            {
+              "id": "allocation-1",
+              "label": "First published allocation",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-2",
+              "label": "Second published allocation",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": []
+            },
+            {
+              "id": "allocation-3",
+              "label": "Third published allocation",
+              "maxMarks": 10,
+              "permittedMarks": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ],
+              "guidance": []
+            }
+          ]
+        }
+      ],
+      "allocationCap": {
+        "maxMarks": 30,
+        "sourceText": "30 marks (10, 10, 10) Max 20 if ‘continuous’ is not treated.",
+        "schemePages": [
+          12
+        ],
+        "limits": [
+          {
+            "id": "source-cap",
+            "maxMarks": 20,
+            "when": {
+              "flag": "source-cap-applies",
+              "prompt": "‘continuous’ is not treated"
+            },
+            "sourceText": "Max 20 if ‘continuous’ is not treated.",
+            "schemePages": [
+              12
+            ]
+          }
+        ]
+      },
+      "markingGuideNote": "Assess the complete response against the original guidance. The printed condition caps the combined award."
+    }
+  }
+]
