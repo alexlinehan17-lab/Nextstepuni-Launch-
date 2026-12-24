@@ -90802,10 +90802,6 @@
      "page": 35,
      "items": [
       {
-       "id": "e1",
-       "text": "Possible responses include:"
-      },
-      {
        "id": "e2",
        "text": "Benefits",
        "detail": [
@@ -103156,10 +103152,6 @@
        "text": "2 (C) (ii) Benefits"
       },
       {
-       "id": "e2",
-       "text": "Possible responses include"
-      },
-      {
        "id": "e3",
        "text": "Government Revenue:",
        "detail": [
@@ -103207,10 +103199,6 @@
         "consumers e.g. Eircom/Aer Lingus.",
         "2 (C) Challenges:"
        ]
-      },
-      {
-       "id": "e8",
-       "text": "Possible responses include:"
       },
       {
        "id": "e9",
@@ -103780,10 +103768,6 @@
        "text": "Reasons for staying in the EU"
       },
       {
-       "id": "e3",
-       "text": "Possible responses include"
-      },
-      {
        "id": "e4",
        "text": "The creation of the Single Market in 1993 eliminated trade barriers within the EU, allowing for the free movement of goods, services, labour and capital between member states."
       },
@@ -103824,10 +103808,6 @@
         "Directives such as environmental directives help protect the",
         "environment etc."
        ]
-      },
-      {
-       "id": "e11",
-       "text": "Possible responses include"
       },
       {
        "id": "e12",
@@ -106475,10 +106455,6 @@
      "page": 51,
      "items": [
       {
-       "id": "e1",
-       "text": "Possible responses include:"
-      },
-      {
        "id": "e2",
        "text": "Little or no competition/small market",
        "detail": [
@@ -106974,10 +106950,6 @@
     "expected": {
      "page": 55,
      "items": [
-      {
-       "id": "e1",
-       "text": "Possible responses include:"
-      },
       {
        "id": "e2",
        "text": "Purpose of the finance/the matching principle:",
@@ -116230,10 +116202,6 @@
      "page": 30,
      "items": [
       {
-       "id": "e1",
-       "text": "Possible responses include:"
-      },
-      {
        "id": "e2",
        "text": "Employees",
        "detail": [
@@ -116880,10 +116848,6 @@
      "page": 35,
      "items": [
       {
-       "id": "e1",
-       "text": "Possible responses include:"
-      },
-      {
        "id": "e2",
        "text": "Benefits"
       },
@@ -117288,10 +117252,6 @@
     "expected": {
      "page": 38,
      "items": [
-      {
-       "id": "e1",
-       "text": "Possible responses include"
-      },
       {
        "id": "e2",
        "text": "Opportunities"
@@ -118488,10 +118448,6 @@
     "expected": {
      "page": 47,
      "items": [
-      {
-       "id": "e1",
-       "text": "Possible responses include:"
-      },
       {
        "id": "e2",
        "text": "Freedom to do new things. Enterprise is all about taking a risk and doing something new. There is no job description for the entrepreneur."
@@ -222379,10 +222335,6 @@
       {
        "id": "e13",
        "text": "Net Annual Salary 36,484"
-      },
-      {
-       "id": "e15",
-       "text": "Possible Responses"
       }
      ],
      "lifted": "geometry"

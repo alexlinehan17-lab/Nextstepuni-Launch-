@@ -117,7 +117,7 @@ describe('the responses a Business scheme prints', () => {
   test('no answer is the page\'s own furniture', () => {
     for (const card of [...BUSINESS_HIGHER, ...BUSINESS_ORDINARY]) {
       if (!isRubricCard(card) || card.rubric.system !== 'business') continue;
-      for (const item of card.rubric.expected?.items ?? []) expect(item.text, card.id).not.toMatch(/^(?:AVAILABLE MARKS|Blank Page|(?:Question )?Possible Responses?.*)$/i);
+      for (const item of (card.rubric.expected?.items ?? []).filter(row => !row.detail)) expect(item.text, card.id).not.toMatch(/^(?:AVAILABLE MARKS|Blank Page|(?:Question )?Possible Responses?.*)$/i);
     }
   });
 

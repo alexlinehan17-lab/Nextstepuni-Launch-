@@ -1037,6 +1037,7 @@ def without_furniture(card):
     out, items = [], expected['items']
     for n, item in enumerate(items):
         if FURNITURE.fullmatch(item['text'].strip()): continue
+        if not item.get('detail') and re.fullmatch(r'Possible responses?(?: include)?:?', item['text'].strip(), re.I): continue   # the list's own lead-in
         detail = [d for d in item.get('detail', []) if not FURNITURE.fullmatch(d.strip())]
         ends = '(Support Notes)' in detail
         if ends: detail = detail[:detail.index('(Support Notes)')]
