@@ -19916,7 +19916,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2026 Ordinary Level — © State Examinations Commission.",
     id: "maths-2026-ol-p1-q7-a-i-ii", topicId: "maths-3-3", conceptId: "p1-q7-a-i-ii",
     section: "B", questionRef: "2026 OL Paper 1 Q7(a)(i), Q7(a)(ii)",
-    stem: "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). The timetable on the original page gives the times of routes A to F at each stop from Dublin Airport to Waterford Bus Station.",
+    stem: "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii).",
     questionText: "(i) Cathal took one of the buses from the table above and arrived in Waterford Bus Station between 18:00 and 21:00. Which bus did he take? Tick one box only: A, B, C, D, E or F. (ii) Work out how long it takes Bus B to travel from Dublin Airport to Waterford Bus Station.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -19936,6 +19936,14 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Mathematics 2026 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
     },
+    questionFigure: {
+          "candId": "maths-2026-OL-ask-p1-q7-a-i",
+          "src": "/exam-figures/maths/markbank/maths-2026-OL-ask-p1-q7-a-i.png",
+          "srcHash": "3445295f7afbd393862d9552b9d95986",
+          "alt": "The question as printed on the paper — Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). (i) Cathal took one of the buses from the table above and arrived in Waterford Bus Station between 18:00 and 21:00. Which bus did he take? Tick one box only: A, B, C, D, E or F. (ii) Work out how long it takes Bus B to travel from Dublin Airport to Waterford Bus Station.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Mathematics 2026 Ordinary Level — © State Examinations Commission"
+    },
   } as SecCard,
   {
     ...base, qa: {"gates":["verbatim","tariff","figure"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-10-11"}, kind: "question",
@@ -19944,7 +19952,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2026 Ordinary Level — © State Examinations Commission.",
     id: "maths-2026-ol-p1-q7-a-iii", topicId: "maths-3-3", conceptId: "p1-q7-a-iii",
     section: "B", questionRef: "2026 OL Paper 1 Q7(a)(iii)",
-    stem: "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). The timetable on the original page gives the times of routes A to F at each stop from Dublin Airport to Waterford Bus Station.",
+    stem: "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii).",
     questionText: "In the table, T represents the time that bus E arrives at Gowran. It takes bus E 3 minutes less to travel from Royal Oak to Gowran than it does to travel from Gowran to Thomastown. Find the time represented by T.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -19963,6 +19971,14 @@ export const CARDS: SecCard[] = [
           "sourceFileid": "LC003GLP100EV.pdf",
           "attribution": "SEC Mathematics 2026 Ordinary Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "maths-2026-OL-ask-p1-q7-a-iii",
+          "src": "/exam-figures/maths/markbank/maths-2026-OL-ask-p1-q7-a-iii.png",
+          "srcHash": "28e889ec9a4624c043c7f37ecd57024c",
+          "alt": "The question as printed on the paper — Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). In the table, T represents the time that bus E arrives at Gowran. It takes bus E 3 minutes less to travel from Royal Oak to Gowran than it does to travel from Gowran to Thomastown. Find the time represented by T.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Mathematics 2026 Ordinary Level — © State Examinations Commission"
     },
   } as SecCard,
   {
@@ -50386,7 +50402,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q8-c-ii.png",
           "srcHash": "cea78a13399159acb249c964bedf7961",
-          "alt": "The question as printed on the paper — A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Show that the stone momentarily stops two seconds after being thrown, and find its height at that… Full card prompt: A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Show that the stone momentarily stops two seconds after being thrown, and find its height at that time.",
+          "alt": "The question as printed on the paper — A stone is thrown vertically upwards. The height s meters, of the stone after t seconds is given by: s = 5(4t − t²). Show that the stone momentarily stops two seconds after being thrown, and find its height at that time.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },

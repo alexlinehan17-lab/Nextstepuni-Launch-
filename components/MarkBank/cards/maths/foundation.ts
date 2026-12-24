@@ -14067,7 +14067,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2014 Foundation Level — © State Examinations Commission.",
     id: "maths-2014-fl-p2-project-q8a-a", topicId: "maths-2-1", conceptId: "p2-project-q8a-a",
     section: "A", questionRef: "2014 FL Paper 2 (Project Maths) Q8A(a)",
-    stem: "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
     questionText: "In the diagram below, construct a tangent to the circle at the point A.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -14085,6 +14084,14 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Mathematics 2014 Foundation Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
     },
+    questionFigure: {
+          "candId": "maths-2014-FL-ask-p2-q8A-a",
+          "src": "/exam-figures/maths/markbank/maths-2014-FL-ask-p2-q8A-a.png",
+          "srcHash": "1c7d8bbd9e6408b4fed8e3271977458b",
+          "alt": "The question as printed on the paper — In the diagram below, construct a tangent to the circle at the point A.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Mathematics 2014 Foundation Level — © State Examinations Commission"
+    },
   } as SecCard,
   {
     ...base, qa: {"gates":["verbatim","tariff","figure"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-10-07"}, kind: "question",
@@ -14093,7 +14100,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2014 Foundation Level — © State Examinations Commission.",
     id: "maths-2014-fl-p2-project-q8a-b", topicId: "maths-2-2", conceptId: "p2-project-q8a-b",
     section: "A", questionRef: "2014 FL Paper 2 (Project Maths) Q8A(b)",
-    stem: "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
     questionText: "The slope of the tangent at A is multiplied by the slope of the radius [OA]. Write down the result.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -14111,6 +14117,14 @@ export const CARDS: SecCard[] = [
           "attribution": "SEC Mathematics 2014 Foundation Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
     },
+    questionFigure: {
+          "candId": "maths-2014-FL-ask-p2-q8A-b",
+          "src": "/exam-figures/maths/markbank/maths-2014-FL-ask-p2-q8A-b.png",
+          "srcHash": "755dc5ea23050115bf2d48785a95c942",
+          "alt": "The question as printed on the paper — The slope of the tangent at A is multiplied by the slope of the radius [OA]. Write down the result.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Mathematics 2014 Foundation Level — © State Examinations Commission"
+    },
   } as SecCard,
   {
     ...base, qa: {"gates":["verbatim","tariff","figure"],"humanReviewedBy":"agent-verified","humanReviewedAt":"2026-10-07"}, kind: "question",
@@ -14119,7 +14133,6 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2014 Foundation Level — © State Examinations Commission.",
     id: "maths-2014-fl-p2-project-q8a-c", topicId: "maths-2-1", conceptId: "p2-project-q8a-c",
     section: "A", questionRef: "2014 FL Paper 2 (Project Maths) Q8A(c)",
-    stem: "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
     questionText: "A second tangent is drawn to the circle at the point D. This line is parallel to the tangent at A. Mark the point D on the circle.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -14136,6 +14149,14 @@ export const CARDS: SecCard[] = [
           "sourceFileid": "LC003BLP230EV.pdf",
           "attribution": "SEC Mathematics 2014 Foundation Level examination paper — © State Examinations Commission.",
           "presentationNote": "Open the original question pages to inspect the notation, graphs, diagrams and any earlier parts needed for this task. Zoom in, then close the pages to return to your answer."
+    },
+    questionFigure: {
+          "candId": "maths-2014-FL-ask-p2-q8A-c",
+          "src": "/exam-figures/maths/markbank/maths-2014-FL-ask-p2-q8A-c.png",
+          "srcHash": "cc295dfc123e7362d30b231cf103afa9",
+          "alt": "The question as printed on the paper — A second tangent is drawn to the circle at the point D. This line is parallel to the tangent at A. Mark the point D on the circle.",
+          "lettersVisible": [],
+          "attribution": "SEC Leaving Certificate Mathematics 2014 Foundation Level — © State Examinations Commission"
     },
   } as SecCard,
   {

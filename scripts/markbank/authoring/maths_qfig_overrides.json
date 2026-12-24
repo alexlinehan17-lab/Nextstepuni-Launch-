@@ -44559,5 +44559,32 @@
       }
     ],
     "description": "Seán is making a toy boat. His design is shown below. He is working on the sails. |AB| = 24 cm, |BC| = 32 cm and |∠BCD| = 38°. Seán needs to make an accurate drawing of the flag at the top of the mast. The flag is a triangle with sides of length 7 cm, 7 cm, and 4 cm. Construct an accurate triangle with sides 7 cm, 7 cm and 4 cm."
+  },
+  "maths-2026-ol-p1-q7-a-i-ii": {
+    "description": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). (i) Cathal took one of the buses from the table above and arrived in Waterford Bus Station between 18:00 and 21:00. Which bus did he take? Tick one box only: A, B, C, D, E or F. (ii) Work out how long it takes Bus B to travel from Dublin Airport to Waterford Bus Station."
+  },
+  "maths-2026-ol-p1-q7-a-iii": {
+    "description": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). In the table, T represents the time that bus E arrives at Gowran. It takes bus E 3 minutes less to travel from Royal Oak to Gowran than it does to travel from Gowran to Thomastown. Find the time represented by T."
+  },
+  "maths-2014-fl-p2-project-q8a-a": {
+    "description": "In the diagram below, construct a tangent to the circle at the point A."
+  },
+  "maths-2014-fl-p2-project-q8a-b": {
+    "description": "The slope of the tangent at A is multiplied by the slope of the radius [OA]. Write down the result."
+  },
+  "maths-2014-fl-p2-project-q8a-c": {
+    "regions": [
+      {
+        "page": 12,
+        "top": 126,
+        "bottom": 516
+      },
+      {
+        "page": 12,
+        "top": 630,
+        "bottom": 665
+      }
+    ],
+    "description": "A second tangent is drawn to the circle at the point D. This line is parallel to the tangent at A. Mark the point D on the circle."
   }
 }

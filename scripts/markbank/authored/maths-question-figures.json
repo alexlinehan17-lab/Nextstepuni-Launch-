@@ -138,7 +138,7 @@
  "maths-2021-ol-p2-q4-a-iv": "maths-2021-OL-ask-p2-q4-a-iv",
  "maths-2021-ol-p2-q5-a": "maths-2021-OL-ask-p2-q5-a",
  "maths-2021-ol-p2-q5-b-iii": "maths-2021-OL-ask-p2-q5-b-iii",
- "maths-2021-ol-p2-q6-b-ii": "maths-2021-OL-ask-p2-q6",
+ "maths-2021-ol-p2-q6-b-ii": "maths-2021-OL-ask-p2-q6-b-ii",
  "maths-2021-ol-p2-q6-a-i": "maths-2021-OL-ask-p2-q6-a-i",
  "maths-2021-ol-p2-q6-b-i": "maths-2021-OL-ask-p2-q6-b-i",
  "maths-2021-ol-p2-q7-a-i": "maths-2021-OL-ask-p2-q7-a-i",
@@ -839,7 +839,6 @@
  "maths-2021-ol-p2-q1-c": "maths-2021-OL-ask-p2-q1-c",
  "maths-2021-ol-p2-q3-b": "maths-2021-OL-ask-p2-q3-b",
  "maths-2021-ol-p2-q4-a": "maths-2021-OL-ask-p2-q4-a",
- "maths-2021-ol-p2-q6-b-ii": "maths-2021-OL-ask-p2-q6-b-ii",
  "maths-2021-ol-p2-q9-b": "maths-2021-OL-ask-p2-q9-b",
  "maths-2024-hl-p2-q1-a-i": "maths-2024-HL-ask-p2-q1-a-i",
  "maths-2024-hl-p2-q1-b": "maths-2024-HL-ask-p2-q1-b",
@@ -3993,5 +3992,10 @@
  "maths-2010-fl-p2-project-q8-b": "maths-2010-FL-ask-p2-project-q8-b",
  "maths-2010-fl-p2-project-q8-c": "maths-2010-FL-ask-p2-project-q8-c",
  "maths-2010-fl-p2-project-q8-d": "maths-2010-FL-ask-p2-project-q8-d",
- "maths-2010-fl-p2-project-q8-e": "maths-2010-FL-ask-p2-project-q8-e"
+ "maths-2010-fl-p2-project-q8-e": "maths-2010-FL-ask-p2-project-q8-e",
+ "maths-2026-ol-p1-q7-a-i-ii": "maths-2026-OL-ask-p1-q7-a-i",
+ "maths-2026-ol-p1-q7-a-iii": "maths-2026-OL-ask-p1-q7-a-iii",
+ "maths-2014-fl-p2-project-q8a-a": "maths-2014-FL-ask-p2-q8A-a",
+ "maths-2014-fl-p2-project-q8a-b": "maths-2014-FL-ask-p2-q8A-b",
+ "maths-2014-fl-p2-project-q8a-c": "maths-2014-FL-ask-p2-q8A-c"
 }

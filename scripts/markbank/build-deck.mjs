@@ -1841,11 +1841,13 @@ const figureRecord = (key) => {
 function accessibleQuestionFigureAlt(alt, card) {
   const repaired = repairText(alt ?? '').trim();
   if (SUBJECT_ID !== 'maths' || repaired.length !== 259) return repaired;
-  const context = repaired.replace(/\s+\S*$/, '').trimEnd();
   const prompt = [card.stem, card.questionText]
     .filter(value => typeof value === 'string' && value.trim())
     .join(' ')
     .trim();
+  // A description that is already the whole printed prompt was not cut, whatever its length (24 Dec 2026).
+  if (repaired === `The question as printed on the paper — ${prompt}`) return repaired;
+  const context = repaired.replace(/\s+\S*$/, '').trimEnd();
   return `${context}… Full card prompt: ${prompt}`;
 }
 

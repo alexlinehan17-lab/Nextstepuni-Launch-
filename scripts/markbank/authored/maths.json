@@ -57546,7 +57546,6 @@
   "subjectId": "maths",
   "section": "A",
   "questionRef": "2014 FL Paper 2 (Project Maths) Q8A(a)",
-  "stem": "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
   "questionText": "In the diagram below, construct a tangent to the circle at the point A.",
   "tariffModel": {
    "kind": "questionTotal"
@@ -57561,7 +57560,8 @@
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
   ],
-  "notes": "Independently visually checked against the 2014 Foundation Paper 2 and its scheme on 2026-10-07."
+  "notes": "Independently visually checked against the 2014 Foundation Paper 2 and its scheme on 2026-10-07.",
+  "questionFigureKey": "maths-2014-FL-ask-p2-q8A-a"
  },
  {
   "id": "maths-2014-fl-p2-project-q8a-b",
@@ -57572,7 +57572,6 @@
   "subjectId": "maths",
   "section": "A",
   "questionRef": "2014 FL Paper 2 (Project Maths) Q8A(b)",
-  "stem": "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
   "questionText": "The slope of the tangent at A is multiplied by the slope of the radius [OA]. Write down the result.",
   "tariffModel": {
    "kind": "questionTotal"
@@ -57587,7 +57586,8 @@
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
   ],
-  "notes": "Independently visually checked against the 2014 Foundation Paper 2 and its scheme on 2026-10-07."
+  "notes": "Independently visually checked against the 2014 Foundation Paper 2 and its scheme on 2026-10-07.",
+  "questionFigureKey": "maths-2014-FL-ask-p2-q8A-b"
  },
  {
   "id": "maths-2014-fl-p2-project-q8a-c",
@@ -57598,7 +57598,6 @@
   "subjectId": "maths",
   "section": "A",
   "questionRef": "2014 FL Paper 2 (Project Maths) Q8A(c)",
-  "stem": "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
   "questionText": "A second tangent is drawn to the circle at the point D. This line is parallel to the tangent at A. Mark the point D on the circle.",
   "tariffModel": {
    "kind": "questionTotal"
@@ -57613,7 +57612,8 @@
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
   ],
-  "notes": "Independently visually checked against the 2014 Foundation Paper 2 and its scheme on 2026-10-07."
+  "notes": "Independently visually checked against the 2014 Foundation Paper 2 and its scheme on 2026-10-07.",
+  "questionFigureKey": "maths-2014-FL-ask-p2-q8A-c"
  },
  {
   "id": "maths-2014-fl-p2-project-q8b-a",
@@ -62061,7 +62061,7 @@
   "subjectId": "maths",
   "section": "B",
   "questionRef": "2026 OL Paper 1 Q7(a)(i), Q7(a)(ii)",
-  "stem": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). The timetable on the original page gives the times of routes A to F at each stop from Dublin Airport to Waterford Bus Station.",
+  "stem": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii).",
   "questionText": "(i) Cathal took one of the buses from the table above and arrived in Waterford Bus Station between 18:00 and 21:00. Which bus did he take? Tick one box only: A, B, C, D, E or F. (ii) Work out how long it takes Bus B to travel from Dublin Airport to Waterford Bus Station.",
   "tariffModel": {
    "kind": "questionTotal"
@@ -62090,7 +62090,8 @@
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
   ],
-  "notes": "Independently visually checked against the 2026 Ordinary Level Paper 1 and its scheme on 2026-10-11."
+  "notes": "Independently visually checked against the 2026 Ordinary Level Paper 1 and its scheme on 2026-10-11.",
+  "questionFigureKey": "maths-2026-OL-ask-p1-q7-a-i"
  },
  {
   "id": "maths-2026-ol-p1-q7-a-iii",
@@ -62101,7 +62102,7 @@
   "subjectId": "maths",
   "section": "B",
   "questionRef": "2026 OL Paper 1 Q7(a)(iii)",
-  "stem": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). The timetable on the original page gives the times of routes A to F at each stop from Dublin Airport to Waterford Bus Station.",
+  "stem": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii).",
   "questionText": "In the table, T represents the time that bus E arrives at Gowran. It takes bus E 3 minutes less to travel from Royal Oak to Gowran than it does to travel from Gowran to Thomastown. Find the time represented by T.",
   "tariffModel": {
    "kind": "questionTotal"
@@ -62123,7 +62124,8 @@
     "contextNote": "The original scheme reader provides the full solution, including graphical answers and all credit notes."
    }
   ],
-  "notes": "Independently visually checked against the 2026 Ordinary Level Paper 1 and its scheme on 2026-10-11."
+  "notes": "Independently visually checked against the 2026 Ordinary Level Paper 1 and its scheme on 2026-10-11.",
+  "questionFigureKey": "maths-2026-OL-ask-p1-q7-a-iii"
  },
  {
   "id": "maths-2026-ol-p1-q7-b",

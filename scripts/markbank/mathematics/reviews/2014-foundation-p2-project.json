@@ -959,7 +959,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
+      "stem": "",
       "questionText": "In the diagram below, construct a tangent to the circle at the point A.",
       "solutionQuotes": [
         "Any work of merit"
@@ -990,7 +990,7 @@
         "mathematics-foundation-co-ordinate-geometry-of-the-line",
         "mathematics-foundation-geometry"
       ],
-      "stem": "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
+      "stem": "",
       "questionText": "The slope of the tangent at A is multiplied by the slope of the radius [OA]. Write down the result.",
       "solutionQuotes": [
         "Any work of merit"
@@ -1021,7 +1021,7 @@
       "examTopicIds": [
         "mathematics-foundation-geometry"
       ],
-      "stem": "The original diagram shows a circle with centre O and a point A on the circle, joined by radius [OA]. This is Question 8A, an alternative to Question 8B.",
+      "stem": "",
       "questionText": "A second tangent is drawn to the circle at the point D. This line is parallel to the tangent at A. Mark the point D on the circle.",
       "solutionQuotes": [
         "Draws correct tangent"

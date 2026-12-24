@@ -57039,7 +57039,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2011-HL-ask-p2-q5-c-i",
           "src": "/exam-figures/maths/markbank/maths-2011-HL-ask-p2-q5-c-i.png",
           "srcHash": "d9bb42da58912528c870b6ca6cd3fb75",
-          "alt": "The question as printed on the paper — A and B are helicopter landing pads on level ground, and C is on the same level. |BC| = 800 m, |AC| = 900 m, ∠BCA = 60°. A helicopter D is vertically above A; its angle of elevation from C is 30°. Find |AD| in surd… Full card prompt: A and B are helicopter landing pads on level ground, and C is on the same level. |BC| = 800 m, |AC| = 900 m, ∠BCA = 60°. A helicopter D is vertically above A; its angle of elevation from C is 30°. Find |AD| in surd form.",
+          "alt": "The question as printed on the paper — A and B are helicopter landing pads on level ground, and C is on the same level. |BC| = 800 m, |AC| = 900 m, ∠BCA = 60°. A helicopter D is vertically above A; its angle of elevation from C is 30°. Find |AD| in surd form.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2011 Higher Level — © State Examinations Commission"
     },

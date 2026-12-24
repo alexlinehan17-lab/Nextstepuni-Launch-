@@ -151074,5 +151074,60 @@
   "year": 2015,
   "level": "ordinary",
   "attribution": "SEC Leaving Certificate Chemistry 2015 Ordinary Level — © State Examinations Commission"
+ },
+ "maths-2026-OL-ask-p1-q7-a-i": {
+  "src": "/exam-figures/maths/markbank/maths-2026-OL-ask-p1-q7-a-i.png",
+  "md5": "3445295f7afbd393862d9552b9d95986",
+  "alt": "The question as printed on the paper — Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). (i) Cathal took one of the buses from the table above and arrived in Waterford Bus Station between 18:00 and 21:00. Which bus did he take? Tick one box only: A, B, C, D, E or F. (ii) Work out how long it takes Bus B to travel from Dublin Airport to Waterford Bus Station.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 OL Paper 1 Q7(a)(i), Q7(a)(ii)",
+  "year": 2026,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Mathematics 2026 Ordinary Level — © State Examinations Commission"
+ },
+ "maths-2026-OL-ask-p1-q7-a-iii": {
+  "src": "/exam-figures/maths/markbank/maths-2026-OL-ask-p1-q7-a-iii.png",
+  "md5": "28e889ec9a4624c043c7f37ecd57024c",
+  "alt": "The question as printed on the paper — Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii). In the table, T represents the time that bus E arrives at Gowran. It takes bus E 3 minutes less to travel from Royal Oak to Gowran than it does to travel from Gowran to Thomastown. Find the time represented by T.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2026 OL Paper 1 Q7(a)(iii)",
+  "year": 2026,
+  "level": "ordinary",
+  "attribution": "SEC Leaving Certificate Mathematics 2026 Ordinary Level — © State Examinations Commission"
+ },
+ "maths-2014-FL-ask-p2-q8A-a": {
+  "src": "/exam-figures/maths/markbank/maths-2014-FL-ask-p2-q8A-a.png",
+  "md5": "1c7d8bbd9e6408b4fed8e3271977458b",
+  "alt": "The question as printed on the paper — In the diagram below, construct a tangent to the circle at the point A.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2014 FL Paper 2 (Project Maths) Q8A(a)",
+  "year": 2014,
+  "level": "foundation",
+  "attribution": "SEC Leaving Certificate Mathematics 2014 Foundation Level — © State Examinations Commission"
+ },
+ "maths-2014-FL-ask-p2-q8A-b": {
+  "src": "/exam-figures/maths/markbank/maths-2014-FL-ask-p2-q8A-b.png",
+  "md5": "755dc5ea23050115bf2d48785a95c942",
+  "alt": "The question as printed on the paper — The slope of the tangent at A is multiplied by the slope of the radius [OA]. Write down the result.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2014 FL Paper 2 (Project Maths) Q8A(b)",
+  "year": 2014,
+  "level": "foundation",
+  "attribution": "SEC Leaving Certificate Mathematics 2014 Foundation Level — © State Examinations Commission"
+ },
+ "maths-2014-FL-ask-p2-q8A-c": {
+  "src": "/exam-figures/maths/markbank/maths-2014-FL-ask-p2-q8A-c.png",
+  "md5": "cc295dfc123e7362d30b231cf103afa9",
+  "alt": "The question as printed on the paper — A second tangent is drawn to the circle at the point D. This line is parallel to the tangent at A. Mark the point D on the circle.",
+  "lettersVisible": [],
+  "labelMeanings": [],
+  "questionRef": "2014 FL Paper 2 (Project Maths) Q8A(c)",
+  "year": 2014,
+  "level": "foundation",
+  "attribution": "SEC Leaving Certificate Mathematics 2014 Foundation Level — © State Examinations Commission"
  }
 }

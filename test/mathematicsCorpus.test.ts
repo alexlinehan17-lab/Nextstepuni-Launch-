@@ -147,7 +147,7 @@ const liftedStem = (card: SecQuestionCard) => {
 type WordingEntry = { id: string; stemAfter: string | null; askAfter?: string };
 const WORDING_RECORDS: { file: string; cards: WordingEntry[] }[] =
   readdirSync(`${__dirname}/../scripts/markbank/authoring/reviews`)
-    .filter(f => /^maths-wording-(\d{4}-)?\d{8}\.json$/.test(f))
+    .filter(f => /^maths-wording-(\d{4}-|pictured-)?\d{8}\.json$/.test(f))
     .sort((a, b) => a.slice(-13).localeCompare(b.slice(-13)) || a.localeCompare(b))
     .map(file => ({ file, cards: JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authoring/reviews/${file}`, 'utf8')).cards }));
 const WORDED_STEMS: Map<string, string | undefined> = new Map(
@@ -1801,7 +1801,7 @@ describe('2013 Higher Project Maths Paper 1', () => {
         .toEqual(expect.arrayContaining(task.examTopicIds));
     }
     expectWordedStem(card('5-b'));
-    expect(card('6-d').questionFigure?.alt).toContain('Part (b)');
+    expect(card('6-d').questionFigure?.alt).toContain('percentage error in your answer to (b)');
     expectWordedStem(card('9-e'));
   });
   it('clarifies genuine source mistakes while preserving the original models', () => {
@@ -1924,7 +1924,7 @@ describe('2013 Ordinary Project Maths Paper 1', () => {
     }
     expect(card('5').questionFigure?.alt).toContain('(c)');
     expect(card('3-b-ii-abcde').questionFigure?.alt).toContain('Mark 5 of the numbers in the table');
-    expect(card('9-b').questionFigure?.alt).toContain('20 items');
+    expect(card('9-b').questionFigure?.alt).toContain('Find the profit the company makes on that day');
   });
 });
 
@@ -1959,7 +1959,7 @@ describe('2013 Ordinary Project Maths Paper 2', () => {
     expect(card('7-i').totalMarks).toBe(5);
     expect(card('7-i').figure?.src).toContain('p047-i1');
     expect(card('7-i').questionFigure?.alt).toContain('scatter plot');
-    expect(card('7-f').questionFigure?.alt).toContain('75 174');
+    expect(card('7-f').questionFigure?.alt).toContain('estimate the number of people who died in Ireland in 2010');
     expect(card('8-c-ii').questionFigure?.alt).toContain('midpoint');
   });
   it('keeps exact Project booklet sources, diagrams and canonical Atlas placements', () => {
@@ -2018,7 +2018,7 @@ describe('2013 Foundation Project Maths Paper 1', () => {
       .toEqual(['1','3-a','3-b','5-a','5-b','5-c'].map(s=>card(s).id).sort());
     expect(card('8-b').section).toBe('A');
     expect(card('9-a-i').section).toBe('B');
-    expect(card('9-a-iv').questionFigure?.alt).toContain('18:40–22:35');
+    expect(card('9-a-iv').questionFigure?.alt).toContain('At what time did their flight arrive back in Dublin?');
     expectWordedStem(card('10-h'));
   });
   it('keeps exact Foundation Project sources, visual answers and canonical Atlas placements', () => {
@@ -2083,7 +2083,7 @@ describe('2013 Foundation Project Maths Paper 2', () => {
     expect(card('4-e').figure?.sourceNote).toContain('repeats age 55');
     expect(card('3-a-meal-01').figure?.sourceNote).toContain('one starter, one main course and one dessert');
     expectWordedStem(card('7-b-iii'));
-    expect(card('8a-b').questionFigure?.alt).toContain('|PQ| = 7 cm');
+    expect(card('8a-b').questionFigure?.alt).toContain('construct the image of the triangle PQR under the central symmetry in the point P');
     expect(card('8b-e').questionFigure?.alt).toContain('axial symmetry');
     expect(card('10-b-ii').questionFigure?.alt).toContain('70 m');
     expect(card('8b-e').section).toBe('A');
@@ -2155,9 +2155,9 @@ describe('2013 Higher Project Maths Phase 2 Paper 1', () => {
     }
   });
   it('keeps dependent equations and diagrams while preserving the parallel Phase 3 catalogue', () => {
-    expect(card('7-b-ii').questionFigure?.alt).toContain('dy/dx = −2e^t(t + e^t)');
+    expect(card('7-b-ii').questionFigure?.alt).toContain('find the equation of the tangent to the curve at the point x = 2');
     expect(card('7-c-ii').questionFigure?.alt).toContain('sin⁻¹x');
-    expect(card('8-c-iii').questionFigure?.alt).toContain('y = 4x and y = x³');
+    expect(card('8-c-iii').questionFigure?.alt).toContain('total area enclosed between the two graphs');
     expect(card('4-a-ii').figure?.sourceNote).toContain('€392');
     expect(card('4-a-ii').figure?.sourceNote).toContain('€393');
     const names=mathsSchemeCatalogue.map(f=>f.file);
@@ -2281,8 +2281,8 @@ describe('2013 Ordinary Project Maths Phase 2 Paper 1', () => {
         .toEqual(expect.arrayContaining(task.examTopicIds));
     }
     expect(card('3-b-ii-abcde').questionText).toContain('Mark 5 of the numbers');
-    expect(card('7-c-iii').questionFigure?.alt).toContain('slope of l₁');
-    expect(card('8-b-ii').questionFigure?.alt).toContain('local maximum');
+    expect(card('7-c-iii').questionFigure?.alt).toContain('by finding the value of f′(x) at x = −1');
+    expect(card('8-b-ii').questionFigure?.alt).toContain('Hence, draw a sketch of the function g');
     expect(card('1-d').rows.map(r=>r.verbatim).join(' ')).toContain('−1 − 2i');
     expect(card('6-f').rows.map(r=>r.verbatim).join(' ')).toContain('other valid formula');
     expect(card('8-c-ii').totalMarks).toBe(5);
@@ -2319,7 +2319,7 @@ describe('2013 Ordinary Project Maths Phase 2 Paper 2', () => {
     expect(card('7-i').totalMarks).toBe(5);
     expect(card('7-i').figure?.src).toContain('p047-i1');
     expect(card('7-i').questionFigure?.alt).toContain('scatter plot');
-    expect(card('7-f').questionFigure?.alt).toContain('75 174');
+    expect(card('7-f').questionFigure?.alt).toContain('estimate the number of people who died in Ireland in 2010');
     expect(card('8-c-ii').questionFigure?.alt).toContain('midpoint');
   });
   it('keeps exact Phase 2 booklet sources, diagrams and canonical Atlas placements', () => {
@@ -2399,7 +2399,7 @@ describe('2013 Foundation Project Maths Phase 2 Paper 1', () => {
       .toEqual(['1','3-a','3-b','5-a','5-b','5-c'].map(s=>card(s).id).sort());
     expect(card('7-c').section).toBe('A');
     expect(card('8-a-i').section).toBe('B');
-    expect(card('8-a-iv').questionFigure?.alt).toContain('18:40–22:35');
+    expect(card('8-a-iv').questionFigure?.alt).toContain('At what time did their flight arrive back in Dublin?');
     expect(card('10-a').section).toBe('C');
     expect(card('10-a').questionFigure?.alt).toContain('2x² − 3x − 6');
   });
@@ -2464,7 +2464,7 @@ describe('2013 Foundation Project Maths Phase 2 Paper 2', () => {
     expect(card('4-e').figure?.sourceNote).toBeUndefined();
     expect(card('3-a-meal-01').figure?.sourceNote).toContain('one starter, one main course and one dessert');
     expectWordedStem(card('7-b-iii'));
-    expect(card('8a-b').questionFigure?.alt).toContain('|PQ| = 7 cm');
+    expect(card('8a-b').questionFigure?.alt).toContain('construct the image of the triangle PQR under the central symmetry in the point P');
     expect(card('8b-e').questionFigure?.alt).toContain('axial symmetry');
     expect(card('10-b-ii').questionFigure?.alt).toContain('70 m');
     expect(card('8b-e').section).toBe('A');

@@ -61265,6 +61265,36 @@
    "set": {
     "stem": "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population."
    }
+  },
+  "maths-2026-ol-p1-q7-a-i-ii": {
+   "reason": "24 Dec 2026: the stem retold the question in the app's words and the card had no picture of the printed question. The question is now shown as printed (2026 OL Paper 1 Q7(a)(i), Q7(a)(ii)), cut by maths_question_figures.py, and the stem is the setup printed under (a), lifted from the text layer by lift_maths_pictured_20261224.py; the sentence that retold the timetable is cut. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii)."
+   }
+  },
+  "maths-2026-ol-p1-q7-a-iii": {
+   "reason": "24 Dec 2026: the stem retold the question in the app's words and the card had no picture of the printed question. The question is now shown as printed (2026 OL Paper 1 Q7(a)(iii)), cut by maths_question_figures.py, and the stem is the setup printed under (a), lifted from the text layer by lift_maths_pictured_20261224.py; the sentence that retold the timetable is cut. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": "Part of the bus timetable from Dublin Airport to Waterford Bus Station is shown below. Use the timetable to answer parts (a)(i), (a)(ii), and (a)(iii)."
+   }
+  },
+  "maths-2014-fl-p2-project-q8a-a": {
+   "reason": "24 Dec 2026: the stem retold the question in the app's words and the card had no picture of the printed question. The question is now shown as printed (2014 FL Paper 2 (Project Maths) Q8A(a)), cut by maths_question_figures.py, and the stem is no stem: the old one retold the diagram and the paper's choice \"Answer either 8A or 8B.\", which is not part of the question. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2014-fl-p2-project-q8a-b": {
+   "reason": "24 Dec 2026: the stem retold the question in the app's words and the card had no picture of the printed question. The question is now shown as printed (2014 FL Paper 2 (Project Maths) Q8A(b)), cut by maths_question_figures.py, and the stem is no stem: the old one retold the diagram and the paper's choice \"Answer either 8A or 8B.\", which is not part of the question. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
+  },
+  "maths-2014-fl-p2-project-q8a-c": {
+   "reason": "24 Dec 2026: the stem retold the question in the app's words and the card had no picture of the printed question. The question is now shown as printed (2014 FL Paper 2 (Project Maths) Q8A(c)), cut by maths_question_figures.py, and the stem is no stem: the old one retold the diagram and the paper's choice \"Answer either 8A or 8B.\", which is not part of the question. Rule of 23 Dec 2026: no question in our own words. Ids, marks and rows unchanged.",
+   "set": {
+    "stem": null
+   }
   }
  },
  "engineering": {
