@@ -201,6 +201,23 @@ def column_heading(lines, i, x):
         words=[t for px0,py0,px1,t in lines[j]['ws'] if abs(px0-x)<60 and LETTERS.search(t) and not MARK.match(t) and not BOX.match(t)]
         if words: return ' '.join(words)
     return ''
+FOLIO=re.compile(r'^(?:<box )?\d{1,3}>?$|^Page \d+ of \d+$')
+WORKINGS=re.compile(r'^(?:Question \d+\s*[-–—]\s*)?(?:workings\b|working\s*:)', re.I)
+def answer_lines(ls):
+    """A theory part's own lines. The page number at the foot is not text; the answer ends where the scheme sets out the
+    question's workings (a "Workings" heading, or a new page that is mostly figures) or its closing key to the
+    examiners' symbols ("Annotation / Use")."""
+    out=[]
+    for n,l in enumerate(ls):
+        ts=[t for *_,t in l['ws']]; text=' '.join(ts)
+        if l['yf']>0.86 and FOLIO.match(text): continue
+        if out and WORKINGS.match(text): break
+        if out and text in ('Annotation','Use','Annotation Use') and 'Correct element' in ' '.join(t for m in ls[n:n+4] for *_,t in m['ws']): break
+        if out and l['p']!=out[-1]['p']:
+            page=[t for m in ls[n:] if m['p']==l['p'] for *_,t in m['ws']]
+            if sum(1 for t in page if re.search(r'\d', t))>0.3*len(page): break
+        out.append(l)
+    return out
 def rows_of(lines, totals, grid_mode=False):
     """Rows from lines: each [N] with the figure before it and its label; a mark with no figure (a theory part)
     takes the unpriced lines after it as its text; a boxed total with no marks after it prices a block."""
@@ -213,10 +230,10 @@ def rows_of(lines, totals, grid_mode=False):
     def flush_box():
         nonlocal pending_box
         if pending_box and pending_box[2]:
-            n,p,texts,y=pending_box
+            n,p,ls,y=pending_box; texts=[' '.join(t for *_,t in l['ws']) for l in answer_lines(ls)]
             body=[t for t in texts if not re.fullmatch(r'(?:\(?[a-z]{1,4}\)\s*)+', t.strip())]
             if sum(ch.isalpha() for ch in ' '.join(body))>=10:   # a block of points, not a bare heading under a section total
-                rows.append({'text':' '.join(texts)[:400],'figure':None,'marks':n,'p':p,'y':y,'block':True})
+                rows.append({'text':' '.join(texts),'figure':None,'marks':n,'p':p,'y':y,'block':True})
         pending_box=None
     alternative=False
     for i,line in enumerate(lines):
@@ -241,10 +258,10 @@ def rows_of(lines, totals, grid_mode=False):
         if boxed and not marks:
             flush_box(); pending_box=(boxed[0], line['p'], [], round(line['y']))
             rest=[t for t in texts if not BOX.match(t)]
-            if rest: pending_box[2].append(' '.join(rest))
+            if rest: pending_box[2].append({**line,'ws':[w for w in ws if not BOX.match(w[3])]})
             continue
         if not marks:
-            if pending_box: pending_box[2].append(' '.join(texts))
+            if pending_box: pending_box[2].append(line)
             continue
         pending_box=None
         # a marks line: every token a mark, or a grid's marks row that also carries the row's total figure
@@ -322,8 +339,9 @@ def rows_of(lines, totals, grid_mode=False):
                     nt=[t for *_,t in lines[j]['ws']]
                     if any(MARK.match(t) or BOX.match(t) for t in nt) or (HEAD.match(nt[0]) and lines[j]['xf']<0.3 and j>i+1): break
                     if sum(1 for t in nt if FIG.match(t))>=2: break
-                    if LETTERS.search(' '.join(nt)): after.append(' '.join(nt))
-                    j+=1
+                    after.append(lines[j]); j+=1
+                after=[' '.join(t for *_,t in l['ws']) for l in answer_lines([line]+after)[1:]]
+                after=[t for t in after if LETTERS.search(t)]
                 block=False
                 if not after and only_marks and ws[0][0]/line['W']>=0.75:
                     # the part's total at the right margin under its block: the unpriced lines above it, back to the heading, are the part
@@ -335,7 +353,7 @@ def rows_of(lines, totals, grid_mode=False):
                         if LETTERS.search(' '.join(nt)) or any(FIG.match(t) for t in nt): before.insert(0, ' '.join(nt))
                         j-=1
                     if sum(ch.isalpha() for ch in ' '.join(before))>=4 or any(FIG.match(t) for b in before for t in b.split()): after=before; block=True
-                text=(' '.join([text]+after)).strip()[:400]
+                text=(' '.join([text]+after)).strip()
                 if block:
                     rows.append({'text':text,'figure':None,'marks':n,'p':line['p'],'y':round(line['y']),'block':True}); continue
             rows.append({'text':text or '(unlabelled)','figure':fig,'marks':n,'p':line['p'],'y':round(line['y'])})
@@ -410,7 +428,7 @@ def solve(cs, lines, totals, scale, grid_mode=False):
         need=c['totalMarks']*scale; got=0; take=[]
         seg=heading_span(lines, tp)
         if seg and seg[1]-seg[0]>=2 and not rows_of(lines[seg[0]:seg[1]], totals):
-            span=lines[seg[0]:seg[1]]; text=' '.join(t for l in span for *_,t in l['ws'] if not BOX.match(t))[:400]
+            span=lines[seg[0]:seg[1]]; text=' '.join(t for l in answer_lines(span) for *_,t in l['ws'] if not BOX.match(t))
             if sum(ch.isalpha() for ch in text)>=20:
                 resolved[c['id']]=[{'text':text,'figure':None,'marks':need,'p':span[0]['p'],'y':round(span[0]['y']),'block':True,'inferred':True}]; how[c['id']]='inferred'
                 continue
@@ -418,7 +436,7 @@ def solve(cs, lines, totals, scale, grid_mode=False):
         if got!=need:
             seg=heading_span(lines, tp)
             if got==0 and seg and not rows_of(lines[seg[0]:seg[1]], totals):
-                span=lines[seg[0]:seg[1]]; text=' '.join(t for l in span for *_,t in l['ws'] if not BOX.match(t))[:400]
+                span=lines[seg[0]:seg[1]]; text=' '.join(t for l in answer_lines(span) for *_,t in l['ws'] if not BOX.match(t))
                 resolved[c['id']]=[{'text':text,'figure':None,'marks':need,'p':span[0]['p'],'y':round(span[0]['y']),'block':True,'inferred':True}]; how[c['id']]='inferred'
                 continue
             ok=False; pos-=len(take); break
