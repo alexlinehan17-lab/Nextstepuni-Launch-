@@ -1,0 +1,141 @@
+﻿Source,Population or cohort,Period,Measure,Value,Unit,Source URL
+CSO NPO15,2018 non-progression,2019,Higher Education only,770,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2019,Higher Education and Further Education,90,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2019,Further Education only,740,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2019,All Education Types,1600,people,https://data.cso.ie/table/NPO15
+CSO NPO09,2018 non-progression,2019,Employment only,2295,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2018 non-progression,2019,Employment and Education,1245,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2018 non-progression,2019,Education only,360,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2018 non-progression,2019,Neither Employment nor Education,400,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2018 non-progression,2019,Not Captured,200,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2018 non-progression,2019,All Graduate Outcomes,4495,people,https://data.cso.ie/table/NPO09
+NPO15 calculation,Education participants,2019,Further education including both sectors,51.875,%,https://data.cso.ie/table/NPO15
+CSO NPO13,2018 non-progression,2019,Lower quartile,265,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2019,Median,350,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2019,Upper quartile,430,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2019,Employees,3520,people,https://data.cso.ie/table/NPO13
+CSO NPO15,2018 non-progression,2020,Higher Education only,1025,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2020,Higher Education and Further Education,85,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2020,Further Education only,610,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2020,All Education Types,1720,people,https://data.cso.ie/table/NPO15
+CSO NPO13,2018 non-progression,2020,Lower quartile,250,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2020,Median,345,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2020,Upper quartile,450,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2020,Employees,3245,people,https://data.cso.ie/table/NPO13
+CSO NPO15,2018 non-progression,2021,Higher Education only,1070,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2021,Higher Education and Further Education,85,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2021,Further Education only,570,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2021,All Education Types,1730,people,https://data.cso.ie/table/NPO15
+CSO NPO13,2018 non-progression,2021,Lower quartile,335,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2021,Median,430,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2021,Upper quartile,535,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2021,Employees,3385,people,https://data.cso.ie/table/NPO13
+CSO NPO15,2018 non-progression,2022,Higher Education only,1055,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2022,Higher Education and Further Education,60,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2022,Further Education only,580,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2022,All Education Types,1695,people,https://data.cso.ie/table/NPO15
+CSO NPO13,2018 non-progression,2022,Lower quartile,370,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2022,Median,490,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2022,Upper quartile,610,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2022,Employees,3530,people,https://data.cso.ie/table/NPO13
+CSO NPO15,2018 non-progression,2023,Higher Education only,855,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2023,Higher Education and Further Education,65,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2023,Further Education only,585,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2023,All Education Types,1505,people,https://data.cso.ie/table/NPO15
+CSO NPO13,2018 non-progression,2023,Lower quartile,430,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2023,Median,555,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2023,Upper quartile,695,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2023,Employees,3425,people,https://data.cso.ie/table/NPO13
+CSO NPO15,2018 non-progression,2024,Higher Education only,600,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2024,Higher Education and Further Education,45,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2024,Further Education only,570,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2018 non-progression,2024,All Education Types,1210,people,https://data.cso.ie/table/NPO15
+CSO NPO13,2018 non-progression,2024,Lower quartile,495,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2024,Median,615,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2024,Upper quartile,780,EUR/week,https://data.cso.ie/table/NPO13
+CSO NPO13,2018 non-progression,2024,Employees,3290,people,https://data.cso.ie/table/NPO13
+CSO NPO15,2019 non-progression,2020,Higher Education only,730,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2019 non-progression,2020,Higher Education and Further Education,140,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2019 non-progression,2020,Further Education only,635,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2019 non-progression,2020,All Education Types,1505,people,https://data.cso.ie/table/NPO15
+CSO NPO09,2019 non-progression,2020,Employment only,1760,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2019 non-progression,2020,Employment and Education,1035,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2019 non-progression,2020,Education only,470,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2019 non-progression,2020,Neither Employment nor Education,490,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2019 non-progression,2020,Not Captured,195,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2019 non-progression,2020,All Graduate Outcomes,3950,people,https://data.cso.ie/table/NPO09
+NPO15 calculation,Education participants,2020,Further education including both sectors,51.49501661129568,%,https://data.cso.ie/table/NPO15
+CSO NPO15,2020 non-progression,2021,Higher Education only,495,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2020 non-progression,2021,Higher Education and Further Education,105,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2020 non-progression,2021,Further Education only,520,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2020 non-progression,2021,All Education Types,1120,people,https://data.cso.ie/table/NPO15
+CSO NPO09,2020 non-progression,2021,Employment only,1390,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2020 non-progression,2021,Employment and Education,835,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2020 non-progression,2021,Education only,285,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2020 non-progression,2021,Neither Employment nor Education,360,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2020 non-progression,2021,Not Captured,125,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2020 non-progression,2021,All Graduate Outcomes,2990,people,https://data.cso.ie/table/NPO09
+NPO15 calculation,Education participants,2021,Further education including both sectors,55.80357142857143,%,https://data.cso.ie/table/NPO15
+CSO NPO15,2021 non-progression,2022,Higher Education only,730,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2021 non-progression,2022,Higher Education and Further Education,120,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2021 non-progression,2022,Further Education only,755,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2021 non-progression,2022,All Education Types,1610,people,https://data.cso.ie/table/NPO15
+CSO NPO09,2021 non-progression,2022,Employment only,2450,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2021 non-progression,2022,Employment and Education,1305,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2021 non-progression,2022,Education only,300,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2021 non-progression,2022,Neither Employment nor Education,350,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2021 non-progression,2022,Not Captured,235,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2021 non-progression,2022,All Graduate Outcomes,4645,people,https://data.cso.ie/table/NPO09
+NPO15 calculation,Education participants,2022,Further education including both sectors,54.34782608695652,%,https://data.cso.ie/table/NPO15
+CSO NPO15,2022 non-progression,2023,Higher Education only,945,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2022 non-progression,2023,Higher Education and Further Education,195,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2022 non-progression,2023,Further Education only,875,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2022 non-progression,2023,All Education Types,2015,people,https://data.cso.ie/table/NPO15
+CSO NPO09,2022 non-progression,2023,Employment only,2915,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2022 non-progression,2023,Employment and Education,1665,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2022 non-progression,2023,Education only,350,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2022 non-progression,2023,Neither Employment nor Education,385,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2022 non-progression,2023,Not Captured,260,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2022 non-progression,2023,All Graduate Outcomes,5580,people,https://data.cso.ie/table/NPO09
+NPO15 calculation,Education participants,2023,Further education including both sectors,53.101736972704714,%,https://data.cso.ie/table/NPO15
+CSO NPO15,2023 non-progression,2024,Higher Education only,820,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2023 non-progression,2024,Higher Education and Further Education,180,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2023 non-progression,2024,Further Education only,770,people,https://data.cso.ie/table/NPO15
+CSO NPO15,2023 non-progression,2024,All Education Types,1770,people,https://data.cso.ie/table/NPO15
+CSO NPO09,2023 non-progression,2024,Employment only,2170,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2023 non-progression,2024,Employment and Education,1465,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2023 non-progression,2024,Education only,305,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2023 non-progression,2024,Neither Employment nor Education,285,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2023 non-progression,2024,Not Captured,240,people,https://data.cso.ie/table/NPO09
+CSO NPO09,2023 non-progression,2024,All Graduate Outcomes,4465,people,https://data.cso.ie/table/NPO09
+NPO15 calculation,Education participants,2024,Further education including both sectors,53.67231638418079,%,https://data.cso.ie/table/NPO15
+StudentSurvey.ie Fig 13,Six reason rows,2026,Money,2960,responses,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Money,2026,Would recommend college,63,%,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Six reason rows,2026,Course fit,2477,responses,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Course fit,2026,Would recommend college,53,%,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Six reason rows,2026,Personal or family,2126,responses,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Personal or family,2026,Would recommend college,66,%,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Six reason rows,2026,Taking a job,1263,responses,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Taking a job,2026,Would recommend college,57,%,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Six reason rows,2026,Transferring,1191,responses,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Transferring,2026,Would recommend college,37,%,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Six reason rows,2026,Other reasons,3019,responses,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+StudentSurvey.ie Fig 13,Other reasons,2026,Would recommend college,55,%,https://studentsurvey.ie/sites/default/files/2026-12/2026%20Taught%20Student%20Survey%20Nation%20Report.pdf
+HEA Table 5.1,DEIS vs other non-fee non-grind,2021/22,School factors,1.48,odds ratio,https://hea.ie/assets/uploads/2024/02/Analysis-of-Non-Progression-2016-17-to-2021-22-Detailed-Report-1.pdf
+HEA Table 5.1,DEIS vs other non-fee non-grind,2021/22,Add college factors,1.3,odds ratio,https://hea.ie/assets/uploads/2024/02/Analysis-of-Non-Progression-2016-17-to-2021-22-Detailed-Report-1.pdf
+HEA Table 5.1,DEIS vs other non-fee non-grind,2021/22,Add social background,1.22,odds ratio,https://hea.ie/assets/uploads/2024/02/Analysis-of-Non-Progression-2016-17-to-2021-22-Detailed-Report-1.pdf
+HEA Table 5.1,DEIS vs other non-fee non-grind,2021/22,Add Leaving Cert results,1.2,odds ratio,https://hea.ie/assets/uploads/2024/02/Analysis-of-Non-Progression-2016-17-to-2021-22-Detailed-Report-1.pdf
+HEA progression,No next-year enrolment,2023/24,Disadvantaged areas,15.4,%,https://hea.ie/statistics/data-for-download-and-visualisations/students/progression/hea-progression-and-completion-report-2026/hea-non-progression-by-student-characteristics-2026/
+HEA progression,No next-year enrolment,2023/24,All entrants,9.3,%,https://hea.ie/statistics/data-for-download-and-visualisations/students/progression/hea-progression-and-completion-report-2026/hea-non-progression-by-student-characteristics-2026/
+HEA progression,No next-year enrolment,2023/24,Affluent areas,6.4,%,https://hea.ie/statistics/data-for-download-and-visualisations/students/progression/hea-progression-and-completion-report-2026/hea-non-progression-by-student-characteristics-2026/
+HEA survey Table 4,Institutions examining progression,2025,Programme or discipline,14,out of 17,https://hea.ie/assets/uploads/2025/08/Report-on-Student-Progression-Survey-Outcomes-1.pdf
+HEA survey Table 4,Institutions examining progression,2025,HEAR entrants,11,out of 17,https://hea.ie/assets/uploads/2025/08/Report-on-Student-Progression-Survey-Outcomes-1.pdf
+HEA survey Table 4,Institutions examining progression,2025,Commuters,2,out of 17,https://hea.ie/assets/uploads/2025/08/Report-on-Student-Progression-Survey-Outcomes-1.pdf
+HEA survey Table 4,Institutions examining progression,2025,First generation,1,out of 17,https://hea.ie/assets/uploads/2025/08/Report-on-Student-Progression-Survey-Outcomes-1.pdf
+HEA National Access Plan Table 12,Completion,2018/19,Disadvantaged entrants,69,%,https://hea.ie/assets/uploads/2026/05/NationalAccess_FINAL.pdf
+HEA National Access Plan Table 12,Completion,2018/19,All entrants,78,%,https://hea.ie/assets/uploads/2026/05/NationalAccess_FINAL.pdf
+MDRC Ohio,Degree within eight years,Year 8,ASAP offer,46,%,https://www.mdrc.org/sites/default/files/ASAP_Ohio_8-Year_Findings_Brief.pdf
+MDRC Ohio,Degree within eight years,Year 8,Control,31,%,https://www.mdrc.org/sites/default/files/ASAP_Ohio_8-Year_Findings_Brief.pdf
+MDRC Ohio,Programme vs control,Year 8,Difference in mean earnings,3337,USD per year,https://www.mdrc.org/sites/default/files/ASAP_Ohio_8-Year_Findings_Brief.pdf
+"Ost, Pan & Webber, IZA DP 9799 Table 4","Ohio dismissal threshold, 0.50 bandwidth, controls, donut RD",7–12 years after entry,"Below threshold vs above, estimated difference in log weekly earnings",-0.0485,log points,https://www.econstor.eu/bitstream/10419/141558/1/dp9799.pdf
+"National Forum, Why Students Leave",16 Irish higher education institutions,2011–2014,Withdrawal responses analysed,4036,responses,https://hub.teachingandlearning.ie/wp-content/uploads/2021/06/NF-2015-Why-Students-Leave-Findings-from-Qualitative-Research-into-Student-Non-Completion-in-Higher-Education-in-Ireland.pdf
