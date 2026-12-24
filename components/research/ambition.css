@@ -1,0 +1,217 @@
+.ambition .essay {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4%;
+  margin: 30px 0;
+}
+.ambition :is(.essay, .closing, figure) p,
+.ambition details p {
+  font-size: clamp(17px, 1.35vw, 21px);
+  line-height: 1.55;
+  color: var(--ink2);
+  max-width: 76ch;
+}
+.ambition figure p {
+  margin: 12px 0 24px;
+}
+.ambition .take {
+  font-size: clamp(26px, 3vw, 44px);
+  line-height: 1.14;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+  padding: 32px 0 20px;
+  max-width: 53ch;
+}
+.ambition .barline {
+  display: grid;
+  grid-template-columns: minmax(155px, 21%) 1fr 115px;
+  gap: 12px;
+  align-items: center;
+  margin: 20px 0;
+}
+.barline div {
+  height: 20px;
+  background: var(--soft);
+}
+.barline i,
+.scale i {
+  height: 100%;
+  display: block;
+}
+.barline b {
+  text-align: right;
+}
+.ambition [data-show]:is(.barline, .hundreds > div) {
+  outline: 1px solid var(--ink);
+  outline-offset: 6px;
+  border-radius: 4px;
+}
+.hundreds {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5%;
+  padding: 10px 1.5%;
+}
+.hundreds strong {
+  display: block;
+  font-size: clamp(32px, 3vw, 50px);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  margin-bottom: 12px;
+}
+.hundreds > div > div {
+  display: grid;
+  grid-template-columns: repeat(20, 1fr);
+  gap: 4px;
+}
+.hundreds i {
+  border-radius: 100%;
+  background: var(--dot);
+  aspect-ratio: 1;
+}
+.ambition .scale {
+  display: flex;
+  gap: 7px;
+  font-size: 13px;
+  margin-top: 8px;
+  justify-content: center;
+}
+.scale span {
+  flex: 1;
+}
+.scale i {
+  height: 12px;
+  border-radius: 2px;
+  margin-bottom: 5px;
+}
+.ambition path[data-detail] {
+  cursor: pointer;
+}
+.ambition path[data-show] {
+  stroke: var(--ink);
+  stroke-width: 4;
+}
+.readout {
+  padding: 10px 0;
+}
+.readout span,
+.strip small {
+  color: var(--ink2);
+}
+.ambition .rankings {
+  max-height: clamp(350px, 38vw, 505px);
+}
+.ambition .strip {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.strip > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.strip svg {
+  width: 100%;
+  display: block;
+  margin: 8px auto;
+  max-width: var(--page-max);
+}
+.strip > div span {
+  font-size: clamp(19px, 2.1vw, 30px);
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+}
+.ambition .closing p {
+  margin: 6px 0 26px;
+}
+.ambition .options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0;
+}
+.ambition .options button {
+  min-height: 44px;
+}
+.ambition .options + p {
+  font-size: clamp(22px, 2.2vw, 34px);
+  line-height: 1.22;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+  max-width: 55ch;
+}
+.ambition .closing {
+  margin-bottom: 20px;
+}
+.ambition details p {
+  margin: 16px 0;
+}
+.ambition .report-lede {
+  line-height: 1.35;
+}
+@media (max-width: 800px) {
+  .ambition .essay,
+  .ambition .hundreds {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .ambition .barline {
+    grid-template-columns: 1fr auto;
+    gap: 5px;
+    font-size: 14px;
+  }
+  .ambition .barline div {
+    grid-row: 2;
+    grid-column: 1/-1;
+    height: 14px;
+  }
+  .ambition .hundreds strong {
+    font-size: 24px;
+    display: inline;
+    margin-left: 10px;
+  }
+  .ambition .hundreds > div > div {
+    margin-top: 8px;
+  }
+  .ambition .ch-split,
+  .ambition .map-body,
+  .ambition .closing {
+    gap: 20px;
+  }
+  .ambition .rankings :is(td, th, button) {
+    padding: 6px 2px;
+    font-size: 12px;
+  }
+  .ambition .rankings td i {
+    display: none;
+  }
+  .ambition .rankings {
+    max-height: 320px;
+  }
+  .ambition .strip svg {
+    margin: 16px 0;
+  }
+  .ambition .strip text {
+    font-size: 21px;
+  }
+  .ambition .strip small {
+    font-size: 13px;
+  }
+  .ambition .scale {
+    font-size: 11px;
+    gap: 3px;
+  }
+  .ambition .metrics button {
+    min-width: 0;
+    padding: 10px;
+  }
+  .ambition .metrics strong {
+    font-size: 24px;
+  }
+  .ambition .metrics {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-flow: row;
+  }
+}

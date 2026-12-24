@@ -1,0 +1,720 @@
+.drop {
+  & .barhead,
+  & .barhead label,
+  & .bridge label,
+  & .key,
+  & .lolli,
+  & .labels,
+  & .labels span,
+  & .trialbars > div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  & .barhead {
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  & .barhead label {
+    gap: 20px;
+  }
+  & .barhead > span,
+  & .muted,
+  & .labels,
+  & .cohorts p,
+  & .reading p + p,
+  & .solution p + p,
+  & .agenda p,
+  & .closing p {
+    color: var(--ink2);
+  }
+  & .barhead > span,
+  & .barhead label,
+  & .muted,
+  & .labels {
+    font-size: 15px;
+  }
+  & .tri,
+  & .split,
+  & .cohorts,
+  & .network,
+  & .solution,
+  & .study,
+  & .agenda,
+  & .closing {
+    display: grid;
+    align-items: center;
+    gap: clamp(22px, 3vw, 54px);
+  }
+  & .tri {
+    grid-template-columns: 1.04fr 1fr 1fr;
+  }
+  & .split {
+    grid-template-columns: 1.5fr 1fr;
+  }
+  & .reading strong,
+  & .solution strong,
+  & output {
+    display: block;
+    font-weight: 400;
+    font-size: clamp(43px, 4.7vw, 68px);
+    letter-spacing: -0.06em;
+    line-height: 1.1;
+    margin: 7px 0;
+  }
+  & .reading p,
+  & .solution p,
+  & .bridge p,
+  & .cohorts p,
+  & .agenda p,
+  & .closing p,
+  & .muted {
+    margin-top: 10px;
+  }
+  & .reading p,
+  & .solution p,
+  & .bridge p {
+    font-size: clamp(16px, 1.3vw, 19px);
+    line-height: 1.4;
+  }
+  & .reading p + p,
+  & .solution p + p {
+    margin-top: 15px;
+  }
+  & .reading h3,
+  & .solution h3 {
+    font-size: clamp(24px, 2.1vw, 32px);
+    line-height: 1.14;
+    letter-spacing: -0.04em;
+    margin-top: 8px;
+    text-wrap: balance;
+  }
+  & .change,
+  & .route,
+  & .study,
+  .bridge .split {
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+  }
+  & .reading {
+    border-left: 1px solid var(--line);
+    padding-left: clamp(22px, 3vw, 54px);
+  }
+  & .route svg {
+    width: 100%;
+    max-width: 430px;
+    justify-self: center;
+    fill: var(--ink);
+  }
+  & .route path {
+    stroke: var(--page);
+    stroke-width: 2;
+    cursor: crosshair;
+  }
+  & .route path[data-show] {
+    stroke: var(--ink);
+    outline: none;
+    stroke-width: 2.5;
+  }
+  & .legend {
+    margin-top: 5px;
+  }
+  & .legend + small {
+    display: block;
+    margin-top: 19px;
+  }
+  & .key {
+    padding: 7px 0;
+    line-height: 1.25;
+    border-bottom: 1px solid var(--line);
+    gap: 10px;
+  }
+  & .key i,
+  & .labels i,
+  & .nodes > div i {
+    height: 11px;
+    width: 11px;
+    display: inline-block;
+    flex: none;
+    border-radius: 50%;
+  }
+  & .key b {
+    margin-left: auto;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+  & .key[data-show],
+  & .lolli[data-show],
+  & .trialbars > div[data-show] {
+    background: var(--soft);
+  }
+  & .cohorts {
+    border-top: 1px solid var(--line);
+    margin-top: 20px;
+    padding-top: 20px;
+    grid-template-columns: 1fr 1.6fr;
+  }
+  & .years {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 7px;
+  }
+  & .years button {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    padding: 8px 10px;
+  }
+  & .years small {
+    text-align: left;
+  }
+  & .years button > div,
+  & .nodes button > div,
+  & .trialbars > div > div {
+    grid-column: 1/-1;
+    background: var(--soft);
+    border-radius: 8px;
+    height: 7px;
+    position: relative;
+  }
+  & .years button > div::after {
+    content: '';
+    position: absolute;
+    top: -3px;
+    bottom: -3px;
+    left: 50%;
+    border-left: 1px solid var(--ink);
+  }
+  & .years i,
+  & .nodes button i,
+  & .trialbars i {
+    display: block;
+    height: 100%;
+    background: var(--r3);
+    border-radius: 10px;
+  }
+  & .years [aria-pressed='true'] i,
+  & .nodes [aria-pressed='true'] i {
+    background: var(--r5);
+  }
+  & .years button > div {
+    grid-row: 2;
+  }
+  & .take {
+    font-size: clamp(20px, 1.78vw, 26px);
+    line-height: 1.35;
+    letter-spacing: -0.032em;
+    max-width: 62ch;
+    margin: 26px 0 12px;
+    text-wrap: pretty;
+  }
+  & .lolli {
+    padding: 16px 0 10px;
+    display: grid;
+    grid-template-columns: min(38%, 200px) auto 60px;
+    line-height: 1.2;
+  }
+  & .lolli b {
+    font-weight: 400;
+    text-align: right;
+    font-size: 20px;
+  }
+  & .stick {
+    height: 2px;
+    background: var(--line);
+  }
+  & .stick i {
+    display: block;
+    height: 3px;
+    background: var(--r2);
+    position: relative;
+  }
+  & .stick i:after,
+  & .quant b,
+  & .yearline i {
+    content: '';
+    position: absolute;
+    background: var(--r5);
+    border-radius: 50%;
+    border: 2px solid var(--page);
+    width: 17px;
+    height: 17px;
+    right: 0;
+    top: 50%;
+    transform: translate(50%, -50%);
+  }
+  & .dots {
+    display: grid;
+    grid-template-columns: repeat(17, 1fr);
+    gap: 3px;
+  }
+  & .dots i {
+    border-radius: 100%;
+    aspect-ratio: 1;
+  }
+  & .network {
+    gap: 0;
+    grid-template-columns: 39% 27% 34%;
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+    align-items: end;
+  }
+  & .nodes {
+    display: grid;
+    grid-template-rows: repeat(6, 60px);
+    margin-top: 10px;
+    align-items: center;
+  }
+  & .nodes button {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 6px;
+    align-items: center;
+    text-align: left;
+    line-height: 1.15;
+    height: 54px;
+    padding: 6px 12px;
+  }
+  & .nodes button b {
+    font-weight: 400;
+  }
+  & .wires svg {
+    width: 100%;
+    height: 360px;
+    display: block;
+  }
+  & .nodes > div {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    color: var(--ink2);
+    font-size: clamp(16px, 1.44vw, 22px);
+    letter-spacing: -0.036em;
+  }
+  & .nodes > div.lit {
+    color: var(--ink);
+  }
+  & .nodes > div i {
+    background: var(--line);
+    margin-left: -2px;
+  }
+  & .nodes > div.lit i {
+    background: var(--r4);
+    outline: 1px solid var(--r4);
+    outline-offset: 3px;
+  }
+  & .solution {
+    border-top: 1px solid var(--line);
+    margin-top: 22px;
+    padding-top: 24px;
+    grid-template-columns: 1fr 2fr;
+    align-items: start;
+  }
+  & .solution > div:first-child p {
+    max-width: 26ch;
+  }
+  & .quant button {
+    display: grid;
+    grid-template-columns: 44px auto 42px;
+    gap: 18px;
+    width: 100%;
+    align-items: center;
+    padding: 11px 9px;
+    margin-bottom: 5px;
+    text-align: left;
+    border-color: transparent;
+  }
+  & .quant button[aria-pressed='true'] {
+    border-color: var(--ink);
+  }
+  & .quant span {
+    text-align: right;
+  }
+  & .quant button div {
+    height: 1px;
+    background: var(--line);
+    position: relative;
+  }
+  & .quant i {
+    position: absolute;
+    background: var(--r2);
+    height: 12px;
+    top: -6px;
+    border-radius: 10px;
+  }
+  & .quant b {
+    right: auto;
+    transform: translate(-50%, -50%);
+  }
+  & .scale {
+    margin: 4px 70px 0 72px;
+    display: flex;
+    justify-content: space-between;
+    color: var(--ink2);
+    font-size: 13px;
+  }
+  & .scale span {
+    display: flex;
+    width: 0;
+    justify-content: center;
+  }
+  & .bridge .split {
+    padding-top: 0;
+    border-top: none;
+    grid-template-columns: 1fr 1fr;
+  }
+  & .bridge label {
+    justify-content: space-between;
+  }
+  & input {
+    width: 100%;
+    accent-color: var(--ink);
+    height: 24px;
+    margin: 12px 0 0;
+    cursor: pointer;
+  }
+  & .study {
+    grid-template-columns: 36% auto;
+  }
+  & .places {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+  & .places button {
+    text-align: left;
+    font-size: 17px;
+    padding: 15px;
+    line-height: 1.2;
+  }
+  & .places small {
+    display: block;
+    margin-bottom: 6px;
+  }
+  & .study .reading a {
+    display: inline-block;
+    font-size: 14px;
+    margin-top: 14px;
+  }
+  & .trialbars {
+    margin: 22px 0;
+  }
+  & .trialbars > div {
+    margin: 8px 0;
+  }
+  & .trialbars > div > div {
+    flex: 1;
+    height: 14px;
+  }
+  & .trialbars > div span {
+    width: 132px;
+  }
+  & .traj {
+    margin: 20px 28px 66px 56px;
+    height: 220px;
+    position: relative;
+  }
+  & .hline {
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background: var(--line);
+  }
+  & .hline small {
+    position: absolute;
+    right: calc(100% + 17px);
+    top: -9px;
+  }
+  & .traj svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  & .yearline {
+    position: absolute;
+    height: 100%;
+    width: 0;
+  }
+  & .yearline i {
+    top: auto;
+    transform: translate(50%, 50%);
+    width: 15px;
+    height: 15px;
+  }
+  & .yearline button {
+    position: absolute;
+    left: 0;
+    bottom: -51px;
+    font-size: 14px;
+    padding: 5px 8px;
+    transform: translateX(-50%);
+    min-height: 35px;
+  }
+  & .yearline button:before {
+    content: '';
+    position: absolute;
+    inset: -238px 0 40px;
+  }
+  & .yearline:has(button[aria-pressed='true']) {
+    border-left: 1px dashed var(--line2);
+  }
+  & .labels {
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 23px;
+  }
+  & .labels span {
+    gap: 7px;
+  }
+  & .agenda {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+    margin: 42px 0;
+  }
+  & .agenda > div {
+    border-top: 1px solid var(--line);
+    padding-top: 21px;
+  }
+  & .agenda h3 {
+    margin-top: 8px;
+  }
+  & .agenda p {
+    font-size: 18px;
+    max-width: 55ch;
+  }
+  & .closing {
+    grid-template-columns: 1.1fr 1fr;
+    margin: 42px 0 20px;
+  }
+  & .closing h2 {
+    margin: 14px 0 24px;
+  }
+  & .closing h2 span {
+    color: var(--orange);
+  }
+  & .closing p {
+    font-size: clamp(17px, 1.45vw, 22px);
+  }
+  @media (max-width: 1050px) {
+    & .tri {
+      grid-template-columns: 1fr 1fr;
+    }
+    & .route .reading {
+      grid-column: 1/-1;
+      border-left: none;
+      padding: 0;
+    }
+    & .study {
+      grid-template-columns: 41% 1fr;
+    }
+    & .places button {
+      padding: 10px;
+      font-size: 16px;
+    }
+    & .cohorts {
+      grid-template-columns: 1fr 1.3fr;
+    }
+    & .lolli {
+      grid-template-columns: 1fr 56px;
+    }
+    & .lolli span {
+      grid-column: 1/-1;
+    }
+  }
+  @media (max-width: 800px) {
+    & .split,
+    & .bridge .split,
+    & .cohorts,
+    & .study,
+    & .closing {
+      grid-template-columns: 1fr;
+    }
+    & .reading {
+      border-left: none;
+      border-top: 1px solid var(--line);
+      padding: 18px 0 0;
+    }
+    & .route .reading {
+      padding-top: 18px;
+    }
+    & .solution {
+      grid-template-columns: 1fr 2fr;
+    }
+    & .agenda {
+      gap: 24px;
+    }
+    & .network {
+      grid-template-columns: 42% 19% 39%;
+    }
+    & .nodes > div {
+      margin-right: 0;
+      line-height: 1.2;
+    }
+    & .reading h3 {
+      margin-top: 0;
+    }
+    & .nodes button {
+      font-size: 15px;
+    }
+    & .lolli {
+      padding: 10px 0 4px;
+      gap: 4px 15px;
+    }
+    & .dots {
+      max-width: 340px;
+    }
+  }
+  @media (max-width: 620px) {
+    & .tri,
+    & .solution,
+    & .agenda {
+      grid-template-columns: 1fr;
+    }
+    & .years {
+      grid-template-columns: 1fr 1fr;
+    }
+    & .barhead label {
+      justify-content: space-between;
+      width: 100%;
+    }
+    & .nodes {
+      grid-template-rows: repeat(6, 64px);
+    }
+    & .nodes button {
+      font-size: 14px;
+      padding: 5px 7px;
+      gap: 3px;
+      height: 60px;
+    }
+    & .network {
+      grid-template-columns: 46% 13% 41%;
+    }
+    & .network small {
+      display: block;
+      font-size: 12px;
+      line-height: 1.2;
+      min-height: 30px;
+    }
+    & .nodes > div {
+      font-size: 14px;
+      letter-spacing: -0.02em;
+      gap: 7px;
+    }
+    & .nodes > div i {
+      width: 7px;
+      height: 7px;
+    }
+    & .nodes > div.lit i {
+      outline-offset: 1px;
+    }
+    & .wires svg {
+      height: 384px;
+    }
+    & .solution > div:first-child p {
+      max-width: none;
+    }
+    & .solution {
+      gap: 20px;
+    }
+    & .solution strong {
+      font-size: 38px;
+    }
+    & .solution p {
+      margin-top: 6px;
+    }
+    & .solution h3 {
+      margin-top: 4px;
+    }
+    & .agenda p {
+      font-size: 16px;
+    }
+    & .decide {
+      font-size: 18px;
+    }
+    & .traj {
+      height: 170px;
+      margin: 15px 19px 60px 39px;
+    }
+    & .hline small {
+      font-size: 11px;
+      right: calc(100% + 9px);
+    }
+    & .yearline button {
+      font-size: 12px;
+      padding: 5px;
+      width: 39px;
+    }
+    & .yearline button:before {
+      top: -190px;
+    }
+    & .labels {
+      font-size: 13px;
+      gap: 11px;
+    }
+    & .labels span {
+      gap: 4px;
+    }
+    & .trialbars > div {
+      font-size: 14px;
+      gap: 8px;
+    }
+    & .trialbars > div span {
+      width: 112px;
+    }
+    & .places button {
+      font-size: 15px;
+    }
+    & .take {
+      font-size: 19px;
+    }
+  }
+  @media (max-width: 365px) {
+    & .network {
+      grid-template-columns: 45% 12% 43%;
+    }
+    & .nodes button {
+      font-size: 13px;
+    }
+    & .nodes > div {
+      font-size: 13px;
+    }
+    & .nodes button > div {
+      height: 5px;
+    }
+    & .nodes button {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      justify-content: center;
+    }
+    & .nodes button b {
+      font-size: 12px;
+    }
+    & .yearline button {
+      width: 32px;
+      font-size: 11px;
+      padding: 3px;
+    }
+    & .quant button {
+      gap: 9px;
+    }
+    & .scale {
+      margin: 4px 61px 0 63px;
+    }
+  }
+}
+.drop .wires path[data-show] {
+  stroke: var(--r5);
+  stroke-width: 3px;
+}
+
+.drop .closing .sky .rider {
+  width: 88%;
+  left: 6%;
+  top: 18%;
+}
