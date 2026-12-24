@@ -1,3 +1,4 @@
+/* global document, window, Path2D */
 // The approved ring uses a repeatable field of grains and a separate layer of twinkles.
 export function drawStardust(layer, dark) {
   const base = document.createElement('canvas'),
