@@ -150,11 +150,11 @@ def chosen(doc, spec):
 def read(doc, spec, page_words):
     from bus_expected import repaired
     groups = []
-    ticked = {}   # a tick table: the row's group -> the heading of the column its tick is printed in
+    ticked = {}   # the row's group -> its other cells: the heading of the column its tick is printed in, or the cells beside it
     for region in spec['regions']:   # a region is a response of its own, or runs on from the one before (a page break)
         got = lines(doc[region['page'] - 1], region, page_words)
         if region.get('ticked'):
-            ticked[len(groups) - 1] = ' '.join(repaired(t) for line in got for t, _ in line)
+            ticked.setdefault(len(groups) - 1, []).append(' '.join(repaired(t) for line in got for t, _ in line))
             continue
         if region.get('head') and got:   # its first line is a heading the scheme sets in plain type
             got[0][:] = [(t, 'b') for t, _ in got[0]]
@@ -171,7 +171,7 @@ def read(doc, spec, page_words):
     for n, group in enumerate(groups):
         rows = rows_of(group, repaired)
         if n in ticked:
-            rows[-1]['detail'] = [*rows[-1].get('detail', []), ticked[n]]
+            rows[-1]['detail'] = [*rows[-1].get('detail', []), *ticked[n]]
         items += rows
     items = [{**row, 'id': f'e{n}'} for n, row in enumerate(items, 1)]
     if not items:

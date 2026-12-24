@@ -380,6 +380,285 @@
           }
         ]
       }
+    },
+    "bus-2024-hl-s1-q9i": {
+      "page": 20,
+      "region": [
+        0.09,
+        0.1,
+        0.93,
+        0.245
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "f1bc788e96bbf9f5136e006a26b360f0512394d39cb84858ef42c3058d40a392",
+      "reviewedPages": [
+        4,
+        20
+      ],
+      "finding": "The answer is a typeset fraction the text layer holds wrongly; the printed working is shown. Reviewed 24 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 4,
+          "r": [
+            0.13,
+            0.651,
+            0.87,
+            0.702
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP032EV",
+        "sourceSha256": "6da87362f0ac2fa3012e7391d68f0d9bf0c24cf44e4b88dcab9f235477312e67",
+        "pages": [
+          6
+        ],
+        "regions": [
+          {
+            "p": 6,
+            "r": [
+              0.08,
+              0.298,
+              0.93,
+              0.59
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2015-ol-s2-q8c": {
+      "page": 23,
+      "region": [
+        0.16,
+        0.55,
+        0.91,
+        0.858
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "b39cc1b13eb412319da63fcfb75176119e561fee31408293c95a15b1b3445ded",
+      "reviewedPages": [
+        8,
+        23
+      ],
+      "finding": "The answer is a drawn product life cycle. Reviewed 24 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 8,
+          "r": [
+            0.1,
+            0.6245,
+            0.9,
+            0.714
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP000EV",
+        "sourceSha256": "1d347ab4b13c2accda6f2ce657a3eb0ec3625dcb696ef2eca6bc8d694ccf1b74",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.06,
+              0.435,
+              0.98,
+              0.472
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2018-ol-s2-q7d": {
+      "page": 24,
+      "region": [
+        0.16,
+        0.12,
+        0.89,
+        0.246
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "0d45192bc58d9523f14e0022f883262dd36fdcd2c453b3afa006a94cc5304630",
+      "reviewedPages": [
+        7,
+        24
+      ],
+      "finding": "The answer is a drawn channel of distribution. Reviewed 24 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 7,
+          "r": [
+            0.1,
+            0.518,
+            0.92,
+            0.545
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP000EV",
+        "sourceSha256": "622ceb8eb9ba4880ad536521be21ed4efd282a964fc0576d3e1023580e581329",
+        "pages": [
+          12
+        ],
+        "regions": [
+          {
+            "p": 12,
+            "r": [
+              0.08,
+              0.692,
+              0.92,
+              0.748
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2024-ol-s2-q8bii": {
+      "page": 32,
+      "region": [
+        0.195,
+        0.513,
+        0.905,
+        0.746
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "7aeb52f458f843bae14d839d62f10bc0ad421fdc81d8ad2470d819325c6cf624",
+      "reviewedPages": [
+        6,
+        32
+      ],
+      "finding": "The answer is a drawn channel of distribution. Reviewed 24 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.1,
+            0.3505,
+            0.9,
+            0.404
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP033EV",
+        "sourceSha256": "b41d087a161178a0f82cebf71d3d7a08edde913419af84119ce7513ca7188ea3",
+        "pages": [
+          9
+        ],
+        "regions": [
+          {
+            "p": 9,
+            "r": [
+              0.08,
+              0.465,
+              0.93,
+              0.487
+            ]
+          },
+          {
+            "p": 9,
+            "r": [
+              0.08,
+              0.536,
+              0.93,
+              0.565
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2019-ol-s2-q2a": {
+      "page": 11,
+      "region": [
+        0.16,
+        0.156,
+        0.905,
+        0.7
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "553da9684239442c44f29c837e89367866669e96700d74e7639615d87f43a853",
+      "reviewedPages": [
+        11,
+        30
+      ],
+      "finding": "The answer is a drawn chart, as bars or as a line. Reviewed 24 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 30,
+          "r": [
+            0.1,
+            0.575,
+            0.92,
+            0.657
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP000EV",
+        "sourceSha256": "fc7a2fe29cbbd80e7ae05e92af0d0fa07161bc51e6be01fe5b4ad4ae2cbf3009",
+        "pages": [
+          8
+        ],
+        "regions": [
+          {
+            "p": 8,
+            "r": [
+              0.08,
+              0.18,
+              0.92,
+              0.432
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2026-ol-s2-q3a": {
+      "page": 19,
+      "region": [
+        0.165,
+        0.143,
+        0.9,
+        0.675
+      ],
+      "schemeFileid": "LC033GLP000EV",
+      "sourceSha256": "96c7ba925875041a594566565aa7e05c09d47f04cfedcc0c7f200213f74574d9",
+      "reviewedPages": [
+        6,
+        19
+      ],
+      "finding": "The answer is a drawn chart, as bars or as a line. Reviewed 24 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 6,
+          "r": [
+            0.1,
+            0.13,
+            0.9,
+            0.2085
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033GLP033EV",
+        "sourceSha256": "f44120330248befe42137e821af262a5121c9693a4cc7778f6c93d83dfe24c8e",
+        "pages": [
+          4
+        ],
+        "regions": [
+          {
+            "p": 4,
+            "r": [
+              0.08,
+              0.125,
+              0.96,
+              0.336
+            ]
+          }
+        ]
+      }
     }
   },
   "recoveredFrom": "PR317 exact5efb1ddfffa0da6a48a7680a2480e88ef3bfd86e; six unchanged answer crops; supporting and question regions independently bounded for current section11"

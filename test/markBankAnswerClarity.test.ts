@@ -935,15 +935,15 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       return schemes.get(key)!;
     };
     const lifted = cards.filter(card => card.rubric.expected);
-    // 1,641 from the text layer, 141 hand-checked slices (120 of them, 24 Dec 2026, one column of the ruled table read down, and including the reviewed
+    // 1,606 from the text layer, 171 hand-checked slices (150 of them, 24 Dec 2026, one column of the ruled table read down, and including the reviewed
     // 2013 Higher Q4 True/False repair and five last questions that had run on into
-    // the scheme's instructions to examiners), 195 from page geometry.
-    // The eight cards without rows are the recorded exclusions in business-expected-slices.json: two image answers, a drawn organisation chart, three drawn charts, and the two parts of the 2025 Higher break-even chart.
+    // the scheme's instructions to examiners), 194 from page geometry.
+    // The fourteen cards without rows are the recorded exclusions in business-expected-slices.json: two image answers, a drawn organisation chart, three drawn charts, the two parts of the 2025 Higher break-even chart, the 2024 Higher typeset fraction, and five Ordinary drawings (a product life cycle, two channels of distribution, two charts).
     // A deferred sitting's rows are cut from its scheme page at the printed headings (deferred_lib.py), so read as
     // slices: 2022 Higher 55, 2022 Ordinary 68, 2023 Higher 49 (its Question 3 prints no answer: three cards without rows).
-    expect(lifted).toHaveLength(1977 + 55 + 68 + 49);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(195);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(141 + 55 + 68 + 49);
+    expect(lifted).toHaveLength(1971 + 55 + 68 + 49);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(194);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(171 + 55 + 68 + 49);
     expect(lifted.find(card => card.id === 'bus-2013-hl-s1-q4')!.rubric.expected!.lifted).toBe('slice');
     // Five reviewed calculation summaries join original table cells or replace
     // the printed x with ×. Bind each exact string to its own page and reviewed crop,
@@ -1000,9 +1000,9 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // reviewed cards move from per-response to a pool. Every other layout is preserved.
     const layouts = lifted.map(card => businessExpectedLayout(card.rubric)!.kind);
     // 24 Dec 2026: eleven answers whose headings now read cleanly name their responses (pool to per response), and the
-    // two break-even chart parts show the printed chart instead of rows.
+    // two break-even chart parts and one typeset fraction and five drawings show the printed answer instead of rows. One answer read cell by cell names its responses.
     // Deferred: per response 8 + 4 + 3, pooled 47 + 64 + 46 (2022 Higher, 2022 Ordinary, 2023 Higher).
-    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11, 1721 + 157 - 14 + 2 - 11 - 2]);
+    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11 + 1, 1721 + 157 - 14 + 2 - 11 - 3 - 5 - 1]);
     // What bus_expected.py could not lift — the text-layer reason, then the slice's — each with the pages it looked at.
     // Every entry is a recorded exclusion whose slice reason carries the page evidence; a new shape here needs its own evidence.
     const review = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts', 'markbank', 'authored', 'business-expected-review.json'), 'utf8')) as Array<{ id: string; reason: string; schemePages: number[] }>;
@@ -1015,6 +1015,10 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       "the scheme prints the marker and the question but no response under it on the cited page; slice: excluded: The matching grid (1–5 over D E A C F) is an image; the region holds one image and thirteen drawn rules and no text.": 1,
       "the scheme prints the marker and the question but no response under it on the cited page; slice: excluded: The response is an organisation chart embedded as an image; the text layer holds only the marker and the marks cell \"3,3,2,2\" between y 0.144 and 0.463.": 1,
       "workings table flattened by the text layer; slice: excluded: The response is a drawn bar chart; the text layer prints only its title, the axis values and the series label, and the bars are 61 drawn line segments.": 1,
+      "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn product life cycle; the text layer holds only its labels, read across each other": 1,
+      "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn channel of distribution; the text layer holds only its labels, read across each other": 2,
+      "a drawing whose labels the text layer holds; slice: excluded: the answer is a drawn chart, as bars or as a line; the text layer holds only its labels, read across each other": 2,
+      "table layout lost in the text layer; slice: excluded: the answer is a typeset fraction whose digits the PDF's text layer holds wrongly (250,000 reads 222222, 000000)": 1,
       "workings table flattened by the text layer; slice: excluded: the answer is a drawn break-even chart; the workings printed under it answer other parts": 2,
     });
     const ids = new Set(cards.map(card => card.id));
