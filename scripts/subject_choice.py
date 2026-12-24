@@ -95,6 +95,6 @@ for mode,ink in [('light','#191919'),('dark','#fafafa')]:
         drawing.append(f'<path d="{county["d"]}" fill="{ink}" fill-opacity=".034" stroke="{ink}" stroke-opacity=".44" stroke-width="1.6"/>')
     for p in sorted(points,key=lambda a:a['km']):
         far=p['km']>5
-        fill='#eb692a' if far else ink
+        fill=('#2370cd' if mode=='light' else '#6aabf1') if far else ink
         drawing.append(f'<circle cx="{p["x"]}" cy="{p["y"]}" r="{7 if far else 4.4}" fill="{fill}"/>')
     (out/f'cover-{mode}.svg').write_text(''.join(drawing)+'</svg>')

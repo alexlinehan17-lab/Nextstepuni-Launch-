@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import series from './subjects.json';
-import { ReportCover } from './ReportCover';
-import { RESEARCH_ENTRIES } from './entries';
+import { Crew, ReportOpening, Finding, Metrics } from './ReportKit';
+import { SchoolDots, CountyMap, type SchoolData } from './SchoolFigures';
 import './choice.css';
 
 const assets = '/assets/research/the-choice-you-never-had';
@@ -10,42 +10,7 @@ const schools =
   'https://assets.gov.ie/static/documents/0308298d/Data_on_Individual_Schools_post_primary_to_publish_010726.xlsx';
 const esri = 'https://www.esri.ie/system/files/publications/BKMNEXT194.pdf#page=125';
 const wish = 'https://www.iwish.ie/wp-content/uploads/2026/10/I-Wish-Survey-26-Final.pdf';
-const sections = ['Timetable', 'Subjects', 'Courses', 'Map', 'Action'];
-const fmt = (n: number) => n.toLocaleString('en-IE');
-const pct = (n: number, total: number) => Math.round((n * 100) / total) + '%';
-function Tabs<T extends string | number>({
-  items,
-  current,
-  onPick,
-  label,
-}: {
-  items: T[];
-  current: T;
-  onPick: (x: T) => void;
-  label: string;
-}) {
-  return (
-    <div className="ch-tabs" role="group" aria-label={label}>
-      {items.map((x) => (
-        <button key={x} aria-pressed={x === current} onClick={() => onPick(x)}>
-          {x}
-          {typeof x === 'number' ? ' km' : ''}
-        </button>
-      ))}
-    </div>
-  );
-}
-function Chapter({ i, title, children }: { i: number; title: string; children: React.ReactNode }) {
-  return (
-    <section id={sections[i].toLowerCase()}>
-      <div className="ch-tag">
-        0{i + 1}&emsp;{sections[i]}
-      </div>
-      <h2>{title}</h2>
-      {children}
-    </section>
-  );
-}
+const sections = ['Timetable', 'Subjects', 'Courses', 'Map', 'Schools', 'Action'];
 const blocks = [
   ['Chemistry', 'Biology'],
   ['French', 'Music'],
@@ -66,12 +31,15 @@ function Timetable() {
   );
   return (
     <figure>
-      <h3>How many ways can you choose four subjects?</h3>
-      <Tabs
-        items={['Four blocks', 'Add a Biology class']}
-        current={extra ? 'Add a Biology class' : 'Four blocks'}
-        onPick={(x) => set(x === 'Add a Biology class')}
+      <h3>Choose one subject from each block</h3>
+      <Metrics
         label="Example timetable"
+        current={Number(extra)}
+        onPick={(i) => set(i === 1)}
+        items={[
+          { label: 'Four blocks', value: '16 of 70', note: 'Each subject runs once' },
+          { label: 'Add a Biology class', value: '20 of 70', note: 'Biology also runs in block B' },
+        ]}
       />
       <div className="ch-split">
         <div>
@@ -96,12 +64,14 @@ function Timetable() {
             ))}
           </div>
           <b>
-            {extra ? 'Four new combinations include both sciences.' : 'No combination includes both sciences.'}
+            {extra
+              ? 'Four combinations now include Chemistry and Biology.'
+              : 'Chemistry and Biology clash in block A.'}
           </b>
         </div>
       </div>
       <figcaption>
-        Each dot represents one possible set of four. Orange shows the sets that fit. This illustration assumes one
+        Each dot represents one possible set of four. Blue shows the sets that fit. This illustration assumes one
         choice per block, no repeated subjects and enough seats.
       </figcaption>
     </figure>
@@ -117,7 +87,7 @@ function Trends() {
   const sorted = [...names].sort((a, b) => series[b][year] - series[a][year]);
   return (
     <figure>
-      <h3>Which subjects gained ground?</h3>
+      <h3>Schools providing each subject</h3>
       <div className="ch-split">
         <div>
           <label>
@@ -152,7 +122,7 @@ function Trends() {
             ))}
             <polyline
               fill="none"
-              stroke="currentColor"
+              stroke="var(--r3)"
               strokeWidth="2"
               points={list.map((v, i) => [32 + i * 20, 161 - v / 5].join(',')).join(' ')}
             />
@@ -162,7 +132,7 @@ function Trends() {
                 cx={32 + i * 20}
                 cy={161 - v / 5}
                 r={i === year ? 6 : 2.5}
-                fill={i === year ? 'var(--accent)' : 'currentColor'}
+                fill={i === year ? 'var(--r5)' : 'var(--r3)'}
               />
             ))}
             <text x="32" y="183" fill="currentColor" fontSize="12">
@@ -248,7 +218,7 @@ function Courses() {
   ];
   return (
     <figure>
-      <h3>Which subject requirements could you meet?</h3>
+      <h3>Check seven courses at UCC and Trinity</h3>
       <p>
         Choose the subjects you could take together at Higher Level. Start with Biology and Physics, then add
         Chemistry.
@@ -285,170 +255,6 @@ function Courses() {
         your entry year.
       </figcaption>
     </figure>
-  );
-}
-type MapData = {
-  pairs: Record<number, [number, number][]>;
-  points: { c: string; x: number; y: number; km: number; size: number }[];
-  counties: { n: string; b: number[]; d: string }[];
-};
-const pctExact = (n: number) => (n / 719) * 100 + '%';
-function Neighbours() {
-  const [data, set] = useState<MapData>();
-  const [error, failed] = useState(false);
-  const [radius, choose] = useState(5);
-  const [county, select] = useState('Ireland');
-  useEffect(() => {
-    fetch(assets + '/map.json')
-      .then((r) => r.json())
-      .then(set)
-      .catch(() => failed(true));
-  }, []);
-  if (!data)
-    return (
-      <figure>
-        {error ? (
-          <a href={assets + '/counties.csv'}>Map unavailable. Download the county results.</a>
-        ) : (
-          'Loading school locations…'
-        )}
-      </figure>
-    );
-  const counties = data.counties.filter((c) => c.n !== 'Northern Ireland');
-  const focus = counties.find((c) => c.n === county);
-  const pts = data.points.filter((p) => !focus || p.c === county),
-    near = pts.filter((p) => p.km <= radius);
-  const sum = (rows: typeof pts) => rows.reduce((n, p) => n + p.size, 0);
-  const [x, y, x2, y2] = focus?.b ?? [0, 0, 1000, 1280];
-  const w = x2 - x + 50,
-    h = y2 - y + 50,
-    unit = Math.max(w, h) / 1280;
-  const outside = pts.length - near.length;
-  return (
-    <>
-      {' '}
-      <figure className="ch-map">
-        <h3>How close is the next school?</h3>
-        <div className="ch-split">
-          <div>
-            <label>
-              Explore{' '}
-              <select value={county} onChange={(e) => select(e.target.value)}>
-                <option>Ireland</option>
-                {counties.map((c) => (
-                  <option key={c.n}>{c.n}</option>
-                ))}
-              </select>
-            </label>
-            <Tabs<number> items={[2, 5, 10, 15]} current={radius} onPick={choose} label="Straight-line distance" />
-            <div aria-live="polite">
-              <strong className="ch-stat">
-                {near.length} <small>of {pts.length} schools</small>
-              </strong>
-              <p>
-                In {county}, {pct(near.length, pts.length)} have another school within {radius} km. They enrol{' '}
-                {fmt(sum(near))} of the {fmt(sum(pts))} first-year Leaving Cert pupils in this area.
-              </p>
-              <div className="ch-key">
-                <i />
-                {near.length} within {radius} km
-              </div>
-              <div className="ch-key">
-                <i className="lit" />
-                {outside} further away
-              </div>
-              <p className="ch-small">{fmt(sum(pts) - sum(near))} pupils attend the schools further away.</p>
-            </div>
-            {focus && (
-              <button className="ch-reset" onClick={() => select('Ireland')}>
-                Show all Ireland
-              </button>
-            )}
-          </div>
-          <svg
-            viewBox={[x - 25, y - 25, w, h].join(' ')}
-            role="img"
-            aria-label={
-              county + ', ' + outside + ' schools further than ' + radius + ' km from another school in the study'
-            }
-          >
-            {data.counties.map((c) => (
-              <path
-                key={c.n}
-                d={c.d}
-                fill="currentColor"
-                fillOpacity={focus === c ? 0.065 : 0.018}
-                stroke="currentColor"
-                strokeOpacity={focus && focus !== c ? 0.12 : 0.45}
-                strokeWidth={unit * 1.6}
-                style={{ cursor: !focus && c.n !== 'Northern Ireland' ? 'pointer' : 'default' }}
-                onClick={() => {
-                  if (!focus && c.n !== 'Northern Ireland') select(c.n);
-                }}
-              />
-            ))}
-            {pts.map((p, i) => (
-              <circle
-                key={i}
-                cx={p.x}
-                cy={p.y}
-                r={(p.km > radius ? 8 : 5) * unit}
-                fill={p.km > radius ? 'var(--accent)' : 'currentColor'}
-                pointerEvents="none"
-              />
-            ))}
-          </svg>
-        </div>
-        <figcaption>
-          Each dot represents one school. Nearby dots can overlap. Select a county to zoom in. Distances cross
-          county lines within the Republic. <a href={schools}>Department of Education and Youth, 2025/26</a> ·
-          Boundaries © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.
-        </figcaption>
-      </figure>
-      <h3>What if every school could have just one partner?</h3>
-      <p>
-        Imagine three schools in a town. Each has a neighbour, but once two pair up the third is on its own. We
-        tested how much this matters across the country by finding the largest possible number of separate pairs at
-        each distance.
-      </p>
-      <figure>
-        <h3>How many schools could pair up?</h3>
-        <div className="ch-key">
-          <i />
-          Paired <i className="lit" />
-          Nearby but unpaired
-        </div>
-        {[2, 5, 10, 15].map((r) => {
-          const matched = data.pairs[r].length * 2;
-          const left = data.points.filter((p) => p.km <= r).length - matched;
-          return (
-            <div key={r} className="ch-pair">
-              <b>{r} km</b>
-              <div aria-hidden="true">
-                <i style={{ width: pctExact(matched) }} />
-                <i className="lit" style={{ width: pctExact(left) }} />
-              </div>
-              <span>
-                {matched} / {left}
-              </span>
-            </div>
-          );
-        })}
-        <figcaption>
-          All 719 schools. The pale remainder of each bar represents schools with no neighbour in range. Counts are
-          schools, two per pair.{' '}
-          <a href={assets + '/pairs.csv'} download>
-            Download the modelled pairs
-          </a>
-          .
-        </figcaption>
-      </figure>
-      <p>
-        At 5 km, up to 248 pairs could form. That covers 496 schools, leaving 38 with a neighbour but no partner,
-        alongside the 185 with nobody in range. For those 38, a third seat at the planning table could matter more
-        than a longer bus route. A cluster of three can do something a pair cannot.
-      </p>
-    </>
   );
 }
 function Survey() {
@@ -489,251 +295,262 @@ function Survey() {
     </figure>
   );
 }
+
 export default function Choice() {
+  const [data, set] = useState<SchoolData>();
+  const [error, fail] = useState(false);
   useEffect(() => {
-    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    fetch(assets + '/map.json')
+      .then((r) => r.json())
+      .then(set)
+      .catch(() => fail(true));
   }, []);
+  useEffect(() => {
+    const target = document.getElementById(location.hash.slice(1));
+    if (target instanceof HTMLDetailsElement) target.open = true;
+    target?.scrollIntoView();
+  }, [data]);
+  const waiting = error ? (
+    <a href={assets + '/counties.csv'}>Map unavailable. Download county data.</a>
+  ) : (
+    'Loading school data…'
+  );
   return (
-    <article className="ch">
-      <header>
-        <div>
-          <div className="ch-tag">
-            <a href="/research">Research</a>&emsp;/&emsp;December 2026
-          </div>
-          <h1>
+    <article className="report-kit ch">
+      <ReportOpening
+        topic="Leaving Cert subjects  ·  December 2026"
+        title={
+          <>
             The Choice
             <br />
-            You Never Had<span>.</span>
-          </h1>
-          <p>
-            A school can offer every subject you want and still leave you one short. Who gets to choose what fits?
-          </p>
-          <a className="ch-jump" href="#timetable">
-            Explore the findings ↓
-          </a>
-        </div>
-        <a href="#map" className="ch-cover">
-          <ReportCover cover={RESEARCH_ENTRIES.find((x) => x.href.endsWith('the-choice-you-never-had'))!.cover} />
-          <span>
-            Orange marks 185 schools more than 5 km from the next school in our study. <u>Explore the map</u>
-          </span>
-        </a>
-      </header>
-      <nav aria-label="Report chapters">
-        {sections.map((s, i) => (
-          <a key={s} href={'#' + s.toLowerCase()}>
-            <small>0{i + 1}</small>
-            {s}
-          </a>
-        ))}
-      </nav>
-      <div className="ch-intro">
-        <p>
-          A boy in an Irish secondary school wanted to be an engineer. He picked Physics. He wanted Technical
-          Graphics too. His school taught both.
-        </p>
-        <p>It taught them at the same time.</p>
-      </div>
-      <p>
-        He told researchers from the <a href={esri}>Economic and Social Research Institute</a> how the decision was
-        made for him. On a list of subjects his school would have looked like a good fit. In a count of who took
-        Technical Graphics, he would disappear.
-      </p>
-      <p>
-        That missing preference matters. If next year’s timetable is based on this year’s enrolment, a clash can
-        start to look like a lack of interest.
-      </p>
-      <p>
-        We examined 16 years of Irish subject data, compared seven degree courses and measured the distance between
-        schools across the Republic. Our conclusion is that schools should ask students twice. First, what would
-        you choose if everything fitted? Then, once the timetable is ready, what can you actually take?
-      </p>
-      <Chapter i={0} title="Eight subjects. How much choice?">
-        <p>
-          Imagine a school asking fifth years to pick four options from eight. With a free choice there are 70 ways
-          to fill in the form. Now put those eight classes into four pairs. Each pair runs at the same time.
-          Suddenly just 16 combinations work.
-        </p>
+            You Never Had
+          </>
+        }
+        deck="Eight subjects. Four choices. A single timetable can turn 70 possible combinations into 16."
+        art="/assets/star-crew/personal/08-stargazer-transparent.png"
+        chapters={sections}
+      />
+      <Finding
+        index={0}
+        name={sections[0]}
+        title="What fits on the timetable?"
+        answer="A student who wanted to be an engineer told Irish researchers he had to choose between Physics and Technical Graphics. His school taught both at the same time."
+        notes={
+          <>
+            <p>
+              The boy chose Physics. A record of who took Technical Graphics would miss him entirely. That is why
+              we think schools should collect students’ preferences before putting classes into blocks.
+            </p>
+            <p>
+              In <a href={esri}>Smyth and Calvert’s Irish case studies</a>, most students got their preferred
+              subjects where schools built blocks around demand. The researchers also found that students who
+              skipped TY relied more on guidance counsellors. A meeting held only in TY misses those students.
+            </p>
+            <p>
+              Our timetable is illustrative. A second Biology class would need a teacher, lab time and enough
+              demand to justify it.
+            </p>
+          </>
+        }
+      >
         <Timetable />
-        <p>
-          Run Biology a second time and four more combinations become possible. Every one of them pairs Biology
-          with Chemistry. The school still lists eight subjects. For someone hoping to study Pharmacy in Cork, the
-          second class could change their plans.
-        </p>
-        <p>
-          There is a cost. A second Biology class needs another teaching period for every lesson, lab space and
-          someone to teach it. Before spending that money a principal needs to know whether four students want the
-          new combinations or forty.
-        </p>
-        <p>
-          In the ESRI’s <a href={esri}>2011 case studies</a>, some schools collected preferences before building
-          their timetable. Others gave students fixed groups. In the first group most students got what they
-          wanted. The study also found that students who skipped Transition Year relied more heavily on guidance
-          counsellors. A subject meeting held only in TY will miss precisely those students.
-        </p>
-      </Chapter>
-      <Chapter i={1} title="The menu can change. It already has.">
-        <p>
-          In 2005/06, almost three times as many schools provided German as Spanish. Fifteen years later the gap
-          had narrowed from 298 schools to 77. Spanish gained 152 schools while German lost 69. The national
-          figures cannot tell us whether any individual school swapped one for the other.
-        </p>
+      </Finding>
+      <Finding
+        index={1}
+        name={sections[1]}
+        title="Which subjects gained ground?"
+        answer="In 2005/06, 298 more schools taught German than Spanish. By 2020/21 the gap was 77. Spanish gained 152 schools while German lost 69."
+        notes={
+          <>
+            <p>
+              Music gained 145 schools. Physics gained two. These totals cannot tell us whether any school swapped
+              one subject for another. <a href={source}>The Department series</a> ends in 2020/21.
+            </p>
+            <p>
+              In that year, 705 schools provided Biology and 610 provided Chemistry. Even if every Chemistry school
+              taught Biology, at least 95 Biology schools went without Chemistry.
+            </p>
+            <p>
+              The 2026 survey above asks girls what their school offers. Several respondents can attend one school,
+              so it cannot measure national change since 2021.
+            </p>
+          </>
+        }
+      >
         <Trends />
-        <p>
-          Music gained 145 schools, nearly matching Spanish. Physics gained two. That last number hides a dip and a
-          recovery. From 554 schools in 2005/06, Physics fell to 535 five years later and reached 556 in 2020/21.
-        </p>
-        <p>
-          By then, 705 schools provided Biology and 610 provided Chemistry. Even if every Chemistry school also
-          provided Biology, at least <strong>95 schools provided Biology without Chemistry</strong>. That is a
-          lower bound. We cannot identify the schools from this table, or count the pupils who wanted both.
-        </p>
-        <h3>Which subjects are missing?</h3>
-        <p>
-          A more recent snapshot comes from girls themselves. In the 2026 I Wish survey, girls in both settings
-          reported almost universal access to Biology. Ask about Construction Studies and the gap was 75 percentage
-          points.
-        </p>
-        <Survey />
-        <p>
-          These are girls’ accounts of what was available. A national school census would answer a different
-          question. Yet the older administrative data also show how unevenly practical subjects were distributed.
-          Of 492 schools providing Construction Studies in 2020/21, just five were girls’ schools. Of the 610
-          providing Chemistry, 132 were girls’ schools.
-        </p>
-        <p>
-          Asking whether a school offers science or technology can hide the difference between learning to titrate
-          a solution and learning to build a roof. Students have good reason to care which one they get.
-        </p>
-      </Chapter>
-      <Chapter i={2} title="Same ambition. Different entry rules.">
-        <p>
-          Take a student with strong grades in Biology and Physics. That pair can satisfy the science requirement
-          for Medicine at Trinity. At UCC the student needs Chemistry. No number of extra points in another subject
-          will fill that particular gap on the standard Leaving Cert route.
-        </p>
-        <Courses />
-        <p>
-          Now take Engineering. The school subject of the same name can be a valuable way to discover a talent.
-          Trinity’s Engineering degree asks for Higher Level Maths. A student whose school has no Engineering
-          workshop could easily rule themselves out for the wrong reason.
-        </p>
-        <p>
-          Our seven examples deliberately include three Cork courses with the same science rule. That makes the
-          effect of Chemistry particularly visible. The count says nothing about the share of all CAO courses open
-          to a student.
-        </p>
-        <p>
-          <strong>Before you hand in the form,</strong> look up two courses you might enjoy at two different
-          colleges. Write down the exact subjects and grades each requires. Ask your school which combinations ran
-          last year, what happens if a class fills up and when you can change your mind.
-        </p>
-      </Chapter>
-      <Chapter i={3} title="Could the school down the road help?">
-        <p>
-          Suppose two principals agree to hold the same slot open on Wednesday afternoon. One school has a Physics
-          teacher and six spare seats. The other has six pupils who want Physics. How often is there even a second
-          school close enough to ask?
-        </p>
-        <p>
-          We started with 721 Department-aided post-primary schools in 2025/26. Of these, 719 recorded pupils in
-          the first year of the Leaving Cert. We measured the straight-line distance from each to its closest
-          neighbour in that group.
-        </p>
-        <Neighbours />
-        <p>
-          At 5 km, every one of Dublin’s 182 schools has a neighbour. None of Leitrim’s seven does. Move the
-          threshold to 10 km and just one in Leitrim does. Its neighbour is across the county line.
-        </p>
-        <p>
-          Most of those neighbours are close even by the tighter measure. Of the 534 schools within 5 km of
-          another, 488 are within 2 km. Extending the radius from 2 to 5 km brings in 46 more schools. Going from 5
-          to 10 km brings in another 59.
-        </p>
-        <p>
-          The 185 schools beyond 5 km enrol 17,251 first-year Leaving Cert pupils. A bus journey could be much
-          longer. A nearby building may have no spare seats, no specialist teacher or exactly the same gap in its
-          timetable. This map can start a conversation between principals. It cannot promise anyone a class.
-        </p>
-      </Chapter>
-      <Chapter i={4} title="Give every student a second answer.">
-        <p>
-          When a subject won’t run, the student is often the person left to find an alternative. We think the
-          school should come back with a second answer before asking that student to settle for another subject.
-        </p>
-        <h3>Start with the timetable</h3>
-        <p>
-          Ask every third year and TY student to rank their preferred subjects before publishing blocks. Include an
-          option to request a subject the school doesn’t currently teach. Keep a record of the first list. When a
-          clash affects a course requirement, offer a guidance appointment before the deadline.
-        </p>
-        <h3>Pool the requests</h3>
-        <p>
-          Where schools are close, try a shared double period with funded transport. There is a model just across
-          the border. Northern Ireland’s{' '}
-          <a href="https://www.education-ni.gov.uk/articles/entitlement-framework">Entitlement Framework</a> helps
-          pay for courses delivered jointly by schools, further education colleges and other providers. A shared
-          timetable needs a budget for the journey as well as the lesson.
-        </p>
-        <h3>Bring the teacher to the class</h3>
-        <p>
-          Ireland already has a starting point for more isolated schools. The Department’s{' '}
-          <a href="https://assets.gov.ie/static/documents/17be75a1-00092025-.pdf#page=5">Gaeltacht e-Hub</a>{' '}
-          included Physics and Chemistry in its 2025/26 plans. A wider trial should fund a local supervisor,
-          protect a lesson slot and book practical sessions in a lab before enrolment opens.
-        </p>
-        <figure>
-          <h3>Can an extra class change what students do next?</h3>
-          <p>
-            In Maine and Vermont, researchers randomly assigned 68 schools to offer online Algebra I or continue as
-            usual. They followed pupils ready for algebra to see who went on to an advanced maths sequence by tenth
-            grade.
+        <div className="finding-head subhead">
+          <h2>Whose school offers it?</h2>
+          <p className="report-lede">
+            Girls in both settings reported similar access to Biology. For Construction Studies, the gap was 75
+            percentage points.
           </p>
-          {['Online class offered', 'Usual provision'].map((l, i) => (
-            <div className="ch-trial" key={l}>
-              <b>{l}</b>
-              <div className="ch-grid" aria-hidden="true">
-                {Array.from({ length: 100 }, (_, j) => (
-                  <i key={j} className={j < (i ? 26 : 51) ? 'lit' : ''} />
-                ))}
-              </div>
-              <strong>{i ? 26 : 51}%</strong>
-            </div>
-          ))}
-          <figcaption>
-            Each dot represents one percentage point of eligible students.{' '}
-            <a href="https://www.air.org/project/access-algebra-i-effects-online-mathematics-grade-8-students">
-              Study design
-            </a>{' '}
-            and{' '}
-            <a href="https://ies.ed.gov/ncee/WWC/Docs/QuickReview/algebra_032712.pdf">
-              What Works Clearinghouse review
-            </a>
-            .
-          </figcaption>
-        </figure>
-        <p>
-          The American trial concerned younger students and a subject without laboratory work. Its 25-point
-          difference gives us a reason to test shared teaching here. It cannot tell us the size of any Irish
-          benefit.
+        </div>
+        <Survey />
+      </Finding>
+      <Finding
+        index={2}
+        name={sections[2]}
+        title="Same ambition. Different rules."
+        answer="Biology and Physics can meet Trinity’s science requirement for Medicine. UCC requires Chemistry. Extra points in another subject can’t make up the difference."
+        notes={
+          <>
+            <p>
+              The seven examples include three Cork courses with the same science rule. They illustrate how a
+              subject choice affects specific pathways. The count cannot tell you what proportion of all CAO
+              courses you could enter.
+            </p>
+            <p>
+              Engineering illustrates the opposite risk. The subject can help you discover a talent, but Trinity’s
+              Engineering degree asks for Higher Level Maths. You can apply without a school workshop.
+            </p>
+          </>
+        }
+      >
+        <Courses />
+      </Finding>
+      <Finding
+        index={3}
+        name={sections[3]}
+        title="Could schools share a class?"
+        answer="Every one of Dublin’s 182 schools in our study has another within 5 km. None of Leitrim’s seven does. Change the distance to see where a shared class might be possible."
+        notes={
+          <>
+            <p>
+              We used the <a href={schools}>Department’s 2025/26 school list</a>. Of 721 aided schools, 719 had
+              first-year Leaving Cert pupils. Distances cross county boundaries within the Republic. Shared sites
+              count separately. Dots can overlap.
+            </p>
+            <p>
+              Of 534 schools within 5 km of a neighbour, 488 are within 2 km. The 185 schools further than 5 km
+              away enrolled 17,251 first-year Leaving Cert pupils.
+            </p>
+            <p>
+              County outlines © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.{' '}
+              <a href={assets + '/counties.csv'} download>
+                Download the county results
+              </a>
+              .
+            </p>
+          </>
+        }
+      >
+        {data ? <CountyMap data={data} /> : waiting}
+        <p className="caveat">
+          Straight-line distances between schools, 2025/26. A nearby school may have no spare seats or the same gap
+          in its timetable. Pupil counts cover first-year Leaving Cert students.
         </p>
-        <h3>How we would judge an Irish trial</h3>
-        <p>
-          Start with willing groups of schools, including groups where travel is impractical. Where funding is
-          limited, draw lots for which groups start first. Collect preferences in both groups before the draw.
-          Compare the share who get their full first choice, then check who is still taking those subjects after
-          Christmas and who sits the exam.
-        </p>
-        <p>
-          Publish the cost per additional student who gets their preferred combination. Include transport,
-          supervision and lab time. Check separately for pupils in DEIS schools, for girls and boys, and for
-          students who went straight into fifth year. Record any classes lost to make room.
-        </p>
-        <p>
-          Above all, keep the first form. It is the only one on which the boy who wanted to be an engineer gets to
-          pick both subjects.
-        </p>
-      </Chapter>
+      </Finding>
+      <Finding
+        index={4}
+        name={sections[4]}
+        title="Who is furthest away?"
+        answer="Among schools with fewer than 75 first-year Leaving Cert pupils, 31% are more than 5 km from a neighbour. For those with 150 or more, it’s 17%."
+        notes={
+          <>
+            <p>
+              We grouped schools by the number of pupils starting the Leaving Cert. The thresholds are ours. Small
+              cohorts and long distances may both reflect where schools are located. We cannot infer what subjects
+              they teach.
+            </p>
+            <p>
+              School numbers correspond to the order in our map data, starting at one. The{' '}
+              <a href={assets + '/pairs.csv'} download>
+                modelled pairs file
+              </a>{' '}
+              uses indices starting at zero. Each pair uses two schools. No school appears twice at a given
+              distance.
+            </p>
+          </>
+        }
+      >
+        {data ? <SchoolDots data={data} /> : waiting}
+        <div className="finding-head subhead">
+          <h2>Who gets left out?</h2>
+          <p className="report-lede">
+            At 5 km, 534 schools have a neighbour. If each takes just one partner, at most 248 pairs can form. That
+            leaves 38 schools with a neighbour but no partner.
+          </p>
+        </div>
+        {data && <Pairs data={data} />}
+      </Finding>
+      <Finding
+        index={5}
+        name={sections[5]}
+        title="Ask students twice."
+        answer="First ask what they want to study. Then ask what fits. Keep both answers. Otherwise, a timetable clash can look like a lack of interest."
+        notes={
+          <>
+            <p>
+              <a href="https://www.education-ni.gov.uk/articles/entitlement-framework">
+                Northern Ireland’s Entitlement Framework
+              </a>{' '}
+              helps pay for joint courses. Ireland’s{' '}
+              <a href="https://assets.gov.ie/static/documents/17be75a1-00092025-.pdf#page=5">Gaeltacht e-Hub</a>{' '}
+              included Physics and Chemistry in its 2025/26 plans.
+            </p>
+            <p>
+              The US trial below involved younger pupils and a subject without laboratory work. It gives us a
+              reason to run an Irish trial. It cannot tell us the size of any benefit here.
+            </p>
+            <figure>
+              <h3>Can an extra class change what students do next?</h3>
+              <p>
+                In Maine and Vermont, researchers randomly assigned 68 schools to offer online Algebra I or
+                continue as usual. They followed pupils ready for algebra to see who went on to an advanced maths
+                sequence by tenth grade.
+              </p>
+              {['Online class offered', 'Usual provision'].map((l, i) => (
+                <div className="ch-trial" key={l}>
+                  <b>{l}</b>
+                  <div className="ch-grid" aria-hidden="true">
+                    {Array.from({ length: 100 }, (_, j) => (
+                      <i key={j} className={j < (i ? 26 : 51) ? 'lit' : ''} />
+                    ))}
+                  </div>
+                  <strong>{i ? 26 : 51}%</strong>
+                </div>
+              ))}
+              <figcaption>
+                Each dot represents one percentage point of eligible students.{' '}
+                <a href="https://www.air.org/project/access-algebra-i-effects-online-mathematics-grade-8-students">
+                  Study design
+                </a>{' '}
+                and{' '}
+                <a href="https://ies.ed.gov/ncee/WWC/Docs/QuickReview/algebra_032712.pdf">
+                  What Works Clearinghouse review
+                </a>
+                .
+              </figcaption>
+            </figure>
+            <p>
+              Where funding is limited, draw lots among willing groups for who starts first. Compare how many
+              students get all their choices, stay after Christmas and sit the exam. Count supervision, lab and
+              travel costs and any classes lost to make room.
+            </p>
+          </>
+        }
+      >
+        <div className="closing">
+          <div>
+            <h3>For students</h3>
+            <p>
+              Check two courses at two colleges. Write down the subjects and grades you need, then ask which
+              combinations ran last year.
+            </p>
+            <h3>For schools</h3>
+            <p>
+              Collect preferences in third year and TY. When a clash blocks a route to college, offer a guidance
+              appointment before choices close.
+            </p>
+            <h3>For the Department</h3>
+            <p>
+              Fund a shared double period and transport between nearby schools. Where travel is impractical, trial
+              live teaching with local supervision and booked lab sessions.
+            </p>
+          </div>
+          <Crew src="/assets/research/around-the-corner/pilot.webp" />
+        </div>
+      </Finding>
       <details id="method">
         <summary>Methods, sources and downloads</summary>
         <h3>Provision and preference</h3>
@@ -750,9 +567,9 @@ export default function Choice() {
         </p>
         <p>
           Student experiences come from Smyth and Calvert, <a href={esri}>Choices and Challenges</a>, chapter 4,
-          pp. 103–104 and conclusions. The opening retells one student’s account. The timetable is our own example.
-          There are 8 × 7 × 6 × 5 ÷ 24 unordered sets. Four independent pairs give 2 × 2 × 2 × 2. A second Biology
-          class creates four extra sets after excluding duplicates.
+          pp. 103–104 and conclusions. The first section retells one student’s account. The timetable is our own
+          example. There are 8 × 7 × 6 × 5 ÷ 24 unordered sets. Four independent pairs give 2 × 2 × 2 × 2. A second
+          Biology class creates four extra sets after excluding duplicates.
         </p>
         <p>
           The <a href={wish}>I Wish survey</a> is a separate snapshot of respondents’ perceptions. We do not use it
@@ -787,9 +604,47 @@ export default function Choice() {
           <a href="/research/around-the-corner">Around the corner, out of reach</a>.
         </p>
       </details>
-      <a href="/research" className="ch-jump">
+
+      <a className="back" href="/research">
         ← All research
       </a>
     </article>
+  );
+}
+function Pairs({ data }: { data: SchoolData }) {
+  const pctExact = (n: number) => (n / data.points.length) * 100 + '%';
+  return (
+    <figure>
+      <h3>How many schools could pair up?</h3>
+      <div className="ch-key">
+        <i />
+        Paired <i className="lit" />
+        Nearby but unpaired
+      </div>
+      {[2, 5, 10, 15].map((r) => {
+        const matched = data.pairs[r].length * 2;
+        const left = data.points.filter((p) => p.km <= r).length - matched;
+        return (
+          <div key={r} className="ch-pair">
+            <b>{r} km</b>
+            <div aria-hidden="true">
+              <i style={{ width: pctExact(matched) }} />
+              <i className="lit" style={{ width: pctExact(left) }} />
+            </div>
+            <span>
+              {matched} / {left}
+            </span>
+          </div>
+        );
+      })}
+      <figcaption>
+        All 719 schools. The grey remainder of each bar represents schools with no neighbour in range. Counts are
+        schools, two per pair.{' '}
+        <a href={assets + '/pairs.csv'} download>
+          Download the modelled pairs
+        </a>
+        .
+      </figcaption>
+    </figure>
   );
 }

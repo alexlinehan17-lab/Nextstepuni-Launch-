@@ -39,7 +39,7 @@ export const RESEARCH_ENTRIES: ResearchEntry[] = [
     cover: {
       src: '/assets/research/the-choice-you-never-had/cover-light.svg',
       darkSrc: '/assets/research/the-choice-you-never-had/cover-dark.svg',
-      alt: 'Irish schools with first-year Leaving Cert pupils. Orange marks those more than five kilometres from the next school in the study.',
+      alt: 'Irish schools with first-year Leaving Cert pupils. Blue marks those more than five kilometres from the next school in the study.',
       width: 960, height: 1200,
     },
   },
