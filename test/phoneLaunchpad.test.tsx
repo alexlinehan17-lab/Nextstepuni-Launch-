@@ -74,10 +74,11 @@ describe('the list on a phone', () => {
     expect(navigation.setActiveTool).toHaveBeenCalledWith('topic-atlas');
   });
 
-  // Mark Bank and Topic Atlas open to juniors with the first released Junior Cycle deck (MarkBank/juniorRelease.ts).
-  test('a Junior Cycle student has their seven tools, Mark Bank leading, and no empty heading', () => {
+  // Mark Bank and Topic Atlas open to juniors with the first released Junior Cycle deck, Listening Studio with the first
+  // one that has listening cards (MarkBank/juniorRelease.ts).
+  test('a Junior Cycle student has their eight tools, Mark Bank leading, and no empty heading', () => {
     const { container } = renderLaunchpad('junior');
-    expect(doors(container)).toEqual(['Mark Bank', 'Paper Trail', 'Topic Atlas', 'Command-Word Reflex', 'Planner & Study', 'Comeback Engine', 'How They Did It']);
+    expect(doors(container)).toEqual(['Mark Bank', 'Paper Trail', 'Listening Studio', 'Topic Atlas', 'Command-Word Reflex', 'Planner & Study', 'Comeback Engine', 'How They Did It']);
     expect(container.querySelector('.lpp-lead')).not.toBeNull();
   });
 
