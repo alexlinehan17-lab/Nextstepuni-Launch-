@@ -89,12 +89,3 @@ with (out/'counties.csv').open('w') as f:
 print(counts(points))
 (out/'map.json').write_text(json.dumps(dict(points=points,counties=counties,pairs=pairs),separators=(',',':')))
 Path('components/research/subjects.json').write_text(json.dumps({n:[r[1] for r in rows] for n,rows in series.items()},indent=2)+'\n')
-for mode,ink in [('light','#191919'),('dark','#fafafa')]:
-    drawing=['<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1200" viewBox="-12 0 1024 1280">']
-    for county in counties:
-        drawing.append(f'<path d="{county["d"]}" fill="{ink}" fill-opacity=".034" stroke="{ink}" stroke-opacity=".44" stroke-width="1.6"/>')
-    for p in sorted(points,key=lambda a:a['km']):
-        far=p['km']>5
-        fill=('#2370cd' if mode=='light' else '#6aabf1') if far else ink
-        drawing.append(f'<circle cx="{p["x"]}" cy="{p["y"]}" r="{7 if far else 4.4}" fill="{fill}"/>')
-    (out/f'cover-{mode}.svg').write_text(''.join(drawing)+'</svg>')

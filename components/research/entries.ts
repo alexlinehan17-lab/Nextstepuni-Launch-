@@ -37,10 +37,9 @@ export const RESEARCH_ENTRIES: ResearchEntry[] = [
     date: 'December 2026',
     href: '/research/the-choice-you-never-had',
     cover: {
-      src: '/assets/research/the-choice-you-never-had/cover-light.svg',
-      darkSrc: '/assets/research/the-choice-you-never-had/cover-dark.svg',
-      alt: 'Irish schools with first-year Leaving Cert pupils. Blue marks those more than five kilometres from the next school in the study.',
-      width: 960, height: 1200,
+      src: '/assets/research/the-choice-you-never-had/cover.jpg',
+      alt: 'A Star Crew student with an orange backpack leaps through a blue timetable, holding a folded subject grid.',
+      width: 1122, height: 1402,
     },
   },
   {

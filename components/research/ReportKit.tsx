@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import './report-kit.css';
 export function Crew({ src }: { src: string }) {
+  const cleanAlpha = React.useId();
   return (
     <div aria-hidden="true" className="sky">
       <div className="trackline">
@@ -10,7 +11,17 @@ export function Crew({ src }: { src: string }) {
         <i />
       </div>
       <div className="rider">
-        <img src={src} alt="" />
+        {/* Remove faint transparency noise before the sticker outline amplifies it. */}
+        <svg width="0" height="0" style={{ position: 'absolute' }}>
+          <defs>
+            <filter id={cleanAlpha} colorInterpolationFilters="sRGB">
+              <feComponentTransfer>
+                <feFuncA type="linear" slope="1.03" intercept="-0.03" />
+              </feComponentTransfer>
+            </filter>
+          </defs>
+        </svg>
+        <img src={src} alt="" style={{ filter: `url("#${cleanAlpha}")` }} />
       </div>
       {[
         [6, 26, 17],
