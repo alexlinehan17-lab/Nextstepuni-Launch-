@@ -9086,7 +9086,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
     id: "jc-classics-2023-cl-q23-g-i-iii", topicId: "jc-classics-8-6", additionalTopicIds: ["jc-classics-8-16"], conceptId: "jc-classics-deities-using-ancient-greek-alphabet",
     section: "Q23", questionRef: "2023 CL Q23(g)(i)–(iii)",
-    questionText: "(g) Write the name of each of these deities using the Ancient Greek alphabet.",
+    questionText: "(g) Write the name of each of these deities using the Ancient Greek alphabet.\n(i) Ouranos\n(ii) Nyx\n(iii) Gaia",
     tariffModel: {"kind":"fixed"}, totalMarks: 6,
     rows: [
     { id: "ouranos", kind: "criterion", verbatim: "Ouranos — Οὐρανος", marks: 2, contextNote: "Question 23: 18 marks (9 x 2 marks)\nAward partial marks when correct other than these spelling mistakes:\n(i) no breathing\n(i), (ii), (ii) incorrect capital\n(iii) x instead of ξ", permittedMarks: [0,1,2] },
@@ -10230,7 +10230,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2023 Common Level — © State Examinations Commission.",
     id: "jc-classics-2023-cl-q7", topicId: "jc-classics-6-3", additionalTopicIds: ["jc-classics-6-4"], conceptId: "jc-classics-correct-place-next-characters-box",
     section: "Q7", questionRef: "2023 CL Q7",
-    questionText: "This map shows the names of the places where five characters in the Iliad are from.\nWrite the correct place name next to each character’s name in the box below.",
+    questionText: "This map shows the names of the places where five characters in the Iliad are from.\nWrite the correct place name next to each character’s name in the box below.\nName of Character\nAchilles\nAgamemnon\nMenelaus\nNestor\nHector",
     tariffModel: {"kind":"fixed"}, totalMarks: 10,
     rows: [
     { id: "achilles", kind: "point", verbatim: "Achilles — Phthia", marks: 2, contextNote: "Question 7: 10 marks (5 x 2 marks)" },
@@ -10305,7 +10305,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2022 Common Level — © State Examinations Commission.",
     id: "jc-classics-2022-cl-q1", topicId: "jc-classics-4-2", conceptId: "jc-classics-short-note-gods-goddesses-named-both",
     section: "Q1", questionRef: "2022 CL Q1",
-    questionText: "Write a short note on each of the gods / goddesses named below. Both the Greek and Roman names have been given.",
+    questionText: "Write a short note on each of the gods / goddesses named below. Both the Greek and Roman names have been given.\nName of god / goddess: Zeus (Greek), Jupiter (Roman)\nName of god / goddess: Poseidon (Greek), Neptune (Roman)\nName of god / goddess: Aphrodite (Greek), Venus (Roman)\nName of god / goddess: Hephaestus (Greek), Vulcan (Roman)",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
     { id: "zeus-greek-jupiter-roman", kind: "criterion", verbatim: "Zeus (Greek), Jupiter (Roman) — god of sky/thunder/weather", marks: 2, contextNote: "Question 1: 20 marks (4x5). Five marks each.\ngod of… Ex. 2\n2 marks: Accept any accurate answer, such as:\n- god of sky/thunder/weather\n- king of gods/Mt. Olympus\n1 mark: Single word, i.e. ‘king’ or ‘gods’\n0 mark: Omission or incorrect", permittedMarks: [0,1,2] },
@@ -10817,7 +10817,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2022 Common Level — © State Examinations Commission.",
     id: "jc-classics-2022-cl-q15", topicId: "jc-classics-7-5", conceptId: "jc-classics-list-term-space-beside-correct-definition",
     section: "Q15", questionRef: "2022 CL Q15",
-    questionText: "From the following list, write the term in the space beside its correct definition.\nUse each term once only.\nDoric; Dome; Portico; Arch",
+    questionText: "From the following list, write the term in the space beside its correct definition.\nUse each term once only.\nDoric; Dome; Portico; Arch\nDefinitions\nA type of column\nAn external porch\nA semi-circular roof\nA curved structure used for support",
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
     { id: "type-column", kind: "point", verbatim: "A type of column — Doric", marks: 6, contextNote: "Question 15. 24 marks (4 x 6). Six marks for each correct match.\n- Do not accept any attempt to supply own answer" },
@@ -11071,7 +11071,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2022 Common Level — © State Examinations Commission.",
     id: "jc-classics-2022-cl-q2", topicId: "jc-classics-4-10", conceptId: "jc-classics-match-expressions-classical-mythology-definition",
     section: "Q2", questionRef: "2022 CL Q2",
-    questionText: "Match each of the following expressions from classical mythology with its definition:\nAchilles’ heel; Pandora’s box; Midas touch; Sword of Damocles; Herculean task.",
+    questionText: "Match each of the following expressions from classical mythology with its definition:\nAchilles’ heel; Pandora’s box; Midas touch; Sword of Damocles; Herculean task.\nDefinition: Something unpleasant hanging over you\nDefinition: A person’s weak point\nDefinition: A job that is very difficult\nDefinition: Something that could lead to trouble\nDefinition: If a person has this, everything they do is successful",
     tariffModel: {"kind":"fixed"}, totalMarks: 20,
     rows: [
     { id: "something-unpleasant-hanging-over", kind: "point", verbatim: "Something unpleasant hanging over you — Sword of Damocles", marks: 4, contextNote: "Question 2: 20 marks (5 x 4). Four marks for each correct match.\n- Do not accept any attempt to supply a different answer.\n- Where an answer is repeated accept only the correct version." },
@@ -13245,7 +13245,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Junior Cycle Classics 2022 Common Level — © State Examinations Commission.",
     id: "jc-classics-2022-cl-q9", topicId: "jc-classics-6-4", conceptId: "jc-classics-character-fits-description-case",
     section: "Q9", questionRef: "2022 CL Q9",
-    questionText: "Write in the name of the character that fits the description in the case of each of the following:",
+    questionText: "Write in the name of the character that fits the description in the case of each of the following:\nDescription: One of the Myrmidons and the closest friend of Achilles. He is killed by Hector.\nDescription: Queen of Troy. She is the mother of Hector and wife of Priam.\nDescription: She is a sea-nymph and mother of Achilles.\nDescription: King of Mycenae and leader of the Greeks. He is the brother of Menelaus.",
     tariffModel: {"kind":"fixed"}, totalMarks: 24,
     rows: [
     { id: "myrmidons-closest-friend-achilles", kind: "point", verbatim: "One of the Myrmidons and the closest friend of Achilles. He is killed by Hector. — Patroclus", marks: 6, contextNote: "Question 9: 24 marks (4 x 6). Six marks for each correct match.\n- Do not accept any attempt to supply a different answer.\n- Where an answer is repeated, accept the correct version." },

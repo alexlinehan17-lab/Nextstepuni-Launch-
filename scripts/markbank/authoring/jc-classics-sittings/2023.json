@@ -1528,7 +1528,13 @@
    "matching": "pairs",
    "text": [
     "This map shows the names of the places where five characters in the Iliad are from.",
-    "Write the correct place name next to each character’s name in the box below."
+    "Write the correct place name next to each character’s name in the box below.",
+    "Name of Character",
+    "Achilles",
+    "Agamemnon",
+    "Menelaus",
+    "Nestor",
+    "Hector"
    ],
    "rows": [
     {
@@ -3321,7 +3327,10 @@
     "jc-classics-8-16"
    ],
    "text": [
-    "(g) Write the name of each of these deities using the Ancient Greek alphabet."
+    "(g) Write the name of each of these deities using the Ancient Greek alphabet.",
+    "(i) Ouranos",
+    "(ii) Nyx",
+    "(iii) Gaia"
    ],
    "rows": [
     {

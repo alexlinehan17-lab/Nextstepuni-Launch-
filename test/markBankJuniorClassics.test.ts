@@ -174,6 +174,24 @@ describe('Junior Cycle Classics deck', () => {
     expect(card.practiceNotes?.[0]).toMatch(/hypocaust.*Roman aqueduct.*General Post Office building in Dublin/);
   });
 
+  // A question that names its items only in the paper's answer boxes carries those printed lines in its own words:
+  // the rows hold them too, but the student sees the rows only after the answer (desk, 23 Dec, release 11: 2022 Q9
+  // and 2023 Q23(g); the deck sweep that followed found 2022 Q1, Q2 and Q15 and 2023 Q7).
+  it('every question shows the printed items it asks about before the answer', () => {
+    const printed: Record<string, RegExp[]> = {
+      'jc-classics-2022-cl-q9': [/Myrmidons/, /Queen of Troy/, /sea-nymph/, /King of Mycenae/],
+      'jc-classics-2023-cl-q23-g-i-iii': [/\(i\) Ouranos/, /\(ii\) Nyx/, /\(iii\) Gaia/],
+      'jc-classics-2022-cl-q1': [/Zeus \(Greek\), Jupiter \(Roman\)/, /Poseidon/, /Aphrodite/, /Hephaestus \(Greek\), Vulcan/],
+      'jc-classics-2022-cl-q2': [/hanging over you/, /weak point/, /very difficult/, /lead to trouble/, /everything they do/],
+      'jc-classics-2022-cl-q15': [/A type of column/, /An external porch/, /A semi-circular roof/, /used for support/],
+      'jc-classics-2023-cl-q7': [/Achilles/, /Agamemnon/, /Menelaus/, /Nestor/, /Hector/],
+    };
+    for (const [id, lines] of Object.entries(printed)) {
+      const card = authored.find(c => c.id === id)!;
+      for (const line of lines) expect(card.questionText, `${id} ${line}`).toMatch(line);
+    }
+  });
+
   // The papers' text layers type a few words with a look-alike letter from the other alphabet ("Ηow" with a Greek
   // eta, 2024 Q28(a)(iii); "ἐλαβoν" with a Latin o, 2022 Q29). In print they read right; on a card the wrong letter
   // breaks search and the student's own typing. No word on a card mixes the two (desk, 23 Dec).
