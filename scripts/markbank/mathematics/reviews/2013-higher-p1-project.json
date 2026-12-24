@@ -395,7 +395,7 @@
       "examTopicIds": [
         "mathematics-higher-differentiation-applications"
       ],
-      "stem": "Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs.",
+      "stem": "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order).",
       "questionText": "Complete the table by matching the function to its first derivative and its second derivative. Rows: Quadratic, Cubic, Trigonometric, Exponential. Columns: Function, First derivative, Second derivative."
     },
     {
@@ -421,7 +421,7 @@
       "examTopicIds": [
         "mathematics-higher-differentiation-applications"
       ],
-      "stem": "Each diagram shows part of the graph of a function: f, g, h and k. Each function is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Diagrams A–D show their first derivatives, and I–IV their second derivatives, not necessarily in the same order. Refer to all twelve original graphs. Part (a): match each of the four function types to its function, first derivative and second derivative.",
+      "stem": "Each diagram below shows part of the graph of a function. Each of these functions is either quadratic or cubic or trigonometric or exponential (not necessarily in that order). Each diagram below shows part of the graph of the first derivative of one of the above functions (not necessarily in the same order). Each diagram below shows part of the graph of the second derivative of one of the original functions (not necessarily in the same order).",
       "questionText": "For one row in the table, explain your choice of first derivative and second derivative."
     },
     {
@@ -888,7 +888,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "Draw the fourth pattern in the sequence."
     },
     {
@@ -915,7 +915,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "The table below shows the number of small triangles in each pattern and the number of matchsticks needed to create each pattern. Complete the table."
     },
     {
@@ -941,7 +941,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "Write an expression in n for the number of triangles in the nth pattern in the sequence."
     },
     {
@@ -969,7 +969,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "Find an expression, in n, for the number of matchsticks needed to turn the (n − 1)th pattern into the nth pattern."
     },
     {
@@ -997,7 +997,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "The number of matchsticks in the nth pattern in the sequence can be represented by the function uₙ = an² + bn where a, b ∈ ℚ and n ∈ ℕ. Find the value of a and the value of b."
     },
     {
@@ -1025,7 +1025,7 @@
       "examTopicIds": [
         "mathematics-higher-sequences-series"
       ],
-      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The first three triangular patterns are shown in the original diagrams. The table for patterns 1–4 gives numbers of small triangles: 1, blank, 9, blank; and numbers of matchsticks: 3, 9, blank, blank. Part (d): the number of matchsticks is represented by uₙ = an² + bn, where a, b ∈ ℚ and n ∈ ℕ.",
+      "stem": "Shapes in the form of small equilateral triangles can be made using matchsticks of equal length. These shapes can be put together into patterns. The beginning of a sequence of these patterns is shown below.",
       "questionText": "One of the patterns in the sequence has 4134 matchsticks. How many small triangles are in that pattern?"
     }
   ],

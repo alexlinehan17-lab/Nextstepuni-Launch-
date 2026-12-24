@@ -44921,7 +44921,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q1-a", topicId: "maths-3-1", conceptId: "p1-project-q1-a",
     section: "A", questionRef: "2013 OL Paper 1 Q1(a) — Project Maths",
-    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
     questionText: "Plot z₁ and z₂ on the Argand diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44945,7 +44945,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q1-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q1-a.png",
           "srcHash": "f33ff263b8ec4208c440a9560de8a433",
-          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Plot z₁ and z₂ on the Argand diagram.",
+          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. Plot z₁ and z₂ on the Argand diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -44966,7 +44966,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q1-b", topicId: "maths-3-1", conceptId: "p1-project-q1-b",
     section: "A", questionRef: "2013 OL Paper 1 Q1(b) — Project Maths",
-    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Part (a): plot z₁ and z₂.",
+    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
     questionText: "From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -44991,7 +44991,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q1-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q1-b.png",
           "srcHash": "28f26a59fcd5831ca52dbb283d2d2794",
-          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Part (a): plot z₁ and z₂. From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer.",
+          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45012,7 +45012,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q1-c", topicId: "maths-3-1", conceptId: "p1-project-q1-c",
     section: "A", questionRef: "2013 OL Paper 1 Q1(c) — Project Maths",
-    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
     questionText: "Verify algebraically that |z₁| > |z₂|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -45038,7 +45038,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q1-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q1-c.png",
           "srcHash": "5e970ea7aecab10d3840760e730e830a",
-          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Verify algebraically that |z₁| > |z₂|.",
+          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. Verify algebraically that |z₁| > |z₂|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -45059,7 +45059,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q1-d", topicId: "maths-3-1", conceptId: "p1-project-q1-d",
     section: "A", questionRef: "2013 OL Paper 1 Q1(d) — Project Maths",
-    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
     questionText: "Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -45081,7 +45081,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q1-d",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q1-d.png",
           "srcHash": "7c1b365e522937087f39ff6d9c8cdac1",
-          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ.",
+          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -46382,7 +46382,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-project-q8-h", topicId: "maths-5-1", conceptId: "p1-project-q8-h",
     section: "B", questionRef: "2013 OL Paper 1 Q8(h) — Project Maths",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -46405,7 +46405,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q8-h",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q8-h.png",
           "srcHash": "c574f8f17cbeb12fe83552f51d1c4fe6",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph. Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -47537,7 +47537,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q6b", topicId: "maths-2-1", conceptId: "p2-project-q6b",
     section: "A", questionRef: "2013 OL Paper 2 Q6B — Project Maths",
-    stem: "In the acute-angled triangle ABC, AP ⟂ BC, BQ ⟂ AC and CR ⟂ AB. The original diagram is supplied.",
+    stem: "In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB.",
     questionText: "Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
@@ -47562,7 +47562,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q6B",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q6B.png",
           "srcHash": "93faec4c4fa7f7b7bc6bc95b8006fb41",
-          "alt": "The question as printed on the paper — In the acute-angled triangle ABC, AP ⟂ BC, BQ ⟂ AC and CR ⟂ AB. The original diagram is supplied. Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°.",
+          "alt": "The question as printed on the paper — In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB. Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48010,7 +48010,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q7-i", topicId: "maths-1-6", conceptId: "p2-project-q7-i",
     section: "B", questionRef: "2013 OL Paper 2 Q7(i) — Project Maths",
-    stem: "Birth and death rates are per 10 000 of the estimated population in Ireland, 1990–2010. The original scatter plot is supplied.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "The birth rate and death rate over the 21 years are plotted against each other in the scatter plot below. The correlation coefficient between the two sets of data is −0·85. Describe the relationship between the two sets of data and suggest a reason why this might be the case.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48033,7 +48033,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-i.png",
           "srcHash": "37ab74fe2697f8c2b788e1741e0be05d",
-          "alt": "The question as printed on the paper — Birth and death rates are per 10 000 of the estimated population in Ireland, 1990–2010. The original scatter plot is supplied. The birth rate and death rate over the 21 years are plotted against each other in the scatter plot below. The correlation coefficient between the two sets of data is −0·85. Describe the relationship between the two sets of data and suggest a reason why this might be the case.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. The birth rate and death rate over the 21 years are plotted against each other in the scatter plot below. The correlation coefficient between the two sets of data is −0·85. Describe the relationship between the two sets of data and suggest a reason why this might be the case.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48054,7 +48054,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-a-i", topicId: "maths-2-1", conceptId: "p2-project-q8-a-i",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(i) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "Find |∠BKA|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48077,7 +48077,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-i.png",
           "srcHash": "4e78825f7d953a61aa8f4ca603112331",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB. Find |∠BKA|.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Find |∠BKA|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48098,7 +48098,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-a-ii", topicId: "maths-2-4", conceptId: "p2-project-q8-a-ii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(ii) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "Find the area of the triangle KAB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -48125,7 +48125,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-ii.png",
           "srcHash": "4d03bbf0dcb175d7b3fe78a8cc309efa",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB. Find the area of the triangle KAB.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Find the area of the triangle KAB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48146,7 +48146,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-a-iii", topicId: "maths-3-4", conceptId: "p2-project-q8-a-iii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(iii) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "Write the area of the triangle KAB as a percentage of the area of the sector KAB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -48172,7 +48172,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-iii.png",
           "srcHash": "0dbd042cc35ab1cae28b104d515f4da5",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Write the area of the triangle KAB as a percentage of the area of the sector KAB.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Write the area of the triangle KAB as a percentage of the area of the sector KAB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48193,7 +48193,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-a-iv", topicId: "maths-2-4", conceptId: "p2-project-q8-a-iv",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(iv) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "Use the cosine rule to find the length of [AB].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -48220,7 +48220,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-iv",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-iv.png",
           "srcHash": "160f39a185a5b1f03d4998c15ac8f18e",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Use the cosine rule to find the length of [AB].",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Use the cosine rule to find the length of [AB].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48241,7 +48241,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-a-v", topicId: "maths-2-1", conceptId: "p2-project-q8-a-v",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(v) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "What does your answer to (iv) above show about the triangle KAB?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48264,7 +48264,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-v",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-v.png",
           "srcHash": "825ba57e33d689d6783842c41d92464f",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|. What does your answer to (iv) above show about the triangle KAB?",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. What does your answer to (iv) above show about the triangle KAB?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48285,7 +48285,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-b-i", topicId: "maths-3-4", conceptId: "p2-project-q8-b-i",
     section: "B", questionRef: "2013 OL Paper 2 Q8(b)(i) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F.",
     questionText: "A helicopter took part in the search. The helicopter flew from the point F around the perimeter of the search area. What distance did the helicopter fly, correct to the nearest km?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48313,7 +48313,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-b-i.png",
           "srcHash": "5372cf1d0e069788ed451eab390c4596",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A helicopter took part in the search. The helicopter flew from the point F around the perimeter of the search area. What distance did the helicopter fly, correct to the nearest km?",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. The helicopter flew from the point F around the perimeter of the search area. What distance did the helicopter fly, correct to the nearest km?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48334,7 +48334,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-b-ii", topicId: "maths-2-1", conceptId: "p2-project-q8-b-ii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(b)(ii) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
     questionText: "The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. Draw the path of the helicopter on the diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48357,7 +48357,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-b-ii.png",
           "srcHash": "eaea1f30926b79eed266c036151f2b55",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. Draw the path of the helicopter on the diagram.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. Draw the path of the helicopter on the diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48378,7 +48378,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-b-iii", topicId: "maths-2-1", conceptId: "p2-project-q8-b-iii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(b)(iii) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
     questionText: "A theorem on your course can be used to find |∠FDC|. Write down |∠FDC| and state the theorem.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48401,7 +48401,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-b-iii.png",
           "srcHash": "3fe84ea6e65712fc4b2ba7c3062fa174",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A theorem on your course can be used to find |∠FDC|. Write down |∠FDC| and state the theorem.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. A theorem on your course can be used to find |∠FDC|. Write down |∠FDC| and state the theorem.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48422,7 +48422,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-b-iv", topicId: "maths-2-4", conceptId: "p2-project-q8-b-iv",
     section: "B", questionRef: "2013 OL Paper 2 Q8(b)(iv) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
     questionText: "The helicopter flew at a speed of 80 km/h. How long did it take to fly from F to D and on to C?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -48449,7 +48449,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-b-iv",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-b-iv.png",
           "srcHash": "e9f8d52cee0751099509a13cddeae2f9",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. The helicopter flew at a speed of 80 km/h. How long did it take to fly from F to D and on to C?",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. The helicopter flew at a speed of 80 km/h. How long did it take to fly from F to D and on to C?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48470,7 +48470,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-c-i", topicId: "maths-2-4", conceptId: "p2-project-q8-c-i",
     section: "B", questionRef: "2013 OL Paper 2 Q8(c)(i) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
     questionText: "Calculate |KX|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48498,7 +48498,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-c-i.png",
           "srcHash": "69ee7649fda66bfa538fa8196d495b23",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED]. Calculate |KX|.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]. Calculate |KX|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48519,7 +48519,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-project-q8-c-ii", topicId: "maths-2-4", conceptId: "p2-project-q8-c-ii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(c)(ii) — Project Maths",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
     questionText: "The buoy was located at the point where the path KX, of the lifeboat, crossed the path FD of the helicopter. How far was the buoy from X?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48547,7 +48547,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-c-ii.png",
           "srcHash": "977e41d628520672db63d83de58d937b",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED]. The buoy was located at the point where the path KX, of the lifeboat, crossed the path FD of the helicopter. How far was the buoy from X?",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]. The buoy was located at the point where the path KX, of the lifeboat, crossed the path FD of the helicopter. How far was the buoy from X?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48568,7 +48568,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q1-a", topicId: "maths-3-1", conceptId: "p1-q1-a",
     section: "A", questionRef: "2013 OL Paper 1 Q1(a)",
-    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
     questionText: "Plot z₁ and z₂ on the Argand diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48592,7 +48592,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q1-a",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q1-a.png",
           "srcHash": "f33ff263b8ec4208c440a9560de8a433",
-          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Plot z₁ and z₂ on the Argand diagram.",
+          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. Plot z₁ and z₂ on the Argand diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48613,7 +48613,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q1-b", topicId: "maths-3-1", conceptId: "p1-q1-b",
     section: "A", questionRef: "2013 OL Paper 1 Q1(b)",
-    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Part (a): plot z₁ and z₂.",
+    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
     questionText: "From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48638,7 +48638,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q1-b",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q1-b.png",
           "srcHash": "28f26a59fcd5831ca52dbb283d2d2794",
-          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Part (a): plot z₁ and z₂. From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer.",
+          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48659,7 +48659,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q1-c", topicId: "maths-3-1", conceptId: "p1-q1-c",
     section: "A", questionRef: "2013 OL Paper 1 Q1(c)",
-    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
     questionText: "Verify algebraically that |z₁| > |z₂|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -48686,7 +48686,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q1-c",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q1-c.png",
           "srcHash": "5e970ea7aecab10d3840760e730e830a",
-          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Verify algebraically that |z₁| > |z₂|.",
+          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. Verify algebraically that |z₁| > |z₂|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -48707,7 +48707,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q1-d", topicId: "maths-3-1", conceptId: "p1-q1-d",
     section: "A", questionRef: "2013 OL Paper 1 Q1(d)",
-    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+    stem: "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
     questionText: "Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -48731,7 +48731,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-project-q1-d",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-project-q1-d.png",
           "srcHash": "7c1b365e522937087f39ff6d9c8cdac1",
-          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ.",
+          "alt": "The question as printed on the paper — Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -49813,7 +49813,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p1-q6-h", topicId: "maths-5-1", conceptId: "p1-q6-h",
     section: "B", questionRef: "2013 OL Paper 1 Q6(h)",
-    stem: "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph.",
+    stem: "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
     questionText: "Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -49836,7 +49836,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p1-q6-h",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p1-q6-h.png",
           "srcHash": "a191b0af0ac3121bb808ffe8831991cd",
-          "alt": "The question as printed on the paper — Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph. Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011.",
+          "alt": "The question as printed on the paper — Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue. Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51310,7 +51310,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q6b", topicId: "maths-2-1", conceptId: "p2-q6b",
     section: "A", questionRef: "2013 OL Paper 2 Q6B",
-    stem: "In the acute-angled triangle ABC, AP ⟂ BC, BQ ⟂ AC and CR ⟂ AB. The original diagram is supplied.",
+    stem: "In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB.",
     questionText: "Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 25,
     rows: [
@@ -51335,7 +51335,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q6B",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q6B.png",
           "srcHash": "93faec4c4fa7f7b7bc6bc95b8006fb41",
-          "alt": "The question as printed on the paper — In the acute-angled triangle ABC, AP ⟂ BC, BQ ⟂ AC and CR ⟂ AB. The original diagram is supplied. Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°.",
+          "alt": "The question as printed on the paper — In the acute-angled triangle ABC AP ⊥ BC, BQ ⊥ AC and CR ⊥ AB. Prove that |∠ABQ| + |∠BCR| + |∠CAP| = 90°.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51783,7 +51783,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q7-i", topicId: "maths-1-6", conceptId: "p2-q7-i",
     section: "B", questionRef: "2013 OL Paper 2 Q7(i)",
-    stem: "Birth and death rates are per 10 000 of the estimated population in Ireland, 1990–2010. The original scatter plot is supplied.",
+    stem: "The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population.",
     questionText: "The birth rate and death rate over the 21 years are plotted against each other in the scatter plot below. The correlation coefficient between the two sets of data is −0·85. Describe the relationship between the two sets of data and suggest a reason why this might be the case.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51806,7 +51806,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q7-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q7-i.png",
           "srcHash": "37ab74fe2697f8c2b788e1741e0be05d",
-          "alt": "The question as printed on the paper — Birth and death rates are per 10 000 of the estimated population in Ireland, 1990–2010. The original scatter plot is supplied. The birth rate and death rate over the 21 years are plotted against each other in the scatter plot below. The correlation coefficient between the two sets of data is −0·85. Describe the relationship between the two sets of data and suggest a reason why this might be the case.",
+          "alt": "The question as printed on the paper — The table below shows the rates of births, marriages and deaths in Ireland from 1990 to 2010. The rates are per 10000 of the estimated population. The birth rate and death rate over the 21 years are plotted against each other in the scatter plot below. The correlation coefficient between the two sets of data is −0·85. Describe the relationship between the two sets of data and suggest a reason why this might be the case.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51827,7 +51827,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-a-i", topicId: "maths-2-1", conceptId: "p2-q8-a-i",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(i)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "Find |∠BKA|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -51850,7 +51850,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-i.png",
           "srcHash": "4e78825f7d953a61aa8f4ca603112331",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB. Find |∠BKA|.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Find |∠BKA|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51871,7 +51871,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-a-ii", topicId: "maths-2-4", conceptId: "p2-q8-a-ii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(ii)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "Find the area of the triangle KAB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51898,7 +51898,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-ii.png",
           "srcHash": "4d03bbf0dcb175d7b3fe78a8cc309efa",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Fishing boats search the triangular area KAB. Find the area of the triangle KAB.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Find the area of the triangle KAB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51919,7 +51919,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-a-iii", topicId: "maths-3-4", conceptId: "p2-q8-a-iii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(iii)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "Write the area of the triangle KAB as a percentage of the area of the sector KAB.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51945,7 +51945,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-iii.png",
           "srcHash": "0dbd042cc35ab1cae28b104d515f4da5",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Write the area of the triangle KAB as a percentage of the area of the sector KAB.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Write the area of the triangle KAB as a percentage of the area of the sector KAB.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -51966,7 +51966,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-a-iv", topicId: "maths-2-4", conceptId: "p2-q8-a-iv",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(iv)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "Use the cosine rule to find the length of [AB].",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -51993,7 +51993,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-iv",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-iv.png",
           "srcHash": "160f39a185a5b1f03d4998c15ac8f18e",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Use the cosine rule to find the length of [AB].",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. Use the cosine rule to find the length of [AB].",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -52014,7 +52014,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-a-v", topicId: "maths-2-1", conceptId: "p2-q8-a-v",
     section: "B", questionRef: "2013 OL Paper 2 Q8(a)(v)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB.",
     questionText: "What does your answer to (iv) above show about the triangle KAB?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52037,7 +52037,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-a-v",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-a-v.png",
           "srcHash": "825ba57e33d689d6783842c41d92464f",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. Part (a)(iv): use the cosine rule to find |AB|. What does your answer to (iv) above show about the triangle KAB?",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. Fishing boats search the triangular area KAB. What does your answer to (iv) above show about the triangle KAB?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -52058,7 +52058,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-b-i", topicId: "maths-3-4", conceptId: "p2-q8-b-i",
     section: "B", questionRef: "2013 OL Paper 2 Q8(b)(i)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F.",
     questionText: "A helicopter took part in the search. The helicopter flew from the point F around the perimeter of the search area. What distance did the helicopter fly, correct to the nearest km?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52086,7 +52086,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-b-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-b-i.png",
           "srcHash": "5372cf1d0e069788ed451eab390c4596",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A helicopter took part in the search. The helicopter flew from the point F around the perimeter of the search area. What distance did the helicopter fly, correct to the nearest km?",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. The helicopter flew from the point F around the perimeter of the search area. What distance did the helicopter fly, correct to the nearest km?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -52107,7 +52107,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-b-ii", topicId: "maths-2-1", conceptId: "p2-q8-b-ii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(b)(ii)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
     questionText: "The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. Draw the path of the helicopter on the diagram.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52130,7 +52130,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-b-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-b-ii.png",
           "srcHash": "eaea1f30926b79eed266c036151f2b55",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. Draw the path of the helicopter on the diagram.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. Draw the path of the helicopter on the diagram.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -52151,7 +52151,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-b-iii", topicId: "maths-2-1", conceptId: "p2-q8-b-iii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(b)(iii)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
     questionText: "A theorem on your course can be used to find |∠FDC|. Write down |∠FDC| and state the theorem.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52174,7 +52174,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-b-iii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-b-iii.png",
           "srcHash": "3fe84ea6e65712fc4b2ba7c3062fa174",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A theorem on your course can be used to find |∠FDC|. Write down |∠FDC| and state the theorem.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. A theorem on your course can be used to find |∠FDC|. Write down |∠FDC| and state the theorem.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -52195,7 +52195,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-b-iv", topicId: "maths-2-4", conceptId: "p2-q8-b-iv",
     section: "B", questionRef: "2013 OL Paper 2 Q8(b)(iv)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line.",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search.",
     questionText: "The helicopter flew at a speed of 80 km/h. How long did it take to fly from F to D and on to C?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 10,
     rows: [
@@ -52222,7 +52222,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-b-iv",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-b-iv.png",
           "srcHash": "e9f8d52cee0751099509a13cddeae2f9",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. The helicopter flew at a speed of 80 km/h. How long did it take to fly from F to D and on to C?",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A helicopter took part in the search. The helicopter flew at a speed of 80 km/h. How long did it take to fly from F to D and on to C?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -52243,7 +52243,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-c-i", topicId: "maths-2-4", conceptId: "p2-q8-c-i",
     section: "B", questionRef: "2013 OL Paper 2 Q8(c)(i)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
     questionText: "Calculate |KX|.",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52271,7 +52271,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-c-i",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-c-i.png",
           "srcHash": "69ee7649fda66bfa538fa8196d495b23",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED]. Calculate |KX|.",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]. Calculate |KX|.",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },
@@ -52292,7 +52292,7 @@ export const CARDS: SecCard[] = [
     schemeCitation: "Marking points quoted from the SEC marking scheme, Mathematics 2013 Ordinary Level — © State Examinations Commission.",
     id: "maths-2013-ol-p2-q8-c-ii", topicId: "maths-2-4", conceptId: "p2-q8-c-ii",
     section: "B", questionRef: "2013 OL Paper 2 Q8(c)(ii)",
-    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED].",
+    stem: "A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED].",
     questionText: "The buoy was located at the point where the path KX, of the lifeboat, crossed the path FD of the helicopter. How far was the buoy from X?",
     tariffModel: {"kind":"questionTotal"}, totalMarks: 5,
     rows: [
@@ -52320,7 +52320,7 @@ export const CARDS: SecCard[] = [
           "candId": "maths-2013-OL-ask-p2-project-q8-c-ii",
           "src": "/exam-figures/maths/markbank/maths-2013-OL-ask-p2-project-q8-c-ii.png",
           "srcHash": "977e41d628520672db63d83de58d937b",
-          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors indicated by A, B, C, D, E and F in the original diagram. The helicopter then flew in a straight line from F to D and from D on to C, also in a straight line. A lifeboat taking part in the search sailed, in a straight line, from K until it reached a point X, the midpoint of [ED]. The buoy was located at the point where the path KX, of the lifeboat, crossed the path FD of the helicopter. How far was the buoy from X?",
+          "alt": "The question as printed on the paper — A search is begun for a buoy that has become detached from its mooring at sea. The area to be searched is a circle of radius 30 km from the last known position, K, of the buoy. The search area is divided into six equal sectors as indicated by the letters A, B, C, D, E and F. A lifeboat taking part in the search sailed, in a straight line, from the point K until it reached a point X, the midpoint of [ED]. The buoy was located at the point where the path KX, of the lifeboat, crossed the path FD of the helicopter. How far was the buoy from X?",
           "lettersVisible": [],
           "attribution": "SEC Leaving Certificate Mathematics 2013 Ordinary Level — © State Examinations Commission"
     },

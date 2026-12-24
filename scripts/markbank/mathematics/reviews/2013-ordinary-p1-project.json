@@ -111,7 +111,7 @@
       "examTopicIds": [
         "mathematics-ordinary-complex-numbers"
       ],
-      "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+      "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
       "questionText": "Plot z₁ and z₂ on the Argand diagram."
     },
     {
@@ -138,7 +138,7 @@
       "examTopicIds": [
         "mathematics-ordinary-complex-numbers"
       ],
-      "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided. Part (a): plot z₁ and z₂.",
+      "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
       "questionText": "From your diagram, is it possible to say that |z₁| > |z₂|? Give the reason for your answer."
     },
     {
@@ -165,7 +165,7 @@
       "examTopicIds": [
         "mathematics-ordinary-complex-numbers"
       ],
-      "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+      "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
       "questionText": "Verify algebraically that |z₁| > |z₂|."
     },
     {
@@ -192,7 +192,7 @@
       "examTopicIds": [
         "mathematics-ordinary-complex-numbers"
       ],
-      "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1. The original Argand diagram is provided.",
+      "stem": "Let z₁ = 3 − 4i and z₂ = 1 + 2i, where i² = −1.",
       "questionText": "Find z₁/z₂ in the form x + yi, where x, y ∈ ℝ.",
       "fullCreditMinusOne": true
     },
@@ -991,7 +991,7 @@
       "examTopicIds": [
         "mathematics-ordinary-graphing-functions"
       ],
-      "stem": "Eoin and Peter began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s by €1250 per annum. This salary pattern will continue. Year 1 is 2005. Refer to the original salary graph.",
+      "stem": "Two brothers, Eoin and Peter, began work in 2005 on starting salaries of €20 000 and €17 000 per annum, respectively. Eoin’s salary increased by €500 per annum and Peter’s salary increased by €1250 per annum. This salary pattern will continue.",
       "questionText": "Give one reason why the graph below is not an accurate way to represent Peter’s salary over the period 2005 to 2011."
     },
     {

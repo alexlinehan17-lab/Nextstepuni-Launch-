@@ -138,6 +138,21 @@ const liftedStem = (card: SecQuestionCard) => {
   expect(LIFTED_STEMS.has(card.id), `${card.id} is in the lifted-stem record`).toBe(true);
   return LIFTED_STEMS.get(card.id);
 };
+// 23 Dec 2026: the 2013 stems that retold the question ("Use the original diagram ...") became the
+// paper's own words the same way (scripts/markbank/authoring/lift_maths_wording_20261223.py). A
+// card its record lists carries exactly the stem the record gives, and its question picture's text
+// opens with that stem; the diagram, table or earlier result the retelling restated is in the picture.
+const WORDED_STEMS: Map<string, string | undefined> = new Map(
+  (JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authoring/reviews/maths-wording-20261223.json`, 'utf8')).cards as
+    { id: string; stemAfter: string | null }[])
+    .map(c => [c.id, c.stemAfter || undefined]));
+const expectWordedStem = (card: SecQuestionCard) => {
+  expect(WORDED_STEMS.has(card.id), `${card.id} is in the 23 Dec 2026 stem record`).toBe(true);
+  const stem = WORDED_STEMS.get(card.id);
+  expect(card.stem).toBe(stem);
+  expect((card.questionFigure?.alt ?? '').startsWith(`The question as printed on the paper — ${stem ? `${stem} ` : ''}`),
+    `${card.id}: the picture's text opens with the printed stem`).toBe(true);
+};
 const mathsSchemeCatalogue = JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authored/maths-scheme-row-figures-catalogue.json`, 'utf8'));
 const questionCropOverrides = JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authoring/maths_qfig_overrides.json`, 'utf8'));
 const schemeRowFigures = JSON.parse(readFileSync(`${__dirname}/../scripts/markbank/authored/maths-scheme-row-figures-catalogue.json`, 'utf8'));
@@ -1713,6 +1728,15 @@ describe('2014 Ordinary Paper 2 alternatives, component scales and diagrams', ()
   });
 });
 
+describe('Maths stems lifted from the paper, 23 Dec 2026', () => {
+  it('gives every card the record lists the printed stem, and opens its picture text with it', () => {
+    const decks = [...HIGHER, ...ORDINARY, ...FOUNDATION];
+    const listed = decks.filter(c => WORDED_STEMS.has(c.id));
+    expect(listed).toHaveLength(WORDED_STEMS.size);
+    for (const c of listed) expectWordedStem(c);
+  });
+});
+
 describe('2013 Higher Project Maths Paper 1', () => {
   const cards = HIGHER.filter(c => c.id.startsWith('maths-2013-hl-p1-project-'));
   const card = (suffix: string) => {
@@ -1753,9 +1777,9 @@ describe('2013 Higher Project Maths Paper 1', () => {
       expect(examTopicIdsForQuestion('mathematics','higher',2013,'main',q,'p1','ev',higher2013project1.paperFileid))
         .toEqual(expect.arrayContaining(task.examTopicIds));
     }
-    expect(card('5-b').questionFigure?.alt).toContain('twelve original graphs');
+    expectWordedStem(card('5-b'));
     expect(card('6-d').questionFigure?.alt).toContain('Part (b)');
-    expect(card('9-e').stem).toContain('uₙ = an² + bn');
+    expectWordedStem(card('9-e'));
   });
   it('clarifies genuine source mistakes while preserving the original models', () => {
     expect(card('4-a-ii').figure?.sourceNote).toContain('€392');
@@ -1811,8 +1835,8 @@ describe('2013 Higher Project Maths Paper 2', () => {
         .toEqual(expect.arrayContaining(task.examTopicIds));
     }
     expect(card('6a-c').sourceMaterial?.measurementRequired).toBe(true);
-    expect(card('8-b').questionFigure?.alt).toContain('∠RHP = 36°');
-    expect(card('9-c-iii').questionFigure?.alt).toContain('semicircles');
+    expectWordedStem(card('8-b'));
+    expectWordedStem(card('9-c-iii'));
   });
   it('discloses the acknowledged faulty question and preserves its full-credit guidance', () => {
     for (const suffix of ['8-a-i','8-a-ii','8-b']) {
@@ -1972,7 +1996,7 @@ describe('2013 Foundation Project Maths Paper 1', () => {
     expect(card('8-b').section).toBe('A');
     expect(card('9-a-i').section).toBe('B');
     expect(card('9-a-iv').questionFigure?.alt).toContain('18:40–22:35');
-    expect(card('10-h').questionFigure?.alt).toContain('0 ≤ x ≤ 75');
+    expectWordedStem(card('10-h'));
   });
   it('keeps exact Foundation Project sources, visual answers and canonical Atlas placements', () => {
     const spec=resolveCurriculumSpecification('mathematics',2013)!;
@@ -2035,7 +2059,7 @@ describe('2013 Foundation Project Maths Paper 2', () => {
   it('preserves complete original geometry and the sample-answer correction', () => {
     expect(card('4-e').figure?.sourceNote).toContain('repeats age 55');
     expect(card('3-a-meal-01').figure?.sourceNote).toContain('one starter, one main course and one dessert');
-    expect(card('7-b-iii').questionFigure?.alt).toContain('|Z′Y′| = 8 cm');
+    expectWordedStem(card('7-b-iii'));
     expect(card('8a-b').questionFigure?.alt).toContain('|PQ| = 7 cm');
     expect(card('8b-e').questionFigure?.alt).toContain('axial symmetry');
     expect(card('10-b-ii').questionFigure?.alt).toContain('70 m');
@@ -2167,8 +2191,8 @@ describe('2013 Higher Project Maths Phase 2 Paper 2', () => {
         .toEqual(expect.arrayContaining(task.examTopicIds));
     }
     expect(card('6a-c').sourceMaterial?.measurementRequired).toBe(true);
-    expect(card('8-b').questionFigure?.alt).toContain('∠RHP = 36°');
-    expect(card('9-c-iii').questionFigure?.alt).toContain('semicircles');
+    expectWordedStem(card('8-b'));
+    expectWordedStem(card('9-c-iii'));
   });
   it('discloses the acknowledged faulty question and preserves its full-credit guidance', () => {
     for (const suffix of ['8-a-i','8-a-ii','8-b']) {
@@ -2416,7 +2440,7 @@ describe('2013 Foundation Project Maths Phase 2 Paper 2', () => {
   it('preserves complete original geometry and the correct Phase 2 age list', () => {
     expect(card('4-e').figure?.sourceNote).toBeUndefined();
     expect(card('3-a-meal-01').figure?.sourceNote).toContain('one starter, one main course and one dessert');
-    expect(card('7-b-iii').questionFigure?.alt).toContain('|Z′Y′| = 8 cm');
+    expectWordedStem(card('7-b-iii'));
     expect(card('8a-b').questionFigure?.alt).toContain('|PQ| = 7 cm');
     expect(card('8b-e').questionFigure?.alt).toContain('axial symmetry');
     expect(card('10-b-ii').questionFigure?.alt).toContain('70 m');
