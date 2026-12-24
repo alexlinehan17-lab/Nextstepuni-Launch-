@@ -97,6 +97,30 @@ describe('the responses a Business scheme prints', () => {
     expect(layout.items.get(card.rubric.responses[1].id)!.text.startsWith('Off-the-job training')).toBe(true);
   });
 
+  test('a printed row that names no response still reaches the student, under the named row above it', () => {
+    const layout = businessExpectedLayout(byId('bus-2023-hl-s3-q2aii').rubric);
+    if (layout?.kind !== 'per-response') throw new Error('expected one row per response');
+    const [benefit, challenge] = [...layout.items.values()].map(item => item.detail!.join(' '));
+    expect(benefit).toMatch(/^Government Revenue: .*Competition: /);
+    expect(benefit).not.toContain('Loss of state assets');
+    expect(challenge).toMatch(/^Loss of state assets .*Loss of Control/);
+    // On every card, every line the scheme prints is in exactly one place.
+    for (const card of [...BUSINESS_HIGHER, ...BUSINESS_ORDINARY]) {
+      if (!isRubricCard(card) || card.rubric.system !== 'business') continue;
+      const shown = businessExpectedLayout(card.rubric);
+      if (shown?.kind !== 'per-response') continue;
+      const lines = (items: Iterable<{ text: string; detail?: string[] }>) => [...items].flatMap(item => [item.text, ...(item.detail ?? [])]).sort();
+      expect(lines(shown.items.values()), card.id).toEqual(lines(card.rubric.expected!.items));
+    }
+  });
+
+  test('no answer is the page\'s own furniture', () => {
+    for (const card of [...BUSINESS_HIGHER, ...BUSINESS_ORDINARY]) {
+      if (!isRubricCard(card) || card.rubric.system !== 'business') continue;
+      for (const item of card.rubric.expected?.items ?? []) expect(item.text, card.id).not.toMatch(/^(?:AVAILABLE MARKS|Blank Page|(?:Question )?Possible Responses?.*)$/i);
+    }
+  });
+
   test('renders the printed responses as claimable rows whose claim places the response marks', () => {
     const card = byId('bus-2010-ol-s2-q2d');
     render(<SessionScreen cards={[card as SecCard]} subjectLabel="Business" onGrade={vi.fn()} onFinish={vi.fn()} onExit={vi.fn()} />);

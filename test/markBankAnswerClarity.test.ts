@@ -935,7 +935,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       return schemes.get(key)!;
     };
     const lifted = cards.filter(card => card.rubric.expected);
-    // 1,761 from the text layer, 21 hand-checked slices (including the reviewed
+    // 1,641 from the text layer, 141 hand-checked slices (120 of them, 24 Dec 2026, one column of the ruled table read down, and including the reviewed
     // 2013 Higher Q4 True/False repair and five last questions that had run on into
     // the scheme's instructions to examiners), 195 from page geometry.
     // The eight cards without rows are the recorded exclusions in business-expected-slices.json: two image answers, a drawn organisation chart, three drawn charts, and the two parts of the 2025 Higher break-even chart.
@@ -943,7 +943,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // slices: 2022 Higher 55, 2022 Ordinary 68, 2023 Higher 49 (its Question 3 prints no answer: three cards without rows).
     expect(lifted).toHaveLength(1977 + 55 + 68 + 49);
     expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(195);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(21 + 55 + 68 + 49);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(141 + 55 + 68 + 49);
     expect(lifted.find(card => card.id === 'bus-2013-hl-s1-q4')!.rubric.expected!.lifted).toBe('slice');
     // Five reviewed calculation summaries join original table cells or replace
     // the printed x with ×. Bind each exact string to its own page and reviewed crop,
@@ -999,8 +999,10 @@ describe('answer clarity: priced answers are rows, not prose', () => {
     // Four per-response and fourteen pool layouts become references; two other
     // reviewed cards move from per-response to a pool. Every other layout is preserved.
     const layouts = lifted.map(card => businessExpectedLayout(card.rubric)!.kind);
+    // 24 Dec 2026: eleven answers whose headings now read cleanly name their responses (pool to per response), and the
+    // two break-even chart parts show the printed chart instead of rows.
     // Deferred: per response 8 + 4 + 3, pooled 47 + 64 + 46 (2022 Higher, 2022 Ordinary, 2023 Higher).
-    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2, 1721 + 157 - 14 + 2]);
+    expect([layouts.filter(kind => kind === 'per-response').length, layouts.filter(kind => kind === 'pool').length]).toEqual([258 + 15 - 4 - 2 + 11, 1721 + 157 - 14 + 2 - 11 - 2]);
     // What bus_expected.py could not lift — the text-layer reason, then the slice's — each with the pages it looked at.
     // Every entry is a recorded exclusion whose slice reason carries the page evidence; a new shape here needs its own evidence.
     const review = JSON.parse(readFileSync(resolve(__dirname, '..', 'scripts', 'markbank', 'authored', 'business-expected-review.json'), 'utf8')) as Array<{ id: string; reason: string; schemePages: number[] }>;

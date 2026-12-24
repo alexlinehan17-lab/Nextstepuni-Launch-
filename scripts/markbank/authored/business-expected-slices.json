@@ -3408,5 +3408,23 @@
   "mode": "column",
   "why": "A tick table. Each row is the issue as printed, with the heading of the column its tick is printed in (ticks read off the page: rows 1 to 4 under 'Not fit for purpose', 'Does not match the sample', 'Not as described', 'Not of merchantable quality').",
   "evidence": "paper-trail-corpus/markingschemes/2014/LC033GLP000EV p. 11"
+ },
+ "bus-2013-ol-s2-q8e": {
+  "regions": [
+   {
+    "page": 25,
+    "y": [
+     0.74,
+     0.845
+    ],
+    "x": [
+     0.159,
+     0.811
+    ]
+   }
+  ],
+  "mode": "column",
+  "why": "The card showed only the page's \"AVAILABLE MARKS\" and two \"Blank Page\" lines. The answer is printed directly under the question.",
+  "evidence": "paper-trail-corpus/markingschemes/2013/ p. 25, y 0.748–0.835"
  }
 }

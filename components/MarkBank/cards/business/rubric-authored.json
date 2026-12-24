@@ -42469,10 +42469,6 @@
       {
        "id": "e8",
        "text": "A day off work in lieu of extra work done."
-      },
-      {
-       "id": "e9",
-       "text": "AVAILABLE MARKS"
       }
      ]
     }
@@ -44823,10 +44819,6 @@
         "In  Pavel’s  case,  he  might  be  offered  promotion  or  more  likely,  financial",
         "compensation."
        ]
-      },
-      {
-       "id": "e7",
-       "text": "AVAILABLE MARKS"
       }
      ]
     }
@@ -45323,10 +45315,6 @@
       {
        "id": "e4",
        "text": "Sustainable development – protect and preserve environment for future generations."
-      },
-      {
-       "id": "e5",
-       "text": "AVAILABLE MARKS"
       }
      ]
     }
@@ -46078,10 +46066,6 @@
       {
        "id": "e44",
        "text": "Controls inflation in EU."
-      },
-      {
-       "id": "e45",
-       "text": "AVAILABLE MARKS"
       }
      ]
     }
@@ -46760,10 +46744,6 @@
       {
        "id": "e4",
        "text": "Mentoring  –  experienced  business  people  observe  and  advise  new entrepreneur – helps in decision making."
-      },
-      {
-       "id": "e5",
-       "text": "AVAILABLE MARKS"
       }
      ]
     }
@@ -47420,10 +47400,6 @@
       {
        "id": "e8",
        "text": "Interference/technology breakdown."
-      },
-      {
-       "id": "e9",
-       "text": "AVAILABLE MARKS"
       }
      ]
     }
@@ -48025,10 +48001,6 @@
       {
        "id": "e6",
        "text": "Café and activity centre may be used enough ‐ business plan as collateral. required by bank."
-      },
-      {
-       "id": "e7",
-       "text": "AVAILABLE MARKS"
       }
      ]
     }
@@ -48653,10 +48625,6 @@
       {
        "id": "e7",
        "text": "Duration of Advertising campaign."
-      },
-      {
-       "id": "e8",
-       "text": "AVAILABLE MARKS"
       }
      ]
     }
@@ -49262,17 +49230,13 @@
      "items": [
       {
        "id": "e1",
-       "text": "AVAILABLE MARKS"
-      },
-      {
-       "id": "e2",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e3",
-       "text": "Blank Page"
+       "text": "An Equal Opportunities Employer is a company that will hire people without discriminating against gender, marital status, family status, religion, age, race, disability, sexual orientation or membership of the travelling community.",
+       "detail": [
+        "Employees will be selected, promoted and treated fairly on the basis of their capacity, suitability and according to the requirements of any position offered."
+       ]
       }
-     ]
+     ],
+     "lifted": "slice"
     }
    },
    "additionalTopicIds": [
@@ -53785,10 +53749,6 @@
       {
        "id": "e8",
        "text": "END"
-      },
-      {
-       "id": "e9",
-       "text": "Blank Page"
       }
      ]
     }
@@ -62516,18 +62476,6 @@
       {
        "id": "e7",
        "text": "To foresee future difficulties and take steps to address them."
-      },
-      {
-       "id": "e8",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e9",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e10",
-       "text": "Blank Page"
       }
      ]
     }
@@ -66862,10 +66810,6 @@
       {
        "id": "e2",
        "text": "END"
-      },
-      {
-       "id": "e3",
-       "text": "Blank Page"
       }
      ]
     }
@@ -75189,18 +75133,6 @@
       {
        "id": "e5",
        "text": "Competitors – what methods of advertising do competitors use to increase sales?"
-      },
-      {
-       "id": "e6",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e7",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e8",
-       "text": "Blank Page"
       }
      ]
     }
@@ -88506,18 +88438,6 @@
       {
        "id": "e3",
        "text": "CONSUMER"
-      },
-      {
-       "id": "e4",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e5",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e6",
-       "text": "Blank Page"
       }
      ]
     }
@@ -92739,10 +92659,6 @@
       {
        "id": "e2",
        "text": "END"
-      },
-      {
-       "id": "e3",
-       "text": "Blank Page"
       }
      ]
     }
@@ -101803,14 +101719,6 @@
         "344 - 346 16 394 - 396",
         "347 - 350 15 397 - 400"
        ]
-      },
-      {
-       "id": "e9",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e10",
-       "text": "Blank Page"
       }
      ]
     }
@@ -115916,10 +115824,6 @@
       {
        "id": "e5",
        "text": "Work/Life Balance - Long working hours required to get business up and running."
-      },
-      {
-       "id": "e6",
-       "text": "Blank Page"
       }
      ]
     }
@@ -121058,14 +120962,6 @@
       {
        "id": "e14",
        "text": "Evaluation"
-      },
-      {
-       "id": "e15",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e16",
-       "text": "Blank Page"
       }
      ]
     }
@@ -144442,29 +144338,7 @@
        "detail": [
         "Secondary Research (Desk Research): involves finding out",
         "information from previously published sources, such as CSO",
-        "statistics, reports, newspapers, internet etc.",
-        "2020"
-       ]
-      },
-      {
-       "id": "e2",
-       "text": "Blank Page",
-       "detail": [
-        "2020"
-       ]
-      },
-      {
-       "id": "e3",
-       "text": "Blank Page",
-       "detail": [
-        "2020"
-       ]
-      },
-      {
-       "id": "e4",
-       "text": "Blank Page",
-       "detail": [
-        "2020"
+        "statistics, reports, newspapers, internet etc."
        ]
       }
      ]
@@ -149549,14 +149423,6 @@
       {
        "id": "e11",
        "text": "Google and Facebook find it easier to attract accounting and or marketing graduates than a local sole trader or private limited company."
-      },
-      {
-       "id": "e12",
-       "text": "Blank Page"
-      },
-      {
-       "id": "e13",
-       "text": "Blank Page"
       }
      ]
     }
@@ -201579,17 +201445,7 @@
       },
       {
        "id": "e27",
-       "text": "Evaluation required",
-       "detail": [
-        "(Support Notes)",
-        "Answer four questions from Section 3 as follows:",
-        "One question from Part 1, one question from Part 2 and two other questions from either part 1 or",
-        "part 2. All questions carry equal marks."
-       ]
-      },
-      {
-       "id": "e28",
-       "text": "People in Business / Business Environment"
+       "text": "Evaluation required"
       }
      ]
     }
@@ -215261,10 +215117,6 @@
       {
        "id": "e5",
        "text": "Closing Cash 45,000 70,000 98,000 D. 98,000"
-      },
-      {
-       "id": "e6",
-       "text": "Leaving Certificate 2025 – Business Ordinary Level"
       }
      ],
      "lifted": "geometry"
@@ -215900,10 +215752,6 @@
       {
        "id": "e2",
        "text": "D Fixed Cost (FC)"
-      },
-      {
-       "id": "e3",
-       "text": "Leaving Certificate 2025 – Business Ordinary Level"
       }
      ],
      "lifted": "geometry"
@@ -222531,10 +222379,6 @@
       {
        "id": "e13",
        "text": "Net Annual Salary 36,484"
-      },
-      {
-       "id": "e14",
-       "text": "Leaving Certificate 2025 – Business Ordinary Level"
       },
       {
        "id": "e15",

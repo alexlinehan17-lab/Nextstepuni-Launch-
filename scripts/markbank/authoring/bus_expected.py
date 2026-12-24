@@ -1026,6 +1026,30 @@ def _items_of(card, block, bounded):
 
 
 SLICES=os.path.join(ROOT, 'scripts/markbank/authored/business-expected-slices.json')
+FURNITURE = re.compile(r'(?:AVAILABLE MARKS|Blank Page|Leaving Certificate \d{4}\b.*Level)', re.I)
+
+
+def without_furniture(card):
+    """The page's own furniture is not an answer: "Blank Page", "AVAILABLE MARKS", a running footer, the year above a
+    blank page, and everything from the next section's "(Support Notes)" on. Item ids stay as they were."""
+    expected = card['rubric'].get('expected')
+    if not expected or expected.get('presentation'): return
+    out, items = [], expected['items']
+    for n, item in enumerate(items):
+        if FURNITURE.fullmatch(item['text'].strip()): continue
+        detail = [d for d in item.get('detail', []) if not FURNITURE.fullmatch(d.strip())]
+        ends = '(Support Notes)' in detail
+        if ends: detail = detail[:detail.index('(Support Notes)')]
+        if detail and detail[-1] == str(card['year']) and n + 1 < len(items) and FURNITURE.fullmatch(items[n + 1]['text'].strip()): detail = detail[:-1]
+        if detail != item.get('detail', []):
+            item = {k: v for k, v in item.items() if k != 'detail'}
+            if detail: item['detail'] = detail
+        out.append(item)
+        if ends: break
+    assert out, f"{card['id']}: nothing but page furniture"
+    expected['items'] = out
+
+
 def slice_mode(cid):
     return json.load(open(SLICES, encoding='utf-8')).get(cid, {}).get('mode') if os.path.exists(SLICES) else None
 def expected_slice(card):
@@ -1124,6 +1148,7 @@ def main():
                     card['rubric']['expected'] = fresh[card['id']]['rubric']['expected']
         with open(REVIEW, encoding='utf-8') as fh:
             review = [r for r in json.load(fh) if r['id'] not in only] + [why[i] for i in only if i in why]
+    for card in data['cards']: without_furniture(card)
     if '--write' in sys.argv:
         with open(AUTHORED, 'w', encoding='utf-8') as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)
