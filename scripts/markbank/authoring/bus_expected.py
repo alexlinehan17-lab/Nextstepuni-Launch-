@@ -1043,6 +1043,9 @@ def expected_slice(card):
     if spec.get('mode')=='column':   # one column of a ruled table, read down, its bold headings and bullets as rows
         import bus_column
         return bus_column.read(doc(card['year'], fid), spec, page_words)
+    if spec.get('mode')=='chosen':   # circle the correct option: the scheme's bold words are the answer
+        import bus_column
+        return bus_column.chosen(doc(card['year'], fid), spec)
     for region in spec['regions']:
         p=region['page']; y0,y1=region['y']; x0,x1=region.get('x',[0,1])
         for l in lines_of(card['year'],fid,p):
@@ -1079,7 +1082,7 @@ def main():
     sliced = 0
     for card in data['cards']:
         expected, why = expected_for(card)
-        if slice_mode(card['id'])=='column': expected, why = None, 'read from its column'
+        if slice_mode(card['id']) in ('column','chosen'): expected, why = None, 'read from its column'
         card['rubric'].pop('expected', None)
         if not expected:
             sl, sl_why = expected_slice(card)
