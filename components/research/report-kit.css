@@ -590,3 +590,15 @@
     animation-duration: 3.6s;
   }
 }
+
+/* Offset pairs expand the transparent silhouette evenly without blurring the ink. */
+.dark .report-kit .sky .rider {
+  --rim: clamp(1px, 0.13vw, 2px);
+  --back: calc(-1 * var(--rim));
+  --diag: calc(var(--rim) * 0.7);
+  --reverse: calc(-1 * var(--diag));
+  filter: drop-shadow(var(--rim) 0 0 white) drop-shadow(var(--back) 0 0 white)
+    drop-shadow(0 var(--rim) 0 white) drop-shadow(0 var(--back) 0 white)
+    drop-shadow(var(--diag) var(--diag) 0 white) drop-shadow(var(--reverse) var(--reverse) 0 white)
+    drop-shadow(var(--diag) var(--reverse) 0 white) drop-shadow(var(--reverse) var(--diag) 0 white);
+}
