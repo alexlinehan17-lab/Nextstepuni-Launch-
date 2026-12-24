@@ -20491,7 +20491,7 @@
   "questionRef": "2023 CL Q23(g)(i)–(iii)",
   "topicId": "jc-classics-8-6",
   "conceptId": "jc-classics-deities-using-ancient-greek-alphabet",
-  "questionText": "(g) Write the name of each of these deities using the Ancient Greek alphabet.",
+  "questionText": "(g) Write the name of each of these deities using the Ancient Greek alphabet.\n(i) Ouranos\n(ii) Nyx\n(iii) Gaia",
   "kind": "question",
   "totalMarks": 6,
   "tariffModel": {
@@ -22862,7 +22862,7 @@
   "questionRef": "2023 CL Q7",
   "topicId": "jc-classics-6-3",
   "conceptId": "jc-classics-correct-place-next-characters-box",
-  "questionText": "This map shows the names of the places where five characters in the Iliad are from.\nWrite the correct place name next to each character’s name in the box below.",
+  "questionText": "This map shows the names of the places where five characters in the Iliad are from.\nWrite the correct place name next to each character’s name in the box below.\nName of Character\nAchilles\nAgamemnon\nMenelaus\nNestor\nHector",
   "sourceMaterial": {
    "kind": "source-illustration",
    "label": "Map",
@@ -23103,7 +23103,7 @@
   "questionRef": "2022 CL Q1",
   "topicId": "jc-classics-4-2",
   "conceptId": "jc-classics-short-note-gods-goddesses-named-both",
-  "questionText": "Write a short note on each of the gods / goddesses named below. Both the Greek and Roman names have been given.",
+  "questionText": "Write a short note on each of the gods / goddesses named below. Both the Greek and Roman names have been given.\nName of god / goddess: Zeus (Greek), Jupiter (Roman)\nName of god / goddess: Poseidon (Greek), Neptune (Roman)\nName of god / goddess: Aphrodite (Greek), Venus (Roman)\nName of god / goddess: Hephaestus (Greek), Vulcan (Roman)",
   "kind": "question",
   "totalMarks": 20,
   "tariffModel": {
@@ -24129,7 +24129,7 @@
   "questionRef": "2022 CL Q15",
   "topicId": "jc-classics-7-5",
   "conceptId": "jc-classics-list-term-space-beside-correct-definition",
-  "questionText": "From the following list, write the term in the space beside its correct definition.\nUse each term once only.\nDoric; Dome; Portico; Arch",
+  "questionText": "From the following list, write the term in the space beside its correct definition.\nUse each term once only.\nDoric; Dome; Portico; Arch\nDefinitions\nA type of column\nAn external porch\nA semi-circular roof\nA curved structure used for support",
   "kind": "question",
   "totalMarks": 24,
   "tariffModel": {
@@ -24663,7 +24663,7 @@
   "questionRef": "2022 CL Q2",
   "topicId": "jc-classics-4-10",
   "conceptId": "jc-classics-match-expressions-classical-mythology-definition",
-  "questionText": "Match each of the following expressions from classical mythology with its definition:\nAchilles’ heel; Pandora’s box; Midas touch; Sword of Damocles; Herculean task.",
+  "questionText": "Match each of the following expressions from classical mythology with its definition:\nAchilles’ heel; Pandora’s box; Midas touch; Sword of Damocles; Herculean task.\nDefinition: Something unpleasant hanging over you\nDefinition: A person’s weak point\nDefinition: A job that is very difficult\nDefinition: Something that could lead to trouble\nDefinition: If a person has this, everything they do is successful",
   "kind": "question",
   "totalMarks": 20,
   "tariffModel": {
@@ -28942,7 +28942,7 @@
   "questionRef": "2022 CL Q9",
   "topicId": "jc-classics-6-4",
   "conceptId": "jc-classics-character-fits-description-case",
-  "questionText": "Write in the name of the character that fits the description in the case of each of the following:",
+  "questionText": "Write in the name of the character that fits the description in the case of each of the following:\nDescription: One of the Myrmidons and the closest friend of Achilles. He is killed by Hector.\nDescription: Queen of Troy. She is the mother of Hector and wife of Priam.\nDescription: She is a sea-nymph and mother of Achilles.\nDescription: King of Mycenae and leader of the Greeks. He is the brother of Menelaus.",
   "kind": "question",
   "totalMarks": 24,
   "tariffModel": {
