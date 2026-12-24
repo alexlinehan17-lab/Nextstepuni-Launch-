@@ -261,5 +261,127 @@
   ],
   "why": "The response is a drawn bar chart; the scheme's marks column names the three components it credits, wrapped word by word.",
   "evidence": "paper-trail-corpus/markingschemes/2022/LC033GLP000EV.pdf p. 27, x ≥ 0.82, y 0.276–0.410: \"Title\", \"Labelled\" / \"Axis\", \"Bars\""
+ },
+ "bus-2024-hl-s3-q8c": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 58,
+    "y": [
+     0.17,
+     0.835
+    ],
+    "x": [
+     0.203,
+     0.803
+    ]
+   }
+  ],
+  "why": "The headings (\"Buy one get one free/Special Offers/2 for price of 1\", \"Loyalty Cards\") are bold lines the text layer runs into the sentence before.",
+  "evidence": "paper-trail-corpus/markingschemes/2024/LC033ALP000EV.pdf p. 58"
+ },
+ "bus-2025-ol-s2-q9e": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 43,
+    "y": [
+     0.135,
+     0.52
+    ],
+    "x": [
+     0.165,
+     0.802
+    ]
+   }
+  ],
+  "why": "\"Utmost good faith:\" is a printed heading the question also names; the text reading dropped it as an echo of the question.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033GLP000EV.pdf p. 43"
+ },
+ "bus-2025-hl-s3-q8c": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 51,
+    "y": [
+     0.58,
+     0.625
+    ],
+    "x": [
+     0.189,
+     0.75
+    ]
+   },
+   {
+    "page": 51,
+    "y": [
+     0.635,
+     0.675
+    ],
+    "x": [
+     0.189,
+     0.75
+    ]
+   },
+   {
+    "page": 51,
+    "y": [
+     0.68,
+     0.725
+    ],
+    "x": [
+     0.189,
+     0.75
+    ]
+   }
+  ],
+  "why": "The marks column prints \"Calculations only: BEP 4m, Profit at FO 4m, MoS 4m\" beside the workings; the text layer reads it across them.",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf p. 51"
+ },
+ "bus-2025-hl-s3-q8c1": {
+  "excluded": true,
+  "why": "the answer is a drawn break-even chart; the workings printed under it answer other parts",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf p. 51"
+ },
+ "bus-2025-hl-s3-q8c2": {
+  "excluded": true,
+  "why": "the answer is a drawn break-even chart; the workings printed under it answer other parts",
+  "evidence": "paper-trail-corpus/markingschemes/2025/LC033ALP000EV.pdf p. 51"
+ },
+ "bus-2022-ol-s2-q9-e": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 35,
+    "y": [
+     0.098,
+     0.338
+    ],
+    "x": [
+     0.2,
+     0.787
+    ]
+   }
+  ],
+  "why": "The paper's last question; its first response is long and the text reading broke it mid-sentence.",
+  "evidence": "paper-trail-corpus/markingschemes/2022/LC033GLP000EV.pdf p. 35"
+ },
+ "bus-2023-ol-s2-q9-e": {
+  "mode": "column",
+  "regions": [
+   {
+    "page": 34,
+    "y": [
+     0.112,
+     0.539
+    ],
+    "x": [
+     0.192,
+     0.811
+    ]
+   }
+  ],
+  "why": "The paper's last question; its first response is long and the text reading broke it mid-sentence.",
+  "evidence": "paper-trail-corpus/markingschemes/2023/LC033GLP000EV.pdf p. 34"
  }
 }

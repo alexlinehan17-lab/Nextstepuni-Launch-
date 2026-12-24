@@ -290,6 +290,96 @@
           }
         ]
       }
+    },
+    "bus-2025-hl-s3-q8c1": {
+      "page": 51,
+      "region": [
+        0.06,
+        0.19,
+        0.94,
+        0.55
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "8e3735a5c8a289493b81aaca13219d1a83b436c5142afd6ffb96cdbeef041d57",
+      "reviewedPages": [
+        11,
+        51
+      ],
+      "finding": "The answer is the drawn break-even chart: its title and two labelled axes. Reviewed 24 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 11,
+          "r": [
+            0.05,
+            0.287,
+            0.95,
+            0.705
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP041EV",
+        "sourceSha256": "87d902afefa2158f62795f4e98768280a091e361760a81381286164e40fd2d42",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.09,
+              0.495,
+              0.91,
+              0.795
+            ]
+          }
+        ]
+      }
+    },
+    "bus-2025-hl-s3-q8c2": {
+      "page": 51,
+      "region": [
+        0.06,
+        0.19,
+        0.94,
+        0.55
+      ],
+      "schemeFileid": "LC033ALP000EV",
+      "sourceSha256": "8e3735a5c8a289493b81aaca13219d1a83b436c5142afd6ffb96cdbeef041d57",
+      "reviewedPages": [
+        11,
+        51
+      ],
+      "finding": "The answer is the drawn break-even chart: its fixed costs, total costs and total revenue lines. Reviewed 24 December 2026 by Claude against the scheme page.",
+      "supportRegions": [
+        {
+          "p": 11,
+          "r": [
+            0.05,
+            0.287,
+            0.95,
+            0.705
+          ]
+        }
+      ],
+      "paper": {
+        "fileid": "LC033ALP041EV",
+        "sourceSha256": "87d902afefa2158f62795f4e98768280a091e361760a81381286164e40fd2d42",
+        "pages": [
+          10
+        ],
+        "regions": [
+          {
+            "p": 10,
+            "r": [
+              0.09,
+              0.495,
+              0.91,
+              0.795
+            ]
+          }
+        ]
+      }
     }
   },
   "recoveredFrom": "PR317 exact5efb1ddfffa0da6a48a7680a2480e88ef3bfd86e; six unchanged answer crops; supporting and question regions independently bounded for current section11"

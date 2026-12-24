@@ -935,14 +935,15 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       return schemes.get(key)!;
     };
     const lifted = cards.filter(card => card.rubric.expected);
-    // 1,765 from the text layer, 16 hand-checked slices (including the reviewed
-    // 2013 Higher Q4 True/False repair), 198 from page geometry.
-    // The six cards without rows are the recorded exclusions in business-expected-slices.json: two image answers, a drawn organisation chart, three drawn charts.
+    // 1,761 from the text layer, 21 hand-checked slices (including the reviewed
+    // 2013 Higher Q4 True/False repair and five last questions that had run on into
+    // the scheme's instructions to examiners), 195 from page geometry.
+    // The eight cards without rows are the recorded exclusions in business-expected-slices.json: two image answers, a drawn organisation chart, three drawn charts, and the two parts of the 2025 Higher break-even chart.
     // A deferred sitting's rows are cut from its scheme page at the printed headings (deferred_lib.py), so read as
     // slices: 2022 Higher 55, 2022 Ordinary 68, 2023 Higher 49 (its Question 3 prints no answer: three cards without rows).
-    expect(lifted).toHaveLength(1979 + 55 + 68 + 49);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(198);
-    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(16 + 55 + 68 + 49);
+    expect(lifted).toHaveLength(1977 + 55 + 68 + 49);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'geometry')).toHaveLength(195);
+    expect(lifted.filter(card => card.rubric.expected!.lifted === 'slice')).toHaveLength(21 + 55 + 68 + 49);
     expect(lifted.find(card => card.id === 'bus-2013-hl-s1-q4')!.rubric.expected!.lifted).toBe('slice');
     // Five reviewed calculation summaries join original table cells or replace
     // the printed x with ×. Bind each exact string to its own page and reviewed crop,
@@ -1012,6 +1013,7 @@ describe('answer clarity: priced answers are rows, not prose', () => {
       "the scheme prints the marker and the question but no response under it on the cited page; slice: excluded: The matching grid (1–5 over D E A C F) is an image; the region holds one image and thirteen drawn rules and no text.": 1,
       "the scheme prints the marker and the question but no response under it on the cited page; slice: excluded: The response is an organisation chart embedded as an image; the text layer holds only the marker and the marks cell \"3,3,2,2\" between y 0.144 and 0.463.": 1,
       "workings table flattened by the text layer; slice: excluded: The response is a drawn bar chart; the text layer prints only its title, the axis values and the series label, and the bars are 61 drawn line segments.": 1,
+      "workings table flattened by the text layer; slice: excluded: the answer is a drawn break-even chart; the workings printed under it answer other parts": 2,
     });
     const ids = new Set(cards.map(card => card.id));
     for (const entry of review) {

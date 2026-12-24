@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The expected responses a Business scheme prints for each card, lifted as rows.
 
-    python3 scripts/markbank/authoring/bus_expected.py [--write] [--report]
+    python3 scripts/markbank/authoring/bus_expected.py [--write] [--report] [--only=<card id>,...]
 
 Every Business rubric card cites the scheme pages its allocation was read from
 (`rubric.schemePages`: the tariff table first, then the "Possible Responses" or
@@ -61,6 +61,9 @@ def pages(year, level):
     key=(year,level)
     if key not in _pages:
         txt=open(os.path.join(SCHEMES, f'{year}-{"hl" if level == "higher" else "ol"}.md'), encoding='utf-8').read()
+        # what append-scheme-tables.py and append-scheme-blocks.py add after the last page repeats the whole booklet,
+        # its instructions to examiners first: a paper's last question has no marker after it and ran on into them
+        txt=re.split(r'^<!-- (?:markbank:|pdf-block-order:)', txt, maxsplit=1, flags=re.M)[0]
         parts=re.split(r'^## Page (\d+)\s*$', txt, flags=re.M)
         out={}
         for i in range(1,len(parts),2):
@@ -1023,6 +1026,8 @@ def _items_of(card, block, bounded):
 
 
 SLICES=os.path.join(ROOT, 'scripts/markbank/authored/business-expected-slices.json')
+def slice_mode(cid):
+    return json.load(open(SLICES, encoding='utf-8')).get(cid, {}).get('mode') if os.path.exists(SLICES) else None
 def expected_slice(card):
     """(expected, None) or (None, reason) from a hand-checked slice of a cited page (business-expected-slices.json).
 
@@ -1035,6 +1040,9 @@ def expected_slice(card):
     if not spec: return None,'no slice'
     if spec.get('excluded'): return None, f"excluded: {spec['why']}"
     fid=card['rubric']['schemeFileid']; block=[]
+    if spec.get('mode')=='column':   # one column of a ruled table, read down, its bold headings and bullets as rows
+        import bus_column
+        return bus_column.read(doc(card['year'], fid), spec, page_words)
     for region in spec['regions']:
         p=region['page']; y0,y1=region['y']; x0,x1=region.get('x',[0,1])
         for l in lines_of(card['year'],fid,p):
@@ -1071,6 +1079,7 @@ def main():
     sliced = 0
     for card in data['cards']:
         expected, why = expected_for(card)
+        if slice_mode(card['id'])=='column': expected, why = None, 'read from its column'
         card['rubric'].pop('expected', None)
         if not expected:
             sl, sl_why = expected_slice(card)
@@ -1096,6 +1105,22 @@ def main():
     if '--report' in sys.argv:
         import collections
         print(collections.Counter(r['reason'] for r in review), file=sys.stderr)
+    only = next((a.split('=', 1)[1].split(',') for a in sys.argv if a.startswith('--only=')), None)
+    if only is not None:   # a repair of named cards: every other card keeps the rows it has
+        fresh = {c['id']: c for c in data['cards']}
+        with open(AUTHORED, encoding='utf-8') as fh:
+            data = json.load(fh)
+        slices = json.load(open(SLICES, encoding='utf-8'))
+        why = {r['id']: r for r in review}
+        missing = [i for i in only if 'expected' not in fresh[i]['rubric'] and not slices.get(i, {}).get('excluded')]
+        assert not missing, f'no reading for {[why.get(i) for i in missing]}'
+        for card in data['cards']:
+            if card['id'] in only:
+                card['rubric'].pop('expected', None)
+                if 'expected' in fresh[card['id']]['rubric']:
+                    card['rubric']['expected'] = fresh[card['id']]['rubric']['expected']
+        with open(REVIEW, encoding='utf-8') as fh:
+            review = [r for r in json.load(fh) if r['id'] not in only] + [why[i] for i in only if i in why]
     if '--write' in sys.argv:
         with open(AUTHORED, 'w', encoding='utf-8') as fh:
             json.dump(data, fh, ensure_ascii=False, indent=1)

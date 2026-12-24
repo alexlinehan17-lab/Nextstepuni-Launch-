@@ -53,5 +53,23 @@
    10
   ],
   "reason": "the scheme prints the marker and the question but no response under it on the cited page; slice: excluded: The completed matrix structure is an image; the text layer holds only \"Managing / Director\" and the marks cells."
+ },
+ {
+  "id": "bus-2025-hl-s3-q8c1",
+  "questionRef": "2025 HL Section 3 Q8(C) — Break Even Chart: title and axes",
+  "schemePages": [
+   11,
+   51
+  ],
+  "reason": "workings table flattened by the text layer; slice: excluded: the answer is a drawn break-even chart; the workings printed under it answer other parts"
+ },
+ {
+  "id": "bus-2025-hl-s3-q8c2",
+  "questionRef": "2025 HL Section 3 Q8(C) — chart lines",
+  "schemePages": [
+   11,
+   51
+  ],
+  "reason": "workings table flattened by the text layer; slice: excluded: the answer is a drawn break-even chart; the workings printed under it answer other parts"
  }
 ]
